@@ -21,7 +21,8 @@ $WORLD = <INSERT WORLD>
 ADVENTURE_CONCEPT = <INSERT ADVENTURE>.
 
 ADVENTURE6 = A six-stage RPG mission engine based on ADVENTURE_CONCEPT (36 premises total).
-Generate 6 numbered stages in mission order, each with 6 numbered premises (1-6):
+Name the adventure "The " followed by the main theme in one or two words (e.g. "The Captive").
+Generate 6 numbered stages in mission order, each with 6 standalone premises (1-6) that offer distinct ways to play that stage rather than a single linear sequence."
 1. Foundation - Hook, investigation, initial challenge.
 2. Obstacle - Guardian, barrier, first test.
 3. Complication - Dilemma, puzzle, faction pressure, or personal stake.
