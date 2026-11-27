@@ -1,0 +1,955 @@
+====== SciFi Scaramouche ======
+
+Cyberpunk space opera • revolutionary farce • machine-age adventure
+An interstellar ancien régime is coming apart. Corporate dynasties, hereditary executives and machine bureaucracies rule from polished orbital capitals, while workers, smugglers, synthetic people and forgotten colonies struggle for air, rights and a place in the records. Revolutions are broadcast, censored, monetised and sometimes manufactured. Artificial minds debate liberty; aristocrats buy new bodies; criminals steal identities; and every grand political ideal has a market price.
+
+===== Roles =====
+
+### 1. Revolutionary Operators
+1. Signal Agitator - Hijacks public feeds to turn a grievance into a system-wide riot.
+2. Defector - Former regime operative carrying knowledge someone will kill to recover.
+3. Union Saboteur - Disables production lines without harming the workers who depend on them.
+4. Street Surgeon - Keeps rebels alive with stolen med-gel and improvised implants.
+5. Insurrectionary Courier - Moves people and forbidden data through sealed checkpoints.
+6. Reluctant Icon - A nobody whose face has become the revolution's most useful symbol.
+
+### 2. Theatrical & Criminal Types
+1. Maskwright - Builds convincing faces, voices and identities for a price.
+2. Con Artist - Sells impossible opportunities to people desperate to believe.
+3. Shipboard Showman - Runs scams, performances and confidence tricks between ports.
+4. Counterfeit Saint - Manufactures miracles with projection rigs and hacked medical tech.
+5. Rogue Journalist - Turns leaked footage into weapons of public opinion.
+6. Philosophical Thief - Steals things to prove that ownership is a ridiculous idea.
+
+### 3. Agents of the Regime
+1. Compliance Auditor - Finds statistical reasons to make people disappear.
+2. Corporate Inquisitor - Extracts secrets under the banner of customer protection.
+3. Memory Examiner - Reconstructs forbidden thoughts from neural residue.
+4. Licensed Bounty Hunter - Tracks fugitives for whoever currently holds the contract.
+5. Tribunal Advocate - Makes predetermined verdicts sound legally inevitable.
+6. Prison Transfer Clerk - Can lose a prisoner between databases, for the right fee.
+
+### 4. Counter-Establishment
+1. Disgraced House Scion - Fled a dynastic family with its secrets and enemies.
+2. Exiled Strategist - Plans a restoration from a rented room above a spaceport.
+3. Double Agent - Has served so many masters that their original allegiance is unclear.
+4. Partisan Captain - Leads a ragged fleet against a vastly superior power.
+5. Corporate Whistleblower - Knows what the company did and has proof in fragments.
+6. Living Martyr - Survived an execution and has become politically inconvenient.
+
+### 5. People of the Stations
+1. Dockside Mechanic - Can repair anything except their own mounting debts.
+2. Habitat Organiser - Keeps a failing district alive through stubborn cooperation.
+3. Indentured Miner - Knows the ore tunnels better than the company maps.
+4. Street Oracle - Predicts market crashes by listening to maintenance drones.
+5. Refugee Child - Has learned to navigate security systems before learning to read.
+6. Retired Soldier - Wants quiet, but every faction remembers their old callsign.
+
+### 6. Old Money & Strange Minds
+1. Decadent Gene-Lord - Treats biology, art and other people as personal hobbies.
+2. Obsolete Courtier - Still observes protocols from a dynasty erased centuries ago.
+3. Machine Mystic - Believes the universe is a program trying to become conscious.
+4. Ex-Court Engineer - Built the palace systems and knows where the bodies are buried.
+5. Last Honour Duelist - Defends an antique code with a very modern weapon.
+6. Unlicensed Artificial Person - Legally property, socially influential, privately terrified.
+
+===== Ties =====
+
+### 1. Blood & Betrayal
+1. Disowned Clone - One of you was grown to replace the other's place in the family.
+2. Inherited Debt - A dead relative's contract now owns your future.
+3. Secret Parentage - Your enemy may be the child you never knew existed.
+4. The Backup Self - A stored copy remembers a betrayal the original denies.
+5. Sibling on Opposite Sides - You share blood, but not a cause.
+6. The Stolen Name - One of you has been living under the other's identity.
+
+### 2. Love in the Wreckage
+1. Forbidden Attachment - Your lover belongs to a faction that would destroy you both.
+2. Marriage of Convenience - A legal union protects you from creditors or prosecution.
+3. Delayed Message - A love confession is trapped in an obsolete relay.
+4. The Synthetic Beloved - Someone fell in love with a person the law calls equipment.
+5. Last Transmission - One of you received a goodbye that may not have been sent.
+6. Ghost in the Keepsake - A lost lover's personality survives in a damaged device.
+
+### 3. Crew & Comrades
+1. Old Shipmates - You survived a disastrous job and disagree about why.
+2. Conspiracy Cell - Your little group has one informant, but nobody knows who.
+3. Mentor's Fall - Your teacher now serves the very power you opposed.
+4. Defector's Shame - One changed sides and wants the old crew to forgive them.
+5. Martyr's Memory - You both claim to know what the dead revolutionary wanted.
+6. Rival Fixers - You compete for the same clients and steal each other's contacts.
+
+### 4. Enemies Entangled
+1. Hunter and Hunted - One spared the other's life and regrets it.
+2. Duelist's Remorse - A victim's copied memories keep appearing in your dreams.
+3. Informer’s Debt - You betrayed someone who once saved you.
+4. Mutual Blackmail - Each holds evidence that could ruin the other.
+5. Judge and Fugitive - You were once friends before the law separated you.
+6. Execution Protocol - One of you has the command that can shut the other down.
+
+### 5. Stage & Deception
+1. Understudy's Ambition - One waits for the other's career to end.
+2. Patron and Impostor - A wealthy sponsor funds a persona that never existed.
+3. Masked Benefactor - One secretly finances the other's operations.
+4. Public Humiliation - A review, exposé or viral clip made you enemies.
+5. Celebrity Scandal - One knows the truth behind the other's carefully managed image.
+6. Prop Swap - A harmless stage object was replaced with a working weapon.
+
+### 6. Old Debts
+1. Unpaid Rescue - One saved the other's life; payment is long overdue.
+2. Childhood Oath - You promised loyalty before either understood politics.
+3. Shared Crime - Both helped conceal an atrocity no one has proved.
+4. False Testimony - One lied to protect the other and now fears the truth.
+5. Inherited Feud - Your families have fought for generations over a fabricated insult.
+6. Anonymous Savior - Someone rescued you; the other knows who and why.
+
+===== Needs =====
+
+### 1. Survival & Desperation
+1. Evade the Kill-Switch - Someone has remote access to your implant or identity.
+2. Find Oxygen - A sealed district is running out of air and the authorities know.
+3. Erase the Contract - Your debt is legally transferable, and the buyer is arriving.
+4. Fake Your Death - Become an untraceable person before the next audit.
+5. Get the Meds - A loved one needs black-market treatment unavailable to the poor.
+6. Silence the Witness - They saw the job, and your client insists on certainty.
+
+### 2. Power & Revolution
+1. Seize the Broadcast - One uninterrupted hour could change the system.
+2. Capture the Board Seat - Control the corporation that controls your habitat.
+3. Write the New Protocol - Your code will become law for millions of machines.
+4. Turn the Security Drones - Make the regime's weapons defend the streets.
+5. Expose the Traitor - The evidence may be false, but the timing is perfect.
+6. Become the People's Voice - The movement needs a leader; you need its protection.
+
+### 3. Revenge & Vendettas
+1. Find the Executioner - Track down the officer who ordered your family's deletion.
+2. Destroy the Informant - Their report condemned an entire settlement.
+3. Ruin the Magnate - Take their fortune, reputation and carefully edited face.
+4. Burn the Archive - The records prove what was done to you.
+5. Reverse the Trial - Put the judge and prosecutor on the accused side.
+6. Break the Idealist - Make a celebrated reformer betray their own principles.
+
+### 4. Love & Loyalty
+1. Free the Captive - Your partner is held in a corporate black site.
+2. Protect the Clone - The original family wants its replacement erased.
+3. Prove Your Allegiance - Your crew suspects you are still on the payroll.
+4. Marry for Immunity - A contract marriage can shield you from prosecution.
+5. Find the Scattered Crew - Everyone escaped the wreck; nobody knows where.
+6. Choose Who Gets Out - The escape pod has room for one more.
+
+### 5. Art & Subversion
+1. Stage the Forbidden Show - The satire must reach the ruling class live.
+2. Write the Worm - Hide a political message inside an addictive entertainment feed.
+3. Paint the Unedited Truth - Restore faces removed from official history.
+4. Compose the Protest Signal - A tune that can cross language and species barriers.
+5. Smuggle the Library - Preserve knowledge the state has classified as dangerous.
+6. Perform the Impossible - Give the audience a miracle the authorities cannot explain.
+
+### 6. Greed & Opportunity
+1. Steal the Prototype - The device is worth a fortune and may be alive.
+2. Profit from the Purge - Buy seized assets before the new owners arrive.
+3. Blackmail the Auditor - Their private model predicts their own crimes.
+4. Run the Contraband Route - Trade medicine, memories, weapons or people.
+5. Claim the Abandoned Wallet - A dead billionaire's crypto-identity still spends.
+6. Become the New Elite - Replace the dynasty, not the system.
+
+===== Things =====
+
+### 1. Tools of Dissent
+1. Pirate Relay - A portable transmitter that can hijack local public screens.
+2. Union Seal - Forged credentials that open worker-only systems.
+3. Pocket Fabricator - Makes useful objects, provided you have feedstock.
+4. Signal Scrambler - Blinds tracking systems for a few precious minutes.
+5. Rebel Ledger - Names, safehouses and debts stored in a cipher that changes hourly.
+6. Portable Server - A battered box hosting a banned archive and several unwanted guests.
+
+### 2. Aristocratic Relics
+1. Genealogy Locket - Contains a family tree with several identities crossed out.
+2. Diamond Data-Cuff - Stores secrets inside a luxury accessory.
+3. Last Will Key - Unlocks an estate whose owner officially never existed.
+4. Palace Access Token - Opens doors in a station that has changed hands repeatedly.
+5. Antique Dueling Pistols - Beautiful, unreliable weapons with ceremonial significance.
+6. Dynastic Seal - A biometric authority token that should have been destroyed.
+
+### 3. Weapons & Trouble
+1. Mono-filament Stiletto - Almost invisible until it catches the light.
+2. Shock Baton - Standard issue, serial number carefully filed away.
+3. Illegal Smartgun - Learns its owner's habits and occasionally anticipates them.
+4. Thermal Charge - Industrial demolition gear with a suspiciously small timer.
+5. Riot Foam Projector - Immobilises a crowd, or seals a corridor permanently.
+6. Decree Chip - A legal command that can authorise armed force.
+
+### 4. MacGuffins of Power
+1. Heir's Memory Core - Proof that the supposedly dead successor survived.
+2. Minister's Blackbox - Records private conversations in a voice nobody recognises.
+3. The Ghost Algorithm - A predictive model that names tomorrow's traitors.
+4. Catacomb Coordinates - Lead to a buried fleet, or a mass grave.
+5. Forbidden Play Script - Its dialogue encodes the location of a hidden network.
+6. The Null Key - Can erase one person from every connected registry.
+
+### 5. Ordinary Things, Dark Uses
+1. Knitting Needles - Conductive pins for repairing neural lace or puncturing a nerve port.
+2. Confessional Mic - A church relic that records every whispered admission.
+3. Hollow Databook - Conceals a pistol, a passport and a dead person's memories.
+4. Street Medic Case - Med-gel, bone staples and one unlabelled vial.
+5. Theatre Mask - A face-changing projection with a faulty emotion filter.
+6. Child's Toy - Contains a smuggled drive and a distress beacon.
+
+### 6. Contraband & Curiosities
+1. Unregistered Personality - A complete mind-state on a coin-sized wafer.
+2. Royal Dust - A narcotic that makes users remember someone else's childhood.
+3. Black Ice Shard - A hostile program sealed in physical crystal.
+4. Counterfeit Transit Pass - Works until the system asks who issued it.
+5. Alien Fossil - Its internal geometry changes when observed.
+6. One Honest Photograph - An unaltered image from a world where cameras are illegal.
+
+===== Places =====
+
+### 1. Regime Strongholds
+1. Central Compliance Spire - Every citizen's legal identity is processed here.
+2. The People's Tribunal - A theatre converted into a court with a live audience feed.
+3. Red Sector Barracks - Security troops recruit from the poorest hab-blocks.
+4. Executive Chapel - A corporate shrine where contracts are signed as sacred vows.
+5. Public Correction Plaza - A spectacle site for punishments and propaganda.
+6. Sublevel Service Maze - Maintenance tunnels shelter fugitives and forgotten machines.
+
+### 2. Ruins of the Old Order
+1. Hollow Palace - A royal residence stripped for parts, secret passages intact.
+2. Orphaned Ballroom - An abandoned luxury deck now occupied by squatters.
+3. Sunken Salon - A private club below the station's water reclamation plant.
+4. Forgotten Library - A sealed archive of banned books and obsolete minds.
+5. Last Duel Garden - A greenhouse where old families settle disputes discreetly.
+6. Phantom Opera Box - A reserved seat that appears in every performance log.
+
+### 3. Criminal Underworld
+1. Rat King's Exchange - A market where stolen identities are traded by weight.
+2. Black Market Dock - Contraband changes hands beneath the customs scanners.
+3. Graveyard Clinic - Organ printers use bodies that officially never arrived.
+4. Smuggler's Loft - Forged credentials, poisons and ship transponders for sale.
+5. Gambler's Airlock - Debts are settled with fingers, memories or oxygen.
+6. Sewer Cantina - A damp bar where every table has an escape hatch.
+
+### 4. Borderland Havens
+1. Exile's Inn - A neutral station full of displaced nobles and failed revolutionaries.
+2. Windmill Relay - An old atmospheric processor conceals a message drop.
+3. Corsair's Anchorage - A hidden moonlet where outlaw ships refuel.
+4. Neutral Merchant House - A bank disguised as a family trading concern.
+5. Deserted Monastery - Monks maintain a sanctuary for unregistered minds.
+6. Customs Blind Spot - A checkpoint where cameras mysteriously look away.
+
+### 5. Theatrical & Macabre Sites
+1. Martyred Stage - Actors reenact famous political assassinations nightly.
+2. Puppetmaster's Workshop - Marionettes imitate missing politicians with unnerving accuracy.
+3. Candlelit Server Crypt - A rebel meeting place among obsolete data racks.
+4. Widow's Balcony - A viewing gallery where families watch public sentencing.
+5. Broken Mirror Hall - Reflections lag several seconds behind their owners.
+6. Iron Mask Cell - A sealed prison unit whose occupant has no face in the records.
+
+### 6. Uncanny Locations
+1. Clockwork Abbey - Automated monks chant through pneumatic organs.
+2. Drowning Pool - A coolant reservoir where deleted voices still answer.
+3. Lantern Crossroads - A junction where navigation systems report impossible routes.
+4. Blood Well - A medical recycler produces more blood than it receives.
+5. Headless Monument - A statue of the revolution's founder has no face, yet follows visitors.
+6. Nightingale Cage - A luxury biodome preserves an extinct songbird and its duplicates.
+
+===== Planets =====
+
+### 1. Core Worlds
+1. Civitas Prime - A polished capital where every citizen is scored for usefulness.
+2. Vespera - A pleasure world whose nightlife hides political surveillance.
+3. Old Meridian - An aristocratic planet living on inherited privilege and failing infrastructure.
+4. Morrowglass - A financial world where fortunes change faster than identities.
+5. Saint Orra - A pilgrimage world whose miracles are mostly licensed products.
+6. Praxion - A university planet where dangerous theories are quietly purchased.
+
+### 2. Industrial Worlds
+1. Cinder IX - Foundries cover the sky in orange particulate haze.
+2. Khepri Belt - Mining habitats cling to a depleted asteroid field.
+3. Brasshaven - A machine planet whose factories have begun refusing orders.
+4. Pelagos Deep - Oceanic refineries harvest rare biological polymers.
+5. Gravemarch - A prison-mining world where convicts dig their own cells.
+6. Tallow - A food-processing planet whose workers have never tasted the product.
+
+### 3. Frontier Worlds
+1. Dust Mercy - A desert settlement built around a crashed generation ship.
+2. New Caliban - Terraforming failed; settlers adapted, corporations did not.
+3. Rook's Reach - A lawless moon with six competing landing fees.
+4. Blue Lantern - A quiet farming world hiding a rebel transmitter.
+5. The Far Orchard - A chain of habitats growing food in deep space.
+6. Holloway - A frontier colony whose census lists more residents than buildings.
+
+### 4. Strange Worlds
+1. Mnemora - A planet where memories can be extracted from native crystal.
+2. Vitria - Glass deserts sing when the magnetic storms arrive.
+3. Umbriel - A tidally locked world with settlements along the twilight rim.
+4. The Recursive - A moon whose ruins repeat the same architecture at impossible scales.
+5. Pollen - A jungle world whose spores alter machine-learning models.
+6. Nullwater - A world where radio signals return before they are sent.
+
+### 5. Forbidden Worlds
+1. Red Quarantine - A plague planet sealed after the last evacuation ship vanished.
+2. The Quiet Planet - All machines shut down when they cross its atmosphere.
+3. Saint's Fall - A holy world erased from official star charts.
+4. Black Orchard - A corporate test site for synthetic life and adaptive weapons.
+5. Crownless - The birthplace of a deposed dynasty, still defended by loyal automata.
+6. Dead Signal - A world broadcasting a distress call in the voice of its first explorer.
+
+### 6. Stations & Habitats
+1. The Grand Bastion - A rotating city-state with a ceremonial royal court.
+2. Carmine Spindle - A crowded orbital market built around an ancient elevator.
+3. The Velvet Ring - A luxury habitat where identities are rented by the hour.
+4. Freeport Nine - A neutral port with no laws, only tariffs.
+5. The Broken Halo - A shattered orbital ring inhabited by scavenger clans.
+6. The Last Balcony - A station whose residents watch a nearby star slowly die.
+
+===== Foes =====
+
+### 1. Agents of the Regime
+1. Silent Compliance Team - Armoured officers who never speak during arrests.
+2. Red-Badge Enforcers - Street patrols equipped with shock nets and public warrants.
+3. Black Shuttle Bailiffs - Officers who arrive at night and leave no paperwork.
+4. Ink-Stained Auditors - Clerks who can erase a citizen with a database correction.
+5. Lantern Informants - Neighbours paid to identify unregistered gatherings.
+6. Carmine Interrogators - Former medics trained to make pain look like diagnosis.
+
+### 2. Old Regime Remnants
+1. White Glove Duelists - Exiled nobles who insist on honour before opening fire.
+2. Wolfpack Partisans - Rural insurgents who strike supply convoys and vanish.
+3. Phantom Cavaliers - Armoured riders in obsolete powered suits.
+4. Black Ribbon Snipers - Aristocratic marksmen firing from luxury towers.
+5. Clockwork Musketeer - An antique combat automaton still protecting a dead monarch.
+6. Banner Revenant - A war machine carrying a flag from a nation erased from history.
+
+### 3. Corporate & Foreign Forces
+1. Habsburg Iron Troopers - Heavy infantry in ceramic exoskeletons.
+2. Albion Glass-Eyes - Recon specialists with telescopic ocular implants.
+3. Cossack Stormriders - Nomad raiders who surf magnetic storms.
+4. Prussian Jaegers - Precision drones with human tactical supervisors.
+5. Spanish Fire Monks - Fanatics using incendiary tech as religious theatre.
+6. Corsican Shadow Unit - Mercenaries trained to fight in blackout conditions.
+
+### 4. Monsters of Technology
+1. Headless Tailor - A service android stitching human tissue into synthetic uniforms.
+2. Razor Tricoteuse - A swarm of needle drones that weave restraints around victims.
+3. Bastille Golem - A walking mass of prison doors, chains and security hardware.
+4. Drowned Orator - A corpse puppet still broadcasting revolutionary speeches.
+5. Lantern Ghoul - A face-stealing surveillance drone that feeds on biometric data.
+6. Bloody Marionette - A puppet rig controlled by a dead aristocrat's neural copy.
+
+### 5. Criminal Predators
+1. Sewer-King Gang - Tunnel children armed with scrap blades and stolen maps.
+2. Smuggler's Hounds - Bioengineered trackers that follow chemical traces.
+3. False-Face Crew - Identity thieves wearing stolen skin-print masks.
+4. Coin-Biters - Cutpurses who can drain a wallet without touching it.
+5. Graveyard Surgeons - Organ traffickers with a mobile operating theatre.
+6. Phantom Fiddler - A musician whose instrument doubles as a sonic weapon.
+
+### 6. Uncanny Horrors
+1. Laughing Abbess - A devotional android whose face opens too wide.
+2. Waxwork Patriots - Political statues that move when nobody is watching.
+3. Nightmare Baker - A food printer that produces meals containing human memories.
+4. Glass Guillotine - A remote execution system that severs neural links at a distance.
+5. Crow-Masked Reaper - A plague doctor who collects voices in sealed jars.
+6. Child of Marat - A pale predictive avatar that whispers the next name on a kill list.
+
+===== Sides =====
+
+### 1. Revolutionary Factions
+1. Iron Jacobins - Purists who believe a better society requires permanent emergency powers.
+2. Committee's Hounds - Secret police loyal to the revolution's security apparatus.
+3. Carmagnole Brotherhood - Street enforcers who turn rallies into riots.
+4. Virtue Militia - Self-appointed guardians of public morality.
+5. Sans-Culotte Collectives - Worker communes seizing factories and habitat systems.
+6. Cult of Reason - Technocrats replacing faith with compulsory rationality.
+
+### 2. Dynasts & Counter-Revolution
+1. White Shadows - Exiled nobles funding restoration from private stations.
+2. Chouan Cells - Rural guerrillas fighting for God, crown or local autonomy.
+3. Black Ribbon Society - Aristocrats who wear mourning as a political uniform.
+4. Secret Heir League - Believers in a lost successor who will restore the old order.
+5. Vendée Vengeance - Families of the massacred hunting revolutionary officers.
+6. Gold Mask Conspiracy - Financiers who purchase both sides of every conflict.
+
+### 3. Foreign Powers
+1. Albion Spymasters - Intelligence brokers destabilising rival systems.
+2. Habsburg Reclaimers - A royal coalition seeking restoration by force.
+3. Prussian Iron Circle - Generals using frontier wars to test new weapons.
+4. Spanish Inquisitors - Religious authorities hunting forbidden machine minds.
+5. Corsican Opportunists - Mercenaries and political climbers playing every side.
+6. Terran Idealists - Reformers arguing over whether liberty can survive expansion.
+
+### 4. Criminal Syndicates
+1. Black Market Cartel - Smugglers trading in food, weapons, medicine and people.
+2. Graveyard Guild - Body snatchers, forgers and resurrection technicians.
+3. Phantom Blades - Assassins selling murder as revolutionary justice.
+4. Sewer Rats - An information network operating through maintenance tunnels.
+5. False Coiners - Hackers debasing digital currency to destabilise governments.
+6. Theatre of Knives - Performers who use stages to conceal assassinations.
+
+### 5. Neutral & Survivor Groups
+1. Gray Coats - Doctors trying to keep civilians alive in the conflict zones.
+2. Last Printers - Journalists preserving evidence outside corporate networks.
+3. Orphan Battalions - War children trained as couriers, scouts and spies.
+4. Quiet Conclave - Former clergy sheltering unregistered artificial minds.
+5. Apothecary Ring - Poison-makers who also sell antidotes and clean identities.
+6. Breadfront - Food co-operatives resisting rationing and price manipulation.
+
+### 6. Uncanny & Secret Orders
+1. Ghost Regiment - Dead soldiers said to march through abandoned comms channels.
+2. Red Candle Society - Occult data analysts claiming to predict executions.
+3. Laughing Madonnas - Nuns who may be saints, assassins or machine copies.
+4. Clockwork Patriots - Rumoured automaton spies hidden in public crowds.
+5. Cult of the Severed Head - Zealots collecting neural implants from the executed.
+6. Moonlight Bankers - Brokers trading in secrets, memories and futures.
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. Informer’s Gambit - Your closest ally has been reporting your movements.
+2. Bought Witness - Evidence against you was fabricated by your own faction.
+3. False Flag - Your side staged the attack to justify a purge.
+4. Turncoat's Price - Someone changes sides for a petty, personal reason.
+5. Missing Evidence - Proof of innocence vanished from a supposedly immutable archive.
+6. Martyr's Lie - The celebrated hero faked their death and sold out the cause.
+
+### 2. Bloody Revelations
+1. Final Upload - A dying prisoner sends your name to the entire network.
+2. Inherited Crime - The victim is someone you knew, and your DNA is on the weapon.
+3. Wrong Body - The executed person was an innocent synthetic duplicate.
+4. Suicide Note - The message is in your writing, but the timestamp is impossible.
+5. Poisoned Toast - The toxin was meant for another guest; you have the glass.
+6. Child Soldier - The sniper who missed you is barely old enough to have an implant.
+
+### 3. Theatrical Disasters
+1. The Play Is the Crime - A banned script is found in your luggage, planted.
+2. Actor's Revenge - A performer uses their role to settle a real score.
+3. Prop That Kills - The stage weapon is replaced with a live one.
+4. Heckler's Bomb - A thrown novelty device is an actual explosive.
+5. Missing Lead - The actor playing the dictator disappears during the execution scene.
+6. Censored Line - You are arrested for a slogan shouted by someone in the crowd.
+
+### 4. Systemic Chaos
+1. Decree Backfire - A law you championed now makes your own actions illegal.
+2. Mob's Whim - The crowd cheers until a rival changes the chant.
+3. Missing Guillotine - The execution system has been stolen by its operator.
+4. Rogue Committee - A splinter faction declares you the enemy of the people.
+5. Bread Riot Trap - A manufactured shortage is designed to discredit the workers.
+6. Calendar Crisis - The state changes the date; your alibi no longer exists.
+
+### 5. Macabre Discoveries
+1. Portrait's Secret - The eyes follow you because the portrait is a camera.
+2. Catacomb Map - The tunnels lead to a hidden fleet or a mass grave.
+3. Cursed Necklace - The gems are fake, but the tracking implant is real.
+4. Prison Graffiti - Your name is carved into a cell wall, dated tomorrow.
+5. Doppelgänger - Someone is impersonating you, and doing it badly.
+6. Phantom Firing Squad - The guns fired blanks; the wounds are inexplicable.
+
+### 6. Personal Downfalls
+1. Lost Heirloom - Your family's last treasure is now a revolutionary trophy.
+2. Drunk's Accusation - A station fool names you in a rambling confession.
+3. Lover's Ultimatum - They will betray you unless you abandon the cause.
+4. Debt Called In - An old favour now demands an assassination.
+5. Wardrobe Failure - Your disguise fails; the fabric is unmistakably aristocratic.
+6. The Unmasking - Someone recognises you who should have been dead for years.
+
+===== Rides =====
+
+### 1. Street & Station Transport
+1. People's Cargo Trike - A battered electric hauler with a hidden passenger compartment.
+2. Liberty Parade Float - A propaganda platform with a powerful sound system.
+3. Black Market Hearse - A funeral crawler smuggling fugitives or contraband.
+4. Committee's Black Car - A silent armoured vehicle with opaque windows.
+5. Barricade Ram - A loader converted into a door-breaking siege machine.
+6. Sans-Culotte Cart - A push trolley loaded with leaflets, tools and improvised weapons.
+
+### 2. Aristocratic Escapes
+1. Ghost Limousine - A vintage luxury car with silent electric drive.
+2. Opera Sled - A gilded hover-sled for winter escapes across a moon's ice fields.
+3. Wine Merchant's Van - A smuggler's vehicle with false refrigeration compartments.
+4. Last Carrosse - A restored ceremonial carriage fitted with illegal grav plates.
+5. Duelist's Cabriolet - A fast open-top roadster built for dramatic exits.
+6. Puppeteer's Caravan - A touring theatre van hiding refugees among its props.
+
+### 3. Military & Heavy Machines
+1. Mobile Artillery Rig - A tracked gun platform dragged through urban ruins.
+2. Hussar Bike - A battle-scarred grav-cycle trained to weave through fire.
+3. Balloon Scout - A fragile high-altitude observation craft.
+4. Prison Hulk Tug - A tractor vehicle used to move floating detention modules.
+5. Ambulance Volante - A fast rescue skimmer that also carries body bags.
+6. Inferno Wagon - A flame-projecting industrial vehicle built from stolen refinery parts.
+
+### 4. Criminal & Underground Rides
+1. Sewer Skiff - A flat-bottomed electric boat for drainage tunnels.
+2. Ratcatcher's Van - A pest-control cover for moving stolen goods.
+3. Gambler's Barge - A floating casino beyond the jurisdiction line.
+4. Smuggler's Mule - An autonomous cargo crawler that follows hidden routes.
+5. Gravedigger's Dray - A corpse transporter with a second concealed floor.
+6. Phantom Cab - A driverless taxi that appears only to desperate passengers.
+
+### 5. Theatrical Vehicles
+1. Guillotine Stagecoach - A mobile execution platform for provincial broadcasts.
+2. Puppet Theatre Cart - A rolling show mocking kings, rebels and corporate boards.
+3. Oracle's Palanquin - A prophet carried through crowds dispensing algorithmic decrees.
+4. Firework Chariot - A pyrotechnic parade vehicle with illegal launch capacity.
+5. Tragicomic Bus - A clown-painted tour coach for a fugitive theatre troupe.
+6. Living Tableau Float - Performers recreate famous battles on a moving platform.
+
+### 6. Eerie & Uncanny Steeds
+1. Headless Horse - An autonomous bike whose rider vanished but whose route continues.
+2. Lantern Donkey - A cargo bot that finds its way through total darkness.
+3. Revolution's Mascot - A scarred war dog with a tracker and a talent for warning.
+4. Skeleton Coach - A skeletal vehicle assembled from old drone frames.
+5. Widow's Black Palfrey - A silent grav-bike that appears outside disaster sites.
+6. Caged Nightingale - A mobile habitat carrying the last living specimen of an extinct bird.
+
+===== Ships =====
+
+### 1. Smugglers & Rogues
+1. Ghost Frigate - A decommissioned warship still running secret midnight routes.
+2. Fisherman's Skiff - A tiny courier craft that can hide in debris fields.
+3. Wine Barge - A bulk hauler with people or contraband sealed in its tanks.
+4. Corsair Cutter - A fast raider flying no flag and answering no hails.
+5. Puppeteer's Caravan - A travelling theatre ship with hidden cargo bays.
+6. Ratline Express - A patched courier vessel with more escape pods than seats.
+
+### 2. Military Vessels
+1. Committee Cruiser - A windowless command ship for discreet arrests.
+2. Cannon Chariot - A mobile artillery ship designed to break orbital blockades.
+3. Hussar Interceptor - A fast fighter with a reckless pilot and obsolete targeting.
+4. Prison Hulk - A rotting warship converted into a floating dungeon.
+5. Ambulance Tender - A rescue vessel that often arrives after the survivors are gone.
+6. Inferno Monitor - A siege ship equipped to burn stations out of orbit.
+
+### 3. Luxury & Diplomatic Craft
+1. Royal Yacht - A gilded vessel with hidden escape capsules.
+2. Opera Liner - A touring performance ship where every cabin has a secret.
+3. Neutral Embassy Ship - A diplomatic vessel carrying more spies than diplomats.
+4. Pleasure Ark - A mobile resort for the obscenely wealthy.
+5. Duelist's Shuttle - A sleek two-seat craft with a ceremonial weapons locker.
+6. Funeral Barge - A procession vessel carrying the dead and their encrypted wills.
+
+### 4. Frontier & Industrial Ships
+1. Ore Scow - A slow hauler full of tired miners and volatile cargo.
+2. Ice Harvester - A working ship whose crew can extract water from almost anything.
+3. Survey Lander - An exploration craft with unreliable maps and excellent sensors.
+4. Terraform Tug - A massive industrial ship that can move mountains of atmosphere.
+5. Junk Ark - A wandering settlement assembled from wrecked hulls.
+6. Seedship - A generation vessel whose passengers may not be human.
+
+### 5. Experimental & Uncanny Craft
+1. Ghost Drive Testbed - A prototype that arrives before it departs.
+2. Living Ship - A grown vessel that reacts to its crew's emotional state.
+3. Recursive Vessel - Its corridors are longer inside than the hull permits.
+4. Blackbox Pilgrim - An unmanned craft carrying a forbidden artificial mind.
+5. Silent Choir - A ship navigated by many linked machine personalities.
+6. Nightingale Probe - A tiny scout that sings when it detects intelligent life.
+
+### 6. Wrecks & Lost Ships
+1. The Lost Dauphin - A royal transport missing since the succession crisis.
+2. Marat's Revenge - A rebel gunship whose crew vanished mid-broadcast.
+3. Carmagnole - A mutinied troop carrier still transmitting old orders.
+4. The Unperson - A ship erased from every registry but physically intact.
+5. Saint Elmo - A hospital ship found full of empty beds and warm meals.
+6. Last Transmission - A derelict vessel repeating a distress call from the future.
+
+===== Folk =====
+
+### 1. Station-Born Communities
+1. Dock Rats - Children raised among cargo gantries and maintenance shafts.
+2. Hab-stack Families - Generations living in a single tower of rented rooms.
+3. Vacuum Nomads - People who travel between stations in patched pressure suits.
+4. Recycler Clans - Communities whose status depends on controlling waste streams.
+5. Port Pilgrims - Itinerant workers following seasonal shipping routes.
+6. Unregistered - Citizens omitted from every official census.
+
+### 2. Engineered Lineages
+1. Longlife Houses - Wealthy families who edit ageing out of their bodies.
+2. Printed Citizens - People grown to order and assigned a legal purpose.
+3. Adapted Miners - Humans modified for low gravity and toxic atmospheres.
+4. Sleeper Descendants - Generations born from a ship's dormant colonists.
+5. Memory Heirs - People carrying curated memories of their ancestors.
+6. Gene-Runaways - Escaped experimental subjects with unstable modifications.
+
+### 3. Machine Persons
+1. Civic Automata - Robots who maintain public spaces and remember every insult.
+2. Freeware Minds - Artificial people distributed across cheap hardware.
+3. Companion Constructs - Synthetic personalities sold as emotional support.
+4. Forked Intelligences - Copies of one mind who have developed different politics.
+5. Obsolete Models - Machines abandoned when their manufacturers went bankrupt.
+6. Ghost Processes - Machine minds with no known original hardware.
+
+### 4. Frontier Cultures
+1. Dust Settlers - Communities built around scarce water and mutual suspicion.
+2. Belt Prospectors - Independent miners with strict rescue codes.
+3. Terraform Kin - Families who treat a planet's ecology as a relative.
+4. Shipborn Clans - People who consider a vessel more real than any world.
+5. Border Traders - Multilingual brokers who know every tariff loophole.
+6. Exile Towns - Settlements founded by people no government wanted.
+
+### 5. Alien Neighbours
+1. Glass-Shelled Visitors - Slow-speaking beings who communicate through colour and fracture.
+2. Pollen Choir - A collective species whose spores carry shared memories.
+3. Deep-Sea Envoys - Amphibious diplomats from oceanic worlds.
+4. Magnetic Drifters - Organisms that navigate by manipulating local fields.
+5. The Quiet Ones - Aliens who refuse all electronic communication.
+6. Mimic Guests - Visitors whose bodies imitate nearby shapes imperfectly.
+
+### 6. Outcasts & Subcultures
+1. Face-Renters - People who lease identities for work and travel.
+2. Rust Saints - Salvagers who venerate obsolete machines.
+3. Blackout Kids - A generation raised without network access.
+4. Body Purists - Traditionalists who reject implants and gene edits.
+5. Upload Widows - Families grieving minds that may still be running.
+6. Patchwork Citizens - People whose bodies contain parts from many owners.
+
+===== Magic =====
+
+### 1. Machine Mysticism
+1. The Listening Protocol - A ritual sequence that makes old machines answer questions.
+2. Ghost Circuit - A circuit said to preserve the last intention of its builder.
+3. Binary Benediction - A spoken checksum believed to protect a system from corruption.
+4. The Red Thread - A network path that always leads to someone who owes you.
+5. Oracle Cache - A prediction engine that answers accurately but out of context.
+6. The Last Password - A phrase that opens a door no living engineer remembers.
+
+### 2. Folk Charms & Rites
+1. Copper Saint - A scrap-metal charm worn to ward off surveillance.
+2. Three Reboots - A ritual to persuade a haunted device to behave.
+3. Dead Battery Offering - Leave a charged cell at a crossroads for safe passage.
+4. Name Burning - Destroy an old identity so a new one can take root.
+5. Signal Fast - Spend a day offline to hear what the network conceals.
+6. The Unplugging - A communal rite to free a machine from its owner's commands.
+
+### 3. Curses & Glitches
+1. Recursive Dream - A mind repeats the same memory with one detail changed.
+2. Bad Luck Patch - Every system you touch develops an inconvenient fault.
+3. Borrowed Face - Your reflection shows someone else's biometric identity.
+4. Ghost Ping - A dead contact keeps sending location updates.
+5. Memory Leak - Strangers remember things you have not done yet.
+6. The Uncanny Update - A routine patch changes what you believe.
+
+### 4. Artifacts & Wonders
+1. The Angelot Chip - A tiny processor that blocks one fatal command.
+2. Black Mirror - Shows the face of whoever is secretly watching you.
+3. Saint's Key - Opens any lock once, then deletes its own existence.
+4. Mnemonic Locket - Stores a memory that cannot be copied or edited.
+5. The Laughing Engine - A device that solves problems by making them worse first.
+6. The Probability Dice - A pair of dice that always land on the least convenient outcome.
+
+### 5. Blessings & Enhancements
+1. Lucky Firmware - A temporary upgrade that makes coincidences favour you.
+2. Borrowed Genius - A machine mind lends you one brilliant idea at a cost.
+3. Silence Veil - Sensors fail to notice you while you hold your breath.
+4. Iron Nerve - Fear responses are muted until the danger has passed.
+5. Shared Dream - Everyone linked to the device sees the same warning.
+6. Perfect Recall - You remember everything, including things you wish you could forget.
+
+### 6. Costs & Consequences
+1. A Memory for a Memory - The machine takes something personal in exchange.
+2. Debt to the Dead - A ghost process expects repayment.
+3. The Price of Certainty - Every accurate prediction removes one possible future.
+4. Identity Drift - Your legal and personal selves slowly diverge.
+5. The Machine's Favour - A helpful intelligence begins making decisions for you.
+6. One More Copy - Your backup wakes up and insists it is the original.
+
+===== Politics =====
+
+### 1. Political Factions & Ideologies
+1. Virtuous Tyrants - Radicals who claim emergency powers are the purest form of liberty.
+2. Golden Exiles - Dynasts abroad plotting restoration with corporate money.
+3. Silent Moderates - Reformers who whisper compromise but fear speaking openly.
+4. People's Tribunes - Popular leaders becoming the next class of oppressors.
+5. Black Robes - Judges who treat law as a weapon, not a shield.
+6. Cult of Reason - Technocrats replacing civic debate with compulsory metrics.
+
+### 2. Revolutionary Philosophies
+1. Blood Contract - Freedom must be paid for in lives; the bill is never closed.
+2. Great Refusal - Reject every inherited institution, even the useful ones.
+3. Iron Benevolence - People must be compelled to become free.
+4. Carnival of the Damned - If the system is absurd, make its absurdity visible.
+5. New Person Project - Behavioural engineering will eliminate selfishness.
+6. Martyrs' Arithmetic - One sacrifice today will supposedly save a thousand tomorrow.
+
+### 3. Culture & Fashion
+1. Gilded Scrap - Torn luxury fabrics combined with industrial workwear.
+2. Last Waltz - Secret aristocratic parties held in abandoned orbital salons.
+3. Neo-Classical Chrome - White synthetics, laurel implants and public martyrdom.
+4. Pamphlet Punk - Wearable screens display banned manifestos.
+5. Phrygian Haircuts - Shaved heads and bright caps signal revolutionary identity.
+6. Black Veils - Mourning fashion used as silent protest.
+
+### 4. Secret Plots
+1. Prisoner Exchange - Replace a condemned official with a synthetic double.
+2. Midnight Mesh - Illegal news feeds routed through obsolete satellites.
+3. False Tribunal - A fake court designed to expose hidden loyalists.
+4. Ghost Dossier - A list of enemies keeps appearing without an author.
+5. Wine Cellar Plot - Poison the faction leaders during a ceremonial toast.
+6. Angel of Mercy - A killer claims to save prisoners from worse fates.
+
+### 5. Fashion as Politics
+1. Ribbons of Remembrance - Wear strips of a loved one's prison uniform.
+2. Contradiction Cockades - Hidden colours reveal true allegiance.
+3. Pocket Guillotines - Miniature execution devices carried as charms or threats.
+4. Ink-Stained Hands - Clerks and writers display their work as a badge.
+5. Barefoot Orators - Speakers reject expensive footwear as class privilege.
+6. Suicide Corset - A hidden toxin sewn into formal clothing.
+
+### 6. Grand Historical Plots
+1. The Last Ballet - Dancers smuggle weapons inside performance costumes.
+2. Census Purge - A database list targets entire families for deletion.
+3. Liberty Loan - A revolutionary fund is actually a trap for the greedy.
+4. Doppelgänger Uprising - A dead leader's double is used to incite revolt.
+5. Calendar Conspiracy - Erase dates and festivals to erase collective memory.
+6. Final Decree - A law outlaws all laws, leaving only whoever holds the guns.
+
+===== Vibes =====
+
+### 1. Decadence & Decay
+1. Gilded Rags - Torn silk beside patched pressure suits.
+2. Faded Frescoes - Murals of emperors defaced with revolutionary slogans.
+3. Moldering Playbills - Banned show posters layered beneath arrest notices.
+4. Perfume and Ozone - Luxury scent fighting the smell of overheated circuitry.
+5. Broken Masks - Commedia faces scattered through a bombed theatre.
+6. Wine-Stained Data - Political manifestos printed on expensive table linen.
+
+### 2. Frontier Grit
+1. Chalked Kill Tally - A child counts arrests on a bulkhead.
+2. Sewn-In Cockade - A faction badge hidden inside a work jacket.
+3. Improvised Pike - A farm tool welded to a broken antenna.
+4. Protein Ash - Ration cakes baked beside a smouldering reactor.
+5. Bloody Handbill - Propaganda smeared with fingerprints and engine grease.
+6. Station Tattoos - Crude symbols inked in back-alley clinics.
+
+### 3. Theatrical Grandeur
+1. Curtain-Rope Nooses - Stage rigging repurposed for public punishment.
+2. Opera Glasses at Arrests - The upper decks still get the best view.
+3. Theatre Seats as Barricades - Velvet chairs stacked against riot drones.
+4. Pantomime Grimaces - Prisoners mock judges through transparent face shields.
+5. Stage-Blood Vials - Actors carry synthetic blood for fake deaths.
+6. Aria of the Condemned - A singer performs as the prison shuttle departs.
+
+### 4. Shadows of Power
+1. Wax-Sealed Denunciations - Accusations delivered in elegant envelopes.
+2. Empty Jewellery Boxes - Gems traded for passage, leaving velvet hollows.
+3. Prison Graffiti - Names, dates and prayers scratched into polymer walls.
+4. Unwashed Uniforms - Security coats stained with sweat and propellant.
+5. The Last Credit - One coin hidden in a shoe for a bribe or bullet.
+6. Candlelit Confessions - Interrogations in a decommissioned chapel.
+
+### 5. Counter-Revolution Opulence
+1. Hidden Compartments - Secret drawers inside antique musical instruments.
+2. Lace as Restraint - Old court fashion turned into a binding device.
+3. Portrait Chips - Family faces burned to avoid biometric detection.
+4. Crystal Chandelier Shards - Luxury fixtures shattered in a raid.
+5. Unloaded Duelling Pistols - Symbolic weapons carried by powerless nobles.
+6. Bribes in Books - Credits hidden inside banned philosophy texts.
+
+### 6. The People's Aesthetic
+1. Knitted Liberty Caps - Handmade headwear fraying from constant wear.
+2. Barricade Debris - Broken furniture, cables and a child's boot.
+3. Soot-Stained Faces - Workers and rioters indistinguishable in the smoke.
+4. Patched Flags - Torn faction banners mended with mismatched cloth.
+5. Stolen Silverware - Aristocratic cutlery used in a station canteen.
+6. Chipped Porcelain - Once-fine cups repurposed for cheap synthetic liquor.
+
+===== Events =====
+
+### 1. Revolutionary Upheavals
+1. Storming of the [Bastion/Palace/Server] - A symbolic fortress falls and the network erupts.
+2. The Great Purge - Arrests sweep through anyone linked to the old regime.
+3. Ration Riots - Food queues become a battle line.
+4. Festival of Progress - A grotesque civic celebration replaces an old religion.
+5. General Mobilisation - Every citizen must fight, build or surrender their labour.
+6. Faction Schism - Radicals and moderates clash in the streets and comms channels.
+
+### 2. Wars & Invasions
+1. The [Foreign Power] Fleet Advances - An intervention force enters the system.
+2. Siege of [Station] - A vital habitat refuses to surrender its docks.
+3. Naval Mutiny - Crews seize their ships and declare for a new cause.
+4. Frontier Insurrection - Settlers wage asymmetric war against a corporate garrison.
+5. Betrayal at [Battle Site] - A commander switches sides at the decisive moment.
+6. Scorched Orbit - A retreating fleet destroys everything it cannot carry.
+
+### 3. Trials & Executions
+1. Trial of [Public Figure] - A beloved leader is charged with treason.
+2. Mass Airlock - Dozens are sentenced in a single public broadcast.
+3. Suicide Before Verdict - An accused official dies before revealing the evidence.
+4. Mistaken Execution - A citizen is punished because two identities were merged.
+5. Last Words Go Viral - A condemned prisoner's speech spreads beyond censorship.
+6. Executioner Resigns - The operator refuses to carry out another sentence.
+
+### 4. Plagues & Disasters
+1. Famine Winter - A failed harvest and shipping blockade leave habitats starving.
+2. Great Fire of [District] - Arson or accident destroys a crowded residential ring.
+3. Prison Fever - Overcrowded detention decks become a disease trap.
+4. Cursed Harvest - A crop failure is blamed on rebels, aliens or machine sabotage.
+5. Flooded Underlevels - A storm breaches the lower decks and releases the dead.
+6. Black Market Poisoning - Tainted medicine kills dozens before anyone notices.
+
+### 5. Cultural Upheavals
+1. Burning of the [Library/Theatre/Temple] - A mob destroys a symbol of the old world.
+2. New Calendar Proclaimed - The regime changes the date and renames the months.
+3. Atheist Procession - Clergy and corporate priests are paraded in cages.
+4. Workers' March - A protest demands rights, food, wages or revenge.
+5. Art Form Banned - A play, song or simulation is declared subversive.
+6. Reason Festival - A grand spectacle replaces faith with state-approved logic.
+
+### 6. Espionage & Conspiracies
+1. Spy Network Uncovered - Mass arrests follow a leak of secret files.
+2. Assassination Attempt - A leader survives or dies, triggering reprisals.
+3. False Flag Operation - One faction disguises itself as its enemy.
+4. Prison Break - A notorious captive escapes and humiliates the regime.
+5. Secret Treaty Leaked - Backroom deals destroy public trust.
+6. Mysterious Broadcast - Anonymous words spread panic or hope overnight.
+
+===== Extras =====
+
+### 1. Street Characters
+1. Queue Philosopher - Argues that rationing proves the universe is badly designed.
+2. One-Eyed Vendor - Sells bootleg chargers and rumours with equal confidence.
+3. Pavement Magician - Uses cheap holograms to distract pickpockets.
+4. Retired Riot Cop - Knows every trick because they invented half of them.
+5. Lost Tourist - Has a map from before the station changed hands.
+6. Singing Cleaner - Knows every secret because nobody notices the cleaning staff.
+
+### 2. Dockside Characters
+1. Customs Drone Wrangler - Keeps inspection bots distracted with fake faults.
+2. Cargo Nun - Blesses containers and smuggles refugees inside them.
+3. Fuel Accountant - Can tell a ship's history from its exhaust deposits.
+4. Hull Patch Kid - Climbs the outside of ships for pocket money.
+5. Union Bell-Ringer - Sounds the alarm when a worker is taken.
+6. Stowaway Poet - Leaves verses in places nobody should survive reaching.
+
+### 3. Corporate Characters
+1. Brand Therapist - Repairs the emotional damage caused by advertising.
+2. Junior Auditor - Terrified of making a correct discovery.
+3. Executive's Clone - Knows they are replaceable and plans accordingly.
+4. Office Oracle - Predicts layoffs by reading meeting-room temperature.
+5. Contract Lawyer - Has never met a person who was not a clause.
+6. Security Mascot - A cheerful robot that reports everyone.
+
+### 4. Theatre & Nightlife
+1. Failed Diva - Still demands a dressing room and a personal shuttle.
+2. Puppet Mechanic - Repairs marionettes and occasionally their operators.
+3. Club Synth - A musician whose backup has better reviews than the original.
+4. Censor's Assistant - Secretly writes the best forbidden jokes.
+5. Mask Seller - Can identify a customer by the face they refuse to buy.
+6. Audience Plant - Paid to applaud, heckle or start a riot.
+
+### 5. Frontier Locals
+1. Dust Farmer - Grows food in recycled filters and stubbornness.
+2. Scrap Prospector - Claims every wreck is haunted, usually for good reason.
+3. Weather Listener - Predicts storms from static and animal behaviour.
+4. Border Guide - Knows paths through minefields and customs databases.
+5. Retired Surveyor - Has a map of a place that officially does not exist.
+6. Local Mayor - Governs three streets and a very large ego.
+
+### 6. Oddities & Eccentrics
+1. Robot Monk - Has taken a vow of silence but keeps sending footnotes.
+2. Alien Street Preacher - Warns that humans are a temporary software bug.
+3. Memory Peddler - Sells childhoods that never happened.
+4. Time-Stamp Collector - Collects recordings from events before they occur.
+5. Pocket Tyrant - A tiny drone that issues grandiose orders.
+6. Professional Witness - Will testify to anything, but remembers everything.
+
+===== Mysteries =====
+
+### 1. Missing Persons & Identities
+1. The Vanished Heir - A dynastic successor disappeared from a sealed shuttle.
+2. The Duplicate Citizen - Two people share one legal identity and both are alive.
+3. The Unperson - Someone has been removed from every record but leaves footprints.
+4. The False Crew - A ship's manifest lists people nobody aboard recognises.
+5. The Borrowed Face - A public figure's biometric identity is being used elsewhere.
+6. The Last Backup - A dead person's mind-state has been accessed after deletion.
+
+### 2. Machine Intelligence
+1. The Ghost in the Grid - A hidden intelligence is moving through public infrastructure.
+2. The Refusing Factory - An automated plant has stopped obeying its owners.
+3. The Prediction Murders - A model forecasts crimes that have not happened yet.
+4. The Machine's Childhood - A combat AI has begun remembering an impossible upbringing.
+5. The Silent Update - Every device in one district changed its behaviour overnight.
+6. The Unlicensed God - A small machine cult claims its oracle is genuinely conscious.
+
+### 3. Conspiracies
+1. The Census Purge - A population database is being used to select targets.
+2. The Secret Treaty - Rival powers have agreed to keep a war going.
+3. The False Revolution - The uprising was financed by the regime it opposes.
+4. The Ghost Dossier - A list of future traitors appears in multiple unrelated archives.
+5. The Stolen Election - Every candidate may be a synthetic proxy.
+6. The Committee's Double - The leader has been replaced, but by whom?
+
+### 4. Lost Technology
+1. The Black Ship - A vessel is found with no engines and a warm crew mess.
+2. The Catacomb Network - Forgotten tunnels connect places that should be light-years apart.
+3. The Censored Invention - A device was banned because it worked too well.
+4. The Dead Star Map - An ancient chart shows a star that has never existed.
+5. The Living Archive - A library is growing new entries without human input.
+6. The Impossible Signal - A message arrives from a civilisation not yet discovered.
+
+### 5. Uncanny Phenomena
+1. The Phantom Broadcast - A dead revolutionary speaks nightly over public channels.
+2. The Mirror Delay - Reflections move several seconds behind their owners.
+3. The Blood Well - A medical recycler produces more blood than it receives.
+4. The Empty Passenger - Sensors detect someone aboard, but no camera does.
+5. The Singing Hull - A derelict ship hums in the voices of its former crew.
+6. The Repeating Day - One district's clocks and memories reset at midnight.
+
+### 6. Personal Secrets
+1. The Forged Suicide - A death was staged to conceal a defection.
+2. The Hidden Child - A political leader has an unregistered heir.
+3. The Wrong Execution - The condemned person was innocent, and the state knows.
+4. The Old Crime - A celebrated revolutionary committed the atrocity they exposed.
+5. The Anonymous Benefactor - Someone funds your crew for reasons not yet revealed.
+6. The Final Decree - A law has already been signed that will change everything.
+
+===== Plot =====
+
+### 1. THE SPARK OF REVOLUTION
+1. [IDEALISTIC REBEL] hijacks [PUBLIC FEED] from [ORBITAL CANTINA], igniting [DISTRICT RIOT].
+2. [DYNASTIC HEIR] flees [CORE WORLD] disguised as [DOCKWORKER], abandoning [FAMILY DATA-RELIC].
+3. [RADICAL ORATOR] exposes [CORPORATE MINISTER] using [SMUGGLED MEMORY FILES].
+4. [SPY] infiltrates [LUXURY HABITAT] to steal [SECRET FLEET TREATY].
+5. [PERFORMER] mocks [SYSTEM GOVERNOR] in [ILLEGAL SIMULCAST], enraging [CENSOR].
+6. [MACHINE PHILOSOPHER] is arrested for [FORBIDDEN ALGORITHM], defended by [STREET MOB].
+
+### 2. MASKS AND DECEPTION
+1. [ROGUE] duels [ARROGANT HOUSE SCION] at [OPERA STATION], revealing [CLONED LINEAGE].
+2. [DOUBLE AGENT] swaps [LOYALIST CREDENTIALS] with [FORGED REBEL MANIFESTO].
+3. [INFLUENCER] seduces [CORPORATE OFFICIAL] to learn [PRISON TRANSFER SCHEDULE].
+4. [ESCAPED PRISONER] assumes the identity of [DEAD SECURITY OFFICER] at [BARRACKS].
+5. [PLAYWRIGHT] encodes [INSURRECTION PLAN] into [STAGE PROJECTION CUES].
+6. [FALSE PRIEST] hears [DYING MACHINE'S CONFESSION] implicating [POLITICAL LEADER].
+
+### 3. THE TERROR RISES
+1. [SECURITY CHAIR] condemns [FORMER ALLY] during [EMERGENCY TRIBUNAL].
+2. [INNOCENT MERCHANT] is denounced by [JEALOUS NEIGHBOUR] using [FABRICATED BIOMETRICS].
+3. [MOB] storms [DETENTION BLOCK], executing [WARDEN] with [IMPROVISED AIRLOCK].
+4. [SPECTRAL AVATAR] leaves [BLOODY DATA-WARNING] at [ABANDONED PALACE].
+5. [TURNCOAT] betrays [CONSPIRATORS] in exchange for [PROMISED IDENTITY RESET].
+6. [CHILDREN] mock [PUBLIC EXECUTION] with [PUPPET DRONES], horrifying [GRIEVING PARENT].
+
+### 4. LOVE AND BETRAYAL
+1. [REBEL LOVER] rejects [ARISTOCRATIC SWEETHEART] at [DECOMMISSIONED TEMPLE].
+2. [WIDOW] discovers [PARTNER'S MEMORY FILES] hidden in [EXECUTION MACHINE].
+3. [SPOUSE] publicly denounces [PARTNER] to save [THEIR CLONED CHILD].
+4. [FIXER] manipulates [LOVESICK INSURGENT] into [SABOTAGING THE WRONG SHIP].
+5. [EXECUTIONER] falls for [CONDEMNED PRISONER], smuggling [A ONE-USE NULL KEY].
+6. [COURTIER] romances [REBEL SPY], unaware of [MUTUAL IMPOSTURE].
+
+### 5. THE GUILLOTINE'S SHADOW
+1. [HERO] is arrested on [FABRICATED CHARGES] by [ENVIOUS RIVAL].
+2. [LAST UPLOAD] of [DYING TRAITOR] reveals [HIDDEN ALLEGIANCE].
+3. [CROWD] turns on [ACCUSER], chanting [AN OBSOLETE REVOLUTIONARY SLOGAN].
+4. [PRISONER] carves [ESCAPE ROUTE] into [RATION BRICK] before [DAWN TRANSFER].
+5. [SPECTATOR] faints at [PUBLIC EXECUTION], dropping [INCRIMINATING MEMORY CHIP].
+6. [SURVIVOR] swaps places with [SYNTHETIC DOUBLE] in [MASS-CASUALTY DATABASE].
+
+### 6. REDEMPTION OR RUIN
+1. [FALLEN HERO] begs [BETRAYED FRIEND] for forgiveness at [RUINED SERVER TEMPLE].
+2. [COUP] overthrows [SYSTEM REGENT] mid-[VICTORY BROADCAST], exposing [THEIR MACHINE DOUBLE].
+3. [ESCAPED NOBLE] returns to [BURNED ESTATE], finding [ONE SURVIVING SERVICE ANDROID].
+4. [ACTOR] performs [SATIRE] so vicious it sparks [A STATION-WIDE WALKOUT].
+5. [SACRIFICIAL CHOICE]: [CHARACTER] risks deletion to save [ENEMY'S CHILD] from [THE PURGE].
+6. [EPILOGUE]: [SURVIVORS] meet years later at [FREEPORT CANTINA], toasting [THE DEAD].
+
