@@ -6,7 +6,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === ROLES ===
 
-1. Practitioners
+### 1. Practitioners
 1. Hedge-Wizard Detective
 2. Court Sorcerer
 3. Blood Mage
@@ -14,7 +14,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Spirit Medium
 6. Alchemy Apothecary
 
-2. Noble & Knave
+### 2. Noble & Knave
 1. Disgraced Knight
 2. Exiled Prince
 3. Spy Duchess
@@ -22,7 +22,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Cursed Baron
 6. Smuggler Countess
 
-3. Fae-Touched
+### 3. Fae-Touched
 1. Changeling Thief
 2. Oathbound Knight
 3. Moon-Marked Seer
@@ -30,7 +30,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Dream-Haunted Squire
 6. Pact-Bound Hunter
 
-4. Common Folk
+### 4. Common Folk
 1. Witch-Finder
 2. Grave Digger
 3. Rat Catcher
@@ -38,7 +38,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Street Urchin
 6. Butcher’s Apprentice
 
-5. Monstrous Allies
+### 5. Monstrous Allies
 1. Talking Hound
 2. Gargoyle Bodyguard
 3. Library Imp
@@ -46,7 +46,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Clockwork Familiar
 6. Ghostly Valet
 
-6. Outcasts
+### 6. Outcasts
 1. Heretic Priest
 2. Werewolf Constable
 3. Fallen Angel
@@ -56,7 +56,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 ==== TIES ====
 
-1. Blood & Curse
+### 1. Blood & Curse
 1. Cursed Sibling
 2. Stolen Twin
 3. Blood Oath
@@ -64,7 +64,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Shared Curse
 6. Ancestral Debt
 
-2. Loyalty & Betrayal
+### 2. Loyalty & Betrayal
 1. Knight’s Vow
 2. Wizard’s Apprentice
 3. Shared Secret
@@ -72,7 +72,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. False Witness
 6. Stolen Identity
 
-3. Fae Bargains
+### 3. Fae Bargains
 1. Oath to Queen
 2. Dream Pact
 3. Thorn Mark
@@ -80,7 +80,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Favor Owed
 6. Name Traded
 
-4. Love & Rivalry
+### 4. Love & Rivalry
 1. Forbidden Romance
 2. Rival Practitioners
 3. Ex-Lover, Now Foe
@@ -88,7 +88,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Broken Engagement
 6. Jealous Rival
 
-5. Master & Servant
+### 5. Master & Servant
 1. Wizard–Familiar
 2. Knight–Squire
 3. Noble–Spy
@@ -96,7 +96,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Smith–Apprentice
 6. Bard–Muse
 
-6. Guild & Oath
+### 6. Guild & Oath
 1. Alchemy Guild
 2. Rune Brotherhood
 3. Night Watch
@@ -106,7 +106,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === NEEDS ===
 
-1. Justice & Truth
+### 1. Justice & Truth
 1. Solve Murder
 2. Clear Name
 3. Expose Conspiracy
@@ -114,7 +114,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Recover Stolen Soul
 6. Break False Accusation
 
-2. Survival
+### 2. Survival
 1. Pay Wizard’s Debt
 2. Outrun Fae Hunter
 3. Hide Forbidden Magic
@@ -122,7 +122,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Survive Trial by Combat
 6. Break Curse
 
-3. Power & Knowledge
+### 3. Power & Knowledge
 1. Master Forbidden Spell
 2. Find Lost Grimoire
 3. Steal Royal Artifact
@@ -130,7 +130,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Bind Greater Spirit
 6. Control Nightmare
 
-4. Redemption
+### 4. Redemption
 1. Free Cursed Kin
 2. Heal Blighted Land
 3. Restore Stolen Honor
@@ -138,7 +138,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Save Innocent
 6. Atone for Past
 
-5. Freedom
+### 5. Freedom
 1. Flee Kingdom
 2. Break Fae Oath
 3. Erase True Name
@@ -146,7 +146,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Live Beyond Law
 6. Die Uncursed
 
-6. Protection
+### 6. Protection
 1. Guard Innocent
 2. Shield City
 3. Protect Familiar
@@ -156,7 +156,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === THINGS ===
 
-1. Magical Tools
+### 1. Magical Tools
 1. Rune-Chalk
 2. Spirit Lantern
 3. Blood Vial
@@ -164,7 +164,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Truth Coin
 6. Ward Stone
 
-2. Relics
+### 2. Relics
 1. Royal Seal
 2. Cursed Mirror
 3. Knight’s Badge
@@ -172,7 +172,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Grimoire Locket
 6. Soul Jar
 
-3. Personal Items
+### 3. Personal Items
 1. Trench Coat
 2. Familiar Token
 3. Oath Ring
@@ -180,7 +180,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Alchemy Kit
 6. Ghost Locket
 
-4. Weapons
+### 4. Weapons
 1. Rune-Sword
 2. Silver Knuckles
 3. Spirit Whip
@@ -188,7 +188,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Ward Pistol
 6. Truth Arrow
 
-5. Keys & Tokens
+### 5. Keys & Tokens
 1. Dungeon Key
 2. Court Pass
 3. Fae Bargain Scroll
@@ -196,7 +196,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Graveyard Token
 6. Guild Seal
 
-6. Contraband
+### 6. Contraband
 1. Forbidden Grimoire
 2. Stolen Soul
 3. Cursed Crown
@@ -206,7 +206,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === PLACES ===
 
-1. Royal & Court
+### 1. Royal & Court
 1. Glass Spire
 2. Queen’s Thorn Garden
 3. Royal Dungeon
@@ -214,7 +214,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Dueling Courtyard
 6. Throne of Mirrors
 
-2. Streets & Slums
+### 2. Streets & Slums
 1. Rat Alley
 2. Grave Market
 3. Witch’s Row
@@ -222,7 +222,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Cursed Tavern
 6. Urchin Warren
 
-3. Wild & Forbidden
+### 3. Wild & Forbidden
 1. Blighted Wood
 2. Thorne Hollow
 3. Dreaming Marsh
@@ -230,7 +230,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Moonlit Ruins
 6. Fae Crossroads
 
-4. Sacred & Profane
+### 4. Sacred & Profane
 1. Broken Cathedral
 2. Blood Altar
 3. Rune Circle
@@ -238,7 +238,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Heretic Chapel
 6. Graveyard Nexus
 
-5. Guild & Trade
+### 5. Guild & Trade
 1. Alchemy District
 2. Rune Workshop
 3. Familiar Bazaar
@@ -246,7 +246,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Spy’s Den
 6. Hedge-Wizard Hut
 
-6. Natural Wonders
+### 6. Natural Wonders
 1. Singing Stones
 2. Blood Falls
 3. Whispering Arch
@@ -256,7 +256,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === FOES ===
 
-1. Court Intriguers
+### 1. Court Intriguers
 1. Spy Duchess
 2. False Herald
 3. Poisoned Advisor
@@ -264,7 +264,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Corrupt Judge
 6. Royal Inquisitor
 
-2. Fae Threats
+### 2. Fae Threats
 1. Queen of Thorns
 2. Oathbreaker Knight
 3. Dream-Eater
@@ -272,7 +272,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Bargain Demon
 6. Name Thief
 
-3. Dark Practitioners
+### 3. Dark Practitioners
 1. Blood Mage
 2. Heretic Priest
 3. Soul Stealer
@@ -280,7 +280,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Nightmare Binder
 6. Grave Robber
 
-4. Monstrous Horrors
+### 4. Monstrous Horrors
 1. Blight Wolf
 2. Glass Golem
 3. Marsh Hag
@@ -288,7 +288,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Thorn Golem
 6. Rat King
 
-5. Betrayers
+### 5. Betrayers
 1. False Ally
 2. Double Agent
 3. Leaking Apprentice
@@ -296,7 +296,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Poisoned Friend
 6. Saboteur Guildmate
 
-6. Systemic Evils
+### 6. Systemic Evils
 1. Blood Debt
 2. Fae Oath
 3. Royal Decree
@@ -306,7 +306,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === SIDES ===
 
-1. Royal Factions
+### 1. Royal Factions
 1. Glass Court
 2. Thorn Loyalists
 3. Exiled Princes
@@ -314,7 +314,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Royal Inquisitors
 6. Spy Network
 
-2. Fae Courts
+### 2. Fae Courts
 1. Court of Thorns
 2. Dreaming Court
 3. Moon Court
@@ -322,7 +322,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Bargain Collectors
 6. Name Keepers
 
-3. Practitioner Guilds
+### 3. Practitioner Guilds
 1. Hedge-Wizard Pact
 2. Rune Brotherhood
 3. Alchemy Guild
@@ -330,7 +330,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Blood Mages (Outlaw)
 6. Familiar Collective
 
-4. Rebel Alliances
+### 4. Rebel Alliances
 1. Gravekeepers Union
 2. Night Watch
 3. Heretic Circle
@@ -338,7 +338,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Urchin Network
 6. Truth-Speakers
 
-5. Foreign Powers
+### 5. Foreign Powers
 1. Iron Kingdom
 2. Sea Witch Fleet
 3. Mountain Clans
@@ -346,7 +346,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Forest Pact
 6. Sky Nomads
 
-6. Ideals
+### 6. Ideals
 1. Law Over Mercy
 2. Fae Always Pay
 3. Blood Demands Blood
@@ -356,7 +356,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === FOLK ===
 
-1. City Dwellers
+### 1. City Dwellers
 1. Rat Catcher
 2. Grave Digger
 3. Tavern Oracle
@@ -364,7 +364,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Butcher’s Apprentice
 6. Market Crier
 
-2. Rural Folk
+### 2. Rural Folk
 1. Hedge Witch
 2. Thorne Shepherd
 3. Marsh Fisher
@@ -372,7 +372,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Ruin Scavenger
 6. Moon Farmer
 
-3. Outcasts
+### 3. Outcasts
 1. Heretic Preacher
 2. Cursed Child
 3. Memory Wiped
@@ -380,7 +380,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Nameless One
 6. Truth-Haunted
 
-4. Artisans
+### 4. Artisans
 1. Rune Carver
 2. Familiar Tamer
 3. Alchemy Brewer
@@ -388,7 +388,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Grimoire Binder
 6. Spirit Lantern Maker
 
-5. Mystics
+### 5. Mystics
 1. Dream Interpreter
 2. Blood Reader
 3. Grave Listener
@@ -396,7 +396,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Moon Gazer
 6. Glass Oracle
 
-6. Foreigners
+### 6. Foreigners
 1. Iron Knight
 2. Sea Witch
 3. Mountain Shaman
@@ -406,7 +406,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === MAGIC ===
 
-1. Hedge Magic
+### 1. Hedge Magic
 1. Rune Warding
 2. Spirit Talking
 3. Blood Drawing
@@ -414,7 +414,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Truth Seeing
 6. Curse Breaking
 
-2. Court Sorcery
+### 2. Court Sorcery
 1. Mirror Scrying
 2. Thorn Binding
 3. Glass Shaping
@@ -422,7 +422,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Name Calling
 6. Favor Trading
 
-3. Dark Arts
+### 3. Dark Arts
 1. Soul Stealing
 2. Blood Pact
 3. Nightmare Binding
@@ -430,7 +430,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Curse Weaving
 6. True Name Theft
 
-4. Natural Magic
+### 4. Natural Magic
 1. Moon Healing
 2. Thorn Growth
 3. Glass Walking
@@ -438,7 +438,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Marsh Breathing
 6. Stone Listening
 
-5. Forbidden Rites
+### 5. Forbidden Rites
 1. Death Bargain
 2. Fae Oath
 3. Blood King Ritual
@@ -446,7 +446,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Name Erasure
 6. Dream Theft
 
-6. Protective Arts
+### 6. Protective Arts
 1. Ward Circle
 2. Familiar Bond
 3. Truth Shield
@@ -456,7 +456,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === TWISTS ===
 
-1. Identity Secrets
+### 1. Identity Secrets
 1. Hero is Heir
 2. Foe is Kin
 3. Familiar is Fae
@@ -464,7 +464,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Knight is Cursed
 6. Bard is Spy
 
-2. Royal Lies
+### 2. Royal Lies
 1. King is Puppet
 2. Murder is Sacrifice
 3. Trial is Trap
@@ -472,7 +472,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Treaty is Betrayal
 6. Law is Curse
 
-3. Fae Truths
+### 3. Fae Truths
 1. Oaths are Chains
 2. Names are Power
 3. Dreams are Real
@@ -480,7 +480,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Mirrors are Gates
 6. Favors are Debt
 
-4. Betrayals
+### 4. Betrayals
 1. Mentor sells Hero
 2. Lover leaks Secrets
 3. Guild betrays Pact
@@ -488,7 +488,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Knight breaks Oath
 6. Priest hides Heresy
 
-5. Cosmic Shifts
+### 5. Cosmic Shifts
 1. Moon Dies
 2. Thorns Spread
 3. Mirrors Crack
@@ -496,7 +496,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Blood Runs Dry
 6. Dreams Bleed
 
-6. Moral Choices
+### 6. Moral Choices
 1. Kill Innocent or Save City
 2. Break Oath or Die
 3. Steal Name or Lose Kin
@@ -506,7 +506,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === RIDES ===
 
-1. Noble Mounts
+### 1. Noble Mounts
 1. Glass Steed
 2. Thorned Charger
 3. Royal Carriage
@@ -514,7 +514,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Herald’s Palfrey
 6. Spy’s Cloak-Horse
 
-2. Common Rides
+### 2. Common Rides
 1. Rat Cart
 2. Grave Barge
 3. Urchin Bike
@@ -522,7 +522,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Market Donkey
 6. Tavern Mule
 
-3. Mystical Mounts
+### 3. Mystical Mounts
 1. Dream Stag
 2. Spirit Hound
 3. Moon Gazelle
@@ -530,7 +530,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Glass Serpent
 6. Mirror Falcon
 
-4. Fae Conveyances
+### 4. Fae Conveyances
 1. Thorn Chariot
 2. Dream Sled
 3. Moon Barge
@@ -538,7 +538,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Bargain Cart
 6. Nameless Wagon
 
-5. Practitioner Rigs
+### 5. Practitioner Rigs
 1. Rune Wagon
 2. Familiar Cart
 3. Alchemy Bike
@@ -546,7 +546,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Grimoire Sled
 6. Ward Cycle
 
-6. Monstrous Rides
+### 6. Monstrous Rides
 1. Blight Wolf
 2. Glass Golem
 3. Rat King Mount
@@ -556,7 +556,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === POLITICS ===
 
-1. Court Power
+### 1. Court Power
 1. Blood Succession
 2. Royal Decree
 3. Spy Network
@@ -564,7 +564,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Inquisitor Purity
 6. Herald Truth
 
-2. Fae Influence
+### 2. Fae Influence
 1. Oath Enforcement
 2. Favor Trading
 3. Name Control
@@ -572,7 +572,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Thorn Expansion
 6. Mirror Law
 
-3. Guild Rivalry
+### 3. Guild Rivalry
 1. Rune vs Blood
 2. Hedge vs Court
 3. Alchemy Monopoly
@@ -580,7 +580,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Spirit Tax
 6. Grave Control
 
-4. Rebel Movements
+### 4. Rebel Movements
 1. Urchin Uprising
 2. Gravekeepers Strike
 3. Heretic Preaching
@@ -588,7 +588,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rat Catcher Revolt
 6. Night Watch
 
-5. Foreign Intrigue
+### 5. Foreign Intrigue
 1. Iron Invasion
 2. Sea Witch Pact
 3. Mountain Alliance
@@ -596,7 +596,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Forest Rebellion
 6. Sky Sabotage
 
-6. Ideological Wars
+### 6. Ideological Wars
 1. Law vs Mercy
 2. Fae vs Mortal
 3. Blood vs Spirit
@@ -606,7 +606,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === MONSTERS ===
 
-1. Fae Horrors
+### 1. Fae Horrors
 1. Thorn Hound
 2. Dream-Eater
 3. Bargain Demon
@@ -614,7 +614,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Oathbreaker Knight
 6. Queen’s Shadow
 
-2. Blighted Beasts
+### 2. Blighted Beasts
 1. Blight Wolf
 2. Glass Golem
 3. Marsh Hag
@@ -622,7 +622,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Thorn Golem
 6. Moon Leech
 
-3. Grave Horrors
+### 3. Grave Horrors
 1. Grave Wraith
 2. Bone Hound
 3. Silent Priest
@@ -630,7 +630,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Memory Leech
 6. Grave Worm
 
-4. Court Abominations
+### 4. Court Abominations
 1. Mirror Wraith
 2. Glass Serpent
 3. Thorn Dragon
@@ -638,7 +638,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Favor Vampire
 6. Nameless One
 
-5. Natural Terrors
+### 5. Natural Terrors
 1. Rat Swarm
 2. Marsh Crocodile
 3. Glass Scorpion
@@ -646,7 +646,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Moon Bat
 6. Dream Spider
 
-6. Cosmic Nightmares
+### 6. Cosmic Nightmares
 1. Dream Bleed
 2. Thorn Bloom
 3. Mirror Shatter
@@ -656,7 +656,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === VIBES ===
 
-1. Sound
+### 1. Sound
 1. Rat Scritch
 2. Thorn Creak
 3. Glass Tinkle
@@ -664,7 +664,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rune Hum
 6. Fae Whisper
 
-2. Light
+### 2. Light
 1. Moonbeam Gleam
 2. Glass Glare
 3. Grave Candle
@@ -672,7 +672,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rune Glow
 6. Fae Glimmer
 
-3. Smell
+### 3. Smell
 1. Grave Damp
 2. Thorn Rot
 3. Glass Ozone
@@ -680,7 +680,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rune Smoke
 6. Fae Blossom
 
-4. Texture
+### 4. Texture
 1. Velvet Trench
 2. Thorn Scratch
 3. Glass Edge
@@ -688,7 +688,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rune Chalk
 6. Fae Silk
 
-5. Weather
+### 5. Weather
 1. Blood Rain
 2. Thorn Fog
 3. Glass Hail
@@ -696,7 +696,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Grave Wind
 6. Fae Drizzle
 
-6. Details
+### 6. Details
 1. Rat Skull
 2. Thorn Scar
 3. Glass Shard
@@ -706,7 +706,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === EVENTS ===
 
-1. Court Spectacles
+### 1. Court Spectacles
 1. Royal Trial
 2. Duel of Honor
 3. Thorn Coronation
@@ -714,7 +714,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Blood Oath Ceremony
 6. Inquisitor Purge
 
-2. Fae Incursions
+### 2. Fae Incursions
 1. Thorn Bloom
 2. Dream Invasion
 3. Oath Enforcement
@@ -722,7 +722,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Bargain Due
 6. Queen’s Hunt
 
-3. Rebellions
+### 3. Rebellions
 1. Urchin Uprising
 2. Gravekeepers Strike
 3. Heretic Burning
@@ -730,7 +730,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Rat Catcher Revolt
 6. Night Watch Formation
 
-4. Disasters
+### 4. Disasters
 1. Glass Quake
 2. Blood Drought
 3. Grave Silence
@@ -738,7 +738,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Thorn Spread
 6. Mirror Shatter
 
-5. Mystical Shifts
+### 5. Mystical Shifts
 1. Dreams Bleed
 2. Names Fade
 3. Oaths Break
@@ -746,7 +746,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. Blood Runs Dry
 6. Fae Cross Threshold
 
-6. Foreign Threats
+### 6. Foreign Threats
 1. Iron Invasion
 2. Sea Witch Storm
 3. Mountain Siege
@@ -756,7 +756,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 
 === PLOT ===
 
-1. Setup
+### 1. Setup
 1. [HERO] takes [CASE] from [CLIENT] at [PLACE].
 2. [HERO]’s [THING] reveals truth about [MURDER].
 3. [HERO] witnesses [EVENT] forbidden by [COURT].
@@ -764,7 +764,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. [HERO] is framed for [CRIME] by [FOE].
 6. [HERO] finds [SECRET] in [GRAVE].
 
-2. Complication
+### 2. Complication
 1. [HERO]’s [RIDE] is cursed by [FAE].
 2. [ALLY] is revealed as [SPY] for [SIDE].
 3. [HERO] is arrested by [INQUISITOR] at [PLACE].
@@ -772,7 +772,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. [HERO]’s [TIE] is captured by [FOES] at [COURT].
 6. [HERO]’s [FAMILIAR] is stolen by [BARGAIN DEMON].
 
-3. Turning Point
+### 3. Turning Point
 1. [HERO] uncovers [TWIST]: [KING] is [PUPPET].
 2. [HERO] must choose: save [TIE] or stop [RITUAL].
 3. [RIDE] is sacrificed in [THORN HOLLOW].
@@ -780,7 +780,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. [HERO] learns [FOE] is [BLOOD KIN].
 6. [HERO]’s faith in [LAW] shatters.
 
-4. Crisis
+### 4. Crisis
 1. [HERO] is captured by [QUEEN] at [PLACE].
 2. [ALLY] sacrifices self to break [CURSE].
 3. [TIE] is memory-wiped by [INQUISITOR].
@@ -788,7 +788,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. [HERO]’s name is erased from [RECORDS].
 6. [HERO]’s [THING] reveals they caused [DISASTER].
 
-5. Climax
+### 5. Climax
 1. [HERO] duels [FOE] in [MIRROR HALL] at eclipse.
 2. [HERO] crashes [RIDE] into [THORN THRONE].
 3. [HERO] confronts [QUEEN] in [GARDEN].
@@ -796,7 +796,7 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 5. [HERO] sacrifices [RIDE] to save [TIE].
 6. [HERO] shatters [MIRROR], defying [SIDE].
 
-6. Aftermath
+### 6. Aftermath
 1. [HERO] walks into [GRAVEYARD]—legend born.
 2. [KINGDOM] pretends nothing happened.
 3. [HERO] buries [THING] under [MOON STONE].

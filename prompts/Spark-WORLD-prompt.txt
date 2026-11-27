@@ -33,9 +33,8 @@ $WORLD =
 - Daily friction & texture: [What people work at, fear, trade, or smell every day]
 - Weirdness / tech / magic: [How much exists, how it works, and what it costs]
 - Hard nos & serial-numbers-off influences: [What is forbidden + inspirations smartly renamed]
-
-
 ```
+
 
 =====================================
 

@@ -1,0 +1,345 @@
+====== Generic ======
+
+Default truths for grounded, human-scale worlds: mud, iron, petty greed, local feuds, and subtle superstitions.
+
+===== Adventure 1 : The Dungeon Crawl =====
+
+## 1. Foundation
+
+1. Sinkhole Collapse - A sudden ground collapse in a pasture or cellar exposes a forgotten stone vault beneath.
+2. The Paid Contract - A local bailiff or merchant hires the party to recover stolen goods from a flooded subterranean sewer.
+3. Fleeing the Storm - Driven underground by a brutal blizzard or a bandit warband, the party stumbles into a buried portal.
+4. The Dead Man's Deed - An old parchment found on a frozen corpse points to a hidden burial mound filled with grave-goods.
+5. Tracking the Vermin - Following livestock thieves leads down into an ancient, stone-lined drainage network.
+6. Disturbed Earth - Quarrymen broke through a sealed wall, unleashing cold drafts and bad omens into the local parish.
+
+##  2. Obstacle
+
+1. Rusted Portcullis - A heavy iron gate blocks the way; its winch mechanism is hidden in a trap-riddled side chamber.
+2. Territorial Apex Beast - A starved, blind subterranean predator has made the outer entryway its hunting den.
+3. Pressurised Gas Corridor - A long hallway filled with heavy choke-damp that snuffs torches and burns lungs.
+4. Animated Stone Warden - An ancient stone construct or bound corpse steps forward to enforce an old oath.
+5. The Chasm Crossing - A rotted wooden span has rotted away; crossing the dark drop requires careful rigging or risky leaps.
+6. Spore-Choked Vault - A room covered in thick carpet-mold that bursts into blinding clouds if stepped on.
+
+## 3. Complication
+
+1. Stranded Rivals - A broken, starving party of earlier scavengers is trapped in a gallery, offering trade or desperate betrayal.
+2. The Basin Lock - A grand sealed doorway requiring three stone bowls to be filled with specific liquids in exact sequence.
+3. Faction Territory - Two hostile subterranean groups (deserters and bog-dwellers) hold different wings, demanding tribute or blood.
+4. The Relic of Kin - The party finds the corpse and diary of a local noble, revealing a dark family secret tied to the site.
+5. Shifting Tunnels - A counterweight floor or turning corridor puzzle alters the map every time a heavy door is closed.
+6. Compromised Supplies - Damp rot or tunnel rats ruin a portion of the party's torches, oil, or rations.
+
+##  4. Reversal
+
+1. The Cave-in Behind - The entry tunnel collapses, sealing the way back and forcing the party to search for a deeper exit.
+2. Rising Subterranean Tide - Water begins pouring from lower grates, slowly filling the lower levels and setting a strict time limit.
+3. Wandering Warband - A fresh band of well-armed outlaws enters the ruin behind the party, hunting them from the rear.
+4. Awakening Sight - Slaying a key guardian or disturbing an altar alerts every creature in the complex to the party's presence.
+5. Stolen Equipment - A nimble dungeon scavenger snatches a vital tool, lantern, or map while the party rests.
+6. Toxic Fumes Seep - Digging or breaching a door ruptures a sulfur vein, filling previously cleared safe zones with gas.
+
+## 5. Climax
+
+1. The Ghoul Chieftain - An ancient warlord, sustained through dark rites, defends his rusted treasure hoard atop a stone altar.
+2. The Nesting Terror - A massive subterranean beast defends its clutch of young in a bone-strewn grand hall.
+3. The Renegade Priest - A rogue cult leader attempts to complete a dark ritual before the party can breach the inner sanctum.
+4. Rival Crew Stand-off - A ruthless mercenary squad reaches the main vault at the exact same moment, drawing cold steel.
+5. The Unstable Construct - A giant mechanical warden powers up, shaking the cavern pillars with every heavy strike.
+6. The Traitor Patron - The merchant or guide who hired the party waits in the final hall with enforcers to cut loose ends.
+
+##  6. Resolution
+
+1. Debased Treasure - The recovered wealth consists of heavy lead and debased copper coin rather than gold, making transport brutal.
+2. Structural Collapse - The boss's death triggers a cave-in; the party must make a desperate crawl out through a dark river channel.
+3. The Unbound Hex - Opening the deep vault releases an ancient pestilence or unseasonable fog over the surrounding parish.
+4. The Bailiff's Levy - Local authorities await at the surface entrance, demanding a sixty-percent parish tax on all reclaimed goods.
+5. Dishonoured History - Documents found in the vault prove the local lord's family built their wealth on murder and fraud.
+6. The Deep Highway - Escaping through a rear fissure reveals an unexplored, vast underworld road stretching into the black.
+
+===== Adventure 2 : The Heist =====
+
+## 1. Foundation
+
+1. Old Debt Called In - A moneylender offers to clear a party member's crippling debt if they swipe a ledger from a baron's private study.
+2. The Guild Contract - The local Thieves' Guild needs a disgraced magistrate's signet ring stolen before tomorrow's court session.
+3. The Blackmailed Thief - A bailiff holds a party member's kin hostage; the price of their freedom is an apothecary's secret recipe vault.
+4. The Drunken Bet - A boastful merchant inadvertently reveals the secret sewer grate leading into a guildmaster's wine vault.
+5. The Disinherited Heir - A noble outcast offers half the estate's hidden silver if the party retrieves their mother's suppressed will.
+6. The Rival's Vendetta - A rival trader hires the party to steal a competitor's prized pedigree stallion from a heavily guarded stable.
+
+##  2. Obstacle
+
+1. The Guardhouse Shift - Entry is delayed because two watchmen are loudly brawling over a dropped grease-pie right by the side door.
+2. The Beast in the Yard - A starved, bone-spiked hound prowls the courtyard in complete, unnatural silence (Terror).
+3. The Sooty Chimney - Dropping down the flue leads to a greasy tumble straight into a scullery wash-tub full of suds
+4. The Silent Sentry - A guard standing watch does not speak or sleep; touching his shadow makes your own shadow scream.
+5. The Ghoul-Pit Moat - Crossing the dry moat requires balancing on an iron chain directly over a pit of starved, chained scavengers.
+6. The Watcher's Bell - A tripwire triggers a loud chime, but the guards lazily assume it is just the manor's stray cats again.
+
+##  3. Complication
+
+1. The Gruesome Shrine - Lock-picking a side parlour reveals a dark altar, exposing the mark's true, foul source of wealth.
+2. The Unwanted Reunion - An old creditor or past victim is attending a feast inside and spots a party member in disguise.
+3. The Mistaken Identity - A heavily intoxicated noble guest mistakes a sneaking thief for a footman and insists on being carried to bed.
+4. The Secret Prisoner - The lower vault gallery holds a caged, malnourished captive who claims to be the true lord of the manor.
+5. The Lock-Box Puzzle - The main safe requires three dials set to the exact death-dates of the mark's former business partners.
+6. The Inside Double-Cross - An insider contact demands double their bribe on the spot, threatening to smash a lantern if refused.
+
+## 4. Reversal
+
+1. The Rubies of Temptation - Beside the target sits an unlocked chest dripping with unmapped raw rubies; touching them drops an iron grate.
+2. The Blackiron Rack - A display of priceless, gilded blackiron weapons sits unguarded, far too heavy to carry quietly.
+3. The Shattered Relic - A stolen vase slips from greasy fingers, crashing onto marble and alerting the entire inner watch.
+4. The Smoke Trap - Steel shutters drop automatically over all doors; thick sulfur smoke begins pouring from wall grates.
+5. The Rival Crew - A second, less subtle crew of outlaws breaks into the exact same vault, triggering the main bells.
+6. The Cursed Loot - The target item begins wailing like a dying infant the moment it is lifted from its velvet pedestal.
+
+##  5. Climax
+
+1. The Chandelier Swing - Swinging down a rope into the grand ballroom while guards throw halberds, slipping on spilled wine.
+2. The Beast Unleashed - The mark's exotic, caged hunting beast breaks loose in the confusion, stalking guards and thieves alike.
+3. Roof-Hop Sprint - A frantic chase across wet slate tiles in blinding rain, dodging crossbow bolts and slippery drops.
+4. Carriage Hijack - Stealing the mark's personal gilded coach and barreling through the iron courtyard gates at full gallop.
+5. The Sewer Scramble - Escaping into knee-deep mud-tunnels while guards drop burning pitch-torches down from street grates.
+6. Rampart Standoff - A cold-steel showdown against the captain of the watch on a narrow wall-walk during a thunderstorm.
+
+##  6. Resolution
+
+1. The Hidden Compartment - The stolen item is a worthless fake, but cracking it open reveals a stash of royal blackmail.
+2. Hot Silver - The stolen coin pouch is stamped with the regional bailiff's mark, making it impossible to spend locally without a fence.
+3. The Unintended War - Evidence left behind accidentally frames a rival crime syndicate, triggering a gang war at the docks.
+4. The Exonerating Ledger - Documents found inside the vault prove a party member's family was framed for an old parish crime.
+5. The Collector's Price - The employer pays in full, but dryly mentions that every bounty hunter in the province knows the party's faces.
+6. Crown Intervention - The mark turns out to be a royal agent; the Crown offers the party a choice: take on a suicidal contract or hang.
+
+===== Adventure 3 : The Hunt =====
+
+## 1. Foundation
+
+1. The Reeve's Bounty - A panicked village bailiff offers parish silver after three woodcutters are found torn apart at the forest edge.
+2. The Mutilated Survivor - A traumatised trapper in a local infirmary stammers out details of unnatural size, horrific scents, and predatory patience.
+3. Refugee Blockade - Fleeing homesteaders block the trade road, claiming an apex predator slaughtered their cattle and smashed their timber barns.
+4. Surgeon's Inspection - A local barber-surgeon asks the party to examine unusual acid-burns and crushed bone patterns on a dead watchman.
+5. Stranded Caravan - A wealthy merchant hires the party after a beast dragged off his pack-mules and killed his guards in a narrow gorge.
+6. The Missing Draft-Beasts - Farmers pool their life savings when a nocturnal stalker drags full-grown oxen over stone walls without leaving a blood trail.
+
+## 2. Obstacle
+
+1. The Parish Crypts - Searching dusty church records or consulting an outcast hermit to identify an ancient weakness - such as sulfur smoke, silvered iron, or harsh bell-chimes.
+2. Harvesting Bitter Herbs - Venturing into a treacherous bog to gather rare poisonous roots for brewing blade-salves or tainted bait.
+3. Rigging Deadfalls - Constructing heavy timber deadfalls and iron-spiked pit traps, requiring precise engineering and proper scent-masking.
+4. Field Autopsy - Dissecting a dead calf or previous victim to extract a claw fragment, determining hide density and venom toxicity.
+5. Sifting Rumours - Interviewing terrified locals to separate old wives' tales and superstitious nonsense from actual predatory habits.
+6. Testing Concoctions - Trying out a crafted chemical deterrent or lure on wild scavengers to verify its effectiveness before the hunt.
+
+##  3. Complication
+
+1. Stalked in the Scrub - Realising the beast is actively circling downwind, using dense brush and terrain shadows to stalk the trackers.
+2. The Doubled Trail - The creature intentionally loops its spoor through deep mud-flats and sharp scree to exhaust and disorient pursuers.
+3. Foul Weather - A torrential downpour threatens to wash away fresh blood tracks, track prints, and scent-marks while snuffing open torches.
+4. Opportunistic Scavengers - A pack of hungry gallows-hounds, drawn by the beast's kills, ambushes the party while they examine spoor.
+5. Panicked Live-Bait - The goat or calf brought along as live bait breaks its tether in a frenzy, threatening to trigger the trap prematurely.
+6. Hazardous Ascent - The trail leads up a sheer cliff face or into a collapsing ravine littered with loose shale and sharp rock.
+
+## 4. Reversal
+
+1. Bait Ignored - The creature completely ignores the prepared trap and attacks the party's camp from an unlit blind spot.
+2. Breeding Pair - Spoor and fresh kill marks reveal the contract was not for a single marauder, but a territorial breeding pair.
+3. Hostage in the Den - The beast did not kill its latest victim immediately; a local child or villager is alive but trapped inside the lair.
+4. Resistant Hide - The beast's thick pelt proves far more resistant to the prepared salve than expected, forcing a change in battle tactics.
+5. Interfering Fools - A poorly equipped group of drunken local vigilantes stumbles into the killing zone, threatening to ruin the ambush.
+6. Enraged Rampage - Wounding the beast with an initial trap triggers a violent frenzy, causing it to collapse tunnel supports or cave entrances.
+
+##  5. Climax
+
+1. The Bone-Strewn Cave - A tight, subterranean fight inside a pitch-black cavern slick with wet mud and old remains.
+2. The Sunken Quarry - Cornering the beast in a deep, abandoned stone pit where high ledges and heavy cover dictate survival.
+3. The Burning Barn - Trapping the monster inside a dry timber barn, forcing a brutal fight as flames consume the structure.
+4. The Cliff Edge - A desperate struggle on a slippery, narrow rock ledge during a howling mountain gale.
+5. The Flooded Vault - Fighting a semi-aquatic horror in waist-deep water where hidden drops and submerged roots trip up movement.
+6. The Rigged Clearing - Executing the planned ambush in an open glade where every party member must fulfill their assigned role flawlessly.
+
+##  6. Resolution
+
+1. Trophy & Silver - Presenting the beast's head or hide to the reeve to collect the bounty, leaving the village safe but financially drained.
+2. Orphaned Nest - Discovering a nest of young monster pups in the lair, forcing the party to decide whether to slay them or sell them to animal tamers.
+3. Ecological Shift - Eliminating the apex predator allows smaller, unchecked vermin or local outlaw bands to flood into the region.
+4. Disputing Employers - The local lord refuses to pay the full contracted coin, claiming the slain beast was merely a feral dog.
+5. Contaminated Spring - The beast's decaying carcass or venom poisons the local stream, requiring a swift clean-up effort.
+6. The Cursed Ring - Removing a iron ring from the beast's ear reveals it was originally a human, transformed by a bitter parish curse.
+
+===== Adventure 4 : The Wilderness =====
+
+##  1. Foundation
+
+1. The Surveyor's Chart - A dying scout leaves behind a blood-stained, incomplete map showing a path through the Black Fens.
+2. The Lost Settlement - A frontier village went silent three weeks ago; local authorities hire the party to push into the wild and find out why.
+3. The Outland Bounty - A trading cartel offers heavy coin for the location of an unmapped lead vein or old timber grove.
+4. Fleeing the Law - With the bailiff's men on their heels, the party has no choice but to plunge into the uncharted bogs.
+5. The Missing Relic - A local church hires the party to locate an ancient stone shrine lost when the borders collapsed decades ago.
+6. The Great Herd Migration - Following the migration of wild game into uncharted valleys to secure meat for a starving parish.
+
+## 2. Obstacle
+
+1. The Mire Crossing - Miles of knee-deep, rotting peat bog where a single wrong step sends a pack-mule sinking into dark water.
+2. Flash Flood - A sudden torrential downpour swells a dry creek bed into a roaring, mud-choked river that cuts off retreat.
+3. Blinding Sea-Fog - A thick, sulfurous mist rolls in off the coast, obscuring landmarks and turning simple navigation into a guessing game.
+4. Scree & Ravine - A treacherous mountain pass littered with loose shale, where every step threatens a long slide into sharp rocks.
+5. The Briar Wall - Miles of dense, iron-hard thorn brambles that must be hacked through with axes, blunting steel and tearing clothes.
+6. Foul Water Holes - Every stream and well in the hex is tainted with brackish minerals, causing violent stomach cramps if not boiled.
+
+## 3. Complication
+
+1. The Mad Hermit's Shrine - Finding a ruined stone altar inhabited by an outcast who demands rations in exchange for local path lore.
+2. Spoiled Stores - Tunnel rats or damp mold ruin a third of the party's hardtack and dried meat, forcing active hunting.
+3. The Abandoned Camp - Stumbling upon a previous expedition's tents - cold campfire, scattered gear, and no sign of the bodies.
+4. Nomad Territory - Crossing paths with a wary band of wilderness hunters who demand a gift of iron or salt for passage.
+5. The False Compass - Magnetic mineral deposits in the surrounding ridges throw off needle bearings, leading the party off course.
+6. Injured Pack Beast - A mule snaps a leg in a rabbit burrow, forcing a choice between slaughtering it or slowing travel to a crawl.
+
+##  4. Reversal
+
+1. Exposure & Shivers - A freezing night without dry firewood leaves party members exhausted, shivering, and unable to rest properly.
+2. The Unseen Stalker - Something quiet and heavy circles the camp every night, dragging away kill carcasses and leaving strange prints.
+3. Circle of Stones - REALISING after two days of hard trekking that the party has marched in a wide circle, ending back where they started.
+4. Swarm of Midges - Clouds of biting flies descend, making sleep impossible and inflaming skin unless smeared with foul mud.
+5. The Broken Axle - A primary supply cart breaks a wheel or axle on rough stone, forcing the party to abandon heavy gear.
+6. Spores of the Bog - Stepping into a bed of subterranean puffballs fills the air with spores that cause fever and coughing fits.
+
+## 5. Climax
+
+1. The Marsh Hydra - A multi-headed, mud-caked serpent attacks as the party attempts to cross the central deep water channel.
+2. The Outlaw Stockade - Discovering a hidden timber fort run by desperate deserters who attack to protect their sanctuary.
+3. The Sunken Temple - Cornering a territorial beast inside the half-submerged ruins of a forgotten stone monolith.
+4. The Bog-Mummy's Ring - Disturbed earth exposes a preserved chieftain who rises to reclaim his iron torc and grave-goods.
+5. The Howling Pack - A massive pack of dire wolves corners the exhausted party against a cliff face during a rising storm.
+6. The Collapsing Sinkhole - The ground beneath the central landmark collapses, dropping the party into a flooded cavern system.
+
+## 6. Resolution
+
+1. The Incomplete Chart - Returning with a rough map that regional merchants will buy, but knowing vast swaths remain unexplored.
+2. Resource Exhaustion - Reaching the frontier post with empty packs, broken boots, and zero rations, but laden with rare pelt or ore.
+3. The Shifted Border - Discovering upon return that local lords have claimed the mapped lands, triggering a rush of settlers.
+4. Lingering Rot - A party member carries swamp-fever back to the outpost, requiring expensive herbal treatments to cure.
+5. The Secret Unveiled - Documents or relics recovered prove the wilderness was once a thriving valley destroyed by bad farming.
+6. The Open Highway - Confirming a safe path through the wild, opening a lucrative new trade route between distant settlements.
+
+===== Adventure 5 : The Defense =====
+
+## 1. Foundation
+
+1. Scouting the Vanguard - Returning from recon with dire news: an enemy raiding party is two days away, and no regional army is coming to help.
+2. The Seven Samurai Muster - A desperate, impoverished hamlet collects its meager copper savings to hire whatever broken blades and mercenaries are drinking at the local inn.
+3. Refugee Bottleneck - A remote crossroads tavern becomes an impromptu fortress as fleeing peasants crowd inside, begging for protection.
+4. Stocktaking Sorry Resources - Assessing the village reveals three rusted pitchforks, two kegs of pitch, a leaky well, and thirty terrified locals hiding in root cellars.
+5. The Stranded Courier - A wounded crown messenger collapses in the square, warning that an outlaw warband is burning every settlement along the river.
+6. The Abandoned Blockhouse - A ragtag party takes shelter in a crumbling timber fort, only to realise an enemy hunting party is tracking them to the gates.
+
+##  2. Obstacle
+
+1. Pitchfork Militia - Training fearful young farmhands and timid maidens to hold pike lines; initial terror turns into starry-eyed admiration for their heroic mentors.
+2. LitRPG Resource Rigging - Making tough tactical upgrades: choosing whether to reinforce the main gate, lay spiked deadfalls in the orchard, or boil cauldrons of fat.
+3. Trap-Laying & Trenches - Digging punji-pits and stringing trip-wires across the perimeter while fresh archers practice from thatched roofs.
+4. The Smithy Melt - Melting down domestic pewter, iron pots, and farm tools to forge improvised spear-heads and heavy crossbow bolts.
+5. Counter-Infiltration - Creeping out into the dark to sabotage the enemy's approaching siege-ladders and supply carts before they reach the ditch.
+6. Muster of the Unlikely - Turning scared lasses into deadly archers and elderly bakers into loaders, welding a cohesive unit out of scraps.
+
+## 3. Complication
+
+1. The Collaborator's Poison - A bitter local sneaks off to poison the central well, convinced the invaders will spare his family if the village surrenders.
+2. Intercepted Orders - Searching a slain enemy scout reveals the attacking horde is merely the vanguard for a far greater, ancient terror sleeping under the hills.
+3. Sabotaged Sally-Port - A cowardly merchant quietly unbolts the rear gate to save his own silk crates, letting an enemy vanguard slip inside.
+4. The Buried Relic - Discovering the horde is not seeking food or silver, but a dark, cursed artifact buried beneath the tavern hearth by an ancestor.
+5. Panic in the Ranks - A bad omen causes half the militia to break; the party must publicly expose a paid instigator before discipline shatters.
+6. The False Envoy - An enemy captain under a white flag offers mercy in exchange for the village elders, secretly planning to slaughter everyone at dawn.
+
+##  4. Reversal
+
+1. The Runner's Gauntlet - Sending a swift youth through enemy lines to light the distant hill beacon, praying regional riders see the flame.
+2. The Elder's Quiet Sacrifice - A beloved village elder slips out alone into the night, detonating the mill's flour dust to collapse the bridge and buy crucial hours.
+3. Breached Outer Palisade - The outer wall gives way under a battering ram, forcing a desperate retreat to the stone courtyard as rain turns soil to liquid mud.
+4. The Smothered Beacon - Watching the distant signal fire light up, only to see it suddenly smothered by enemy scouts, leaving the village entirely on its own.
+5. Granary Fire - Flaming arrows ignite the main food store, cutting available water and rations in half just as the main assault begins.
+6. The Matriarch's Feint - The village matriarch steps into the open to parley, intentionally drawing enemy archers away so the heroes can seal an inner breach.
+
+## 5. Climax
+
+1. Wave After Wave - The main horde surges over the ditch; seasoned warriors and newly blooded locals fight shoulder-to-shoulder behind overturned carts.
+2. Breaching the Great Hall - Enforcers smash through the oak doors, forcing a desperate, room-by-room melee amongst overturned tables and burning tallow.
+3. The Maiden's Volley - Just as the center gate gives way, the newly trained local bow-women deliver a devastating point-blank volley from the roof beams.
+4. The Warlord Duel - The horde's giant chieftain steps into the courtyard, demanding single combat while his lieutenants torch the thatched roofs.
+5. Boiling Lard & Cold Iron - Pouring scalding fat down the main staircase while defenders hold a narrow choke-point against overwhelming numbers.
+6. The Parapet Stand - Holding a narrow stone wall-walk against scaling ladders as a howling thunderstorm turns the parapets slippery with blood.
+
+##  6. Resolution
+
+1. Relief at First Light - Horns sound across the valley as regional riders sweep in to clean up the shattered, retreating remnants of the horde.
+2. Pyres & Tears - The horde is broken, but the surviving locals gather around funeral pyres to honor the fallen elder and militia heroes.
+3. The Looming Shadow - The village is saved, but letters recovered from the dead warlord confirm an army tenfold larger is already marching south.
+4. Hearth & Heroism - The surviving villagers, once terrified farmhands and maidens, stand proud as hardened veterans who forged their own salvation.
+5. The New Border Bastion - The ruined hamlet rebuilds its walls, declaring itself a free, self-governing border fort led by the surviving defenders.
+6. A Toast in the Ashes - Raising a dented pewter mug in the roofless tavern, forever bound to the survivors by shared blood, iron, and endurance.
+
+===== Adventure 6 : The Intrigue =====
+
+##  1. Foundation
+
+1. The Suppressed Ledger - A merchant councillor hires the party to recover a stolen accounting book detailing illegal grain hoarding before the city bailiff inspects the docks.
+2. The Bastard's Claim - A dying aristocrat pays the party to locate an illegitimate heir and secure their birthright before rival kin seize the family estate.
+3. The Tax Protest - A faction of guildmasters recruits the party to bribe a magistrate into revoking a crippling new toll on river freight.
+4. The Forged Title - A disgraced landholder needs a forged property deed planted in the parish archives to reclaim confiscated timber rights.
+5. The Assassin's Contract - An anonymous broker approaches the party to identify who hired a dead mercenary, before the contract is re-issued.
+6. The Intercepted Dispatch - A courier is found dead in an alley; the letter on his corpse reveals a high-ranking clerk selling troop movements to border outlaws.
+
+## 2. Obstacle
+
+1. The Guard Captain's Price - City watchmen block access to the administrative quarter, demanding an exorbitant "entry permit" fee or a personal favour.
+2. The Sealed Archives - The parish clerk refuses to open record vaults without an official writ stamped by a hostile council member.
+3. The Private Enforcers - A noble family's hired heavy infantry patrollers enforce an unlawful curfew across the guild ward.
+4. The Corrupt Informer - An underworld contact demands a steep payment to reveal a key witness, but threatens to sell the party out to the mark if refused.
+5. The Paranoia of Court - Entering the inner hall requires navigating a room of suspicious aristocrats where a single misspoken phrase marks the party as spies.
+6. The Quarantine Line - A sudden quarantine is declared around the target manor to keep outsiders from discovering a murder inside.
+
+## 3. Complication
+
+1. The Traitorous Patron - Investigating the target reveals that the party's employer is secretly in league with the very faction they were sent to undermine.
+2. Mutual Destruction - Both political rivals hold evidence that could see the other executed for treason; removing one risks exposing both.
+3. The Innocent Pawn - The blackmail material centres on a helpless servant who will face execution if the evidence comes to light.
+4. The False Allegiance - The mark turns out to be an undercover agent for the crown working to dismantle a corrupt guild syndicate.
+5. The Bankrupt Estate - The noble target is entirely broke, operating on credit and forged land titles to maintain the illusion of power.
+6. The Shared Sin - Documents uncover that the city's highest magistrate and the underworld crime boss share the same illicit business interests.
+
+## 4. Reversal
+
+1. The Sudden Execution - The key witness or informant is publicly hanged on fabricated charges before the party can secure their testimony.
+2. The City Blockade - Civic riots over bread shortages force the council to lock the gates, trapping the party inside a hostile quarter.
+3. Framed for Murder - A dead official is planted in the party's quarters along with stolen council seals, making them hunted fugitives.
+4. The Patron's Betrayal - The employer cuts ties and sends assassins to eliminate the party to ensure no living witnesses remain.
+5. The Changed Law - An emergency council decree renders the party's gathered evidence legally inadmissible overnight.
+6. The Rival Crew - A ruthless squad of professional blackmailers targets the same house, turning a stealth operation into a quiet, bloody struggle.
+
+## 5. Climax
+
+1. The Closed-Door Hearing - Presenting evidence before a biased council bench where every word is a knife-edge balance between justice and execution.
+2. The Midnight Raid - Breaching a heavily guarded manor house during a storm to seize the original charter before it can be burned.
+3. The Docks Cornering - Trapping the fleeing conspirator at a fog-shrouded pier before they board a ship with the city's stolen silver.
+4. The Stolen Trial - Turning a rigged public trial against the accuser by reading leaked documents directly to the angry crowd.
+5. The Cellar Standoff - Facing down a corrupt magistrate and his armoured mercenaries in the damp wine vaults beneath the guild hall.
+6. The Ambush in the Cloister - Escaping an enclosed cathedral courtyard while crossbowmen cover the exit avenues.
+
+## 6. Resolution
+
+1. Debased Coin & Empty Thanks - The employer pays in full, but the coin is debased and the party is quietly banned from the district.
+2. The Worse Replacement - Removing the corrupt official allows a far more ruthless and methodical tyrant to take his seat.
+3. The Blood Feud - The target's house falls from power, but the surviving kin swear an oath of vengeance against the party.
+4. A Fragile Truce - The evidence forces a tense ceasefire between the guilds, leaving the city quiet for now, but built on shifting sands.
+5. The Burden of Secrets - The party holds knowledge that could bring down the government, making them permanent targets for silence.
+6. Cold Imperial Favour - The Crown steps in, seizing all assets and leaving the party with a small pension and an order to leave the province.
+
+
+
+
+
+
