@@ -1,0 +1,656 @@
+====== SlipStream ======
+
+An artpunk Roleplaying Game about Slipstream New Weird Science Fiction, Philip K Dick, Stanislaw Lem, Mothership RPG, blue collar working class science fiction meets high strangeness.
+
+===== Roles =====
+
+### 1: The Engine Room
+1. Grease-Stained Hull Technician
+2. Radical Union Organizer
+3. Desperate Debt-Slave Drudge
+4. Heavy Loader Operator
+5. Life-Support Systems Specialist
+6. Scrapper-Class Salvage Diver
+
+### 2: The Data Stream
+1. Glitch-Obsessed Signal Analyst
+2. Corporate Counter-Intel Ghost
+3. Neural-Link Systems Architect
+4. Rogue Encryption Decipherer
+5. Bureaucratic Archive Crawler
+6. Dead-Channel Frequency Listener
+
+### 3: The Outer Rim
+1. Asteroid-Belt Prospector
+2. Exiled Penal-Colony Guard
+3. Long-Haul Freight Pilot
+4. Deep-Space Beacon Tender
+5. Modular-Habitation Surveyor
+6. EVA Debris Sweeper
+
+### 4: The High Strangeness
+1. Precognitive Junkie Prophet
+2. Slipstream Anomaly Researcher
+3. Mimic-Entity Containment Officer
+4. Reality-Anchor Calibrationist
+5. Trans-Dimensional Cartographer
+6. Occult-Physics Field Medic
+
+### 5: The Corporate Machine
+1. Middle-Management Compliance Drone
+2. Liquidator for Assets
+3. Proprietary Tech Fixer
+4. Synthetic-Human Relations Agent
+5. Logistics Chain Coordinator
+6. Efficiency Audit Consultant
+
+### 6: The Fringe
+1. Disgraced Xenolinguist Researcher
+2. Underground Bio-Mod Surgeon
+3. Drifting Solar-Sail Drifter
+4. Black-Market Parts Dealer
+5. Failed Colony Survivor
+6. Blue-Collar Mercenary Escort
+
+===== Ties =====
+
+### 1: Occupational Friction
+1. Shift-Rotation Relief Partner
+2. Rival Union Rep
+3. Shared Debt-Contract Holder
+4. Former Safety-Violations Witness
+5. Modular-Bunk Roommate
+6. Senior Apprentice Mentor
+
+### 2: Corporate Shadows
+1. Corporate-Liability Scapegoat Pair
+2. Confidential HR Informant
+3. Proprietary Secret-Share Holders
+4. Black-Listed Ex-Colleagues
+5. Loyalty-Bonus Co-Signers
+6. Asset-Recovery Cleanup Crew
+
+### 3: The High Strangeness
+1. Shared Anomaly-Fever Vision
+2. Trans-Dimensional Echo Twin
+3. Mimic-Contamination Quarantine Survivors
+4. Neural-Link Feedback Loop
+5. Reality-Anchor Anchor-Point
+6. Slipstream-Grief Support Duo
+
+### 4: Blood and Bone
+1. Estranged Penal-Colony Kin
+2. Genetic-Template Sibling
+3. Organ-Donor Pact Partner
+4. Synthetic-Human Caregiver
+5. Displaced Colony Refugees
+6. Inheritance-Dispute Rivals
+
+### 5: The Underworld
+1. Black-Market Debt-Collector
+2. Forged-Identity Voucher
+3. Smuggled-Goods Fence
+4. Failed-Heist Alibi
+5. Underground Bio-Mod Patient
+6. Scrapper-Guild Contact
+
+### 6: Found Meaning
+1. Signal-Static Cult Initiates
+2. Last-Ditch Poker Partners
+3. Local-Gravity Sports Rival
+4. Unrequited Long-Haul Crush
+5. Shared-Paranoia Conspiracy Theorists
+6. Terminal-Diagnosis Pact-Mates
+
+===== Needs =====
+
+### 1: Financial Escape
+1. Clear Personal Debt-Cycle
+2. Buy Out Contract
+3. Fund Off-World Passage
+4. Secure Family-Pension Credits
+5. Bribe Local Compliance-Officer
+6. Purchase Black-Market ID
+
+### 2: Occupational Status
+1. Gain Senior-Technician Status
+2. Lead Local Union-Chapter
+3. Sabotage Rival Shift-Manager
+4. Expose Corporate Safety-Violation
+5. Secure Permanent-Habitation Permit
+6. Steal Proprietary System-Schematics
+
+### 3: High Strangeness
+1. Decode The Signal-Static
+2. Locate Lost Anomaly-Drifter
+3. Purge Neural-Link Parasite
+4. Document Forbidden Slipstream-Coordinates
+5. Prove Mimic-Entity Infiltration
+6. Reach The Reality-Anchor
+
+### 4: Personal Preservation
+1. Find Life-Saving Med-Gear
+2. Repair Faulty Cyber-Implant
+3. Erase Incriminating Data-Logs
+4. Escape Corporate Hit-Squad
+5. Secure Reliable Oxygen-Source
+6. Acquire Bio-Mod Antivirals
+
+### 5: The Greater Good
+1. Leak Classified Lab-Records
+2. Disrupt Colony-Asset Liquidation
+3. Distribute Stolen Ration-Chits
+4. Protect Non-Human Fugitive
+5. Restart Dormant Life-Support
+6. Topple Local Corporate-Proxy
+
+### 6: Obsession and Vice
+1. Find Meaningful Analog-Art
+2. Perfect Personal Audio-Engine
+3. Replicate Forbidden Synthetic-Memory
+4. Obtain Rare Earth-Seed
+5. Collect Trans-Dimensional Relics
+6. Access Restricted Archive-Servers
+
+===== Things =====
+
+### 1: Industrial Hardware
+1. Heavy-Duty Plasma Torch
+2. Magnetic-Tether Grapple Hook
+3. Pneumatic-Bolt Driver
+4. Vibrating-Blade Multi-Tool
+5. Reinforced-Steel Sledgehammer
+6. High-Torque Hydraulic Jack
+
+### 2: Tech and Comms
+1. Cracked Corporate Data-Slate
+2. Short-Wave Analog Radio
+3. Scavenged Neural-Interface Lead
+4. Emergency Beacon-Flare
+5. Handheld Atmospheric-Sensor
+6. Encrypted Memory-Core Shard
+
+### 3: High Strangeness Artifacts
+1. Humming Obsidian Cube
+2. Jar of Liquid-Time
+3. Self-Folding Geometry Map
+4. Pulsing Bio-Luminescent Organ
+5. Echoing Ghost-Frequency Tape
+6. Inert Reality-Anchor Pin
+
+### 4: Survival Gear
+1. Patch-Kits for Pressure-Suits
+2. Expired Synthetic-Ration Bars
+3. Portable Oxygen-Scrubber Unit
+4. Leaking Bio-Hazard Canister
+5. Heavy-Insulated Thermal Blanket
+6. Chemical-Light Glow Sticks
+
+### 5: Weapons and Defense
+1. Illegal Flechette Pistol
+2. Charged Stun-Baton
+3. Improvised Shrapnel Grenade
+4. Serrated Scrap-Metal Shiv
+5. Low-Yield Mining Explosive
+6. Ablative Riot-Shield Segment
+
+### 6: Personal and Rare
+1. Tarnished Brass Compass
+2. Illegal Earth-Soil Pouch
+3. Stained Plectrum Banjo
+4. Rare Analog Vinyl-Disc
+5. Cracked Family-Portrait Holo
+6. Forged Habitation-Level Pass
+
+===== Places =====
+
+### 1: Industrial Scars
+1. Gutted Reactor-Core Shell
+2. Flooded Hydroponic-Bay Ruins
+3. Active Automated-Foundry Floor
+4. Pressurised Scrap-Metal Compactor
+5. Disused Ore-Processing Mill
+6. Steam-Venting Pipe Tunnels
+
+### 2: Corporate Architecture
+1. High-Security Data-Vault
+2. Brutalist Prefab-Apartment Block
+3. Executive Sky-Lounge Ruins
+4. Sterile Bio-Research Lab
+5. Windowless Compliance-Office Suite
+6. Automated Logistics-Hub Depot
+
+### 3: The High Strangeness
+1. Shifting Non-Euclidean Alleyway
+2. Pulsing Fungal-Growth Chamber
+3. Abandoned Reality-Calibration Lab
+4. Static-Choked Radio Observatory
+5. Mimic-Infested Crew Quarters
+6. Bleeding Slipstream-Rift Site
+
+### 4: Survival Outposts
+1. Makeshift Vacuum-Seal Shelter
+2. Hidden Oxygen-Refill Station
+3. Fortified Air-Lock Entrance
+4. Subterranean Geothermal Well
+5. Desiccated Emergency-Escape Pod
+6. Repurposed Cargo-Container Home
+
+### 5: The Underworld
+1. Back-Alley Bio-Mod Clinic
+2. Smoke-Filled Analog Bar
+3. Illegal Signal-Pirate Nest
+4. Secret Union-Meeting Cellar
+5. Black-Market Tech Bazaar
+6. Forged-ID Print Shop
+
+### 6: Deep Space
+1. Drifting Ghost-Ship Hulk
+2. Hollowed-Out Mining Asteroid
+3. Solar-Sail Observation Deck
+4. Remote Fuel-Synthesising Rig
+5. Crumbling Lunar-Colony Dome
+6. Derelict Deep-Space Beacon
+
+===== Foes =====
+
+### 1: Corporate Enforcement
+1. Armoured Asset-Protection Guard
+2. Automated Riot-Suppression Drone
+3. Compliance-Level Tactical Team
+4. Neural-Linked K9 Unit
+5. Undercover HR Internal Investigator
+6. Corporate Bounty-Hunter Duo
+
+### 2: Industrial Hazards
+1. Malfunctioning Heavy-Loader Mech
+2. Rogue Welding-Automaton Swarm
+3. Pressurised-Steam Pipe Leech
+4. Radioactive Scavenger-Hulk Ghoul
+5. Corroded Maintenance-Bot Unit
+6. Chemical-Slick Sludge Crawler
+
+### 3: The High Strangeness
+1. Shifting Oil-Slick Mimic
+2. Trans-Dimensional Static Echo
+3. Geometry-Defying Crystalline Shard
+4. Fungal-Choked Spore Carrier
+5. Pulsing Bio-Luminescent Parasite
+6. Phase-Shifting Slipstream Predator
+
+### 4: The Fringe
+1. Desperate Scrap-Yard Raider
+2. Radical Union-Militia Cell
+3. Black-Market Bio-Mod Thug
+4. Feral Penal-Colony Escapee
+5. Drug-Crazed Signal-Static Cultist
+6. Heavily-Augmented Mercenary Veteran
+
+### 5: Synthetic Horrors
+1. Twitching Prototype-Android Husk
+2. Discarded Organ-Harvesting Unit
+3. Mimetic-Skin Infiltration Bot
+4. Wired-In Neural-Interface Slave
+5. Rogue Combat-Logic Core
+6. Malformed Lab-Grown Hybrid
+
+### 6: Spaceborne Terrors
+1. Vacuum-Hardened Asteroid Worm
+2. Debris-Cloaked Magnetic Lurker
+3. Oxygen-Starved Ghost-Ship Stalker
+4. Rapid-Growth Hull-Algae Colony
+5. Hibernating Deep-Space Swarm-Larva
+6. Cold-Hardened Pressure-Suit Revenant
+
+===== Sides =====
+
+### 1: The Board of Directors
+1. Omni-Corp Logistics Division
+2. Asset Liquidation Group
+3. Proprietary Tech Enforcers
+4. Human Resources Compliance
+5. Research & Development Black-Site
+6. Debt-Collection Strike Team
+
+### 2: Labor and Union
+1. The United Pipe-Fitters
+2. Scrap-Yard Scavengers Guild
+3. Wildcat Strike Committee
+4. Modular-Habitation Tenant Union
+5. Deep-Space Haulers Collective
+6. Underground Sabotage Cell
+
+### 3: High Strangeness Cults
+1. The Holy Signal-Static
+2. Disciples of the Rift
+3. Mimic-Skin Transcendence Sect
+4. Reality-Anchor Preservation Society
+5. Children of the Void
+6. Entropy-Worshiping Data-Seekers
+
+### 4: The Fringe Outcasts
+1. Penal-Colony Survivor Network
+2. Black-Market Bio-Mod Cartel
+3. Independent Belt-Miner Co-op
+4. Rogue Synthetic-Human Front
+5. Free-Station Trading Ring
+6. Exiled Academic Archive
+
+### 5: The Science Institutes
+1. Slipstream Physics Foundation
+2. Xenobotanical Containment Authority
+3. Neural-Link Ethics Board
+4. Deep-Space Cartography Bureau
+5. Experimental Medicine Initiative
+6. Signal-Intercept Command
+
+### 6: Paramilitary and State
+1. Remnant Lunar-Colony Guard
+2. Solar-System Customs Patrol
+3. Planetary-Defense Militia
+4. Private Asset-Recovery Contractors
+5. Deep-Space Search-and-Rescue
+6. Orbital-Debris Sweeper Fleet
+
+===== Twists =====
+
+### 1: Identity and Origin
+1. You are a clone
+2. Target is your relative
+3. You are the mimic
+4. Memories are corporate implants
+5. Employer is a synthetic
+6. Target is already dead
+
+### 2: Corporate Treachery
+1. Mission is a distraction
+2. Contract contains hidden debt
+3. Paycheck is non-existent credits
+4. Team was meant to fail
+5. Client is the rival corp
+6. Reward is a death warrant
+
+### 3: High Strangeness
+1. Time is looping back
+2. Location is a living organism
+3. The signal is sentient
+4. Anomaly is a future self
+5. Reality-anchor is failing now
+6. You never left port
+
+### 4: Hidden Agendas
+1. Ally is corporate mole
+2. MacGuffin is a bomb
+3. Victim deserves their fate
+4. Peace-treaty is a ruse
+5. Union-leader is on payroll
+6. Rescue-op is asset recovery
+
+### 5: Environmental Shifts
+1. Oxygen was always depleted
+2. Hull-breach was intentional sabotage
+3. Gravity-drive is attracting entities
+4. Lockdown is for your protection
+5. Ship is heading for sun
+6. Station-spin is actually slowing
+
+### 6: The Grander Scheme
+1. War is a simulation
+2. Humanity is already extinct
+3. The Signal is a warning
+4. Corp-war is staged theatre
+5. Planet is a biological egg
+6. Void-drifting is the only escape
+
+===== Ships =====
+
+### 1: Heavy Industrial
+1. Rust-Caked Asteroid Tug
+2. Triple-Hulled Bulk Ore-Carrier
+3. Nuclear-Thermal Freight Hauler
+4. Modular Habitation-Pod Tender
+5. Hydraulic-Claw Salvage Barge
+6. Reinforced Atmospheric Re-entry Shuttles
+
+### 2: Corporate Transit
+1. Sleek Executive Intercept-Cutter
+2. Armoured Asset-Transport Van
+3. High-Speed Courier Drone-Ship
+4. Sterile Employee-Relocation Bus
+5. Compliance-Division Rapid Response
+6. Proprietary Stealth-Data Skiff
+
+### 3: The Fringe & Scavenged
+1. Jury-Rigged Solar-Sail Drifter
+2. Pressurised Cargo-Container Sled
+3. Internal-Combustion Lunar Rover
+4. Patch-Work Orbital Debris-Sweeper
+5. Modified Deep-Space Lifeboat
+6. Battery-Powered Tether-Climber
+
+### 4: High Strangeness Vessels
+1. Organic Chitin-Plated Bio-Ship
+2. Non-Euclidean Geometry Probe
+3. Ghost-Frequency Signal-Chaser
+4. Shifting Mercury-Hull Yacht
+5. Reality-Anchor Towing Rig
+6. Void-Sailing Anomaly-Trawler
+
+### 5: Surface & Station Steeds
+1. Heavy-Duty Hexapod Walker
+2. Low-Gravity Magnetic-Rail Bike
+3. Pressurised All-Terrain Crawler
+4. Automated Pallet-Jack Platform
+5. Industrial Exoskeleton Load-Lifter
+6. Cable-Suspended Maintenance Gondola
+
+### 6: Military & Enforcement
+1. Surplus Penal-Colony Dropship
+2. Point-Defense Patrol Corvette
+3. Orbital-Strike Railgun Platform
+4. Stealth-Coated Infiltration Pod
+5. Automated Border-Customs Interceptor
+6. Reinforced Riot-Control Tank
+
+===== Folk =====
+
+### 1: Post-Human Labor
+1. Vat-Grown Debt-Slaves
+2. Radiation-Adapted Hull-Scrapers
+3. Neural-Linked Hive-Mind Technicians
+4. Zero-G Brachial Specialists
+5. Desalinised Water-Mining Nomads
+6. Chemically-Suppressed Factory Drones
+
+### 2: The Synthetic Kin
+1. Obsolete Service-Model Androids
+2. Self-Replicating Repair Swarms
+3. Discarded Bio-Mechanical Prototypes
+4. Glitch-Ridden Emulation Personalities
+5. Logic-Driven Security Synths
+6. Rogue Industrial-AI Avatars
+
+### 3: High Strangeness Entities
+1. Oil-Slick Mimic Colonies
+2. Trans-Dimensional Echo Wraiths
+3. Geometry-Worshiping Void Sentinels
+4. Sentient Radio-Frequency Clusters
+5. Crystalline Reality-Parasites
+6. Phase-Shifting Slipstream Drifters
+
+### 4: Biological Horrors
+1. Spore-Infested Fungal Hosts
+2. Chitinous Deep-Space Burrowers
+3. Parasitic Neural-Cord Worms
+4. Rapid-Evolution Flesh-Moulds
+5. Bioluminescent Vacuum-Breathers
+6. Pheromone-Driven Hive Warriors
+
+### 5: The Corporate Elite
+1. Genetically-Purified Asset Owners
+2. Uploaded Digital-Consciousness Heirs
+3. Bio-Modded Immortal Executives
+4. Cyber-Enhanced Compliance Overseers
+5. Predictive-Algorithm Guided Aristocrats
+6. Sensory-Augmented Data-Barons
+
+### 6: Fringe Dwellers
+1. Feral Penal-Colony Tribes
+2. Scrap-Metal Masked Raiders
+3. Signal-Static Cult Hermits
+4. Exiled Xenolinguist Descendants
+5. Independent Asteroid-Belt Clans
+6. Sun-Bleached Solar-Sail Nomads
+
+===== Planets =====
+
+### 1: Dying Worlds
+1. Tectonically-Fractured Mining World
+2. Greenhouse-Choked Industrial Sphere
+3. Tidally-Locked Desolate Rock
+4. Acid-Rain Acidified Ocean
+5. Sun-Scorched Mercury-Like Husk
+6. Frozen Post-Atmospheric Ball
+
+### 2: Corporate Hubs
+1. Sprawling Luxury-Habitat Ring
+2. High-Density Factory-Moon
+3. Fortress-Class Logistics Hub
+4. Terraformed Proprietary Garden-World
+5. Vertical Prefab-City Spire
+6. Geo-Synchronous Data-Vault Station
+
+### 3: High Strangeness Sites
+1. Shifting Crystalline-Geometry Planet
+2. Pulsing Bioluminescent Gas-Giant
+3. Non-Euclidean Space-Fold Pocket
+4. Hallucinogenic Spore-Cloud Nebula
+5. Time-Dilated Event-Horizon Rim
+6. Bleeding Reality-Rift System
+
+### 4: Industrial Stations
+1. Rotating Centrifuge Labor-Camp
+2. Hollowed-Out Iron Asteroid
+3. Solar-Siphon Energy-Refinery
+4. Modular Deep-Space Depot
+5. Automated Ore-Smelter Barge
+6. Rusty Fuel-Station Outpost
+
+### 5: Cosmic Phenomena
+1. Static-Choked Electromagnetic Nebula
+2. Opaque Obsidian-Dust Cloud
+3. Supernova-Remnant Ion Storm
+4. Sentient Radio-Wave Cluster
+5. Gravity-Well Graveyard Vortex
+6. Glowing Neon-Plasma Reef
+
+### 6: The Fringe Frontier
+1. Abandoned Penal-Colony Moon
+2. Hidden Pirate-Cove Belt
+3. Drifting Ghost-Fleet Nebula
+4. Illegal Bio-Mod Research-Ring
+5. Independent Scrap-Yard Cluster
+6. Exiled Cultist Hermit-Station
+
+===== Vibes =====
+
+### 1: Industrial Decay
+1. Peeling Lead-Based Paint
+2. Persistent Hydraulic Fluid Leak
+3. Stripped Phillips-Head Screws
+4. Corroded Copper Wiring Looms
+5. Rusted Corrugated Iron Sheets
+6. Clogged Air-Filtration Mesh
+
+### 2: Corporate Brutalism
+1. Flicker of Fluorescent Tubes
+2. Scratched Laminated Particle Board
+3. Sanatised Mint-Scented Bleach
+4. Low-Resolution Monochrome Monitors
+5. Stamped Property-ID Tags
+6. Vacuum-Sealed Plastic Shrink-Wrap
+
+### 3: High Strangeness
+1. Impossible Non-Euclidean Shadows
+2. Taste of Copper Penny
+3. Low-Frequency Sub-Bass Hum
+4. Distant Radio-Static Whispers
+5. Unexplained Oily Rainbow Sheen
+6. Softly Pulsing Geometry Veins
+
+### 4: Working Class Grit
+1. Hand-Rolled Synthetic Tobacco
+2. Greasy Thumbprints on Glass
+3. Frayed Canvas Tool Bags
+4. Lukewarm Recycled Coffee Grounds
+5. Permanent Under-Nail Engine Grease
+6. Safety-Yellow Warning Stripes
+
+### 5: Digital & Signal
+1. Corrupted Data-Stream Artifacts
+2. Green Phosphor Screen Burn-In
+3. Tangled Ribbon-Cable Bundles
+4. Heat-Sink Fan Whine
+5. Glitchy Holographic Projection Ghosting
+6. Exposed Circuit-Board Traces
+
+### 6: Survival & Scarcity
+1. Duct-Tape Pressure-Suit Patches
+2. Denting Tin Ration Cans
+3. Scavenged Mismatched Replacement Parts
+4. Emergency-Red Warning Lights
+5. Chalk-Marked Oxygen Levels
+6. Cracked Toughened-Glass Visors
+
+===== Plot =====
+
+### 1: The Grind (Inciting Incidents)
+1. [CHARACTER] is denied [NECESSITY] due to [CORPORATE BOREAUCRACY].
+2. [CHARACTER] discovers [ANOMALY] while performing [MENIAL TASK].
+3. [CHARACTER] is coerced by [FACTION] to steal [OBJECT].
+4. [CHARACTER] receives [CRYPTIC SIGNAL] from [ABANDONED LOCATION].
+5. [DEBT-HOLDER] demands immediate payment of [CREDITS] or [COLLATERAL].
+6. [CHARACTER] witnesses [HIGH STRANGENESS] that breaks [PHYSICAL LAW].
+
+### 2: The Drift (Rising Action)
+1. [CHARACTER] travels to [LOCATION] via [VEHICLE] to find [CONTACT].
+2. [CHARACTER] must bypass [ENFORCER] using [TOOL] to reach [GOAL].
+3. [CHARACTER] forms [TIE] with [NPC] over shared [AMBITION].
+4. [ANOMALY] begins to manifest in [VEHICLE], causing [ENVIRONMENTAL SHIFT].
+5. [CHARACTER] navigates [LOCATION] while pursued by [FOE].
+6. [CHARACTER] barters [OBJECT] for [VITAL DATA] at [UNDERWORLD HUB].
+
+### 3: The Glitch (The Midpoint)
+1. [CHARACTER] realizes [OBJECT] is actually [MACGUFFIN].
+2. [TRUSTED ALLY] reveals they are actually [FACTION MOLE].
+3. [CHARACTER] is trapped in [LOCATION] as [REALITY-ANCHOR] fails.
+4. [PLOT TWIST] occurs, revealing [CHARACTER] is [IDENTITY TWIST].
+5. [SIGNAL] is decoded, revealing [THREAT] is targeting [LOCATION].
+6. [CHARACTER] is infected by [ANOMALY], gaining [WEIRD ABILITY/BURDEN].
+
+### 4: The Squeeze (The Complication)
+1. [FACTION] launches [ENFORCEMENT ACTION] to recover [MACGUFFIN].
+2. [VEHICLE] suffers [SYSTEM FAILURE], forcing a stand-off in [DANGEROUS PLACE].
+3. [CHARACTER] must choose between [AMBITION] and the safety of [BOND].
+4. [FOE] corners [CHARACTER], demanding [OBJECT] in exchange for [LIFE].
+5. [LOCATION] begins to dissolve into [HIGH STRANGENESS], losing [GRAVITY/OXYGEN].
+6. [CHARACTER] is framed for [CORPORATE CRIME] by [RIVAL].
+
+### 5: The Breach (The Climax)
+1. [CHARACTER] confronts [FOE] at [LOCATION] to stop [PLANNED CATASTROPHE].
+2. [CHARACTER] uses [TOOL] to breach [HIGH-SECURITY VAULT] for [TRUTH].
+3. [CHARACTER] enters [SLIPSTREAM RIFT] to confront [HIGH STRANGENESS ENTITY].
+4. [CHARACTER] leads [FACTION] in a desperate strike against [CORPORATE HUB].
+5. [CHARACTER] must sacrifice [OBJECT] to stabilize [REALITY-ANCHOR].
+6. [CHARACTER] executes [DANGEROUS GAMBIT] to erase [INCRIMINATING DATA].
+
+### 6: The Fallout (Resolution)
+1. [CHARACTER] escapes to [FRINGE LOCATION], but [DEBT] remains.
+2. [CHARACTER] secures [GOAL], but is forever changed by [ANOMALY].
+3. [FACTION] seizes control of [LOCATION], leaving [CHARACTER] as [OUTCAST].
+4. [CHARACTER] sells [MACGUFFIN] to [RIVAL CORP] for [PASSAGE OFF-WORLD].
+5. [CHARACTER] disappears into [NEBULA], following [THE SIGNAL].
+6. [CHARACTER] returns to [THE GRIND], waiting for [NEXT JOB].
+
+
+

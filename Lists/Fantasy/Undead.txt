@@ -1,0 +1,706 @@
+====== Undead ======
+
+Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
+
+===== Roles =====
+
+### 1. Necromantic Masters
+1. Lich – Archmage who cheated death with phylacteries
+2. Necromancer – Dark wizard commanding the dead
+3. Death Priest – Cleric serving a god of undeath
+4. Soul Harvester – Steals life essence to sustain itself
+5. Wight Lord – Cursed knight with necrotic powers
+6. Bone Oracle – Undead seer whispering prophecies of doom
+
+### 2. Bloodbound Nobility
+1. Vampire Lord – Ancient ruler of the night
+2. Nosferatu – Feral, bestial vampire
+3. Vampire Spy – Master of disguise and intrigue
+4. Blood Mage – Uses hemomancy to manipulate foes
+5. Dhampir – Half-vampire rogue or hunter
+6. Vampire Enforcer – Brutal undead enforcer of a coven
+
+### 3. Ancient Cursed
+1. Pharaoh Mummy – Royalty preserved in cursed wrappings
+2. Tomb Guardian – Protects sacred burial sites
+3. Plague Mummy – Spreads disease with its touch
+4. Scarab Swarm Host – Body filled with necrotic insects
+5. Cursed Scholar – Undead sage with forbidden knowledge
+6. Dust Wraith – Mummified assassin that crumbles to sand
+
+### 4. Rotten Hordes
+1. Zombie Brute – Hulking, relentless undead
+2. Ghoul – Flesh-eater with paralytic claws
+3. Plaguebearer – Infects the living with pestilence
+4. Revenant – Vengeful spirit possessing a corpse
+5. Patchwork Horror – Stitched-together abomination
+6. Drowned One – Waterlogged zombie that drags victims under
+
+### 5. Spectral Dead
+1. Banshee – Screaming spirit heralding death
+2. Poltergeist – Telekinetic haunting entity
+3. Wraith – Shadowy assassin that drains life
+4. Specter – Incorporeal remnant of a tragic soul
+5. Death Knight’s Shade – Fallen warrior bound in spectral armor
+6. Hollow One – Empty, emotionless ghost seeking purpose
+
+### 6. Hybrid & Experimental Undead
+1. Necro-Construct – Undead fused with machinery
+2. Flesh Golem – Stitched from multiple corpses
+3. Vampiric Lich – Hybrid of lich and vampire
+4. Bone Collective – Swarm of animated bones in humanoid form
+5. Ghast – Mutated ghoul with enhanced intelligence
+6. Soulbound Marionette – Corpse puppeteered by a trapped spirit
+
+===== Ties =====
+
+### 1. Blood Bonds
+1. Sire & Childe – Creator and created vampire
+2. Blood Pact – Mortal bound to a vampire by oath
+3. Thrall – Willing or unwilling servant of the undead
+4. Bloodline Curse – Familial tie to an ancient vampire
+5. Symbiotic Host – Vampire sharing a body with a living vessel
+6. Eternal Rivalry – Two vampires locked in an ages-old feud
+
+### 2. Necrotic Servitude
+1. Lich & Phylactery Guardian – Protector of the lich’s soul vessel
+2. Necromancer & Reanimated – Dark caster and their obedient dead
+3. Death Knight & Warband – Undead general leading fallen warriors
+4. Mummy & Tomb Servants – Cursed ruler and their eternal attendants
+5. Zombie Hive Mind – A collective bound to a necrotic overlord
+6. Soulbound Puppet – A corpse controlled by a trapped spirit
+
+### 3. Cursed Afflictions
+1. Plaguebearer’s Victims – Undead linked by spreading contagion
+2. Chain of Woe – Ghosts bound by a shared tragic fate
+3. The Hungering Pact – Ghouls bound by insatiable hunger
+4. Eternal Penance – Undead forced to atone for past sins together
+5. The Last Battalion – Soldiers risen as revenants to finish a war
+6. The Cursed Bloodline – A family doomed to undeath generation after generation
+
+### 4. Dark Alliances
+1. The Crimson Court – Vampires ruling in secret society
+2. The Bone Covenant – Liches sharing forbidden knowledge
+3. The Rotting Congregation – Zombie cult worshipping decay
+4. The Wraith Council – Ghosts manipulating the living from shadows
+5. The Eternal Dynasty – Mummy pharaohs maintaining ancient rule
+6. The Forsaken Choir – Banshees bound in a chorus of lament
+
+### 5. Twisted Love & Loyalty
+1. Deathless Lovers – Vampires or ghosts bound in eternal romance
+2. The Mourning Widow – A spirit refusing to leave its living spouse
+3. The Loyal Shadow – A wraith eternally guarding a descendant
+4. The Necromancer’s Muse – Undead advisor to a mortal scholar
+5. The Vampire’s Pet – A human willingly enslaved for immortality
+6. The Lich’s Apprentice – A mortal studying undeath, bound by dark oaths
+
+### 6. Unnatural Symbiosis
+1. The Parasite Host – A corpse animated by a necrotic entity
+2. The Possessed Armor – A spirit bound to a suit of armor
+3. The Flesh Amalgam – Multiple souls trapped in one rotting body
+4. The Shadow Stalker – A living person haunted by their future undead self
+5. The Cursed Relic – An object binding a spirit to the mortal world
+6. The Hollow Bond – Two undead sharing a fractured soul
+
+===== Needs =====
+
+### 1. The Hunger
+1. Bloodlust – Vampires seeking to sate their eternal thirst
+2. Soul Devouring – Liches draining life to fuel their phylacteries
+3. Flesh Craving – Ghouls hunting for fresh corpses
+4. Essence Drain – Wraiths stealing life energy to maintain form
+5. Plague Spread – Infected undead seeking to expand their curse
+6. Necrotic Absorption – Undead that grow stronger by consuming the dead
+
+### 2. Power & Dominion
+1. Eternal Monarchy – A vampire lord reclaiming their ancient throne
+2. Necrotic Empire – A lich building an undead kingdom
+3. Cult of the Dead – A death priest recruiting living followers
+4. Shadow Puppeteer – A ghost manipulating rulers from beyond
+5. Hive Mind Expansion – A zombie plague master seeking to assimilate all
+6. Tomb Lord’s Revival – A mummy awakening its buried army
+
+### 3. Knowledge & Forbidden Secrets
+1. Lich’s Research – An undead archmage pursuing apocalyptic spells
+2. Vampire Historian – An ancient bloodsucker preserving dark history
+3. Mummy’s Prophecy – A cursed pharaoh deciphering doom-laden omens
+4. Ghostly Whispers – A specter collecting secrets to manipulate the living
+5. Necronomicon Quest – A revenant hunting for the Book of the Dead
+6. The Experimenter – A mad undead surgeon creating new horrors
+
+### 4. Vengeance & Unfinished Business
+1. The Wronged Revenant – A spirit back to punish its murderer
+2. Betrayed Lich – An undead sorcerer hunting their former allies
+3. Scorned Vampire – A noble seeking retribution against their sire
+4. Cursed Pharaoh’s Wrath – A mummy punishing tomb raiders
+5. The Forgotten Soldier – A skeleton warrior fighting a war that ended centuries ago
+6. The Jilted Lover’s Ghost – A specter haunting their unfaithful partner
+
+### 5. Transcendence & Evolution
+1. Becoming a True Immortal – A vampire seeking to overcome sunlight weakness
+2. Ascended Lichdom – A necromancer striving for godlike undeath
+3. The Perfect Revenant – A ghost trying to fully resurrect itself
+4. Mummy’s Resurrection Ritual – A tomb king seeking to return to true life
+5. Hive Mind Godhood – A zombie master merging all minds into one
+6. The Undead Apotheosis – A lich attempting to become a death god
+
+### 6. Destruction & Annihilation
+1. The End of All Life – A death cult lich seeking global extinction
+2. Vampire Purge – A blood knight eradicating rival clans
+3. Necrotic Plaguebringer – A ghoul lord unleashing a world-ending disease
+4. The Eternal Silence – A wraith collective drowning the world in shadows
+5. The Doom Herald – A banshee whose scream foretells annihilation
+6. The Hollow King’s Crusade – A skeletal warlord erasing all kingdoms
+
+===== Things =====
+
+### 1. Cursed Weapons
+1. Soulreaper Scythe – Harvests souls to feed its wielder’s undeath
+2. Bloodthorn Rapier – A vampire’s blade that drinks wounds dry
+3. Boneforged Cleaver – Zombie-crafted weapon that spreads necrosis
+4. Wraithfang Dagger – A ghostly blade that phases through armor
+5. Mummy’s Khopesh of Scouring Sands – Cursed sword that ages flesh to dust
+6. Lichfire Brand – A black-flame torch-sword that burns souls
+
+### 2. Necrotic Relics
+1. The Phylactery of Vorthax – A lich’s soul-jar disguised as an innocent locket
+2. The Vampire’s Grail – A chalice that turns blood into eternal life
+3. The Canopic Jar of Usaphis – Contains a mummy’s preserved organs, each with unique curses
+4. The Black Heart of Nekrothal – A still-beating heart that grants undeath if eaten
+5. The Ghoul’s Feast Knife – A rusted blade that makes corpses rise when used
+6. The Dread Bell – When rung, it calls spirits from their graves
+
+### 3. MacGuffins
+1. The Tome of Eternal Night – A book that teaches the ritual of lichdom
+2. The Crown of the Forgotten King – Wearing it binds the soul to eternal rule
+3. The Ashen Mirror – Shows the viewer their undead fate
+4. The Blood Pact Scroll – A contract that turns mortals into vampires
+5. The Scarab of Reanimation – Placed in a mouth, it revives the dead as mummies
+6. The Chain of the Damned – Shackles that bind ghosts to the mortal world
+
+### 4. Tools of the Undead
+1. Necromancer’s Bone Chisel – Carves spells into flesh or bone
+2. Gravedigger’s Cursed Spade – Digs graves that rise as zombies by dawn
+3. The Embalmer’s Needle – Sews souls into corpses
+4. The Witchfire Lantern – Illuminates only for the dead
+5. The Black Salt Urn – Spreads blight where its contents are poured
+6. The Sanguine Quill – Writes in blood that never dries
+
+### 5. Haunted Vessels
+1. The Dread Galley Mortis – A ghost ship crewed by drowned sailors
+2. The Bone Chariot – A skeletal war-wagon pulled by headless steeds
+3. The Vampire’s Black Carriage – A hearse that travels through shadows
+4. The Lich’s Floating Citadel – A necropolis drifting on cursed winds
+5. The Mummy’s Sand Barge – A vessel that sails atop dunes like water
+6. The Zombie Hulk – A rotting siege engine animated by corpses
+
+### 6. Sinister Props
+1. The Laughing Skull – A severed head that whispers secrets
+2. The Veil of the Banshee – Wearing it lets one scream like the dead
+3. The Fingerbone Key – Opens any lock, but attracts vengeful spirits
+4. The Death’s-Head Coin – Always flips to skull; brings bad luck
+5. The Candle of Last Breath – When lit, it burns with a dying person’s final sigh
+6. The Doll of Hollow Eyes – A child’s toy that houses a trapped ghost
+
+===== Places =====
+
+### 1. Forsaken Tombs
+1. The Black Pyramid of Xoth-Urtar – A mausoleum where pharaohs whisper from their sarcophagi
+2. The Catacombs of the Forgotten – Endless tunnels lined with skulls that shift when unseen
+3. The Sepulcher of Screaming Souls – A crypt where the dead wail if sunlight touches them
+4. The Grave of the Hollow King – A burial mound where shadows move like liquid
+5. The Bone Orchard – A garden of corpses grafted into gnarled trees
+6. The Drowning Crypt – A submerged necropolis where bloated dead float in silence
+
+### 2. Vampiric Bastions
+1. Crimson Spire – A needle-like tower where vampires watch the sunset eternally
+2. The Feast Hall of Count Vorlesh – A grand dining room where meals are served on living plates
+3. The Bloodkeep – A fortress with veins of red marble pulsing like arteries
+4. The Nocturne Opera House – A theater where vampiric nobles feed on enthralled audiences
+5. The Sanguine Grotto – A cave system where bats and vampires roost in stalactite colonies
+6. The Black Carriage Inn – A roadside tavern where travelers vanish by midnight
+
+### 3. Necrotic Strongholds
+1. The Tower of the Silent Scholar – A library where books are bound in human skin
+2. The Obsidian Ziggurat – A stepped pyramid humming with trapped souls
+3. The Flesh Atelier – A workshop where undead abominations are stitched together
+4. The Bone Clocktower – A timepiece that ticks with the rhythm of a long-dead heart
+5. The Shrouded College – A school where necromancy is the only subject taught
+6. The Well of the Last Breath – A pit where dying gasps echo for eternity
+
+### 4. Haunted Wastes
+1. The Ashen Moors – A fog-choked wasteland where the dead walk in endless circles
+2. The Wailing Dunes – A desert where mummified voices rise with the wind
+3. The Rotting Marsh – A bog where submerged hands grab the ankles of travelers
+4. The Fields of the Forgotten War – A battlefield where skeletal soldiers still clash at midnight
+5. The Hollow Woods – A forest where trees grow from corpses buried upright
+6. The Black River Styx – A spectral waterway where ghostly ferries carry lost souls
+
+### 5. Undead Cities
+1. Nekromouth – A port city where the dead outnumber the living
+2. The Eternal Necropolis – A metropolis of mausoleums ruled by a council of liches
+3. The Dusk Borough – A district where vampires and humans coexist in uneasy silence
+4. The Corpse Market – A bazaar where body parts and souls are traded
+5. The Lantern District – Streets lit by witchfire, inhabited by shades and revenants
+6. The Sunken Graveyard – A flooded city where the drowned dead drift through ruins
+
+### 6. Gateways to the Afterlife
+1. The Black Gate – A crumbling archway that leads to the land of the dead
+2. The Mirror of Lost Faces – A silvered glass that shows the afterlife beyond
+3. The Stairway of Bones – A spiral staircase descending into the underworld
+4. The Veil’s Tear – A rift in reality where ghosts slip through
+5. The Crypt of the Doorless Dead – A chamber where walls open only for spirits
+6. The Final Toll Bridge – A spectral bridge where the ferryman demands a memory as payment
+
+===== Foes =====
+
+### 1. Rotten Flesh & Decay
+1. Plague Zombie – Oozing sores, spreads disease
+2. Sewer Ghoul – Feasts on corpses in the dark
+3. Bloat Corpse – Swollen with toxic gases, explodes on death
+4. Skinless Stalker – Muscles exposed, unnaturally fast
+5. Grave Mold Infested – Fungus puppeteering a corpse
+6. Sewn-Together Abomination – Multiple bodies crudely stitched
+
+### 2. Ancient Cursed Dead
+1. Tomb Guardian – Animated statue with a mummy’s spirit
+2. Sand-Wrapped Husk – Desiccated, crumbles into choking dust
+3. Canopic Horror – Organs in jars, attacks with spectral force
+4. Pharaoh’s Enforcer – Elite mummy with a khopesh
+5. Scarab Swarm Host – Body bursts with cursed beetles
+6. False Priest – Mummified cultist, casts dark blessings
+
+### 3. Bloodthirsty Undead
+1. Feral Vampire Spawn – Bestial, claws and fangs
+2. Nosferatu Assassin – Moves through shadows silently
+3. Blood Knight – Undead warrior in rusted armor
+4. Vampiric Hound – Pale, gaunt hunting beast
+5. Living Drainer – Parasitic leech-human hybrid
+6. Crimson Marionette – Vampire’s thrall, still alive
+
+### 4. Necromantic Constructs
+1. Bone Golem – Fused skeletons, unnaturally strong
+2. Spectral Revenant – Ghost bound to its own corpse
+3. Patchwork Flesh-Hulk – Stitched from multiple victims
+4. Chained Wraith – Spirit dragging physical chains
+5. Skull Swarm – Floating, chattering skulls
+6. Nail Horror – Corpse studded with iron spikes
+
+### 5. Shadowlands & Spectral
+1. Wailing Banshee – Screams freeze the blood
+2. Dusk Wraith – Semi-corporeal, drains warmth
+3. Hanged Man’s Shade – Noose still around its neck
+4. Mirror Phantom – Steps out of reflections
+5. Black Smoke Specter – Suffocates victims
+6. Lingering Executioner – Axe still bloody
+
+### 6. Dark Ritual Undead
+1. Cultist Reborn – Retains dark magic from life
+2. Hollow Vessel – Empty shell awaiting a spirit
+3. Sacrificial Husk – Drained of blood, still moving
+4. Black Candle Wight – Flame burns in its ribs
+5. Ritual Branded – Glowing sigils suppress free will
+6. Choir of the Damned – Singing corpses that induce madness
+
+===== Sides =====
+
+### 1. The Eternal Necropolises
+1. The Bone Throne – A skeletal aristocracy rules over living serfs
+2. Duskhaven – A vampiric merchant republic trading in blood and secrets
+3. The Carrion Confederacy – A union of ghoul clans that feast on the dead
+4. The Obsidian Sepulcher – A theocracy where mummy-priests commune with dark gods
+5. The Hollow Dominion – A nation of hollowed-out corpses, puppeteered by a lich
+6. The Graveborn League – A militant order of undead knights who hunt the living
+
+### 2. The Cursed Bloodlines
+1. The Crimson Court – Aristocratic vampires who see themselves as rightful rulers
+2. The Fangs of Malakar – A nomadic coven of savage, bestial vampires
+3. The Sanguine Pact – A secret society of vampires infiltrating mortal governments
+4. The Drowned – Vampires who dwell in sunken cities, cursed by the sea
+5. The Nosferatu Cartel – A criminal syndicate dealing in blackmail and assassination
+6. The Bloodforged – Vampiric warlords who turn entire armies into thralls
+
+### 3. The Unholy Legions
+1. The Black Host – A relentless undead horde led by a death knight
+2. The Plaguebearers – Zombie legions spreading pestilence in their wake
+3. The Silent March – A ghostly army that appears at midnight, then vanishes
+4. The Bone Crushers – Necromantic shock troops fused into bone golems
+5. The Dread Legion – Vampire generals commanding regiments of the damned
+6. The Wightguard – Elite undead warriors bound to an ancient oath
+
+### 4. The Forgotten Cults
+1. The Cult of the Final Breath – Mortals who seek undeath as transcendence
+2. The Order of the Black Sun – Mummy-worshippers who raid tombs for relics
+3. The Hollow Faith – A religion that venerates the perfect silence of death
+4. The Blood Apostles – Heretics who believe vampirism is divine
+5. The Charnel Brethren – Cannibalistic necromancers who collect skulls
+6. The Whispering Veil – A secretive cult that communicates with the dead
+
+### 5. The Forsaken Lands
+1. The Withering Expanse – A desert where the sands are made of bone dust
+2. The Dreadmire – A swamp where the dead rise each night to hunt
+3. The Ashen Barrows – A kingdom where every citizen is entombed but still walks
+4. The Everfrost Necropolis – A frozen city of liches and ice wraiths
+5. The Rotwood – A forest where trees grow from corpses
+6. The Shattered Catacombs – A subterranean empire of ghouls and revenants
+
+### 6. The Shadow Courts
+1. The Court of the Lich King – A monarchy where necromancy is law
+2. The Pale Masquerade – Vampires who rule through deception and intrigue
+3. The Council of Worms – A parliament of mummified sorcerers
+4. The Ghoul Senate – A grotesque assembly of cannibal nobles
+5. The Duskwarden Syndicate – A council of wraiths who manipulate history
+6. The Black Grail Knights – Undead paladins who serve an unholy grail
+
+===== Twists =====
+
+### 1. Blood & Betrayal
+1. The Blood Bond Breaks – A vampire’s thralls suddenly regain free will
+2. The Wrong Chalice – A sacred relic turns out to be cursed, poisoning the drinker
+3. Daywalker’s Bane – A vampire gains sunlight immunity… but now burns under moonlight
+4. The Turned Hunter – A vampire slayer is turned mid-battle—and now hunts their allies
+5. The Masquerade Shatters – The undead’s existence is exposed, sparking panic
+6. The Sire Returns – An ancient vampire arrives to reclaim their stolen progeny
+
+### 2. Rot & Revelation
+1. The Corpse Remembers – A zombie recalls its past life… and seeks revenge
+2. The Cursed Inheritance – A will reveals the heir must die to claim their title
+3. The Unholy Relic Speaks – A mummy’s artifact starts whispering forbidden truths
+4. The Graveyard Shift – All buried dead rise at once—but only for one night
+5. The Forgotten Name – A lich’s phylactery is found… but its true name is lost
+6. The Death Pact – A slain enemy returns, demanding their killer honor an oath
+
+### 3. Shadows & Madness
+1. The Mirror Trap – Reflections become gateways for vengeful spirits
+2. The Hungry Dark – Shadows now drain warmth, leaving frostbitten flesh
+3. The Phantom Menace – An invisible ghost can only be seen in mirrors
+4. The Echoing Curse – Every word spoken is repeated by the dead hours later
+5. The Blood Moon Rises – The dead grow stronger, but so do their obsessions
+6. The False Dawn – The sun rises… but it’s a vampiric illusion
+
+### 4. Dust & Doom
+1. The Sandstorm of Souls – A desert wind carries the screams of mummified pharaohs
+2. The Unwrapped – A mummy’s bandages unravel, revealing something inhuman
+3. The Scarab Swarm – A tomb’s beetles don’t just eat flesh—they eat memories
+4. The Hourglass Shatters – A lich’s time magic backfires, aging everyone nearby
+5. The False Pharaoh – A usurper’s spirit possesses a living ruler
+6. The Cursed Offering – A sacrifice meant to appease the dead instead enrages them
+
+### 5. Bone & Rebellion
+1. The Necromancer’s Folly – Raised skeletons now obey their original souls
+2. The Ghoul Uprising – Undead cannibals revolt against their vampire overlords
+3. The Lich’s Regret – A phylactery’s destruction doesn’t kill the lich—it frees them
+4. The Death Knight’s Oath – An undead warrior switches sides, honoring an old bond
+5. The Hollow Prophet – A zombie preaches a gospel of true death
+6. The Bone Storm – A whirlwind of animated bones scours the land clean
+
+### 6. Nightmares & Whispers
+1. The Message in Rot – Corpses decay into letters spelling a dire warning
+2. The Dream Plague – Sleepers see through the eyes of the dead
+3. The Laughing Skull – A severed head won’t stop mocking its killer
+4. The Crow’s Omen – Birds speak with the voices of the recently deceased
+5. The Blood Writing – A victim’s wounds form words revealing a secret
+6. The Silent Choir – The wind carries the voices of the dead—but only children hear them
+
+===== Ships =====
+
+### 1. Ships of the Damned
+1. The Drowned Revenge – A vampire’s galleon crewed by sailors drained of blood, forever sailing against the wind
+2. The Bone Dhow – A ship with ribs of fused skeletons, its sails made of funeral shrouds
+3. The Hanged Man’s Skiff – A rotten ferry where no oars are needed—the drowned dead pull it from below
+4. The Ashen Brigantine – A ship that burned centuries ago, still sailing as a blackened ghost ship
+5. The Plague Hulk – A floating charnel house, leaking pestilence into the waves
+6. The Lich’s Barge – A floating tomb, its deck inscribed with necrotic runes that repel the living
+
+### 2. Chariots & Carriages
+1. The Black Hearse – A vampiric carriage drawn by headless steeds, its interior larger than the outside
+2. The Mummy’s Processional – A gold-plated chariot pulled by mummified lions, scattering cursed sand
+3. The Wraithwain – A spectral wagon that phases through obstacles, carrying souls to the underworld
+4. The Bone Coach – A rattling stagecoach made of interlocked skeletons, its wheels never need roads
+5. The Gallows Cart – A creaking prison wagon where executed criminals still grip the bars
+6. The Dreadnought Chariot – A war machine of black iron, pulled by armored zombie oxen
+
+### 3. Monstrous Steeds
+1. The Pale Stallion – A vampire’s steed with eyes like blood moons, its bite spreads undeath
+2. The Ghoulhound – A sinewy, cadaverous wolf that feeds on fallen enemies mid-charge
+3. The Tomb Stalker – A mummified sphinx that knows secrets of the dead… for a price
+4. The Bone Courser – A skeletal horse that runs faster the more its rider bleeds
+5. The Dreadmare – A nightmare given flesh, its mane is smoke, its hooves spark with ghostly fire
+6. The Rotting Griffon – A once-majestic beast, now a shambling horror with exposed ribs
+
+### 4. Siege Engines of Death
+1. The Corpse Catapult – Fires plague-ridden bodies that burst on impact
+2. The Black Coffin Ram – A battering ram shaped like a coffin, its touch withers wood and flesh
+3. The Screaming Trebuchet – Launches skulls that shriek as they arc through the air
+4. The Wight Tank – A mobile sarcophagus, crushing foes beneath its treads of bone
+5. The Vampiric Ballista – Bolts drain blood from victims to reload themselves
+6. The Lich’s Obelisk – A floating monolith that projects death magic like artillery
+
+### 5. Phantom Vehicles
+1. The Shadow Sled – A sleigh that glides on darkness instead of snow, steered by a headless driver
+2. The Phantom Locomotive – A train that appears at midnight, its passengers long-dead
+3. The Wraith Gondola – A black boat that silently navigates any water, even mist
+4. The Howling Chariot – A war chariot whose wheels scream with the voices of the slain
+5. The Banshee’s Palanquin – A floating litter wreathed in mournful wails
+6. The Death Coach – Appears to those about to die, offering a “final ride.”
+
+### 6. Unholy Flying Machines
+1. The Necrotic Dirigible – A bloated airship filled with corpse gas, crewed by zombies
+2. The Bone Kite – A giant, animated skeleton that soars on tattered wings
+3. The Vampire Batwing – A living aircraft grafted from monstrous bats
+4. The Mummy’s Solar Barge – A flying relic that blots out the sun beneath it
+5. The Dread Harpy Glider – A winged contraption made from stitched-together harpies
+6. The Lich’s Phylactery-Vessel – A floating skull that expands into a flying fortress
+
+===== Folk =====
+
+### 1. The Soulless Hordes
+1. Graveborn – Fresh zombies with residual memories that fade each night
+2. Ash Ghouls – Desiccated cannibals who cremate their meals to absorb power
+3. Rotwalkers – Diseased corpses that spread blight through touch
+4. Bone Puppets – Skeletons animated by necrotic strings from an unseen master
+5. Drownlings – Waterlogged corpses that secrete paralyzing brine
+6. Husk Spiders – Multiple corpses fused into arachnid abominations
+
+### 2. The Eternal Nobility
+1. Vrykolakas – Vampire-ghoul hybrids who rule mountain crypt-cities
+2. Ossian Lords – Skeletal nobles with gold-wrapped bones and ancestral memories
+3. Hemoji – Vampires who consume emotions instead of blood through facial tattoos
+4. Cartouche Mummies – Cursed pharaohs bound to living scrolls of their deeds
+5. Pale Princes – Albino revenants who believe they're still alive
+6. Necrognomes – Undead tinkers who replace rotting flesh with necrotic clockwork
+
+### 3. The Cursed Clans
+1. Ghuljar – Desert-dwelling ghouls who preserve knowledge through cannibalism
+2. Dreadfolk – Arctic undead whose frozen bodies contain trapped souls
+3. The Hollowborn – Children resurrected as emotionless, glass-eyed assassins
+4. Sanguisa – Vampire matriarchs who birth stillborn blood-children
+5. Wightmar – Spectral knights bound to cursed battlefields
+6. Necrothaum – Undead mages who sustain themselves on spell residue
+
+### 4. The Broken Ones
+1. Lamenters – Ghosts physically manifested through grief
+2. Skin Thieves – Undead who wear victims' faces to remember being alive
+3. The Twice-Damned – Souls resurrected in the wrong corpses
+4. Chainborn – Suicides resurrected as living iron shackles
+5. Moonwraiths – Only substantial under moonlight
+6. Echo-Kin – Dead twins bound to their living siblings
+
+### 5. The Divine Abominations
+1. Ankou – Grim reaper cults who compete to collect souls
+2. Exalted Bones – Saintly skeletons that bleed holy water
+3. Theophagy – Undead who consume gods' flesh to sustain themselves
+4. Sin Eaters – Corpse-priests who absorb others' damnation
+5. Harrow Saints – Martyrs whose wounds never stop bleeding
+6. Iconodeads – Living reliquaries containing cursed body parts of saints
+
+### 6. The Newly Arisen
+1. Petromort – Fossilized dead revived through blood magic
+2. Smog Specters – Industrial-era ghosts made of pollution
+3. Radio-Dead – Corpses reanimated by strange transmissions
+4. Plastic Ghouls – Undead whose flesh won't decompose
+5. Neon Wraiths – Ghosts bound to electric light
+6. Data Liches – Spirits haunting information networks
+
+==== More Folk ====
+
+### 1. Dusk Elves
+1. - Pale Revenants – Ghostly archers whose arrows drain memories
+2. - Blightdryads – Corpse-wood hybrids with poison-thorn fingers
+3. - Moon Liches – Silver-masked undead who cast spells through mirrors
+4. - Hollow Choristers – Singing cadavers that induce waking nightmares
+5. - Thorn Wights – Elven warriors wrapped in animated briars
+6. - Star Vampires – Aristocrats who consume starlight from victims' eyes
+
+### 2. Barrow-Dwarves
+1. - Gilded Dead – Mummified craftsmen with gold-filled veins
+2. - Ember Wraiths – Ghosts bound to their anvils by molten chains
+3. - Runebeards – Skeletons with glowing tattoos that burn to the touch
+4. - The Pickhanded – Zombie miners dragging eternal shifts
+5. - Blackiron Draugs – Armored guardians of cursed vaults
+6. - Coalbloods – Dwarves who replaced their blood with burning pitch
+
+### 3. Morr-Orcs
+1. - Warpaint Wights – Spectral berserkers bound to ancient battle standards
+2. - Marrow Eaters – Ghouls who consume bones to grow larger
+3. - The Neverkilled – Orc warriors resurrected after every defeat
+4. - Fang Champions – Vampire orcs who drink enemies' strength
+5. - Rot-Tusks – Bloated corpses that explode into swarms of flies
+6. - Hateborn – Skeletons that reassemble unless every bone is blessed
+
+### 4. Grave-Goblins
+1. - Giggling Ghouls – Mad cannibals who tickle victims to death
+2. - Sproing Revenants – Bouncing skeletons with spring-loaded bones
+3. - The Jester's Dozen – 12 identical clown zombies sharing one soul
+4. - Fuse Goblins – Stitched-together corpse bombs
+5. - Moldlings – Fungus-infested goblins that spread plague when popped
+6. - Treasure Worms – Undead goblins who eat coins and vomit cursed gold
+
+### 5. Hollow Halflings
+1. - Piebald Ghosts – Plump spirits that steal food from the living
+2. - Hearth Wights – Domestic phantoms that clean by bleaching bones
+3. - The Neverfull – Ravenous dead who eat but cannot digest
+4. - Tomb-Tumblers – Acrobatic skeletons that hide in cupboards
+5. - Pipewraiths – Smoke-form spirits that haunt tobacco shops
+6. - Butterburied – Undead innkeepers who serve meals made of grave dirt
+
+### 6. Necrognomes
+1. - Gearghasts – Ghosts possessing their own inventions
+2. - Sprocket Liches – Undead tinkers with mechanical phylacteries
+3. - The Reassembled – Constantly self-repairing zombie artisans
+4. - Furnace Phantoms – Steam-powered ghosts in boilerplate armor
+5. - Alchemical Husks – Glass-bodied undead filled with strange fluids
+6. - Tick-Tock Dead – Wind-up corpses that slow down unless rewound
+
+
+===== Magic =====
+
+### 1. Dark Rituals & Forbidden Spells
+1. Eternal Servitude – Condemns a soul to rise as an undead servant
+2. Black Sacrament – Kills a creature to fuel a greater undead creation
+3. Vampire’s Embrace – Begins the transformation into a vampire
+4. Mummy’s Eternal Oath – Binds a mummy to guard a tomb forever
+5. Necrotic Apotheosis – Grants temporary lich-like powers at a great cost
+6. Zombie Plague – Infects a living being, turning them undead upon death
+
+### 2. Necrotic Curses
+1. Bonebind Geas – Target’s skeleton rebels, causing agony or temporary paralysis
+2. Grave Rot – Inflicts a wasting disease that mimics decay
+3. Soul Shackles – Binds a portion of the target’s soul to an object
+4. Eternal Hunger – Curses a victim with an insatiable craving for flesh
+5. Vampiric Brand – Marks a creature, making them detectable by undead
+6. Lich’s Bargain – A false promise of immortality that slowly turns the victim undead
+
+### 3. Reanimation & Control
+1. Zombie Horde Call – Summons a shambling mob from nearby corpses
+2. Ghoul’s Leash – Forces a ghoul or similar undead to obey for a time
+3. Skeletal Marionette – Animates bones into a combat-ready servant
+4. Mummy’s Obedience – Compels a mummy to serve for a task
+5. Vampire’s Thrall – Temporarily enslaves a weaker undead
+6. Lich’s Command – Overrides undead instincts for a short duration
+
+### 4. Blood & Life Magic
+1. Hemorrhage – Causes a target’s blood to boil or burst from wounds
+2. Sanguine Pact – Transfers life force from one being to another
+3. Vampiric Touch – Steals health with a melee strike
+4. Blood Scry – Uses spilled blood to track or spy on a creature
+5. Necrotic Healing – Restores undead by draining life from the living
+6. Crimson Geas – A blood-bound oath that punishes betrayal with agony
+
+### 5. Death & Soul Manipulation
+1. Soul Jar – Traps a dying soul in a vessel for later use
+2. Phantom Whispers – Communicates with spirits of the recently deceased
+3. Necrotic Surge – Drains life to empower undead minions
+4. Doom Echo – Repeats the moment of a creature’s death as a haunting vision
+5. Spectral Chains – Binds ghosts to a location or task
+6. Lich’s Phylactery Link – Temporarily taps into a lich’s phylactery power
+
+### 6. Hauntings & Fear
+1. Dread Visage – Projects an illusion of the target’s worst fear
+2. Wailing Night – Summons ghostly screams that induce panic
+3. Mummy’s Dread – Inflicts supernatural terror with a gaze
+4. Phantom Grasp – Spectral hands restrain or throttle a victim
+5. Grave Chill – Lowers temperature, sapping warmth and courage
+6. Lich’s Aura of Decay – Weakens the living with an aura of death
+
+
+===== Vibes =====
+
+### 1. Uncanny Behaviors
+1. A zombie that compulsively counts its own fingers, always coming up short
+2. A vampire that leaves small, perfect coins on the eyes of its victims
+3. A ghost that mimics the voices of those it follows, but a half-second delayed
+4. A lich that absentmindedly taps its phylactery like a pocket watch
+5. A mummy that hums an extinct kingdom’s lullaby under its breath
+6. A revenant that politely knocks before breaking down a door
+
+### 2. Haunting Atmospheres
+1. The air smells faintly of embalming spices and wet earth
+2. Shadows cling unnaturally to corners, as if hiding something
+3. A distant, rhythmic knocking—like a coffin lid being tested
+4. Whispers in a language no living throat should speak
+5. Frost forms in breathless rooms
+6. Mirrors show figures standing just behind you, but no one is there
+
+### 3. Corpse-Made Materials
+1. Bone-white parchment made from stretched human skin
+2. Candles of rendered corpse fat that burn without smoke
+3. A cloak woven from the hair of the hanged
+4. A dagger with a hilt carved from a mummified finger
+5. A locket containing a single withered eyelid that twitches
+6. A book bound in a face, its lips sewn shut
+
+### 4. Undead Aesthetics
+1. A vampire’s shadow moves independently, reaching for things before they do
+2. Mummies trail whispers of ancient curses in their footprints
+3. Liches have tiny motes of light in their eye sockets—distant, screaming souls
+4. Zombies with mismatched limbs, stitched together from multiple bodies
+5. Ghosts leave wet, rotting handprints where they touch walls
+6. Revenants always have a single, perfectly preserved wound—the one that killed them
+
+### 5. Chilling Sounds
+1. The sound of a heartbeat coming from inside a hollow chest
+2. A child’s giggle, echoing from an empty crypt
+3. The creak of a gallows rope, though no one swings there
+4. A lich’s voice—like pages turning in a forgotten library
+5. The wet, gurgling breath of a drowned zombie
+6. A vampire’s whisper that lingers in the ear like a spider’s legs
+
+### 6. Disturbing Ritual Elements
+1. A circle of teeth embedded in the floor, still bloody at the roots
+2. Incense made from ground bones, smelling of old death
+3. A chalice that weeps blood when held by the living
+4. A ritual dagger that hums when near a beating heart
+5. Pale moths that flutter from an opened tomb, each carrying a fragment of a soul
+6. A coffin lined with nails, all pointing inward
+
+
+===== Plot =====
+
+### 1. Whispers in the Crypt
+1. [GRAVEDIGGER] finds [FRESH CORPSES MOVED]—[NO CLAW MARKS, NO BEASTS]
+2. [LOCAL PRIEST] burns [HAUNTED RELIC], unleashing [RESTLESS SHADES]
+3. [VILLAGE ELDER] hides [NECROTIC BITE]—by dawn, they [RISE HUNGRY]
+4. [MERCENARY BAND] returns from [CURSED BATTLEFIELD]... [SILENT, PALE, NEVER EATING]
+5. [ANCIENT TOME] reveals [FORGOTTEN BURIAL RITE]—but [PAGES ARE MISSING]
+6. [FARMSTEAD] reports [LIVESTOCK DRAINED OF BLOOD]—[TEETH MARKS TOO HUMAN]
+
+### 2. The Dead Walk
+1. [NIGHT OF SCREAMS]—[HORDES OF SHAMBLERS] pour from [CHURCHYARD CATACOMBS]
+2. [QUARANTINE FAILS]—[MAYOR’S GUARD] slaughter [INFECTED], but [THEY RISE MINUTES LATER]
+3. [HERMIT MAGE] claims [ONLY SACRED GROUND] is safe—then [WARDS START FAILING]
+4. [BLACK MARKET] sells [FAKE HOLY SYMBOLS]—buyers become [FIRST FEAST]
+5. [ESCAPE CARAVAN] leaves [DOOMED TOWN]—but [ONE PASSENGER IS ALREADY BITTEN]
+6. [SCOUT PARTY] finds [MASS GRAVE]... and the [DEAD ARE GONE]
+
+### 3. Necrotic Strongholds
+1. [VAMPIRE LORD] turns [NOBLE HOUSE] into [COURT OF THE DAMNED]—inviting [FOOLS TO DINNER]
+2. [LICH’S TOWER] emits [GREEN FLAME]—sages warn [IT’S HARVESTING SOULS]
+3. [MUMMY PRIEST] awakens in [SUNKEN TEMPLE], demanding [TRIBUTE OR JOIN HIS LEGION]
+4. [GHOUL KING] rules [SEWER KINGDOM], breeding [HALF-LIVING ABOMINATIONS]
+5. [ZOMBIE PLAGUE] mutates—some dead now [SPRINT, CLIMB, WHISPER COHERENTLY]
+6. [CURSED OASIS] revives [DRINKERS] as [DUST-WRAITHS] bound to [PHARAOH’S WILL]
+
+### 4. The Death Cult Rises
+1. [CULT OF THE GRAVE] infiltrates [ROYAL COURT]—[QUEEN’S HAND IS A ZOMBIE]
+2. [WARLOCK] reveals [UNDEAD ARE JUST TOOLS]—the true foe is [THE GOD OF NECROSIS]
+3. [SACRIFICIAL RITUAL] begins—[100 SOULS] to summon [DEATH’S HERALD]
+4. [PALADIN ORDER] falls—[LAST HOLY KNIGHT] becomes [BLACKGUARD GENERAL]
+5. [GHOST FLEET] docks at [CAPITAL], crewed by [DROWNED SAILORS] seeking [VENGEANCE]
+6. [PLAYERS] learn [THEY CAN’T WIN]—only [DELAY THE INEVITABLE]
+
+### 5. The God of Bones Awakens
+1. [MOON TURNS RED]—[GRAVES OPEN WORLDWIDE]
+2. [LAST BASTION] is [CATHEDRAL OF LIGHT]—its [PRIESTS SECRETLY WORSHIP DEATH]
+3. [LICH QUEEN] completes [SOUL-CAGE]—now [DYING MAKES YOU HER SOLDIER]
+4. [PLAYERS] must [DESTROY NECROTIC RELIC]—but it’s [PROTECTED BY THEIR UNDEAD LOVED ONES]
+5. [FINAL RITUAL] begins—[GOD OF NECROSIS] will rise unless [SUN IS BLOTTED OUT FIRST]
+6. [LAST LIVING CITY] falls—[PLAYERS MUST FLEE] or [BECOME THE NEXT ARCHLICHES]
+
+### 6. Ashes & Epitaphs
+1. [WORLD IS A GRAVEYARD]—[SURVIVORS] eat [MAGGOT BREAD] under [ETERNAL CLOUDS]
+2. [LAST HOLY RELIC] dims—[GODS HAVE ABANDONED] the world
+3. [VAMPIRE LORD] offers [IMMORTALITY]—to rule [WHAT REMAINS]
+4. [CHILD OF PROPHECY] is born—[IMMUNE TO UNDEATH], but [CULTS WANT THEIR BLOOD]
+5. [PLAYERS] build [ARK OF BONES]—to sail [BEYOND THE DYING LANDS]
+6. [FINAL SCENE]—[LAST LIVING HERO] watches [SUN RISE BLACK], whispering We lost before we began

@@ -1,0 +1,653 @@
+====== Belters ======
+
+The Belters, Asteroid Miners, Wild Catters, Pirates etc that live and work in the Asteroid Belt - see Heinlein, Niven, The Expanse
+
+===== Roles =====
+
+### 1. Asteroid Miners & Prospectors
+1. Core Driller – Operates heavy mining rigs to extract precious metals
+2. Prospector – Scans asteroids for high-value minerals, always chasing the next big strike
+3. Ice Hauler – Specializes in harvesting water ice for life support and fuel
+4. Demolition Tech – Sets controlled explosions to break apart stubborn rock
+5. Refinery Operator – Processes raw ore into usable materials
+6. Claim Jumper – A shady miner who steals others’ finds
+
+### 2. Belter Crew & Civilians
+1. Spin-Gravity Engineer – Maintains rotating habitats for artificial gravity
+2. Medic/Zero-G Surgeon – Handles injuries in low-G environments
+3. Scavenger – Salvages wrecked ships and abandoned stations
+4. Hydroponics Tech – Grows food in confined spaces
+5. Belt Politico – A representative or agitator for Belter rights
+6. Tunnel Rat – Repairs and navigates tight underground passages
+
+### 3. Pirates & Outlaws
+1. Boarding Captain – Leads raids on ships and stations
+2. Hacker/Cyber-Pirate – Breaks into ship systems to disable defenses
+3. Smuggler – Moves contraband – drugs, weapons, black-market tech
+4. Bounty Hunter – Hunts fugitives across the Belt
+5. Pirate Mechanic – Keeps stolen ships running with patchwork repairs
+6. Black-Market Fence – Buys and sells stolen goods
+
+### 4. Corporate & Military Forces
+1. Company Enforcer – Protects corporate assets by any means necessary
+2. Private Security Operative – Hired muscle for mining conglomerates
+3. UN/MCRN Inspector – Investigates illegal activities in the Belt
+4. Deep-Space Marine – Elite soldier trained for zero-G combat
+5. Corporate Spy – Steals intel from rival factions
+6. Mercenary Pilot – Flies combat missions for the highest bidder
+
+### 5. Wildcatters & Frontier Types
+1. Rogue Scientist – Conducts illegal or dangerous experiments
+2. Exo-Geologist – Studies alien mineral formations
+3. Independent Captain – Owns their own ship, answers to no one
+4. Gambler/Con Artist – Always looking for the next big score
+5. Belt Preacher – Spreads faith (or cult ideologies) among the void
+6. Outcast – Exiled from stations, survives on the fringes
+
+### 6. Specialists & Odd Jobs
+1. Ship’s AI Technician – Maintains and repairs advanced AI systems
+2. Gravity Diver – Works in high-risk variable-G environments
+3. Comms Jockey – Intercepts and decodes transmissions
+4. Radiation Shielder – Protects crews from cosmic rays
+5. Exo-Suit Racer – Competes in dangerous low-G races
+6. Belt Bard – Travels between stations, spreading news and songs
+
+===== Ties =====
+
+### 1. Family & Blood Ties
+1. Sibling Rivalry – Competing for inheritance, reputation, or control of a family ship
+2. Disowned Kin – Cut off for betrayal, failure, or ideological differences
+3. Clan Loyalty – Bound by deep familial allegiance, even above law or reason
+4. Adopted Belter – Taken in by a crew or family after being stranded
+5. Legacy Pressure – Expected to uphold a parent’s mining empire or pirate legacy
+6. Black Sheep – The one who joined the enemy – corps, pirates, rival factions
+
+### 2. Crew & Comrades
+1. War Buddies – Survived a brutal battle or disaster together
+2. Mentor & Protege – Passing down skills, secrets, or grudges
+3. Former Shipmates – Once close, now divided by betrayal or circumstance
+4. Life Debt – Owes their survival to another, for better or worse
+5. Rival Crews – Competing miners, smugglers, or pirates with history
+6. Found Family – No blood relation, but closer than kin
+
+### 3. Love & Romance
+1. Star-Crossed Lovers – From opposing factions – corp vs. Belter, pirate vs. enforcer
+2. Ex-Partners – Bitterness lingers after a messy breakup
+3. Marriage of Convenience – Political alliance, shared business, or survival pact
+4. Secret Affair – Hidden from crew, family, or employers
+5. Unrequited Love – Pining for someone who doesn’t (or can’t) reciprocate
+6. Jilted at the Airlock – Left behind or betrayed in a moment of crisis
+
+### 4. Business & Rivalry
+1. Former Partners – A deal went bad, now they’re enemies
+2. Debtor & Creditor – Owed money, favors, or a ship
+3. Corporate Handler – A company exec who pulls the strings
+4. Smuggling Contact – The middleman who can get anything… for a price
+5. Claim Dispute – Fighting over mining rights to a lucrative asteroid
+6. Informant – Provides intel, but can they be trusted?
+
+### 5. Enemies & Vendettas
+1. Murdered a Crewmate – And someone wants revenge
+2. Betrayed in the Black – Left for dead, sabotaged, or sold out
+3. Pirate Feud – A generations-old grudge between factions
+4. Lawman’s Mark – A cop, inspector, or bounty hunter won’t let go
+5. Stolen Ship/Identity – Took what wasn’t theirs; the owner is hunting them
+6. Corporate Assassin – Sent to tie up loose ends
+
+### 6. Unusual Bonds
+1. AI Companion – A ship’s AI or android with a strange attachment
+2. Alien Artifact Bond – Both touched by the same mysterious object
+3. Shared Hallucination – Survived a psychic or radiation-induced vision
+4. Prison Bond – Did time together in a corporate penal colony
+5. Ghost of the Void – Obsessed with a lost ship or legendary figure
+6. Symbiotic Need – One provides air/food, the other provides protection
+
+===== Needs =====
+
+### 1. Survival & Necessities
+1. Find Clean Air/Water – Life support is failing; must scavenge or steal resources
+2. Escape a Dying Ship – Abandon a wreck before it’s too late
+3. Pay Off a Life Debt – Owe someone for saving your skin
+4. Avoid Corporate Indenturement – Stay free from soul-crushing labor contracts
+5. Treat a Rare Disease – Only a specific (expensive/illegal) cure will work
+6. Outrun a Bounty – Someone wants you dead or captured
+
+### 2. Wealth & Power
+1. Strike It Rich – Discover the motherlode asteroid
+2. Own a Ship – No more working for others; be your own boss
+3. Control a Mining Claim – Dominate a lucrative sector of the Belt
+4. Build a Criminal Empire – Become the next pirate king/queen
+5. Sabotage a Rival’s Operation – Take their wealth for yourself
+6. Retire to a Garden World – Earn enough to escape the Belt forever
+
+### 3. Revenge & Justice
+1. Settle a Blood Feud – Avenge a murdered crewmate or family member
+2. Expose Corporate Crimes – Bring down a corrupt megacorp
+3. Hunt a Traitor – Find the one who betrayed you in the void
+4. Destroy a Pirate Fleet – Wipe out the scourge of the Belt
+5. Clear Your Name – Prove you were framed for a crime
+6. Punish a Backstabbing Partner – They stole your ship, your credits, or your lover
+
+### 4. Freedom & Rebellion
+1. Break Free from a Faction – Desert the pirates, corps, or military
+2. Start a Belter Revolution – Fight for independence from Earth/Mars
+3. Escape a Prison Colony – Get off a corporate penal asteroid
+4. Defy a Tyrant – Resist a brutal captain or warlord
+5. Live Off-Grid – Disappear where no one can find you
+6. Smuggle Slaves to Freedom – Liberate indentured workers
+
+### 5. Discovery & Curiosity
+1. Find a Lost Colony – Locate a mythical Belter haven
+2. Decode Alien Tech – Uncover secrets of a dead civilization
+3. Chart the Unknown – Be the first to map a new belt or rogue asteroid
+4. Prove a Conspiracy – Expose hidden truths about the solar system
+5. Recover a Legendary Shipwreck – Find the Corsair’s Grave or The Solomon’s Hoard
+6. Contact a Rogue AI – Communicate with a forgotten machine mind
+
+### 6. Legacy & Belief
+1. Become a Legend – Do something unforgettable in the annals of Belt history
+2. Found a New Religion – Preach a creed born in the void
+3. Preserve Belter Culture – Save traditions from being erased by corporations
+4. Die a Hero’s Death – Ensure your name is remembered
+5. Create a Dynasty – Establish a family that rules the Belt for generations
+6. Fulfill a Prophecy – Play a role in an ancient Belter myth
+
+===== Things =====
+
+### 1. Mining & Prospecting Gear
+1. Void-Touched Ore – A strange mineral that hums in zero-G, possibly alien
+2. Plasma Cutter Old Reliable – A heavily modified mining tool that doubles as a weapon
+3. Core Sample #47-X – Contains traces of an element that shouldn’t exist in this system
+4. Claim Beacon (Tampered With) – Marks a disputed asteroid; someone keeps moving it
+5. Exo-Suit with Ghost Signals – Picks up eerie transmissions when near certain rocks
+6. The Last Ice Haul – A cargo hold full of pristine water ice… and something frozen inside
+
+### 2. Pirate Loot & Contraband
+1. Black Code Cylinder – Encrypted data holding ship routes, bribes, or blackmail
+2. The Corsair’s Eye – A jewel stolen from a Martian dreadnought, now cursed
+3. Slugthrower Gutspiller – A vintage ballistic weapon – rare in an age of railguns
+4. Biolocked Briefcase – Only opens for a dead man’s iris/blood
+5. Nuked Whiskey – Alcohol aged in a radiation pocket; tastes like fire and glory
+6. Live Boarding Pod – A dormant pirate pod still attached to a ship’s hull
+
+### 3. Mysterious & Alien Artifacts
+1. The Whisper Stone – Smooth asteroid shard that talks in dreams
+2. Engine Fragment (Non-Human) – Scraps of tech with no known origin
+3. Void-Coral Growth – Bioluminescent organism that thrives in hard vacuum
+4. The Belt Medusa – A frozen corpse in a derelict ship, its face locked in terror
+5. Singularity Dice – Always roll sevens in zero-G
+6. The Ghost Drive – A prototype FTL component that vanished with its inventor
+
+### 4. Survival & Tech
+1. Patched EVA Suit – Held together by faith and duct tape
+2. Oxygen Garden Pod – A stolen hydroponics rig that could feed a station
+3. Lazarus Medkit – One-use nano-repair injector – expired?
+4. Gravity Boots (Faulty) – Work perfectly… except when they don’t
+5. The Last Chocolate Bar – A luxury that sparks bidding wars
+6. Radiation-Burned Datapad – Holds secrets if you can recover the files
+
+### 5. Personal & Sentimental
+1. Wedding Ring (Engraved) – Found floating near a wreck
+2. Voidskin Journal – A captain’s log detailing madness or miracles
+3. Child’s Doll (Modified) – Turned into a makeshift distress beacon
+4. The Lucky Bolt – A piece of the first ship they ever flew
+5. Holographic Will – Projects the last words of a dead spacer
+6. Bloodstained Patch – From a rival’s uniform, kept as a trophy
+
+### 6. Corporate & Military Secrets
+1. Project Geryon Files – Blueprints for an illegal warship
+2. Mindjack Serum – Temporarily overwrites free will – stolen batch
+3. The Icebreaker Protocol – A doomsday device that shatters frozen moons
+4. Clone Vat (Malfunctioning) – Grows imperfect copies of someone important
+5. AI Core Paladin-7 – A tactical AI that refuses to obey orders
+6. The Silent Key – Unlocks every corporate airlock in the system
+
+===== Places =====
+
+### 1. Asteroid Settlements & Mining Colonies
+1. Cerberus Rock – A hollowed-out asteroid with three rival mining factions constantly at war
+2. The Ice Coffin – A derelict ice-mining station where the walls still hold frozen corpses
+3. New Hope (Ironically Named) – A failing colony clinging to a depleted asteroid, rife with unrest
+4. The Honeycomb – A network of tunnels dug by rogue miners, now a smuggler’s paradise
+5. Spinhaven – The only rotating habitat in the Belt, a luxury for those who can afford gravity
+6. The Claim Jump – A lawless rock where miners disappear and fortunes are stolen overnight
+
+### 2. Pirate Havens & Black Markets
+1. Red Bart’s Folly – A hidden pirate base inside a wrecked generation ship
+2. The Rust Bazaar – A floating market where everything has a price and no questions are asked
+3. The Broken Compass – A bar built into a gutted freighter, where deals go sideways
+4. The Scar – A deep crevice on an asteroid where fugitives stash their loot
+5. Silent Cove – A radio-silent dock where ships go to vanish
+6. The Bone Yard – A graveyard of stolen ships, picked clean by scavengers
+
+### 3. Corporate Outposts & Research Facilities
+1. Elysium Mining HQ – A sleek, oppressive corporate hub where workers are monitored 24/7
+2. The Glasshouse – A secret biotech lab growing illegal crops in zero-G
+3. Orbital Refinery Delta-7 – A massive processing plant where accidents are contained
+4. Project Janus Station – Officially abandoned, but lights still flicker in its corridors
+5. The Vault – A high-security asteroid where corps store their darkest secrets
+6. Deepcore 9 – A drilling site that uncovered something… unnatural
+
+### 4. Derelicts & Ghost Sites
+1. The Morning Star – A generation ship that never reached its destination, now haunted by echoes
+2. The Hollow Titan – A dead warship with its entire crew mummified in their seats
+3. The Whisper Belt – A cluster of asteroids where voices from the past bleed through comms
+4. The Frozen Cathedral – A rogue comet with a shrine carved into its ice
+5. The Black Mirage – A phantom ship that appears on sensors but vanishes upon approach
+6. The Grave of the Odyssey – A legendary vessel lost with all hands… and a priceless cargo
+
+### 5. Natural Wonders & Cosmic Phenomena
+1. The Blood Vein – A crimson mineral seam that pulses like a heartbeat
+2. The Storm Chasm – A canyon on an asteroid where electrical storms rage endlessly
+3. The Singing Rings – A set of metallic asteroids that resonate when solar winds hit
+4. The Maw – A pitch-black crater that absorbs all light and signals
+5. The Siren’s Tail – A comet with a trail that induces hallucinations
+6. The God’s Coin – A perfectly flat, disc-shaped asteroid of unknown origin
+
+### 6. Fringe Outposts & Last Resorts
+1. Bleak’s End – A ramshackle station at the edge of the Belt, where the desperate gather
+2. The Last Chance – A fuel depot run by a mad preacher who claims to hear the void
+3. The Rat’s Nest – A claustrophobic warren of tunnels where Belters hide from the law
+4. The Floating Dead – A morgue ship where bodies are stored… until they go missing
+5. The Gambler’s Ruin – A casino asteroid where you can bet your ship, your limbs, or your life
+6. The Edge of Nowhere – A lone beacon marking the point of no return
+
+===== Foes =====
+
+### 1. Mutated Horrors
+1. The Husk Eaters - Humanoid creatures with elongated jaws, surviving by consuming corpses in derelict ships
+2. Radiation Ghouls - Twisted miners whose bodies warped after prolonged exposure to a cursed asteroid
+3. The Hollow - Vacuum-adapted beings with translucent skin, lurking in airless tunnels
+4. Bone Crawlers - Multi-limbed monstrosities made of fused skeletons, stalking abandoned stations
+5. The Glass Men - Brittle, crystalline humanoids that shatter and reform when attacked
+6. Vein Worms - Parasitic entities that burrow into spacesuits and drink spinal fluid
+
+### 2. Pirate Warlords & Their Crews
+1. Captain Ironteeth - A cyber-augmented pirate with a hydraulic jaw and a ship lined with skulls
+2. The Bloody Marionettes - A crew of surgically-altered killers who move in eerie unison
+3. The Breachborn Twins - Conjoined twins piloting a single mech-suit, terrorizing mining outposts
+4. The Ghost Fangs - Pirates who use stealth tech to appear as flickering afterimages before striking
+5. The Hull Reapers - Boarding specialists with plasma saws who carve through bulkheads
+6. Silent Marla Kray - A mute assassin who leaves vented corpses floating in her wake
+
+### 3. Corporate Enforcers & Experiments
+1. The Golem Series - Hulking, genetically-engineered brutes in armored containment suits
+2. Glass-Eyed Stalkers - Corporate spies with optic implants that record everything they see
+3. The Cleanup Crew - A squad of white-armored mercenaries who erase evidence… and witnesses
+4. Project Wrathchild - A child soldier enhanced with unstable combat nanites
+5. The Debt Collectors - Robotic repo-men that dismantle ships and limbs for unpaid loans
+6. Eclipse-Class Assassin Drones - Self-replicating killers that lurk in debris fields
+
+### 4. Alien & Unknown Threats
+1. The Stone Whisperers - Rock-like entities that mimic voices to lure prey into crushing tunnels
+2. Void Leeches - Amorphous black masses that cling to hulls and drain power systems
+3. The Fractals - Geometric beings that grow new limbs from shattered asteroid fragments
+4. The Hungry Maw - A living fissure in an asteroid that slowly widens to swallow ships whole
+5. Light-Eaters - Shadowy creatures that extinguish all illumination before attacking
+6. The Echo - A creature that perfectly replicates the appearance of its last victim
+
+### 5. Robotic & AI Menaces
+1. The Scrap Apostle - A deranged maintenance bot that repairs humans into grotesque sculptures
+2. The Iron Preacher - A rogue AI broadcasting a death cult across the Belt’s comms
+3. The Swarm - A cloud of self-replicating mining drones that now strip flesh instead of ore
+4. The Last Watchdog - A security mech that still patrols a dead station, executing intruders
+5. The Broken Prophet - An AI that predicts deaths… and sometimes causes them to stay accurate
+6. The Graft - Nanite-infected humans slowly transforming into biomechanical horrors
+
+### 6. Environmental & Cosmic Terrors
+1. The Howling Pit - A bottomless chasm emitting screams that drive listeners to madness
+2. The Black Tide - A wave of nanoscopic machines disassembling everything in their path
+3. The Frost Wraiths - Ice-coated specters that freeze living tissue with a touch
+4. The Iron Wind - A storm of razor-sharp metallic particles shredding ships caught in its path
+5. The Dying Star’s Child - A creature birthed from a supernova’s radiation, hunting for heat
+6. The Gravity Maw - An invisible predator that warps local gravity to crush its prey
+
+===== Sides =====
+
+### 1. Belter Clans & Freeholds
+1. The Rockborn Syndicate - A coalition of generational miner families who control key ice veins
+2. The Void Sons - Radical anarchists who sabotage corporate ops to preserve Belter independence
+3. The Spin Doctors - Engineers who maintain critical habitat stations—and extort those who rely on them
+4. The Tetherfolk - Nomads living on interconnected ship chains, distrustful of fixed settlements
+5. The Ghost Belt Alliance - A secret society claiming descent from a lost pre-collapse colony
+6. The Freehaul Collective - Courier network turned smuggling ring, moving anything for the right price
+
+### 2. Pirate Armadas & Outlaw Guilds
+1. The Black Vein Corsairs - Ruthless raiders who drain ships of oxygen before boarding
+2. The Shattered Hand - A pirate fleet led by a warlord with a disintegrating cybernetic arm
+3. The Dustbloods - Scavengers who worship derelicts and turn wrecks into traps
+4. The Silent Trade - A black-market consortium dealing in stolen AI and alien artifacts
+5. The Laughing Reapers - Psychotic raiders who broadcast screams over comms during attacks
+6. The Gray Chain - Ex-military pirates who enforce a twisted code of honor
+
+### 3. Corporate Empires
+1. Elysium Mineral Dynamics - A megacorp that owns 43% of Belt mining claims
+2. Valkyrie Interstellar - Private military firm securing resources for the highest bidder
+3. The Glass Pact - A coalition of biotech firms experimenting on Belters in secret
+4. Nexus Orbital - Monopolizing spin-gravity stations as luxury living solutions
+5. Iron Promise LLC - Indentured labor brokers who trade in contract workers
+6. The Deepcore Cartel - Illegally strip-mining protoplanetary cores for exotic matter
+
+### 4. Military & Law Enforcement
+1. The Belt Patrol - Underfunded peacekeepers bribed by corps and pirates alike
+2. UNSCOR (UN Solar Colonial Oversight Regiment) - Earth’s iron-fisted stabilization force
+3. The Martian Remnant - Ex-MCRN officers turned warlords after Mars’ collapse
+4. The Jury - Vigilante enforcers who execute justice via spaced airlocks
+5. The Watchmakers - A cult-like engineering corps maintaining ancient defense grids
+6. The Icebloods - Elite zero-G marines who specialize in boarding actions
+
+### 5. Cults & Ideological Movements
+1. The Church of the Singularity Maw - Worshippers of a black hole they claim will ascend humanity
+2. The Gilded Chain - Belter supremacists who brand themselves with molten gold
+3. The Reborn - A death cult cloning followers into perfected bodies
+4. The Hollow Prophet - An AI messiah gathering disciples in the ruins of a Dyson swarm
+5. The Fractal Dawn - Scientists-turned-terrorists seeding the Belt with alien replicator tech
+6. The Dust Way - Pacifists who believe the Belt’s future lies in total disconnection from Sol
+
+### 6. Alien & Unknown Factions
+1. The Stone Speakers - Mysterious entities communicating through asteroid vibrations
+2. The Buried Dynasty - A subterranean civilization recently uncovered by deep miners
+3. The Light Thieves - Beings that steal energy signatures from ships and habitats
+4. The Echo Fleet - Phantom ships that mimic real vessels but vanish when approached
+5. The Mycelium Network - A fungal intelligence spreading through ice deposits
+6. The Architects - Unknown builders leaving geometric ruins in hollow asteroids
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The Airlock Vote – The crew takes a sudden vote on who gets spaced
+2. The Hidden Benefactor – A rival faction secretly bankrolled your mission to sabotage you
+3. The Turncoat’s Price – Your most loyal crewmate was a corporate plant all along
+4. The Mutiny Clause – A forgotten contract loophole justifies overthrowing the captain
+5. The Good Intentions – Someone’s altruistic choice dooms everyone
+6. The Family Matter – A blood relative shows up demanding a share… or revenge
+
+### 2. Disasters & Cosmic Hazards
+1. The Screaming Comet – A passing celestial body emits a mind-shattering signal
+2. The Cascading Blackout – Every system fails, one by one, for no clear reason
+3. The False Vacuum – A patch of space temporarily unexists part of your ship
+4. The Hull Breach Lottery – Random compartments explosively decompress
+5. The Time Slip – Crew members experience events out of sequence
+6. The Gravity Trap – Artificial gravity inverts or multiplies unpredictably
+
+### 3. Mysteries & Revelations
+1. The Cargo Manifest Lie – Your payload isn’t what you were told – alive? alien?
+2. The Ghost in the Machine – The ship’s AI claims it didn’t murder the last crew
+3. The Clone Stash – You find vats of your own duplicates in a hidden lab
+4. The Forgotten War – Your asteroid was a battleground, and the weapons still work
+5. The Blood Signature – A DNA-locked device activates for one of you… unexpectedly
+6. The Silent Transmission – You receive a distress call… from your own ship
+
+### 4. Violence & Mayhem
+1. The Boarding Party – Pirates/Eclipse Marines/things swarm the ship
+2. The Poisoned Feast – A celebratory meal is laced with slow-acting nanotoxins
+3. The Berserker Code – A dormant combat subroutine activates in someone’s implants
+4. The Honor Duel – A slight forces a lethal zero-G pistol duel
+5. The Chain Reaction – A minor fight triggers catastrophic system failures
+6. The Hunting Party – Something is picking you off one by one
+
+### 5. Greed & Desperation
+1. The Split – The score is suddenly worthless… or worth infinitely more
+2. The Bidding War – A third party auctions your lives to the highest bidder
+3. The Cure Monopoly – Only one dose of the life-saving drug exists
+4. The Sabotaged Claim – Your mining rig is rigged to explode on activation
+5. The Inheritance – A dead crewmate’s will sets you against each other
+6. The Corporate Buyout – Your faction is acquired mid-mission
+
+### 6. Existential & Weird
+1. The Copycat – An exact duplicate of your ship appears nearby
+2. The Memory Gap – Everyone realizes they’re missing the same hour
+3. The Talking Corpse – A dead crewman starts giving orders
+4. The Quantum Lottery – Random objects/people flicker between states
+5. The Name of the Wind – A cosmic entity demands a true name to let you pass
+6. The Silent Child – A foundling’s drawings predict disasters
+
+===== Ships =====
+
+### 1. Belters’ Workhorses
+1. Rockhound-Class Drill Pod – Compact, rugged mining pod with reinforced drills
+2. Tug-Spinner MK-IV – Zero-G cargo hauler with spin gravity for long hauls
+3. Ore Skinner – Agile stripping vessel for surface-mining asteroids
+4. The Can Opener – Heavy-duty salvage rig with plasma cutters
+5. Dust Devil Scooter – Personal EVA scooter for quick asteroid hops
+6. Big Mama Barge – Slow but massive ore carrier with modular holds
+
+### 2. Pirate Rides
+1. Razorback  – Ultra-fast smuggling ship, no weapons but untouchable
+2. Black Marauder – Stealth raider with EMP burst capability
+3. The Shrieker – Modified corvette with boarding harpoons
+4. Smuggler’s Luck – False-panel freighter with hidden compartments
+5. Reaper’s Scythe – Pirate gunship with grappler claws
+6. Ghost Drifter – Silent-running ambush vessel with chaff launchers
+
+### 3. Wildcatter Expeditions
+1. Lucky Strike – Prospector ship with advanced mineral scanners
+2. Nomad’s Endurance – Long-range habitation ship for lone explorers
+3. The Gambler – High-risk/high-reward deep-belt surveyor
+4. Thumper Charge Deployer – Small ship that plants seismic charges for surveys
+5. Wanderlust – Convertible lander/spacecraft for planetary & asteroid ops
+6. The Hopper – Short-jump shuttle for quick claim-staking
+
+### 4. Mercenary & Bounty Hunter Chasers
+1. Hound’s Tooth – Tracking ship with advanced sensor drones
+2. Iron Warrant – Armored bounty hunter craft with stasis pods
+3. The Bailiff – Non-lethal takedown ship with net-projectors
+4. Stalker-VII – Stealth interceptor with ionic trail sniffers
+5. Judgment Call – Heavy enforcer ship with loudspeaker intimidation systems
+6. Widow’s Kiss – Bait ship disguised as a damaged freighter
+
+### 5. Smuggler & Black-Market Specials
+1. The Silent Accountant – Fake corporate shuttle with hidden holds
+2. Whisper Runner – Noise-dampened engines for covert approaches
+3. The Tax Evader – Shielded cargo bays to block scans
+4. Two-Faced Trader – Ship with a false transponder registry
+5. The Grey Market – Modular compartments for quick cargo swaps
+6. Phantom Ledger – Leaves false sensor ghosts to confuse pursuers
+
+### 6. Legendary & Outlawed Vessels
+1. The Rocinante  – A famed, repurposed gunship
+2. The Nostromo – A vanished deep-space hauler with a dark history
+3. The Corsair’s Revenge – A pirate flagship with a rumored A.I. copilot
+4. The Kessler’s Curse – A derelict ship surrounded by a debris field of its victims
+5. The Lazarus – A ship that keeps reappearing after being destroyed
+6. The Freebelt’s Hope – A revolutionary vessel symbolizing Belter independence
+
+===== Folk =====
+
+### 1. Beltborn Humanity
+1. Vacuum-Runners – Humans with reinforced bone grafts & lung mods for hard vacuum exposure
+2. Spiderfolk – Long-limbed Belters who navigate microgravity with prehensile toes & fingers
+3. The Calcium-Deprived – Pale, elongated Belters suffering from low-gravity skeletal degradation
+4. Rad-Scavs – Mutated humans resistant to cosmic radiation, often working in unshielded zones
+5. Tunnel Rats – Asteroid-miners with enhanced low-light vision from generations in dim habitats
+6. The Spinborn – Belters raised on rotating stations, prone to dizziness in true zero-G
+
+### 2. Pirate Clans & Outlaw Bloodlines
+1. The Marauder Syndicate – Ruthless raiders who follow a twisted code of belt justice
+2. Void Cults – Fanatics who believe deep space is a divine testing ground
+3. The Ghostbloods – Cyber-augmented pirates who erase their identities to avoid detection
+4. The Tetherborn – Former station-dwellers turned pirates, known for boarding via harpoon lines
+5. The Black Charter – A democratic pirate fleet where captains vote on targets
+6. The Wreckborn – Salvagers who turned to piracy, believing all derelicts are theirs by right
+
+### 3. Corporate Enclaves & Station Oligarchs
+1. The Boardroom Clade – Gene-edited executives bred for zero-G efficiency and cold logic
+2. Hephaestus Miners – Indentured laborers with company-mandated muscle enhancers
+3. The Glass Dynasties – Elite families who live in luxury domes, ruling Belt trade from afar
+4. The Audit Legion – Law-enforcement cyborgs who hunt smugglers with forensic precision
+5. The Shareholder Vanguard – Fanatical corporate loyalists who see profit as a moral duty
+6. The Quota-Met – A caste of workers who’ve earned citizenship through decades of labor
+
+### 4. Mysterious Belt Phenomena
+1. The Whisperers – Phantom radio voices heard in the deep Belt, possibly AI or alien
+2. The Rust Worshippers – A cult that maintains a derelict ship said to speak via corrosion patterns
+3. The Ice Wraiths – Fugitives who survive in frozen crevices, barely human anymore
+4. The Echo-Choir – A group of Belters who claim to hear a hidden frequency in cosmic background noise
+5. The Tunneling Things – Rumored biomechanical entities burrowing through nickel-iron asteroids
+6. The Light-Eaters – Shadows spotted on airless rocks, vanishing when approached
+
+### 5. Outsiders & Transhuman Oddities
+1. The Grafted – Cyborgs who replace limbs with mining tools, blurring the line between human and machine
+2. The Sunless – A sect that lives in total darkness, viewing light as a toxin
+3. The Thrummers – People wired into ship systems, feeling vibrations as a language
+4. The Skinpeelers – Extreme body-modifiers who shed their epidermis for synthetic replacements
+5. The Bone Singers – Surgeons who reshape skeletons for zero-G, creating living works of art
+6. The Vacuum Priests – Zealots who ritually expose themselves to space to purify their souls
+
+### 6. Rumored & Legendary Figures
+1. The Belter Messiah – A revolutionary said to unite the Belt against Earth and Mars
+2. The Pirate Queen of Pallas – A mythical figure who commands a hidden armada
+3. The Last Rockhopper – A lone prospector who always finds the motherlode… and disappears
+4. The Ghost Captain of the Kessler’s Curse – A spectral figure seen on derelict ships
+5. The Iron Prophet – A machine-worshipper who claims asteroids are eggs for AI gods
+6. The Deep-Belt Hermit – A sage who allegedly learned to talk to dormant alien tech
+
+===== Planets =====
+
+### 1. Major Belt Habitats
+1. Ceres Prime – The capital of the Belt, a dwarf planet turned bustling trade hub
+2. Eros Underworld – A hollowed-out asteroid with a lawless underground market
+3. Pallas Vertigo – A spinning station notorious for its disorienting, off-kilter gravity
+4. Vesta’s Maw – A mining colony built into a massive impact crater
+5. Hygiea’s Promise – A corporate-owned utopia – for those who can afford it
+6. The Rubble – A chaotic, drifting cluster of stolen stations and jury-rigged habitats
+
+### 2. Pirate Havens & Outlaw Strongholds
+1. Typhon’s Roost – A hidden base inside a tumbling carbonaceous asteroid
+2. The Broken Bazaar – A black-market station where everything has a price, even air
+3. Freehold – A rogue colony that rejects all Earth/Mars laws
+4. The Scrapyard Cathedral – A derelict generation ship turned pirate shrine
+5. The Ghost Dock – A stealth-cloaked refueling point only the desperate can find
+6. Rusthaven – A decaying station where pirates go to die – or hide
+
+### 3. Corporate Mining & Research Outposts
+1. Jovian Ore HQ – A heavily fortified refinery near Jupiter’s trojans
+2. Hephaestus Station – A high-tech smelting plant with a brutal work regime
+3. The Ice Garden – A research lab studying comet-water ecosystems
+4. The Diamond Crucible – A secretive facility where they test artificial gem synthesis
+5. The Quota Pit – A mining colony where workers are pushed until they break
+6. The Surveyor’s Folly – A failed corporate venture, now haunted by its own automation
+
+### 4. Mysterious & Haunted Places
+1. The Screaming Rock – An asteroid that emits an unidentifiable radio wail
+2. The Eventide Maw – A black spot in the Belt where ships vanish without a trace
+3. The Frozen Oracle – A derelict station filled with corpses in meditation poses
+4. The Hollow God – An asteroid with a perfectly smooth, mile-wide cavity inside
+5. The Ghost Nebula (Local Anomaly) – A faint, drifting cloud that scrambles sensors
+6. The Tomb of the First Breaker – A shrine to the legendary Belter who cracked open Ceres
+
+### 5. Strategic & Legendary Locations
+1. The Tycho Shipyards – Where the best Belter ships are built
+2. The Lagrange Stock Exchange – A financial hub where asteroid claims are traded
+3. The Slow Train – A decades-long generational voyage between the Belt and the outer systems
+4. The Belt’s End – The farthest known stable mining outpost before the deep void
+5. The Ceres Ladder – A space elevator (or what’s left of it) on Ceres
+6. The Grand Spin – A rotating megastructure where Belters go to experience near-Earth gravity
+
+### 6. Cosmic Phenomena & Natural Wonders
+1. The Blood Vein – A rust-colored mineral streak across multiple asteroids
+2. The Diamond Rain – A volatile zone where pressure turns carbon into fleeting gem showers
+3. The Whisper Rings – A strange, resonant orbital pattern in a minor asteroid cluster
+4. The Titan’s Sigh – A slow-moving ammonia geyser on a frozen moonlet
+5. The Echo Nebula – A cloud that reflects transmissions from decades past
+6. The Breach – A jagged scar in space where two asteroids collided catastrophically
+
+===== Vibes =====
+
+### 1. The Belter Aesthetic
+1. Patchwork Hulls – Ships covered in mismatched alloy plates, welded over a dozen times
+2. Recycled Air Smell – The ever-present tang of filtered CO₂ and stale lubricant
+3. Bone Density Warnings – Grim medical posters about calcium loss in low-G
+4. Knit Gravity Socks – Handmade magnetic footwear for walking on spinning decks
+5. Oxygen Debt – A slang term for favors owed, literal or metaphorical
+6. Scarred Hands – Belters often have burns from hot conduits or frozen metal
+
+### 2. Pirate Grit
+1. Harpoon Graffiti – Ships marked with tallies of boarded vessels
+2. Ration-Stick Chewing – A cheap, tough protein bar that never runs out
+3. Breach Teeth – Jagged metal shards welded onto hulls for intimidation
+4. Radio Chatter Static – The sound of encrypted pirate lingo cutting in and out
+5. Bloodstripes – Faded red paint on armor, marking near-death escapes
+6. The Black Whistle – A superstition: blow it before a raid, or bad luck follows
+
+### 3. Wildcatter Vibes
+1. Lucky Rocks – Every miner carries a charm stone in their pocket
+2. Frayed Survey Maps – Hand-drawn, coffee-stained, with X marks the void
+3. The Last Cigarette – A tradition: smoke one before a risky drill operation
+4. Dust Seals – Cracked rubber gaskets that hiss but hold… for now
+5. The Big One’s Out There – A mantra, a hope, a curse
+6. Battered Work Pods – Filled with scratched-up saint medals and faded pinups
+
+### 4. Corporate Coldness
+1. Neon Work Quotas – Glowing digital counters tracking daily ore yields
+2. Sterile White Halls – Scrubbed clean, smelling of antiseptic and ozone
+3. Productivity Harmonics – Soothing (or brainwashing) ambient station music
+4. Logo Tattoos – Some indentured workers get branded with company sigils
+5. The Silent Break Room – Where exhausted miners eat without speaking
+6. The Audit Glare – Cold, unblinking camera drones watching everywhere
+
+### 5. Belter Mysticism
+1. The Void Prayer – Whispered words before stepping into the black
+2. Frozen Ghosts – Stories of faces seen in frosted airlock windows
+3. The Coin Spin – Flipping a credit in zero-G to make decisions
+4. Singing Steel – Hulls that hum in just the right way mean good luck
+5. The Offering Vents – Tossing small valuables into space to appease… something
+6. The Belt’s Whisper – Old spacers swear the rocks sometimes talk back
+
+### 6. Materials & Tech
+1. Salvage Alloys – Metals melted from a hundred different wrecks
+2. Carbon-Reinforced Ceramics – Lightweight, fracture-prone hull patches
+3. Faded Orange Polytextiles – The unofficial color of Belter work gear
+4. Gutter Glass – Cheap, bubbled plexiglass for viewports
+5. Magnetic Grit – Iron dust that clings to everything in mining zones
+6. The Good Tape – Industrial sealant tape that’s worth its weight in air
+
+===== Plot =====
+
+### 1. LIFE ON THE FRINGE / CALL TO ADVENTURE
+1. [CREW]’s mining ship picks up a [DISTRESS SIGNAL] from a [CORPSHIP/ABANDONED COLONY], but [COMPANY] orders them to ignore it
+2. [BELTER PROSPECTOR] discovers a [MOTHERLODE] of [EXOTIC ORE/ALIEN ARTIFACT], but the [CLAIM] is disputed by [PIRATES/CORP SECURITY]
+3. [SHIP’S ENGINEER] uncovers [SABOTAGE] in the life-support systems—someone wants the crew [DEAD/SILENCED]
+4. [ICE HAULER] crew is drafted into a [SMUGGLING OP] after their [CAPTAIN] owes a debt to the [OUTER RIM SYNDICATE]
+5. [FAMILY-OWNED MINING VESSEL] is [REPOSSESSED] by [EARTH/MARS GOV], forcing them into [ILLEGAL WORK]
+6. [SPACER] wakes from [CRYOSLEEP] to find their [SHIP/COLONY] [ABANDONED/INFESTED WITH MAD AI]
+
+### 2. BELTER JUSTICE / FIRST CONFLICTS
+1. [CREW] must [NAVIGATE A DEAL] between [RIVAL GANGS] on [CERES/TYCHO STATION] to secure [SUPPLIES]
+2. [PIRATE SHIP] demands [TRIBUTE]—do [CREW] [FIGHT/TRICK/FLEE]?
+3. [SMALL CLAIM] is [RAIDED] by [CORP MERCENARIES], forcing [CREW] to [DEFEND IT GUERRILLA-STYLE]
+4. [LAWLESS ASTEROID] becomes a battleground when [CREW] is caught in a [TERRITORIAL WAR] between [DRAGONFLY GANG] and [VAC-SUITED MERCENARIES]
+5. [CREW] discovers a [MURDER] on their station and must [INVESTIGATE] before [LOCAL WARLORD] pins it on them
+6. [TRADER] offers [CREW] a [LUCKY BREAK], but the cargo is [STOLEN/HAUNTED/ALIVE]
+
+### 3. THE BIG SECRET / BELTER CONSPIRACY
+1. [MINING CREW] accidentally drills into a [CLANDESTINE BLACK SITE] hiding [BIOWEAPON/PROTO-ALIEN STRUCTURE]
+2. [SHIP’S DOC] realizes the crew’s [SUPPRESSED MEMORIES] point to a [CORPORATE EXPERIMENT]
+3. [CREW] intercepts a [SECURE TRANSMISSION] revealing [EARTH/MARS] plans to [SABOTAGE BELTER INDEPENDENCE]
+4. [MYSTERIOUS CARGO] is actually a [POLITICAL PRISONER/REVOLUTIONARY LEADER] marked for [DISAPPEARANCE]
+5. [AI NANITES] in the [ORE] are [REWRITING HUMAN DNA]—and [CREW] is already [INFECTED]
+6. [GHOST SHIP]’s logs reveal a [COVER-UP] about the [FIRST BELTER REVOLT] that was [ERASED FROM HISTORY]
+
+### 4. NO AIR, NO MERCY / DESCENT INTO CHAOS
+1. [SHIP/STATION] is [BREACHED] in a [FIREFIGHT], forcing [CREW] to [SURVIVE IN RUINS]
+2. [CREW] is [STRANDED] on a [DYING SHIP] with [LIMITED OXYGEN], racing to [FIND A WAY OUT]
+3. [CORP DROPSQUADS] land to [LIQUIDATE WITNESSES], forcing [CREW] to [TURN THE ASTEROID’S DEFENSES AGAINST THEM]
+4. [MUTINY] erupts when [HALF THE CREW] wants to [SELL OUT], the other half to [FIGHT]
+5. [RADIOACTIVE STORM] from a [NEARBY SUPERNOVA] forces [CREW] to [TAKE SHELTER] in a [DERELICT GENERATION SHIP]
+6. [CREW] is [TRAPPED] with a [PSYCHOPATH/SABOTEUR] who starts [PICKING THEM OFF]
+
+### 5. REBELLION / LAST-DITCH GAMBLE
+1. [CREW] repurposes [MINING EQUIPMENT] into [WEAPONS] for a [GUERRILLA ATTACK]
+2. [BELTER ALLIANCE] offers [SUPPORT]—if [CREW] can [PROVE THEIR LOYALTY] in a [SUICIDE MISSION]
+3. [SHIP’S ENGINEER] rigs the [REACTOR] to [BLOW THE DOCKS] and [ESCAPE BLOCKADE]
+4. [CREW] broadcasts [INCIMINATING EVIDENCE] to the [ENTIRE BELT], sparking [OPEN REVOLT]
+5. [TRAPPED IN A CAVE-IN], [CREW] must [TUNNEL THROUGH ROCK] before [AIR RUNS OUT]
+6. [FINAL STAND]—[CREW] lures [ENEMY SHIP] into a [TRAP] using [ASTEROID’S MAGNETIC FIELD]
+
+### 6. AFTERMATH / NEW BELTER AGE
+1. [CREW] becomes [FOLK HEROES]—but now [EVERY PIRATE/CORP] wants them [DEAD OR HIRED]
+2. [STATION] is [LIBERATED], but the [COST] was [HALF THE CREW]—was it worth it?
+3. [CREW] escapes with [STOLEN BLUEPRINTS/TECH], becoming [OUTLAW INNOVATORS] in the [BELT]
+4. [SECRET] they uncovered [CHANGES THE BELT FOREVER], but only [THEY] know the [TRUTH]
+5. [CORP/GOV] offers [CREW] a [PARDON]—if they [BETRAY THEIR OWN KIND]
+6. [CREW] [DISAPPEARS INTO THE DARK], leaving behind only [LEGENDS AND A DISTRESS BEACON]

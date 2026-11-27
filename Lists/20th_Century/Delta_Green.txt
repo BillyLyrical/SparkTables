@@ -1,0 +1,805 @@
+====== Delta Green ======
+
+Delta Green RPG
+
+===== Roles =====
+
+### 1. Federal Law Enforcement
+1. FBI Special Agent
+2. DEA Field Officer
+3. US Marshal
+4. Border Patrol Agent
+5. Secret Service Detail
+6. ATF Tactical Lead
+
+### 2. Intelligence and Espionage
+1. CIA Case Officer
+2. NSA Signals Analyst
+3. Deep Cover Asset
+4. Forensic Data Specialist
+5. Black Ops Contractor
+6. Foreign Liaison Officer
+
+### 3. Military and Security
+1. Special Forces Operator
+2. Combat Medic
+3. Private Military Contractor
+4. Drone Pilot
+5. Military Police Investigator
+6. EOD Technician
+
+### 4. Technical and Scientific
+1. CDC Epidemiologist
+2. Lab Research Chemist
+3. Forensic Pathologist
+4. Systems Architect
+5. Ballistics Expert
+6. Nuclear Physicist
+
+### 5. Public Safety and Medical
+1. SWAT Point Man
+2. Paramedic
+3. Fire Marshal
+4. ER Surgeon
+5. Park Ranger
+6. Police Detective
+
+### 6. Civilian and Academic
+1. Investigative Journalist
+2. Criminal Defense Lawyer
+3. University Professor
+4. Technical Consultant
+5. Professional Fixer
+6. Historical Archivist
+
+===== Ties =====
+
+### 1. Professional Connections
+1. Former Field Partner
+2. Reliable Confidential Informant
+3. Respected Mentor
+4. Debt To Fixer
+5. Disgraced Ex-Colleague
+6. Bureaucratic Handler
+
+### 2. Family Dynamics
+1. Estranged Spouse
+2. Protective Sibling
+3. Ailing Parent
+4. Distant Cousin
+5. Only Child
+6. Secret Second Family
+
+### 3. Personal History
+1. Childhood Best Friend
+2. Failed Romance
+3. Academic Rival
+4. War Buddy
+5. Neighborhood Barman
+6. Former Teacher
+
+### 4. Shared Trauma
+1. Fellow Survivor
+2. Support Group Member
+3. Witnessed Incident Together
+4. Shared Secret
+5. Mutual Loss
+6. Hospital Roommate
+
+### 5. Community and Faith
+1. Parish Priest
+2. Sports Coach
+3. Local Politician
+4. Union Representative
+5. Charity Volunteer
+6. Hobby Club Member
+
+### 6. High Stakes
+1. Blackmail Victim
+2. Hidden Benefactor
+3. Underworld Contact
+4. Legal Representative
+5. Bail Bondsman
+6. Protective Custody Link
+
+===== Needs =====
+
+### 1. Duty and Honor
+1. Protect the innocent
+2. Follow every lead
+3. Uphold the oath
+4. Avenge fallen comrades
+5. Restore family reputation
+6. Serve the greater good
+
+### 2. Knowledge and Truth
+1. Expose the conspiracy
+2. Document the impossible
+3. Find missing person
+4. Understand the source
+5. Catalog forbidden artifacts
+6. Prove they exist
+
+### 3. Survival and Security
+1. Erase all evidence
+2. Secure the perimeter
+3. Disappear without trace
+4. Build a bunker
+5. Stockpile essential resources
+6. Trust no one
+
+### 4. Greed and Power
+1. Seize the technology
+2. Secure a promotion
+3. Exploit the chaos
+4. Control the narrative
+5. Sell to highest bidder
+6. Liquidate all assets
+
+### 5. Redemption and Guilt
+1. Atone for mistakes
+2. Save the condemned
+3. Finish the job
+4. Forgive the unforgivable
+5. Pay the debt
+6. Find inner peace
+
+### 6. Desperation and Obsession
+1. Stop the clock
+2. Break the cycle
+3. Silence the voices
+4. Return to normalcy
+5. Protect the secret
+6. Sacrifice for answers
+
+===== Things =====
+
+### 1. Tactical Gear
+1. Suppressed Service Pistol
+2. High-Grade Body Armour
+3. Encrypted Satellite Phone
+4. Thermal Imaging Goggles
+5. Breaching Sledgehammer
+6. Foldable Lockpick Kit
+
+### 2. Forensic Tools
+1. UV Blacklight Torch
+2. Evidence Collection Bags
+3. High-Resolution Digital Camera
+4. Latent Fingerprint Kit
+5. Portable DNA Sequencer
+6. Digital Voice Recorder
+
+### 3. Strange Artifacts
+1. Pulsing Obsidian Shard
+2. Indecipherable Leather Journal
+3. Non-Euclidean Geometry Compass
+4. Corroded Brass Cylinder
+5. Static-Filled VHS Tape
+6. Cold Metallic Egg
+
+### 4. Restricted Data
+1. Encrypted Thumb Drive
+2. Redacted Dossier Folder
+3. Stolen Security Badge
+4. Hand-Drawn Ritual Map
+5. Burner Laptop Terminal
+6. Microfilm Reel Fragments
+
+### 5. Medical and Chemical
+1. Emergency Trauma Kit
+2. Industrial Nerve Agent
+3. Experimental Combat Stimulant
+4. Liquid Nitrogen Flask
+5. Concentrated Acid Vial
+6. Broad-Spectrum Antidote
+
+### 6. Low-Tech Essentials
+1. Heavy Canvas Tarp
+2. Duct Tape Roll
+3. Multi-Tool Pocket Knife
+4. Plastic Gallon Jerrycan
+5. Road Flare Pack
+6. Bundle of Cash
+
+===== Places =====
+
+### 1. Urban Transit
+1. Abandoned Subway Tunnel
+2. Multi-Storey Car Park
+3. Industrial Freight Depot
+4. Maintenance Access Shaft
+5. Disused Tram Shed
+6. City Sewer Junction
+
+### 2. Commercial Fronts
+1. 24-Hour Laundromat
+2. Self-Storage Locker Unit
+3. All-Night Diner Booth
+4. Generic Shipping Office
+5. Suburban Funeral Home
+6. Antique Bookshop Basement
+
+### 3. Government and Official
+1. Decommissioned Radar Station
+2. FEMA Relief Warehouse
+3. High-Security Psych Ward
+4. National Guard Armoury
+5. County Records Office
+6. Forestry Service Tower
+
+### 4. Residential and Private
+1. Secluded Hunting Cabin
+2. Condemned Apartment Block
+3. Suburban Safe House
+4. Luxury Penthouse Suite
+5. Run-Down Trailer Park
+6. Off-Grid Farmhouse
+
+### 5. Medical and Scientific
+1. Private Testing Lab
+2. Veterinary Surgery Clinic
+3. University Archive Vault
+4. Closed Maternity Ward
+5. Cryogenic Storage Facility
+6. Water Treatment Plant
+
+### 6. Remote and Wilderness
+1. Natural Limestone Cave
+2. Overgrown Coastal Bunker
+3. Desert Salt Flat
+4. Ancient Burial Mound
+5. Disused Quarry Pit
+6. Offshore Oil Rig
+
+===== Foes =====
+
+### 1. Law Enforcement Opposition
+1. Corrupt Internal Affairs
+2. County Sheriff Deputy
+3. State Police Squad
+4. Riot Control Unit
+5. Undercover Narcotics Team
+6. K-9 Patrol Handler
+
+### 2. Paramilitary and Mercenary
+1. Executive Protection Detail
+2. Hired Corporate Muscle
+3. Foreign Intelligence Team
+4. Guerilla Militia Cell
+5. Black-Site Security Guard
+6. Professional Sniper Team
+
+### 3. Organized Crime
+1. Cartel Enforcer Squad
+2. Syndicate Fixer Unit
+3. Street Gang Prospect
+4. Money Laundering Courier
+5. Human Trafficking Ring
+6. Armed Bank Robber
+
+### 4. Institutional Guards
+1. Hospital Security Staff
+2. Private Research Sentry
+3. Prison Transport Guard
+4. Vault Technician Lead
+5. Night Shift Janitor
+6. Armed Courier Driver
+
+### 5. Extremist Elements
+1. Radicalised Cult Member
+2. Militant Survivalist Group
+3. Doomsday Prepper Leader
+4. Anti-Government Insurgent
+5. Lone Wolf Zealot
+6. Disaffected Veteran Group
+
+### 6. Environmental Threats
+1. Feral Dog Pack
+2. Desperate Squatter Camp
+3. Armed Poacher Group
+4. Hostile Local Inhabitant
+5. Territorial Backwoods Family
+6. Infected Quarantine Escapee
+
+===== Sides =====
+
+### 1. Shadow Government
+1. Renegade Program Cell
+2. Majestic Oversight Committee
+3. DARPA Research Group
+4. Black-Budget Task Force
+5. Department of Energy
+6. Strategic Command Liaison
+
+### 2. Corporate Interests
+1. Aerospace Defence Conglomerate
+2. Global Pharmaceutical Giant
+3. Private Intelligence Firm
+4. Genetic Engineering Startup
+5. Logistics and Shipping
+6. Tech Platform Monopoly
+
+### 3. Religious and Cultist
+1. Doomsday Death Cult
+2. Ancient Gnostic Sect
+3. Televangelist Media Empire
+4. Apocalyptic Survivalist Church
+5. New Age Collective
+6. Radicalised Splinter Cell
+
+### 4. Criminal Syndicates
+1. Transnational Drug Cartel
+2. Eastern European Bratva
+3. Dark-Web Hacking Collective
+4. Money Laundering Network
+5. Illegal Artifact Smugglers
+6. Port Authority Racketeers
+
+### 5. Foreign Powers
+1. GRU Intelligence Unit
+2. MSS Cyber Command
+3. Mossad Kidon Team
+4. DGSE Field Bureau
+5. Interpol Special Taskforce
+6. UN Peacekeeping Detachment
+
+### 6. Grassroots and Fringe
+1. Radical Environmental Group
+2. Local Neighbourhood Watch
+3. Investigative Journalist Ring
+4. Anti-Globalist Militia
+5. Urban Explorer Network
+6. Paranormal Research Society
+
+===== Twists =====
+
+### 1. Identity and Deception
+1. Target is blood relative
+2. Handler is double agent
+3. Witness is the killer
+4. Victim never actually existed
+5. Partner is deep cover
+6. Innocent is primary suspect
+
+### 2. Traps and Ambush
+1. Evidence is GPS tracked
+2. Safehouse is compromised already
+3. Extraction is a setup
+4. Body is wired explosive
+5. Backup is actually opposition
+6. Camera was always recording
+
+### 3. Biological and Chemical
+1. Everyone is already infected
+2. Cure is the catalyst
+3. Sample is rapidly mutating
+4. Air supply is poisoned
+5. Wound is glowing faintly
+6. Water source is tainted
+
+### 4. Technical and Digital
+1. Footage is deepfake fabrications
+2. Files are auto-deleting now
+3. Signal is coming from-inside
+4. Power grid goes dark
+5. Encryption key is biometric
+6. Server is a honey-pot
+
+### 5. Environmental and Structural
+1. Building is self-destructing soon
+2. Exit is welded shut
+3. Floor is structurally unsound
+4. Storm cuts all radio
+5. Hidden room behind mirror
+6. Tunnel leads to morgue
+
+### 6. Institutional and Legal
+1. Mission is officially unauthorized
+2. Warrants are for you
+3. Orders came from enemy
+4. Agency is being liquidated
+5. Records were purged yesterday
+6. Media is live on-site
+
+===== Rides =====
+
+### 1. Standard Government Issue
+1. Blacked-Out Full-Size SUV
+2. Unmarked Domestic Sedan
+3. Armoured Cash-in-Transit Van
+4. White Panel Work-Van
+5. Highway Patrol Cruiser
+6. Military Transport Truck
+
+### 2. Rapid Response Aviation
+1. Tactical Black Hawk
+2. Medical Evacuation Helicopter
+3. Civilian Light Aircraft
+4. High-Altitude Surveillance Drone
+5. Private Executive Jet
+6. Coast Guard Chopper
+
+### 3. Civilian and Low-Profile
+1. Rusted Heavy-Duty Pickup
+2. Reliable Japanese Hatchback
+3. Delivery Scooter Fleet
+4. Long-Haul Freight Rig
+5. Beat-Up Commuter Bike
+6. Generic Rental Car
+
+### 4. Specialized Utility
+1. Mobile Command Trailer
+2. Heavy Excavator Unit
+3. Hazardous Materials Truck
+4. Forensic Laboratory Bus
+5. Industrial Forklift Loader
+6. Fire Department Pumper
+
+### 5. Maritime and Waterborne
+1. Rigid-Hulled Inflatable Boat
+2. Luxury Motor Yacht
+3. Commercial Fishing Trawler
+4. Rusting Industrial Barge
+5. Deep-Sea Research Submersible
+6. Turbo-Charged Jet Ski
+
+### 6. Emergency and Tactical
+1. S.W.A.T. BearCat Vehicle
+2. City Metro Ambulance
+3. Bomb Disposal Unit
+4. Riot Control Water-Cannon
+5. Off-Road Quad Bike
+6. Armoured Personnel Carrier
+
+===== Politics =====
+
+### 1. Hardline Political Stances
+1. Ultranationalist Border Security First
+2. Total Corporate Deregulation Now
+3. Radical Wealth Redistribution Strike
+4. Strict Authoritarian Martial Law
+5. Isolationist National Sovereignty Movement
+6. Aggressive Tech-Progressive Globalism
+
+### 2. Emerging Social Movements
+1. Anti-AI Humanist Resistance
+2. Decentralised Autonomous Community Networks
+3. Radical Transparency Whistleblower Collective
+4. Neo-Luddite Return-to-Earth Commune
+5. Mandatory Universal Basic Income
+6. Youth-Led Climate Justice Vanguard
+
+### 3. Philosophical Shifts
+1. Nihilistic Post-Truth Subjectivism
+2. Accelerationist Industrial Expansionism
+3. Transhumanist Biological Enhancement Ethics
+4. Secular Stoicism For Professionals
+5. Militant Rationalist Atheism
+6. Deep Ecology Biocentrism
+
+### 4. Fashion and Subcultures
+1. Tactical High-Function Utility Wear
+2. Vintage Analog Retro-Futurism
+3. Bio-Luminescent Body Modification
+4. Minimalist Corporate Monk Aesthetic
+5. Cyber-Punk Street Scavenger
+6. Masked Identity Anonymity Chic
+
+### 5. Hidden Political Plots
+1. Staged False-Flag Terror Event
+2. Engineered Financial Market Collapse
+3. Systematic Voter Registry Purge
+4. Strategic Infrastructure Sabotage Plan
+5. Deep-State Leadership Coup Attempt
+6. Controlled Media Blackout Operation
+
+### 6. Fringe Belief Systems
+1. Ancient Astronaut Revisionist History
+2. Hollow Earth Survivalist Theory
+3. Simulation Hypothesis Cult Logic
+4. Sentient Fungus Hive-Mind Worship
+5. Cryptid Preservationist Activism
+6. Inter-Dimensional Sovereign Citizen Law
+
+===== Vibes =====
+
+### 1. Urban Decay
+1. Peeling lead-paint flakes
+2. Flickering yellowed fluorescent tubes
+3. Overflowing rusted dumpsters
+4. Smell of wet concrete
+5. Faint sirens in distance
+6. Cracks in stained linoleum
+
+### 2. High-Tech Coldness
+1. Humming server-rack fans
+2. Sterile white LED glare
+3. Smell of burnt ozone
+4. Tangled blue fibre-optic cables
+5. Polished seamless glass surfaces
+6. Haptic vibration feedback pulses
+
+### 3. Bureaucratic Stagnation
+1. Stale lukewarm pot coffee
+2. Dust-covered manila folder stacks
+3. Humming beige desktop towers
+4. Stuck revolving lobby doors
+5. Muffled sounds of typing
+6. Faded official government seals
+
+### 4. Natural Overgrowth
+1. Vines strangling power lines
+2. Thick damp moss carpets
+3. Swelling black mould patches
+4. Roots lifting cracked asphalt
+5. Sweet rot of vegetation
+6. Sudden silence of birds
+
+### 5. Tactical Grit
+1. Scuffed matte black polymer
+2. Smell of gun oil
+3. Torn nylon webbing straps
+4. Mud-caked heavy boot treads
+5. Spent brass casing glint
+6. Low-pitched radio static hiss
+
+### 6. The Uncanny
+1. Static on dead channels
+2. Metallic taste in mouth
+3. Perfectly symmetrical blood spatters
+4. Shadows stretching wrong directions
+5. Unexplained drop in temperature
+6. Low frequency rhythmic thumping
+
+===== Events =====
+
+### 1. Large Scale Violence
+1. Border skirmish turns hot
+2. Urban riot engulfs capital
+3. Military coup in progress
+4. Failed state total collapse
+5. Terrorist cell coordinated strike
+6. Regional civil war flares
+
+### 2. Ecological Catastrophes
+1. Category five hurricane landfall
+2. Uncontrolled mega-fire front
+3. Massive offshore oil spill
+4. Historic drought dries reservoirs
+5. Melting permafrost methane release
+6. Record-breaking flash flood surge
+
+### 3. Public Health Emergencies
+1. Global pandemic second wave
+2. Localized toxic gas leak
+3. Contaminated municipal water supply
+4. Antibiotic-resistant bacteria outbreak
+5. Massive food supply poisoning
+6. Illegal medical waste dumping
+
+### 4. Technical and Industrial
+1. Power grid total blackout
+2. Nuclear plant containment breach
+3. Satellite communications network failure
+4. Chemical factory explosion plume
+5. Trans-continental railway derailment
+6. Central bank digital hack
+
+### 5. Geological Events
+1. Magnitude eight earthquake strike
+2. Active volcano ash plume
+3. Tsunami hits coastal city
+4. Deep fissure opens suddenly
+5. Massive limestone sinkhole collapse
+6. Remote mountain range landslide
+
+### 6. Media and Public Frenzy
+1. High-profile whistleblower leaks data
+2. Televised mass cult suicide
+3. Celebrity abduction goes viral
+4. Stock market flash crash
+5. Military aircraft disappears mid-flight
+6. State funeral for leader
+
+===== Hooks =====
+
+### 1. The Sudden Disappearance
+1. Witness vanishes mid-sentence
+2. Entire village found empty
+3. Plane lands without crew
+4. High-ranking official missing
+5. Friend leaves cryptic voicemail
+6. Missing child returns unaged
+
+### 2. Anomalous Discoveries
+1. Impossible object found buried
+2. Radio signal from deep-space
+3. Vault sealed from inside
+4. Fossilized modern technology found
+5. Sculpture bleeds human blood
+6. Map reveals hidden continent
+
+### 3. Crime and Investigation
+1. Ritualistic murder in church
+2. High-security heist, nothing stolen
+3. Unidentified body at morgue
+4. Cold case reopened suddenly
+5. Anonymous tip mentions Agency
+6. Evidence locker found breached
+
+### 4. Personal Consequences
+1. Character awakens in cell
+2. Family member starts changing
+3. Name on hit-list leaked
+4. Recurring nightmare becomes reality
+5. Strange bruises appear overnight
+6. Inheritance includes locked basement
+
+### 5. Social and Environmental
+1. Local water turns black
+2. Animals acting in unison
+3. Sudden mass-hysteria at school
+4. Unexplained aurora over city
+5. Phone lines only play-screaming
+6. Grave sites found ransacked
+
+### 6. Institutional Failure
+1. Black-site alarm goes off
+2. Research lab stops responding
+3. Classified satellite crashes locally
+4. Agent found with amnesia
+5. Convoy hijacked by unknowns
+6. Safe-word used via radio
+
+===== Monsters =====
+
+### 1. Reconfigured Humanoids
+1. Shambling surgical composite
+2. Pale hairless tunnel-dweller
+3. Multi-limbed twitching mannequin
+4. Distended jawed mimic
+5. Faceless grey-skinned observer
+6. Parasite-controlled frantic host
+
+### 2. Extradimensional Predators
+1. Shifting oily smoke mass
+2. Translucent jagged glass entity
+3. Elongated multi-jointed stalker
+4. Shadow-dwelling silent hunter
+5. Geometric floating obsidian shard
+6. Hounds composed of angles
+
+### 3. Biological Horrors
+1. Pulsing fungal hive-heart
+2. Swarming blind albino bats
+3. Rapidly mutating gelatinous mass
+4. Insectoid chitinous burrower
+5. Tentacled deep-water scavenger
+6. Bloated carrion-feeding worm
+
+### 4. Technological Deviations
+1. Scavenging rusted drone swarm
+2. Bio-mechanical neural-linked hound
+3. Sentient self-replicating nanites
+4. Experimental combat cyborg husk
+5. Glitching holographic light-wraith
+6. Cable-entwined reanimated corpse
+
+### 5. Mythic Resurgence
+1. Ancient winged leathery beast
+2. Scaled serpentine river dweller
+3. Massive antlered forest guardian
+4. Petrified stone-skinned giant
+5. Spectral weeping white lady
+6. Goat-headed woodland satyr
+
+### 6. Cosmic Absurdities
+1. Color-bleached spatial rift
+2. Sound-eating invisible sphere
+3. Living static-filled void
+4. Pulsating star-flesh cluster
+5. Gravity-defying liquid metal
+6. Whispering non-Euclidean growth
+
+===== Nightmares =====
+
+### 1. Architectural Distortion
+1. Endless fluorescent office maze
+2. Staircase leading into ceiling
+3. Room with shrinking dimensions
+4. Doors opening onto voids
+5. Hallway stretching infinitely longer
+6. Windows showing different eras
+
+### 2. Biological Repulsion
+1. Walls sweating thick grease
+2. Floor made of teeth
+3. Ceiling dripping black bile
+4. Veins pulsing under wallpaper
+5. Room smells like copper
+6. Soft carpet feels wet
+
+### 3. Sensory Deprivation
+1. Thick impenetrable oily fog
+2. Absolute crushing heavy silence
+3. Total light-eating matte darkness
+4. Sound of distant weeping
+5. Static numbing all touch
+6. Smells of ozone and rot
+
+### 4. Psychological Dread
+1. Feeling of being watched
+2. Shadows moving independently now
+3. Reflections blinking too late
+4. Familiar faces looking wrong
+5. Inescapable sense of doom
+6. Whispers calling your name
+
+### 5. Industrial Hellscape
+1. Rusted grinding massive gears
+2. Scalding steam vent hiss
+3. Rhythmic heavy metal thumping
+4. Barbed wire tangled everywhere
+5. Dim flickering red emergency-lights
+6. Grime-slicked iron catwalks
+
+### 6. Temporal Instability
+1. Clocks spinning rapidly backwards
+2. Sun frozen at sunset
+3. Objects aging into dust
+4. Echoes of future screams
+5. Replaying same ten seconds
+6. Gravity shifting forty-five degrees
+
+===== Plot =====
+
+### 1. The Setup (Investigation Begins)
+1. [AGENT] receives encrypted briefing from [HANDLER] regarding [INCIDENT].
+2. [AGENT] arrives at [LOCATION] to find [WITNESS] in state of [EMOTION].
+3. [AGENT] discovers [KEY ITEM] hidden inside [OBJECT].
+4. [AGENT] utilizes [PROFESSIONAL SKILL] to bypass [BUREAUCRATIC OBSTACLE].
+5. [AGENT] establishes a temporary base at [HIDEOUT].
+6. [AGENT] identifies [FACTION] involvement through [FORENSIC EVIDENCE].
+
+### 2. The Complication (Deepening Mystery)
+1. [AGENT] realizes [WITNESS] is lying about [EVENT].
+2. [AGENT] is followed to [LOCATION] by [OPPONENT].
+3. [AGENT] uncovers [STRANGE ARTIFACT] that defies [SCIENTIFIC LAW].
+4. [AGENT] experiences [UNNERVING SENSATION] while exploring [NIGHTMARE ENVIRONMENT].
+5. [AGENT] connects [CURRENT INCIDENT] to [COLD CASE] from [YEAR].
+6. [AGENT] receives [UNAUTHORIZED WARNING] from [UNEXPECTED ALLY].
+
+### 3. The Turning Point (High Stakes)
+1. [AGENT] loses [KEY ITEM] during [TACTICAL AMBUSH].
+2. [AGENT] discovers [HANDLER] has hidden [VITAL TRUTH].
+3. [AGENT] witnesses [MONSTER] performing [UNNATURAL ACT].
+4. [AGENT] is forced to choose between [BOND] and [MISSION].
+5. [AGENT] identifies [MOLE] operating within [FACTION].
+6. [AGENT] finds [RESTRICTED DATA] proving [MAJOR EVENT] was staged.
+
+### 4. The Spiral (Losing Control)
+1. [AGENT] is exposed to [CHEMICAL THREAT] while at [LOCATION].
+2. [AGENT] suffers [PSYCHOLOGICAL DREAD] after reading [RESTRICTED DATA].
+3. [AGENT] is disavowed by [FACTION] following [TACTICAL FAILURE].
+4. [AGENT] uses [ILLEGAL MEANS] to secure [TRANSPORT] to [LOCATION].
+5. [AGENT] watches [BOND] succumb to [BIOLOGICAL HORROR].
+6. [AGENT] realizes [PLOT TWIST] makes the mission [IMPOSSIBLE].
+
+### 5. The Confrontation (The Brink)
+1. [AGENT] corners [OPPONENT] at [STRATEGIC LOCATION].
+2. [AGENT] attempts to neutralize [MONSTER] using [EXPERIMENTAL TOOL].
+3. [AGENT] initiates [SELF-DESTRUCT SEQUENCE] to contain [UNNATURAL THREAT].
+4. [AGENT] faces [OPPONENT] who reveals [PERSONAL CONNECTION].
+5. [AGENT] sacrifices [KEY ITEM] to prevent [MAJOR DISASTER].
+6. [AGENT] enters [NIGHTMARE ENVIRONMENT] to rescue [BOND].
+
+### 6. The Resolution (Grim Aftermath)
+1. [AGENT] delivers [REDACTED DOSSIER] to [HANDLER] in [LOCATION].
+2. [AGENT] sanitizes [LOCATION] to remove all [FORENSIC EVIDENCE].
+3. [AGENT] fabricates [COVER STORY] to explain [CASUALTIES].
+4. [AGENT] visits [BOND] to find them [CHANGED STATUS].
+5. [AGENT] disposes of [STRANGE ARTIFACT] in [REMOTE LOCATION].
+6. [AGENT] waits at [LOCATION] for [NEW INCITING INCIDENT].
+
+

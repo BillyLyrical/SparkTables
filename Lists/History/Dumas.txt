@@ -1,0 +1,652 @@
+====== Dumas ======
+
+The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
+
+===== Roles =====
+
+### 1. The Swashbuckling Heroes
+1. Duelist – A charismatic blade-for-hire with a flair for dramatic combat
+2. Masked Vigilante – A noble in disguise, righting wrongs under a secret identity
+3. Oathbound Knight – Honor-bound, but torn between loyalty and justice
+4. Exiled Prince(ss) – A royal heir hiding among adventurers
+5. Poet-Adventurer – Wields both a rapier and a quill, documenting exploits in verse
+6. Rebellion Leader – A fiery orator rallying the oppressed
+
+### 2. The Cunning Strategists
+1. Spymaster – Master of secrets and subterfuge
+2. Tactician – Plans battles like a game of chess
+3. Alchemist-Saboteur – Uses potions and explosives to even the odds
+4. Diplomat – Words are their weapon of choice
+5. False Traitor – A double agent playing both sides
+6. Master of Disguise – A rogue who can be anyone, anywhere
+
+### 3. The Fallen & Redeemed
+1. Disgraced Paladin – Seeking atonement for a past betrayal
+2. Repentant Assassin – Haunted by their kills, now protecting lives
+3. Cursed Noble – A once-proud lord now afflicted by dark magic
+4. Former Pirate – Trying to leave a life of plunder behind
+5. Heretic Scholar – Cast out for forbidden knowledge, now seeking truth
+6. Broken Champion – A legendary warrior who lost everything
+
+### 4. The Mystical & Occult
+1. Card-Reading Sorcerer – Fate bends to their whims
+2. Necromancer with a Cause – Uses undead for noble purposes
+3. Druid of the Court – A nature mystic advising royalty
+4. Possessed Duelist – Their sword is guided by a spirit
+5. Cursed Bard – Their music weaves both blessings and doom
+6. Witch-Hunter – Hunts dark magic… but dabbles in it themselves
+
+### 5. The Loyal Companions
+1. Devoted Squire – Dreams of knighthood
+2. Streetwise Thief – The hero’s unlikely ally
+3. Scholar-Adventurer – Chronicler of the party’s deeds
+4. Beast-Tamer – Commands exotic creatures
+5. Mercenary with a Heart – Fights for coin, stays for loyalty
+6. Healer-Acolyte – A cleric devoted to their friends, not gods
+
+### 6. The Villains & Rivals
+1. Corrupt Cardinal – Wields divine authority for tyranny
+2. Black Knight – A dark mirror of the hero
+3. Treacherous Vizier – Pulls strings from the shadows
+4. Vengeful Witch – Wronged by the nobility, now curses them all
+5. Pirate King/Queen – Rules the seas with an iron fist
+6. Doppelgänger Usurper – Has replaced someone important…
+
+===== Ties =====
+
+### 1. Blood & Heritage
+1. Secret Sibling – A brother/sister separated at birth, now on opposing sides
+2. Disowned Heir – Cast out by their family, but the bloodline still calls
+3. Adopted by Rivals – Raised by the enemy, unaware of true lineage
+4. Cursed Ancestry – Their family’s sins manifest in supernatural ways
+5. Last of the Name – Sole survivor of a fallen noble house
+6. Illegitimate Scion – Noble blood but no rightful claim… or so they say
+
+### 2. Sworn Bonds
+1. Oath of Vengeance – A promise carved in blood against a common foe
+2. Life Debt – I owe you my life, and one day, I will repay it
+3. Blade-Brothers/Sisters – Bonded in a duel, now inseparable
+4. Pact with a Ghost – A spectral ally demands fulfillment of an old vow
+5. Sworn to Silence – A secret so deadly, it can never be spoken aloud
+6. The Duel That Never Was – A rivalry postponed by fate, waiting to reignite
+
+### 3. Love & Betrayal
+1. Star-Crossed Lovers – Their union is forbidden by blood, rank, or war
+2. The One Who Got Away – A lost love now married to an enemy
+3. False Lover – Seduced for secrets, but real feelings blur the lines
+4. Widow(er)’s Vow – Love turned to grief, now driving their quest
+5. Love Letters from the Past – Unsent words that could change everything
+6. The Courtesan’s Secret – A romance with someone who knows too much
+
+### 4. Mentors & Protégés
+1. Dead Master’s Legacy – Their teacher was murdered; the art must live on
+2. The Student Who Surpassed – Now rivals, but respect lingers
+3. Reluctant Guardian – Forced to protect someone they didn’t choose
+4. Mentor Turned Tyrant – I taught you everything… now I’ll undo it
+5. Anonymous Patron – A mysterious figure funds their training—why?
+6. The Unfinished Lesson – A skill they never mastered in time
+
+### 5. Comrades & Crew
+1. War Band Brothers – Veterans of a battle no one else remembers
+2. The Crew’s Locket – Each member holds a fragment of a treasure map
+3. Prison Brethren – Escaped together; trust forged in chains
+4. The Missing Piece – One member vanished—was it betrayal or sacrifice?
+5. Guild of Shadows – All answer to the same hidden master
+6. The Drinking Pact – One last job, sworn over ale… but it never is
+
+### 6. Rivals & Nemeses
+1. Mirror of Darkness – A foe who reflects their worst traits
+2. The Unkillable Foe – No matter how they fight, this enemy returns
+3. Former Friend Turned Enemy – I knew you better than anyone… that’s how I’ll break you
+4. The Rival Duelist – Their clashes are legendary, but never decisive
+5. Nemesis with a Code – Even enemies must respect certain rules
+6. The One Who Knows – A villain aware of a secret that could destroy them
+
+===== Needs =====
+
+### 1. Vengeance & Justice
+1. A Father’s Blood – Sworn to kill the noble who murdered their family
+2. The Trial by Combat – Seek legal vengeance in a duel to the death
+3. The List of Names – Hunting down every conspirator, one by one
+4. The Wrongly Accused – Clear their name by any means necessary
+5. The Fall of the Corrupt – Topple an entire regime, not just one villain
+6. Atonement Through Blood – They caused the harm; now they repay in kind
+
+### 2. Power & Legacy
+1. Claim the Throne – Rightful heir or usurper, the crown is theirs
+2. Restore the House – Return their fallen family to glory
+3. The Grandmaster’s Seat – Lead the assassin’s guild, knightly order, or arcane college
+4. A Name That Echoes – Ensure history remembers them
+5. The Perfect Heist – Steal something legendary to prove their skill
+6. Immortality Through Deeds – Become a myth in their own lifetime
+
+### 3. Love & Obsession
+1. Win Back a Lost Love – No matter the cost
+2. Prove Worth to a Lover – Perform impossible feats for their affection
+3. Destroy a Rival in Romance – Love is war, and they fight dirty
+4. Rescue a Kidapped Beloved – Time is running out
+5. A Marriage of Convenience – Political union or true passion? Unclear
+6. The Unreachable Ideal – Yearning for someone forever out of reach
+
+### 4. Freedom & Redemption
+1. Break the Curse – Lift the supernatural burden sealing their fate
+2. Escape the Past – Outrun their old life, but it keeps finding them
+3. Pardon for Crimes – Officially absolved… or die trying
+4. Free the Imprisoned – A sibling, mentor, or lover languishes in chains
+5. Forgiveness from the Dead – A ghost’s peace hangs on their actions
+6. The Last Job – One final score before retirement – if they survive
+
+### 5. Knowledge & Secrets
+1. The Lost Manuscript – Find the forbidden text that holds the truth
+2. Uncover the Conspiracy – Who really rules the kingdom?
+3. The Master’s Killer – Solve the murder no one else cares about
+4. Decode the Prophecy – It’s about them… or is it?
+5. The Alchemist’s Secret – Discover the formula for gold, immortality, or ruin
+6. The True Parentage – Who am I, really?
+
+### 6. Faith & Ideals
+1. Die for the Cause – Martyrdom is the goal
+2. Reform the Church – Purge corruption or start a schism
+3. The Holy Relic – Recover it, wield it, or destroy it
+4. Convert the Heretic – By word or by sword
+5. Prophecy’s Pawn – Fulfill (or defy) a divine destiny
+6. A God’s Favor – Perform a miracle to earn divine recognition
+
+===== Things =====
+
+### 1. Legendary Blades & Arms
+1. The Bastard’s Rapier – A sword that grows sharper with each act of vengeance
+2. The Duelist’s Last Coin – Flip to decide fate; once used, it cannot be refused
+3. The Black Gauntlet – Worn by a disgraced knight, it whispers forgotten oaths
+4. The Silver Pistol – A single shot that never misses… but demands a secret in return
+5. The Executioner’s Mercy – An axe that kills painlessly, but the dead always rise as ghosts
+6. The Poet’s Dagger – Its wounds etch verses into the victim’s skin
+
+### 2. Treasures & Cursed Relics
+1. The Musketeer’s Missing Medal – Proof of a stolen honor; recover it to restore a name
+2. The Queen’s Forbidden Letters – A lover’s correspondence that could start a war
+3. The Alchemist’s Last Formula – Ink that shifts to reveal its secrets only under moonlight
+4. The Chain of the Slave-King – Broken links grant strength, but each carries a memory of suffering
+5. The Bishop’s Hollow Bible – A tome with a hidden compartment for poison or pardons
+6. The Phantom’s Mask – Wear it to become someone else—permanently, if left on too long
+
+### 3. Tools of Intrigue
+1. The Spymaster’s Quill – Writes in ink only the intended reader can see
+2. The Lockpick of Saint-Lazare – Opens any door, but leaves behind a rose in its place
+3. The Courier’s Hollow Boot – Smuggles secrets in a hidden heel compartment
+4. The Aristocrat’s Snuffbox – A pinch reveals lies; overdosing causes fatal truth visions
+5. The Prison Architect’s Key – Opens every cell in a dungeon… including the worst ones
+6. The Gambler’s Loaded Dice – Always roll high, but each win invites a supernatural debt
+
+### 4. Ships & Vehicles
+1. The Black Cormorant – A pirate frigate with sails dyed by widow’s tears
+2. The Cardinal’s Crimson Carriage – Rides without horses; rumors say it’s pulled by demons
+3. The Chain-Galleon La Rachette – A slave ship turned rebel flagship, its oars now wielded by freed convicts
+4. The Courier’s Sky Gondola – A delicate vessel drifting between castle balconies, perfect for clandestine meetings
+5. The Phantom Coach – Appears only to those fleeing unjust death; ride it to safety… or doom
+6. The Sultan’s Folly – A luxury barge sunk in a duel over a lover, now haunted by its drowned passengers
+
+### 5. MacGuffins of Destiny
+1. The Iron Crown of the Bastard King – Whoever wears it is rightful ruler… but it burns the unworthy
+2. The Last Will of the Sun King – A document that divides the kingdom—if it’s ever found
+3. The Witch-Queen’s Unborn Child – A bottled fetus that dreams the future
+4. The Clockwork Heart – A surgeon’s masterpiece that can revive the dead… once
+5. The Bishop’s Black Eucharist – A single communion wafer that grants divine favor—or damns the eater
+6. The Duelist’s Silence – A pistol shot frozen in time; when fired, it kills both shooter and target
+
+### 6. Props with a Past
+1. The Hangman’s Rope – Never frays; whispers the names of those it’s hanged
+2. The Actor’s Bloodstained Script – Perform its play correctly, and it alters reality
+3. The Broken Bell of Notre-Dame – One chime summons a vengeful spirit
+4. The Inquisitor’s Candle – Burns eternally, but only in the presence of heresy
+5. The Mummy’s Wedding Band – A ring that binds the wearer to a long-dead lover
+6. The Executioner’s Handkerchief – Wipe a brow with it, and see the moment of your death
+
+===== Places =====
+### 1. Shadowed Cities & Urban Intrigue
+1. The Court of Whispers – A royal palace where every wall has ears, and politics are deadly
+2. The Thieves’ Cathedral – A crumbling church where outlaws pray to a saint of stolen gold
+3. The Bastille du Néant – A prison where inmates vanish, leaving only their shadows behind
+4. The Silk Gallows – A noble district where executions are disguised as grand masquerades
+5. The Rat King’s Sewers – A labyrinth beneath the city, ruled by a crime lord who is literally rats
+6. The Duelist’s Alley – A narrow street where every duel ends with a body in the gutter
+
+### 2. Wilds & Ruins
+1. The Forest of Hanged Men – A cursed wood where the trees bear human fruit
+2. The Hermit’s Château – A mansion sinking into a swamp, home to a mad philosopher
+3. The Bridge of Sighs – Cross it alone, and you’ll meet the ghost of your greatest regret
+4. The Bandit’s Opera House – A ruined theater where brigands perform heists like grand tragedies
+5. The Witch’s Atoll – An island that only appears under a blood moon
+6. The Field of Lost Blades – A battlefield where weapons still clash at midnight, wielded by phantoms
+
+### 3. Fortresses of Power
+1. The Iron Bastion – A fortress that has never fallen… but its commander is selling secrets
+2. The Cardinal’s Black Abbey – A holy place where heretics are reformed in hidden dungeons
+3. The Corsair’s Dry Dock – A hidden cove where ships are repaired with planks from wrecked vessels
+4. The Alchemist’s Asylum – A tower where experiments have turned the walls into living glass
+5. The Rebel’s Last Stand – A crumbling castle held by a doomed rebellion
+6. The Governor’s Floating Palace – A lavish barge that drifts between ports, untouchable by law
+
+### 4. Haunts & Cursed Grounds
+1. The Phantom Ballroom – A grand hall where ghosts waltz, and the living can join… if they dare
+2. The Gallows Theater – A stage where condemned criminals perform their final act
+3. The Drowned Abbey – A sunken monastery where the bells still ring beneath the waves
+4. The Lover’s Leap – A cliff where star-crossed souls are said to return as vengeful spirits
+5. The Candlelit Catacombs – Endless tunnels where the dead whisper political secrets
+6. The Inn of the Severed Head – A tavern where the fireplace is a guillotine, and the patrons bet on executions
+
+### 5. Hideouts & Safe(ish) Havens
+1. The Poisoner’s Tea House – A genteel establishment where every cup could be your last
+2. The Smuggler’s Clocktower – A guild hideout where time literally stops for those inside
+3. The Apothecary’s Back Room – A healer who deals in both cures and assassinations
+4. The Gambler’s Undertaker – A cellar where card games are played with souls as currency
+5. The Spy’s Confessional – A church booth where secrets are traded, not absolved
+6. The Revolutionary’s Printing Press – A basement where seditious pamphlets write themselves
+
+### 6. Grand & Terrible Landmarks
+1. The Sun King’s Broken Colossus – A shattered statue that weeps gold when lightning strikes
+2. The Executioner’s Grand Staircase – A palace steps where traitors are beheaded, one per day
+3. The Warlock’s Lighthouse – Its beam doesn’t guide ships—it steers them into rocks
+4. The Cathedral of the Nameless Saint – A holy site dedicated to a martyr no one remembers
+5. The Marquis’ Hedge Maze – Its walls are made of thorns… and the bones of lost guests
+6. The Clockwork Bastille – A prison where time moves differently, and inmates age decades in days
+
+===== Foes =====
+
+### 1. The Cardinal’s Blades
+1. The Black Cassock – A priest-assassin whose rosary beads are garrote wires
+2. The Iron Confessor – A torturer in a spiked confessional booth mask
+3. The Penitent Axe – A zealot who self-flagellates before each execution
+4. The Hound of the Vatican – A mastiff trained to hunt heretics… and smell lies
+5. The Bishop’s Shadow – A mute doppelgänger who replaces dissident clergy
+6. The Scarlet Chorister – A singer whose hymns paralyze with divine terror
+
+### 2. The Corsair’s Crew
+1. The Chainbreaker – A former galley slave who fights with an anchor flail
+2. Madame Guillotine – A pirate queen who decapitates with a rigged sail-line
+3. The Powder Monk – A deaf alchemist who communicates through explosive gestures
+4. The Tidehound – A half-drowned sailor whose touch causes lungs to fill with seawater
+5. The Siren’s Husband – A lovesick brute who throws men overboard to please her
+6. The King’s Privateer (Turned Traitor) – A naval hero now flying the black flag
+
+### 3. The Usurper’s Guard
+1. The Gilded Halberdier – A palace guard who polishes his weapon with traitors’ blood
+2. The Last Musketeer – The sole survivor of a disbanded order, bitter and lethal
+3. The Rosebay Pikeman – His spear is tipped with a slow-acting floral poison
+4. The Clockwork Sentry – A wind-up automaton that never sleeps… or misses
+5. The Turncoat Captain – Once a rebel, now hunting his former comrades
+6. The Queen’s Looking Glass – A spy who mimics voices perfectly through enchanted mirrors
+
+### 4. The Underworld’s Finest
+1. The Dagger’s Echo – A killer who strikes from where shadows overlap
+2. The Wineskin Poisoner – A jovial drunk who serves death in vintage cups
+3. The Gravedancer – An undertaker who strangles with burial shrouds
+4. The Coin-Flip Killer – Leaves a gold piece on each victim’s eyes—heads or tails?
+5. The Candlelighter – Arsonist who only burns buildings with people inside
+6. The Barber-Surgeon – His straight razor cures more than just beards
+
+### 5. The Occult’s Enforcers
+1. The Bishop’s Homunculus – A stitched-together child that recites scripture while strangling
+2. The Bloody Nun – A revenant who drains sinners with a communion chalice
+3. The Iron Inquisitor – A hollow suit of armor filled with holy fire and heresy
+4. The Gallows Golem – A construct woven from hanged men’s ropes
+5. The Leechmonger – A plague doctor who heals by transferring wounds to others
+6. The Duelist’s Ghost – A specter that challenges the living to fatal swordfights
+
+### 6. The Rebellion’s Outcasts
+1. The Widow’s Rifle – A sniper who only shoots men who beat their wives
+2. The Bastard of Bastille – A prison escapee with a key-shaped brand over his heart
+3. The Lamplighter – A spy who signals with coded patterns of flame
+4. The People’s Judge – A masked vigilante holding trials at swordpoint
+5. The Deserters’ Saint – A former soldier who shelters army runaways… for a price
+6. The Rat King’s Daughter – A pickpocket princess who leads an army of urchins
+
+===== Sides =====
+
+### 1. The Crown’s Instruments
+1. The Sun King’s Remnant – A dying royal house clinging to power through propaganda and purges
+2. The Cardinal’s Inquisition – Holy enforcers who burn dissenters as heretics
+3. The Gilded Musketeers – Elite duelists turned corrupt palace guards
+4. The Iron Magistrates – Judges who sentence first, then fabricate evidence
+5. The Navy of the Crimson Seal – A fleet enforcing blockades with brutal efficiency
+6. The Aristocracy of the Empty Coffers – Bankrupt nobles selling titles to fund their excess
+
+### 2. The Underworld’s Web
+1. The Court of Thieves – A guild where stealing is an art, and betrayal is punished with mutilation
+2. The Poisoner’s Apothecary – A network of healers who specialize in discreet deaths
+3. The Chainbreaker Syndicate – Former slaves turned slavers, trading in flesh and secrets
+4. The Smuggler’s Moon – A nocturnal cabal that moves contraband through cursed routes
+5. The Silent Auction – A black market where bids are placed in blood, not gold
+6. The Graveyard Brotherhood – Undertakers who rob tombs… and occasionally the living
+
+### 3. The People’s Fire
+1. The Red Scarf Uprising – Peasants who wear their martyrs’ scarves as uniforms
+2. The Black Quill Society – Pamphleteers whose words spark riots
+3. The Bastille’s Shadow – Escapees from the infamous prison, now hunting their jailers
+4. The Sickle & Rapier – Farmers and disgraced duelists fighting side by side
+5. The Children of the Guillotine – Radicals who believe all nobility must fall—literally
+6. The Lamplighters – Spies who communicate through coded streetlamp signals
+
+### 4. The Occult’s Whisper
+1. The Congregation of the Unseen Saint – Worshipers of a forgotten martyr with bloody miracles
+2. The Alchemist’s Pyre – Scholars who believe fire transmutes souls, not lead
+3. The Coven of the Drowning Lady – A sisterhood that drowns sinners in sacred pools
+4. The Order of the Hollow Cross – A church that communes with something beneath the altar
+5. The Silver-Eyed Cabal – Dreamwalkers who trade in forbidden visions
+6. The Black Choir – A chorus whose hymns summon storms… or worse
+
+### 5. The Foreign Hand
+1. The Emerald Sultanate – A foreign empire funding rebels to destabilize the kingdom
+2. The Free Corsair Republic – Pirate lords who demand tribute or burn ports
+3. The Iron Confederacy – Mercenary states selling armies to the highest bidder
+4. The Shadow Inquisition – A rival church’s spies, hunting heresy abroad
+5. The Glass Merchants’ League – A neutral trade guild that traffics in secrets, not goods
+6. The Exile’s Banner – A deposed prince’s court-in-exile, plotting reconquest
+
+### 6. The Grey Middle
+1. The Wandering Circus – A troupe of performers who smuggle fugitives in plain sight
+2. The Mercenary’s Crossroads – A tavern where oaths are sworn—and broken—over ale
+3. The Bankers of the Broken Scale – Moneylenders who finance both sides of every war
+4. The Hermit’s Accord – A secretive order that negotiates truces… for a terrible price
+5. The Courier’s Guild – Messengers who never read the letters they carry – officially
+6. The Philosopher’s Army – Pacifist scholars who win battles with logic, not swords
+
+===== Twists =====
+
+### 1. Blood & Betrayal
+1. The Duel Was Fixed – The winner was poisoned; the loser is the true victor
+2. The Will is a Forgery – The inheritance belongs to someone else
+3. The Loyalist is a Spy – Your most trusted ally reports to your worst enemy
+4. The Assassin Missed On Purpose – The target was meant to survive
+5. The Dead Man Wakes – A corpse sits up, demanding justice
+6. The Lover is the Enemy’s Pawn – Every whispered secret was overheard
+
+### 2. Secrets & Lies
+1. The Letter Was Intercepted – And altered to start a war
+2. The Mask Slips – A disguised foe is someone you know
+3. The Prophecy Was Misread – The chosen one is not who you think
+4. The Prisoner Wanted to Be Caught – Their cell is the perfect hideout
+5. The Holy Relic is a Fake – The real one was lost centuries ago
+6. The Witness is Lying… For You – Their false testimony saves you—but damns another
+
+### 3. Power Shifts
+1. The King is Already Dead – The court is ruled by a puppet
+2. The Rebel Leader is a Noble – Their revolution is a personal grudge
+3. The Guildmaster is Bankrupt – The thieves’ guild is one heist from collapse
+4. The General is a Coward – Their victories were staged
+5. The Priest Doesn’t Believe – Their faith is a performance
+6. The Pirate Queen is a Princess – She’s hiding from her own crown
+
+### 4. Supernatural Intrigue
+1. The Ghost is the Murderer – They possess the living to kill
+2. The Curse is a Blessing – What harms you also protects you
+3. The Demon’s Pact is a Lie – It never intended to uphold its end
+4. The Prophecy is Self-Fulfilling – Trying to stop it makes it happen
+5. The Artifact is Alive – And it hates its wielder
+6. The Haunting is a Hoax – But the real horror is the culprit’s motive
+
+### 5. Chaos & Misdirection
+1. The Wrong Person Was Arrested – The real culprit is furious
+2. The Fire Was Set to Hide Something Worse – The flames conceal a darker crime
+3. The Treasure Map Leads to a Trap – The cartographer was the villain
+4. The Trial is a Farce – The judge is the criminal
+5. The Surrender is a Ruse – The losing side planned to lose
+6. The Wedding Ends in a Massacre – The vows were a death sentence
+
+### 6. Personal Tragedies
+1. The Hero’s Parent is the Villain – And they’ve known all along
+2. The Mentor Faked Their Death – To test their pupil
+3. The Lover is a Sibling – A buried bloodline resurfaces
+4. The Child is the True Heir – And the usurper knows
+5. The Friend is the Killer – But they don’t remember doing it
+6. The Victim Wanted to Die – Their death ignites the conflict
+
+===== Ships =====
+
+### 1. Ships of the High Seas
+1. The Black Cormorant – A ghost frigate crewed by hanged sailors, its sails stitched from burial shrouds
+2. The Cardinal’s Folly – A warship with a hidden deck for torturing heretics mid-voyage
+3. The Siren’s Lament – A slave galley where the oars move on their own… powered by drowned souls
+4. The Copper Queen – A merchant vessel smuggling alchemical fire in its hull; one leak will detonate it
+5. The Widow’s Wind – A schooner that sails faster when its captain weeps
+6. The Chainbreaker – A rebel ship built from the wreckage of prison barges, its figurehead a broken manacle
+
+### 2. Coaches & Carriages
+1. The Iron Confessional – A bishop’s armored carriage where enemies repent under blade-point
+2. The Gambler’s Stagecoach – Riddled with bullet holes; each ride includes a game of chance with death
+3. The Phantom Hearse – Drawn by headless horses, it collects corpses that still have unfinished business
+4. The Smuggler’s Tea Cart – A noblewoman’s delicate coach hiding compartments for contraband
+5. The Guillotine Carriage – Its rear door drops a blade when triggered; popular with assassins
+6. The Surgeon’s Rolling Theater – A mobile operating room where patients wake up missing memories
+
+### 3. War Machines
+1. The Bastille Ram – A battering ram shaped like a screaming face, its voice shakes fortress walls
+2. The Cardinal’s Organ Gun – A cannon that fires hymn-chanting shrapnel
+3. The Powderkeg Chariot – Drawn by maddened stallions; its wheels spark against cobblestones
+4. The Alchemist’s Rolling Lab – A wagon that explodes into toxic smoke when breached
+5. The Executioner’s Siege Tower – Its platform is a gallows; defenders watch allies hang as it advances
+6. The Blacksmith’s Forge-Tank – A mobile armory that reforges weapons mid-battle… using dead soldiers’ steel
+
+### 4. Cursed Steeds
+1. The Hangman’s Horse – Its reins are a noose; dismounting strangles the rider
+2. The Duelist’s Shadowmare – A steed made of darkness that only gallops at midnight
+3. The Witch’s Herd – Goats with human eyes; they obey only those who feed them secrets
+4. The Stolen Warhorse – It bucks unless ridden toward battle—any battle
+5. The Courier’s Clockwork Mule – Never tires, but winds down at dramatic moments
+6. The Phantom Stag – A noble’s mount returned from the grave; its hooves leave bloodstains
+
+### 5. Sky & Shadow
+1. The Midnight Balloon – A spy’s silent craft, buoyed by trapped ghosts
+2. The Lamplighter’s Zeppelin – Drops incendiary messages over enemy cities
+3. The Rooftop Velocipede – A crank-powered cycle for racing across palace roofs
+4. The Gravedigger’s Tunneler – A mole-machine that burrows beneath prison walls
+5. The Actor’s Floating Stage – A barge where performances disguise heists
+6. The Inquisitor’s Cage-Glider – Launched from cathedral spires to hunt witches
+
+### 6. Macabre & Absurd
+1. The Funeral Sled – Dragged by mourners; the faster they run, the deader the corpse is
+2. The Jester’s Unicycle – Its wheel is a spinning blade; crowds cheer or scream
+3. The Opera Phantom’s Chandelier Chariot – Swings on chains, dropping on enemies
+4. The Mummy’s Palanquin – Carried by mummified servants who whisper curses
+5. The Poisoner’s Tea Trolley – A harmless-looking cart with a deadly pour spout
+6. The Revolutionary’s Barricade-Beast – A wagon fused with furniture and pikes, pushed by rioters
+
+===== Folk =====
+
+### 1. The Highborn & The Fallen
+1. The Gilded (Sunbloods) – Aristocrats with veins of liquid gold, believing their rule is divine
+2. The Ashborn – Disgraced nobles whose skin cracks like porcelain, exiled for unspeakable crimes
+3. The Bastard-Kin – Illegitimate heirs, marked by a single black fingernail, scheming to claim their birthright
+4. The Penitent – Former tyrants who wear iron masks to atone, their past identities erased
+5. The Silvers – Bankrupt lords who sell their memories to pay debts, left hollow but cunning
+6. The Shadow-Dukes – A line of rulers who are all the same immortal, body-hopping ghost
+
+### 2. The Forgotten
+1. Chainborn – Descendants of slaves, their wrists eternally scarred by manacles that once bound their ancestors
+2. The Ratfolk (Les Rongeurs) – Sewer-dwelling thieves with teeth sharpened into daggers
+3. The Lantern-Eyes – A people whose pupils glow in the dark, hunted for their ability to see lies
+4. The Hollow-Choir – Orphans raised by a whispering crypt, their voices stolen to fuel necromancy
+5. The Coinless – A caste forbidden to touch money, living only on barter and stolen favors
+6. The Faceless (Les Sans-Visage) – Their features shift with each moon, making them perfect spies… or pariahs
+
+### 3. The Mystic Tribes
+1. The Drowned (Les Noyés) – Sailors who survived a cursed shipwreck, now part aquatic, always dripping
+2. The Candlewick Witches – Their hair burns like wicks, casting spells through smoke and wax
+3. The Bone Oracles – Read futures in their own breaking ribs, each crack a prophecy
+4. The Echo-kin – Born with a delayed voice; their words arrive seconds later, making them feared as liars or seers
+5. The Bloodclock Cult – Believe their hearts tick backward, counting down to an unknown doom
+6. The Paper Children – A monastic order who write their souls into scrolls to cheat death
+
+### 4. The Martial Orders
+1. The Last Musketeers – A dying brotherhood, each survivor carrying a broken oath like a curse
+2. The Black Gauntlets – Knights who grafted demonic iron to their hands, gaining strength at the cost of nightmares
+3. The Sanguine Sisters – A convent of warrior-nuns who drink dueling wounds to absorb skill
+4. The Highway Kings – Bandit lords who claim descent from a beheaded monarch, riding spectral steeds
+5. The Powder Monks – Martial artists who fight with gunpowder-coated fists, striking like cannons
+6. The Ghost Regiment – Soldiers who refuse to accept they died in battle, still marching for a lost cause
+
+### 5. The Unnatural
+1. The Dollfolk – People of porcelain and clockwork, pretending to be human while slowly winding down
+2. The Noonwraiths – Only exist in daylight, burning to ash at sunset—then reforming at dawn
+3. The Keyborn – Each has a lock embedded in their chest; turn it, and their soul spills out
+4. The Winebloods – Nobles who replaced their blood with vintage, growing drunk on their own emotions
+5. The Glass-Eyed – See through time but can’t interact with the present, trapped as passive observers
+6. The Name-Thieves – A clan who steal identities by learning a person’s true name… then erasing it
+
+### 6. The New & The Ambitious
+1. The Inkbloods – Scholars who tattoo laws onto their skin, their bodies living legal documents
+2. The Chimney-Folk – Industrial urchins with lungs of soot, thriving in the smog of progress
+3. The Revolution’s Bastards – Children of the guillotine, raised on radical ideals and old bloodstains
+4. The Silk-Spinners – A merchant guild who weave contracts from literal thread, binding signatories forever
+5. The Clockwork Cardinals – Priests who replaced their hearts with gears, preaching a faith of perfect order
+6. The Shadow-Bankers – Finance the underworld with loans paid in secrets, not coin
+
+===== Magic =====
+
+### 1. Blood & Blades
+1. Duelist’s Last Breath – Spend HP to guarantee your next attack never misses, but you cough blood for hours after
+2. Scar-Script – Carve a name into your skin to curse someone—but the wound never heals
+3. The Musketeer’s Vengeance – A bullet fired with this spell always hits, but the shooter’s gun explodes afterward
+4. Riposte of the Phantom – Parry an attack so perfectly the attacker sees their own death in your eyes
+5. The Guillotine’s Whisper – Behead a corpse to ask it one question—it answers with its last living thought
+6. Wine-to-Venom – Turn any drink to poison, but you must sip it first to activate the magic
+
+### 2. Shadows & Lies
+1. The Cardinal’s False Confession – Speak a lie, and the target believes it… until they hear church bells
+2. Mask of a Thousand Faces – Wear another’s visage, but their memories haunt you in dreams
+3. The Courier’s Vanishing Ink – Write a message only the intended can read—then it burns their fingers
+4. Thief’s Shadow-Step – Teleport to any shadow you’ve stolen an object from
+5. The Actor’s Last Line – Repeat words spoken in anger, and they become truth for a day
+6. Mirror of Misdirection – Swap places with your reflection… but it hates you and will sabotage you later
+
+### 3. Oaths & Curses
+1. The Iron Vow – Swear on a weapon; breaking the oath makes it turn against you
+2. The Lover’s Bargain – Trade years of your life to make someone love you… but they’ll die when the debt is due
+3. The Prisoner’s Chain – Bind a foe’s soul to a place—if they leave, they rot from the feet up
+4. The Debtor’s Brand – Owe a favor? Your palm burns until it’s repaid
+5. The Judge’s Last Word – Speak a command, and the target must obey—but you lose your voice for a week
+6. The Witch’s Tithe – Gain power by sacrificing memories; forget a face, a name, or a day you were happy
+
+### 4. Holy & Heretical
+1. The Martyr’s Fire – Hold a burning relic without pain, but bystanders feel your wounds instead
+2. The Penitent’s Whip – Flagellate yourself to heal another’s injuries
+3. The Forbidden Psalm – Sing a hymn that shatters glass… and eardrums
+4. The Bishop’s Blind Eye – Touch a sinner to absolve them—but you inherit their guilt
+5. The Graveyard Communion – Eat soil from a grave to inherit the dead’s skills for one night
+6. The Heretic’s Last Rites – Die to resurrect instantly… as someone else’s problem
+
+### 5. Alchemy & Oddities
+1. The Clockwork Heart – Replace your heart with a ticking engine; you no longer sleep, but you must wind it daily
+2. The Apothecary’s Mistake – Brew a potion that works perfectly… but with a random side effect
+3. The Portrait of Aging – Paint someone’s likeness to steal their youth—but the painting ages too
+4. The Blacksmith’s Bargain – Forge a blade that never dulls, but it thirsts for your blood
+5. The Dollmaker’s Animation – Bring a doll to life; it obeys you but is terrifyingly literal
+6. The Alchemist’s Last Gold – Turn lead to gold, but each ounce costs a year of your life
+
+### 6. Fate & Fortune
+1. The Gambler’s Die – Roll a six-sided die to alter fate; each face has a terrible cost
+2. The Prophet’s Headache – See the future in migraines, but the visions are always bad news
+3. The Broken Omen – Shatter a mirror to avoid death once… but your reflection now haunts you
+4. The Debt to Time – Borrow seconds from your future to act faster now—pay it back in slowed time later
+5. The Moon’s Contract – Sign your name in moonlight for power, but you’re bound to its phases
+6. The Final Bargain – Cheat death by offering a substitute corpse—it must be someone you love
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Gilded Misery – Gold leaf applied over cracked plaster, hiding rot beneath opulence
+2. Wax-Stamped Skin – Official documents sealed not with ink, but with a noble’s lip-blood
+3. Shattered Porcelain – The preferred weapon of assassins: broken teacups as razor shuriken
+4. Candlewax Bones – The remains of heretics, melted down into holy tapers
+5. Iron-Lace – Delicate filigree that’s actually prison bars in disguise
+6. Sewn-Shut Pockets – The mark of a thief who’s sworn off stealing… for now
+
+### 2. Lighting & Atmosphere
+1. Gaslight Shadows – Flickering lanterns that make conspirators’ faces flicker between friend and foe
+2. Dawn Dueling Light – The hour when mist turns pink with the promise of spilled blood
+3. Cathedral Stained Glass Glow – Saints’ eyes follow you, their colors pooling on the floor like spilled wine
+4. Theatre-Glow – Footlights that cast actors in angelic halos… until the tragic finale
+5. Smoke from the Execution Pyre – It smells like pork and perfume, clinging to clothes for days
+6. Midnight Ink-Black – Not just dark—a void that swallows whispers whole
+
+### 3. Clothing & Adornments
+1. Mourning Rings – Jewelry holding a lock of the dead’s hair, worn by killers as trophies
+2. Corset-Daggers – Ribs replaced with slender blades, sheathed in silk
+3. The Duke’s Last Cravat – A neckcloth so starched it could slit a throat if flicked just right
+4. Pistol-Garters – Silk stockings hiding pocket-sized firearms
+5. Gravedigger’s Veil – Black lace that lets the wearer see ghosts… and ghosts see them
+6. The Revolutionary’s Red Heel – Nobles once wore them to mock the blood-soaked poor—now rebels do it in defiance
+
+### 4. Sounds & Music
+1. The Click of a Duelist’s Boot-Heel – A deliberate signal that the fight has begun
+2. The Squeak of a Guillotine Pulley – It needs oil, but no one dares get close enough to apply it
+3. Off-Key Harpsichord – Played by a ghost who doesn’t realize they’re dead
+4. The Rat-Tap of Lockpicks – Like rain against a window, if rain could pick pockets
+5. The Hush of a Poisoned Chalice – The way it barely makes a sound when set down, too carefully
+6. The Whistle of the Headsman’s Axe – It hums through the air before the thud
+
+### 5. Food & Drink
+1. Black Banquet Wine – Served at funerals; drink enough and you’ll see the deceased
+2. Executioner’s Bread – Baked with ash from the pyre, said to bring courage – or guilt
+3. The Apothecary’s Tea – Smells of lavender, tastes of betrayal
+4. Gold-Flecked Chocolate – A noble’s indulgence, but the gilt cuts tongues if swallowed wrong
+5. The Last Bite – A tradition: leave one morsel uneaten, or the dead will join your meal
+6. The Prisoner’s Last Meal – Recreated in high society as a morbid delicacy
+
+### 6. Little Telling Details
+1. A Single Red Glove – Found in a duelist’s pocket, its match worn by their enemy
+2. Fading Perfume on a Letter – The scent of someone who shouldn’t have been there
+3. A Clock Struck at Midnight – Its hands frozen at the hour of a murder
+4. The Bishop’s Empty Scabbard – He carries no sword… but his cane is weighted strangely
+5. A Playbill with a Bloodstain – The splatter obscures the lead actor’s name
+6. The Barber’s Rusty Razor – It’s not his shaving tool—it’s his suicide insurance
+
+===== Plot =====
+
+### 1. Exposition
+1. [ROGUE] befriends [SIDE] in [PLACE] to steal [THING]
+2. [EXILE] hides among [FOLK] under guise of [ROLE], seeking [THING]
+3. [USURPER] poisons [POLITIC] at [EVENT], framing [FOE]
+4. [SPY] delivers [TWIST] to [SIDE], sparking [EVENT]
+5. [HEIR] learns of [NEED] from [RIDE] in [PLACE]
+6. [SORCERER] curses [FOE] at [PLACE], whispering [VIBE]
+
+### 2. Rising Action
+1. [DUELIST] challenges [FOE] over [THING] at [EVENT]
+2. [CAPTAIN] smuggles [THING] past [SIDE] using [TWIST]
+3. [TRAITOR] leaks [POLITIC] to [FOE] during [RIDE]
+4. [INQUISITOR] tortures [FOLK] in [PLACE] for [NEED]
+5. [MERCENARY] switches allegiance to [SIDE] for [THING]
+6. [BARD] spreads [VIBE] about [EVENT], angering [POLITIC]
+
+### 3. Climax
+1. [WARLORD] besieges [PLACE] to claim [THING] from [FOE]
+2. [NECROMANCER] raises [FOLK] against [SIDE] at [EVENT]
+3. [PALADIN] duels [ROLE] atop [RIDE] as [TWIST] unfolds
+4. [THIEF] triggers [EVENT] to distract [SIDE] from [NEED]
+5. [REBEL] burns [POLITIC] in [PLACE], shouting [VIBE]
+6. [PROPHET] reveals [TWIST] to [FOE], dooming [PLACE]
+
+### 4. Falling Action
+1. [SURVIVOR] uncovers [THING] in [PLACE], proving [TWIST]
+2. [WITCH] heals [FOE] in exchange for [NEED]
+3. [JUDGE] condemns [ROLE] at [EVENT], but [VIBE] lingers
+4. [GHOST] haunts [FOLK] until [POLITIC] is confessed
+5. [HERMIT] reveals [ROLE]’s true identity to [SIDE]
+6. [BEGGAR] offers [RIDE] to [FOE], whispering [VIBE]
+
+### 5. Resolution
+1. [KING] pardons [FOE] if they retrieve [THING] from [PLACE]
+2. [KNIGHT] returns [THING] to [FOLK], ending [EVENT]
+3. [LOVERS] escape [SIDE] on [RIDE], discarding [POLITIC]
+4. [ALCHEMIST] destroys [NEED], saving [PLACE] from [TWIST]
+5. [PEASANT] inherits [THING], overturning [VIBE]
+6. [PRIEST] blesses [ROLE] and [FOE], sealing [EVENT]
+
+### 6. Epilogue
+1. [CHILD] finds [THING] in [PLACE], hinting at [TWIST]
+2. [BARD] sings of [EVENT], but changes [FOE]’s name
+3. [STRANGER] arrives with [RIDE], bearing [POLITIC]
+4. [GRAVEDIGGER] buries [ROLE] with [THING], laughing [VIBE]
+5. [SHADOW] stalks [FOLK], repeating [NEED]
+6. [TIME] erases [PLACE], but [SIDE] remembers [EVENT]

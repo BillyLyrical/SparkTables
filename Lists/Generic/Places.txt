@@ -1,0 +1,49 @@
+====== Places ======
+
+### 1. Ancient Wonders
+1. Great Pyramid of Giza
+2. Hanging Gardens of Babylon
+3. Statue of Zeus at Olympia
+4. Temple of Artemis at Ephesus
+5. Mausoleum at Halicarnassus
+6. Colossus of Rhodes
+
+### 2. Iconic Cities
+1. Rome, Italy
+2. Paris, France
+3. New York City, USA
+4. Tokyo, Japan
+5. Cairo, Egypt
+6. Sydney, Australia
+
+### 3. Natural Landmarks
+1. Grand Canyon, USA
+2. Mount Everest, Nepal/Tibet
+3. Victoria Falls, Zambia/Zimbabwe
+4. Great Barrier Reef, Australia
+5. Amazon Rainforest, South America
+6. Aurora Borealis – Arctic Circle
+
+### 4. Historic Sites
+1. Machu Picchu, Peru
+2. Petra, Jordan
+3. Acropolis of Athens, Greece
+4. Stonehenge, England
+5. Angkor Wat, Cambodia
+6. Terracotta Army, China
+
+### 5. Legendary Landscapes
+1. Sahara Desert, Africa
+2. Swiss Alps, Europe
+3. Yellowstone National Park, USA
+4. Galápagos Islands, Ecuador
+5. Dead Sea, Israel/Jordan
+6. Niagara Falls, USA/Canada
+
+### 6. Mythical & Fictional
+1. Atlantis – Legendary
+2. El Dorado – Legendary
+3. Shangri-La – Fictional
+4. Camelot – Arthurian Legend
+5. Avalon – Arthurian Legend
+6. The Lost City of Z – Legendary

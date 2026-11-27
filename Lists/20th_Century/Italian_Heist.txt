@@ -1,0 +1,655 @@
+====== Italian Heist ======
+
+__A Roleplaying Game about Sunny Cinematic 1960s Italian heist movies, like.. The Italian Job,  see https:en.wikipedia.org/wiki/Category:Italian_heist_films__
+__with a touch of Federico Fellini, and Italian Spaghetti gangster/crime movies.__
+
+===== Roles =====
+
+### 1. The Professionals
+1. Mastermind - calm, calculating
+2. Safe Cracker - sensitive fingers
+3. Wheelman - screeching tyres
+4. Cat Burglar - rooftop acrobat
+5. Forger - steady, ink-stained hands
+6. Demolitions Expert - precise bangs
+
+### 2. The Muscle
+1. Ex-Boxer - heavy fists
+2. Silent Enforcer - cold stare
+3. Brash Brawler - glass breaker
+4. Former Commando - tactical mind
+5. Debt Collector - blunt instruments
+6. Hired Goon - cheap suit
+
+### 3. The Specialists
+1. Seductress - silk and poison
+2. Gadgeteer - clockwork curiosities
+3. Look-out - eagle eyes
+4. Grifter - silver-tongued lies
+5. Pickpocket - light, nimble touch
+6. Disguise Artist - many faces
+
+### 4. The Italian Charm
+1. Disgraced Aristocrat - fading glory
+2. Street Urchin - hungry, fast feet
+3. Singing Busker - loud distraction
+4. Romantic Poet - dramatic flair
+5. Retired Carabinieri - old secrets
+6. Local Priest - quiet influence
+
+### 5. The Underworld
+1. Small-time Bookie - nervous energy
+2. Smuggler - hidden boat compartments
+3. Fence - judging every jewel
+4. Mole - double-crossing grin
+5. Informant - whispering in shadows
+6. Fixer - cleaning up messes
+
+### 6. The High Life
+1. Starlet - flashing camera bulbs
+2. Paparazzo - chasing the scoop
+3. Bored Heiress - seeking thrills
+4. Playboy - fast cars, champagne
+5. Fashion Designer - sharp tailoring
+6. Casino Regular - lucky streak
+
+===== Ties =====
+
+### 1. Blood Ties
+1. Estranged - long-lost brother
+2. Overprotective - doting mother
+3. Rival - envious cousin
+4. Black Sheep - family shame
+5. Patriarch - strict fatherly rule
+6. Twin - uncanny connection
+
+### 2. Criminal History
+1. Cellmates - shared sentence
+2. Debt - owed a favour
+3. Partner - one last job
+4. Betrayal - left for dead
+5. Mentor - taught the ropes
+6. Accomplice - messy getaway
+
+### 3. Romantic Entanglements
+1. Star-crossed - forbidden love
+2. Former Flame - lingering sparks
+3. Unrequited - pining from afar
+4. Jealousy - green-eyed tension
+5. Engagement - convenient alliance
+6. Secret Affair - hidden passion
+
+### 4. Professional Loyalty
+1. Bodyguard - life-long vow
+2. Employer - business is business
+3. Understudy - eager to please
+4. Supplier - reliable black market
+5. Informant - mutually beneficial
+6. Handler - keeps the peace
+
+### 5. Social Connections
+1. Childhood Friend - shared youth
+2. Neighbor - watching the street
+3. War Buddy - shared trauma
+4. Socialite - party circuit gossip
+5. Confessor - knows every sin
+6. Drinking Partner - barstool loyalty
+
+### 6. Antagonistic Bonds
+1. Arch-Nemesis - personal vendetta
+2. Snitch - looking for leverage
+3. Blackmail - held by secrets
+4. Bounty - price on head
+5. Competition - same target
+6. Blood Feud - generations of hate
+
+===== Needs =====
+
+### 1. For the Lira
+1. Easy Street - early retirement
+2. Pay Debt - collectors knocking
+3. Family Legacy - restoring fortune
+4. Simple Greed - wanting it all
+5. Buying Freedom - one final score
+6. Hidden Stash - rainy day fund
+
+### 2. Personal Honour
+1. Avenge Fall - settling old scores
+2. Clear Name - framed for crimes
+3. Family Pride - making Mama proud
+4. Protecting Territory - local respect
+5. Keeping Promise - word is bond
+6. Redemption - balancing the scales
+
+### 3. Thrill Seeking
+1. Adrenaline Junkie - faster cars
+2. Notoriety - front page news
+3. Perfection - the flawless heist
+4. Outsmarting Law - taunting police
+5. Boredom - escaping mundane life
+6. Masterpiece - one beautiful crime
+
+### 4. Obligations
+1. Mafia Tithe - paying the Don
+2. Protection - keeping family safe
+3. Silent Partner - answering the phone
+4. Religious Penance - donating to church
+5. Patriotism - for the Republic
+6. Undercover - serving the badge
+
+### 5. Romantic Pursuits
+1. Impressing Lover - gold and silk
+2. Escaping Together - tickets to Paris
+3. Rescuing Beloved - held by rivals
+4. Jealous Rage - stealing their heart
+5. Wedding Fund - the grandest ceremony
+6. Secret Support - anonymous gift-giving
+
+### 6. Desperate Needs
+1. On the Run - needing transport
+2. Medicine - paying for care
+3. New Identity - burning the past
+4. Information - finding the truth
+5. Sanctuary - a safe place
+6. Addiction - feeding the habit
+
+===== Things =====
+
+### 1. Heist Essentials
+1. Stethoscope - cold chrome head
+2. Glass Cutter - diamond-tipped swivel
+3. Floor Plans - blue-inked secrets
+4. Skeleton Key - filed brass teeth
+5. Smoke Bomb - thick grey haze
+6. Grappling Hook - silenced rope coils
+
+### 2. The Loot
+1. Diamond Necklace - blinding refracted light
+2. Gold Ingots - heavy stamped bars
+3. Microfilm - tiny grainy negatives
+4. Master Painting - cracked oil canvas
+5. Bearer Bonds - crisp paper fortune
+6. Ancient Coin - tarnished Roman gold
+
+### 3. Fashion & Style
+1. Silk Scarf - fluttering red trail
+2. Gold Lighter - satisfying heavy click
+3. Oversized Sunglasses - dark plastic shields
+4. Tailored Suit - sharp mohair wool
+5. Leather Gloves - supple driving grip
+6. Vanity Case - hidden velvet compartment
+
+### 4. Hardware & Heat
+1. Beretta M1934 - compact steel weight
+2. Switchblade - lightning-fast spring
+3. Sawed-off - brutal wooden stock
+4. Brass Knuckles - scarred lead plating
+5. Garrote - thin piano wire
+6. Tommy Gun - drum-fed chatter
+
+### 5. Motorised Assets
+1. Red Sportscar - roaring tuned engine
+2. Vespa Scooter - buzzing city dart
+3. Speedboat - mahogany hull spray
+4. Armoured Van - bolted steel plates
+5. Stolen Ambulance - screaming loud siren
+6. Cargo Plane - oily prop wash
+
+### 6. Tools of the Trade
+1. Fake Passport - fresh ink smell
+2. Two-Way Radio - static-filled crackle
+3. Poisoned Ring - tiny hidden needle
+4. Flash Camera - blinding magnesium pop
+5. Binoculars - rubberised long-range focus
+6. Loaded Dice - weighted ivory tumble
+
+===== Places =====
+
+### 1. Urban Jungle
+1. Derelict Cinema - dusty velvet seats
+2. Rooftop Terrace - overlooking the piazza
+3. Subterranean Vault - dripping stone walls
+4. Fashion Atelier - mannequins and mirrors
+5. Crowded Marketplace - smelling of citrus
+6. Busy Train Station - steam and echoes
+
+### 2. The Coast
+1. Clifftop Villa - white marble floors
+2. Fishing Shack - salt-crusted wood
+3. Luxury Yacht - teak deck sunbathed
+4. Hidden Cove - turquoise water cave
+5. Abandoned Lighthouse - sweeping rusted stairs
+6. Seaside Grotto - neon blue reflections
+
+### 3. High Society
+1. Grand Casino - clicking roulette wheels
+2. Opera House - gilded private box
+3. Private Gallery - silent modern art
+4. Embassy Ballroom - crystal chandelier light
+5. Country Estate - manicured cypress trees
+6. Polo Club - groomed grass scents
+
+### 4. Criminal Underworld
+1. Backroom Bar - thick tobacco smoke
+2. Shipping Container - cold corrugated steel
+3. Meat Locker - hanging frozen carcasses
+4. Illegal Distillery - copper pipes hissing
+5. Underground Garage - smelling of petrol
+6. Safehouse Flat - peeling floral wallpaper
+
+### 5. Rural Italy
+1. Tuscan Vineyard - rolling green hills
+2. Mountain Monastery - silent stone corridors
+3. Roman Ruin - crumbling brick arches
+4. Olive Grove - twisted ancient trunks
+5. Roadside Trattoria - checkered tablecloth charm
+6. Remote Farmhouse - sun-baked terracotta roof
+
+### 6. Transit Hubs
+1. Private Airfield - shimmering tarmac heat
+2. Industrial Port - towering rusty cranes
+3. Mountain Pass - narrow hairpin turns
+4. Metro Tunnel - flickering fluorescent lights
+5. Luxury Express - mahogany dining car
+6. Canal Bridge - dark rippling water
+
+===== Foes =====
+
+### 1. Civil Authorities
+1. Traffic Cop - persistent whistle blower
+2. Local Carabinieri - feathered hat, rifle
+3. Polizia Scientifica - dusting for prints
+4. Customs Official - poking through crates
+5. Harbour Master - clipboard and binoculars
+6. Prison Guard - heavy jingling keys
+
+### 2. The Elite
+1. Interpol Agent - trenchcoat and briefcase
+2. Secret Service - earpiece, dark lenses
+3. Military Police - rigid, polished boots
+4. Hired Mercenary - foreign camo, professional
+5. Treasury Investigator - following the money
+6. Special Branch - unmarked black saloon
+
+### 3. Underworld Rivals
+1. Rival Mastermind - sipping fine espresso
+2. Thuggish Bodyguard - bursting suit buttons
+3. Professional Hitman - gloved, silent aim
+4. Street Gang - knives and chains
+5. Getaway Driver - burning rubber scent
+6. Corrupt Lawyer - briefcase of bribes
+
+### 4. Domestic Threats
+1. Angry Landlord - waving unpaid bills
+2. Scorned Lover - holding a pistol
+3. Jealous Husband - hunting with shotgun
+4. Nosey Neighbour - peering through shutters
+5. Vigilante Shopkeeper - heavy wooden club
+6. Local Priest - stern moral lecture
+
+### 5. Corporate & Private
+1. Bank Security - heavy iron baton
+2. Private Detective - grainy hidden camera
+3. Insurance Adjuster - cold, calculating eyes
+4. Casino Bouncer - tuxedo-clad brick wall
+5. Guard Dog - snarling, iron chain
+6. Night Watchman - dim flickering torch
+
+### 6. The Unusual
+1. Armed Nun - hiding more than rosaries
+2. Fascist Remnant - bitter, old uniform
+3. Anarchist Rebel - Molotov cocktail ready
+4. Smuggler Captain - eyepatch and scars
+5. Double Agent - friendly, nervous sweat
+6. Angry Peasant - pitchfork and stones
+
+===== Sides =====
+
+### 1. The Families
+1. The Corleonis - old school tradition
+2. Sicilian Syndicate - ruthless rural reach
+3. Neapolitan Camorra - urban street control
+4. The Roman Circle - political puppet masters
+5. The Calabrian Clan - mountain-bound blood loyalty
+6. Exiled Dynasty - seeking lost thrones
+
+### 2. State Powers
+1. Ministry of Interior - cold bureaucratic iron
+2. The Carabinieri - national pride, discipline
+3. Municipal Police - local kickbacks, coffee
+4. Finance Guard - seizing hidden assets
+5. Naval Intelligence - coastal radar, spies
+6. Military Junta - dreaming of coups
+
+### 3. Ideological Cells
+1. Red Brigades - radical student fire
+2. Blackshirts - nostalgic fascist muscle
+3. Workers' Union - striking dockworkers, brawn
+4. Catholic Action - pious, secretive influence
+5. Anarchist Collective - chaotic bomb-makers
+6. Free Press - exposing the truth
+
+### 4. International Players
+1. The CIA - suit-clad American meddling
+2. The KGB - shadows behind curtains
+3. French Corsicans - rival Mediterranean smugglers
+4. British Intelligence - tea and subtle threats
+5. Interpol - borderless paper trails
+6. Swiss Bankers - guarding neutral gold
+
+### 5. High Society Clubs
+1. The P2 Lodge - Masonic ritual, corruption
+2. Jockey Club - thoroughbreds and bets
+3. Cinema Elite - glamorous film financing
+4. Industrial Titans - steel, oil, power
+5. Grand Orient - esoteric high-ranking secrets
+6. Art Preservationists - protecting stolen beauty
+
+### 6. Street Operations
+1. Dockside Rats - controlling the ports
+2. Counterfeiters' Ring - printing flawless Lira
+3. The Vespisti - fast-moving scooter scouts
+4. Black Market Chemists - concocting illicit cures
+5. Professional Guild - thieves' honor, code
+6. Beggars' Network - eyes on every corner
+
+===== Twists =====
+
+### 1. The Betrayal
+1. Greedy Partner - took the money
+2. Hidden Informant - wired for sound
+3. Triple Cross - working both sides
+4. Family Judas - blood turned cold
+5. Lover's Sting - honey-trapped by police
+6. Abandoned - getaway driver fled
+
+### 2. Physical Complications
+1. Empty Vault - loot moved yesterday
+2. Counterfeit Prize - glass, not diamonds
+3. Locked Out - wrong security code
+4. Structural Collapse - crumbling tunnel ceiling
+5. Power Outage - backup generators failed
+6. Wrong Target - stole worthless junk
+
+### 3. Third Party Interference
+1. Rival Crew - arrived mid-heist
+2. Random Patrol - bad timing, sirens
+3. Heroic Bystander - intervening with force
+4. Mafia Stakeout - unexpected mob presence
+5. Street Riot - chaos blocking exits
+6. Natural Disaster - flood, fire, quake
+
+### 4. Technical Failures
+1. Jammed Gun - clicking, no bang
+2. Engine Failure - smoke under hood
+3. Failed Fuse - silent, unexploded charges
+4. Radio Silence - cut off, alone
+5. Lost Keys - locked in, trapped
+6. Misled Intel - blueprints are wrong
+
+### 5. Sudden Revelations
+1. Secret Identity - friend is foe
+2. Deadly Poison - loot is toxic
+3. Moral Dilemma - innocent lives risked
+4. Fake Death - victim is alive
+5. Traceable Cash - marked, sequential bills
+6. Hidden Tracker - signal pinging law
+
+### 6. Environmental Shifts
+1. Sudden Fog - blinded, lost sight
+2. Roadblock - bridge closed, detour
+3. Early Sunrise - shadows gone, exposed
+4. Torrential Rain - mud-slicked hairpin turns
+5. Public Holiday - crowded, closed streets
+6. Unexpected Witness - child sees everything
+
+===== Rides =====
+
+### 1. Italian Speed
+1. Ferrari 250 GT - roaring red blur
+2. Alfa Romeo Giulia - sleek police interceptor
+3. Lancia Stratos - wedge-shaped rally beast
+4. Maserati Mistral - silver coastal flyer
+5. Lamborghini Miura - low-slung exotic prowler
+6. Fiat Abarth - tuned, angry buzzing
+
+### 2. Urban Commuters
+1. Fiat 500 - tiny, nimble squeeze
+2. Vespa GS - chrome-mirrored mod style
+3. Piaggio Ape - three-wheeled delivery tilt
+4. Lambretta Scooter - sleek pastel curves
+5. Autobianchi Bianchina - chic city runabout
+6. Bicycles - rattling through cobblestones
+
+### 3. Heavy Metal
+1. OM Tigrotto - sturdy flatbed truck
+2. Armoured Lancia - bolted steel plating
+3. Public Bus - crowded, swaying chassis
+4. Garbage Truck - smelling of rot
+5. Military Jeep - olive drab bounce
+6. Construction Crane - heavy swinging cable
+
+### 4. Coastal Craft
+1. Riva Aquarama - polished mahogany speed
+2. Fishing Trawler - salt-sprayed wooden hull
+3. Inflatable Zodiac - black rubber stealth
+4. Luxury Liner - towering white decks
+5. Gondola - silent black oar
+6. Hydrofoil - lifting above waves
+
+### 5. Utility & Service
+1. Alfa Romeo Ambulance - screaming two-tone siren
+2. Fire Engine - bright red ladders
+3. Post Van - yellow, sliding doors
+4. Taxi - checkered flag roof
+5. Milk Float - silent electric whine
+6. Hearse - somber black chrome
+
+### 6. Escape Assets
+1. Agusta Helicopter - thumping rotor wash
+2. Propeller Plane - grass strip takeoff
+3. Ducati Motorcycle - leaning into corners
+4. Steam Locomotive - iron coal smoke
+5. Speedboat - twin-engine rooster tail
+6. Parachute - silent silk descent
+
+===== Politics =====
+
+### 1. Political Currents
+1. Cold War Paranoia - shadows and bugs
+2. Neorealist Struggle - gritty street truth
+3. Radical Student Reform - megaphones and flyers
+4. Institutional Corruption - envelopes under tables
+5. Rising Nationalism - flags and parades
+6. Technocratic Dream - glass and steel
+
+### 2. Philosophical bents
+1. Existentialist Ennui - black coffee, cigarettes
+2. Hedonism - chasing the sun
+3. Catholic Guilt - kneeling in silence
+4. Fatalism - shrug of shoulders
+5. Modernist Optimism - looking to space
+6. Machiavellianism - power at any cost
+
+### 3. Fashion Statements
+1. Sharp Tailoring - razor-thin lapels
+2. Mod Style - checkers and parkas
+3. Dolce Vita - silk and pearls
+4. Beatnik Chic - turtlenecks and bongoes
+5. Riviera Casual - linen and loafers
+6. Avant-Garde - plastic and geometry
+
+### 4. Cinematic Plots
+1. The Grand Heist - synchronized watch clicks
+2. Revenge Tragedy - cold plate served
+3. Romantic Fugitive - love on run
+4. Case of Identity - missing person hunt
+5. Political Assassination - crosshairs on plaza
+6. Rags to Riches - sudden gold windfall
+
+### 5. Social Movements
+1. Women's Liberation - breaking traditional roles
+2. Counter-Culture - long hair, loud music
+3. Rural Exodus - leaving the farm
+4. Americanization - jukeboxes and jeans
+5. Artistic Renaissance - bold new colours
+6. Labour Strike - folded arms, silence
+
+### 6. The Fellini Touch
+1. Surreal Parade - clowns and bishops
+2. Dream Logic - stairs leading nowhere
+3. Grotesque Beauty - exaggerated makeup, masks
+4. Childhood Nostalgia - sepia-toned seaside memories
+5. Sacred vs Profane - nuns in nightclubs
+6. Carnival Chaos - confetti and brass
+
+===== Vibes =====
+
+### 1. Sensory Textures
+1. Cracked Leather - worn driving seats
+2. Polished Marble - cold tomb floors
+3. Coarse Linen - summer sun breathability
+4. Heavy Velvet - dusty theatre curtains
+5. Pitted Stucco - sun-baked yellow walls
+6. Brushed Chrome - cool futuristic knobs
+
+### 2. Olfactory Notes
+1. Bitter Espresso - steaming porcelain cup
+2. Burnt Rubber - sharp hairpin screech
+3. Expensive Cologne - musk and citrus
+4. Diesel Fumes - heavy transit haze
+5. Fresh Basil - crushed green scent
+6. Salty Spray - Mediterranean harbor air
+
+### 3. Visual Palettes
+1. Technicolor Red - vibrant sports cars
+2. Sepia Haze - nostalgic afternoon glow
+3. High Contrast - sharp black shadows
+4. Pastel Blue - breezy seaside shutters
+5. Gilded Gold - church altar glitter
+6. Neon Flicker - late-night bar signs
+
+### 4. Auditory Backdrop
+1. Muffled Accordion - distant street melody
+2. Shuffling Cards - clicking casino rhythm
+3. Church Bells - tolling midday heat
+4. Clacking Heels - rhythmic stone echoes
+5. Radio Static - crackling Italian opera
+6. Popcorn Applause - camera flash bulbs
+
+### 5. Signifiers of Status
+1. Monogrammed Cufflinks - subtle gold shine
+2. Crested Stationery - thick cream paper
+3. Imported Tobacco - blue curling smoke
+4. Vintage Champagne - tiny rising bubbles
+5. Signed Photograph - fading starlet smile
+6. Heavy Signet - wax seal imprint
+
+### 6. Cinematic Decay
+1. Peeling Posters - faded cinema bills
+2. Rusted Iron - ornate gate locks
+3. Water Stains - crumbling ceiling plaster
+4. Cracked Pavement - weeds between stones
+5. Fogged Mirrors - blurred silver reflections
+6. Overgrown Vines - choking ancient statues
+
+===== Events =====
+
+### 1. Political Upheaval
+1. Rigged Election - riots in Rome
+2. Prime Minister Resigns - government in freefall
+3. Embassy Siege - hostages, high tension
+4. State Funeral - mourning, heavy security
+5. Military Parade - rattling tanks, flags
+6. General Strike - cities at standstill
+
+### 2. Natural Disasters
+1. Vesuvius Awakens - ash choking sky
+2. Flash Flood - Venice under water
+3. Alpine Avalanche - mountain pass blocked
+4. Scorching Drought - dying olive groves
+5. Midnight Earthquake - crumbling stone villas
+6. Sirocco Winds - blinding red dust
+
+### 3. Public Spectacles
+1. Grand Prix - engines roaring, crowds
+2. Film Festival - starlets on parade
+3. Papal Procession - kneeling masses, incense
+4. World Cup Win - flags, honking horns
+5. Fashion Week - velvet ropes, flashes
+6. Local Carnival - masks, confetti, chaos
+
+### 4. Criminal Milestones
+1. Great Train Robbery - missing mail bags
+2. Mafia Summit - secret mountain meeting
+3. Prison Break - sirens, searchlight beams
+4. Billionaire Kidnapping - ransom note, panic
+5. Police Raid - doors kicked, shouting
+6. Mob War - bodies in fountains
+
+### 5. Technological Wonders
+1. Satellite Launch - silver dot crossing
+2. New Highway Opens - concrete cutting hills
+3. Luxury Liner Launch - champagne bottle smash
+4. Atomic Power - humming concrete domes
+5. Colour Television - vibrant living rooms
+6. Supercomputer Arrival - spinning tape reels
+
+### 6. International Crisis
+1. Border Skirmish - soldiers on alert
+2. Diplomatic Defection - briefcase, midnight flight
+3. Currency Crash - Lira losing value
+4. Oil Embargo - empty petrol stations
+5. Spy Ring Exposed - names in papers
+6. Trade War - ships turned back
+
+===== Plot =====
+
+### 1. The Hook (The Recruitment and Motivation)
+1. [PROTAGONIST] is released from [PRISON] with a plan for [THE BIG SCORE].
+2. [MASTERMIND] gathers the crew at [LOCATION] to reveal [THE MACGUFFIN].
+3. [FACTION] threatens [BOND], forcing [PROTAGONIST] to accept [THE MISSION].
+4. [PROTAGONIST] witnesses [FOE] stealing [TREASURE] and vows [REVENGE].
+5. [HIRED GOON] delivers [THREAT] from [THE UNDERWORLD] regarding [UNPAID DEBT].
+6. [SOCIALITE] offers [LARGE SUM] to [PROTAGONIST] for recovering [STOLEN ITEM].
+
+### 2. The Prep (Legwork, Gear, and Reconnaissance)
+1. [SPECIALIST] tests [HEIST ESSENTIAL] against [SECURITY MEASURE] at [HIDEOUT].
+2. [WHEELMAN] acquires [VEHICLE] and scouts [MOUNTAIN PASS] for [ESCAPE ROUTE].
+3. [GRIFTER] seduces [FOE] at [HIGH SOCIETY] to steal [VAULT CODE].
+4. [FORGER] creates [FAKE PASSPORT] while [CAT BURGLAR] scales [URBAN JUNGLE].
+5. [MASTERMIND] bribes [CIVIL AUTHORITY] to ensure [POLICE ABSENCE] during [HEIST].
+6. [CREW] rehearses [SYNCHRONISED WATCHES] using [FLOOR PLANS] of [TARGET LOCATION].
+
+### 3. The Infiltration (Getting In and The Quiet Phase)
+1. [CREW] enters [TARGET LOCATION] disguised as [PLUMBING CREW] or [CATERERS].
+2. [LOOK-OUT] signals [APPROACHING PATROL] as [SAFE CRACKER] begins [DRILLING].
+3. [GADGETEER] disables [ALARM SYSTEM] using [SENSITIVE TOOL] in [SUBTERRANEAN VAULT].
+4. [PROTAGONIST] navigates [ROOFTOP TERRACE] to reach [PRIVATE GALLERY].
+5. [SEDUTRESS] distracts [NIGHT WATCHMAN] with [GLAMOUR] at [THE ENTRANCE].
+6. [CREW] bypasses [GUARD DOG] using [MEAT] laced with [SLEEPING AGENT].
+
+### 4. The Twist (When the Plan Goes Sideways)
+1. [TRUSTED ALLY] reveals they are [MOLE] for [RIVAL CREW], demanding [THE LOOT].
+2. [MASTERMIND] discovers [VAULT] is [EMPTY] due to [SUDDEN REVELATION].
+3. [TECHNICAL FAILURE] traps [PROTAGONIST] inside [THE VAULT] with [FOE] approaching.
+4. [SUDDEN FOG] or [TORRENTIAL RAIN] ruins [VISIBILITY] for [THE GETAWAY].
+5. [CIVIL AUTHORITY] arrives early because of [ANONYMOUS TIP] from [THE UNDERWORLD].
+6. [PROTAGONIST] realises [THE MACGUFFIN] is actually [DANGEROUS SECRET] for [FACTION].
+
+### 5. The Chase (The Loud Escape and Heat)
+1. [WHEELMAN] leads [POLIZIA] on a high-speed chase through [NARROW STREETS].
+2. [CREW] uses [SMOKE BOMB] to disappear into [CROWDED MARKETPLACE].
+3. [FOE] pursues [PROTAGONIST] across [CANAL BRIDGE] in [SPEEDBOAT].
+4. [HEAVY METAL] vehicle rams [ROADBLOCK] set by [CARABINIERI] at [MOUNTAIN BORDER].
+5. [PROTAGONIST] uses [BRASS KNUCKLES] to fight off [HIRED MERCENARY] on [LUXURY EXPRESS].
+6. [CREW] ditches [VEHICLE] at [INDUSTRIAL PORT] to board [ESCAPE ASSET].
+
+### 6. The Aftermath (The Resolution and The Sting)
+1. [PROTAGONIST] celebrates [SUCCESSFUL SCORE] with [BOND] at [TUSCAN VINEYARD].
+2. [MASTERMIND] disappears with [THE MACGUFFIN], leaving [PROTAGONIST] with [A TRINKET].
+3. [THE UNDERWORLD] declares [BLOOD FEUD] against [CREW] for [THE BETRAYAL].
+4. [PROTAGONIST] donates [LOOT] to [LOCAL PRIEST] as [RELIGIOUS PENANCE].
+5. [FOE] is arrested by [INTERPOL] while [CREW] toasts [NEW LIFE] in [PARIS].
+6. [PROTAGONIST] looks at [THE SUN] and realizes [THE REAL TREASURE] was [THE ADRENALINE].
+

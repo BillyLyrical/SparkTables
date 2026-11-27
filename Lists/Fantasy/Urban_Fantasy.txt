@@ -1,0 +1,656 @@
+====== Urban Fantasy ======
+
+A Roleplaying Game about Modern Urban Fantasy
+
+===== Roles =====
+
+### 1. The Arcane Underground
+1. Disgraced Academic Wizard
+2. Back-Alley Hedge Mage
+3. Runaway Sorcerous Apprentice
+4. Occult Forger
+5. Urban Leyline Mapper
+6. Cursed Grimoire Thief
+
+### 2. Street Level & Law
+1. Burnt-Out Paranormal Detective
+2. Bounty Hunter for Monsters
+3. Street-Wise Informant
+4. Undercover Arcane Narc
+5. Vigilante Ex-Cop
+6. Rookie Precinct Medium
+
+### 3. Corporate & Elite
+1. Arcane Compliance Officer
+2. High-Stakes Soul Broker
+3. Corporate Ritual Strategist
+4. Heir to Ancient Bloodline
+5. Technomancy Startup Founder
+6. Luxury Familiar Groomer
+
+### 4. Faith & Folklore
+1. De-Frocked Exorcist
+2. Modern Day Paladin
+3. Urban Druid (Park-Ranger)
+4. Prophetic Graffiti Artist
+5. Temple Security Guard
+6. Relic Smuggler
+
+### 5. The Marginalised Supernatural
+1. Reformed Vampire Socialite
+2. Feral Lycanthrope Drifter
+3. Exiled Fae Diplomat
+4. Ghostly Squatter
+5. Cursed Object Collector
+6. Half-Demon Fixer
+
+### 6. Tech & Infrastructure
+1. Digital Exorcist (Hacker)
+2. Subway Tunnel Stalker
+3. Enchanted Tech Mechanic
+4. Night-Shift Ambulance Driver
+5. Signal-Intercepting Cryptozoologist
+6. Industrial Alchemist
+
+===== Ties =====
+
+### 1. Professional & Financial
+1. Unpaid Debt to Syndicate
+2. Strict Work Contract
+3. Competing For Same Promotion
+4. Blackmailed by Employer
+5. Business Partners in Crime
+6. Former Mentor and Student
+
+### 2. Blood & Family
+1. Estranged Identical Twin
+2. Protective Older Sibling
+3. Disowned by High-Society Family
+4. Guardian of Orphaned Relative
+5. Secret Half-Human Relation
+6. Family Feud Survivor
+
+### 3. Romantic & Personal
+1. Star-Crossed Lovers
+2. Messy Recent Break-up
+3. Unrequited Childhood Crush
+4. Secret Office Affair
+5. Divorced but Co-parenting
+6. Arranged Political Marriage
+
+### 4. Criminal & Underworld
+1. Cell-mates in Arcane Prison
+2. Accidental Witness to Murder
+3. Member of Same Pack
+4. Rival Gang Leaders
+5. Safehouse Provider
+6. Underground Fighting Ring Opponents
+
+### 5. Supernatural & Occult
+1. Soul Bound by Ritual
+2. Shared Vengeful Ghost
+3. Blood-Oath Alliance
+4. Psychic Link Nightmare
+5. Servant to Same Patron
+6. Accidental Cursed Connection
+
+### 6. Chance & Conflict
+1. Mistaken Identity Victim
+2. Former War Comrades
+3. Mutual Hatred for Faction
+4. Saved Each Other's Lives
+5. Landlord and Tenant
+6. Anonymous Digital Pen-pals
+
+===== Needs =====
+
+### 1. Power & Influence
+1. Topple Current Faction Leader
+2. Control Local Leyline Node
+3. Seize Corporate Board Seat
+4. Found New Arcane Order
+5. Rule the Underground Market
+6. Command a Supernatural Army
+
+### 2. Wealth & Security
+1. Clear Massive Gambling Debt
+2. Acquire High-Value Artifact
+3. Secure Permanent Safe Haven
+4. Fund Expensive Ritual Research
+5. Buy Back Stolen Soul
+6. Establish Legal Front Business
+
+### 3. Knowledge & Truth
+1. Expose Supernatural Conspiracy
+2. Translate Ancient Forbidden Text
+3. Find Missing Occult Mentor
+4. Discover Origin of Curse
+5. Map Secret Shadow Dimensions
+6. Learn True Name of Rival
+
+### 4. Redemption & Justice
+1. Avenge Murdered Partner
+2. Atone for Past Crimes
+3. Protect Innocent Mortal Neighbours
+4. Break Family Blood Curse
+5. Close Dangerous Portal
+6. Exonerate Wrongfully Imprisoned Friend
+
+### 5. Survival & Status
+1. Escape Relentless Bounty Hunter
+2. Hide Monstrous True Form
+3. Regain Lost Social Standing
+4. Find Cure for Lycanthropy
+5. Secure Supply of Blood
+6. Avoid Inevitable Prophesied Death
+
+### 6. Chaos & Change
+1. Trigger Mass Spiritual Awakening
+2. Destroy Established Power Structure
+3. Sow Discord Between Factions
+4. Unleash Sealed Ancient Entity
+5. Burn Down Occult Archive
+6. Force Fae-Mortal Integration
+
+===== Things =====
+
+### 1. Weapons & Enforcement
+1. Silver-Plated Tactical Knife
+2. Iron-Slug Sawn-off Shotgun
+3. Engraved Anti-Spirit Handgun
+4. Blessed Brass Knuckles
+5. Shock-Baton Ghost Goad
+6. Garrote of Woven Hair
+
+### 2. High-Tech & Surveillance
+1. Modified Spectral Frequency Radio
+2. Infrared Spirit-Sighting Goggles
+3. Burner Phone (Pre-Cursed)
+4. Encrypted Hard-Drive (Demonic)
+5. GPS Leyline Tracker
+6. Tampered Security Camera Lens
+
+### 3. Occult Ritual Tools
+1. Chalk Made from Bone
+2. Blood-Stained Obsidian Dagger
+3. Vial of Distilled Sorrow
+4. Portable Folding Pentagram Mat
+5. Black Wax Command Candles
+6. Sacrificial Golden Thistle
+
+### 4. Everyday Urban Props
+1. Key to Abandoned Station
+2. Heavy Blood-Soaked Overcoat
+3. Fake ID (Fae-Forged)
+4. Pawn Shop Appraisal Ticket
+5. Unmarked Manilla Folder
+6. Lighter That Never Quenches
+
+### 5. Arcane MacGuffins
+1. The Last Dragon Egg
+2. Fragmented Soul-Storage Gem
+3. Lease to Hell's Kitchen
+4. Apostle's Severed Pinky Finger
+5. The First Printing Press
+6. Clockwork Heart of Automaton
+
+### 6. Relics & Curios
+1. Deck of Tarot Cards
+2. Cursed 1920s Jazz Record
+3. Pocket Watch Running Backwards
+4. Petrified Mandrake Root
+5. Mirror Showing True Selves
+6. Jar of Trapped Fog
+
+===== Places =====
+
+### 1. High Society & Corporate
+1. Glass-Walled Executive Penthouse
+2. Private Member’s Social Club
+3. High-Security Biotech Lab
+4. Historic Opera House Basement
+5. Brutalist Bank Vault
+6. Luxury Rooftop Heli-pad
+
+### 2. Underworld & Gritty
+1. Neon-Lit Basement Dive-Bar
+2. Disused Shipping Container Yard
+3. Illegal Underground Casino
+4. Abandoned Textile Factory
+5. Body Shop Front Business
+6. Cramped Tenement Apartment
+
+### 3. Public & Transit
+1. Ghost-Train Subway Platform
+2. Central Library Archive Wing
+3. Fog-Drenched City Park
+4. Twenty-Four Hour Greasy Diner
+5. Overcrowded Bus Interchange
+6. Old Clock Tower Interior
+
+### 4. Occult & Sacred
+1. Cathedral Crypt Ossuary
+2. Overgrown Victorian Cemetery
+3. Hidden Sanctum Behind Bookstore
+4. Desecrated Inner-City Shrine
+5. Ritual Circle in Basement
+6. Storefront Psychic Parlour
+
+### 5. Marginal & Liminal
+1. Concrete Bridge Underpass Camp
+2. Flooded Storm-Drain Tunnel
+3. Decaying Suburban Shopping Mall
+4. The "Empty" Hotel Suite
+5. Static-Filled Radio Station
+6. Roof-top Water Tower Room
+
+### 6. Nature & Infrastructure
+1. Polluted Urban Riverbank
+2. Power Grid Substation
+3. Botanical Garden Greenhouse
+4. Municipal Water Treatment Plant
+5. High-Voltage Pylon Field
+6. Construction Site Excavation Pit
+
+===== Foes =====
+
+### 1. Corporate & Private Security
+1. Riot-Gear Mercenary Team
+2. Arcane-Shielded Bodyguard
+3. Cybernetically Enhanced Sentinel
+4. Suit-Clad Fixer Squad
+5. Drones with Silver-Dust Pellets
+6. Corporate Strike-Team Leader
+
+### 2. Street Gangs & Syndicate
+1. Bat-Wielding Enforcer
+2. Meth-Addled Occult Thug
+3. Underworld Getaway Driver
+4. Knife-Fighting Initiate
+5. Syndicate Debt-Collector
+6. Street-Level Lookout
+
+### 3. The Bestial & Feral
+1. Pack of Urban Wolves
+2. Venomous Sewer Rats
+3. Feral Half-Breed Stalker
+4. Alpha Lycanthrope Predator
+5. Crazed Laboratory Escapee
+6. Winged Gargoyle Lookout
+
+### 4. The Undead & Construct
+1. Shambling Alleyway Zombie
+2. Flesh-Stitched Corpse Golem
+3. Relentless Skeleton Soldier
+4. Ghost-Possessed Riot Gear
+5. Ancient Crypt Guardian
+6. Animated Mannequin Swarm
+
+### 5. Arcane & Outsider
+1. Bound Elemental Guardian
+2. Summoned Imp Scout
+3. Void-Born Shadow Stalker
+4. Rogue Combat Automaton
+5. Insectoid Hive Drone
+6. Ethereal Leech Parasite
+
+### 6. Law & Order
+1. Precinct SWAT Specialist
+2. Federal Paranormal Agent
+3. K-9 Unit (Trained)
+4. Undercover Vice Detective
+5. Police Riot Van
+6. Heavy Tactical Breacher
+
+===== Sides =====
+
+### 1. Corporate Hegemony
+1. Aether-Tech Global Logistics
+2. Iron-Gate Private Security
+3. Pharma-Cure Alchemical Research
+4. Lux-Aeterna Real Estate
+5. Omni-Media News Syndicate
+6. Apex Venture Capital
+
+### 2. The Old Blood
+1. High-Council of Vampires
+2. The Winter Fae Court
+3. Ancient Noble Houses
+4. The Draconic Banking Cartel
+5. Clandestine Lycanthrope Packs
+6. Exiled Royalist Immortals
+
+### 3. Spiritual & Religious
+1. The Holy Inquisition 2.0
+2. Temple of Sunken Gods
+3. Sanctuary of Modern Martyrs
+4. Order of Silent Monks
+5. The Prosperity Gospel Cult
+6. Urban Shamanic Circle
+
+### 4. Governmental & Law
+1. Paranormal Crimes Division
+2. The City Mayor's Office
+3. National Intelligence Agency
+4. Municipal Transit Authority
+5. Department of Occult Regulation
+6. Military Black-Site Unit
+
+### 5. Criminal Underground
+1. The Seven-Star Triad
+2. Iron-Cross Biker Gang
+3. The Unseen Thieves Guild
+4. Dockside Smuggling Ring
+5. Digital-Anarchy Hacker Collective
+6. Mercenary Fixer Network
+
+### 6. Grassroots & Radical
+1. The Squatter's Rights Union
+2. Arcane-Equality Front
+3. Save-Our-Humans League
+4. Student Occultist Underground
+5. Neighbourhood Watch Vigilantes
+6. The Sewer-Dweller Commonwealth
+
+===== Twists =====
+
+### 1. Hidden Identities
+1. Target Is Your Relative
+2. Employer Is Primary Antagonist
+3. Ally Is Undercover Agent
+4. Victim Is Actually Monster
+5. Contact Is Mind-Controlled Puppet
+6. Rival Is Secret Protector
+
+### 2. Supernatural Reversals
+1. The Curse Is Beneficial
+2. Magic Is Slowly Dying
+3. Ghost Refuses To Leave
+4. Ritual Requires Your Life
+5. Artifact Is Actually Alive
+6. Portal Opens Wrong Way
+
+### 3. Institutional Betrayal
+1. Police Are Paid Off
+2. The Church Is Corrupt
+3. Company Already Liquidated Assets
+4. Safehouse Is A Trap
+5. Government Created The Monster
+6. Contract Has Lethal Clause
+
+### 4. Environmental Shifts
+1. The City Is Sentient
+2. Building Doesn't Exist Tomorrow
+3. Everyone Forgot Last Hour
+4. The Sun Won't Rise
+5. Gravity Begins To Fail
+6. Leyline Has Shifted Position
+
+### 5. Moral Ambiguity
+1. Villain Has Just Cause
+2. Hero Is Reluctant Monster
+3. The Cure Kills Others
+4. Money Is Soul-Stained Gold
+5. Success Causes Greater Disaster
+6. Enemy Seeks Genuine Peace
+
+### 6. Timeline & Truths
+1. Event Already Happened Once
+2. Prophecy Was A Lie
+3. You Are The MacGuffin
+4. Evidence Was Planted Earlier
+5. Timer Was Always Fake
+6. Victory Was Scripted Outcome
+
+===== Rides =====
+
+### 1. Street & Getaway
+1. Primer-Grey Muscle Car
+2. Stolen High-Speed Sportbike
+3. Rust-Bucket Cargo Van
+4. Screaming Delivery Scooter
+5. Turbo-Charged Street Racer
+6. Classic Armoured Cash-Truck
+
+### 2. Public & Mass Transit
+1. Graffiti-Tagged Subway Car
+2. Double-Decker Night Bus
+3. Rusting Industrial Ferry
+4. Automated Light-Rail Unit
+5. Inter-City Freight Train
+6. Crowded Commuter Cable-Car
+
+### 3. Tactical & Authority
+1. Blacked-Out Tactical SUV
+2. Police Interceptor Sedan
+3. Military-Grade Humvee
+4. Silent Electric Stealth-Bike
+5. Heavy-Lift Transport Helicopter
+6. Mobile Command Centre
+
+### 4. Arcane & Enchanted
+1. Hell-Fire Chained Motorcycle
+2. Ghost-Ship Tugboat
+3. Levitating Antique Carriage
+4. Enchanted Flying Carpet-Bag
+5. Shadow-Step Delivery Bicycle
+6. Runescript Speedboat
+
+### 5. Biological & Monstrous
+1. Giant Sewer-Croc Saddle
+2. Gargoyle Aerial Mount
+3. Cursed Pale Horse
+4. Cybernetic Timber Wolf
+5. Giant Awakened Hound
+6. Bred-for-War Griffon
+
+### 6. Specialized & Oddities
+1. Refurbished Steam-Powered Tractor
+2. Maintenance Rail-Grinder
+3. Solar-Paneled Rooftop Glider
+4. Ex-Soviet One-Man Sub
+5. Modified Ice-Cream Truck
+6. Amphibious Tourist Duck-Boat
+
+===== Folk =====
+
+### 1. High Society & Mortal Elite
+1. Old Money Industrialist
+2. Tech-Billionaire Transhumanist
+3. Diplomatic Corps Official
+4. Celebrity Social-Media Icon
+5. Political Dynasty Scion
+6. Luxury Real-Estate Mogul
+
+### 2. The Working Mundane
+1. Blue-Collar Trade Unionist
+2. Service Industry Drudge
+3. Gig-Economy Freelancer
+4. Middle-Management Bureaucrat
+5. Struggling Essential Worker
+6. Commuter Belt Resident
+
+### 3. The Blood & Immortal
+1. High-Born Vampire Aristocrat
+2. Fledgling Sewer-Dwelling Nosferatu
+3. Ancient Reincarnated Soul
+4. Day-Walking Half-Blood
+5. Living Statue (Construct)
+6. Cursed Eternal Wanderer
+
+### 4. Fae & Hidden Kin
+1. High-Court Sidhe Exile
+2. Street-Wise Goblin Peddler
+3. Shape-Shifting Selkie Refugee
+4. Iron-Averse Redcap Thug
+5. Urban Troll Bridge-Keeper
+6. Glamour-Disguised Changeling Child
+
+### 5. Spirit-Touched & Hybrid
+1. Medium-Born Human
+2. Awakened Animal Companion
+3. Part-Demon Nephilim Fixer
+4. Ghostly Echo (Residual)
+5. Elemental-Blooded Laborer
+6. Prophetically Gifted Oracle
+
+### 6. The Displaced & Marginal
+1. Illegal Arcane Immigrant
+2. Sanctuary-Seeking Monster
+3. Squatting Ghoul Scavenger
+4. Exiled Faction Refugee
+5. Underground Colony Dweller
+6. Unregistered Magic User
+
+===== Magic =====
+
+### 1. Street Magic & Cantrips
+1. Short-Circuit Digital Lock
+2. Invisible Eavesdropping Ward
+3. Ghost-Light Navigation Beam
+4. Instant Graffiti Cleanup
+5. Temporary False ID
+6. Muffle Sound Radius
+
+### 2. Offensive Spells
+1. Static-Discharge Heart Strike
+2. Iron-Bile Vomit Hex
+3. Shadow-Blade Backstab
+4. Memory-Wipe Combat Stun
+5. Corrosive Alchemical Spit
+6. Kinetic Gravity Slam
+
+### 3. Curses & Afflictions
+1. The Lead-Foot Strut
+2. Rotting Breath Malediction
+3. Endless Insomnia Haunting
+4. Mirror-Image Dysmorphia
+5. Uncontrollable Truth-Telling
+6. Magnet for Misfortune
+
+### 4. Artifacts & Relics
+1. Soul-Trapping Digital Camera
+2. Infinite Ammo Beretta
+3. Compass for Regrets
+4. Blood-Drinking Fountain Pen
+5. Mask of Lost Faces
+6. Bone-Chime Warning Bell
+
+### 5. Blessings & Wards
+1. Bullet-Veering Luck Veil
+2. Iron-Lived Body Shield
+3. Aura of Corporate Authority
+4. Sanctuary Wall (Salt-Line)
+5. Perfect Linguistic Fluency
+6. Rapid-Clotting Healing Touch
+
+### 6. Geas & Great Oaths
+1. Never Sleep Under Roof
+2. Protect the Youngest Scion
+3. Silence on Seven Names
+4. Slay One Monster Weekly
+5. Always Pay Full Price
+6. Never Cross Running Water
+
+===== Vibes =====
+
+### 1. Urban Decay & Grit
+1. Puddles Oily With Rainbows
+2. Rust-Streaked Concrete Pillars
+3. Flickering Buzzing Neon Signs
+4. Smell Of Wet Ash
+5. Crumbling Brickwork Ivy-Choked
+6. Graffiti On Ancient Stone
+
+### 2. High-Tech Occultism
+1. Wires Wrapped In Talismans
+2. Circuit Boards Etched Silver
+3. Holograms Distorted By Static
+4. Server Hum Like Chanting
+5. Glowing Fiber-Optic Pentagrams
+6. Data-Ports In Bone Sockets
+
+### 3. Corporate Polished Cold
+1. Stark White Marble Floors
+2. Filtered Recycled Air Scent
+3. Muted Grey Suit Fabrics
+4. Humless High-Speed Elevators
+5. Glass Walls Blindly Reflective
+6. Scent Of Expensive Ozone
+
+### 4. Hidden Folkloric Texture
+1. Cold Iron Door Knobs
+2. Dried Lavender Under Floorboards
+3. Woven Straw Protection Dolls
+4. Salt Lines Under Carpets
+5. Bird Skulls On Dashboards
+6. Braided Hair Curtain Ties
+
+### 5. Sensory Overload
+1. Sirens Wailing In Distance
+2. Constant Drizzle Of Rain
+3. Thumping Bass From Basements
+4. Taste Of Copper Pennies
+5. Static Raising Arm Hair
+6. Blinding High-Beam Headlights
+
+### 6. Materials of Power
+1. Tarnished Heavy Brass Fittings
+2. Hand-Stitched Cracked Leather
+3. Rough-Hewn Obsidian Shards
+4. Velvet Stained With Wine
+5. Polished Chrome And Bone
+6. Weathered Yellowed Vellum Pages
+
+===== Plot =====
+
+### 1. The Hook (Inciting Incident)
+1. [PROTAGONIST] discovers [SUPERNATURAL REMAINS] at [MUNDANE WORKPLACE].
+2. [CONTACT] offers [VITAL INFO] in exchange for [ILLEGAL FAVOUR].
+3. [FACTION ENFORCER] mistakenly targets [PROTAGONIST] for [STOLEN DEBT].
+4. [ANCIENT RELIC] activates unexpectedly inside [PUBLIC TRANSIT].
+5. [FRIEND] vanishes, leaving behind only [CRYPTIC OCCULT SIGN].
+6. [PROTAGONIST] inherits [CURSED PROPERTY] from [ESTRANGED RELATIVE].
+
+### 2. The Descent (Investigation/Escalation)
+1. [PROTAGONIST] navigates [UNDERWORLD HANGOUT] to find [SOUGHT EXPERT].
+2. [RIVAL PARTY] attempts to steal [KEY EVIDENCE] during [STREET CHASE].
+3. [ARCANE VISION] reveals the true nature of [THE ANTAGONIST].
+4. [PROTAGONIST] strikes an uneasy deal with [DANGEROUS MONSTER].
+5. [RESEARCH] at [SECRET ARCHIVE] uncovers [HISTORICAL CONSPIRACY].
+6. [PROTAGONIST] undergoes [PAINFUL RITUAL] to gain [TEMPORARY POWER].
+
+### 3. The Complication (Midpoint/Twist)
+1. [TRUSTED ALLY] is revealed to be working for [OPPOSING SIDE].
+2. [PROTAGONIST] loses [ESSENTIAL TOOL] in a confrontation at [LIMINAL SPACE].
+3. [THE ANTAGONIST] accelerates their plan by sacrificing [INNOCENT VICTIM].
+4. [GOVERNMENT AGENCY] raids [SAFEHOUSE], forcing a desperate escape.
+5. [PROTAGONIST] discovers they are actually [CENTRAL TO THE PROPHECY].
+6. [THE MACGUFFIN] is destroyed, revealing a [GREATER THREAT] within.
+
+### 4. The Siege (The Low Point)
+1. [PROTAGONIST] is trapped in [HOSTILE STRONGHOLD] with no exit.
+2. [LOVED ONE] is cursed or possessed by [ENTITY].
+3. [PROTAGONIST] must choose between [PERSONAL AMBITION] and [CITY SAFETY].
+4. [FACTION] withdraws support, leaving [PROTAGONIST] isolated and hunted.
+5. [THE CURSE] reaches a breaking point, physically taxing [PROTAGONIST].
+6. [PROTAGONIST] suffers a major defeat at the hands of [THE FOE].
+
+### 5. The Climax (The Showdown)
+1. [PROTAGONIST] confronts [ANTAGONIST] during [MASSIVE PUBLIC EVENT].
+2. [PROTAGONIST] performs [FORBIDDEN MAGIC] to level the playing field.
+3. [ALLIES] hold off [MINION SWARM] while [PROTAGONIST] reaches [THE GOAL].
+4. [PROTAGONIST] tricks [ANTAGONIST] into violating a [STRICT GEAS].
+5. [THE BATTLE] spills out from [HIDDEN SANCTUM] into [MUNDANE STREETS].
+6. [PROTAGONIST] sacrifices [IMPORTANT TIE] to banish [THE EVIL].
+
+### 6. The Resolution (Aftermath)
+1. [PROTAGONIST] returns to [MUNDANE LIFE], forever changed by [KNOWLEDGE].
+2. [NEW POWER VACUUM] is filled by [UNEXPECTED FACTION].
+3. [PROTAGONIST] disposes of [DANGEROUS OBJECT] in [REMOTE LOCATION].
+4. [THE CITY] resets, but [PROTAGONIST] notices [LINGERING SCAR].
+5. [PROTAGONIST] accepts a permanent role within [ARCANE BUREAUCRACY].
+6. [FINAL SHOT] shows [ANTAGONIST] or [THREAT] is not truly gone.
+
+
+

@@ -1,0 +1,657 @@
+====== Chinese ======
+
+Chinese Fantasy, Mythology and Folk Lore
+
+===== Roles =====
+
+### 1. Martial Sects
+1. Wandering Blade Master
+2. Disgraced Guard Captain
+3. Drunken Boxing Monk
+4. Hidden Dagger Assassin
+5. Spear-Wielding Village Hero
+6. Blind Staff Fighter
+
+### 2. Arcane & Spiritualists
+1. Taoist Ghost Hunter
+2. Rogue Alchemy Student
+3. Talisman-Paper Scribe
+4. Star-Gazing Astrologer
+5. Cursed Blood Sorcerer
+6. Mirror-Using Exorcist
+
+### 3. Outcasts & Shadows
+1. Silk-Clad Master Thief
+2. Salt-Smuggling River Pirate
+3. Grave-Robbing Antiquarian
+4. Disguise-Wearing Spy
+5. Debt-Collecting Enforcer
+6. Masked Rebel Leader
+
+### 4. Folk & Earthbound
+1. Mountain Herbalist-Healer
+2. Luck-Chasing Professional Gambler
+3. Beast-Talking Woodsman
+4. Traveling Puppet Master
+5. Storm-Reading Fisherman
+6. Village Spirit Medium
+
+### 5. Imperial & Scholarly
+1. Fallen Court Scholar
+2. Corrupt Tax Inspector
+3. Traveling Legal Arbitrator
+4. Disinherited Noble Scion
+5. Imperial Messenger Scout
+6. Map-Making Explorer
+
+### 6. Supernatural & Touched
+1. Half-Fox Shapeshifter
+2. Reincarnated Fallen Deity
+3. Ghost-Bride Seeker
+4. Dragon-Scaled Smith
+5. Demon-Blood Mercenary
+6. Celestial Bureaucracy Clerk
+
+===== Ties =====
+
+### 1. Blood & Family
+1. Disowned Second Son
+2. Hidden Imperial Heir
+3. Vengeful Twin Sibling
+4. Adopted Orphan Ward
+5. Sole Family Survivor
+6. Strict Clan Elder
+
+### 2. Duty & Honor
+1. Sworn Blood Brother
+2. Life-Debt Obligation
+3. Former Master-Student
+4. Imperial Guard Partner
+5. Arranged Marriage Contract
+6. Secret Revolutionary Cell
+
+### 3. Rivalry & Conflict
+1. Bitter Sect Rival
+2. Unfinished Duel Opponent
+3. Betrayed Former Ally
+4. Family Blood Feud
+5. Wanted Bandit Nemesis
+6. Jealous Scholarly Competitor
+
+### 4. Spiritual & Supernatural
+1. Fox Spirit Debtor
+2. Reincarnated Star-Crossed Lovers
+3. Ancestral Ghost Guide
+4. Cursed Bloodline Connection
+5. Demon-Binding Pact
+6. Temple Ward Benefactor
+
+### 5. Trade & Travel
+1. Caravan Guard Colleague
+2. Debt-Ridden Gambling Buddy
+3. Trusted Smuggling Contact
+4. Shared Hermit Teacher
+5. Silk Road Mentor
+6. Village Childhood Friend
+
+### 6. Secrets & Shadows
+1. Blackmail Victim-Extorter
+2. Undercover Spy Handler
+3. Forbidden Sect Initiate
+4. Witness to Murder
+5. Hidden Identity Confidant
+6. Corrupt Official’s Fixer
+
+===== Needs =====
+
+### 1. Redemption & Honor
+1. Clear Family Name
+2. Restore Fallen Sect
+3. Atone For Cowardice
+4. Return Stolen Relic
+5. Forgive Ancient Debt
+6. Earn Master's Praise
+
+### 2. Power & Status
+1. Seize Local Throne
+2. Attain Imperial Rank
+3. Master Forbidden Technique
+4. Humiliate Arrogant Rival
+5. Found New School
+6. Control Silk Trade
+
+### 3. Spiritual & Arcane
+1. Achieve Lesser Immortality
+2. Break Ancestral Curse
+3. Banish Haunting Spirit
+4. Translate Forbidden Scroll
+5. Find Celestial Gateway
+6. Cleanse Corrupted Soul
+
+### 4. Survival & Safety
+1. Escape Imperial Manhunt
+2. Find Rare Cure
+3. Settle Secret Debt
+4. Hide True Identity
+5. Protect Village Well
+6. Weather Coming Storm
+
+### 5. Wealth & Greed
+1. Locate Golden Hoard
+2. Swindle Corrupt Official
+3. Reclaim Lost Inheritance
+4. Corner Salt Market
+5. Collect Legendary Bounty
+6. Buy Family Freedom
+
+### 6. Justice & Revenge
+1. Slay Murderous Bandit
+2. Expose Court Traitor
+3. Avenge Dead Teacher
+4. Rescue Kidnapped Sibling
+5. Destroy Evil Cult
+6. Topple Tyrannical Magistrate
+
+===== Things =====
+
+### 1. Martial Weapons
+1. Notched Heavy Broadsword
+2. Weighted Iron Chain
+3. Repeating Bamboo Crossbow
+4. Twin Tiger-Hook Swords
+5. Poisoned Throwing Needles
+6. Dragon-Headed Polearm
+
+### 2. Scholarly & Courtly
+1. Imperial Jade Seal
+2. Enciphered Silk Scroll
+3. Blood-Stained Calligraphy Brush
+4. Rare Black Inkstone
+5. Forbidden History Tome
+6. Golden Court Invite
+
+### 3. Spiritual & Ritual
+1. Peach-Wood Exorcism Sword
+2. Spirit-Trapping Bronze Mirror
+3. Cursed Finger-Bone Dice
+4. Blessed Incense Burner
+5. Hollowed Prayer Bell
+6. Yellow Paper Talismans
+
+### 4. Alchemical & Medical
+1. Glowing Cinnabar Pellet
+2. Dried Root Panacea
+3. Volatile Fire-Powder Flask
+4. Silver Acupuncture Needles
+5. Preserved Demon Gallbladder
+6. Vitality-Restoring Snow Lotus
+
+### 5. Tools & Travel
+1. Heavy Iron Manacles
+2. Weighted Abacus Frame
+3. Weathered Bamboo Flute
+4. Concealed Lock-Picking Wire
+5. Sturdy Oilcloth Cloak
+6. Folded Paper Lantern
+
+### 6. Relics & MacGuffins
+1. Shard of Heaven
+2. Sleeping Dragon Egg
+3. Map to Immortality
+4. Ever-Burning Phoenix Feather
+5. Key to Hell
+6. Tear of Goddess
+
+===== Places =====
+
+### 1. Spiritual & Sacred
+1. Mist-Wreathed Mountain Temple
+2. Hidden Cave Hermitage
+3. Ancient Ancestral Shrine
+4. Forgotten Forest Pagoda
+5. Sacred Waterfall Basin
+6. Desecrated Village Graveyard
+
+### 2. Imperial & Urban
+1. Iron-Gated Provincial Prison
+2. Crowded Riverside Teahouse
+3. High-Walled Scholar Academy
+4. Ornate Forbidden Palace
+5. Smog-Choked Salt Refinery
+6. Bustling Grand Market
+
+### 3. Wild & Natural
+1. Whispering Bamboo Grove
+2. Wind-Swept Steppe Camp
+3. Jagged Limestone Peaks
+4. Toxic Marshland Delta
+5. Submerged River Grotto
+6. Eternal Ice Pass
+
+### 4. Shadow & Outlaw
+1. Mountain Bandit Fortress
+2. Underground Gambling Den
+3. Abandoned Silk Mill
+4. Hidden Rebel Shipyard
+5. Ruined Border Watchtower
+6. Secret Sewer Intersection
+
+### 5. Trade & Travel
+1. Fortified Desert Caravanserai
+2. Rickety Cliffside Bridge
+3. Busy Canal Lock
+4. Remote Waystation Inn
+5. Floating Junk Village
+6. Toll-Gate Mountain Pass
+
+### 6. Supernatural & Strange
+1. Shifting Fox-Fire Glade
+2. Sunken Dragon Tomb
+3. Ghost-Light Swamp Ruins
+4. Gateway to Heaven
+5. Mirror-Still Spirit Lake
+6. Demon-Infested Iron Mine
+
+===== Foes =====
+
+### 1. Imperial Forces
+1. Plate-Armoured Palace Guard
+2. Mounted Iron-Masked Scout
+3. Crossbow-Wielding City Watch
+4. Imperial Inquisitor Agent
+5. Banner-Bearing Heavy Infantry
+6. Disciplined Wall Archer
+
+### 2. Criminal Elements
+1. Scrimshaw-Dagger Street Thug
+2. Scarred Mountain Bandit
+3. Harpoon-Tipping River Pirate
+4. Silent Black-Clad Assassin
+5. Poison-Dart Rooftop Slinger
+6. Heavy-Club Debt Collector
+
+### 3. Corrupted Humans
+1. Blood-Crazed Cult Neophyte
+2. Deranged Cannibal Hermit
+3. Masked Secret Society Guard
+4. Diseased Plague-Carrier Zealot
+5. Rogue Iron-Clad Mercenary
+6. Maddened Bell-Ringing Fanatic
+
+### 4. Bestial & Nature
+1. Man-Eating Bengal Tiger
+2. Venomous Pit-Viper Swarm
+3. Massive Razor-Tusked Boar
+4. Giant Rock-Crushing Centipede
+5. Raptor-Clawed Mountain Eagle
+6. Grey-Furred Wolf Pack
+
+### 5. The Restless Dead
+1. Hopping Stiff-Limbed Corpse
+2. Water-Logged Drowned Sinner
+3. Shambling Decayed Grave-Robber
+4. Headless Fallen Soldier
+5. Animated Burial-Jade Skeleton
+6. Swollen Mud-Caked Ghoul
+
+### 6. Monstrous & Mythic
+1. Multi-Hued Scaled Serpent
+2. Stone-Skinned Earth Ogre
+3. Human-Faced Spider Queen
+4. Fire-Breathing Bull Demon
+5. Many-Tailed Illusionist Fox
+6. Winged Bronze-Clawed Garuda
+
+===== Sides =====
+
+### 1. Imperial Authorities
+1. Celestial Throne Court
+2. Iron Fist Constabulary
+3. Ministry of Rites
+4. Grand Canal Bureau
+5. Imperial Border Legion
+6. Shadow Censorate Spies
+
+### 2. Martial Sects
+1. Thousand-Sword Mountain School
+2. White Lotus Monastery
+3. Iron-Palm Merchant Guard
+4. Hidden Willow Assassins
+5. Drunken Sage Society
+6. Storm-Spear War Clan
+
+### 3. Spiritual Orders
+1. Five-Element Taoist Temple
+2. Golden Mirror Exorcists
+3. Star-Reading Astrologer Guild
+4. Ancestral Bone Priesthood
+5. Pill-Refining Alchemist Circle
+6. Spirit-Gate Gatekeepers
+
+### 4. Criminal Underworld
+1. Black Dragon Triad
+2. River-Rat Smuggling Ring
+3. Red-Sash Bandit Confederacy
+4. Seven-Finger Thieves Guild
+5. Silk-Road Caravan Raiders
+6. Under-City Beggar Union
+
+### 5. Rebel & Political
+1. Restorationist Noble League
+2. Peasant Earth-God Cult
+3. Northern Frontier Separatists
+4. Righteous Scholar Underground
+5. Disinherited Prince Loyalists
+6. Red-Turban Freedom Fighters
+
+### 6. Mythic & Supernatural
+1. Nine-Tailed Fox Court
+2. Dragon-King Sea Kingdom
+3. Demon-Lord Iron Host
+4. Ghost-City Wraith Council
+5. Celestial Bureaucracy Exiles
+6. Ancient Earth-Spirit Pact
+
+===== Twists =====
+
+### 1. Identity & Blood
+1. Target is your Sibling
+2. Ally is Secret Royalty
+3. Enemy is your Parent
+4. You are the Villain
+5. Hero is a Doppelganger
+6. Mentor is the Murderer
+
+### 2. Supernatural Reveals
+1. Friend is Fox Spirit
+2. Patron is a Ghost
+3. Relic is Actually Cursed
+4. Target is Already Dead
+5. Monster is Human Victim
+6. Prophecy was a Lie
+
+### 3. Betrayal & Schemes
+1. Employer Planned your Death
+2. Victim Deserved the Crime
+3. Rival was Protecting You
+4. Trusted Guide is Spy
+5. Peace Treaty is Trap
+6. Reward is Blood Money
+
+### 4. Hidden Motives
+1. Revenge was Misdirected Hatred
+2. Villain Seeks Greater Good
+3. Master Faked their Death
+4. Mission was a Distraction
+5. Love Interest is Assassin
+6. Healer is Spreading Plague
+
+### 5. Shifted Stakes
+1. War is a Game
+2. Treasure is Mundane Junk
+3. McGuffin is Living Child
+4. Map Leads to Prison
+5. Cure is a Poison
+6. Fortress is a Tomb
+
+### 6. World & History
+1. Sect is a Cult
+2. History was Re-written Yesterday
+3. Gods are Long Dead
+4. Empire has Already Fallen
+5. Enemy is Future You
+6. World is a Dream
+
+===== Rides =====
+
+### 1. Common Beasts
+1. Shaggy Steppe Pony
+2. Stubborn Mountain Mule
+3. Massive Water Buffalo
+4. Decorated Riding Camel
+5. Swift White Stallion
+6. Heavy Grey Ox
+
+### 2. River & Canal
+1. Flat-Bottomed Bamboo Raft
+2. Low-Slung Narrow Sampan
+3. Grand Ornate Flower-Boat
+4. Heavy Grain-Hauling Barge
+5. Swift Oared Skiff
+6. Official Postal Junk
+
+### 3. Sea & Ocean
+1. Three-Masted War Junk
+2. Iron-Ribbed Merchant Vessel
+3. High-Pooped Treasure Ship
+4. Hidden Smuggler’s Cutter
+5. Tattered Pirate Galley
+6. Sturdy Deep-Sea Trawler
+
+### 4. Land Transport
+1. Two-Wheeled Mule Cart
+2. Enclosed Official Palanquin
+3. Bamboo Slung Litter
+4. Iron-Reinforced Prison Wagon
+5. Covered Merchant Caravan
+6. Simple Wooden Wheelbarrow
+
+### 5. Rare & Exotic
+1. Great Northern Elk
+2. Striped War Tiger
+3. Gigantic Flightless Bird
+4. Armoured Rhinoceros Mount
+5. Trained Hunting Leopard
+6. Mountain Climbing Goat
+
+### 6. Supernatural & Mythic
+1. Fire-Footed Qilin
+2. Giant Paper Crane
+3. Winged Celestial Horse
+4. Cloud-Walking Golden Dragon
+5. Enormous Spirit Tortoise
+6. Ghost-manned Black Ship
+
+===== Folk =====
+
+### 1. Imperial Tiers
+1. High-Ranking Court Mandarin
+2. Local District Magistrate
+3. Land-Owning Gentry Family
+4. Imperial Examination Candidate
+5. Palace Eunuch Official
+6. Military Garrison Officer
+
+### 2. Common Folk
+1. Rice-Paddy Peasant Farmer
+2. Skilled Silk Weaver
+3. Itinerant Street Vendor
+4. Hardened Salt Miner
+5. Indentured Domestic Servant
+6. Village Headman Elder
+
+### 3. Spiritual & Scholarly
+1. Ascetic Mountain Hermit
+2. Cloistered Temple Monk
+3. Unpensioned Private Tutor
+4. Wandering Taoist Priest
+5. Village Spirit Healer
+6. Sect Disciple Aspirant
+
+### 4. Marginalized & Outcast
+1. Displaced Flood Refugee
+2. Low-Status Entertainer Troupe
+3. Urban Beggar King
+4. Hereditary Boat Dweller
+5. Convicted Penal Labourer
+6. Exotic Foreign Trader
+
+### 5. Non-Han Frontiers
+1. Northern Steppe Nomad
+2. Southern Hill Tribesman
+3. Western Desert Raider
+4. Eastern Island Seafarer
+5. High-Plateau Yak Herder
+6. Deep-Jungle Poison Specialist
+
+### 6. Mythic & Half-Blood
+1. Human-Form Fox Spirit
+2. Scales-Hidden Naga Kin
+3. Half-Demon War Orphan
+4. Earth-Spirit Touched Mortal
+5. Celestial Bloodline Scion
+6. Under-Mountain Stone Dweller
+
+===== Magic =====
+
+### 1. Taoist Sorcery
+1. Ghost-Binding Paper Talisman
+2. Five-Element Strike Ritual
+3. Seven-Star Sword Dance
+4. Spirit-Vision Eye Ointment
+5. Heaven-Calling Thunder Bolt
+6. Cloud-Stepping Breath Control
+
+### 2. Alchemical Wonders
+1. Golden Core Immortality
+2. Liquid Fire Flask
+3. Iron-Skin Herbal Wash
+4. Soul-Numbing Smoke Bomb
+5. Dragon-Strength Vitality Pill
+6. Jade-flesh Healing Salve
+
+### 3. Vicious Curses
+1. Wasting Bone Rot
+2. Seven-Day Heart Stop
+3. Infinite Hunger Hunger
+4. Voice-Stealing Silence Seal
+5. Ancestral Luck Drain
+6. Mirror-Shattering Bad Omen
+
+### 4. Divine Blessings
+1. Celestial Emperor's Protection
+2. Earth-God's Harvest Boon
+3. Scholar's Perfect Memory
+4. River-Mother's Breath
+5. Thousand-Mile Travel Luck
+6. Ancestors' Shielding Ghost
+
+### 5. Binding Geas
+1. Master-Student Blood Oath
+2. Silence-Vow Tongue Lock
+3. Life-Debt Soul Chain
+4. Forbidden-Ground Entry Ban
+5. Single-Weapon Martial Limit
+6. True-Name Obedience Bond
+
+### 6. Relic Powers
+1. Mountain-Moving Jade Fan
+2. Time-Freezing Bronze Bell
+3. Spirit-Cutting Peachwood Blade
+4. Truth-Forcing Silk Mirror
+5. Storm-Sown Phoenix Feather
+6. Gate-Opening Skeleton Key
+
+===== Vibes =====
+
+### 1. Sensory Textures
+1. Cracked Red Lacquer
+2. Coarse Hemp Sackcloth
+3. Polished Green Jade
+4. Weathered Grey Stone
+5. Hand-Hammered Bronze
+6. Scent of Sandalwood
+
+### 2. Atmospheric Moods
+1. Swirling Mountain Mist
+2. Flickering Paper Lanterns
+3. Heavy Summer Humidity
+4. Oppressive Imperial Silence
+5. Golden Twilight Dust
+6. Distant Temple Bells
+
+### 3. Visual Motifs
+1. Faded Silk Banners
+2. Intricate Wood Carvings
+3. Peeling Gold Leaf
+4. Moss-Covered Stone Lions
+5. Blood-Splattered Calligraphy
+6. Coiled Dragon Plaster
+
+### 4. Natural Elements
+1. Falling Peach Blossoms
+2. Stagnant Lotus Ponds
+3. Jagged Bamboo Shoots
+4. Raging Yellow Water
+5. Gnarled Pine Roots
+6. Sharp Slate Scree
+
+### 5. Urban Grit
+1. Sooty Tea Stains
+2. Muddy Rickshaw Tracks
+3. Rusting Iron Grates
+4. Crowded Narrow Alleys
+5. Greasy Kitchen Smoke
+6. Frayed Rope Bridges
+
+### 6. Symbolic Details
+1. Broken Ceramic Bowls
+2. Tied Red Strings
+3. Half-Eaten Spirit Offerings
+4. Empty Bird Cages
+5. Unrolled Empty Scrolls
+6. Severed Top-Knot Hair
+
+===== Plot =====
+
+### 1. The Call to Action
+1. [PROTAGONIST] receives [MESSAGE] from [PATRON] regarding [THREAT].
+2. [VILLAIN] destroys [LOCATION], forcing [PROTAGONIST] to flee.
+3. [PROTAGONIST] discovers [OBJECT] hidden within [LOCATION].
+4. [RIVAL] challenges [PROTAGONIST] to [COMPETITION] over [REWARD].
+5. [SPIRIT] haunts [PROTAGONIST] demanding [JUSTICE] for [CRIME].
+6. [OFFICIAL] recruits [PROTAGONIST] to infiltrate [FACTION].
+
+### 2. Journey into Danger
+1. [PROTAGONIST] crosses [LOCATION] guided by [UNRELIABLE ALLY].
+2. [FOE] ambushes [PROTAGONIST] at [LOCATION] using [WEAPON].
+3. [PROTAGONIST] strikes [DEAL] with [OUTCAST] to bypass [OBSTACLE].
+4. [PROTAGONIST] witnesses [FACTION] committing [ATROCITY] at [LOCATION].
+5. [PROTAGONIST] loses [VEHICLE] while escaping [FOE] in [LOCATION].
+6. [PROTAGONIST] seeks [BLESSING] from [HERMIT] to survive [ENVIRONMENT].
+
+### 3. The Complication
+1. [PROTAGONIST] discovers [ALLY] is actually [SECRET IDENTITY].
+2. [OBJECT] is stolen by [THIEF] during [SOCIAL EVENT].
+3. [PROTAGONIST] is framed for [CRIME] by [CORRUPT OFFICIAL].
+4. [LOVE INTEREST] is kidnapped by [FOE] to [LOCATION].
+5. [PROTAGONIST] is afflicted by [CURSE] after touching [OBJECT].
+6. [FACTION] declares [WAR] on [PROTAGONIST] over [MISUNDERSTANDING].
+
+### 4. The Dark Night
+1. [MENTOR] is slain by [VILLAIN] at [LOCATION].
+2. [PROTAGONIST] is imprisoned in [STRONGHOLD] by [FACTION].
+3. [TRUSTED ALLY] commits [BETRAYAL], handing [OBJECT] to [VILLAIN].
+4. [PROTAGONIST] fails to prevent [DISASTER] at [LOCATION].
+5. [PROTAGONIST] is abandoned by [FACTION] due to [TWIST].
+6. [PROTAGONIST] must sacrifice [OBJECT] to save [ALLY].
+
+### 5. The Grand Confrontation
+1. [PROTAGONIST] leads [FACTION] in assault against [STRONGHOLD].
+2. [PROTAGONIST] duels [VILLAIN] at [LOCATION] using [MARTIAL TECHNIQUE].
+3. [PROTAGONIST] uses [OBJECT] to banish [MONSTER] from [WORLD].
+4. [PROTAGONIST] infiltrates [LOCATION] to assassinate [TARGET].
+5. [PROTAGONIST] breaks [GEAS] through [SACRIFICE] to defeat [FOE].
+6. [PROTAGONIST] exposes [VILLAIN] before [IMPERIAL COURT] using [EVIDENCE].
+
+### 6. The Aftermath
+1. [PROTAGONIST] restores [HONOR] to [FAMILY] but loses [ALLY].
+2. [PROTAGONIST] becomes [NEW ROLE] within [FACTION].
+3. [PROTAGONIST] returns [OBJECT] to [LOCATION], ending [CURSE].
+4. [PROTAGONIST] enters [EXILE] to atone for [CRIME].
+5. [PROTAGONIST] finds [PEACE] as [HERMIT] in [LOCATION].
+6. [VILLAIN] escapes to [LOCATION], vowing [REVENGE].
+
+
+
+

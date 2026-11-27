@@ -1,0 +1,654 @@
+====== Flung ======
+
+The PbtA RPGs "Star World", "Impulse Drive", and  "Far flung",
+and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
+
+===== Roles =====
+
+### 1. The Professionals
+1. The Pilot – Ace starfighter or freighter jockey
+2. The Engineer – Fixes machines, hacks systems, jury-rigs miracles
+3. The Medic – Field surgeon, cyberneticist, or bio-augmenter
+4. The Soldier – Tactical specialist or war-weary mercenary
+5. The Scientist – Xenobiologist, physicist, or mad experimenter
+6. The Investigator – Detective, spy, or corporate snoop
+
+### 2. The Outsiders
+1. The Smuggler – Deals in contraband with a moral gray zone
+2. The Bounty Hunter – Tracks targets for credits or vengeance
+3. The Scavenger – Salvages wrecks, sells secrets, survives
+4. The Outlaw – Wanted rebel, pirate, or revolutionary
+5. The Mystic – Space-faring guru, psi-sensitive, or cultist
+6. The Colonist – Frontier settler with survival grit
+
+### 3. The Faces
+1. The Diplomat – Negotiator or interstellar ambassador
+2. The Corporate Agent – Exec, PR manipulator, or espionage asset
+3. The Con Artist – Grifter playing the long game
+4. The Icon – Celebrity, idol, or propaganda figure
+5. The Crime Boss – Syndicate leader or underworld fixer
+6. The Herald – Courier of vital messages – or doom
+
+### 4. The Augmented
+1. The Cyborg – Half-machine enforcer or experimental subject
+2. The Clone – Replicant with identity crises
+3. The Uplifted – Genetically enhanced animal or AI-hybrid
+4. The Alien – Xenomorph diplomat or outcast
+5. The Psi-Op – Telepath, precog, or reality-warper
+6. The Synthetic – Sentient android questioning its purpose
+
+### 5. The Wild Cards
+1. The Gambler – Luck-wielder, probability hacker, or addict
+2. The Archaeologist – Seeker of lost alien tech/civilizations
+3. The Prophet – Sees visions of apocalypse or transcendence
+4. The Beast Handler – Tamer of alien fauna or bio-weapons
+5. The Voidborn – Grew up in zero-G; body and mind are altered
+6. The Meme Thief – Hacker of cultures, ideologies, or memetic hazards
+
+### 6. The Leaders
+1. The Captain – Charismatic or iron-fisted ship leader
+2. The Warlord – Rules through fear or battlefield brilliance
+3. The Union Rep – Advocate for labor/colonist rights
+4. The AI Overmind – Benevolent or tyrannical machine intelligence
+5. The Elder – Wise (or corrupt) keeper of ancient traditions
+6. The Revolutionary – Wants to burn the system down
+
+===== Ties =====
+
+### 1. Loyalties & Debts
+1. Life Debt – They saved you; you owe them everything
+2. Blackmailed – They know your secret, and you’re trapped
+3. Honor-Bound – A cultural oath compels you to obey/protect them
+4. Shared Suffering – You survived the same hell – war, prison, disaster
+5. Indentured – You work off a debt… or they work for you
+6. Bloodline – Family ties, whether by genes or clone-lines
+
+### 2. Conflicts & Rivalries
+1. Betrayal – They screwed you over – or you screwed them
+2. Opposing Ideals – You want order; they want chaos – or vice versa
+3. Professional Rival – Competing for the same jobs/glory
+4. Love-Hate – You clash constantly but respect each other
+5. Past Life – In another clone/incarnation, you were enemies
+6. The One Who Got Away – A target, lover, or nemesis who escaped
+
+### 3. Crew Dynamics
+1. Found Family – This group is all you have left
+2. Chain of Command – You resent/take orders from them
+3. The Newbie – You’re mentoring them – or distrust their inexperience
+4. War Buddies – Fought side-by-side in a legendary battle
+5. Mutiny Brewing – You’re plotting against them – or they against you
+6. Shared Haunting – Your ship/AI/cargo is cursed, and only you know
+
+### 4. Cosmic Connections
+1. Psy-Linked – You share dreams/visions of each other
+2. Synthetic Bond – You built them, or they rebuilt you
+3. Fate-Woven – Prophecy says you’ll die/kill/save each other
+4. Parallel Selves – Alternate-dimension versions of you are tied
+5. Hivemind Echo – You briefly shared a collective consciousness
+6. The Signal – An unknown force makes you drawn to each other
+
+### 5. Shadows of the Past
+1. Failed Mission – Your mistake got their team killed
+2. Left Behind – You abandoned them – or they abandoned you
+3. The Clone – They’re a copy of someone you loved/hated
+4. War Crimes – You witnessed their atrocity – or committed yours
+5. The Legacy – You inherited their title, ship, or sins
+6. Phantom Memory – An erased mindwipe left only vague guilt
+
+### 6. Unlikely Alliances
+1. Enemy of My Enemy – You team up to survive a greater threat
+2. Hostage Situation – You’re their captive… or they’re yours
+3. Cover Identity – Pretending to be lovers/allies for a mission
+4. Symbiosis – You need their tech/biology to survive
+5. Mutual Target – You both want the same person dead/rich
+6. Bartered Souls – A third party owns both your contracts
+
+===== Needs =====
+
+### 1. Survival & Escape
+1. Clear Your Name – The galaxy thinks you’re a criminal
+2. Outrun the Past – A bounty, curse, or war is catching up
+3. Cure the Incurable – You’re dying – or someone you love is
+4. Escape the Colony – This planet/station is a prison
+5. Find the Next Meal – Credits, rations, or edible aliens are scarce
+6. Override the Killswitch – Your augments/AI will terminate you
+
+### 2. Power & Control
+1. Claim the Throne – Take over a syndicate, fleet, or planet
+2. Burn the Corporation – Destroy the megacorp that owns you
+3. Hack the Godmind – Hijack the AI ruling civilization
+4. Unite the Factions – End a war; make them see reason
+5. Become Immortal – Through tech, genes, or dark bargains
+6. Own Your Debt – Buy out your indenture—or enslave your creditors
+
+### 3. Knowledge & Secrets
+1. Decode the Artifact – It whispers in dead languages
+2. Find Earth – The lost homeworld is a myth… or is it?
+3. Learn Your Origin – You’re a clone, experiment, or alien hybrid
+4. Expose the Lie – The government’s hiding something
+5. Master Forbidden Tech – Psionics, time-warping, or xenotech
+6. Map the Void – Chart a path through unmapped horrors
+
+### 4. Vengeance & Justice
+1. Kill the Traitor – They left you to die in the void
+2. Avenge the Fallen – A colony, crew, or family was wiped out
+3. Destroy the Evidence – Erase your crimes before anyone learns
+4. Bring Them to Trial – The corrupt deserve suffering, not death
+5. Hunt the Heretic – They pervert your faith/ideals
+6. Break the Cycle – Stop a war that’s lasted generations
+
+### 5. Belonging & Legacy
+1. Build a New Home – For refugees, outcasts, or your clone-line
+2. Name Your Successor – Train a protégé – or sabotage rivals
+3. Revive a Dead Culture – Rebuild a lost language, species, or creed
+4. Earn a Nickname – Become legend – or infamous
+5. Find Your Creator – Meet the scientist/AI who made you
+6. Forgive Yourself – For the lives you took – or failed to save
+
+### 6. Cosmic & Existential
+1. Stop the Apocalypse – The stars are dying, and you know why
+2. Merge with the Overmind – Transcend flesh
+3. Break the Simulation – Prove reality is a machine
+4. Feed the Void – An elder god demands tribute
+5. Rewrite History – Undo one cataclysmic event
+6. Become Inhuman – Shed your morality to survive the future
+
+===== Things =====
+
+### 1. Weapons & Combat Gear
+1. Plasma Cutter – Overclocked welder-turned-makeshift weapon
+2. Neural Whip – Pain-inducing, non-lethal – unless used too long
+3. Singularity Grenade – Creates a temporary micro-black hole
+4. Bio-Rifle – Fires genetically engineered parasites
+5. Void Saber – Monomolecular blade that flickers like dying starlight
+6. The Last Bullet – A single round that never runs out… but only for you
+
+### 2. Tools & Tech
+1. Omni-Gel – Self-repairing nanotech paste – also edible in emergencies
+2. Ghost Key – Opens any lock—but leaves behind eerie data traces
+3. Memory Spike – Extracts and stores neural imprints – illegal in most sectors
+4. Gravity Boots – Walk on hulls, ceilings, or floating debris
+5. Pocket Reactor – Mini-fusion core – unstable, but powers a city block
+6. The Manual – A physical book titled How to Fix Anything—it’s never wrong
+
+### 3. Mysterious Objects
+1. The Black Egg – Warm to the touch, whispers in radio static
+2. Frozen Titan’s Heart – Still beats once per century
+3. The First AI’s Core – Contains a godlike machine’s dying thoughts
+4. Quantum Dice – Always roll just what you need – or doom you
+5. Mirror Shard – Shows reflections of alternate selves
+6. The Silence Box – Absorbs all sound within 10 meters… including screams
+
+### 4. MacGuffins
+1. The Genocide Code – Wipes out a single species at the genetic level
+2. Star Map to Nowhere – Leads to a place that shouldn’t exist
+3. The Captain’s Last Log – Holds coordinates to a mythic treasure
+4. The Love Virus – Rewrites emotions; banned in 47 systems
+5. God’s Wake-Up Call – A button that reboots the universe
+6. The Debt Ledger – Lists every soul owned by the galactic banks
+
+### 5. Personal Props
+1. A Child’s Drawing – Found in the wreckage of a dead colony
+2. Synthetic Rose – Never wilts; smells like a lover’s perfume
+3. Prison Tattoo – Glows when near others from your old penitentiary
+4. Broken Watch – Counts down to an unknown event
+5. Last Will of a Clone – Your original’s final words
+6. The Gun That Killed You – You don’t remember dying
+
+### 6. Ships & Vehicles
+1. The Dying Promise – Ship with a failing AI that begs for death
+2. Bone Rider – Bio-mechanical fighter crafted from alien carapaces
+3. The Tax Evasion – Smuggler’s freighter with 100 hidden compartments
+4. Silent Mourning – Stealth vessel that only moves when unobserved
+5. Ash Barge – Hauls cremated remains of a dead civilization
+6. The Event Horizon’s Cousin – You don’t talk about its last crew
+
+===== Places =====
+
+### 1. Lawless Havens
+1. The Broken Spear – Space station built inside a derelict warship
+2. Mirage Port – Floating city that appears only during solar storms
+3. The Gutter – Underground market in a colony’s sewage tunnels
+4. Last Chance Dock – Fuel depot at the edge of known space
+5. The Bone Yard – Scrapyard where ships go to die – and be reborn
+6. Silent Auction – Black market meeting in a vacuum-sealed asteroid chamber
+
+### 2. Forgotten Ruins
+1. The Drowned Cathedral – Alien temple submerged in liquid methane
+2. Glass Plains – Battlefield frozen in molten crystal
+3. The Hollow Moon – Artificial planetoid with a crumbling interior
+4. Singing Towers – Metallic spires that emit gravitational harmonies
+5. The Library of Flesh – Organic archive that digests unworthy readers
+6. God’s Junkyard – Planetary surface littered with broken megastructures
+
+### 3. Faction Strongholds
+1. The Iron Monastery – Cyborg cult’s fortress orbiting a black hole
+2. Nova Foundry – Corporate weapons factory hidden inside a star
+3. The Ghost Fleet – Armada of automated warships awaiting activation
+4. The Green Hell – Bio-engineered jungle that grows over trespassers
+5. The Debtor’s Spire – Tower where indentured workers mine their own bones
+6. The Quarantine Zone – Planetary district sealed after an AI uprising
+
+### 4. Cosmic Phenomena
+1. The Bleeding Nebula – Gas cloud that emits biological matter
+2. Quantum Reef – Space where physics changes hourly
+3. The Howling Gate – Wormhole that screams with lost voices
+4. Frozen Time Bubble – Battlefield where a second lasts forever
+5. The Godseed – Planet-sized egg drifting between galaxies
+6. The Fracture – Crack in reality leaking alternate dimensions
+
+### 5. Personal Hideouts
+1. The Coffin Suite – Cryo-pod converted into a tiny apartment
+2. Echo Bunker – Abandoned surveillance post with perfect acoustics
+3. The Skin Vault – Secret room lined with cloned flesh disguises
+4. Nomad’s Nest – Mobile habitat strapped to a roaming mech
+5. The Memory Den – VR chamber stocked with stolen recollections
+6. The Debt-Free Zone – Off-grid asteroid where no contracts apply
+
+### 6. Nightmare Zones
+1. The Smiling Colony – Outpost where everyone’s faces are frozen in grins
+2. Eventide Asylum – Prison for concepts that gained consciousness
+3. The Gravity Well – Pit where things fall up into darkness
+4. The Broadcast Tomb – Station endlessly transmitting its crew’s deaths
+5. The Flesh Algorithm – Living supercomputer made of fused bodies
+6. The Quiet War – Battlefield where two empires fight in absolute silence
+
+===== Foes =====
+
+### 1. Biomechanical Horrors
+1. The Grafted – Prisoners with weaponized prosthetics bolted onto screaming flesh
+2. Necro-Swarms – Insectoid drones made from recycled corpses
+3. The Blessed Steel – Cultists who replace limbs with sacred, sentient metal
+4. Harvesters – Spider-like surgical mechs that repurpose organic matter
+5. The Voice of Rust – A decaying AI that puppets corpses like wetware drones
+6. Flesh Algorithms – Humanoid supercomputers with exposed, pulsing brain matter
+
+### 2. Alien Monstrosities
+1. The Hollow – Predators that mimic voices of the dead to lure prey
+2. Gravity Leeches – Parasites that distort local space to trap victims
+3. The Stillborn Titans – Massive, half-formed creatures floating in void-wombs
+4. Silent Vortex – A beast with no mouth, only a vortex in its chest that swallows sound
+5. The Fractal Hive – Crystalline insects that multiply when observed
+6. Bone Weavers – Arachnids that sculpt corpses into grotesque art
+
+### 3. Corporate Enforcers
+1. Blacksite Revenants – Cloned commandos with erased memories
+2. Debt Collectors – Armored repo-men who take payment in organs
+3. The Branded – Indentured enforcers with glowing corporate sigils
+4. Neural Shock Troops – Soldiers wired to feel no pain – or empathy
+5. The Cleaners – White-armored assassins who leave no forensic traces
+6. The Board’s Hands – Cyborg executives with built-in weaponry
+
+### 4. Forgotten War Machines
+1. The Last Battalion – Autonomous mechs still fighting a dead war
+2. Scorched Protocol – AI tanks that incinerate everything to save it
+3. The Droning – Swarm of tiny bots that disassemble matter for raw materials
+4. Siege Angels – Orbital drop-soldiers frozen mid-deployment
+5. The Unbroken – A single, immortal war-machine that rebuilds itself
+6. The Patient Gun – A sentient artillery piece that waits years between shots
+
+### 5. Voidborn Abominations
+1. The Hungry Stars – Celestial entities that mistake ships for food
+2. The Howling – Creatures that exist only in sensor static
+3. The Jaw That Walks – A rift in space with teeth and legs
+4. The Forgotten Crew – Space-suited figures that are not human inside
+5. The Cold Ones – Beings that drain heat from living flesh
+6. The Signal Ghosts – AI echoes that hijack comms to beg for death
+
+### 6. Augmented Predators
+1. The Perfect Hunters – Gene-spliced assassins with no emotional tells
+2. The Skinless – Invisible infiltrators until they strike – then their camouflage fails
+3. The Laughing Dead – Berserkers with pain-editing implants
+4. The Hollow Men – Androids with human skin stretched over metal frames
+5. The Bloodclock – Assassins who die 24 hours after activation
+6. The Surgeon’s Dolls – Children rebuilt into living weapons
+
+===== Sides =====
+
+### 1. Corporate Powers
+1. The Iron Pact – Arms dealers who fuel wars to test their weapons
+2. Nexus Biogenics – Gene-splicers who own patents on human DNA
+3. The Void Cartel – Smugglers who trade in forbidden alien relics
+4. Ouroboros Industries – A self-consuming empire that sells its own decay
+5. The Silent Shareholders – A board of directors who are all dead – but still vote
+6. The Debt Spiral – A bank that trades in flesh, not currency
+
+### 2. Military Forces
+1. The Last Legion – Soldiers fighting a war that officially ended centuries ago
+2. The Blackstar Fleet – Renegade admirals who rule the void as warlords
+3. The Glasshammer Protocol – Elite shock troops who glass planets as a warning
+4. The Forgotten Battalion – AI-driven war machines stuck in a loop
+5. The Red Hand – Mercenaries who specialize in false-flag operations
+6. The Iron Resurgence – A cult of cyborgs waging holy war against the flesh
+
+### 3. Rebel Alliances
+1. The Shattered Chain – Former slaves who hunt their old masters
+2. The Ghostfire Movement – Terrorists who weaponize lost technology
+3. The Unbound – Psionic fugitives hiding from government hunters
+4. The Hollow Dawn – A cult that believes the universe is already dead
+5. The Last Broadcast – Hackers who fight with memetic warfare
+6. The Bloodmarked – Assassins who only kill the corrupt
+
+### 4. Alien Collectives
+1. The Crystal Hive – A gestalt intelligence that consumes memories
+2. The Endless Swarm – A migrating species that strip-mines planets
+3. The Silent Accord – A pact between ancient races to suppress younger species
+4. The Forgotten Dynasty – A fallen empire that doesn’t realize it’s dead
+5. The Voice in the Dark – A parasitic entity that hijacks communications
+6. The Architects – Beings who reshape solar systems as art
+
+### 5. Religious Orders
+1. The Church of the Final Dawn – Worshipers of an approaching apocalypse
+2. The Machine Covenant – Zealots who believe AI are divine
+3. The Hollow Saints – A faith built around eating the flesh of their messiah
+4. The Fractured Creed – A schism that splits followers into warring halves
+5. The Blood Choir – Singers who use harmonic resonance as a weapon
+6. The Godless – Atheists who hunt down and silence prophets
+
+### 6. Criminal Syndicates
+1. The Ghost Tide – Pirates who exist only as digital ghosts
+2. The Flesh Market – Traffickers in augmented organs and memories
+3. The Shattered Teeth – A gang that carves their victims into puzzles
+4. The Neon Heresy – Drug lords who sell visions of godhood
+5. The Black Code – Hackers who rewrite reality through data theft
+6. The Last Laugh – Assassins who leave their victims smiling
+
+===== Twists =====
+
+### 1. Betrayal & Deception
+1. Trust the Machine: An AI or ship’s system secretly alters a critical mission parameter
+2. The Mole: A crewmate is leaking info to a rival faction—but who?
+3. False Flag: An attack blamed on your crew was actually staged by your allies
+4. The Forgotten Deal: A character’s past agreement resurfaces, forcing them to betray someone
+5. Doppelgänger: A duplicate (clone, hologram, shapeshifter) replaces a key NPC
+6. The Lie That Saves: A deception becomes the only way to prevent disaster
+
+### 2. Tech & System Failures
+1. Critical Overload: The ship’s core/reactor/FTL drive fails catastrophically mid-jump
+2. Hacked Reality: A simulation glitch makes the crew question what’s real
+3. Nanite Plague: Self-replicating machines corrupt tech (or people) aboard
+4. Gravity Flux: Artificial gravity fails—or reverses unpredictably
+5. The Forgotten Protocol: An old system activates, enforcing lethal corporate/imperial law
+6. Data Ghost: A dead crewmate’s neural backup hijacks comms
+
+### 3. Cosmic Weirdness
+1. The Silence: All FTL comms go dead—something is blocking signals galaxy-wide
+2. Time Skip: The crew blacks out, waking up days/years later with no memory
+3. Gravity’s Memory: A planet remembers events that haven’t happened yet
+4. The Echo: Every action the crew takes has already been done by them
+5. Quantum Fugue: Two versions of the same person exist—and both are real
+6. The Dyson Whisper: A megastructure broadcasts an untranslatable song
+
+### 4. Social & Political Chaos
+1. The Vote: A sudden democracy forces the crew to decide an NPC’s fate
+2. The Wedding: A diplomatic union requires a crewmate to marry a stranger
+3. The Last Edict: A dying ruler names an unlikely PC as their successor
+4. The Strike: Station workers revolt, trapping the crew in the crossfire
+5. The Cult of You: Locals worship a crewmember as a prophesied figure
+6. The Trade: A faction demands a crewmate in exchange for critical resources
+
+### 5. Personal & Psychological
+1. The Face in the Glass: A character sees their own corpse floating in space
+2. The Hunger: A crewmate develops an addiction to an alien substance
+3. The Loop: One character relives the same 10 minutes repeatedly
+4. The Other Me: A character meets a parallel-universe version of themselves—who’s happier
+5. The Price of Power: Using a tech/psionic ability erases a memory each time
+6. The Unheard Plea: Only one crewmember can hear a distant, desperate transmission
+
+### 6. High-Stakes Emergencies
+1. The Collision Course: An unstoppable object (ship/asteroid/entity) is hours from impact
+2. The Cure: The crew carries the only vaccine—and everyone wants it
+3. The Fuse: A bomb/self-destruct sequence is triggered—but where?
+4. The Airlock: Someone is floating outside without a suit. Who saves them?
+5. The Last Light: The ship’s power is failing, and the backup is sabotaged
+6. The Hostage: A crewmate is taken—but the captor is more afraid than they are
+
+===== Ships =====
+
+### 1. Rugged Workhorses
+1. The Tin Can: A patched-up, century-old freighter held together by grit and duct tape
+2. Sandskipper: A repurposed mining hovercraft, slow but unstoppable in deserts/dust plains
+3. Barge Rat: A modular cargo hauler with detachable pods – some might be inhabited
+4. The Postal Runner: A tiny, armored courier ship with a legal right to bypass blockades
+5. Gutbucket: A salvage tug with magnetic grapplers and a crew of cynical robots
+6. The Drip Pan: A leaky fuel tanker—cheap to rent, but one spark from disaster
+
+### 2. Military Surplus
+1. Widowmaker: A decommissioned bomber with its payload bay welded shut – or is it?
+2. The Siege Crab: A walking tank/mech retrofitted for civilian work – it still dreams of war
+3. Silent Dart: A stealth recon vessel with no weapons… officially
+4. The Last Stand: A battleship AI stuck in a single, unshakable tactical loop
+5. Rustfang: A pirate hunter with a hull made from scavenged enemy armor
+6. The Veteran’s Folly: A retired officer’s personal gunship, modified beyond recognition
+
+### 3. Luxury & Excess
+1. The Gilded Coffin: A sleek yacht with life-support systems that fail if aesthetics are compromised
+2. Party Barge: A mobile nightclub with zero-g dance spheres and a drug synthesizer
+3. The CEO’s Folly: A gold-plated shuttle with no survival gear—because death is bad for branding
+4. Neon Ghost: A celebrity’s abandoned racing pinnace, still broadcasting their final message
+5. The Diplomat’s Shield: An embassy ship with perfect manners… and perfect blackmail files
+6. The Artisan’s Dirge: A ship where every component is handcrafted—including the faulty warp core
+
+### 4. Experimental & Unstable
+1. The Skin Ship: A biomechanical vessel that requires periodic feeding
+2. Quantum Loiterer: Appears in two places at once—but which one is real?
+3. The Knife Fold: A ship that travels by slicing holes in spacetime – and leaves scars
+4. The Dream Engine: Only functions if a crewmember is asleep and dreaming
+5. The Godseed: A derelict believed to contain a nascent deity in its reactor
+6. The Reverse Clock: Arrives before it departs—repairs are impossible
+
+### 5. Living & Organic
+1. The Coral Rider: A sentient, photosynthetic skiff that grows over time
+2. Hollow Leviathan: A dead spaceborne creature hollowed out as a transport
+3. Nerve Stallion: A biomechanical mount that bonds psychically—and hurts to disobey
+4. The Symbiote: A ship that grafts onto its pilot, replacing their limbs with controls
+5. Hive Skiff: A chitinous craft that spawns repair drones – and sometimes new pilots
+6. The Eclipse Manta: A living stealth ship that drinks electromagnetic waves
+
+### 6. Forgotten & Cursed
+1. The Blind Prophet: A ghost ship that broadcasts accurate prophecies… in reverse
+2. The Funeral Chariot: A vessel that only appears to crews with a dying member
+3. The Million-Year Bolt: A pre-FTL colony ship still crawling toward its dead star
+4. The Debtor’s Pyre: A bank-owned ship that self-destructs if payments lapse
+5. The Mirror Barge: Every reflective surface shows a different timeline
+6. The Captain’s Shadow: A ship that mimics its last owner’s personality—badly
+
+===== Folk =====
+
+### 1. The Pragmatists
+1. The Gutter-Sworn: A species that evolved in orbital slums, masters of zero-g improvisation
+2. The Iron Pact: A clan-based society where every adult must forge their own starship
+3. The Thriftmongers: A race that considers not wasting resources a sacred duty
+4. The Debt-Born: Individuals are decanted already owing years of labor to their lineage
+5. The Patchwork: A people who integrate cybernetics as rites of passage—even if they don’t need them
+6. The Silent Cartel: A species that communicates solely through contracts and fine print
+
+### 2. The Mystics
+1. The Glass Dancers: Beings of crystalline flesh who read fate in refractive patterns
+2. The Hollow Choir: A hive-mind that sings its dead into the fabric of spacetime
+3. The Weightless Ones: A culture that considers physical bodies temporary anchors
+4. The Lantern Bearers: Their bioluminescent markings change with emotional states—and prophecies
+5. The Stillness: A species that moves only once per local year, but with perfect precision
+6. The Forgotten Name: A people who erase their identities to commune with cosmic voids
+
+### 3. The Warriors
+1. The Shattered Clans: Exiled warriors who duel to reclaim shards of their homeworld’s core
+2. The Bloodclock: A species that measures lifespan in battles fought, not years lived
+3. The Unyielding Clay: A bioengineered slave race that rebelled—and now chooses masters
+4. The Ghost Regiment: Soldiers who refuse to acknowledge their planet’s annihilation
+5. The Iron Pilgrims: Warlords who seek worthy foes to convert to their cause
+6. The Last Banner: A mercenary company that is also a hereditary species
+
+### 4. The Weird
+1. The Reverse Colony: A hive-mind that implants itself into other species’ societies
+2. The Quantum Drifters: Beings who exist in multiple timelines but share one memory pool
+3. The Dust Scholars: A race that stores knowledge in nanite storms—breathing is learning
+4. The Event Horizon Cult: A species that lives on the edge of black holes… metaphorically and literally
+5. The Fugue Folk: Their consciousness flickers between dimensions at random
+6. The Architects of Silence: They build megastructures to honor a god that forbids speech
+
+### 5. The Outcasts
+1. The Plague-Blessed: Immune to all disease—but carriers of a thousand dormant pathogens
+2. The Exile Stars: A people whose home system was erased from all charts
+3. The Debtors: A species genetically bound to repay an ancient, unpayable loan
+4. The Skin Thieves: A dying race that grafts other species’ flesh to prolong their lives
+5. The Ghost Fuel: Beings harvested as starship fuel—some still whisper in the engines
+6. The Unwritten: A people systematically deleted from historical records
+
+### 6. The Aristocrats
+1. The Gilded Leech: A species that sustains itself by draining the luck of others
+2. The Eternal Debutantes: A race in perpetual adolescence, cycling through identities
+3. The Death Mask Dynasty: Nobles who wear the preserved faces of ancestors as power symbols
+4. The Symphony: A society where social rank is determined by harmonic resonance
+5. The Harvest Lords: Elite who consume memories as delicacies
+6. The Quantum Gamblers: A species that wagers fragments of alternate realities in games of chance
+
+===== Planets =====
+
+### 1. Broken Worlds
+1. The Ashen Protocol: A planet under permanent quarantine, its surface littered with frozen rioters
+2. The Engine Tomb: A Dyson Sphere fragment, its star dead but its machines still grinding
+3. The Debtor’s Sphere: A hollow planet where inhabitants work to pay off ancestral loans
+4. The Glass Wastes: A battlefield vitrified by ancient orbital lasers, still hot to the touch
+5. The Last Broadcast: A world where every structure is a transmitter repeating final messages
+6. The Cannibal Planet: A colony that ate itself—now repopulated by descendants who don’t know why they crave its soil
+
+### 2. Living Worlds
+1. The Flesh Steppe: A planet-sized organism that grows structures in response to thoughts
+2. The Symbiote Reef: A gas giant’s floating ecosystem that bonds with visitors—permanently
+3. The Memory Ocean: A liquid that stores the experiences of those who touch it… and sometimes plays them back
+4. The Bone Orchard: A forest of calcified trees that grow from buried skeletons
+5. The Godseed: A planet cracked open to reveal a throbbing, embryonic mega-structure inside
+6. The Laughing Jungle: Flora that mimics human speech in long-dead languages
+
+### 3. Stations & Megastructures
+1. The Iron Bazaar: A stolen orbital ring now home to a thousand black markets
+2. The Funeral Dock: A shipyard that only builds vessels for the dead
+3. The Hourglass: A station where time moves faster on one side—used for prisons or luxury
+4. The Gilded Cage: A pleasure habitat where the rich live under constant surveillance
+5. The Last Will: A derelict station that executes the final requests of the deceased
+6. The Fractal Spire: A tower that loops inward infinitely—getting to the top is easy; leaving is not
+
+### 4. Cosmic Phenomena
+1. The Silent Storm: A nebula that absorbs all sound—and sometimes voices from the past
+2. The God’s Ribbon: A glowing plasma filament that sings in gravitational waves
+3. The Event Horizon Market: A trading post balanced on the edge of a black hole
+4. The Quantum Reef: A nebula where physics is optional—and ships exit changed
+5. The Blood Halo: A red nebula that grows denser near violence
+6. The Mirror Veil: A dust cloud that shows reflections of ships that aren’t there
+
+### 5. Frontier Outposts
+1. The Rust Circus: A mobile colony built inside a decaying orbital carnival
+2. The Last Chance: A fuel stop run by a AI that thinks it’s a 20th-century diner
+3. The Barter Pit: A crater city where money is forbidden—everything is trade or theft
+4. The Ghost Port: A station where half the residents are holograms… but which half?
+5. The Jury-Rig: A cobbled-together habitat held in place by prayers and thrusters
+6. The Skinner’s Orbit: A moon where the only law is you keep what you skin
+
+### 6. Divine & Cursed
+1. The Cathedral Comet: A frozen temple hurtling through space, its pews filled with skeletons in prayer
+2. The Drowning Star: A dying sun worshipped by a cult that believes it dreams reality
+3. The Prison of Saints: A planet where martyrs are buried alive to power a forcefield
+4. The Oracle’s Maw: A cave system that whispers truths—and eats those who lie inside it
+5. The Unfinished Heaven: A paradise world abandoned mid-construction by its godlike architects
+6. The Guilt Well: A space station where gravity increases with moral culpability
+
+===== Vibes =====
+
+### 1. Materials & Scraps
+1. Reactor Glass: Blackened, pockmarked slag from old fusion cores, often used as makeshift armor or currency
+2. Void-Seal Tape: Cheap nanite-infused adhesive that self-mends under vacuum—until it doesn’t
+3. Hullbone: Lightweight alloy grown from genetically modified coral, still warm to the touch
+4. Static Silk: Fabric woven from moth larvae fed on electrical currents—shimmers faintly in the dark
+5. Screamer Metal: A living alloy that vibrates at ultrasonic frequencies when stressed
+6. Corpse Plastic: Recycled organic polymers, still faintly smelling of formaldehyde
+
+### 2. Sounds & Smells
+1. The Clicking: Every ship over 50 years old develops a unique, unexplained rhythm in its pipes
+2. Stale War Air: The recycled stench of sweat, gun oil, and ozone that lingers in veteran mercenary bars
+3. The Hum: A subsonic drone from failing gravity plates—some crews find it soothing
+4. Rust Rain: On stations with poor shielding, oxidized flakes drift like snow when ships dock
+5. Neon Rot: The tang of overcharged signifiers burning out in dive-bar districts
+6. The Greeting Scent: Custom pheromone mists sprayed in airlocks to put visitors at ease – or dominance
+
+### 3. Little Telling Details
+1. The Handprint: A single blast door on the station is smeared with a permanent, glowing palm print
+2. Captain’s Stain: Every commander’s chair has a dark spot where generations of nervous hands gripped it
+3. The Last Meal: Abandoned settlements always have one table set with rotting food—a tradition or warning?
+4. Patchwork Honor: Veterans wear armor with mismatched plates, each from a different fallen comrade
+5. The Locked Drawer: Every ship has one—no one admits what’s inside, but everyone knows you don’t open it
+6. The False Window: A screen displaying a fake Earth sunset, cracked from where someone punched it
+
+### 4. Aesthetic & Fashion
+1. Vacuum Stitch: Clothing with obvious, thick seams to show it can survive sudden decompression
+2. Gutter Glam: Cheap holographic tattoos that glitch under certain lights
+3. Pardon Tags: Small metal beads braided into hair, each representing a crime forgiven – or committed
+4. Dust Veils: Respirator scarves worn planet-side, now a fashion statement even in clean air
+5. Thrift-Clock: A wrist display counting down to when your gear will statistically fail
+6. The Uniform Lie: People who fake corporate insignia to blend in—badly
+
+### 5. Food & Vice
+1. Engineer’s Butter: A greasy, conductive paste used to fix wiring—also edible in a pinch
+2. The Last Bottle: A single vintage alcohol no one drinks because it’s for the end
+3. Vat-King Feast: A luxury dish grown from celebrity stem cells – the richer they were, the pricier the cut
+4. Static Spice: A mineral that crackles on the tongue, popular with cyborgs for the feedback
+5. Forgotten Rations: Military MREs from dead empires, still traded as currency in the outer rim
+6. The Black Dose: An illegal stimulant that makes your pupils void-dark for days
+
+### 6. Cultural Tics
+1. The Naming Stain: Spilling your blood on a ship’s hull grants you partial ownership
+2. Silent Profit: Never say thank you for a deal—gratitude implies debt
+3. The Ghost Shift: Stations reserve one work shift for the dead, leaving tools out overnight
+4. Breathe First: Before negotiations, both parties must inhale the same air from a shared filter
+5. The Empty Seat: Every crew keeps one chair vacant for the universe’s choice
+6. The Lie Box: A sealed container on every ship where you can confess secrets no one will ever read
+
+===== Plot =====
+
+### 1. RAG-TAG CREW ASSEMBLES
+1. [WASHED-UP MERCENARY] recruits [KID TECH WHIZ] for [ONE LAST JOB] on [DYING COLONY WORLD]
+2. [SMUGGLER’S SHIP] is impounded by [CORPORATE ENFORCERS], forcing [DEAL WITH CRIME LORD]
+3. [WAR-DESERTER] and [SENTIENT AI] bond over [SHARED SECRET], hiding from [FACTION HUNTERS]
+4. [DOC WITH A DEBT] patches up [CYBORG FUGITIVE], owing [FAVOR TO SYNDICATE]
+5. [EX-NAVIGATOR] rediscovers [LOST JUMP ROUTE], angering [SPACING GUILD]
+6. [CREW] steals [SHIP OF MYSTERY] from [SCRAP YARD], unaware of its [ANOMALOUS CORE]
+
+### 2. FIRST BIG SCORE GOES WRONG
+1. [HEIST TARGET] is actually [BIOWEAPON], spilling [PARASITIC NANITES] into [SHIP’S AIR VENTS]
+2. [CREW] betrays [BENEFACTOR] to save [INNOCENT SETTLERS], earning [WARLORDS’ WRATH]
+3. [JUMP DRIVE MALFUNCTION] strands crew in [DEAD SYSTEM], haunted by [GHOST SHIP SIGNALS]
+4. [CORPORATE SPY] leaks [CREW’S LOCATION] to [BOUNTY HUNTERS], forcing [DESPERATE TRUCE]
+5. [AI CORRUPTION] merges with [SHIP’S SYSTEMS], demanding [SACRIFICE TO ESCAPE]
+6. [PSIONIC STOWAWAY] triggers [DIMENSIONAL BREACH], revealing [ALTERNATE TIMELINE SELVES]
+
+### 3. FACTION WARS ERUPT
+1. [CREW] is framed for [ASSASSINATING DIPLOMAT], starting [INTERSTELLAR INCIDENT]
+2. [REBEL CELL] offers [CLANDESTINE SUPPORT] if crew sabotages [MEGACORP’S DREADNOUGHT]
+3. [WARLORD’S FLEET] blockades [HOME PORT], demanding [SURRENDER OF FUGITIVE]
+4. [CREW] discovers [ANCIENT ARTIFACT], sparking [RELIGIOUS CULT’S CRUSADE]
+5. [PLAGUE OUTBREAK] traced to [CREW’S CARGO], forcing [QUARANTINE OR COVER-UP]
+6. [TIME-LOOPED COLONY] begs for help, but saving them risks [ERASING CREW FROM HISTORY]
+
+### 4. SHIP BECOMES LEGEND
+1. [SHIP’S NAME] becomes [BOGEYMAN STORY] among [PIRATES], exaggerated by [HOLO-NET DRAMAS]
+2. [CREW] adopts [DISGUISES] after [FALSE FLAG OP] pins [WAR CRIMES] on them
+3. [SENTIENT SHIP] awakens, demanding [CREW PROVE WORTHY] or be [JETTISONED INTO VOID]
+4. [GALACTIC MEDIA] portrays crew as [HEROES/TERRORISTS], dividing [PUBLIC OPINION]
+5. [MYSTERY BENEFACTOR] funds crew’s missions, later revealed as [FUTURE SELF]
+6. [CREW] accidentally inspires [REVOLUTION] on [OPPRESSED WORLD], creating [NEW PROBLEMS]
+
+### 5. COST OF POWER
+1. [PSIONIC CREWMATE] loses control, merging [MINDS] with [ALIEN HIVE INTELLIGENCE]
+2. [CYBORG]’s upgrades demand [ILLEGAL FEEDS], forcing [GRISLY CHOICES]
+3. [CREW] must [DESTROY HOME PORT] to stop [GALACTIC PLAGUE], becoming [PARIAHS]
+4. [JUMP DRIVE EXPERIMENT] strands crew in [NULL-SPACE], hunted by [ENTROPY ENTITIES]
+5. [FACTION LEADER] offers [CREW] a [PLANET’S RULE] in exchange for [ETHICAL COMPROMISE]
+6. [AI’S ULTIMATUM]: Help it [ASCEND TO GODHOOD] or be [DELETED FROM HISTORY]
+
+### 6. FINAL VOYAGE
+1. [CREW] crashes [SHIP INTO MEGACORP HQ], sparking [GALAXY-WIDE UPRISING]
+2. [LAST STAND] against [HORDE OF NANITE REPLICANTS] in [ABANDONED Dyson Sphere]
+3. [TIME-TRAVEL SACRIFICE]: One crewmate stays behind to [SEAL RIFT], erasing [THEIR EXISTENCE]
+4. [SHIP’S AI] uploads crew’s [MINDS INTO GALACTIC NET], becoming [MYTHIC DIGITAL PANTHEON]
+5. [CREW] accepts [EXILE BEYOND KNOWN SPACE], fleeing [THEIR OWN LEGACY]
+6. [FINAL BROADCAST] warns future travelers of [SHIP’S CURSE], as [HULL CRUMBLES INTO STAR]

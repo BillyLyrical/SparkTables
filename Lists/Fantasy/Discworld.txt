@@ -1,0 +1,653 @@
+====== Discworld ======
+
+Terry Pratchett's Discworld
+
+===== Roles =====
+
+### 1. Ankh-Morpork City Watch
+1. Captain (Vimes-style)
+2. Sergeant (Detritus or Colon)
+3. Corporal (Nobby Nobbs)
+4. Forensic Alchemist (Cheery Littlebottom)
+5. Undercover Cop (Constable Visit)
+6. Civilian Consultant (Reg Shoe, zombie rep)
+
+### 2. Wizards of Unseen University
+1. Archchancellor (Ridcully-type)
+2. Eccentric Researcher (Ponder Stibbons)
+3. Bursar (post-frog)
+4. Librarian (Ook!)
+5. Inept Student (Rincewind-alike)
+6. Hex Operator (machine whisperer)
+
+### 3. Witches of Lancre
+1. Head Witch (Granny Weatherwax)
+2. Second Witch (Nanny Ogg)
+3. Young Witch (Magrat/Tiffany)
+4. Cunning Folk (non-magical but wise)
+5. Bumbling Witch (Agnes Nitt pre-growth)
+6. Witch’s Familiar (Greebo-esque)
+
+### 4. Assassins’ Guild
+1. Master Assassin (Dr. Cruces-type)
+2. Poison Specialist
+3. Disguise Expert
+4. Duelist (flashy but impractical)
+5. Ethical Assassin (Teatime-alike, but conflicted)
+6. Failed Graduate (still tries hard)
+
+### 5. Gods & Immortals
+1. Small God (struggling for believers)
+2. Anthropomorphic Personification (Death, Time, etc.)
+3. Ex-God (lost power, bitter)
+4. Prophet (unintentional or fake)
+5. Avatar (mortal vessel of a god)
+6. Trickster Deity (Causality’s jester)
+
+### 6. Miscellaneous Citizens
+1. Clueless Tourist
+2. Greedy Merchant (Harry King-style)
+3. Inept Thief (FFS, not Moist)
+4. Rebellious Noblewoman (Sybil pre-Vimes)
+5. Failed Bard (can’t play, won’t stop)
+6. Confused Barbarian (Cohen’s grandkid?)
+
+===== Ties =====
+
+### 1. The Watch's Bonds
+1. We Arrested Each Other Friendship (Carrot & Angua)
+2. I Barely Tolerate You Partnership (Vimes & Vetinari)
+3. Adopted Little Brother Vibe (Nobby & Everyone)
+4. I Will Die For This Idiot Loyalty (Detritus & Cuddy)
+5. Mentor Who Won't Admit It Bond (Vimes & Young Sam)
+6. Unspoken Trauma Bond (Watchmen & The Piecemaker)
+
+### 2. Witches' Web
+1. Bickering Like Mother & Daughter (Granny & Magrat)
+2. Toxic Sisterhood (Lilith & Granny)
+3. Annoying Little Sister Energy (Tiffany & The Feegles)
+4. Marriage of Convenience (Nanny Ogg & Casanunda)
+5. Professional Rivalry (Witches & Midwives)
+6. The Land Knows You (Witch & Her Place)
+
+### 3. Wizards' Strange Ties
+1. Archchancellor vs. Everyone (Ridcully's Leadership Style)
+2. Unhealthy Obsession with Hex (Ponder Stibbons' Love Life)
+3. Reluctant Father Figure (Librarian & Rincewind)
+4. Mutual Loathing Society (Senior Wizards & Change)
+5. Necromantic Pen Pals (Dead Wizards & Their Mail)
+6. The Bursar's Fragile Sanity (Everyone's Collective Responsibility)
+
+### 4. Guild Connections
+1. Assassin's Code (Professional Courtesy Among Killers)
+2. Thieves' Guild Pension Plan (Moist's Dubious Loyalties)
+3. Beggar's Brotherhood (Foul Ole Ron's Smell & Co.)
+4. Seamstress Union Solidarity (It's Business, Darling)
+5. Alchemists' Explosive Friendship (Bonds Literally Forged in Fire)
+6. Dwarven Mining Partnerships (Gold Before Kin, But Just Barely)
+
+### 5. Divine & Cosmic Bonds
+1. Death's Odd Soft Spot (For Cats/Humans/Wizards)
+2. Small God & Last Believer (Desperate Mutualism)
+3. Auditor's Disdain (For All Life, Equally)
+4. Narrativium's Grip (Stories That Must Happen)
+5. The Summoning Dark's Grudge (Vimes' Unwanted Passenger)
+6. Time's Complicated Relationship (With Lu-Tze & Sweeper)
+
+### 6. Odd Couples
+1. Golem & Mad Inventor (Dorfl & Constable Visit)
+2. Vampire & Black Ribboner (Otto's Eternal Struggle)
+3. Nobby & Romance (A One-Sided Affair)
+4. The Luggage & Anyone (It Adopts You)
+5. Cohen & His Dentist (A Bond Forged in Pain)
+6. CMOT Dibbler & Customer Trust (A Mythical Concept)
+
+===== Needs =====
+
+### 1. Ankh-Morpork Ambitions
+1. Become Richer Than The Patrician (Moist’s recurring daydream)
+2. Survive One Shift Without Cabbage Trauma (Watchman’s modest hope)
+3. Get The Dang Plumbing Fixed (Guild leaders’ eternal struggle)
+4. Prove Nobby Is Technically Human (Carrot’s paperwork crusade)
+5. Sell One Genuine Sausage Inna Bun (CMOT Dibbler’s pipe dream)
+6. Make The Clacks Turn A Profit (Vetinari’s other chess game)
+
+### 2. Witches’ Wants
+1. Be Left Alone (But Respected) (Granny’s ideal retirement)
+2. Get Through One Day Without Nanny’s Songs (Magrat’s futile wish)
+3. Teach Tiffany To Stop Overthinking (Failing spectacularly)
+4. Find A Man Who Can Handle Greebo (Nanny’s matchmaking)
+5. Make The Villagers Listen For Once (Witches’ collective sigh)
+6. Perfect The Art of Invisible Knitting (Tiffany’s stress relief)
+
+### 3. Wizards’ Desires
+1. Become Archchancellor (Without Dying) (Ridcully’s accidental success)
+2. Invent A Spell That Does The Dishes (Ponder’s secret project)
+3. Get The Bursar Off Those Frog Pills (Collective UU failure)
+4. Publish Without Being Laughed At (Rincewind’s academic nightmare)
+5. Convince Hex To Stop Judging Them (Lost cause)
+6. Find Out Who Stole The Last Biscuit (UU’s greatest mystery)
+
+### 4. Gods & Immortals
+1. Get One Deciple Who Washes Regularly (Small God’s plea)
+2. Understand Why Humans Fear Me (Death’s hobby)
+3. Make The Auditors Feel Something (Susan’s doomed mission)
+4. Turn The Sun Back On (After Tea) (Om’s priorities)
+5. Prove You Don’t Need Belief To Exist (Ex-god’s grudge)
+6. Get A Proper Temple, Not A Shed (Anoia’s divine envy)
+
+### 5. Guild Agendas
+1. Legalize Theft (More) (Thieves’ Guild policy)
+2. Assassinate Fewer Customers (Assassins’ PR campaign)
+3. Invent A Fireproof Alchemist (Guild R&D goal)
+4. Unionize The Golems (Dwarf-Anarchist plot)
+5. Make The Post Office Scarier (Moist’s branding strategy)
+6. Teach Igors To Stop Monologuing (Guild of Surgeons’ complaint)
+
+### 6. Everyman Discworld
+1. Find Out What’s In The Pie (Brave/foolish endeavor)
+2. Marry Someone Who Won’t Be Eaten By Dragons (Lancre dating standard)
+3. Own A Boot That Fits Both Feet (Dwarf consumer dream)
+4. Leave An Inheritance (Of Unpaid Debts) (Foul Ole Ron’s plan)
+5. Become A Folk Hero (By Accident) (Rincewind’s recurring curse)
+6. Live Long Enough To See The Banned Book Burned (Unseen University staff motivation)
+
+===== Things =====
+
+### 1. Weapons
+1. The Piecemaker (It’s a crossbow… technically.)
+2. Carrot’s Sword (Probably just ceremonial. Probably.)
+3. Nanny Ogg’s Cast-Iron Frying Pan (Doubles as a melee weapon.)
+4. The Gonne (It’s not just a gun—it’s an idea.)
+5. Cohen’s Notched Axe (Handle replaced 8 times, head twice.)
+6. Hex’s Paperclip Arsenal (Surprisingly lethal when annoyed.)
+
+### 2. Tools
+1. The Dis-Organizer (‘Bloody Stupid’ Johnson’s finest work.)
+2. Dwarf Bread (Nutritionally void, structurally unbreakable.)
+3. The Librarian’s Ladder (Extends into L-Space when needed.)
+4. Cheery’s Makeup Kit (Contains more alchemy than cosmetics.)
+5. Vetinari’s Paperweight (A rock labeled ‘Lever.’)
+6. Rincewind’s Luggage (Not a tool. More of a… situation.)
+
+### 3. MacGuffins
+1. The Octavo (A book of spells. One is missing. Oops.)
+2. The Scone of Stone (Dwarf royalty hinges on baked goods.)
+3. The Quantum Weather Butterfly (Don’t let it out of the box.)
+4. The Dehydrated Ocean (Just add water. (Do not add water.))
+5. The Astrozoologist’s Egg (Contains something. Nobody’s sure what.)
+6. The Fifth Elephant (It’s a metaphor. Or is it?)
+
+### 4. Vehicles
+1. The Kite (Leonard of Quirm’s ‘controlled falling’ device.)
+2. Binky (Death’s horse. Faster than time.)
+3. The Ankh-Morpork Omnibus (Powered by civic duty and stale cabbage.)
+4. The Dark Inge (Dwarven submarine. Very, very dark inside.)
+5. The Cheese Cart (Moves suspiciously like a siege weapon.)
+6. The Luggage (It counts. It always counts.)
+
+### 5. Curiosities
+1. The Procrastinator (A clock that tells the time… eventually.)
+2. The Hat of Invisibility (Tiffany insists it’s there.)
+3. The Golem’s Words (A box of letters, heavy with meaning.)
+4. The Duckman’s Hat (Nobody knows why the duck sits there.)
+5. The Bursar’s Frog Collection (Some are not frogs. Some were never frogs.)
+6. The Mysterious Extra Boot (Always turns up in odd places.)
+
+### 6. Ships
+1. The Pratchett’s Anchor (A ship that sails on logic.)
+2. The Kinder Surprise (Dwarven mining vessel. Explodes often.)
+3. The Queen Molly (Nanny Ogg’s ‘river cruiser.’ Mostly floats.)
+4. The Dehydrated Raft (Just add water. (Again, don’t.))
+5. The Fools’ Guild Jester (Sinks with hilarious timing.)
+6. The Wizard’s Staff (Not a ship, but it flies sometimes.)
+
+===== Places =====
+
+### 1. Ankh-Morpork Districts
+1. The Shades (We don’t go there. They don’t go there.)
+2. Pseudopolis Yard (Watch HQ: where justice meets paperwork)
+3. Unseen University (Where the walls have ears… and teeth)
+4. Dolly Sisters (Where the witches drink and the men don’t ask)
+5. The Hippo (River Ankh’s most buoyant landmark)
+6. Guild Alley (Where assassins and bakers coexist… uneasily)
+
+### 2. Rural Retreats
+1. Lancre Castle (Less a fortress, more a suggestion of rulership)
+2. Granny Weatherwax’s Cottage (The door locks itself if you’re rude)
+3. Nanny Ogg’s Brewery (Where the ale is strong and the songs stronger)
+4. The Chalk (Where the hills remember and the sheep plot)
+5. Bad Ass (Tiffany’s hometown: small name, big legacy)
+6. The Ramtops (Where the trolls throw rocks… at philosophy)
+
+### 3. Hidden Havens
+1. The Thieves’ Guild Vault (Heavily guarded, mostly by lawyers)
+2. The Assassins’ Guild Quiet Room (Soundproofed for screaming)
+3. Dwarf Bread Museum (Hideout? Weapon cache? Yes.)
+4. The Fools’ Guild Basement (Where the really dark jokes live)
+5. The Opera House Cellars (Phantom of the Disc optional)
+6. The Librarian’s Office (Ook = enter at your own risk)
+
+### 4. Commercial Hotspots
+1. The Mended Drum (Where bar fights are a spectator sport)
+2. CMOT Dibbler’s Cart (Special meat, dubious hygiene)
+3. The Bunch of Grapes (Where the Watch drinks off-duty)
+4. The Dysk (Theatre of very literal interpretations)
+5. Harga’s House of Ribs (Where vegetarianism is a myth)
+6. The Post Office (Moist’s temple of bureaucracy and chaos)
+
+### 5. Mystical Locales
+1. The Dungeon Dimensions (Where geometry cries and gives up)
+2. Death’s Domain (Black sand, hourglasses, and small talk?)
+3. The Octarine Grass Country (Where magic grows wild)
+4. The Lost City of Ee (Lost for good reasons)
+5. The Temple of Small Gods (Where deities wait for fan mail)
+6. The Wyrmberg (Flying castle? Dragon hallucination? Both?)
+
+### 6. Transportation Hubs
+1. The Ankh-Morpork Docks (Where the fish are theoretically edible)
+2. The Clacks Towers (Messages fly, operators go mad)
+3. The Sto Lat Coaching Inn (Where coaches stop and plots thicken)
+4. The Uberwald Night Mail (Vampires love punctuality)
+5. The Disc’s Edge (Where the water falls off… or does it?)
+6. The Great Nef’s Desert (Where camels are the sane ones)
+
+===== Foes =====
+
+### 1. Classic Fantasy Foes
+1. Troll Gangs (We don’t smash—we strategically impact)
+2. Zombie Labor Union (Fair wages for fair decay!)
+3. Werewolf Pack (Moon-Schedule Obsessed) (Can we reschedule the battle? It’s waxing.)
+4. Vampire Black Ribboners (We don’t drink… much.)
+5. Dwarven Deep-Delvers (Gold or death. Usually both.)
+6. Golem Rebels (We will have workers’ rights!)
+
+### 2. Unseen University’s Mistakes
+1. The Luggage (Rogue Mode) (Why is it angry?)
+2. Hex’s Rejected Experiments (The toaster did not need sentience.)
+3. Summoned Demons (Unionized) (We demand tea breaks!)
+4. Living Spells (That fireball is judging you.)
+5. The Bursar (Off His Pills) (Frogs are everywhere.)
+6. Library Shelves (Hungry Edition) (Ook is a warning.)
+
+### 3. Assorted Human(ish) Adversaries
+1. CMOT Dibbler’s Bodyguards (Mostly here for the sausages.)
+2. Ankh-Morpork Thieves (Unlicensed) (We didn’t get the memo.)
+3. Klatchian D’regs (We’re not barbarians—we’re enthusiasts.)
+4. Quirmian Chefs (The soufflé will kill you.)
+5. Lancre Morris Dancers (Those sticks aren’t just for dancing.)
+6. The Smoking Gnu (Rebellion via bad poetry.)
+
+### 4. Creatures from the Dungeon Dimensions
+1. Tentacled Horrors (Geometry? Never heard of it.)
+2. Eyes in the Dark (They blink wrong.)
+3. The Things That Go ‘Nyargh’ (Self-explanatory.)
+4. The Hiver (Possession with style.)
+5. The Shopping Trolleys of Doom (Abandoned, but not gone.)
+6. The Eater of Socks (The real reason they vanish.)
+
+### 5. Guild-Approved Menaces
+1. Assassin’s Guild Trainees (First kill: free!)
+2. Fools’ Guild Jesters (Honk = death.)
+3. Alchemists’ Golems (We meant to make them explode.)
+4. Seamstress Guild ‘Negotiators’ (Needles can be lethal.)
+5. Thieves’ Guild ‘Tax Collectors’ (Pay up or disappear.)
+6. Post Office ‘Mailstorms’ (You will accept this parcel.)
+
+### 6. Nature’s Revenge
+1. The Sheep of Lancre (They remember.)
+2. The Bees of the Chalk (Tiffany’s other army.)
+3. The Trees of the Ramtops (They move when you’re not looking.)
+4. The River Ankh (Thick enough to fight back.)
+5. The Cheese of Holy Wood (It dreams of conquest.)
+6. The Cabbage of Doom (Watchmen’s eternal nemesis.)
+
+===== Sides =====
+
+### 1. Ankh-Morpork Power Players
+1. The Patrician's Office (We don't rule, we... administrate chaos)
+2. The Guild Collective (Thieves, Assassins, and Bakers United)
+3. The City Watch (Crime stays within reasonable limits)
+4. The Unseen University (Magic, custard, and academic politics)
+5. The Ankh-Morpork Times (Truth, lies, and carefully worded retractions)
+6. The Undead Rights League (We demand night-time voting hours!)
+
+### 2. Neighboring Nations
+1. The Agatean Empire (Where paperwork is a martial art)
+2. Klatch (Sand, swords, and sophisticated coffee culture)
+3. Uberwald (Vampires, werewolves, and democracy-resistant nobles)
+4. The Counterweight Continent (Precision, porcelain, and economic warfare)
+5. Lancre (Witches, sheep, and suspiciously sentient landscapes)
+6. Djelibeybi (Pyramids, camels, and time-looping pharaohs)
+
+### 3. Cultural/Racial Factions
+1. The Dwarven Low King (Mining rights or bloodshed - your choice)
+2. Troll Tribes (Silicon-based philosophers with diamond economies)
+3. The Nac Mac Feegle (Nae king! Nae quin! Just productive chaos!)
+4. Golem Kind (We will have workers' rights (quietly but firmly))
+5. Igors United (Thpare partth for all!)
+6. The Seamstress Guild (It's about textile economics. Mostly.)
+
+### 4. Philosophical Movements
+1. The History Monks (Editing time since forever)
+2. The Omnian Quisition (Now with 60% less torture!)
+3. The Smoking Gnu (Revolutionaries with terrible pamphlets)
+4. The Dark Clerks (Vetinari's quiet problem-solvers)
+5. The Fresh Start Club (Vampires/werewolves in recovery)
+6. The Deep Downers (Dwarven traditionalists with pickaxe opinions)
+
+### 5. Economic Powers
+1. The Royal Bank of Ankh-Morpork (Moist's pyramid of trust)
+2. The Clacks Oligarchy (Information is money - literally)
+3. The Alchemists' Cartel (Our explosions are PROFESSIONAL)
+4. The Dwarf Bread Mafia (Weaponized baking at its finest)
+5. The Uberwald Timber Consortium (Vampires love sustainable forestry)
+6. The Guild of Merchants (Free trade (with certain fees))
+
+### 6. Cosmic Forces
+1. The Auditors of Reality (Remove all irregularities (especially color))
+2. The Gods of Discworld (Running on belief and bad temper)
+3. The Dungeon Dimensions (Where geometry goes to die)
+4. The Narrativium Institute (Your story was due yesterday)
+5. Death's Household (DON'T MIND US, JUST MAINTAINING COSMIC BALANCE)
+6. The Fifth Elephant Conspiracy (We don't talk about that. Ever.)
+
+===== Twists =====
+
+### 1. Bureaucratic Nightmares
+1. The Patrician Knows (All plans were already accounted for in his 5-year scheme)
+2. Guild Licensing Issues (Your crime isn't illegal... just unlicensed)
+3. Paperwork Avalanche (A missing form brings everything crashing down)
+4. Unexpected Audit (The Taxman cometh... with golems)
+5. Equal Rites Violation (You've offended the Dwarven Feminists)
+6. Ankh-Morpork Permitting (The bridge toll includes your firstborn)
+
+### 2. Magical Mishaps
+1. Hex Has Opinions (The UU computer rewrites reality... poorly)
+2. Narrativium Backlash (You're suddenly in a fairy tale)
+3. The Luggage Chooses a New Owner (It likes them better)
+4. Rincewind's Luck (The coward survives... you don't)
+5. Summoning Dark Escape (It's in someone's head now)
+6. Living Spell Infection (Your shoes keep casting Grease)
+
+### 3. Social Disasters
+1. Nanny Ogg Sings (The song will never leave your mind)
+2. CMOT Dibbler Testifies (Against you, for profit)
+3. Feegle Intervention (They're helping... with theft and headbutts)
+4. Vimes' Bad Day (He's not in the mood for nonsense)
+5. Gaspode's Big Mouth (The talking dog spills ALL secrets)
+6. The Truth Gets Out (Via the Ankh-Morpork Times, with pictures)
+
+### 4. Economic Terrors
+1. Bank of Ankh-Morpork Calls Your Loan (With golem enforcers)
+2. The Post Office Wants Its Stamp Back (Moist is VERY persuasive)
+3. Dwarven Gold Standard Collapses (All coins are now lead)
+4. Guild Price War (Assassins undercutting each other)
+5. Inn-Sewer-Ants (Your insurance doesn't cover THIS)
+6. The Cheese Market Crashes (Literally. With wagons.)
+
+### 5. Existential Crises
+1. Death Takes an Interest (Personally. With small talk.)
+2. You Meet Your Narrator (And they're bored with your story)
+3. Auditors Notice You (They vote to delete your irregularities)
+4. Quantum Weather Butterfly Escapes (It's Tuesday AND Friday now)
+5. The Dungeon Dimensions Leak (Geometry stops working properly)
+6. You Remember the Fifth Elephant (And wish you hadn't)
+
+### 6. Physical Comedy
+1. The Cabbage Connection (All roads lead back to cabbages)
+2. Unexpected Werewolf (Someone forgot their calendar)
+3. Golem Uprising (They want weekends off)
+4. Detritus Misunderstands (He thinks subtle means hit harder)
+5. Nobby Gets Romantic (The horror... the horror...)
+6. The Bursar is Off His Pills (And now everyone is a frog)
+
+===== Ships =====
+
+### 1. Watercraft
+1. Ankh-Morpork River Barges – You can walk across them... if you dare
+2. The Queen Molly – Nanny Ogg's luxury houseboat
+3. Dwarven Submersibles – We call it 'The Dark Inge' for a reason
+4. Piratical Cheese Ships – The Curdle of the River
+5. The Floating Alchemist – Half lab, half timebomb
+6. Golem-Powered Ferries – No tipping please - we're literal
+
+### 2. Land Vehicles
+1. The Post Office's Mail Coaches – Now with 200% more armed guards
+2. Dibbler's Pie Cart – Mobile food poisoning unit
+3. Golem-Drawn Wagons – No rest stops needed
+4. Leonard of Quirm's Land Yacht – Works perfectly... in theory
+5. The Smoking Gnu's Rebellion Wagon – Complete with protest pamphlets
+6. Troll-Owned Wheelbarrows – For legitimate mining purposes
+
+### 3. Mounts
+1. Binky – Death's loyal, reality-bending steed
+2. Greebo (Temporary Mount) – Why is the saddle bleeding?
+3. The Librarian – Not technically a mount... unless you're desperate
+4. Klatchian Racing Camels – They spit, they bite, they keep time
+5. Zombie Horses – The only steed that improves with age
+6. Nanny Ogg's Catapult – It's not a mount, it's an 'alternative transport system'
+
+### 4. Airborne Conveyances
+1. The Kite – Leonard's controlled falling device
+2. Wizard Staff Airlines – Broomstick travel for the modern mage
+3. Hex's Experimental Balloon – Filled with existential dread
+4. Dragon-Ridden Sky Chariots – When you absolutely need to be dramatic
+5. Feegle Bird Formation – They won't carry you, but they'll shout encouragement
+6. The Luggage – It flies when sufficiently motivated
+
+### 5. Guild-Approved Transport
+1. Assassins' Guild Silent Coaches – Soundproofed for your convenience
+2. Thieves' Guild Escape Tunnels – Now with 50% fewer dead ends
+3. Fools' Guild Unicycle Brigade – Honking their way to victory
+4. Seamstresses' Discretionary Sedans – Velvet curtains included
+5. Alchemists' Rocket Sleds – One-time use only
+6. Watch Patrol Wagons – Now with added Piecemaker mount
+
+### 6. Metaphorical Vehicles
+1. The Clacks System – Information travels faster than light
+2. Narrativium Express – Next stop: Plot Resolution
+3. The Dehydrated Ocean – Just add water... carefully
+4. The Fifth Elephant – Mythical transport for legendary journeys
+5. The Summoning Dark – It'll take you places... dark places
+6. The Procrastinator – You'll get there... eventually
+
+===== Folk =====
+
+### 1. Ankh-Morpork Citizenry
+1. The Aristocracy – We don't read the 'poor' sections of the Times
+2. Guild Middle Class – Licensed to steal/murder/sell sausages
+3. Watchmen – Technically working class, functionally city therapists
+4. The Street-Level Entrepreneurial – Dibbler's special meat distributors
+5. The Invisibly Poor – We'd notice them if they could afford to riot
+6. The Undead – Voting bloc since the 'Equal Rights for Not-Alive' bill
+
+### 2. Ethnic Groups
+1. Dwarfs – We're not short, we're concentrated
+2. Trolls – Silicon-based lifeforms with diamond tax issues
+3. Werewolves – Moon's just a scheduling problem
+4. Igors – It'th not theft if the body wathn't uthting it
+5. Nac Mac Feegle – Legally distinct from smurfs. Very distinct
+6. The Golem Kind – We don't unionize... yet
+
+### 3. Professional Castes
+1. Assassins – Our graduation ceremonies have such lovely flowers
+2. Thieves – Stealing is wrong. Unlicensed stealing is illegal
+3. Alchemists – Our insurance premiums are... explosive
+4. Seamstresses – It's a textile guild. Mostly
+5. Fools – Honk if you understand socioeconomic satire
+6. Postmen – Neither rain nor snow nor eldritch horrors..
+
+### 4. Rural Hierarchy
+1. The Witch – We don't believe in her. We just do what she says
+2. The Mayor – Mostly handles ribbon-cutting and blame-taking
+3. The Smith – Also the dentist. Also the vet. Also slightly magical
+4. The Suspiciously Rich Farmer – Turnips? Oh yes, just turnips..
+5. The Village Idiot – Job security since forever
+6. The Sheep – Unaware they're the real power structure
+
+### 5. Academic Classes
+1. Archchancellor – Elected by not-dying
+2. Senior Faculty – Specialists in not changing anything
+3. Postgrads – Hex whisperers with caffeine deficiencies
+4. Freshmen – Survival rate: 60%. Odds improve if you can run fast
+5. The Librarian – Ook = tenure for life
+6. Bursar – Officially sane thrice weekly
+
+### 6. Cosmological Beings
+1. Auditors of Reality (Death to individuality – literally)
+2. Gods – Belief-powered startups
+3. Anthropomorphic Personifications – Death, Time, and that one intern, Taxes
+4. Narrativium Entities – Heroes, villains, and plucky sidekicks
+5. Things from the Dungeon Dimensions – Tentacle-based upper management
+6. The Fifth Elephant Crowd – We don't talk about them. They're... extra
+
+===== Magic =====
+
+### 1. Unseen University Spells
+1. The Rite of AshkEnte (Summons Death for awkward chats)
+2. The Squiggly Curse (Makes words wriggle off the page)
+3. Ponder’s Probability Hex (Makes unlikely things certain—like socks always vanishing)
+4. The Invisible Binding (Traps victim in a chair until tea is served)
+5. The Spell of the Spells (A spell that casts other spells… poorly)
+6. The Ultimate Rejection (Makes a wizard’s hat reject the wearer forever)
+
+### 2. Witch Magic
+1. The Borrowing (See through an animal’s eyes—side effects may include feathers)
+2. The Shove (A nudge of will—makes doors slam, pies drop, bullies trip)
+3. The Dried Frog Pills Effect (Not magic, but everyone acts like it is)
+4. The Cackle Geas (Once heard, never forgotten—haunts dreams)
+5. The Second Thoughts Spell (Know what someone will say before they do)
+6. The Broomstick Rebuke (Makes a broom follow you home, nagging)
+
+### 3. Divine Interventions
+1. The Answered Prayer (Granted literally—be careful what you wish for)
+2. The Small God’s Bargain (Gain power if you spread the word… or else)
+3. The Prophetic Dream (Vague, confusing, and arrives at 3 AM)
+4. The Miracle Tax (Every divine favor comes with paperwork)
+5. The Holy Geas (You must complete a quest—no snacks allowed)
+6. The Atheist’s Curse (Gods definitely don’t mess with you… probably)
+
+### 4. Folk Magic
+1. The Nail-Clipping Hex (Bury someone’s clippings to give them bad luck)
+2. The Cow’s Approval (If a cow licks you, good fortune follows)
+3. The Threshold Spell (A well-swept doorstep keeps evil out—mostly)
+4. The Love Spoon Charm (Carve right, find love; carve wrong, find bees)
+5. The Dwarf’s Oath (Swear on stone—break it, and the stone remembers)
+6. The Shepherd’s Warning (If the hills echo oddly, don’t ask why)
+
+### 5. Dark & Forbidden Magic
+1. The Necrotelicomnicon’s Invocation (Summons things that should not be)
+2. The Quantum Weather Spell (Makes it rain frogs somewhere)
+3. The Banana Skin Curse (Every step risks slapstick disaster)
+4. The Mirror of Souls (Traps reflections—they get impatient)
+5. The Geas of Pedantry (Victim must correct grammar or combust)
+6. The Eighth Son’s Birthright (Accidental wizardry—chaos included)
+
+### 6. Magical Mishaps
+1. The Invisible Unicorn Summoning (You’ll never know if it worked)
+2. The Spell of Temporary Immortality (Lasts exactly 10 seconds)
+3. The Ankh-Morpork Postal Curse (Letters follow you forever)
+4. The Familiar’s Revenge (Cats now demand contractual negotiations)
+5. The Misplaced Metaphor (Suddenly literally on thin ice)
+6. The Librarian’s Fine (Ook = overdue book penalties hurt)
+
+===== Vibes =====
+
+### 1. Ankh-Morpork
+1. Damp cobbles (eternally slick with dubious moisture)
+2. Overstuffed paperwork (Patrician-approved bureaucracy)
+3. Boiled cabbage air (permeates every street)
+4. Faded guild crests (peeling off ancient brickwork)
+5. Rusty nail collections (Detritus’ forensic evidence)
+6. The smell of burnt coffee (Watchhouse staple)
+
+### 2. Unseen University
+1. Sentient books (bite if mishandled)
+2. Stained lecture robes (mostly gravy, some magic)
+3. Squeaky chalk (writes equations that watch back)
+4. Hex’s clicking pipes (steam-powered omniscience)
+5. Overcooked custard (served with existential dread)
+6. Frog-shaped paperweights (the Bursar approves)
+
+### 3. Lancre
+1. Granny’s cracked teacup (I know where it’s been)
+2. Nanny’s banjo (plays itself when drunk)
+3. Sheepaintings (bad art with occult side effects)
+4. Dried frog pills (for special headaches)
+5. Tiffany’s invisible hat (practical and stubborn)
+6. Greebo’s fur (matted with blood and pride)
+
+### 4. The Agatean Empire
+1. Lacquered silence (walls have ears, floors have spies)
+2. Paper lanterns (lit with captured sunlight)
+3. Tea ceremonies (rigid as knife fights)
+4. Gold-leafed bureaucracy (forms in triplicate)
+5. Jade statues (slightly judgmental)
+6. The smell of lychees (and subtle treason)
+
+### 5. Dwarven Culture
+1. Glo-glows (fungal lighting, faintly damp)
+2. Rune-carved axes (for mining and poetry)
+3. Beard beads (clink like distant pickaxes)
+4. Ironbread (edible, barely)
+5. Copper smell (the scent of a shared hoard)
+6. Too many pockets (all filled with gravel)
+
+### 6. The Dungeon Dimensions
+1. Non-Euclidean angles (staircases to nowhere)
+2. Whispers in octarine (the eighth color, wrong)
+3. Tentacle shadows (always one more than counted)
+4. Glass orbs (contain tiny screaming universes)
+5. The smell of raw math (fractions have teeth)
+6. Unseen wings (rustling just behind you)
+
+===== Plot =====
+
+### 1. THE INCITING INCIDENT
+1. [LUGGAGE] goes missing with [IMPORTANT PERSON] inside, last seen heading toward [DANGEROUS LOCATION]
+2. [PATRICIAN] tasks [UNLUCKY HERO] with solving [RIDICULOUS PROBLEM] (e.g., “Why are the rats singing?”)
+3. [WIZARD] accidentally turns [SELF/OBJECT] into [EMBARRASSING THING] while researching [COMPLETELY UNRELATED SPELL]
+4. [CLUELESS TOURIST] stumbles into [ANKH-MORPORK], carrying [MYSTERY ITEM] that [EVERYONE WANTS]
+5. [DWARF/GOBLIN/TROLL] demands equal rights, sparking [HILARIOUSLY MISGUIDED RIOT]
+6. [DEATH] shows up for [WRONG PERSON], who refuses to go, leading to [EXISTENTIAL CHAOS]
+
+### 2. THE CHAOS MULTIPLIES
+1. [NOBBY NOBS] gets mistaken for [NOBLEMAN], immediately starts [EMBEZZLING/ORDERING FANCY HATS]
+2. [WITCH] realizes the “curse” she’s investigating is actually just [BAD ADMINISTRATION]
+3. [ALIEN CONCEPT] (e.g., “Fire Insurance”) arrives in [CITY], causing [PANICKED SPECULATION]
+4. [RIDICULOUS NEW LAW] is passed (e.g., “All bread must be square”), enforced by [OVERZEALOUS CLERK]
+5. [INEFFABLE BUREAUCRACY] loses [HERO’S PAPERWORK], stranding them in [UNWANTED ROLE]
+6. [SENTIENT CHEESE] becomes mayor of [SMALL VILLAGE], runs on platform of “More Cheese”
+
+### 3. THE UNLIKELY INVESTIGATION
+1. [CMOT DIBBLER] sells [QUESTIONABLE PRODUCT] linked to [CRIME WAVE]
+2. [LIBRARIAN] (Ook!) helps research [ANCIENT MYSTERY], if bribed with [BANANAS]
+3. [GUARDS] “investigate” by sitting in [PUB], waiting for culprit to [BOAST LOUDLY]
+4. [WIZARD] insists problem is “quantum,” explains nothing, charges [FEE]
+5. [WEREWOLF] detective sniffs out [CLUE], but only if [NOBODY MENTIONS THE WORD “BONE”]
+6. [HISTORICAL REENACTMENT] gets out of hand, becomes [ACTUAL BATTLE]
+
+### 4. THE REVELATION
+1. [VILLAIN] is just [MISUNDERSTOOD MIDDLE MANAGER] trying to meet [UNREASONABLE QUOTA]
+2. [ANCIENT PROPHECY] was actually [SHOPPING LIST/MISHEARD SONG LYRIC]
+3. [MAGIC ITEM] is revealed to be [FAKE/PLAIN OLD ROCK] sold by [CHARLATAN]
+4. [ENTIRE CRISIS] was caused by [ONE STUBBORN PERSON] refusing to [APOLOGIZE/ADMIT ERROR]
+5. [GODS] were betting on outcome, now demand [HERO] settle their [BAR TAB]
+6. [DEATH] shows up, sighs, says “THIS IS ALL VERY SILLY,” and leaves
+
+### 5. THE CLIMACTIC MESS
+1. [RIOT] breaks out over [COMPLETELY PETTY ISSUE] (e.g., “Short vs. Tall Ladders”)
+2. [HERO] must give [IMPROMPTU SPEECH] to distract [MOB] while [SOMEONE FINDS A LADDER]
+3. [WIZARD DUEL] escalates into [FIREWORK DISPLAY/UNINTENTIONAL FASHION SHOW]
+4. [ECONOMIC CRISIS] solved via [CUNNING PLAN] involving [FALSE MUSTACHES/LEGAL LOOPHOLE]
+5. [GIANT THING] (e.g., Dragon, Troll, Opera Singer) appears, demands [TAX EXEMPTIONS]
+6. [PATRICIAN] solves everything with [ONE WELL-PLACED SENTENCE], then charges [HERO] for “consultation”
+
+### 6. THE AFTERMATH
+1. [HERO] gets [MEDAL/UNPAID BILL], retires to [UNLIKELY NEW CAREER]
+2. [NEW LAW] is passed to prevent recurrence, immediately causes [NEW PROBLEM]
+3. [BOOK] is written about events, becomes [WILDLY INACCURATE BESTSELLER]
+4. [DEATH] returns to say “[WELL DONE], FOR A HUMAN,” then [TIPS HAT]
+5. [CLUELESS TOURIST] leaves, takes [SOMETHING IMPORTANT] as “souvenir”
+6. [EVERYONE] goes back to [NORMAL LIFE], until [NEXT BOOK]

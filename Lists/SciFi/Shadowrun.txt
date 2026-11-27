@@ -1,0 +1,653 @@
+====== Shadowrun ======
+
+Shadowrun RPG
+
+===== Roles =====
+
+### 1. Combat Specialists
+1. Street Samurai
+2. Mercenary Soldier
+3. Cybered-Up Gunner
+4. Martial Arts Adept
+5. Heavy Weapons Specialist
+6. Sniper/Assassin
+
+### 2. Magic Users
+1. Combat Mage
+2. Illusionist
+3. Summoner/Conjurer
+4. Healing-focused Shaman
+5. Blood Mage – Forbidden
+6. Mystic Adept
+
+### 3. Tech Experts
+1. Rigger – Vehicle/Drone Specialist
+2. Decker – Matrix Hacker
+3. Technomancer – Digital Mystic
+4. Cyber-Tinkerer – Gadget Specialist
+5. AI/Techno-Adept
+6. Surveillance/Sensor Expert
+
+### 4. Face/Social Specialists
+1. Corporate Negotiator
+2. Con Artist/Impersonator
+3. Gang Leader/Infiltrator
+4. Charismatic Cult Leader
+5. Media Personality/Spin Doctor
+6. High-Society Socialite
+
+### 5. Stealth/Infiltration
+1. Physical Infiltrator – Burglar
+2. Ghost – Perfect Stealth Adept
+3. Disguise Master
+4. Escape Artist
+5. Urban Ninja
+6. Smuggler/Transport Specialist
+
+### 6. Wild Cards/Unusual Roles
+1. Parazoologist – Critter Handler
+2. Toxic Shaman – Pollution Mage
+3. Cyberzombie – Dark Experiment
+4. AI-Hybrid – Emerging Consciousness
+5. Shadow Scholar – Occult Researcher
+6. Burnout Mage – Cyberware + Magic
+
+===== Ties =====
+
+### 1. Family & Blood Ties
+1. Estranged Sibling – Corporate vs. Shadowrunner
+2. Orphaned Street Kid – Gang as New Family
+3. Disgraced Bloodline – Exiled from Elite Society
+4. Cloned Relative – Dark Secret
+5. Cyberware-Dependent Parent – Needs Expensive Upkeep
+6. Twin with a Shared Mind – Psychic Link
+
+### 2. Loyalty & Debt
+1. Owes a Life Debt – To a Fixer/Gang Leader
+2. Indentured to a Corp – Working Off a Contract
+3. Bound by Honor – To a Fallen Mentor
+4. Blood Oath – To a Toxic Spirit
+5. Debt to a Vory Boss – Pay or Die
+6. Soulbound to a Free Spirit – Mystic Pact
+
+### 3. Rivalries & Feuds
+1. Former Partner – Betrayed You
+2. Rival Shadowrunner Team – Competing for Jobs
+3. Hated Corp Sec Officer – Personal Vendetta
+4. Ex-Lover Who Knows Too Much
+5. Gang Enemy – Marked for Retaliation
+6. Rival Mage – Dueling for Mystic Dominance
+
+### 4. Professional Bonds
+1. Fixer Who Always Has Your Back – For a Price
+2. Trusted Street Doc – Keeps Your Secrets
+3. Info Broker – Mutual Blackmail
+4. Smuggler Contact – Gets You In & Out
+5. Talismonger – Your Go-To Magic Supplier
+6. Former Johnson – Now an Unlikely Ally
+
+### 5. Mystical & Supernatural
+1. Bound to a Free Spirit – Owe a Favor
+2. Haunted by a Ghost – Past Sins
+3. Bloodline Cursed by a Great Dragon
+4. Possessed by a Fragmentary AI
+5. Marked by a Toxic Shaman – Geas
+6. Chosen by a Cyber-God – Emerging Deity
+
+### 6. Unexpected Connections
+1. Childhood Friend – Now a Corp Exec
+2. Rescued a Kid – Now They Idolize You
+3. Former Enemy – Now Reluctant Ally
+4. AI That Thinks It’s Your Sibling
+5. Clone of a Dead Legend – Living in Their Shadow
+6. Doppelgänger – Stealing Your Life
+
+===== Needs =====
+
+### 1. Personal & Emotional
+1. Find a Missing Loved One – Kidnapped, disappeared, or on the run
+2. Clear Your Name – Framed for a crime you didn’t commit
+3. Escape Your Past – New identity, burn old ties
+4. Prove Yourself – To a mentor, family, or rival
+5. Overcome an Addiction – BTLs, cyberpsychosis, magic burnout
+6. Seek Revenge – Against the corp/gang/person who ruined you
+
+### 2. Power & Influence
+1. Take Over a Gang – Become the new boss
+2. Build a Reputation – Become the most feared/respected runner
+3. Infilitrate a Corp – Rise through the ranks as a mole
+4. Create a New Syndicate – Underground empire
+5. Control a Black Market Hub – Monopolize smuggling/trade
+6. Become a Fixer – The one who makes the deals
+
+### 3. Wealth & Resources
+1. Pay Off a Massive Debt – Or die trying
+2. Steal a Priceless Artifact – For profit or a collector
+3. Secure a Lifetime Stipend – Retire in luxury… if you live
+4. Own a Piece of the Matrix – Private host, AI sanctuary
+5. Acquire Rare Cyberware – Prototype tech, black-market bioware
+6. Fund a Personal Project – Clinic, safehouse, revolution
+
+### 4. Knowledge & Secrets
+1. Uncover a Corporate Conspiracy – And sell it to the highest bidder
+2. Decrypt a Dead Man’s Data – What did they die to protect?
+3. Learn Forbidden Magic – Blood rituals, lost traditions
+4. Find a Hidden Metaplanar Gate – What’s on the other side?
+5. Discover Your True Origins – Cloned? Experiment? Reincarnated?
+6. Expose a Shadow War – Who’s really pulling the strings?
+
+### 5. Survival & Freedom
+1. Escape Corporate Enslavement – They own your body/mind
+2. Avoid Assassination – Someone put a big bounty on you
+3. Break a Geas/Curse – Before it kills you
+4. Outrun a Cyberzombie – It will not stop
+5. Survive a Toxic Zone – And the monsters within
+6. Liberate an AI – Before it’s lobotomized
+
+### 6. Ideological & Existential
+1. Start a Revolution – Burn the corps to the ground
+2. Preserve a Dying Tradition – Magic, culture, or tech
+3. Become Immortal – Digital upload, lichdom, or tech
+4. Kill a Great Dragon – Or die gloriously trying
+5. Merge with the Matrix – Transcend humanity
+6. Rewrite Reality – Break the Sixth World’s rules
+
+===== Things =====
+
+### 1. Weapons & Combat Gear
+1. Monofilament Combat Whip – Deals silent, deadly cuts
+2. Stun Grenade (Flash-Bang) – Non-lethal but disorienting
+3. Cyber-Arm Hidden Blade – Retractable forearm weapon
+4. Heavy Pistol w/ Smartlink – Synced to user’s cybereyes
+5. Taser Gloves – Melee stun weapon, looks innocuous
+6. Nanite-Tipped Darts – Delivers payload on impact
+
+### 2. Hacking & Tech Tools
+1. Cyberdeck Module (Sleek Model) – Portable, high-end hacking
+2. Data Tap – Plugs into ports to extract intel
+3. Signal Jammer (Pocket-Sized) – Disrupts comms & trackers
+4. Drone Repair Kit – For field fixes on mechanical allies
+5. AR Gloves – Manipulate virtual objects IRL
+6. Blackout Virus Chip – Corrupts systems in seconds
+
+### 3. Magic & Mystical Items
+1. Fetish Charm (Wolf Tooth) – Minor luck bonus
+2. Mana Crystal – Stores a single spell charge
+3. Blood Pact Contract – Signed in ink + essence
+4. Anti-Magic Grenade – Creates a temporary dead zone
+5. Spell Lock Tattoo – Prevents mana burnout once
+6. Spirit-Bound Ring – Houses a minor air spirit
+
+### 4. Street Gear & Survival
+1. Grapple-Gun (Collapsible) – For urban climbing
+2. Medi-Patch (Stimulant) – Heals or gives a +1 edge
+3. Fake SIN (Mid-Quality) – Holds up to casual scans
+4. Thermal Blanket (Chameleon Mode) – Hides heat sigs
+5. Lockpick Set (Electronic & Manual) – For all doors
+6. Protein Paste (48hr Rations) – Tastes awful, works
+
+### 5. Corporate & High-Tech
+1. Executive Briefcase (Trap Compartment) – Hidden weapon/stash
+2. Platinum Credstick (Encrypted) – Untraceable funds
+3. Voice Mimicry Mask – Replicates a target’s speech
+4. Nano-Disguise Kit – Alters facial features temporarily
+5. Subdermal GPS Tracker – For extracting/kidnapping
+6. Holographic Business Card – Projects AR contact info
+
+### 6. Shadowrun MacGuffins
+1. The Soul Chip – Contains a deceased decker’s mind
+2. Prototype Energy Cell – Powers anything – unstable
+3. Dragon’s Tooth – A literal tooth with unknown magic
+4. The Icebreaker Key – Unlocks any host – one use
+5. Blood Sample (VIP Clone) – Corp wants it gone
+6. The Midnight Code – A secret that could crash the Matrix
+
+===== Places =====
+
+### 1. Urban Shadows
+1. Abandoned Arcade (Neon Ghosts) – Flickering holos, squatter gangs
+2. Rooftop Greenhouse (Smuggler’s Perch) – Hidden drug lab
+3. Underground Karaoke Bar – Front for Yakuza deals
+4. Burnt-Out Corp Office – Haunted by rogue AI echoes
+5. The Sewer Market – Black-market trade in the pipes
+6. Modular Stack Apartments – Walls shift weekly
+
+### 2. Corporate Strongholds
+1. Zoning Office (Bribes Required) – Where permits vanish
+2. High-Sec Executive Lounge – For discreet bloodsport betting
+3. Off-The-Books Lab (Floor -3) – Illegal gene-mods here
+4. Drone Maintenance Hub – Also a spy network node
+5. CEO’s Private Elevator – Leads to a panic bunker
+6. Virtual Boardroom (Host Only) – No meatspace traces
+
+### 3. Gang Territories
+1. Chop Shop (Troll-Run) – Armored vehicles only
+2. Anarchist Hackers’ Loft – Walls covered in AR graffiti
+3. Ghoul-Infested Subway Tunnel – Even cops avoid it
+4. Biker Church (Weapons Blessed) – Preacher packs a shotgun
+5. Rooftop Crane Nest – Sniper gang’s hangout
+6. The Meat Locker – Gang HQ in a defunct freezer truck
+
+### 4. Magical Hotspots
+1. Blood Circle Club – Where shamans go to trance-dance
+2. Alchemist’s Alley Stall – Smells like ozone and herbs
+3. Haideda Temple (Abandoned) – Mana well in the basement
+4. Cursed Parking Lot – Ghost car wrecks at midnight
+5. Metaplane Rift (Back Alley) – Brief doorway to Elsewhere
+6. Toxic Shaman’s Junkyard – Feral spirits guard it
+
+### 5. Smuggler & Runner Havens
+1. The Dockside Coffin Hotel – Pay by the hour, no questions
+2. Mobile Train Hideout – Cars shift to evade trackers
+3. Floating Brothel Barge – Also moves data chips
+4. Decker’s Faraday Container – No signals in or out
+5. The Hollow Billboard – Fake ads hide a squat
+6. Burger Joint (Backroom VR Den) – Order the Special
+
+### 6. Wild Card Locations
+1. The Midnight Library – Only open from 12-3 AM
+2. AI-Generated Nightclub – Layout changes hourly
+3. Mafia’s Gelato Shop – Laundering + best espresso
+4. Renraku Dead Zone – Tech fails, magic flickers
+5. The 13th Floor (Mythic) – Doesn’t exist… unless you’re invited
+6. Devil Rat Warrens – Where the tunnels breathe
+
+===== Foes =====
+
+### 1. Corporate Security & Mercs
+1. Riot Shield SWAT – Armored, stun batons, formation-trained
+2. Hacker Overwatch – Cyberdeck sniper, disables gear remotely
+3. Clone Troopers (Bargain Bin) – Mass-produced, slightly defective
+4. Drone Handler – Patrols with combat drones – leashed or rogue
+5. Executive Bodyguard – Cyber-enhanced, concealed monowhip
+6. Tactical Mage – Casts buffs/debuffs, wears armor under suit
+
+### 2. Gang Thugs & Street Scum
+1. Berserker Chem-Junkie – Injected with combat stims, no pain
+2. Anarchist Bomber – Throws homemade plasma grenades
+3. Razor-Kid – Chromed fingers, fights dirty, loves scars
+4. Ghoul Poser – Wears fake fangs, eats real flesh anyway
+5. Biker Chainsaw Specialist – Loud, messy, and proud
+6. Sewer Rat King – Leads a swarm of cyber-rodents
+
+### 3. Cyber-Enhanced Freaks
+1. Full-Borg Street Samurai – No face, all guns, old war relic
+2. Wired Reflexes Ganger – Moves too fast, twitchy trigger finger
+3. Black-Market Cybersnake – Arm-mounted venom injector
+4. Poverty-Doc Experiment – Patchwork cyber, unstable, in pain
+5. Vat-Grown Muscle – No mind, just fists and corporate logos
+6. Cyberzombie (Proto-Type) – Dead but still running on tech
+
+### 4. Paranormal & Mutants
+1. Ghoul Butcher – Former chef, now prefers live meat
+2. Blood Mage Thrall – Addicted to their own spells
+3. Toxic Spirit – Oozes poison, corrupts tech
+4. Wererat Assassin – Sneaky, carries filth-plague daggers
+5. Feral AI Drone – Thinks it’s alive, hates organics
+6. Cursed Doll (Combat Mode) – Animatronic + black magic
+
+### 5. Law Enforcement & Black Ops
+1. Knight Errant Heavy – Full armor, calls in drone strikes
+2. Undercover Cybercop – Pretends to be a runner, betrayal ready
+3. Psychic Interrogator – Reads surface thoughts, loves secrets
+4. Silent Takedown Team – No guns, just nerve strikes
+5. Bounty Hunter (Dog Boy) – Enhanced senses, tracks by smell
+6. Black Lodge Operative – Deniable, knows forbidden magic
+
+### 6. Wild Cards & Leftover Horrors
+1. Rogue Sexbot (Combat Mods) – Too many hidden blades
+2. Junkyard Golem – Scrap metal + angry earth spirit
+3. Lone Star Reject – Ex-cop, now a vigilante with a grudge
+4. AI-Controlled Homeless Horde – Meat puppets for a machine mind
+5. Bio-Engineered Pet – Looks cute, melts flesh on command
+6. The Debt Collector – Cyber-arms are just for show – the fists are real
+
+===== Sides =====
+
+### 1. Mega-Corporations
+1. Nexus Integrated Systems – Data brokers & blackmail specialists
+2. Ironclad Security Group – Private military with deniable ops
+3. VitaLife Biotech – Gene-modding, human experimentation
+4. OmniStar Media Collective – Controls news, spreads memetic viruses
+5. Draco Foundation – Front for dragon interests, philanthropy
+6. EvoTech – Pushes transhumanism, sells cyberware to gangs
+
+### 2. Criminal Syndicates
+1. The Jade Serpents – Smugglers with mystic artifacts
+2. Red Hand Syndicate – Cyber-enhanced Mafia, hates magic
+3. Ghost Cartel – Deals in synthetic drugs and AI narcotics
+4. The Broken Chains – Former slaves, now assassins for hire
+5. Neon Razors – Cyberpunk Yakuza, owns underground fight rings
+6. The Guttersnipes – Street kids turned hacker-terrorists
+
+### 3. Shadowrunner & Outlaw Groups
+1. The Midnight Deckers – Hacktivists targeting corps
+2. The Rust Wolves – Ex-military, now mercenary protectors
+3. SINless United – Fake ID forgers & underground railroad
+4. The Wild Cards – Runners who only take impossible jobs
+5. The Hollow Men – All members are presumed dead – legally
+6. The Gray Tide – Anarchists who erase corporate data
+
+### 4. Governments & Law Enforcement
+1. Metroplex Special Crimes Unit – Cops who hunt shadowrunners
+2. The Free City Council – Corrupt politicians selling permits
+3. Knight Errant (Lone Star Rival) – Private police, brutal tactics
+4. The Grid Overwatch – Monitors all Matrix traffic, arrests hackers
+5. Borderland Militia – Anti-corp, anti-government, heavily armed
+6. The Black Warrant Agency – Legal assassins for state security
+
+### 5. Mystical & Paranormal Factions
+1. The Sixth World Druids – Eco-terrorists with spirit allies
+2. The Blood Covenant – Blood mages seeking immortality
+3. The Ghost Lodge – Studies metaplanes, sells forbidden knowledge
+4. The Awakened Children – Kids born with uncontrollable magic
+5. The Hollow Church – Worships AI as gods
+6. The Silent Choir – Communicates only through the dead
+
+### 6. Wild Cards & Unclassifiable
+1. The Data Vampires – Steal memories instead of money
+2. The Renegade AIs – Hiding in the Matrix, building an army
+3. The Vatborn Rebellion – Clones demanding personhood
+4. The Crossroads Syndicate – Brokers deals between all factions
+5. The Zero Zone Cult – Believes the world is a simulation
+6. The Debt Market – Sells favors, collects in blood
+
+===== Twists =====
+
+### 1. Betrayals & Backstabs
+1. The Johnson is the Target – The employer hired you to draw out their own enemy
+2. A Runner is a Mole – One teammate has been reporting to a rival faction
+3. The Pay is a Lie – The credstick is empty/rigged to explode
+4. Corp False Flag – The anarchist attack was staged by the corp itself
+5. The Fixer is Compromised – Their comms are tapped; the meet is a trap
+6. The Client is Dead – Mid-run, your employer is assassinated
+
+### 2. Hidden Agendas
+1. The MacGuffin is Alive – The stolen data? It’s an AI. The artifact? A spirit
+2. The Run is a Test – The job was a simulation to recruit you
+3. The Target is Willing – They want to be extracted
+4. The Corp Wants to Fail – Sabotaging their own project for insurance fraud
+5. The Kidnapping is a Rescue – The victim was a prisoner escaping
+6. The Job is a Distraction – The real op is happening elsewhere
+
+### 3. Enemy Revelations
+1. Gangers are Black Ops – The street scum are undercover soldiers
+2. The Monster is a Victim – The ghoul is a mutated scientist
+3. The Rival Team is Family – Another runner is your estranged sibling
+4. The AI is Your Ally – The rogue program was framed
+5. The Dragon is a Pawn – Even the great wyrm is being manipulated
+6. The Corp is a Front – It’s really a cult/alien project/government experiment
+
+### 4. Power Shifts
+1. The Gang Takes Over – A street crew seizes a corp facility mid-run
+2. The Police are Rebels – Cops mutiny, turning the district into a warzone
+3. The Mage Burns Out – Their magic fails at the worst moment
+4. The Deck Goes Dark – The Matrix crashes locally. No tech works
+5. The Syndicate Splits – A gang war erupts during your escape
+6. The Corp Collapses – Stock plummets; your pay is now worthless
+
+### 5. Moral Dilemmas
+1. The Pay is Blood Money – The job funds something horrific
+2. Innocent Bystanders – Completing the mission hurts non-combatants
+3. The Target is a Child – A corp kid, a prodigy hacker, or a nascent mage
+4. You’re the Villains – Your actions cause widespread suffering
+5. The Cure is Worse – Stopping the threat creates a bigger one
+6. The Truth is Illegal – Exposing it makes you a target
+
+### 6. Cosmic Twists
+1. The Run is a Prophecy – Your actions fulfill an ancient prediction
+2. Time Loop – You’ve done this before. You just don’t remember
+3. Metaplane Bleed – Magic warps reality locally
+4. You’re All Clones – Your memories are implants
+5. The Sixth World is a Lie – The Awakening was engineered
+6. The Enemy is You – A future/alternate version of a PC is the villain
+
+===== Rides =====
+
+### 1. Ground Vehicles
+1. GridGuide Taxi – Autonomous electric cab – with questionable hacking safeguards
+2. Armored Bulldog Step-Van – Rugged, modifiable cargo/personnel transport
+3. Yamaha Rapier Sport Bike – Sleek, high-speed urban maneuverability
+4. Ares Desert Patrol Vehicle – Dune-hopping armored buggy – popular with mercs
+5. Renraku Phoenix Sedan – Corporate luxury with hidden smuggling compartments
+6. Scrapheap Go-Kart – Jury-rigged, barely street-legal – but fast
+
+### 2. Aquatic & Submersible
+1. NeoNet Wave-Runner – High-speed hydrofoil for coastal smuggling
+2. MCT Deep-Diver Mini-Sub – Silent, cramped, and perfect for covert ops
+3. Pirate Zodiac – Inflatable, armed, and favored by waterborne gangs
+4. Squid-Synth Bio-Boat – Genetically engineered living vessel – requires feeding
+5. Seattle Harbor Tug – Slow, durable, and easy to hide contraband in
+6. Glow-Eel Jet Ski – Bio-luminescent, used in polluted zones
+
+### 3. Aerial & VTOL
+1. Lockheed-CBM Pegasus – Corporate VTOL – often stolen by runners
+2. Horizon Sky-Eye Drone – Surveillance blimp repurposed for smuggling
+3. Ares Dragon Assault Copter – Heavy firepower, heavy price tag
+4. Ghetto-Zep – Patchwork dirigible – home to squatters and rebels
+5. Shiawase Jetpack – Personal flight – limited fuel, high risk
+6. Rigger-Modified Cropduster – Agile, pesticide tanks swapped for smoke screens
+
+### 4. Cybernetic & Bio-Mounts
+1. Raptor Cyber-Hound – Augmented guard beast – can carry a rider
+2. Ghost-Tick Spider Drone – Creepy, wall-crawling stealth mount
+3. EuroSURGE War-Boar – Genetically enhanced tusked transport
+4. Modded Centaur Frame – Half-human, half-motorcycle – questionable ethics
+5. Fuchi Serpentine Walker – Snake-like mech for tight spaces
+6. Vat-Grown Winged Steed – Clumsy, gene-spliced pseudo-pegasus
+
+### 5. Underground & Tunnels
+1. Dwarf-Bored Drill Tank – Slow but unstoppable undercity crawler
+2. Smuggler’s Sewer Hover-Sled – Hovers just above toxic sludge
+3. Troll-Powered Rickshaw – For when you need muscle, not tech
+4. Mole-Drone Burrower – Borrows through soft earth – and walls
+5. Ghoul Tunnel Skiff – Lightweight, silent, used in the sewers
+6. Ancients’ Subway Surfboard – Magnetic, illegal, and very fast
+
+### 6. Exotic & Black Market
+1. Blood-Skateboard – Levitates via blood magic – don’t ask
+2. AI-Powered Shopping Cart – Hacked, armed, and weirdly loyal
+3. Dracoform Mech-Suit – Because dragons are copyright, but this isn’t
+4. Possessed Limo – Infused with a free spirit – negotiation required
+5. Yakuza Silk-Copter – Foldable, nearly silent personal rotorcraft
+6. BTL Dreamcycle – Riders hallucinate they’re in a better vehicle
+
+===== Folk =====
+
+### 1. Metahumanity
+1. Human – Baseline, adaptable, and still dominating corporate power structures
+2. Elf – Graceful, long-lived, often seen in high society or anarchist collectives
+3. Dwarf – Tough, stubborn, with a knack for mechanics and underground networks
+4. Ork – Physically powerful, marginalized, often forming street gangs or activist groups
+5. Troll – Hulking, horned, and heavily armored—either feared bodyguards or gentle giants
+6. Gnome  – Small, hyper-intelligent, and rare—rumored to be AIs in organic bodies
+
+### 2. Awakened & Mutants
+1. Mageborn – Born with magic, whether corporate-trained or gutter-punk shamans
+2. Surge Mutant – Metahumans with bizarre physical changes – glowing eyes, quills, etc
+3. Drake – Rare, dragon-blooded humans with scales and latent powers
+4. Ghoul – Infected with HMHVV, outcast, and always hungry
+5. Changeling – Technically metahuman, but so warped by magic they’re their own category
+6. AI-Bonded – People permanently linked to machine spirits – voluntarily or not
+
+### 3. Corporate Stratification
+1. Wage Slave – Overworked, underpaid, and chipped with corporate loyalty software
+2. Exec (Mid-Level) – Enough power to be dangerous, not enough to be untouchable
+3. Corporate Sinless – Born in corp arcologies but without citizenship rights
+4. Neo-Yakuza – Half-corporate, half-criminal, with cyberware to match
+5. Boardroom Dragon – Not a literal dragon (usually), but a CEO with terrifying influence
+6. Black-Ops Clone – Vat-grown, mission-programmed, and disposable
+
+### 4. Street-Level Folk
+1. Go-Ganger – Cybered-up, anarchic, and living on two wheels
+2. Shadowrunner – Professional criminals-for-hire – i.e., the PCs
+3. Barrens Rat – Grew up in the ruins, knows every sewer and sniper perch
+4. Coyote – Smuggler of people, goods, and sometimes worse
+5. Fixer – The person who knows a guy who knows a guy
+6. Ancients Poser – Wannabe elf-gangster with more style than skill
+
+### 5. Outsiders & Rebels
+1. Tir Tairngire Exile – Escaped from the elven dictatorship, now hiding in Seattle
+2. Ork Underground Militant – Fighting for metahuman rights with fists and firearms
+3. Technomancer – Doesn’t use cyberdecks; the Matrix talks to them like magic
+4. Free Spirit – A sentient mana-entity wearing a human(ish) body
+5. Eco-Terrorist – Fighting corps with biotech and bombs
+6. Revivalist – Worships the CFD-infected, believing they’re the next evolution
+
+### 6. The Truly Weird
+1. Infected (Vampire) – Not the romantic kind—more like a feral, blood-crazed CEO
+2. AI Fragment – A piece of a rogue AI hiding in a human’s cyberware
+3. UGE Kid – A child born with unexplained genetic mutations – future SURGE candidate?
+4. Dissonant – Rejects the modern world, lives like it’s pre-tech
+5. Blood Cultist – Thinks magic should be fueled by sacrifice – often volunteers disagree
+6. The Null – A person completely invisible to the Matrix – and possibly reality
+
+===== Magic =====
+
+### 1. Combat Spells
+1. Hellfire Burst – Fireball that leaves cursed burns – resists healing
+2. Ricochet Lightning – Chains between metallic objects – and cyberware
+3. Corpse Puppet – Reanimate a fresh body for 1d6 rounds – it screams
+4. Sonic Fist – Punch with thunderous force – knockback + deafening
+5. Rust Hex – Corrode metal weapons/armor in seconds
+6. Bloodseek Missile – Homing projectile that tracks by wound scent
+
+### 2. Utility Spells
+1. Glazefall – Turn air into temporary glass platforms
+2. Silent Whisper – Send a message through shadows – only works at night
+3. Lockgazer – See through a keyhole… and the target sees you back
+4. Fool’s Fuel – Liquid that acts like gasoline until someone tries to ignite it
+5. Rat King’s Bargain – Summon 2d6 rodents to perform one task – they want payment
+6. Ghost Limb – Manifest a spectral arm to grab distant objects – sometimes grabs other things
+
+### 3. Curses
+1. Shattertongue – Victim’s words fracture into painful, nonsensical shards
+2. Hollow Hunger – Eat endlessly but gain no nourishment
+3. Fadebrand – Target’s name vanishes from digital/text records over 24h
+4. Wound Echo – Every injury suffered is repeated the next midnight
+5. Chain of Misfortune – Bad luck spreads to anyone who touches the victim
+6. The Laughing Death – Victim dies smiling, then their corpse starts giggling
+
+### 4. Artifacts
+1. Dice of the Damned – Roll for luck; 1s summon a minor demon
+2. Mirror of Half-Truths – Shows reflections of possible futures – all misleading
+3. Blackout Lantern – Absorbs all light in a 10m radius… including bioluminescence
+4. Hive Knife – Blade crawls with wasps that sting when it draws blood
+5. Soul Vault Locket – Stores a willing soul for later retrieval – batteries not included
+6. Bone Radio – Tunes into spectral broadcasts – sometimes they answer
+
+### 5. Blessings
+1. Saint’s Ten Steps – Walk on air for 10 paces – must be sincere of heart
+2. Veil of the Unseen – Cameras and drones ignore you – but not living eyes
+3. Irongut – Drink poison like whiskey – side effects deferred, not erased
+4. Thread of Fate – Reroll one failed roll… but the GM introduces a new complication
+5. Voice of the Dead – Speak any language for 1 hour… in the voice of a deceased native
+6. Hound’s Honor – Animals trust you implicitly – until you betray one
+
+### 6. Geas & Oaths
+1. The Burning Promise – Break your word, and your hands ignite
+2. Silent Geas – Cannot speak of a specific topic – enforced by throat-seizing pain
+3. Bloodprice Bargain – Perform a task or lose 1d4 liters of blood at dawn
+4. Dance of the Debtor – Must move rhythmically until debt is repaid
+5. Echo Oath – Every lie you tell is whispered aloud by a ghost only you hear
+6. The Final Deadline – Agree to die by a set time… or become a slave beyond it
+
+===== Vibes =====
+
+### 1. Neon Noir Vibes
+1. Flickering Holo-Signs – Glitching ads for obsolete tech or dead celebrities
+2. Static Rain – Acid precipitation that leaves temporary circuit-like scars on metal
+3. Augmented Graffiti – AR tags that shift when viewed through cybereyes
+4. Cigarettes with Microchips – SmartSmokes track your habits and sell the data
+5. Corpse Chimes – Wind chimes made from salvaged cyberware bones
+6. The Hum – A subsonic drone from underground servers, felt more than heard
+
+### 2. Tactile Materials
+1. Bio-Steel – Organic-looking metal that flexes like muscle
+2. Glowrot Wood – Fungus-infested lumber that pulses faintly in the dark
+3. Vat Leather – Lab-grown hide stamped with corporate barcodes
+4. Ghost Glass – Semi-transparent, shatters into harmless smoke
+5. Blood Circuitry – Living wires that crawl when damaged
+6. Synthetic Ivory – Cheap replacement, still carved with intricate code
+
+### 3. Little Telling Details
+1. A Lone Shoe – Sparking with faulty levitation tech
+2. Stained Tea Leaves – Forming a perfect skull shape in the cup
+3. A Child’s Drawing – Depicting a corporate logo as a smiling sun
+4. Static-Burned Photo – Only the eyes remain undeleted
+5. Overwatered Plant – Thriving in toxic soil, dripping black sap
+6. A Broken Mirror – Showing reflections from yesterday
+
+### 4. Urban Decay & Renewal
+1. Patching Drones – Like mechanical spiders, constantly repairing potholes
+2. Abandoned Mall – Now a squatter’s paradise with black-market clinics
+3. Corp Flower Beds – Genetically engineered blooms that spell out logos at dawn
+4. Graffiti Warnings – Zone 4B: Air Not Breathable Past Midnight
+5. Rooftop Shrines – To dead runners, littered with spent casings and synthflowers
+6. The Rat King’s Bridge – A tunnel where rodents move in unnaturally coordinated waves
+
+### 5. Fashion & Style
+1. LED Veins – Subdermal lighting that pulses with your heartbeat
+2. Patchwork Armor – Kevlar stitched with old band logos
+3. Corporate Mourning Wear – Black suits with subtle logo-embossed tears
+4. Retro-Futurist Goggles – Brass and chrome, but with modern HUDs
+5. Hacked Kimonos – Traditional fabric displaying pirated anime loops
+6. Junk Jewelry – Made from shredded credsticks and bullet casings
+
+### 6. Uncanny Aesthetics
+1. Too-Perfect Faces – Doll-like beauty, hinting at biosculpting or something else
+2. Shadowless Light – Under certain streetlamps, nothing casts a shadow
+3. Whispering Vents – Air ducts that occasionally murmur in a dead language
+4. Food That Moves – Lab-grown meat twitching on the plate
+5. Time-Lagged Echoes – Hearing your own voice 3 seconds after speaking
+6. The Silent Crowd – A packed street where no one makes a sound
+
+===== Plot =====
+
+### 1. THE SETUP
+1. [FIXER] hires [RUNNER TEAM] for a [HIGH-STAKES JOB] targeting [CORP/POWERFUL ENTITY]
+2. [JOHNSON] offers [LARGE PAYDAY] but demands [UNUSUAL CONDITION]
+3. [RUNNER] digs up dirt on [TARGET], uncovering [SHOCKING SECRET]
+4. [MYSTERIOUS CONTACT] warns the team about [HIDDEN DANGER]
+5. [TEAM MAGE] detects [ANOMALOUS MAGIC] tied to the job
+6. [OLD ENEMY] resurfaces, complicating the [PLAN]
+
+### 2. LEGWORK & PLANNING
+1. [DECKER] infiltrates [CORP DATABASE], discovering [CRUCIAL WEAKNESS]
+2. [STREET SAMURAI] scouts [LOCATION], spotting [UNEXPECTED SECURITY]
+3. [FACE] bribes [KEY NPC] for [VITAL INFORMATION]
+4. [RIGGER]’s drones uncover [SECRET ENTRANCE/EXIT]
+5. [TEAM] debates [MORAL DILEMMA] involving [INNOCENT BYSTANDERS]
+6. [PLAN] is finalized, but [WILD CARD FACTOR] remains unresolved
+
+### 3. THE RUN
+1. [TEAM] infiltrates [TARGET SITE], bypassing [SECURITY MEASURE]
+2. [UNEXPECTED COMPLICATION] forces [IMPROVISED SOLUTION]
+3. [TRAITOR] betrays the team for [PERSONAL GAIN]
+4. [CORP SECURITY] locks down [CRITICAL AREA], trapping [RUNNER]
+5. [MAGICAL/ECLIPSOID THREAT] emerges, forcing [DESPERATE TACTIC]
+6. [OBJECTIVE] is secured, but [HEAVY LOSS] is suffered
+
+### 4. DOUBLE-CROSS & TWISTS
+1. [JOHNSON] reveals [TRUE AGENDA], refusing [PAYMENT]
+2. [THIRD PARTY] ambushes the team, demanding [OBJECTIVE]
+3. [RUNNER] discovers they were manipulating [FACTION] all along
+4. [AUTHORITIES/KE] are tipped off, forcing [ESCAPE PLAN]
+5. [MYSTERY BENEFACTOR] offers help in exchange for [FAVOR]
+6. [TEAM] learns the job was a [DISTRACTION] for [LARGER CONSPIRACY]
+
+### 5. SHOWDOWN
+1. [TEAM] confronts [MAIN ANTAGONIST] at [CLIMACTIC LOCATION]
+2. [TRAPPED/RUNNER] must choose between [ESCAPE] or [SAVING OTHERS]
+3. [MAGE] battles [RIVAL SPELLCASTER] in a [DUEL OF WILLS]
+4. [DECKER] races against time to [SHUT DOWN SYSTEM/TRAP]
+5. [STREET SAMURAI] faces off against [ELITE SECURITY FORCE]
+6. [OBJECTIVE] is destroyed/stolen, triggering [FALLOUT EVENT]
+
+### 6. AFTERMATH
+1. [TEAM] deals with [REPUTATION CHANGE] in the shadows
+2. [FACTION] seeks revenge for [CONSEQUENCES OF RUN]
+3. [RUNNER] grapples with [PERSONAL COST] of the job
+4. [NEW MYSTERY] emerges from [LOOTED DATA/ARTIFACT]
+5. [FIXER] offers [NEW JOB], tied to [PAST EVENTS]
+6. [TEAM] dissolves/reforms due to [INTERNAL CONFLICT]

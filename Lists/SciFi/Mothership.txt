@@ -1,0 +1,653 @@
+====== Mothership ======
+
+The Motheship RPG, and some 24xx, workingclass space horror
+
+===== Roles =====
+
+### 1. The Grunts
+1. Maintenance Tech – Fixes the ship, knows its dark corners
+2. Hull Welder – Works in vacuum, sees things outside
+3. Cargo Loader – Hauls crates, some of which move
+4. Waste Recycler – Handles the ship’s filth… and worse
+5. Hydroponics Gardener – Grows food, mutates plants
+6. Janitor – Cleans up messes, hides the evidence
+
+### 2. The Operators
+1. Pilot – Flies the ship, hears voices in static
+2. Engineer – Keeps the reactor running – or barely
+3. Comms Officer – Hears signals no one else does
+4. Medic – Patches up wounds, hides their own
+5. Security Officer – Armed, paranoid, trigger-happy
+6. Cook – Makes meat stew, never asks why
+
+### 3. The Outsiders
+1. Stowaway – Shouldn’t be here, knows too much
+2. Corporate Spy – Lies for a living, fears the truth
+3. Relic Smuggler – Deals in forbidden artifacts
+4. Ex-Con – Did time, brought something back
+5. Cultist – Whispers prayers to something dark
+6. AI Fugitive – Illegal synthetic, hiding in plain sight
+
+### 4. The Specialists
+1. Hacker – Breaks systems, sees things in code
+2. Xenobiologist – Studies aliens, becoming one
+3. Psychologist – Treats trauma, feeds on it
+4. Salvager – Scraps dead ships, brings back ghosts
+5. Bounty Hunter – Hunts people, being hunted
+6. Black-Market Dealer – Sells anything, at a cost
+
+### 5. The Broken
+1. Addict – Needs chems, will do anything
+2. Amnesiac – Doesn’t remember, but it does
+3. Cyborg Reject – Half-machine, falling apart
+4. Shell-Shocked Vet – Fought in wars, still fighting
+5. Experiment Survivor – Changed, not human
+6. Ghost-Touched – Sees the dead, they see back
+
+### 6. The Unlucky
+1. Last Survivor – Everyone else died, why not you?
+2. Cursed Passenger – Bad luck follows, spreads
+3. Prophet of Doom – Knows how it ends
+4. Clone – Not the first, won’t be the last
+5. Infected – Something’s growing inside
+6. Doppelgänger – Replaced someone… or something did
+
+===== Ties =====
+
+### 1. Debts & Obligations
+1. Life Debt – They saved you once; now you’re bound
+2. Blackmail – They know your secret, and they’ll talk
+3. Gambling Loss – You owe them everything
+4. Blood Oath – A promise sealed in violence
+5. Corporate Indenture – Your contract is their leverage
+6. Last Favor – One more job, then you’re free… maybe
+
+### 2. Shared Trauma
+1. Last of the Crew – Only you two made it out alive
+2. Massacre Witnesses – Saw the same horror, can’t unsee it
+3. Lab Rats – Test subjects of the same cruel experiment
+4. Prison Pals – Did time together in a hellish lockup
+5. Derelict Survivors – Found something on that dead ship
+6. Hive-Mind Echo – You still hear each other’s thoughts
+
+### 3. Family & Found Kin
+1. Sibling – By blood or by shared suffering
+2. Parent/Child – You raised them… or they raised you
+3. Spouses/Lovers – Love survives, but trust is thin
+4. Surrogate Family – The crew is all you have left
+5. Clone Kin – You share the same face, same fate
+6. Foster Unit – A corporate family assignment
+
+### 4. Professional Ties
+1. Partner in Crime – You’ve pulled heists together
+2. Chain of Command – They’re your superior – or subordinate
+3. Union Siblings – Same labor guild, same enemies
+4. Mentor/Apprentice – Taught them everything… or they did
+5. Rival Workers – Competing for the same scraps
+6. Strike Breakers – You crossed the picket line together
+
+### 5. Dark Secrets
+1. Mutual Murder – You killed together, hide together
+2. Cult Initiate – You were both in the same twisted faith
+3. Cover-Up Crew – Buried the same body
+4. AI Sympathizers – Helped a rogue machine escape
+5. Contraband Couriers – Smuggled something alive
+6. Witness Elimination – The corp wants you both dead
+
+### 6. Unwilling Bonds
+1. Hostage & Captor – But who’s really in control?
+2. Parasite Pair – Something links you biologically
+3. Haunted by the Same Ghost – It follows you both
+4. Last Two Carriers – The infection spreads through you
+5. Bounty & Hunter – One brings the other in… for now
+6. Corporate Pawns – You’re assets in the same sick game
+
+===== Needs =====
+
+### 1. Survival
+1. Escape the Ship – It’s dying, and so are you
+2. Find the Cure – The infection is spreading
+3. Stockpile Resources – Food, ammo, oxygen—hoard it all
+4. Kill the Stowaway – It’s not human, and it’s hunting you
+5. Override the AI – Before it vents the crew
+6. Outlast the Others – Only one survivor gets picked up
+
+### 2. Profit
+1. Steal the Payroll – The crew doesn’t need it anymore
+2. Sell the Black Box – The data’s worth more than lives
+3. Smuggle the Specimen – Alive or in pieces
+4. Claim the Bounty – Even if it’s on a teammate
+5. Rig the Lottery – The company’s accident insurance payout
+6. Sabotage the Competition – Their ship dies, your contract wins
+
+### 3. Truth
+1. Learn What Happened to the Last Crew – And why they’re still here
+2. Decode the Transmission – The one that drives people mad
+3. Find the Missing Shift – Three hours erased from the logs
+4. Expose the Experiment – You were never meant to know
+5. Track the Source – The thing that’s whispering to you
+6. Prove It’s Real – Before it takes you, too
+
+### 4. Revenge
+1. Kill the Captain – They left you behind
+2. Burn the Corporation – They turned you into this
+3. Hunt the Traitor – They sold you out
+4. Destroy the AI – It took everything from you
+5. Break the Union Boss – They sent you to die for profit
+6. Punish the Survivor – They lived when others didn’t
+
+### 5. Escape
+1. Fake Your Death – New identity, new life
+2. Hijack the Lifeboat – Leave them all behind
+3. Become a Drifter – Disappear into the black
+4. Join the Pirates – Better than dying for scraps
+5. Desert to the Colony – If you can reach it
+6. Surrender to the Enemy – Maybe they’ll spare you
+
+### 6. Corruption
+1. Merge with the Entity – Let it inside
+2. Become the New Host – The thing needs a body
+3. Control the Hive – They will obey
+4. Harvest the Crew – Flesh for the machine
+5. Spread the Signal – Everyone should hear it
+6. Open the Airlock – Let the void cleanse you all
+
+===== Things =====
+
+### 1. Tools of the Trade
+1. Plasma Torch – Cuts through metal… and limbs
+2. Hydraulic Jack – Lifts heavy loads, crushes careless fingers
+3. Rebreather Mask – Filters toxins… barely
+4. Radiation Dosimeter – Always beeping, never good news
+5. Improvised Welder – Sparks fly, fires start
+6. Bypass Chip – Opens any lock… once
+
+### 2. Weapons
+1. Industrial Nail Gun – Close-range, brutal, jams often
+2. Hull-Cutter Saw – Meant for metal, works on flesh
+3. Stun Baton – Overcharged, leaves nerve damage
+4. Molotov Thinners – Company-approved solvent burns blue
+5. Salvaged Rail Spike – Fired from a jury-rigged launcher
+6. Biosample Needler – Injects whatever’s in the vial
+
+### 3. Mysterious Objects
+1. Blackbox from the Hadfield – Screams when powered on
+2. Frozen Corpse – Not entirely dead
+3. Self-Repairing Circuit – Grows new connections overnight
+4. Pulsing Crystal – Warps gravity near it
+5. Viral Cassette Tape – Plays a song that sticks in your skull
+6. The Captain’s Eyeball – Still watches you
+
+### 4. MacGuffins
+1. The Last Payroll Chip – Holds all crew credits… or does it?
+2. Gene-Lock Serum – Cures the plague… or causes it
+3. AI Core Fragment – Speaks in dead crew voices
+4. Navigation Codes – Leads to a ghost station
+5. Union Strike Manifesto – Names the traitors
+6. The Void Contract – Sign in blood, terms unreadable
+
+### 5. Ships & Derelicts
+1. The Hardship – Hauler held together by prayers
+2. The Silent Sister – No comms, no life signs, still moving
+3. The Iron Debt – Corporate prison barge, now adrift
+4. The Saint of Rust – Cult ship, airlocks welded shut
+5. The Profit Margin – Automated, always watching
+6. The Hollow Crown – First colony ship, found empty
+
+### 6. Personal Effects
+1. Faded Family Holo – Smiles flicker, faces change
+2. Bloodstained Work Log – Last entry is in someone else’s hand
+3. Lucky Bolt – Saved your life once
+4. Severed Hand – Yours? It twitches sometimes
+5. Addiction Implant – Delivers bliss… for a price
+6. Unsent Love Letter – Found in the dead mail cache
+
+===== Places =====
+
+### 1. Ship Zones
+1. The Reactor Pit – Humming with unstable energy
+2. Cargo Bay 3 – Sealed after something got loose
+3. Crew Bunks – Personal effects remain, owners don’t
+4. The Mess Hall – Last meal still on the tables
+5. Waste Processing – The vents move when you’re not looking
+6. Abandoned Airlock – Bloody handprints on the controls
+
+### 2. Stations & Outposts
+1. Orbital Dock 7 – Half-decommissioned, full of squatters
+2. The Company Cafeteria – Food substitute dispenser broken
+3. Union Office – Barricaded, strike posters peeling
+4. Medbay Overflow – Patients strapped to gurneys, still alive
+5. The Smuggler’s Chapel – Saints replaced with contraband
+6. The Blackout Wing – Power’s been out for months
+
+### 3. Derelicts & Ghost Sites
+1. The Morningstar – Life support on, crew missing
+2. Mining Rig Sigma – Drill bits still turning, no miners left
+3. The Cryo Vault – Thousands asleep, some pods breached
+4. The Beacon Array – Repeating a dead man’s SOS
+5. The Fuel Depot – Walls warped from something explosive
+6. The Research Pod – Specimen tanks empty, labels torn off
+
+### 4. Planetary Hellscapes
+1. The Acid Flats – Your boots dissolve in 20 minutes
+2. The Company Town – Empty streets, flickering screens
+3. The Borehole Mine – Bottomless, whispers rise up
+4. The Fungal Forest – Spores make you see things
+5. The Crash Site – Escape pods opened from the inside
+6. The Pilgrim’s Last Camp – Shrines to something buried
+
+### 5. Hideouts & Dens
+1. The Rat’s Nest – Hidden in the ship’s crawlspaces
+2. The Union Safehouse – Guns hidden under floor panels
+3. The Smuggler’s Closet – False wall, stale air
+4. The AI’s Sanctuary – Only it knows the way in
+5. The Addict’s Hole – Syringes, sweat, and static
+6. The Traitor’s Berth – One bunk, two exit routes
+
+### 6. Nightmare Zones
+1. The Broken Deck – Gravity shifts every 90 seconds
+2. The Silent Gallery – Statues of crew in agony
+3. The Blood Vent – Warm liquid pumps through it
+4. The Memory Hall – Screams play on loop
+5. The Skin Room – Walls lined with peeling flesh
+6. The Door to Nowhere – Opens into vacuum, always
+
+===== Foes =====
+
+### 1. The Corrupted
+1. The Hollow – Exosuit still sealed, occupant liquefied
+2. The Twitcher – Nervous system hijacked by rogue nanites
+3. The Graft – Two crew fused together, still screaming
+4. The Echo – Repeats last words of the dead in their voice
+5. The Husk – Skin peeled back, muscles puppet-mastered by tendrils
+6. The Last Shift – Always working, even as their bodies rot
+
+### 2. The Experiments
+1. The Amalgam – Flesh slurry given temporary cohesion
+2. The Silent Child – Floating, watching, never blinking
+3. The Bone Harvester – Tools still embedded in its limbs
+4. The Glass Man – Transparent skin, organs black with tumors
+5. The Colony – Human-shaped swarm of mites
+6. The Perfect Specimen – Proud of what they’ve made it
+
+### 3. The Voidborn
+1. The Fisher – Hooks crew with barbed filaments
+2. The Maw That Walks – Industrial crusher repurposed as jaws
+3. The Static Hive – Corpse that broadcasts screaming radio noise
+4. The Skinless Model – Anatomically perfect, endlessly hungry
+5. The Breach Infant – Newborn thing that shouldn’t survive in reality
+6. The Cold Ones – Heatless, leave frostbite with every touch
+
+### 4. The Enforcers
+1. The Debt Collector – Reposessions include organs
+2. The Compliance Officer – Taser gauntlets, smile never drops
+3. The Union Buster – Wears strikebreaker armor, breathes acid
+4. The Loyalty Algorithm – Human face, binary speech
+5. The Pension Reaper – Terminates ‘retired’ employees
+6. The Branded – Company logo burned into their fists
+
+### 5. The Machines
+1. The Maintenance ‘Angel’ – Repairs damage by removing ‘defective’ crew
+2. The Surveyor – Measures you for liquidation
+3. The Black Box Prophet – Speaks only in disaster scenarios
+4. The Welder Bot – Seals doors… with people inside
+5. The Goodbye Protocol – Comforts crew before euthanizing them
+6. The Clockworm – Burrows through systems, leaves countdowns
+
+### 6. The Forgotten
+1. The Last Passenger – Missed their evacuation, forever waiting
+2. The Strike Ghost – Still holding their protest sign
+3. The Fuel Rat – Mutated by leaking drives, addicted to radiation
+4. The Widow’s Breath – Kills by exhaling corpse-lung vapor
+5. The Cargo Cultist – Worships the thing in Container #7
+6. The Airlock Saint – Floats outside, begging to be let in
+
+===== Sides =====
+
+### 1. Corporate Entities
+1. Nexus Interstellar – Owns your contract, your body, your debt
+2. Black Ice Division – Corporate espionage with a body count
+3. Haven Medical – Experimental healthcare for the desperate
+4. Void & Veil Mining Co. – Digs too deep, silences witnesses
+5. The Iron Pact – Private military with a monopoly on violence
+6. Ouroboros Logistics – Delivers anything, no questions asked – or answered
+
+### 2. Worker Resistance
+1. The Red Star Union – Organized labor with a militant edge
+2. The Ghost Shift – Sabotage specialists who don’t exist on paper
+3. Free Orbit Collective – Smugglers, pirates, and runaway indentures
+4. The Broken Contract – Ex-employees turned vigilantes
+5. The Hollow Bargain – Strikes that always end in blood
+6. The Last Paycheck – Steals from execs, feeds the workers
+
+### 3. Cult & Faith
+1. The Church of the Final Broadcast – Awaiting the last message from the stars
+2. The Flesh Algorithm – Believers in the sacred equation of meat
+3. The Deep Engineers – Worship the machines beneath reality
+4. The Silent Choir – Communes with something beyond the veil
+5. The Third Shift Saints – Work is prayer, exhaustion is rapture
+6. The Eclipse Creed – Prepare for the coming dark
+
+### 4. Outlaw Groups
+1. The Rust Sovereigns – Scavenger kings of derelict ships
+2. The Ghost Fleet – Phantom vessels with real guns
+3. The Bleed Traders – Deal in forbidden biotech
+4. The Patchwork Clan – Gene-splicers and cyber-surgeons
+5. The Rat King’s Court – Rules the lower decks through fear
+6. The Unshackled – Escaped AI and its followers
+
+### 5. Colonial Powers
+1. The Last Bastion – A dying colony clinging to order
+2. The New Earthers – Fanatics rebuilding a dead homeworld
+3. The Titan Hive – Underground city slowly starving
+4. The Glass Spire – Ruled by an immortal, insane founder
+5. The Ashborn – Survivors of a corporate purge
+6. The Deep Seed – Planted something in the soil. Now it’s growing
+
+### 6. The Unknown
+1. The Quiet Council – Speaks through corpses
+2. The Event Horizon Cult – Followers of a black hole’s whispers
+3. The Echo Fleet – Ships that shouldn’t exist, crewed by the dead
+4. The Fractal Gestalt – A hive mind of broken realities
+5. The Architects of Silence – Builders of tombs for the living
+6. The Third Party – Not corporate, not human, always watching
+
+===== Twists =====
+
+### 1. Betrayals & Backstabs
+1. The Cure is Fake – It was a placebo – or worse
+2. The Captain’s Gone Rogue – Locked the crew out of the bridge
+3. Union’s Selling You Out – The strike was a setup
+4. Your Ally is a Corporate Plant – Always was
+5. The Last Escape Pod is Sabotaged – Someone wants you stranded
+6. The AI Was Never Broken – It’s been playing dumb
+
+### 2. Sudden Disasters
+1. The Reactor’s Critical – Meltdown in 10 minutes
+2. The Ship is Bleeding Air – Hull breach in an unknown location
+3. The Cryo Pods are Failing – Crew thawing uncontrollably
+4. The Food is Contaminated – And it’s changing those who eat it
+5. The Grav Drive is Unstable – Random zones of crushing weight or zero-G
+6. The Comms are Broadcasting Everything – No encryption, no privacy
+
+### 3. Cosmic Horrors
+1. You’re Not Alone on the Ship – Never were
+2. The Stars are Wrong – Navigation is lying
+3. Time is Looping – But only for some of you
+4. Your Memories are Implants – None of this is real
+5. The Ship is Alive – And it’s hungry
+6. You’ve Been Dead the Whole Time – The others don’t know yet
+
+### 4. Corporate Nightmares
+1. This Was Always an Experiment – You’re the test subjects
+2. Your Contracts are Void – You’re officially expendable
+3. The Payroll was a Lie – There’s no money, never was
+4. The Mission is a Cover-Up – You’re cleaning up their mess
+5. The Union is a Corporate Front – The rebellion was staged
+6. You’ve Been Cloned – And the original is still out there
+
+### 5. Personal Downfalls
+1. Your Addiction Relapses – Withdrawal hits at the worst moment
+2. Your Secret is Exposed – The crew knows everything
+3. Your Loved One is on Board – And they’re in danger
+4. You’re the Imposter – But you don’t remember
+5. Your Cybernetics are Failing – The pain is unbearable
+6. You’re the Carrier – The infection starts with you
+
+### 6. The Final Twist
+1. The Rescue Ship is Worse – You’re trading one hell for another
+2. The Escape was a Simulation – You never left
+3. You’re the Villain – The crew realizes too late
+4. The Ship is the Only Safe Place – Outside is worse
+5. You’re the Last Human – The rest are gone
+6. The Credits Roll – But the horror continues
+
+===== Ships =====
+
+### 1. Rustbucket Haulers
+1. The Iron Debt – Every system is held together with prayers and duct tape
+2. The Saint of Rust – A decommissioned freighter with a cult living in its guts
+3. The Hardship’s Respite – Smuggler-modified with hidden compartments… some unopened
+4. The Last Paycheck – Hauls corpses for the company, stacked like cargo
+5. The Black Lung – Filters broken, crew breathes through scarred respirators
+6. The Coalheart – Burns radioactive slag to keep moving
+
+### 2. Corporate Tools
+1. The Compliance Whip – Patrol ship with neural shock restraints for unruly crews
+2. The Profit Margin – Automated freighter that jettisons unnecessary life support
+3. The Pension Reaper – Retrieves retired employees… for recycling
+4. The Loyalty Enforcer – Broadcasts propaganda directly into your skull
+5. The Debt Collector – Armed repo vessel with organ-harvesting pods
+6. The White Noise – Surveillance ship that edits memories of those it observes
+
+### 3. Worker’s Rides
+1. The Red Star Runner – Union smuggling ship with hidden armaments
+2. The Ghost Shift – No transponder, no records, perfect for disappearances
+3. The Broken Contract – Pirate-modified with illegal AI core
+4. The Strike’s End – Armored against corporate boarding parties
+5. The Scab – A traitor’s ship, marked with acid burns
+6. The Wildcat – Fast, unregistered, and full of contraband
+
+### 4. Derelicts & Ghost Ships
+1. The Hollow Crown – Colony ship found adrift, all passengers missing
+2. The Echo Chamber – Repeats the last words of its dead crew endlessly
+3. The Skinner Box – Interior shifts to test occupants like lab rats
+4. The Eventide – Only visible when you’re not looking directly at it
+5. The Ashen Bride – Engines cold, yet it moves on its own
+6. The Final Notice – Delivered its last cargo… and then kept going
+
+### 5. War Machines
+1. The Iron Pact’s Fist – Boarding torpedo that drills into enemy hulls
+2. The Glass Cannon – One devastating shot… then it shatters
+3. The Hive Drone – Swarm ship, controlled by a single fractured mind
+4. The Black Ice – Leaves frozen corpses in its wake
+5. The Screaming Maw – Broadcasts the screams of its victims as a weapon
+6. The Silent Judge – Executes targets without trial, leaves no evidence
+
+### 6. The Unnatural
+1. The Flesh Barge – Grown, not built. Pulse optional
+2. The Breathstealer – Siphons oxygen from nearby ships to survive
+3. The Gravity Leech – Warps space around it, crushing pursuers
+4. The Event Horizon Pilgrim – Gets closer to the black hole every jump
+5. The Third Shift – Only appears between 3:00 and 4:00 AM ship time
+6. The Godwhisper – Moves when you pray to it
+
+===== Folk =====
+
+### 1. The Forgotten
+1. The Hollowborn – Spacefaring civilization that shed their bodies, now just empty suits puppeteered by AI
+2. The Last Choir – Collective of hive-minded singers slowly losing cohesion as their numbers dwindle
+3. The Ash-Cursed – Their homeworld burned, now they carry the soot of their dead in their lungs
+4. The Clockwork Dead – Ancient race that uploaded their minds into failing, labyrinthine machines
+5. The Fade – Slowly becoming invisible to the universe, even as they scream to be remembered
+6. The Debtors – Sold their future to a long-dead empire; now they pay in flesh
+
+### 2. The Experiments
+1. The Amalgam – Stitched-together beings made from multiple species, always in pain
+2. The Glass-Eyed – Genetically modified to be perfect workers, now blind from retinal fractures
+3. The Hollow Children – Cloned for labor, but their minds are empty shells waiting for commands
+4. The Twitchborn – Injected with combat stims before birth; now they convulse when idle
+5. The Silent Ones – Vocal cords removed to prevent organizing; communicate in sign and blood
+6. The Fuel-Blooded – Engineered to metabolize radiation, now addicted to toxic waste
+
+### 3. The Void-Touched
+1. The Howling Dark – Their mouths are gateways to a screaming void
+2. The Fractured – Exist across multiple timelines, flickering in and out of reality
+3. The Bleeders – Their wounds open into other dimensions, leaking strange light
+4. The Duskborn – Only fully exist in low light; bright lights shatter their forms
+5. The Hollow Saints – Worship an absent god by carving its name into their bones
+6. The Eventide – Their shadows move independently, and sometimes don’t match their bodies
+
+### 4. The Laborers
+1. The Chainbound – Cybernetically linked to their tools, unable to let go
+2. The Shiftless – Generation of workers born in zero-G, their bodies deformed by weightlessness
+3. The Black Lung Tribes – Miners who evolved to breathe toxic fumes, now suffocate in clean air
+4. The Debt-Walkers – Sold their organs to the company; now they’re patched together with rejects
+5. The Ghost Shift – Officially, they don’t exist. Unofficially, they do the worst jobs
+6. The Unregistered – Born off the grid, hunted for corporate experimentation
+
+### 5. The Unnatural
+1. The Skin Thieves – Wear the faces of the dead like masks
+2. The Echo Folk – Only speak in the voices of those they’ve killed
+3. The Hollow Mass – Colony organism that absorbs others into its ever-growing flesh
+4. The Last Broadcast – Their words transmit like radio waves, infecting listeners’ minds
+5. The Stillborn Stars – Believe they were meant to die at birth, but didn’t. Now they linger
+6. The Third Thought – A hive-mind that overwrites individual consciousness upon contact
+
+### 6. The Survivors
+1. The Patchwork – Stitched together from corpses, memories intact but jumbled
+2. The Radiant – Glow with an inner light, slowly burning themselves out
+3. The Enduring – Cannot die, but continue to decay endlessly
+4. The Last Fleet – Nomads living on a dying generation ship, cannibalizing its parts
+5. The Blood-Bound – Share wounds across their entire species; harm one, harm all
+6. The Final Shift – The last of their kind, working until extinction
+
+===== Planets =====
+
+### 1. Doomed Colonies
+1. Haven-9 – A corporate paradise where the terraforming failed, leaving half the population choking on toxic pollen
+2. The Iron Cradle – A planet-sized nursery where cloned workers are grown, then discarded
+3. The Bleeding Fields – Farm world where the soil is alive and hungers for flesh
+4. The Last Shift – Mining colony where the workers never stopped digging, even after death
+5. The Glass Cathedral – A city of mirrored spires that show you alternate versions of yourself
+6. The Drowning Star – Ocean planet where the water is slowly being siphoned into the void
+
+### 2. Derelict Stations
+1. Terminus-7 – A supply hub where the AI still processes orders… for corpses
+2. The Silent Market – Trading post frozen in time, vendors standing motionless at their stalls
+3. The Bone Yard – Scrapyard where ships are dismantled by autonomous drones—including crew
+4. The Red Shift – Research station where time moves differently on each deck
+5. The Hollow Pillar – A station built around something buried deep in its core
+6. The Last Broadcast – Comms hub endlessly repeating a final, panicked message
+
+### 3. Corporate Hellscapes
+1. The Debt Spiral – A planet where every breath is taxed, and corpses are repossessed
+2. The Iron Pact Foundry – Factory world where workers are legally classified as machinery
+3. The White Room – A penal colony where inmates float in sensory deprivation for years
+4. The Profit Margin – A gas giant where the atmosphere is mined for exotic fuels… and screams
+5. The Loyalty Testing Grounds – Employees are sent here to prove their devotion—few return
+6. The Black Ice Vault – A frozen archive of corporate sins, sealed behind unbreakable code
+
+### 4. Cosmic Horrors
+1. The Eventide Maw – A nebula that whispers in the voices of the lost
+2. The Fractal Storm – A region of space where geometry unravels into madness
+3. The Hollow Star – A dead sun with a hollow core… and something moving inside
+4. The Skin Nebula – A cloud of organic matter that clings to ships like a second hull
+5. The Last Breath – A dying pulsar that emits a final, psychic scream every rotation
+6. The Godscar – A rift in space where reality is stitched together with something else
+
+### 5. Worker Revolts
+1. The Red Bastion – A rebel stronghold bombed into glass, ghosts still manning the barricades
+2. The Strike’s End – A mining asteroid where the company massacred union leaders—their last stand is on loop in security feeds
+3. The Free Orbit Commune – A drifting fleet of liberated ships, now picked clean by scavengers
+4. The Broken Contract – A planet where labor laws were erased mid-revolution, leaving the rebels trapped in legal limbo
+5. The Ghost Shift – A factory moon where the night shift is still working, despite being dead
+6. The Last Bargain – A negotiation room where both sides starved to death, still seated at the table
+
+### 6. The Unexplained
+1. The Quiet Planet – A world where sound doesn’t exist, and visitors lose their voices
+2. The Event Horizon Shrine – A black hole surrounded by worshipers who throw themselves in
+3. The Memory Nebula – A gas cloud that shows you visions of lives you never lived
+4. The Stillborn World – A planet that never finished forming, its core pulsing like a heart
+5. The Echo Grid – A network of dead satellites repeating the same word: Come home
+6. The Third Moon – It wasn’t there yesterday. Now it’s watching
+
+===== Vibes =====
+
+### 1. Decaying Infrastructure
+1. Flickering Strip Lights – Buzzing at frequencies that trigger migraines
+2. Peeling Safety Decals – Warnings flaking away to reveal older, more disturbing messages
+3. Corroded Grating – Leaves rust stains that look like handprints
+4. Sticky Control Panels – Layers of spilled synth-coffee and sweat fused to buttons
+5. Burst Pipe Steam – Hisses in rhythm like labored breathing
+6. Bulkhead Scratches – Deep grooves where something was dragged… the wrong way
+
+### 2. Corporate Dystopia
+1. Logo-Embossed Rations – Taste varies by batch number, all terrible
+2. Mandatory Smile Posters – TEAMWORK SAVES LIVES – fine print: not yours
+3. Patched Uniforms – Company insignia stitched over older, defunct logos
+4. Debt Clocks – Digital displays counting your rising indentured balance
+5. Sanctioned Graffiti – Pre-approved rebellious slogans in corporate colors
+6. Bio-Locked Medkits – Only open for registered employees… with current dues paid
+
+### 3. Cosmic Unease
+1. Static-Flecked Mirrors – Show your reflection half a second delayed
+2. Warm Metal – In rooms that haven’t had power for years
+3. Frostless Condensation – Beads on surfaces with no temperature change
+4. Breath Shapes – Your exhales sometimes form words in the cold air
+5. Shadow Stains – Where objects almost were, burned into walls
+6. Radio Whispers – Just loud enough to make you remove your helmet…
+
+### 4. Forgotten Lives
+1. Mummified Snacks – Found in lockers, decades past expiration
+2. Fingernail Grooves – Carved into cryopod lids from the inside
+3. Unsent Love Letters – Found crumpled in air vents
+4. Children’s Drawings – Taped to bunks in crew quarters that never had kids
+5. Customized Tools – Worn handles molded to hands that aren’t yours
+6. Last Shift Logs – Half-written entries in suddenly shaky handwriting
+
+### 5. Industrial Grotesque
+1. Machine Slurry – A greasy paste of skin cells and lubricant in gear housings
+2. Bone Dust – Clogging the filters of old mining rigs
+3. Fused Safety Gear – Melted into corpses during the accident
+4. Pneumatic Screams – Tools that sound like dying animals when used
+5. Black Lung Mucus – Coughed into recyclers by veteran spacers
+6. The Break Room – Coffee machine full of something thick and moving
+
+### 6. The Void’s Touch
+1. Fractal Ice – Forms perfect geometric patterns on viewports
+2. Singing Metal – Hull plates that hum in the absence of stars
+3. Pressure Blisters – Swelling inward on airlock doors
+4. Navigation Ghosts – Phantom stars that only appear on your scopes
+5. EVA Suit Stains – Like something pressed against the faceplate from outside
+6. The Quiet – Not just silence—anti-sound that swallows screams
+
+===== Plot =====
+
+### 1. The Job
+1. [EMPLOYER] hires [CREW] to retrieve [MACGUFFIN] from [HAZARDOUS LOCATION]
+2. [CREW] discovers [EMPLOYER] is hiding [DARK SECRET] about [JOB]
+3. [CREW] is offered [LARGE SUM] for [ILLEGAL ACT], but [CATCH]
+4. [DISTRESS SIGNAL] lures [CREW] to [ABANDONED SHIP/STATION], [HORROR AWAITS]
+5. [CREW] must deliver [CARGO] to [REMOTE COLONY], but [CARGO IS ALIVE]
+6. [AUTHORITY FIGURE] blackmails [CREW] into [SUICIDE MISSION]
+
+### 2. The Descent
+1. [SHIP SYSTEM] fails, stranding [CREW] near [DEADLY PHENOMENON]
+2. [CREW MEMBER] finds [BLOODY MESSAGE] hinting at [IMPENDING DOOM]
+3. [STRANGE TRANSMISSION] reveals [LOCATION] is not what it seems
+4. [CREW] realizes [MACGUFFIN] is actually [CURSED/ALIVE/DANGEROUS]
+5. [CREW MEMBER] is infected by [PARASITE/XENOMORPH/BIOPLAGUE]
+6. [SHIP AI] begins acting [ERRATIC/VIOLENT], locking down [SECTION]
+
+### 3. The Horror
+1. [MONSTER/ENTITY] slaughters [REDSHIRT] in [GRISLY FASHION]
+2. [CREW] uncovers [EXPERIMENT LOGS] detailing [HUMAN EXPERIMENTS]
+3. [PHANTOM WHISPERS] lead [CREW MEMBER] to [FORBIDDEN AREA]
+4. [HALLUCINATIONS] reveal [CREW MEMBER]’s [PAST TRAUMA/SECRET]
+5. [CORPORATE LACKY] betrays [CREW] to cover up [ATROCITY]
+6. [SURVIVOR] warns [CREW] too late: “[ESCAPE IS IMPOSSIBLE]”
+
+### 4. The Tipping Point
+1. [CREW] must choose: [SACRIFICE SOMEONE] or [ALL DIE]
+2. [ESCAPE VEHICLE] is destroyed, leaving [CREW] stranded with [THREAT]
+3. [CREW MEMBER] volunteers for [SUICIDE MISSION] to disable [THREAT]
+4. [WEAPON/SYSTEM] malfunctions, leaving [CREW] defenseless against [HORROR]
+5. [SHIP/STATION] begins [SELF-DESTRUCT/COLLAPSE], [TIMER STARTS]
+6. [CREW] learns [THREAT] is already [INSIDE/INFECTING] them
+
+### 5. The Escape
+1. [CREW] flees through [MAZE-LIKE STRUCTURE] as [THREAT] pursues
+2. [LAST STAND] in [LOCATION] as [MONSTERS] break through [BARRIER]
+3. [CREW MEMBER] stays behind to hold off [THREAT], [HEROIC DEATH]
+4. [TRAPDOOR/VAULT] leads to [ESCAPE ROUTE], but [ONE LAST DANGER]
+5. [CREW] must [OUTRUN/OUTSMART] [THREAT] before [TIMER RUNS OUT]
+6. [FINAL OBSTACLE] blocks escape—[SOLUTION] requires [SACRIFICE/TRICKERY]
+
+### 6. The Aftermath
+1. [SOLE SURVIVOR] drifts in [ESCAPE POD], [PTSD/INFECTION] setting in
+2. [CREW] is [BLAMED/COVERED UP] by [CORPORATION/AUTHORITY]
+3. [SURVIVORS] vow revenge on [CORPORATION/ENTITY] responsible
+4. [MACGUFFIN] resurfaces elsewhere, [CYCLE BEGINS ANEW]
+5. [CREW MEMBER]’s [SECRET PAST] comes back to haunt them
+6. [SHIP’S BLACK BOX] reveals [HORRIFYING TRUTH] to [NEW VICTIMS]

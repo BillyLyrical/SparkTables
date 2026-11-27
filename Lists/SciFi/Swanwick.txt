@@ -1,0 +1,655 @@
+====== Swanwick ======
+
+A Roleplaying Game about The books of Michael Swanwick especially "Darger and Surplus 2 - Chasing the Phoenix" and "The Iron Dragons Daughter"
+
+===== Roles =====
+
+1. Industrial Sorcery
+1. Iron Dragon Pilot
+2. Steam-Witch Engineer
+3. Factory Shaman
+4. Alchemy Lab Technician
+5. Component Smuggler
+6. Arcane Quality Inspector
+
+2. High-Stakes Grifting
+1. Disguised Confidence Trickster
+2. Master Forger
+3. Genetic Aristocrat Impersonator
+4. Relic Peddler
+5. Professional Honey-Pot
+6. Street-Corner Shell-Game Artist
+
+3. Faerie Noir
+1. Unseelie Enforcer
+2. Glamour-Addicted Private Eye
+3. Changeling Runaway
+4. Goblin Market Broker
+5. Slumming Elf Socialite
+6. Courtly Assassin
+
+4. Post-Human Rogues
+1. Bio-Engineered Talking Dog
+2. Uplifted Chimera Scout
+3. Rogue Artificial Intelligence
+4. Memory-Wiped Clone
+5. Synthetic Courtesan
+6. Cybernetic Grave Robber
+
+5. Bureaucratic & Legal
+1. Infernal Contract Lawyer
+2. Soul-Debt Collector
+3. Ministry Archivist
+4. Tax-Exempt Martyr
+5. Patent-Theft Investigator
+6. Diplomatic Courier
+
+6. Marginalized & Outcast
+1. Scavenger of Wonders
+2. Radical Student Revolutionary
+3. Disgraced Academic
+4. Hedge-Wizard Drifter
+5. Iron-Works Escapologist
+6. Prophetic Madman
+
+===== Ties =====
+
+1. Professional Entanglements
+1. Unpaid Soul-Debt
+2. Rival Grifter Partner
+3. Indentured Factory Contract
+4. Disgraced Mentor
+5. Reluctant Informant
+6. Shared Patent Ownership
+
+2. Arcane & Biological
+1. Genetic Lineage Link
+2. Symbiotic Parasite Host
+3. Bound By Geas
+4. Shared Dream-Space
+5. Alchemy-Induced Blood-Bond
+6. Reincarnation Cycles
+
+3. Criminal & Underworld
+1. Witnessed Secret Crime
+2. Fled Failed Heist
+3. Blackmarket Debt Holder
+4. Undercover Double-Agent
+5. Smuggling Route Contact
+6. Shared Prison Sentence
+
+4. Social & Political
+1. Arranged Political Marriage
+2. Exiled Family Member
+3. Revolutionary Cell Comrade
+4. Courtly Intrigue Pawn
+5. Academic Rivalry
+6. High-Society Patron
+
+5. Emotional & Personal
+1. Childhood Changeling Friend
+2. Spurned Former Lover
+3. Vengeful Blood Feud
+4. Protective Younger Sibling
+5. Forgotten Shared Past
+6. Unrequited Courtly Love
+
+6. Technological & Draconic
+1. Dragon-Pilot Co-dependent
+2. Component Salvage Team
+3. Machine-Spirit Interface
+4. Experimental Test Subject
+5. Logic-Loop Agreement
+6. Sabotaged Engine Partner
+
+===== Needs =====
+
+1. Material Wealth
+1. Clear Massive Debt
+2. Buy Way Out
+3. Secure Royal Pension
+4. Control Local Market
+5. Fund Forbidden Experiment
+6. Own Private Airship
+
+2. Status & Power
+1. Usurp Current Master
+2. Earn Aristocratic Title
+3. Infiltrate Inner Circle
+4. Lead Successful Coup
+5. Restore Family Honour
+6. Manipulate High Court
+
+3. Arcane Knowledge
+1. Decipher Dragon Logic
+2. Master Forbidden Alchemy
+3. Locate Lost Grimoire
+4. Unlock Genetic Potential
+5. Stabilize Reality Rift
+6. Map Faerie Realms
+
+4. Revenge & Justice
+1. Kill Former Partner
+2. Expose Government Conspiracy
+3. Destroy Slave Factory
+4. Reclaim Stolen Inheritance
+5. Settle Blood Feud
+6. Punish Corrupt Official
+
+5. Survival & Escape
+1. Erase Criminal Record
+2. Find Permanent Cure
+3. Outrun Infernal Bounty
+4. Reach Safe Haven
+5. Shed Current Identity
+6. Break Master's Geas
+
+6. Ideology & Change
+1. Topple Industrial Complex
+2. Ignite Worker Strike
+3. Reveal Divine Fraud
+4. Protect Sacred Grove
+5. Spread Radical Pamphlets
+6. Abolish Soul Contracts
+
+===== Things =====
+
+1. Industrial Sorcery
+1. Iron Dragon Tooth
+2. Pressurised Soul-Canister
+3. Alchemy-Grade Mercury
+4. Self-Heating Brass Boiler
+5. Clockwork Heart-Regulator
+6. Lead-Lined Spellbook
+
+2. Tools of the Trade
+1. Weighted Bone Dice
+2. Master-Key Skeleton Set
+3. Chemically Treated Mirror
+4. Invisible Ink-Well
+5. Pocket-Sized Voice-Thief
+6. Forged Travel Papers
+
+3. Faerie Artifacts
+1. Cold-Iron Dagger
+2. Glamour-Weaving Loom
+3. Never-Empty Brandy Flask
+4. Thistle-Down Cloak
+5. Singing Silver Flute
+6. Petrified Elf-Ear
+
+4. Post-Human Tech
+1. Neural-Link Interface Cable
+2. Nanite Repair Fluid
+3. Encrypted Data-Shard
+4. Synthetic Skin-Patch
+5. Bio-Metric Fingerprint Mold
+6. Cracked AI-Core
+
+5. Weapons & Violence
+1. Steam-Powered Harpoon
+2. Glass-Shot Revolver
+3. Acid-Etched Rapier
+4. Miniature Black-Hole Grenade
+5. Serrated Factory Blade
+6. Dragon-Scale Shield
+
+6. High-Value MacGuffins
+1. Phoenix-Fire Map
+2. Unsigned Royal Pardon
+3. Primordial Dragon Egg
+4. Forbidden Genetic Sequence
+5. Void-Engine Blueprint
+6. Saint's Reliquary Box
+
+===== Places =====
+
+1. Industrial Hellscapes
+1. Iron Dragon Hangar
+2. Clogged Smelter-Pit
+3. Steam-Pipe Catacombs
+4. Automated Assembly-Line
+5. Sulphuric Waste-Lagoon
+6. Clockwork Loom-Floor
+
+2. Urban Decay
+1. Fog-Drenched Back-Alley
+2. Tenement Roof-Garden
+3. Disused Subway-Tunnel
+4. Overcrowded Soup-Kitchen
+5. Abandoned Watch-Tower
+6. Flooded Basement-Ghetto
+
+3. Faerie Enclaves
+1. Hollowed-Hill Ballroom
+2. Thistle-Choked Ruin
+3. Glamour-Shifting Market
+4. Living Willow-Fortress
+5. Moon-Lit Mirror-Pool
+6. Decaying Courtly Orchard
+
+4. High-Society Hubs
+1. Floating Gilded-Airship
+2. Marble Ministry-Hall
+3. Opera House Balcony
+4. Private Alchemical-Club
+5. Royal Botanical-Conservatory
+6. Ivory Patent-Office
+
+5. Frontier & Wilds
+1. Muddy Gold-Rush Camp
+2. Desolate Mountain-Pass
+3. Rusty Scrap-Yard
+4. Petrified Forest-Clearing
+5. Isolated Coastal-Lighthouse
+6. Wind-Swept Moorland
+
+6. Dens of Iniquity
+1. Smoke-Filled Gambling-Den
+2. Underground Boxing-Ring
+3. Grifter's Safe-House
+4. Illegal Surgery-Clinic
+5. Back-Room Printing-Press
+6. Waterfront Smuggler's-Cove
+
+===== Foes =====
+
+1. Draconic & Mechanical
+1. Iron Dragon Hatchling
+2. Steam-Vent Stalker
+3. Clockwork Guard Dog
+4. Scrapped Engine-Wraith
+5. Autonomous Harpoon-Sentry
+6. Piston-Limbed Porter
+
+2. Faerie Host
+1. Cold-Iron Soldier
+2. Thorn-Knight Cavalry
+3. Red-Cap Butcher
+4. Shadow-Stitched Assassin
+5. Wingless Pixie Thug
+6. Glamour-Veiled Sniper
+
+3. Bio-Engineered Horrors
+1. Feral Talking Dog
+2. Multi-Limbed Lab-Escapee
+3. Toxic Sludge-Slime
+4. Chimeric Guard-Beast
+5. Parasitic Brain-Worm
+6. Hive-Minded Rat-Swarm
+
+4. Industrial Enforcers
+1. Riot-Shield Policeman
+2. Chain-Wielding Overseer
+3. Hired Pinkerton Thug
+4. Gas-Masked Grenadier
+5. Heavy-Armoured Breacher
+6. Union-Busting Goon
+
+5. Infernal & Undead
+1. Soul-Bound Debt-Zombier
+2. Smoke-Form Demon
+3. Reanimated Factory Worker
+4. Hell-Hound Tracker
+5. Ethereal Patent-Ghost
+6. Skeletal Clerk-Automaton
+
+6. Underworld Scum
+1. Razor-Wielding Cut-Purse
+2. Alleyway Mugger-Group
+3. Desperate Debt-Slaver
+4. Back-Stabbing Grifter-Junior
+5. Wharf-Side Brute
+6. Opium-Addicted Gunman
+
+===== Sides =====
+
+1. Industrial Empires
+1. The Iron Works
+2. Steam-Baron Cartel
+3. Ministry of Patents
+4. Coal-Dust Hegemony
+5. Smelter’s Guild Union
+6. Imperial Rail Authority
+
+2. Faerie Courts
+1. High Seelie Parliament
+2. Unseelie Shadow Cabinet
+3. The Thistle-Crown Remnant
+4. Wild Hunt Militia
+5. Glamour-Merchant Syndicate
+6. Exile Changeling Colony
+
+3. Grifter Confederacies
+1. The Invisible College
+2. Three-Card-Monte Brotherhood
+3. Counterfeit Mint-Ring
+4. Information-Broker Network
+5. The Rookery Alliance
+6. Disguise-Artist Guild
+
+4. Post-Human Factions
+1. Uplifted Beast Front
+2. Rogue AI Collective
+3. The Clone Liberation
+4. Chimeric Gene-Splicers
+5. Synthetic Soul-Seekers
+6. Bio-Hacker Communes
+
+5. Infernal Bureaucracies
+1. The Debt-Collection Ministry
+2. Soul-Contract Registry
+3. Hell-Fire Insurance Group
+4. Infernal Trade Commission
+5. Damnation Audit Bureau
+6. Purgatory Customs Office
+
+6. Revolutionary Cells
+1. Machine-Wrecker Luddites
+2. Red-Star Folk-Opera
+3. Alchemical Freedom Fighters
+4. The Void-Engine Resistance
+5. Anti-Dragon Partisans
+6. Scrap-Yard Sovereign State
+
+===== Twists =====
+
+1. Identity & Origin
+1. Secretly a Changeling
+2. You are Clone-01
+3. Target is your Father
+4. Memories are Fabricated
+5. You are the MacGuffin
+6. Actually a Talking Dog
+
+2. Hidden Loyalties
+1. Partner is Undercover
+2. Patron is the Villain
+3. Enemy is a Sibling
+4. Guild Sold You Out
+5. Target is Already Dead
+6. Everyone is a Traitor
+
+3. Arcane Revelations
+1. Dragon is Sentient
+2. Magic is Dying Technology
+3. Soul-Debt was Forged
+4. World is a Simulation
+5. Ritual Requires your Death
+6. Map Leads to Nowhere
+
+4. Material Shifts
+1. Gold is Alchemical Lead
+2. Contract has Hidden Clause
+3. Weapon is a Tracker
+4. Payload is a Bomb
+5. Loot is Highly Radioactive
+6. Artifact is a Parasite
+
+5. Environmental Changes
+1. Airship is Crashing
+2. The City is Alive
+3. Reality is Thinning Here
+4. Floor is Clockwork Gears
+5. Glamour Fades at Midnight
+6. Iron Dragon Wakes Up
+
+6. Grand Scale Shifts
+1. War was a Distraction
+2. Villain is Right
+3. Time is Looping Back
+4. Prophecy was a Prank
+5. The Revolution is Corporate
+6. God is an AI
+
+===== Rides =====
+
+1. Industrial Steam-Tech
+1. Armoured Rail-Crawler
+2. Steam-Powered Velocipede
+3. Heavy Iron-Clad Barge
+4. Coal-Fired Delivery Van
+5. Piston-Driven Walking Stilt
+6. Pressurised Steam-Skiff
+
+2. Draconic Transports
+1. Military Iron Dragon
+2. Sub-Orbital Cargo Wyrm
+3. Mechanical Dragon-Carrier
+4. Wingless Tunnel-Drake
+5. Salvaged Dragon-Hulk
+6. High-Altitude Scout Serpent
+
+3. Faerie & Biological
+1. Giant Stag-Beetle
+2. Shadow-Stitched Ghost Horse
+3. Flying Thistle-Down Seed
+4. Bio-Engineered Dire Wolf
+5. Chimeric Carriage-Beast
+6. Telepathic Giant Eagle
+
+4. Post-Human & Synthetic
+1. Sentient AI-Cycle
+2. Floating Magnet-Sled
+3. Neural-Linked Hover-Pod
+4. Bio-Mechanical Walking Tank
+5. Autonomous Drone-Platform
+6. Synthetic Dolphin-Sub
+
+5. Aerial Vessels
+1. Gilded Luxury Airship
+2. Hydrogen-Leaking Gas-Bag
+3. Clockwork Ornithopter
+4. Canvas-Winged Glider
+5. Military Assault Zeppelin
+6. Solar-Sail Sky-Cutter
+
+6. Marginal & Makeshift
+1. Rust-Bucket Tug-Boat
+2. Reconditioned Mining-Drill
+3. Improvised Scrap-Raft
+4. Stolen Postal-Cart
+5. Pedal-Powered Rail-Trolley
+6. Heavy Log-Sledge
+
+===== Folk =====
+
+1. High-Born & Elites
+1. Genetic High-Aristocrat
+2. Corporate Board Member
+3. Pure-Blood Faerie Noble
+4. Tenured Alchemical Professor
+5. Iron-Baron Heir
+6. Patent-Office Chancellor
+
+2. The Working Grime
+1. Shift-Worker Serf
+2. Steam-Pipe Maintenance Crew
+3. Indentured Assembly-Line Hand
+4. Coal-Scuttle Urchin
+5. Boiler-Room Stoker
+6. Dock-Side Stevedore
+
+3. Faerie Outcasts
+1. Urbanised Slum-Elf
+2. Half-Breed Changeling
+3. Iron-Sick Goblin
+4. Exiled Sprite Refugee
+5. Wing-Clipped Pixie
+6. Glamour-Starved Beggar
+
+4. Post-Human Clades
+1. Batch-Grown Clone
+2. Uplifted Labour Beast
+3. Synthetic Persona-Shell
+4. Neural-Mapped Ghost
+5. Spliced Chimera Worker
+6. Memory-Wiped Custodian
+
+5. Shadow & Underworld
+1. Career Confidence Trickster
+2. Unregistered Alchemist
+3. Black-Market Broker
+4. Stateless Drifter
+5. Fugitive Patent-Thief
+6. Disgraced Ministry Clerk
+
+6. Frontier & Rural
+1. Gold-Coast Prospector
+2. Hard-Scrabble Peasant
+3. Wilderness Trapper
+4. Itinerant Folk-Singer
+5. Mountain Hermit
+6. Coastal Salvage-Scavenger
+
+===== Magic =====
+
+1. Industrial Sorcery
+1. Hot-Swap Soul-Transfer
+2. Metal-Stress Curse
+3. Boiler-Pressure Blessing
+4. Clockwork Heart-Sync
+5. Magnetic-Field Geas
+6. Alchemical Solder-Spell
+
+2. Faerie Glamour
+1. False-Gold Illusion
+2. Memory-Erasure Mist
+3. True-Name Binding
+4. Eternal-Dance Curse
+5. Thistle-Path Shortcut
+6. Mirror-Image Cloak
+
+3. Draconic Logic
+1. Dragon-Breath Shield
+2. Metal-Sense Trance
+3. Combustion-Engine Hex
+4. Iron-Skin Hardening
+5. Wing-Beat Levitation
+6. Dragon-Speak Command
+
+4. Infernal Law
+1. Soul-Contract Loophole
+2. Interest-Rate Curse
+3. Fine-Print Geas
+4. Debt-Transfer Spell
+5. Witness-Silence Blessing
+6. Damnation-Deferment Writ
+
+5. Biological Mutations
+1. Rapid-Cell Regeneration
+2. Pheromone-Control Aura
+3. Venom-Spit Hex
+4. Chimeric Limb-Growth
+5. Neural-Overload Curse
+6. Adrenaline-Rush Blessing
+
+6. Relics & Artifacts
+1. Self-Filling Ink-Well
+2. Ghost-Detection Goggles
+3. Infinite-Capacity Battery
+4. Time-Dilation Watch
+5. Reality-Anchoring Spike
+6. Sentient Bone-Charms
+
+===== Vibes =====
+
+1. Industrial Decay
+1. Oily Rainbow Puddles
+2. Constant Hissing Steam
+3. Soot-Caked Window Panes
+4. Peeling Lead Paint
+5. Rust-Flaked Iron Railings
+6. Gritty Coal-Dust Wind
+
+2. Faerie Presence
+1. Smell of Crushed Mint
+2. Flickering Foxfire Lamps
+3. Moth-Eaten Silk Ribbons
+4. Unnaturally Sharp Shadows
+5. Tang of Bitter Almonds
+6. Dew-Dripping Iron Spikes
+
+3. High-Tech Grime
+1. Frayed Copper Wiring
+2. Scratched Plastic Screens
+3. Humming Neon Tubing
+4. Leaking Hydraulic Fluid
+5. Flickering Holo-Ads
+6. Pock-Marked Synthetic Skin
+
+4. Material Textures
+1. Cold Hammered Brass
+2. Rough Burlap Sacks
+3. Polished Dragon Bone
+4. Cracked Green Leather
+5. Corrugated Tin Sheets
+6. Smooth Alchemical Glass
+
+5. Sensory Overload
+1. Rhythmic Hammer Clangs
+2. Acrid Ozone Scent
+3. Distant Folk-Opera Melodies
+4. Bitter Chicory Coffee
+5. Choking Chemical Fog
+6. Grinding Gear Teeth
+
+6. Marks of Status
+1. Wax-Sealed Official Documents
+2. Silver-Topped Walking Canes
+3. Tarnished Brass Buttons
+4. Embroidered Family Crests
+5. Hand-Written Patent Notes
+6. Custom-Tailored Overcoats
+
+===== Plot =====
+
+1. The Setup: Low Stakes & Long Odds
+1. [PROTAGONIST] accepts [DEBT] from [FACTION] to fund [AMBITION].
+2. [GRITER] identifies [MARK] possessing [MACGUFFIN] at [LOCATION].
+3. [OUTCAST] discovers [OBJECT] hidden within [INDUSTRIAL HELLSCAPE].
+4. [PROTAGONIST] is hired by [PATRON] to investigate [SOCIAL CLASS].
+5. [MINION] escapes [STRONGHOLD] carrying [FORBIDDEN KNOWLEDGE].
+6. [PROTAGONIST] forms [BOND] with [FOE] over shared [GOAL].
+
+2. The Complication: Rising Pressure
+1. [FOE] demands [OBJECT] as payment for [RELATIONSHIP].
+2. [PROTAGONIST] uses [GLAMOUR] to infiltrate [HIGH-SOCIETY HUB].
+3. [DRAGON] malfunctions while [PROTAGONIST] is navigating [FRONTIER].
+4. [FACTION] declares [PROTAGONIST] a [OUTLAW] for stealing [MACGUFFIN].
+5. [PROTAGONIST] must choose between [AMBITION] and [BOND].
+6. [SOCIAL CLASS] riots at [LOCATION] disrupting [PROTAGONIST]'s plan.
+
+3. The Pivot: Shift in Perspective
+1. [TWIST] reveals that [PATRON] is actually [FOE].
+2. [PROTAGONIST] discovers [OBJECT] is a [POST-HUMAN TECH] tracker.
+3. [BOND] is tested when [RELATIONSHIP] involves a [GEAS].
+4. [PROTAGONIST] realizes [LOCATION] is a [INFERNAL BUREAUCRACY] trap.
+5. [FACTION] offers [PROTAGONIST] a [ROYAL PARDON] to betray [BOND].
+6. [PROTAGONIST] uses [DRACONIC LOGIC] to survive [ENVIRONMENTAL SHIFT].
+
+4. The Descent: The Cost of Doing Business
+1. [PROTAGONIST] loses [OBJECT] during a [FAERIE NOIR] ambush.
+2. [FOE] captures [BOND] and imprisons them in [STRONGHOLD].
+3. [PROTAGONIST] suffers [CURSE] after failing to fulfill [GEAS].
+4. [FACTION] destroys [LOCATION] to erase evidence of [MACGUFFIN].
+5. [PROTAGONIST] takes [SOUL-DEBT] to gain [MAGIC] for revenge.
+6. [GRIFTER] is out-conned by [TWIST], losing all [MATERIAL WEALTH].
+
+5. The Climax: The Final Grift
+1. [PROTAGONIST] deploys [WEAPON] against [DRAGON] at [LOCATION].
+2. [PROTAGONIST] exposes [TWIST] to [SOCIAL CLASS] to spark [REVOLUTION].
+3. [FOE] is cornered by [PROTAGONIST] using [FORGED PAPERS] and [GLAMOUR].
+4. [PROTAGONIST] sacrifices [OBJECT] to break [CURSE] affecting [BOND].
+5. [FACTION] collapses when [PROTAGONIST] deletes [FORBIDDEN DATA].
+6. [PROTAGONIST] faces [FOE] in a duel of [INDUSTRIAL SORCERY].
+
+6. The Resolution: The Aftermath
+1. [PROTAGONIST] settles [DEBT] but remains a [OUTCAST].
+2. [BOND] leaves [PROTAGONIST] to join [FACTION] in [LOCATION].
+3. [PROTAGONIST] assumes [NEW IDENTITY] and disappears into [FRONTIER].
+4. [MACGUFFIN] is revealed to be [TWIST], changing [WORLD STATUS].
+5. [PROTAGONIST] achieves [AMBITION] but at the cost of [BOND].
+6. [STORY] ends with [PROTAGONIST] playing [BANJO] in [DEN OF INIQUITY].
+
+

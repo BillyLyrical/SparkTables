@@ -1,0 +1,653 @@
+====== Dragonlance ======
+
+ADnD Dragonlance
+
+===== Roles =====
+
+### 1. Warriors of Krynn
+1. Knight of Solamnia
+2. Barbarian of the Plains
+3. Mercenary Swordsman
+4. Draconian Gladiator
+5. Qualinesti Blade Dancer
+6. Minotaur Legionnaire
+
+### 2. Arcane Practitioners
+1. White Robe Wizard
+2. Red Robe Wizard
+3. Black Robe Wizard
+4. Wild Magic Sorcerer
+5. Gnome Tinkerer-Inventor
+6. Dark Sorcerer of Nuitari
+
+### 3. Divine Servants
+1. Cleric of Paladine
+2. Priestess of Mishakal
+3. Dark Disciple of Takhisis
+4. Druid of Chislev
+5. Monk of Majere
+6. Zealot of Sargonnas
+
+### 4. Rogues & Outcasts
+1. Kender Wanderer
+2. Thieves’ Guild Cutpurse
+3. Half-Elven Smuggler
+4. Bandit of the High Clerist’s Tower
+5. Irda Infiltrator
+6. Ogre Turncoat
+
+### 5. Monsterous & Unusual
+1. Draconian Baaz Warrior
+2. Werewolf of Khur
+3. Ghost of the Cataclysm
+4. Centaur Scout
+5. Gargoyle Spy
+6. Undead Servant of Chemosh
+
+### 6. Folk of the Land
+1. Solamnic Farmer-Militia
+2. Abanasinian Nomad
+3. Silvanesti Archer
+4. Dwarven Forge-Keeper
+5. Ergothian Sailor
+6. Tinker Gnome “Helper”
+
+===== Ties =====
+
+### 1. Loyalty & Duty
+1. Sworn Oath to the Knights of Solamnia
+2. Blood Debt to a Mercenary Captain
+3. Bound by the Measure – Solamnic Code
+4. Oath of Vengeance Against the Dragon Armies
+5. Lifelong Bodyguard to a Noble
+6. Conscripted into the Whitestone Forces
+
+### 2. Family & Heritage
+1. Estranged Sibling in the Black Robes
+2. Last Survivor of a Fallen House
+3. Adopted by Kender – Much to Your Dismay
+4. Secret Heir to a Throne in Exile
+5. Clanless Dwarf Seeking Honor
+6. Forbidden Love – e.g., Elf & Human
+
+### 3. Faith & Divinity
+1. Chosen by Paladine for a Prophecy
+2. Excommunicated from the Temple of Takhisis
+3. Atonement Quest for Past Heresy
+4. Shared Vision from Mishakal
+5. Doomed by a Dark Pact with Sargonnas
+6. Guardian of a Sacred Relic
+
+### 4. Rivalry & Conflict
+1. Dueling Rival – Mage, Knight, or Thief
+2. Competing Claimant to a Title/Legacy
+3. Former Comrade Now Serving Evil
+4. Rival Scholar Disputing Your Research
+5. Feuding Merchant Houses – e.g., Ergothian vs. Solamnic
+6. Opposing Philosophies – Magic, War, or Faith
+
+### 5. Debt & Obligation
+1. Owes Money to the Thieves’ Guild
+2. Saved by a Minotaur—Now They Collect
+3. Owed a Favor by a High Clerist Knight
+4. Indentured to a Gnome’s Mad Invention
+5. Harboring a Fugitive – e.g., Silvanesti Rebel
+6. Oathbound to Protect a Kender – Regrettably
+
+### 6. Fate & Mystery
+1. Shared Doom from a Prophecy
+2. Cursed by the Cataclysm’s Echo
+3. Reincarnated Souls from the Lost Battles
+4. Bound to a Sentient Artifact
+5. Haunted by a Ghost of the Third Dragon War
+6. Marked by the Conclave for Unknown Reasons
+
+===== Needs =====
+
+### 1. Power & Dominion
+1. Claim a Dragonlance for personal conquest
+2. Usurp a Solamnic Knightly Order
+3. Unlock the secrets of the Towers of High Sorcery
+4. Rally an army of Draconians under your banner
+5. Become the High Clerist’s Tower’s undisputed master
+6. Seize control of a lost dwarven citadel
+
+### 2. Redemption & Atonement
+1. Atone for failing to stop a loved one’s death
+2. Redeem a disgraced family name
+3. Lift a curse placed by the gods of old
+4. Prove loyalty to an order that cast you out
+5. Undo a past betrayal that doomed a city
+6. Free a soul bound to the Abyss
+
+### 3. Knowledge & Secrets
+1. Recover a lost spellbook of Magius
+2. Decipher the true cause of the Cataclysm
+3. Unearth the burial site of Huma Dragonbane
+4. Learn the true fate of the Irda
+5. Steal the forbidden archives of Palanthas
+6. Expose a conspiracy within the Conclave of Wizards
+
+### 4. Survival & Freedom
+1. Escape slavery under the Dragon Armies
+2. Flee a cursed homeland – e.g., Silvanesti
+3. Survive a prophecy marking you for death
+4. Break free from a dark pact with Takhisis
+5. Resist conscription into a lord’s war
+6. Outrun a bounty placed by the Thieves’ Guild
+
+### 5. Faith & Divine Will
+1. Fulfill a holy prophecy before the appointed time
+2. Purge a temple defiled by dark forces
+3. Convert a nation to the worship of your god
+4. Die a martyr’s death to ensure victory
+5. Recover a stolen relic of Mishakal
+6. Lead a pilgrimage to the ruins of Istar
+
+### 6. Personal & Emotional
+1. Reunite with a lost love thought dead
+2. Kill the one who murdered your mentor
+3. Prove yourself to a doubting family
+4. Protect a Kender from their own curiosity
+5. Outshine a rival in the eyes of history
+6. Live long enough to see your legacy secured
+
+===== Things =====
+
+### 1. Weapons of Legend
+1. A Dragonlance – fragment or replica
+2. Wyrmslayer, a sword forged from a red dragon’s fang
+3. Staff of Magius – or a corrupted copy
+4. The Black Blade of Kith-Kanan, an elven relic
+5. Minotaur War-Axe inscribed with forgotten battles
+6. Whistling Arrow of Huma, said to summon spirits
+
+### 2. Arcane & Mystical
+1. Orb of Dragonkind – or a flawed imitation
+2. Spellbook of Fistandantilus – missing pages
+3. Everflame Lantern, fueled by Mishakal’s light
+4. Cursed Silver Armlet of Soth
+5. Gnomefire Gem – unstable teleportation device
+6. Black Robe’s Bargain—a contract with a dark price
+
+### 3. Divine Relics
+1. Blue Crystal Staff – or a broken shard
+2. Chalice of Paladine, stolen from a ruined temple
+3. Tears of Mishakal, healing gems now dried to stone
+4. Horn of Kiri-Jolith, lost in the Blood Sea
+5. Mask of Zeboim, which whispers of storms
+6. Chain of Takhisis, binds the wearer to her will
+
+### 4. Tools & Oddities
+1. Kender’s Bottomless Pouch – where did that come from?
+2. Dwarven Forge-Hammer, imbued with ancestral memory
+3. Elven Moon Compass, points to lost Silvanesti
+4. Thieves’ Guild Lockpicks – with a hidden poison needle
+5. Gnome’s “Working” Invisibility Cloak – 50% chance to fail
+6. Mercenary’s Bloodstained Map to a hidden vault
+
+### 5. Cursed & Dangerous
+1. The Crown of Lorac, haunted by nightmares
+2. Draconian Skin-Banner, whispers in Abyssal
+3. Soulcoin of Khisanth, traded in the Abyss
+4. The Broken Hourglass, slows time erratically
+5. Skull of a Black Robe, still casting spells
+6. The Last Page of the Book of Lunitari, burns when read
+
+### 6. Mundane But Plot-Critical
+1. Sealed Letter from the High Clerist
+2. Innkeeper’s Ledger – with coded entries
+3. A Simple Wooden Ring – key to a secret door
+4. Farmer’s “Lucky” Turnip – actually magical
+5. Barkeep’s Reserved Sign – engraved with dwarven runes
+6. Child’s Doll that survived the Cataclysm
+
+===== Places =====
+
+### 1. Ruins of the Ancients
+1. The Sunken Tower of Istar – half-submerged in a lake
+2. Broken Citadel of Dargaard Keep – haunted by echoes
+3. The Shattered Library of Palanthas – forbidden knowledge
+4. Ruins of Xak Tsaroth – overrun by draconians
+5. Lost Shrine of Kiri-Jolith – hidden in the mountains
+6. The Crumbling Bridge of Dreams – leads to the Abyss
+
+### 2. Fortresses & Strongholds
+1. High Clerist’s Tower – abandoned wing
+2. The Black Dragon’s Lair – abandoned… or is it?
+3. Thieves’ Guild Underground Vault – Palanthas sewers
+4. Minotaur Warship – stranded on a cliffside
+5. Solamnic Outpost – cut off from reinforcements
+6. Gnome Workshop-Fortress – half-collapsed, still ticking
+
+### 3. Wilderness & Hidden Havens
+1. The Inn of the Last Home – safe… for now
+2. Qualinesti Tree-Top Refuge – guarded by ghosts
+3. Cave of the White Stag – sacred meeting place
+4. The Blood Sea’s Floating Wreck – pirate hideout
+5. Kender Warrens – labyrinth of stolen treasures
+6. The Whispering Glen – portal to another time
+
+### 4. Dark & Forbidden
+1. Temple of Takhisis – defiled, but not empty
+2. The Catacombs of Zhakar – plague-ridden
+3. Fistandantilus’ Hidden Sanctum – still trapped
+4. The Well of Souls – where the dead whisper
+5. Necromancer’s Tower in Neraka – shadows move
+6. The Black Pit of Karthay – where dragons fear to go
+
+### 5. Trade & Civilization
+1. Palanthas’ Secret Bazaar – magic and contraband
+2. Port Balifor’s Smuggler Docks – lawless and wild
+3. Solace’s Underground Market – run by kender
+4. The Ironhammer Clan’s Forge – dwarven secrets
+5. Elven Enclave of Southern Ergoth – hidden in mist
+6. The Last Stop Tavern – neutral ground for enemies
+
+### 6. Mystical & Otherworldly
+1. The Tower of Wayreth – shifts in and out of reality
+2. The Glitterpalace of Lunitari – dream realm
+3. The Stormhall of Zeboim – floating in a hurricane
+4. The Gardens of Zivilyn – time flows differently
+5. The Maze of Takhisis – shifts to test the wicked
+6. The Pool of Seeing – shows visions… at a cost
+
+===== Foes =====
+
+### 1. Draconic Minions
+1. Draconian – Baaz – Stout, lizard-like warriors who turn to stone on death
+2. Draconian – Kapak – Stealthy assassins with acidic blood
+3. Draconian – Sivak – Shapeshifters that assume their killer’s form when slain
+4. Dragonarmor Skeleton – Undead warriors clad in cursed dragon-scale armor
+5. Winged Kobold – Small, bat-winged draconic scouts
+6. Dragonflesh Golem – A stitched-together horror made from dragon parts
+
+### 2. Humanoid Raiders
+1. Hobgoblin Legionnaire – Disciplined, armored shock troops
+2. Ogre Mercenary – Brute enforcers wielding massive clubs
+3. Bandit Outrider – Mounted highwaymen with crossbows
+4. Black Robe Cultist – Mage-priests serving dark gods
+5. Aurak War Thrall – Berserkers infused with draconic rage
+6. Desert Nomad Slasher – Scimitar-wielding dervishes
+
+### 3. Undead Legion
+1. Death Knight of Takhisis – A fallen Solamnic knight in cursed plate
+2. Spectral Sentinel – Ghostly warriors bound to ruined keeps
+3. Plague Zombie – Rotting carriers of pestilence
+4. Bone Collector – Necromantic constructs of fused skeletons
+5. Crypt Wight – Tomb-draining horrors with paralyzing claws
+6. Dread Banshee – A screaming spirit that drains life
+
+### 4. Beast & Monstrosity
+1. Gully Dwarf Tunnel Rat – Feral, disease-ridden scavengers
+2. Gorgonax – Stone Bull – Petrifying charge attack
+3. Chimera – Dragon-headed – Fire-breathing abomination
+4. Giant Scorpion – Armored desert ambushers
+5. Cave Troll – Regenerating, club-wielding brutes
+6. Manticore Renegade – Spike-volleying winged predators
+
+### 5. Elemental & Construct
+1. Iron Golem – Dragonarmor Variant – Adamantine juggernaut with a breath weapon
+2. Living Blizzard – A swirling vortex of ice and wind
+3. Magma Brute – A walking eruption of molten rock
+4. Clockwork Draconian – Mechanical mockery of Takhisis’ creations
+5. Earthshaker Golem – Causes tremors with each step
+6. Storm Sentinel – A crackling, lightning-wreathed guardian
+
+### 6. Dark Forces of Takhisis
+1. Bakali – Lizardfolk Death Guard – Fanatical swamp warriors
+2. Shadow Demon – Incorporeal spies and assassins
+3. Abyssal Drake – A lesser dragon bound to evil
+4. Doombringer Centaur – Cursed, warlike half-beasts
+5. Soulreaver Specter – Steals memories with its touch
+6. Infernal Warhound – Fire-breathing, armored hell-beasts
+
+===== Sides =====
+
+### 1. Knightly Orders & Noble Houses
+1. Knights of Solamnia – Honorable warriors upholding the Oath and Measure
+2. Knights of Takhisis – Dark counterparts, serving the Dragon Queen
+3. The Rose Legion – Mercenary knights for hire, loyal only to gold
+4. House Uth Wistan – Scheming Ergothian nobles with a navy
+5. The Silver Guard – Elven-exile knights protecting refugees
+6. The Black Talons – Fallen knights turned bandit lords
+
+### 2. Mage & Arcane Societies
+1. The White Robes – Good – Healers and preservers of balance
+2. The Red Robes – Neutral – Pragmatic scholars and diplomats
+3. The Black Robes – Evil – Power-hungry servants of dark gods
+4. The Conclave of Shadows – Secretive illusionists and spies
+5. The Order of the Burning Sigil – Heretical mages defying all robes
+6. The Irda Mystics – Ogres who wield ancient, refined sorcery
+
+### 3. Mercenary Companies & Outlaws
+1. The Bloody Hawks – Hobgoblin-led raiders
+2. The Iron Fang – Dwarven sellswords specializing in siegecraft
+3. The Free Lances – Disbanded Solamnic soldiers turned brigands
+4. The Wharf Rats – Thieves’ guild dominating port cities
+5. The Stormriders – Kender and human guerrilla cavalry
+6. The Black Wheel – Assassins who worship Hiddukel
+
+### 4. Divine & Religious Groups
+1. The Seekers – Corrupt pseudo-religious oppressors
+2. The Disciples of Mishakal – Underground healers and rebels
+3. The Cult of Takhisis – Fanatics spreading the Dragon Queen’s will
+4. The Children of Branchala – Bards preserving hope through song
+5. The Stormbringers – Zealots who revere the gods of destruction
+6. The Silent Brethren – A monastic order sworn to secrecy
+
+### 5. Racial & Cultural Factions
+1. The Thorbardin Exiles – Dwarves cast out for defying the thanes
+2. The Qualinesti Resistance – Elves fighting occupation
+3. The Kender Confederation – Nomadic tricksters – unwitting spies?
+4. The Minotaur League – Sea-raiders and gladiator-kings
+5. The Gully Dwarf Empire – A nation of trash-heap dwellers
+6. The Icefolk Clans – Barbarians of the northern wastes
+
+### 6. Foreign Powers & Invaders
+1. The Dragonarmies – Takhisis’ conquering legions
+2. The Ergothian Remnant – A dying empire clinging to power
+3. The Silvanesti Dreamers – Elves lost in nightmare-fueled isolation
+4. The Khurish Nomads – Desert horsemen playing all sides
+5. The Nordmaar Raiders – Coastal reavers with dragon-prowed ships
+6. The Lost Legion of Istar – Crusaders displaced through time
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. A trusted ally is a deep-cover agent – e.g., a Solamnic Knight serving the Black Robes
+2. The party’s patron is the villain’s unwitting pawn – e.g., their quest fuels a dark ritual
+3. A redeemed villain relapses – e.g., a Draconian rejects its cure and sabotages the party
+4. A faction’s leader is an impostor – replaced by a doppelgänger, polymorphed dragon, or undead
+5. A martyr was actually a coward – their heroic death was staged to escape debt/vengeance
+6. The enemy commander surrenders—but only to the PCs, sparking a political crisis
+
+### 2. Divine Interventions & Curses
+1. A god revokes/reassigns a cleric’s powers mid-crisis – e.g., for disobedience or a hidden test
+2. The party is marked by opposing deities – one blesses them, another curses them—balance demands both
+3. A holy artifact is sentient… and evil – it’s been whispering to the paladin for weeks
+4. A prayer is answered literally – e.g., Give us a sign! → a meteor strike
+5. The dead rise—but not as undead – ghosts return to finish mortal business, demanding help
+6. A PC’s bloodline is divine/demonic – and now a cult knows
+
+### 3. Secrets of War
+1. The war is a diversion – the real goal: a wizard’s ritual, a dragon’s awakening, or a prison break
+2. The enemy’s superweapon is a bluff – e.g., a fake dragon orb, a hollow golem
+3. A ceasefire is called… to hunt the PCs – both sides blame them for an atrocity
+4. The losing side wants to lose – their defeat triggers a prophecy/portal/release
+5. A mercenary company switches sides—but only if the PCs assassinate their own employer
+6. The map is a lie – the fortress they’re besieging? Already ruins. The real threat is elsewhere
+
+### 4. Personal Revelations
+1. A PC’s mentor is alive… and working for the enemy
+2. A villain is a PC’s lost sibling/parent/child – raised by foes or twisted by magic
+3. A love interest is a spy – sent to manipulate, but now they do care
+4. A PC’s past self committed the atrocity they’re trying to stop – time travel or reincarnation
+5. The prophesied hero is a fraud – the real chosen one is a NPC—or another PC
+6. A PC’s soul is bound to a foe – kill the enemy, and the PC dies too
+
+### 5. Nature’s Wrath
+1. The land itself rebels – rivers flow backward, trees attack, storms target one race
+2. A dragon orb is leaking – wild magic zones warp reality in expanding circles
+3. The Cataclysm wasn’t the gods’ fault – mortals triggered it—and could do so again
+4. Animals flee toward the danger – a sign of something worse coming
+5. A plague only affects spellcasters – or only non-humans, or only the virtuous
+6. The stars vanish – no one can cast spells tied to constellations—or the gods are gone
+
+### 6. Cosmic Twists
+1. The gods are trapped/stolen – and the PCs’ foes are trying to fill the vacuum
+2. Time is fractured – PCs meet future selves—or prevent their own births
+3. The Material Plane is a prison – Krynn’s gods are jailers keeping something worse sealed
+4. The afterlife is closed – newly dead souls linger, demanding the PCs fix it
+5. Dragons are the world – their deaths cause earthquakes, their sleep causes seasons
+6. The campaign’s villain was a hero from a mirrored timeline
+
+===== Rides =====
+
+### 1. Noble Mounts – Land
+1. Solamnic Charger – Armored warhorse bred for knights, trained to fight undead
+2. Kagonesti Stag – Giant, silver-antlered elk ridden by elf scouts
+3. Ogre’s Mawbeast – A massive, ill-tempered boar with iron tusks
+4. Gully Dwarf Battle Sheep – A surly, armor-clad ram with a taste for vengeance
+5. Minotaur Gorebull – A monstrous, axe-horned bull trained for arena charges
+6. Thorbardin Ramroller – A dwarf-bred goat with a helmet made for tunneling
+
+### 2. Exotic & Monstrous Steeds
+1. Draconian Glider – A wingless draconian strapped to a harness, using its innate glide ability to ride air currents
+2. Tame(ish Cave Bear – A surly, chainmail-draped beast ridden by mountain barbarians
+3. Clockwork Horse – A steam-powered automaton from the gnomes of Mount Nevermind
+4. Giant War Lizard – A cold-blooded, spiked reptilian mount favored in Khur
+5. Phantom Steed – A ghostly horse summoned by a cursed knight’s oath
+6. Living Broom – Kender Upgrade – An enchanted broom that flies… erratically
+
+### 3. Aerial Mounts
+1. Pegasus of the Whitestone – A celestial-winged horse bonded to a Solamnic hero
+2. Dragonnel – A smaller, trainable cousin of true dragons – used as scouts
+3. Gnomish Skyhopper – A pedal-powered glider that mostly stays airborne
+4. Gryphon Renegade – A dishonored beast exiled from its aerie, seeking redemption
+5. Gargoyle Rider – A corrupted stone beast carrying a Black Robe into battle
+6. Kender Balloon Squirrel – A giant, helium-filled rodent – it’s technically flight
+
+### 4. Ships & Naval Vessels
+1. Minotaur Dreadnought – A five-masted warship with a ram shaped like a bull’s head
+2. Elven Moonsinger – A sleek, silver-hulled ship guided by moon magic
+3. Pirate Junk of Bloodsea – A floating fortress crewed by ogre reavers
+4. Ice Reaver – Nordmaar Longship – Dragon-prowed, with runes that melt icebergs
+5. The Sinking Star – A cursed merchant galley that’s always half-submerged
+6. Kender Submersible – A barrel-based ship that dives… and often stays down
+
+### 5. War Machines & Siege Vehicles
+1. Dwarven Flame Tank – A steam-powered, coal-fed crawler with a molten-shot cannon
+2. Dragonarmy Siege Tower – Mobile scaffolding crewed by Baaz draconians
+3. Gnome Catapult-Chariot – Fires and moves – though never at the same time
+4. Living Battering Ram – A petrified treant’s limb, wielded by ogres
+5. Hobgoblin Scorpion Wagon – A ballista on wheels with a reloading slave crew
+6. The Doomspire – A floating, haunted watchtower dragged by chains
+
+### 6. Cursed & Legendary Rides
+1. The Black Coach – A hearse pulled by shadow steeds; riders age 1 year per mile
+2. Mishakal’s Chariot – A golden sled drawn by spectral stags, lost in the Icewall
+3. Takhisis’s Nightmare – A flaming horse that burns those unworthy to ride it
+4. The Vanishing Barge – A ghost ship that appears only during storms
+5. Fizban’s Mule – A seemingly ordinary mule that teleports when no one’s looking
+6. The Last Ride of Huma – A spectral dragon steed awaiting a worthy heir
+
+===== Folk =====
+
+### 1. Nobility & High Society
+1. Solamnic Knights – Proud, tradition-bound warriors clinging to fading glory
+2. Ergothian Aristocrats – Decadent nobles ruling a crumbling empire
+3. Silvanesti Highborn – Elven lords obsessed with purity and ancestral magic
+4. Dragonarmy Overlords – Conquerors who rose from nothing through brutality
+5. Thorbardin Thanes – Dwarf clan leaders drowning in ancient grudges
+6. Minotaur Emperor’s Court – A labyrinth of honor-duels and political backstabbing
+
+### 2. Common Folk & Laborers
+1. Abanasinian Farmers – Stubborn folk who just want to harvest in peace
+2. Kharolis Miners – Gritty prospectors digging up relics – or curses
+3. Tarsian Dockworkers – Hard laborers who know every smuggler’s secret
+4. Gully Dwarf Scavengers – The bottom tier who survive on sheer stubbornness
+5. Kender Gardeners – Plant thieves who accidentally grow rare herbs
+6. Nordmaar Fisherfolk – Superstitious net-menders with sea monster stories
+
+### 3. Outcasts & Marginalized
+1. Qualinesti Exiles – Elves banished for defying the Speaker of the Sun
+2. Half-Orc Drifters – Mistrusted wanderers – rare on Krynn, but not unheard of
+3. The Irda Hidden – Ogres disguising themselves to escape persecution
+4. Cursed Knights – Fallen Solamnics branded as traitors
+5. Plagued Townsfolk – Quarantined villagers turning to dark pacts
+6. Ghostly Refugees – Spirits of those who died in the Cataclysm, unable to move on
+
+### 4. Merchant & Artisan Guilds
+1. The League of Wheelwrights – Controls trade routes… and spies for the highest bidder
+2. Magewrights of Palanthas – Artisans blending magic and craftsmanship
+3. The Sivak Masquerade – A theater troupe of disguised draconian assassins
+4. Khurish Silk Lords – Nomadic merchants who trade secrets like currency
+5. Dwarven Gemcutters – Hoarders of wealth with a blood-debt honor system
+6. Kender Lost & Found – A guild that returns items – for a fee
+
+### 5. Religious & Spiritual Groups
+1. The Seekers – Corrupt priests exploiting the gods’ absence
+2. Disciples of Mishakal – Underground healers hiding in plague-struck towns
+3. Stormbringer Cult – Fanatics who believe chaos is divine
+4. The Silent Brethren – Monks who communicate only through sign language
+5. Temple Street Beggars – Fake prophets selling blessings
+6. Children of Branchala – Bards keeping hope alive through music
+
+### 6. Nomadic & Tribal Peoples
+1. Kharolis Barbarians – Feuding clans united only by hatred of outsiders
+2. Icefolk of the Garnet Mountains – Fur-clad hunters who eat raw dragon meat
+3. Bakali – Lizardfolk Swarm – Tribal raiders who worship entropy
+4. Plains Centaurs – Proud herders caught between human and elven wars
+5. The Black Sands Nomads – Khurish outcasts who traffic with efreeti
+6. Kender Caravans – Traveling communities that always lose members
+
+===== Magic =====
+
+### 1. Spells – Arcane & Divine
+1. Huma’s Light – A paladin-only spell that makes their blade burn with silver fire – until they break their oath
+2. Fistandantilus’s Echo – Lets the caster hear whispers from the past in a specific location
+3. Kender’s Pocket Storm – Summons a localized whirlwind that steals small objects
+4. The Black Robe’s Bargain – Temporally trades one party member’s life force for spell power
+5. Mishakal’s Breath – Cures all diseases, but the healer bears the symptoms for a day
+6. Gnomeflame – A reliable fire spell with a 50% chance to explode or turn the target blue
+
+### 2. Curses
+1. The Stair of Souls – Victim’s shadow climbs an invisible staircase; when it reaches the top, they die
+2. Kharolis Oath – Breaking a promise causes escalating bad luck – storms, tripping, arrows veering toward you
+3. The Third Moon’s Hunger – Lycanthropy… but you transform under the black moon instead
+4. Draconian’s Doom – If slain, your corpse transforms into a draconian over three days
+5. Takhisis’s Laughter – Every lie you speak becomes visibly true for 1d6 seconds
+6. The Gully Dwarf Hex – All food tastes like boiled leather; save or develop a love for it
+
+### 3. Artifacts – Legendary Items
+1. The Crown of Lorac – Lets the wearer see possible futures… but each vision ages them 1d10 years
+2. The Black Mirror of Fistandantilus – Shows the viewer’s death when gazed into – not always literal
+3. Kitiara’s Gauntlets – Grants +2 to hit, but your grip slowly turns to iron – permanent -1 Dex/month
+4. The Irda’s Tear – A gem that stores memories; shattering it releases them as illusions
+5. The Gnome’s Perfect Compass – Points to what you need most – interpreted literally by Gnomish logic
+6. The Last Arrow of Qualinesti – Always hits, but the archer forgets one memory per shot
+
+### 4. Blessings – Divine Boons
+1. Paladine’s Hand – Once, when you’d die, you instead vanish in a flash of light… and reappear days later with no memory of where you were
+2. Chislev’s Whispers – Animals bring you warnings – though rarely in a useful way
+3. The Blue Phoenix – If burned alive, you rise from ashes once—with a fear of fire
+4. Branchala’s Ballad – Your voice can calm beasts… or stir revolutions
+5. Reorx’s Edge – Your weapon never dulls, but it loudly critiques your fighting style
+6. The Green Path – Plants grow rapidly where you walk… including inside wounds if you rest too long
+
+### 5. Geases – Magical Compulsions
+1. The Oath of the Measure – You must obey Solamnic law… or take 1d6 damage per hour of disobedience
+2. The Geas of the Black Robe – Must repay any favor with an equal act – determined by the spell
+3. The Kender’s Promise – You literally cannot keep an object you’ve sworn to return
+4. The Debt of Blood – Until you slay the target, you hear their heartbeat in your dreams
+5. The Oath of Silence – You cannot speak of what you saw… but your art reveals it uncontrollably
+6. The Dragon’s Bargain – You must gift 10% of all loot to a dragon… or become hoard-cursed – items vanish
+
+### 6. Wild Magic & Cosmic Phenomena
+1. The Graygem’s Wake – Magic within 1 mile has a 10% chance to go wildly wrong – or right
+2. The Moons’ Discord – When all three moons align, spells cast under their light have reversed effects
+3. The Breath of Chaos – A storm that randomizes all creatures’ sizes for 1d4 hours
+4. The Dying Spell – The last magic a wizard cast before death lingers as a haunt
+5. The Knight’s Starfall – A meteor strikes where a Solamnic Knight breaks their oath
+6. The Cursed Glyph – Any writing left unattended for an hour changes to insult the author
+
+===== Vibes =====
+
+### 1. Materials & Craftsmanship
+1. Dragonbone Steel – Dark metal forged from fallen dragons; hums when near kin
+2. Whitestone Shards – Fragments of the gods’ temples, warm to the touch
+3. Kender-Stitched Leather – Patchwork armor with borrowed sigils still visible
+4. Black Robe Parchment – Writes in blood-ink that fades at dawn
+5. Ergothian Goldleaf – Peeling gilt on crumbling statues of forgotten emperors
+6. Gnome Alloy – A metal that changes properties hourly – d6: 1-2 floats, 3-4 sings, 5-6 melts
+
+### 2. Telling Details – Worldbuilding
+1. A Solamnic Knight’s Scarf – Frayed but meticulously cleaned, hiding a stab wound
+2. The Third Moon’s Shadow – Inky stains on surfaces where Lunitari’s light touches at midnight
+3. Gully Dwarf Art – Crude mosaics made of broken weapons and chicken bones
+4. The Scent of Palanthas – Salt air, old books, and the iron tang of assassins’ blades
+5. Dragonarmy Graffiti – Claw-marks spelling victory taunts in Common and Draconic
+6. Kender Maps – Accurate if you ignore the doodles and added landmarks
+
+### 3. Vibes & Atmospheres
+1. The Silence Before the Storm – Birds stop singing. Metal tastes sour. Then—dragons
+2. A Tavern’s Last Night – The innkeeper gives away free ale; everyone knows why
+3. The Weight of Dead Gods – Temples feel like tombs. Prayers echo too long
+4. Kender Optimism – They’re humming while looting a battlefield. It’s unsettling
+5. The Darken Wood’s Whisper – Trees murmur names of those who’ll die by dawn
+6. The Gnome’s Workshop – A cacophony of failure, smoke, and one perfect invention
+
+### 4. Clothing & Armor Aesthetics
+1. Tattered Knight’s Tabard – Proudly displays a coat of arms no one recognizes anymore
+2. Black Robe’s Hood – Actually a living shadow that clings to their face
+3. Minotaur War Harness – Spikes and hooks designed to catch enemy weapons
+4. Qualinesti Leafweave – Armor disguised as autumn foliage… until it moves
+5. Pirate’s Stormcoat – Stitched with sails from sunken ships – some still whisper
+6. Gully Dwarf Formal Wear – A pot lid as a hat, a rat-fur cape, and perfume – mud
+
+### 5. Food & Drink
+1. Solamnic Blackbrew – Coffee so bitter it’s said to cleanse the soul – or kill humor
+2. Kender Stew – Contains at least one item stolen that day – ring, key, live frog
+3. Ogre Battlebread – Hardtack baked with marrow; lasts a decade – or breaks teeth
+4. Elven Moonwine – Glows faintly. First sip tastes like joy, second like loss
+5. Khurish Scorpion Ale – Fermented with venom; survivors gain +1 Con – once
+6. The Last Harvest – A village’s final meal before the Dragonarmy came: acorns and hope
+
+### 6. Haunting Minor Phenomena
+1. The Unseen Herald – Distant trumpets play when a knight dies honorably
+2. Blood-Rust – Weapons that killed innocents oxidize instantly
+3. The Crying Statue – A weathered marble queen weeps in the rain – but only at night
+4. Ghostfire – Blue flames that burn without heat, marking mass graves
+5. The Nameless Graves – Mounds of earth that shift overnight to face the sea
+6. Fizban’s Feather – A single white plume that always reappears in someone’s pack
+
+===== Plot =====
+
+### 1. The Gathering of Heroes
+1. [TANIS] reunites with [OLD COMPANION] at the [INN OF THE LAST HOME], revealing [WARNING OF WAR]
+2. [RAISTLIN] unnerves the party with a [PROPHECY] about the [DRAGON ORBS] and [HIS OWN FATE]
+3. [GOLDMOON] reveals the [BLUE CRYSTAL STAFF] after a [BANDIT ATTACK], proving [TRUE GODS’ RETURN]
+4. [FLINT] and [TASSLEHOFF] argue over [STOLEN MAP], leading to [DISCOVERY OF DRAGONSWAR]
+5. [STURM] challenges a [SEER] over [HONOR], learning of the [LOST KNIGHTS OF SOLAMNIA]
+6. [PARTY] flees [SOLACE] as [DRAGON ARMY] burns it, vowing to [WARN THE WORLD]
+
+### 2. The Quest for the Dragonlances
+1. [PARTY] seeks [ELVES OF QUALINOST], but finds only [RUIN] and [BETRAYAL BY LORAKAN]
+2. [GILTHANAS] joins, guiding them to the [TOWER OF HIGH SORCERY] for [HIDDEN KNOWLEDGE]
+3. [RAISTLIN] bargains with [PAR-SALIAN], gaining [DRAGONLANCE SECRETS] at [GREAT PERSONAL COST]
+4. [KITIARA] appears, offering [ALLIANCE WITH DRAGON ARMY], testing [TANIS’ LOYALTY]
+5. [PARTY] fights through [DRACONIAN AMBUSH] to recover [ANCIENT METALLIC DRAGON ALLY]
+6. [FIRST DRAGONLANCE] is forged, but [LORD ARIAKAS] learns of their plans, sending [ASSASSINS]
+
+### 3. The Fall of Nations
+1. [TARSIS] is revealed as a [LANDLOCKED RUIN], crushing [HOPE OF SEA ESCAPE]
+2. [PARTY] is captured by [DRACONIANS], escaping via [PRISON REVOLT] and [SEA-CAPTAIN’S HELP]
+3. [SILVANOST] falls to [LORAKAN’S BETRAYAL], forcing [ELVES] into [EXILE OR SUBMISSION]
+4. [STURM] duels a [DEATH KNIGHT], proving his [WORTH TO SOLAMNIC KNIGHTS]
+5. [RAISTLIN] secretly studies [FOUL MAGICS], alienating [CARAMON] and [PARTY]
+6. [TANIS] learns of [KITIARA’S LEADERSHIP] in the [BLUE DRAGON ARMY], forcing [FINAL CONFRONTATION]
+
+### 4. The Siege of the High Clerist’s Tower
+1. [KNIGHTS OF SOLAMNIA] make a [LAST STAND], outnumbered by [DRAGON ARMIES]
+2. [STURM] dons the [ARMOR OF THE KNIGHTS], dying to [BUY TIME FOR REINFORCEMENTS]
+3. [PARTY] uses [DRAGONLANCES] in battle, slaying their [FIRST DRAGON] but [LOSING FRIENDS]
+4. [KITIARA] offers [TANIS] a [PACT TO SPARE HIS FRIENDS], testing his [LOVE VS DUTY]
+5. [RAISTLIN] unleashes a [FORBIDDEN SPELL], turning the tide but [HORRIFYING ALLIES]
+6. [VICTORY] is won, but at the cost of [STURM’S DEATH] and [KNIGHTS’ DWINDLING HOPE]
+
+### 5. The Betrayal of Raistlin
+1. [RAISTLIN] abandons the party to seek the [TEST OF THE TOWER OF HIGH SORCERY]
+2. [CARAMON] begs [TANIS] to [STOP HIS BROTHER], but fears [IT’S TOO LATE]
+3. [PARTY] infiltrates [NERAKA], witnessing [EMPEROR ARIAKAS’ CORONATION]
+4. [TANIS] confronts [KITIARA], who reveals [RAISTLIN’S PLOT TO OVERTHROW THE DARK QUEEN]
+5. [RAISTLIN] defeats the [CONCLAVE OF WIZARDS], claiming the [MAGICAL ARTIFACT OF ULTIMATE POWER]
+6. [PARTY] realizes [RAISTLIN] now seeks to [BECOME A GOD], forcing them to [CHOOSE SIDES]
+
+### 6. The Final Assault & Aftermath
+1. [PARTY] leads the [FINAL CHARGE] against the [TEMPLE OF TAKHISIS], facing [PERSONAL TRIALS]
+2. [TANIS] duels [KITIARA], sparing her but [SEVERING THEIR BOND FOREVER]
+3. [CARAMON] confronts [RAISTLIN] in the [ABYSS], convincing him to [ABANDON HIS ASCENSION]
+4. [DARK QUEEN] is banished by the [COMBINED MIGHT OF LIGHT’S FORCES], but [NOT DESTROYED]
+5. [SURVIVORS] mourn the [DEAD], rebuilding [SOLAMNIA] under a [FRAGILE PEACE]
+6. [TASSLEHOFF] writes the [LEGENDS], ensuring the [STORY IS NEVER FORGOTTEN]

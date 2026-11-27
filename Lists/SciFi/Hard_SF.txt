@@ -1,0 +1,656 @@
+====== Hard SF ======
+
+Hard SF
+from 1960 on Gritty, Realistic, Modern, Generic, Mundane, Speculative
+The Traveller rpg, Babylon 5, The Expanse, 
+https:en.wikipedia.org/wiki/Hard_science_fiction
+
+===== Roles =====
+
+### 1. Military & Security
+1. Marine – Zero-G combat specialist, armored infantry
+2. Naval Officer – Starship command, fleet operations
+3. Mercenary – Hired gun, survivalist, morally flexible
+4. Combat Medic – Trauma surgery under fire, field triage
+5. Intel Operative – Covert ops, sabotage, infiltration
+6. Security Chief – Station/ ship law enforcement, crisis response
+
+### 2. Science & Engineering
+1. Astrophysicist – Jump-space theorist, celestial cartographer
+2. Exobiologist – Alien life researcher, extreme-environment adaptation
+3. Engineer – Starship/station systems maintenance, jury-rigging
+4. Cybernetics Expert – Neural implants, prosthetics, human-machine interface
+5. Materials Scientist – Advanced alloys, armor, construction
+6. Drone Technician – Remote systems, surveillance, repair bots
+
+### 3. Exploration & Survival
+1. Scout – Pathfinder, long-range recon, exoplanet surveyor
+2. Prospector – Asteroid miner, resource hunter, corporate contractor
+3. Colonist – Frozen/desert/volcanic world settler, terraforming specialist
+4. Search & Rescue – Disaster recovery, lost crew retrieval
+5. Courier – High-risk message/package runner, data smuggler
+6. Wildcatter – Independent fuel/ice harvester, nomadic trader
+
+### 4. Politics & Espionage
+1. Diplomat – Interstellar negotiator, crisis mediator
+2. Spy – Deep-cover agent, corporate espionage
+3. Revolutionary – Insurgent, anti-corporate/anti-government radical
+4. Corporate Exec – Megacorp representative, cutthroat dealmaker
+5. Propagandist – Media manipulator, psychological operations
+6. Smuggler – Black-market dealer, blockade runner
+
+### 5. Trade & Labor
+1. Freighter Pilot – Long-haul cargo jockey, independent trader
+2. Mechanic – Grease-monkey, starship/vehicle repair
+3. Hydroponics Tech – Food production specialist, closed-system agriculturist
+4. Deckhand – Low-ranking spacer, manual laborer
+5. Hazardous Waste Worker – Toxic cleanup, radiation scrubbing
+6. Bartender/Info Broker – Spaceport dive owner, rumor collector
+
+### 6. Outcasts & Rogues
+1. Deserter – AWOL soldier, hunted, paranoid
+2. Pirate – Raider, hijacker, black-market enforcer
+3. Augmented Fugitive – Illegal cyberware user, on the run
+4. Cultist – Fanatic, fringe-belief adherent – e.g., AI worship
+5. Psychiatric Casualty – War-traumatized, cyber-psychosis sufferer
+6. Street Surgeon – Black-market doc, unlicensed cyberneticist
+
+===== Ties =====
+
+### 1. Military & Chain of Command
+1. Former CO – Respected mentor or despised superior
+2. Court-Martial Witness – They testified for/against you
+3. Survived the Same Massacre – Only you two made it out
+4. AWOL Comrade – Helped them desert, or turned them in
+5. Rival for Promotion – Undermining each other for years
+6. Black Ops Teammate – Know secrets that could ruin you both
+
+### 2. Corporate & Labor
+1. Union Organizer – Friend or enemy in labor disputes
+2. Whistleblower – Exposed corruption together – or betrayed you
+3. Indentured Worker – Owes you a debt – or vice versa
+4. Cutthroat Competitor – Same industry, sabotaged each other
+5. Strikebreaker – Hired muscle who crossed your picket line
+6. Company Spy – Planted to monitor you
+
+### 3. Crime & Underworld
+1. Blackmailer – Holds incriminating evidence on you
+2. Former Cellmate – Shared a prison asteroid or brig
+3. Informant – Fed you to authorities – or you fed them
+4. Smuggling Partner – One of you skimmed profits
+5. Fixer – Gets things done… for a price
+6. Vengeful Victim – Someone you robbed/scammed wants payback
+
+### 4. Scientific & Academic
+1. Research Partner – Co-author on a groundbreaking (or disgraced) paper
+2. Ethics Board Adversary – Blocked your controversial experiments
+3. Lab Saboteur – Stole/destroyed your work
+4. Corporate Patron – Funds your research… with strings
+5. Former Student – Now outshining (or disgracing) you
+6. AI Rights Activist – Opposes your AI/cybernetics research
+
+### 5. Colonial & Frontier
+1. Co-Pioneer – Survived first landing on a hellworld
+2. Water/Resource Sharer – Life depended on mutual trust
+3. Land Dispute – Claim-jumping led to violence
+4. Religious Sect Leader – Colony’s spiritual guide – or cultist
+5. Emergency Medic – Saved your life – or failed to
+6. Traitor – Abandoned the colony in crisis
+
+### 6. Personal & Emotional
+1. Ex-Lover – Messy breakup in zero-g habitation
+2. Clone/Twin – Genetic duplicate, identity confusion
+3. War Buddy’s Family – Promised to protect them… failed?
+4. Neural-Link Bond – Shared memories via experimental tech
+5. Rescued Refugee – You saved them; now they idolize/hate you
+6. Unwitting Relative – Discovered family ties after decades apart
+
+===== Needs =====
+
+### 1. Survival & Necessity
+1. Find Clean Water/Air – Colony life support is failing
+2. Escape Indentured Servitude – Pay off corporate debt or die trying
+3. Secure a Ship/Passage – Get off this rock before the war/famine hits
+4. Treat a Chronic Condition – Need rare meds or cybernetic repair
+5. Protect Family/Unit – Kin/crew are in immediate danger
+6. Avoid Assassination – Someone wants you dead, and they’re closing in
+
+### 2. Power & Influence
+1. Take Over a Rival Faction – Boardroom, gang, or military coup
+2. Win an Election/Appointment – Become station governor or fleet admiral
+3. Build a Personal Army – Mercenary band, cult followers, or drones
+4. Control a Trade Monopoly – Dominating shipping, fuel, or data
+5. Destroy a Competitor – Corporate, military, or criminal rival
+6. Become a Legend – Ensure your name lasts beyond your death
+
+### 3. Knowledge & Discovery
+1. Prove a Controversial Theory – Even if it ruins your reputation
+2. Decrypt Alien/Human Artifacts – The answer could change everything
+3. Map an Uncharted Jump Route – Fame and fortune await… or death
+4. Discover Lost Colony/Generation Ship – What happened to them?
+5. Master Forbidden Tech – AI, nanotech, or bioweapons research
+6. Expose a Conspiracy – Even if it gets you killed
+
+### 4. Wealth & Profit
+1. Pay Off a Life Debt – Or face lethal consequences
+2. Strike It Rich – Asteroid mining, salvage, or black-market deals
+3. Own a Ship/Station – No more working for others
+4. Retire in Luxury – If you survive the next job…
+5. Fund a Grand Project – Colony, megastructure, or research hub
+6. Outrun Your Debts – Loan sharks, cartels, or corporations want their due
+
+### 5. Revenge & Justice
+1. Kill the Traitor – They left you to die; now it’s your turn
+2. Bring Down a Corrupt System – Government, corp, or criminal empire
+3. Clear Your Name – Framed for a crime you didn’t commit
+4. Avenge a Loved One – No matter the cost
+5. Destroy the Evidence – Before it destroys you
+6. Expose a War Crime – Even if the perpetrators are untouchable
+
+### 6. Personal & Existential
+1. Find a Missing Loved One – Lost in war, deep space, or bureaucracy
+2. Escape Your Past – New identity, new life… if you can hide forever
+3. Become More Than Human – Cybernetics, AI merging, or gene-modding
+4. Leave a Legacy – Something to prove you existed
+5. Die Free – Not in a cell, not in servitude
+6. Learn the Truth About Yourself – Cloned? Brainwashed? Something worse?
+
+===== Things =====
+
+### 1. Military & Warfare Tech
+1. Prototype Railgun Core - Unstable but devastating weapon tech
+2. Black Box from a Lost Fleet - Contains last stand coordinates
+3. Neurotoxin Auto-Injector - One dose left, no known antidote
+4. AI Targeting Module - Banned for making ethical decisions
+5. Colonel's Last Orders - DNA-locked message that could restart a war
+6. Experimental Powered Armor - Increases strength but melts bones
+
+### 2. Scientific & Alien Artifacts
+1. Quantum Entanglement Communicator - Only one pair exists
+2. Cryo-Pod with Unknown Lifeform - Still breathing after 200 years
+3. Strange Matter Sample - Stable outside containment...for now
+4. Precursor Navigation Data - Points to something beyond known space
+5. Neural Upload Backup - Contains a dead genius's consciousness
+6. Gravity Anomaly Generator - Pocket-sized but drains life force
+
+### 3. Corporate & Black Market
+1. Gene-Locked Data Crystal - Contains next-gen patent or blackmail
+2. Clone Vat Control Codes - Who owns them owns the clones
+3. Nano-Disassembler Swarm - Illegal demolition tool in a briefcase
+4. CEO's Cortical Backup - Stolen before accidental shuttle crash
+5. Addictive Medical Nanites - Heals pain but causes dependency
+6. Smuggled Earth Relic - Soil sample from pre-collapse Terra
+
+### 4. Survival & Frontier Gear
+1. Last Water Reclaimer - Broken but better than nothing
+2. Radiation Meds Stash - Expired but still better than dying
+3. Airlock Override Chip - Works on all corporate habs
+4. Fusion Torch Cutter - Salvage tool that could breach hulls
+5. Poisoned Food Rations - Someone marked them wrong
+6. Crew Manifest Chip - Shows who's really on board
+
+### 5. Personal & Mysterious
+1. Engraved Revolver - Fires in zero-G without recoil
+2. Child's Data Slate - Contains last message from dead colony
+3. Blood-Stained Medals - From a battle that never happened
+4. Religious Icon - Glows near certain alien tech
+5. Genealogy Database - Proves your lineage is manufactured
+6. Dream Recording - Shows your death from another's eyes
+
+### 6. Ship & Station Systems
+1. Jump Drive Governor - Limits where ships can go
+2. Atmospheric Scrubber Virus - Slowly replaces oxygen with inert gas
+3. Docking Clamp Override - Lets anyone board anytime
+4. Engine Efficiency Algorithm - Saves fuel but wears out crews
+5. Life Support Manual Valve - Bypasses all safety systems
+6. Crew Evaluation AI - Decides who gets air in emergencies
+
+===== Places =====
+
+### 1. Orbital & Deep Space
+1. Derelict Generation Ship – Lost colony vessel with dark secrets
+2. Corporate Fuel Depot – Neutral territory – but heavily guarded
+3. Pirate Lagrange Point Hideout – Hidden in sensor shadows
+4. Battle Graveyard – Wreckage full of corpses and scavengers
+5. High-Energy Research Platform – Studying jump-space anomalies
+6. Black Site Prison Station – Where governments disappear people
+
+### 2. Planetary Colonies
+1. Failed Terraforming Project – Half-built domes in toxic storms
+2. Underground Ice Mines – Workers never see the surface
+3. Corporate Agri-Complex – Vast food vats feeding offworld
+4. Radiation-Scarred Outpost – Last survivors won’t evacuate
+5. Illegal Clone Vat Facility – Hidden beneath a mining town
+6. Religious Commune – Worshiping stars, aliens, or machines
+
+### 3. Urban & Station Hubs
+1. The Spin Slums – Lower decks where gravity fails
+2. Docking Bay Black Market – Anything for sale, no questions asked
+3. Embassy District – Neutral ground for cold-war tensions
+4. Neuro-Clinic Row – Back-alley brain mods and memory wipes
+5. Union Strike Barricades – Workers vs. corporate enforcers
+6. VIP Luxury Spire – Where the elite watch the chaos below
+
+### 4. Ships & Mobile
+1. Decommissioned Warship – Now a scavenger’s floating fortress
+2. Ice Hauler – Slow, fragile, and vital to survival
+3. Smuggler’s Fast-Courier – Modified to outrun patrols
+4. Science Scout Vessel – Overworked crew on edge of burnout
+5. Mercenary Gunship – For hire to the highest bidder
+6. Ghost Ship – Drifting with no crew… but systems still active
+
+### 5. Extreme Environments
+1. Acid Rain Plains – Geysers spewing corrosive chemicals
+2. Tidal-Locked Twilight Zone – Eternal dusk between fire and ice
+3. Cryovolcanic Crevasses – Ice caves hiding alien fossils
+4. Magnetic Storm Wastes – Electronics fail, compasses spin wildly
+5. High-Gravity Mining Pit – Workers’ bones crush over time
+6. Vacuum-Adapted Coral Reefs – Strange growths in airless cracks
+
+### 6. Mysterious & Forbidden
+1. Quarantine Moon – Where they buried the first alien contact
+2. AI Graveyard – Deactivated minds whispering in the static
+3. The Silent Freighter – Appears at random with no registry
+4. Time-Dilation Research Site – Scientists aged decades in days
+5. The Hole in Space – Perfect black sphere, nothing returns
+6. Coordinates from a Dead Man – Points to nowhere… yet
+
+===== Foes =====
+
+### 1. Hostile Alien Species
+1. Xenomorph (Alien franchise) – Biomechanical apex predator
+2. The Thing (The Thing) – Shapeshifting assimilator
+3. Prawns (District 9) – Militarized, exploited extraterrestrials
+4. Moties (The Mote in God’s Eye) – Hyper-adaptive, cyclical civilization
+5. Arachnids (Starship Troopers) – Hive-minded, planet-bound swarm
+6. Protomolecule Hybrids (The Expanse) – Bio-mechanical horrors
+
+### 2. Cybernetic/Mechanical Threats
+1. T-800 (Terminator) – Infiltration-model hunter-killer
+2. Berserker Probes (Saberhagen’s Berserker series) – Ancient war machines
+3. Synths (Alien: Isolation) – Unsettling, relentless androids
+4. AMEE (Red Planet) – Rogue military AI drone
+5. Autons (Known Space universe) – Self-replicating war machines
+6. Black Knight Satellite (Conspiracy lore) – Mysterious orbital threat
+
+### 3. Genetically Engineered/Modified Threats
+1. Reavers (Firefly) – Psychotic, cannibalistic raiders
+2. Necromorphs (Dead Space) – Recombinant corpse horrors
+3. Splicers (BioShock) – Gene-spliced, deranged humans
+4. The Hybrids (Resident Evil) – Viral supersoldiers gone rogue
+5. The Grendels (The Legacy of Heorot) – Hyper-aggressive alien fauna
+6. The Dog Things (Annihilation) – Twisted, biomechanical mutations
+
+### 4. Human Antagonists
+1. Space Pirates (The Expanse, Traveller RPG) – Ruthless zero-G raiders
+2. Belter Extremists (The Expanse) – Radicalized low-G insurgents
+3. Corporate Black Ops (Deus Ex, Cyberpunk) – Augmented mercenaries
+4. Beltalowda Terrorists (The Expanse) – Sabotage specialists
+5. Rogue Colonial Marines (Aliens) – Trained but unstable killers
+6. Neo-Feudal Warlords (Dune-inspired) – Gene-enhanced despots
+
+### 5. Extreme Environmental Hazards
+1. Gray Goo (Nanotech disaster) – Self-replicating consumption swarm
+2. The Blob (The Blob, 1958) – Amorphous, all-consuming organism
+3. Ice Sharks (Hard SF survival horror) – Cryo-adapted predators
+4. Solar Flare Storms (Realistic space hazard) – Radiation-blasted zones
+5. Vacuum Worms (The Expanse-inspired) – Void-adapted parasites
+6. Magnetic Anomaly Fields (Hard SF) – Navigation-deadly zones
+
+### 6. Parasitic/Infectious Threats
+1. Facehuggers (Alien) – Embryo-implanting horrors
+2. The Flood (Halo, toned-down for Hard SF) – Neural parasite
+3. Brain Leeches (The X-Files, Hard SF variant) – Neural controllers
+4. The Black Oil (X-Files) – Sentient, body-snatching fluid
+5. The Spice Mutagen (Dune-inspired) – Addictive, transformative toxin
+6. The Andromeda Strain (1969 novel) – Crystalizing blood pathogen
+
+===== Sides =====
+
+### 1. Earth-Based Powers
+1. United Nations Space Command (The Expanse, Halo) – Centralized Earth government
+2. Corporate Megaconglomerates (Cyberpunk, Alien) – Profit-driven oligarchies
+3. Europan Federal Union (Near-future SF) – Technocratic superstate
+4. People’s Orbital Collective (Red Mars-inspired) – Socialist orbital faction
+5. Neo-Nationalist Blocs (Gritty near-future) – Revived Cold War factions
+6. The Earth First Movement (Reactionary extremists) – Anti-space expansionists
+
+### 2. Martian & Outer Colonies
+1. Mars Congressional Republic (The Expanse) – Independent Martian state
+2. Free Belt Alliance (Traveller RPG-inspired) – Loose coalition of miners & rebels
+3. Outer Rim Autonomists (Firefly-esque) – Anti-Earth separatists
+4. The Red Clans (Dune-inspired, but Hard SF) – Survivalist Martian families
+5. Luna Syndicate (Cyberpunk on the Moon) – Lunar crime cartels
+6. The Jovian Collective (Hard SF technocracy) – Jupiter’s research enclaves
+
+### 3. Belters & Independent Spacers
+1. The OPA (Outer Planets Alliance, The Expanse) – Belters’ freedom fighters
+2. Black Sky Pirates (Traveller RPG) – Zero-G raiders & smugglers
+3. The Spinward Freeholds (Firefly-inspired) – Frontier homesteaders
+4. The Ice Haulers’ Union (Blue-collar spacers) – Tough asteroid miners
+5. The Voidborn (Genetically adapted spacers) – Zero-G adapted humans
+6. The Ghost Fleet (Derelict ship scavengers) – Nomadic salvage clans
+
+### 4. Military & Paramilitary Groups
+1. Solar Navy (UNSC-like space force) – Earth’s orbital enforcers
+2. Martian Marine Corps (The Expanse) – Elite Martian soldiers
+3. Blackwater Strikeforce (Private military corp) – Corporate mercenaries
+4. The Iron Vanguard (Fascist space legion) – Disciplined extremists
+5. The Deep Space Irregulars (Rogue spec-ops) – Deniable-ops veterans
+6. The Silent Fleet (AI-assisted warships) – Autonomous battle group
+
+### 5. Corporate & Scientific Entities
+1. Weyland-Yutani Corp (Alien franchise) – Ruthless biotech giant
+2. Protogen (The Expanse) – Amoral research syndicate
+3. The Titan Foundation (Elon Musk-esque dreamers) – Mars terraformers
+4. Neural Dynamics Ltd. (Cyberpunk megacorp) – Brain-tech monopoly
+5. The Galilean Institute (Jupiter research hub) – Cutting-edge scientists
+6. The Quantum Cartel (AI & nanotech black market) – Shadowy tech dealers
+
+### 6. Alien & First Contact Factions
+1. The Vorlon Empire (Babylon 5-inspired, but Hard SF) – Enigmatic aliens
+2. The Ring Builders (The Expanse) – Ancient, vanished civilization
+3. The Taurans (Forever War-inspired) – Relativistic war enemies
+4. The Quasi-Sentient Swarm (Blindsight-inspired) – Alien hive intelligence
+5. The Precursor Artifact Cult (Worshipers of alien ruins) – Fanatical researchers
+6. The Silent Ones (Non-communicative observers) – Passive but unsettling
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The Deal Was a Setup – Your patron is actually your target
+2. AI Overrides Orders – The ship’s computer chooses a new mission
+3. Mole in the Crew – Someone’s been leaking data the whole time
+4. False Flag Attack – The “enemy” strike was staged by your side
+5. Last-Minute Defection – A key ally switches sides mid-operation
+6. Dead Man’s Trigger – A corpse’s biometrics unlock a disaster
+
+### 2. Tech Failures & Disasters
+1. Radiation Leak – The shielding was never installed
+2. Time Dilation Glitch – Your ship skipped forward/back days
+3. Neuro-Interface Virus – Brain-linked tech starts rewriting memories
+4. Gravity Drive Collapse – Artificial gravity fails… permanently
+5. Life Support Sabotage – Oxygen levels are dropping fast
+6. Weapons Lock Malfunction – Your guns now target friendlies
+
+### 3. Hidden Truths Exposed
+1. The War is Already Lost – Command knew but kept fighting
+2. You’re Clones – Your “memories” are implants
+3. Alien Contact Happened – And it’s buried in your ship’s logs
+4. The Colony is Doomed – Terraforming was a lie
+5. Your Leader is an AI – It’s been puppeting a corpse
+6. This Happened Before – You’re reliving a historical massacre
+
+### 4. Ruthless Outside Forces
+1. Corporate Takeover – Your mission just got auctioned off
+2. Pirate Fleet Emerges – From where? No one knows
+3. Black Site Activation – A secret prison wants you silenced
+4. Religious Fanatics Board – They believe you’re heretics
+5. The Bounty Was a Test – Now the real hunters arrive
+6. Alien Artifact Awakens – And it’s rewriting local physics
+
+### 5. Moral Crisis Points
+1. Sacrifice One to Save Many – The math is undeniable
+2. Orders Demand War Crimes – Will you comply?
+3. Cure vs. Profit – Your discovery could save lives… or make billions
+4. Escape Pod is Over Capacity – Who gets left behind?
+5. Kill an Innocent to Hide the Truth – The clock is ticking
+6. Your Victim Pleads in Your Language – They’re not what you thought
+
+### 6. The Universe is Indifferent
+1. Critical Part is Obsolete – No one makes them anymore
+2. Rescue Ship Arrives… Wrong Flags – Are they saviors or invaders?
+3. The War Ended Yesterday – No one told your unit
+4. Your DNA is Contraband – A new law just passed
+5. The Stars Are Wrong – Navigation systems show impossible data
+6. Silent Alarm Triggered – And you don’t know what it did
+
+===== Ships =====
+
+### 1. Interplanetary Workhorses
+1. Mule-Class Orbital Tug – Modular, unglamorous, used for shifting cargo in zero-G
+2. Sandpiper Lunar Hopper – Methane-fueled, short-range lander for airless moons
+3. Boreas Atmospheric Scoop – Harvests gases from gas giants for fuel processing
+4. Gopher Asteroid Miner – Robotic drill rig with a cramped operator pod
+5. Trundle Surface Crawler – Slow, pressurized, for extreme planetary terrain
+6. Sparrow Courier Pod – Tiny, disposable mail carrier between orbitals
+
+### 2. Military & Patrol Vessels
+1. Rapier Patrol Cutter – Agile, railgun-armed, enforces customs and piracy laws
+2. Brick Armored Dropship – No-nonsense troop carrier, survivable but sluggish
+3. Stiletto Stealth Recon Drone – Radar-absorbent, silent, and disposable
+4. Anvil Missile Tender – Floating weapons platform, minimal crew
+5. Watchdog System Monitor – Long-endurance, sensor-heavy picket ship
+6. Ram Boarding Pod – Kinetic breacher for ship-to-ship assaults
+
+### 3. Civilian & Commercial Transport
+1. Husky Bulk Freighter – Ugly, reliable, and ubiquitous in the Belt
+2. Pilgrim Colony Seeder – Slow, generational, carries frozen embryos/supplies
+3. Wanderer Tramp Freighter – Patchwork ship, always one jump from breakdown
+4. Luxor Corporate Yacht – Sleek but fragile, for VIPs with money
+5. Nomad Refugee Barge – Overcrowded, underpowered, a flying slum
+6. Hare Fast Packet Ship – Small, speedy, carries high-priority data/mail
+
+### 4. Exploration & Science Vessels
+1. Pathfinder Deep-Survey Ship – AI-assisted, maps uncharted systems
+2. Beagle Exobiology Lab – Quarantined sample collection, paranoid decon protocols
+3. Echo Probe Mothership – Deploys expendable drones into hazardous zones
+4. Griffin VTOL Aerostat – Floats in gas giant skies, studies storms
+5. Chisel Ice Borer – Subsurface Europa/Enceladus explorer
+6. Lantern Solar Sailing Probe – Interstellar precursor, decades-long missions
+
+### 5. Ground & Surface Vehicles
+1. Rattler Dune Buggy – Open-frame, radiation-shielded, for Mars or deserts
+2. Stalwart Armored RV – Mobile habitat for hostile environments
+3. Pioneer Terraformer Dozer – Slow, massive, reshapes planets
+4. Viper Scout Bike – Single-seat, folds for storage in landers
+5. Hulk Construction Mecha – Industrial exosuit for heavy lifting
+6. Ghost Stealth Rover – Silent, for covert ops on settled worlds
+
+### 6. Experimental & Prototypes
+1. Firefly Fusion Torchship – High-thrust, fuel-hungry, game-changing if it works
+2. Needle Antimatter Courier – Insanely fast, insanely risky
+3. Webspinner Nanoforge Ship – 3D-prints stations from raw asteroids
+4. Tesseract Gravitic Drive Testbed – Glitches constantly, might tear itself apart
+5. Phoenix Scramjet SSTO – Single-stage-to-orbit, borderline unstable
+6. Oracle Quantum Comm Relay – Instant comms, if you can keep it powered
+
+===== Folk =====
+
+### 1. Survivors of Ancient Cataclysms
+1. The Varel – Last descendants of a starfaring civilization that collapsed millennia ago; now scavengers living in hollowed-out asteroids, hoarding lost tech they barely understand
+2. The Keth – Amphibious, methane-breathing refugees from a drowned homeworld; cling to life in pressurized undersea domes on ice moons
+3. The Duskborn – Nocturnal, radiation-resistant humanoids adapted to a dying red dwarf system; their culture is built around entropy worship
+4. The Hollow – Gene-edited post-humans who fled an ancient war; now emaciated, long-lived, and obsessed with ancestral memory
+5. The Shattered – A hive-mind species whose neural network was fragmented; now isolated individuals with phantom limb syndrome for lost collective thought
+6. The Ash-Kin – Silicon-based lifeforms who survived their planet’s volcanic apocalypse; communicate via seismic vibrations
+
+### 2. Post-Human & Transhuman Factions
+1. The Forged – Militarized cyborgs with voluntary limb/brain augments; see baseline humans as weak but protect them out of duty
+2. The Glass Minds – Uploaded intelligences living in fragile quantum servers; paranoid about system crashes and data corruption
+3. The Tideborn – Aquatic-modified humans who colonized Europa’s oceans; view landers as alien invaders
+4. The Flicker Clan – Poor, unstable low-tier aug users; their neural implants glitch, causing spasms and hallucinations
+5. The Solitaire – Loners who rejected all augs; now a neo-Luddite cult living in hidden orbital monasteries
+6. The Chimera – Illegal gene-spliced hybrids (human/animal traits); hunted by purity laws, surviving in black-market enclaves
+
+### 3. Alien Microbes & Parasites
+1. The Grey Tide – Nanotech plague that disassembles metal for self-replication; scourge of derelict ships
+2. Spore Worms – Brain-hijacking fungi that thrive in recycled spaceship air systems
+3. Ice Veins – Crystal-like parasites that grow in coolant lines, causing slow engine failure
+4. The Hush – Sound-absorbing microbial mats that mute communications in infected areas
+5. Bone Moss – Calcium-hungry organism that corrodes skeletons in unsealed habitats
+6. The Glimmer – Photosynthetic bacteria that coats surfaces in iridescent film; harmless but ruins optics
+
+### 4. Uplifted & Engineered Species
+1. The Arix – Canine-derived uplifts bred for loyalty; now a servant class fighting for civil rights
+2. The Corvax – Avian uplifts with enhanced problem-solving skills; often smugglers or spies
+3. The Thalassi – Dolphin-derived engineers who design fluid-zero-G systems; resent human oversight
+4. The Myrmidon – Ant-like colonial workers; sterile, obedient, and disposable to their corporate creators
+5. The Green Mantis – Predatory uplifts designed as assassins; now a persecuted underclass
+6. The Whisper Trees – Plant-based intelligences grown for bio-computing; silent, eerie, and exploited
+
+### 5. First Contact & Truly Alien Minds
+1. The Lens – Crystal entities that perceive time in fragments; communicate via predictive algorithms
+2. The Cold Ones – Superconducting lifeforms from a rogue planet; think in paired electron flows, find heat revolting
+3. The Echo Folk – Beings of ionized plasma in gas giants; speak by modulating magnetic fields
+4. The Stone Speakers – Geologic intelligences that emerge from tectonic stress; conversations take decades
+5. The Light Eaters – Photosynthetic voids that consume information as energy; erase data to feed
+6. The Null – Incomprehensible entities that exist in quantum superposition; observing them alters their behavior
+
+### 6. Marginalized & Outcast Groups
+1. The Beltborn – Zero-G adapted humans with elongated limbs; discriminated against by planet-dwellers
+2. The Ghost Fleet – Nomadic exiles living in generation ships deemed too polluted/irradiated to dock
+3. The Rust Cult – Techno-pagists who worship broken machines as holy relics
+4. The Skin Traders – Black-market body-modifiers who deal in illegal biosculpting
+5. The Void Baptists – Religious extremists who believe space is sacred and oppose planetary colonization
+6. The Dust Rats – Scavengers who live in the wreckage of dead colonies; hardened by starvation and betrayal
+
+===== Planets =====
+
+### 1. Dead Worlds
+1. Hades Station – A derelict O’Neill cylinder orbiting a brown dwarf, now home to squatters, scavengers, and rogue AI fragments
+2. Echo Prime – A terraforming disaster; its atmosphere is a toxic mix of runaway greenhouse gases, and its abandoned domes whisper with residual automation
+3. The Rust Belt – A shattered planetoid strip-mined to oblivion, now a lawless haven for pirates and black-market refineries
+4. Gehenna – A tidally locked world where the day side is a molten hellscape, and the night side holds frozen ruins of a lost civilization
+5. The Hollow Moon – An ancient, artificial satellite with a honeycombed interior; no one knows who built it or why it’s empty
+6. Last Landing – A crash site where a colony ship plowed into a desert, leaving a graveyard of half-buried hulls and starving survivors
+
+### 2. Strategic Strongholds
+1. The Citadel – A heavily armored station at a Lagrange point, home to system defense fleets and paranoid admirals
+2. Crossroads Station – A spinning torus where three major trade routes intersect; neutral ground for mercenaries, spies, and diplomats
+3. Ironhold – A fortress carved into an asteroid, bristling with railgun turrets and propaganda broadcasts
+4. The Watchtower – A sensor array station on the edge of known space, always scanning for threats—real or imagined
+5. The Dry Dock – A massive shipyard where vessels are built and scrapped in equal measure; a union-run hell of sparks and radiation
+6. The Boneyard – A graveyard of decommissioned warships, some stripped for parts, others hiding fugitives
+
+### 3. Extreme Habitats
+1. Sheol – A high-gravity world where colonists live in underground bunkers, their bodies reinforced with cybernetics
+2. The Ice Maze – A Europa-like moon with subsurface oceans, where research stations drill through kilometers of ice under constant threat of collapse
+3. Ashfall – A volcanic world where settlements cling to the edges of lava flows, harvesting geothermal energy and rare minerals
+4. The Whisper Dark – A rogue planet drifting between stars, its lone station powered by experimental fusion reactors
+5. The Sunscrape – A Mercury-like world where solar shades protect a mining colony harvesting helium-3
+6. The Tumble – A cluster of rotating hab modules in a chaotic orbit, constantly correcting course to avoid collision
+
+### 4. Cosmic Phenomena
+1. The Maw – A neutron star with a debris disk of pulverized planets; navigation near it requires perfect precision
+2. The Vein Nebula – A filamentary cloud rich in rare isotopes, but its dust storms scramble sensors and comms
+3. The Silent Storm – A region of space where solar winds are eerily calm—until they suddenly aren’t, shredding ships without warning
+4. The Eventide Rift – A gravitational anomaly where time dilation makes hours feel like minutes – or vice versa
+5. The Glass Fields – A belt of crystalline asteroids that reflect radar in deceptive ways, creating phantom signals
+6. The Howling Dark – A nebula where charged particles resonate like ghostly voices over comm channels
+
+### 5. Corporate & Industrial Zones
+1. Venture Prime – A company-owned planet where workers live in corporate arcologies and owe their souls to the company store
+2. The Grinder – An automated mining station where drones chew asteroids into feedstock, overseen by a skeleton crew of expendable technicians
+3. The Golden Cage – A luxury resort for the ultra-wealthy, orbiting a pristine gas giant—while indentured staff live in cramped service decks below
+4. The Spindle – A zero-G factory station where gene-modded laborers assemble high-tech components in silence
+5. The Black Market – A disguised station hidden in a debris field, where anything can be bought—for a price
+6. The Profit Tomb – A failed corporate colony, now a cautionary tale of greed and mismanagement
+
+### 6. Mysteries & Anomalies
+1. The Sleeping God – A massive, dormant structure buried in a moon’s ice; scans suggest it’s artificial, but no one knows how to wake it
+2. The Fracture – A region of space where the laws of physics seem subtly wrong; probes disappear, and returning crews report memory gaps
+3. The Dyson Swarm – A partially completed megastructure of solar collectors, abandoned by its builders millennia ago
+4. The Ghost Signal – A repeating transmission from a dead system, containing encrypted data no one can crack
+5. The Frozen Fleet – A squadron of ancient warships adrift in deep space, perfectly preserved but devoid of crew
+6. The Oracle’s Well – A black hole with an inexplicable pattern of radiation bursts—some believe it’s a message
+
+===== Vibes =====
+
+### 1. Flavor: The Smell of the Future
+1. Ozone and Machine Oil – The scent of ionized air from overloaded electronics, mixed with the ever-present grease of malfunctioning hydraulics
+2. Recycled Water Stink – A faint chlorine-and-algae tang in the air of stations that’s almost clean enough to drink
+3. Burning Ceramic – The odor of heat shields abrading during re-entry, clinging to spacesuits after EVA
+4. Methane Rot – The sulfurous reek of fuel processing on outer colonies, where ice miners live off lichen and reprocessed piss
+5. Blood and Antiseptic – Field medics’ tents smell like copper and cheap nanobots eating infection
+6. Static and Dust – The charged, dry air of a Martian hab unit, where static shocks are constant and fine regolith coats every surface
+
+### 2. Vibes: The Aesthetic of Decay
+1. Patched Hulls – Ships held together by weld scars and prayer; every repair is a different shade of metal
+2. Flickering LEDs – Failing light strips that buzz and strobe in cramped corridors, giving everyone migraines
+3. Corporate Graffiti – Defaced logos on station walls, scratched-out slogans like Eris Corp Owns Your Oxygen
+4. Improvised Armor – Rebel fighters wearing cobbled-together plating from scrapped drones and industrial exoskeletons
+5. Faded Glory – Once-opulent generation ships now lined with peeling veneer and broken hibernation pods
+6. Black Markets in Broad Daylight – Legitimate ports where dealers sell contraband from open crates, while cops look the other way for a cut
+
+### 3. Little Telling Details
+1. Yellow-Tape Hierarchy – Color-coded duct tape on uniforms marks rank in scavenger fleets – gold for captains, red for engineers, black for expendables
+2. Coffee Ration Stamps – The real currency of deep-space crews; hoarded, traded, or gambled in games of zero-G dice
+3. Crime Scene Glow – UV markers left by station security to outline blood spills, only visible under worklights
+4. Handprint Locks – Biometric scanners so old they require blood samples to function, leaving crews with scarred palms
+5. Belters’ Bone Density – Long-term zero-G dwellers move with cautious, deliberate steps in gravity, their muscles atrophied but their knuckles thickened from years of grip-work
+6. The 5-Second Rule – In outer habitats, dropped food is still eaten if retrieved before the air filters suck it away
+
+### 4. Materials: The Stuff of the Future
+1. Scrap Alloys – Ships and tools are made from salvaged composites, never uniform, always stress-fractured
+2. Bio-Plastic – Grown from engineered bacteria, cheap and biodegradable—but stinks like rotting fruit during manufacturing
+3. Ceramic Weave – Heat-resistant suits layered with fragile tiles that crack under stress, leaving wearers sweating in patchwork protection
+4. Smart Glass – Electrochromic windows that tint against radiation, but flicker and fail during solar storms
+5. Recycled Bone – On resource-starved colonies, 3D printers use calcium extracted from cemetery remains for construction
+6. Nano-Paint – Self-healing hull coating that bleeds silvery liquid to seal micrometeorite holes—toxic to touch until cured
+
+### 5. Aesthetic: UI & Tech Design
+1. Chunky Keypads – Dust-proof, glove-friendly buttons, not touchscreens; input errors can mean death
+2. HUD Overload – Pilots squint through cluttered augmented reality displays, with critical data buried in nested menus
+3. Analog Backups – Vital systems have physical dials and levers, because AI fails when you need it most
+4. Glitching Glyphs – Alien tech interfaces display shifting symbols that almost make sense, like a corrupted font
+5. Blood-Stained Keycards – Access chips surgically implanted in wrists, often pried out of dead crew
+6. The Click-Whirr of Servos – Prosthetics and drones sound like overclocked crickets, never silent, always listening
+
+### 6. Soundscapes & Background Noise
+1. The Hum of Reactors – A subsonic vibration in every station deck, felt in the teeth more than heard
+2. Air Vents Coughing – Life support systems that rattle like dying beasts, spewing condensation onto the floor
+3. EVA Suit Groans – The creak of joints under pressure, the hiss of oxygen—too loud in your own helmet
+4. The Morse of Damage – Distant, irregular pings of debris against hulls, each one a potential breach
+5. Lonely Comm Chatter – Half-heard transmissions from far-off ships, dissolving into static mid-sentence
+6. The Void’s Silence – The moment after explosive decompression, when sound ceases to exist
+
+===== Plot =====
+
+### 1. THE DISCOVERY / INCITING INCIDENT
+1. [SCIENTIST] detects [ANOMALOUS DATA] from [DEEP SPACE PROBE], hinting at [BREAKTHROUGH/THREAT]
+2. [MINING CREW] on [ASTEROID] uncovers [ALIEN ARTIFACT] that defies [KNOWN PHYSICS]
+3. [POLITICAL TENSION] erupts when [COLONY] declares independence, risking [INTERPLANETARY WAR]
+4. [SHIP’S AI] malfunctions in [UNPREDICTABLE WAY], forcing crew to [DIAGNOSE OR DESTROY IT]
+5. [ECOLOGICAL COLLAPSE] on [HABITAT] forces desperate [EVACUATION/TERRAFORMING GAMBLE]
+6. [WHISTLEBLOWER] leaks [CORPORATE SECRET] proving [ILLEGAL EXPERIMENT] on [POPULATION]
+
+### 2. THE INVESTIGATION / GATHERING RESOURCES
+1. [CREW] is assembled—[PILOT], [ENGINEER], [SCIENTIST], [SOLDIER]—each with [SKEPTICISM/SECRETS]
+2. [PROTAGONIST] must negotiate with [RIVAL FACTIONS] for [SHIP/SUPPLIES/DATA] before [WINDOW CLOSES]
+3. [EXPEDITION] is launched to [LOCATION], but [POLITICS/TECH FAILURE] complicates the mission
+4. [AI/COMPUTER MODEL] predicts [CATASTROPHE], but authorities dismiss it as [ALARMIST/ERROR]
+5. [CREW] discovers [SABOTAGE]—someone doesn’t want them [LEARNING THE TRUTH]
+6. [LAW OF PHYSICS] becomes major obstacle—e.g., [RELATIVISTIC TIME DILATION], [HEAT DISSIPATION]
+
+### 3. THE CRISIS / FIRST MAJOR FAILURE
+1. [SHIP/STATION] suffers [CRITICAL SYSTEMS FAILURE] due to [HUMAN ERROR/TECH LIMITATION]
+2. [FIRST CONTACT] goes wrong—[ALIEN SIGNAL/ARTIFACT] is [INCOMPREHENSIBLE/DEADLY]
+3. [POLITICAL BETRAYAL] strands crew in [HOSTILE TERRITORY] with [NO SUPPORT]
+4. [CREW MEMBER] is [INJURED/INFECTED], forcing [ETHICAL MEDICAL DECISION] with [NO GOOD OUTCOME]
+5. [RESOURCE SHORTAGE] leads to [MUTINY/RIOT]—who gets [LAST OXYGEN/FOOD]?
+6. [OBSERVATIONAL DATA] contradicts [ESTABLISHED SCIENCE], forcing [PARADIGM SHIFT]
+
+### 4. THE HARD CHOICE / MORAL TEST
+1. [PROTAGONIST] must [SACRIFICE ONE TO SAVE MANY]—but who?
+2. [CREW] debates whether to [DESTROY ARTIFACT] or [RISK USING IT], knowing [CATASTROPHIC POTENTIAL]
+3. [WHISTLEBLOWER] faces [EXILE/EXECUTION] unless they [RECANT/BETRAY PRINCIPLES]
+4. [AI RIGHTS] become central—is it [ETHICAL TO SHUT IT DOWN] if it’s [SENTIENT]?
+5. [COLONY] must decide: [FIGHT FOR INDEPENDENCE] or [SURRENDER TO TYRANNY] for survival
+6. [DISCOVERY] could [REVOLUTIONIZE SCIENCE] but also [ARM DICTATORS]—do they [PUBLISH/DESTROY]?
+
+### 5. THE BREAKTHROUGH / FINAL CONFRONTATION
+1. [PROTAGONIST] solves [SCIENTIFIC PUZZLE] just in time to [AVOID DISASTER]
+2. [POLITICAL ALLIANCE] is forged under [EXTREME PRESSURE], but [TRUST IS FRAGILE]
+3. [TECHNOLOGY] is jury-rigged into [LAST-HOPE SOLUTION], despite [HIGH RISK OF FAILURE]
+4. [CREW] stages [DESPERATE MUTINY] against [AUTHORITY FIGURE] to [PREVENT ATROCITY]
+5. [ALIEN/ARTIFACT] is finally [UNDERSTOOD]—but the [TRUTH IS TERRIFYING]
+6. [WAR] breaks out, forcing [PROTAGONIST] to [CHOOSE SIDES] or [FIND A THIRD WAY]
+
+### 6. THE AFTERMATH / NEW REALITY
+1. [CREW] survives, but [MISSION FAILED]—now they must [LIVE WITH CONSEQUENCES]
+2. [DISCOVERY] changes [HUMANITY’S FUTURE], but at [GREAT PERSONAL COST]
+3. [POLITICAL ORDER] collapses, leading to [NEW ERA OF CHAOS/OPPORTUNITY]
+4. [TECHNOLOGY] is [RELEASED/BANNED], altering [SOCIETY FOREVER]
+5. [PROTAGONIST] is [EXILED/CELEBRATED], but their [ACTIONS HAUNT THEM]
+6. [MYSTERY REMAINS]—the [FINAL ANSWER] is still [OUT THERE, UNKNOWABLE]

@@ -1,0 +1,655 @@
+====== XPiratez ======
+
+Xpiratez the wild, chaotic, and hilarious mod for XCOM known for its over-the-top, meme-fueled, Uber Gals
+
+===== Roles =====
+
+### 1: The Booty
+1: Scrappy Peasant Girl
+2: Escaped Lab Specimen
+3: Castaway Space Pilot
+4: Rescued Luxury Slave
+5: Defecting Academy Cadet
+6: Tribal Beast Hunter
+
+### 2: The Muscle
+1: Chain-axe Berserker
+2: Heavy Shield Breaker
+3: Chem-boosted Amazon
+4: Mutant Powerlifter
+5: Sledgehammer Raider
+6: Power-armoured Bouncer
+
+### 3: The Brains
+1: Rogue Bio-Chemist
+2: Junk-tech Scavenger
+3: Ancient Archive Librarian
+4: Black Market Surgeon
+5: Starship Engine Gremlin
+6: Data-thief Hacker
+
+### 4: The Weird
+1: Warp-touched Mystic
+2: Telepathic Freak
+3: Cursed Idol Priestess
+4: Glowing Mutant Outcast
+5: Voodoo Alchemist
+6: Dream-walking Seer
+
+### 5: The Style
+1: High-society Spy
+2: Neon-lit Pop Star
+3: Ruthless Negotiator
+4: Drunken Master
+5: Blade-dancing Duelist
+6: Masked Vigilante
+
+### 6: The Grunts
+1: Ex-Colonial Police
+2: Desert Long-range Scout
+3: Trench-warfare Veteran
+4: Urban Guerrilla Fighter
+5: Mercenary Marksman
+6: Shotgun-toting Breacher
+
+===== Ties =====
+
+### 1: Blood and Kin
+1: Litter-mate sisters
+2: Exiled clan heir
+3: Sole massacre survivor
+4: Rival twin siblings
+5: Adopted mutant kin
+6: Blood-oath sworn protector
+
+### 2: Debt and Crime
+1: Owed gambling markers
+2: Smuggler-pilot duo
+3: Heist-crew trust
+4: Blackmail victim-leech
+5: Bounty-target hunter
+6: Forged identity accomplice
+
+### 3: Combat and War
+1: Foxhole war-buddies
+2: Saved from execution
+3: Former drill instructor
+4: Battle-scarred veterans
+5: Trainee-mentor link
+6: Captured enemy deserter
+
+### 4: Cult and Code
+1: Secret sisterhood initiate
+2: Heretic-prophet pair
+3: Shared ritual scar
+4: Sacred vow keepers
+5: Forbidden tech-cultists
+6: Outcast faith seekers
+
+### 5: Vice and Flesh
+1: Chem-den dealer
+2: Rival pit-fighter
+3: Runaway harem escapees
+4: Drunken bender friends
+5: Star-crossed lovers
+6: Grudging bar-room rivals
+
+### 6: Survival and Tech
+1: Salvage-rig partners
+2: Brain-chip sync-mates
+3: Lab-escape flight buddies
+4: Shared oxygen-tank survivor
+5: Master-apprentice engineer
+6: Mutually assured destruction
+
+===== Needs =====
+
+### 1: Survival and Comfort
+1: Stockpile clean water
+2: Find warm boots
+3: Secure safe sleeping
+4: Cure nagging cough
+5: Build hidden cellar
+6: Hoard emergency rations
+
+### 2: Greed and Gear
+1: Buy shiny spaceship
+2: Loot ancient vault
+3: Own gold-plated gun
+4: Corner tobacco market
+5: Extort local merchants
+6: Find legendary engine
+
+### 3: Power and Status
+1: Overthrow current Boss
+2: Command pirate fleet
+3: Rule waste-land village
+4: Earn feared reputation
+5: Seize nobility title
+6: Build personal harem
+
+### 4: Knowledge and Truth
+1: Decode alien signal
+2: Find pre-war map
+3: Reverse-engineer plasma
+4: Locate lost archive
+5: Unmask shadowy puppet-master
+6: Learn forbidden magic
+
+### 5: Revenge and Justice
+1: Kill cruel master
+2: Burn Academy laboratory
+3: Reclaim stolen heirloom
+4: Exterminate mutant-hating gang
+5: Humiliate rival captain
+6: Free enslaved kin
+
+### 6: Chaos and Fun
+1: Throw legendary party
+2: Start massive brawl
+3: Vandalize orbital station
+4: Win racing circuit
+5: Spread wild rumours
+6: Eat rarest fruit
+
+===== Things =====
+
+### 1: Brutal Weapons
+1: Rusty serrated cleaver
+2: Spiked knuckle-dusters
+3: Sawed-off scrap shotgun
+4: Weighted heavy chain
+5: Crude petrol bomb
+6: Oversized concrete hammer
+
+### 2: High-Tech Salvage
+1: Cracked holographic projector
+2: Leaking plasma battery
+3: Glowing data-crystal
+4: Fragile bio-scanner
+5: Static-filled communicator
+6: Hover-board power-cell
+
+### 3: Survival Gear
+1: Patched gas mask
+2: Dirty water purifier
+3: Universal skeleton key
+4: Magnetic climbing clamps
+5: Heavy canvas tarp
+6: Solar-powered lighter
+
+### 4: Vices and Trade
+1: Box of cigars
+2: Bottle of moonshine
+3: Bag of colorful pills
+4: Rolled-up silk rug
+5: Jar of spice
+6: Deck of marked cards
+
+### 5: Strange MacGuffins
+1: Pulsing alien egg
+2: Encrypted black box
+3: Golden humanoid skull
+4: Miniature cold-fusion core
+5: Sealed cryogenic tube
+6: Living metal shard
+
+### 6: Bizarre Trinkets
+1: Mechanical singing bird
+2: Cracked porcelain doll
+3: Ancient vinyl record
+4: Neon-pink wig
+5: Lucky shrivelled ear
+6: Polished brass compass
+
+===== Places =====
+
+### 1: Urban Decay
+1: Flooded subway station
+2: Rooftop shanty town
+3: Burned-out luxury mall
+4: Industrial laundry basement
+5: Collapsed sky-bridge camp
+6: Abandoned neon-sign factory
+
+### 2: Wasteland Outposts
+1: Rusting oil-derrick tower
+2: Fortified canyon pass
+3: Buried concrete bunker
+4: Scrapyard aircraft-carrier hulk
+5: Deserted roadside diner
+6: Hollowed-out giant redwood
+
+### 3: High-Tech Vaults
+1: Orbital debris-field station
+2: Submerged research dome
+3: Sterile medical laboratory
+4: Automated mountain foundry
+5: Shielded data-storage vault
+6: Hidden teleportation hub
+
+### 4: Den of Vices
+1: Underground fighting pit
+2: Neon-soaked cocktail lounge
+3: Smuggling-port cargo hold
+4: Illegal gambling barge
+5: Chem-fogged dance club
+6: Mobile brothel caravan
+
+### 5: Wilderness Retreats
+1: Toxic jungle canopy-nest
+2: Geothermal mountain cave
+3: Overgrown botanical gardens
+4: Hidden waterfall grotto
+5: Acid-swamp stilt village
+6: Volcanic basalt fortress
+
+### 6: Strongholds of Power
+1: Sprawling pirate-queen palace
+2: Brutalist Academy academy
+3: Massive crawler-tank fortress
+4: Floating sky-temple monastery
+5: Reclaimed cathedral armoury
+6: Heavily fortified lighthouse
+
+===== Foes =====
+
+### 1: Academy Enforcers
+1: Shielded riot police
+2: Armoured cadet squad
+3: High-heeled commissar
+4: Tactical drone swarm
+5: Cybernetic hound pack
+6: Genetic-purity shock trooper
+
+### 2: Savage Mutants
+1: Bloated flesh-giant
+2: Six-armed sewer creeper
+3: Radioactive feral ghoul
+4: Spiked desert lurker
+5: Acid-spitting swamp runt
+6: Telepathic brain-leech
+
+### 3: Corporate Mercs
+1: Professional laser sniper
+2: Heavy-weapons ex-marine
+3: Cloaked corporate assassin
+4: Jetpack-equipped harrier
+5: Combat-medic support unit
+6: Corporate debt collector
+
+### 4: Alien Horrors
+1: Hovering grey sectoid
+2: Chitinous insectoid drone
+3: Tentacled brain-sucker
+4: Crystalline energy wraith
+5: Massive reptilian warrior
+6: Parasitic face-hugger
+
+### 5: Scrap-Bots
+1: Rusty chainsaw droid
+2: Clanking turret bot
+3: Malfunctioning factory welder
+4: Heavy loader mech
+5: Exploding spider-mine
+6: Scavenged walker tank
+
+### 6: Cultists and Raiders
+1: Masked fire-bomber
+2: Spiked-leather biker
+3: Robed warp-worshipper
+4: Drug-crazed axe fanatic
+5: Cannibalistic wasteland hunter
+6: Fanatical flagellant soldier
+
+===== Sides =====
+
+### 1: The Academy
+1: Genetic purity enforcers
+2: High-tech orbital overlords
+3: Ruthless brainwashing educators
+4: Cold scientific researchers
+5: Pristine white uniforms
+6: Superiority complex bureaucrats
+
+### 2: Pirate Leagues
+1: Chaotic raiding fleets
+2: Rum-soaked sky captains
+3: Loose mercenary coalitions
+4: Bold booty-hunting sisters
+5: Scavenged ship armadas
+6: Lawless port-town councils
+
+### 3: Mutant Tribes
+1: Radioactive wasteland nomads
+2: Underground sewer dwellers
+3: Strange evolved psychics
+4: Savage beast-kin clans
+5: Outcast survivalist communes
+6: Glowing-eyed zealot packs
+
+### 4: Corporate Syndicates
+1: Greed-driven trade cartels
+2: Private security armies
+3: Wealthy resource extractors
+4: Neon-branded city owners
+5: Debt-bondage labor managers
+6: Luxury-tier weapon dealers
+
+### 5: The Old Guard
+1: Stubborn military remnants
+2: Pre-collapse history preservationists
+3: Rigid bunker-dwelling traditionalists
+4: Dust-covered museum curators
+5: Forgotten government holdouts
+6: Relic-worshipping tech priests
+
+### 6: Cults and Faiths
+1: Warp-worshipping doom heralds
+2: Star-child prophetic seekers
+3: Blood-sacrificing pit fanatics
+4: Ascetic mechanical monks
+5: Rebellious freedom preachers
+6: Ancient idol guardians
+
+===== Twists =====
+
+### 1: Identity Flips
+1: Long-lost sister revealed
+2: Target is clone
+3: You are brainwashed
+4: Ally is Academy spy
+5: Enemy is future self
+6: Witness is shapeshifter
+
+### 2: Hidden Agendas
+1: Paymaster planned ambush
+2: Rescue is kidnapping
+3: Peace treaty is distraction
+4: Bounty is for protection
+5: Heist is insurance fraud
+6: War is staged show
+
+### 3: Tech Malfunctions
+1: Ship computer is sentient
+2: Warp drive targets home
+3: Implants have kill-switch
+4: MacGuffin is timed bomb
+5: Database is corrupted lies
+6: Cloak fails mid-base
+
+### 4: Environmental Shocks
+1: Floor is living beast
+2: Air is hallucinogenic gas
+3: Gravity reverses suddenly
+4: Sun is dying fast
+5: Base is moving vehicle
+6: Ruins are actually pre-built
+
+### 5: Biological Horrors
+1: Virus grants psychic powers
+2: Food contains tracking eggs
+3: Boss is parasitic puppet
+4: Evolution is reversing rapidly
+5: Mutants are original humans
+6: Med-bay harvests organs
+
+### 6: External Interference
+1: Third faction joins battle
+2: Orbital strike clears field
+3: Aliens demand immediate parley
+4: Sudden local peasant revolt
+5: Market crash devalues loot
+6: Ancient god-machine awakens
+
+===== Ships =====
+
+### 1: Atmospheric Scrappers
+1: Turbo-charged junk bike
+2: Armoured technical truck
+3: Hover-skiff with sails
+4: Low-altitude crop duster
+5: Heavy-duty logging walker
+6: Rocket-propelled sidecar
+
+### 2: Void-Farers
+1: Rust-bucket freighter
+2: Sleek Academy interceptor
+3: Cramped boarding pod
+4: Scavenged escape shuttle
+5: Modular mining barge
+6: Retrofitted orbital tug
+
+### 3: Living Steeds
+1: Six-legged desert runner
+2: Giant armored beetle
+3: Genetically modified raptor
+4: Bio-luminescent swamp lizard
+5: Shaggy mountain beast
+6: Winged mutant ray
+
+### 4: Heavy Iron
+1: Treaded mobile HQ
+2: Amphibious assault hovercraft
+3: Massive crawler-driller
+4: Shielded riot van
+5: Multi-turret battle tank
+6: Nuclear-powered land train
+
+### 5: Stealth and Speed
+1: Silent electric cycle
+2: Active-camo scout drone
+3: High-speed mono-wheel
+4: Personal jet-wing rig
+5: Submersible infiltration craft
+6: Grav-board racing deck
+
+### 6: Bizarre Transports
+1: Flying Victorian bathtub
+2: Captured alien throne
+3: Clockwork brass spider
+4: Floating magnetic casket
+5: Drifting junk-asteroid
+6: Teleportation rickshaw unit
+
+===== Folk =====
+
+### 1: The Bio-Engineered
+1: Uber Gal Amazon
+2: Mini-Girl infiltration specialist
+3: Brain-heavy Gray matter
+4: Cat-eyed nocturnal stalker
+5: Thick-skinned worker drone
+6: Winged harpy messenger
+
+### 2: The Warp-Altered
+1: Ghostly phased shifter
+2: Horned demonic outcast
+3: Tentacled abyss dweller
+4: Many-eyed cosmic seer
+5: Shadow-cloaked void walker
+6: Burning solar elemental
+
+### 3: The Star-Travelers
+1: Tall thin Sectoid
+2: Burly reptilian warrior
+3: Chitinous insectoid worker
+4: Jelly-like floating gasbag
+5: Metallic silicon-based life
+6: Avian nomad scavenger
+
+### 4: The Machine-Fused
+1: Sentient server-stack mind
+2: Hydraulic-limbed cyborg
+3: Nanite-swarm hive entity
+4: Clockwork brass automaton
+5: Holographic light projection
+6: Data-ghost in shell
+
+### 5: The Earth-Bound
+1: Pig-faced mutant raider
+2: Mole-man tunnel dweller
+3: Amphibious swamp folk
+4: Giant-sized mountain kin
+5: Tree-fused forest guardian
+6: Toxic-blooded waste walker
+
+### 6: The High-Born
+1: Pure-gene orbital aristocrat
+2: Ivory-skinned academy scion
+3: Golden-blooded star child
+4: Regal blue-skinned diplomat
+5: Masked eternal elder
+6: Cyber-enhanced merchant prince
+
+===== Planets =====
+
+### 1: Dying Planets
+1: Scorch-marked lava world
+2: Tidally-locked desert sphere
+3: Cracked tectonic remnant
+4: Toxic smog-choked rock
+5: Freezing methane ice-ball
+6: Radiation-blasted salt flat
+
+### 2: Orbital Hubs
+1: Neon-lit trade spire
+2: Rotating scrap-ring habitat
+3: Military blockade platform
+4: Hollowed-out asteroid port
+5: Luxury garden ring
+6: Automated refueling depot
+
+### 3: Exotic Nebulae
+1: Purple psychic-mist cloud
+2: Gold-dust ion storm
+3: Emerald gas-giant nursery
+4: Crimson bio-luminescent fog
+5: Pitch-black void pocket
+6: Static-charged blue veil
+
+### 4: Industrial Worlds
+1: Planet-wide foundry complex
+2: Deep-core mining colony
+3: Orbital ship-breaking yard
+4: Toxic chemical-vat moon
+5: Geothermal power-grid world
+6: Smog-hidden refinery station
+
+### 5: Hidden Refuges
+1: Jungle-moon temple site
+2: Sub-surface ocean cavern
+3: Camouflaged pirate moonlet
+4: Forgotten archive satellite
+5: High-orbit cloaked sanctuary
+6: Ancient terraformed oasis
+
+### 6: Anomalous Space
+1: Pulsing white-dwarf binary
+2: Swirling space-junk vortex
+3: Shattered crystal moon-belt
+4: Ghost-ship graveyard cluster
+5: Time-dilated gravity well
+6: Living organic-tissue comet
+
+===== Vibes =====
+
+### 1: High-Tech Filth
+1: Flickering pink neon
+2: Leaking hydraulic fluid
+3: Duct-taped fiber optics
+4: Grimy touchscreen panels
+5: Exposed copper wiring
+6: Sparking cybernetic sockets
+
+### 2: Wasteland Grunge
+1: Sun-bleached animal skulls
+2: Corroded corrugated iron
+3: Sand-pitted goggles
+4: Frayed hemp ropes
+5: Oil-stained leather rags
+6: Hand-painted shark teeth
+
+### 3: The Academy Chic
+1: Polished white laminate
+2: Scent of ozone
+3: Sharp pleated skirts
+4: Cold blue holograms
+5: Monogrammed brass buttons
+6: Seamless glass walls
+
+### 4: Bio-Horror Vibes
+1: Pulsing vein-like tubes
+2: Smell of formaldehyde
+3: Wet translucent membranes
+4: Calcified bone growths
+5: Preservation jars bubbling
+6: Surgical steel clamps
+
+### 5: Pirate Opulence
+1: Velvet-lined ammunition crates
+2: Tarnished gold leaf
+3: Stale tobacco smoke
+4: Clinking glass beads
+5: Silk pirate bandanas
+6: Exotic bird feathers
+
+### 6: Atmospheric Dread
+1: Thick yellow fog
+2: Constant distant thudding
+3: Static-heavy radio chatter
+4: Rusted warning signs
+5: Greenish slime trails
+6: Looming industrial shadows
+
+===== Plot =====
+
+### 1: The Scramble (Beginning)
+1: [BOOTY] escapes [ACADEMY] carrying [MACGUFFIN]
+2: [SIDE] hires [HERO] for [AMBITION]
+3: [HERO] wakes in [LOCATION] with [TWIST]
+4: [GRUNT] deserts [FACTION] during [LOCATION] raid
+5: [BRAINS] decodes [OBJECT] revealing [PLACE]
+6: [FOE] destroys [PLACE] seeking [HERO]
+
+### 2: The Trek (Development)
+1: [HERO] navigates [NEBULA] to reach [LOCATION]
+2: [BOND] is tested by [AMBITION]
+3: [HERO] barters [OBJECT] for [VEHICLE]
+4: [FOE] ambushes [HERO] at [PLACE]
+5: [HERO] recruits [WEIRD] to bypass [FOE]
+6: [HERO] discovers [TWIST] inside [OBJECT]
+
+### 3: The Heist (Rising Action)
+1: [BRAINS] infiltrates [LOCATION] using [TOOL]
+2: [MUSCLE] distracts [FOE] at [PLACE]
+3: [HERO] steals [OBJECT] from [FACTION]
+4: [BOND] betrays [HERO] for [AMBITION]
+5: [TWIST] forces [HERO] to use [WEIRD]
+6: [HERO] narrowly escapes [LOCATION] via [VEHICLE]
+
+### 4: The Twist (Pivot)
+1: [MACGUFFIN] turns out to be [TWIST]
+2: [FOE] reveals they are [BOND]
+3: [FACTION] switches sides to aid [HERO]
+4: [LOCATION] starts collapsing due to [TWIST]
+5: [HERO] realizes [AMBITION] was a lie
+6: [OBJECT] activates [TWIST] affecting [PLACE]
+
+### 5: The Climax (Peak)
+1: [HERO] duels [FOE] atop [VEHICLE]
+2: [FACTION] launches assault on [LOCATION]
+3: [HERO] sacrifices [OBJECT] to stop [FOE]
+4: [BOND] saves [HERO] from [FOE]
+5: [HERO] uses [WEIRD] to destroy [PLACE]
+6: [AMBITION] is achieved through [VIBE] violence
+
+### 6: The Aftermath (Resolution)
+1: [HERO] relaxes at [PLACE] with [BOND]
+2: [FACTION] collapses, leaving [PLACE] in chaos
+3: [HERO] buries [BOND] at [LOCATION]
+4: [HERO] sets sail for [PLANET]
+5: [OBJECT] is lost to [NEBULA] forever
+6: [HERO] becomes new [BOSS] of [FACTION]
+
+

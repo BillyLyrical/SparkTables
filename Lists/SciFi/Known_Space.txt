@@ -1,0 +1,653 @@
+====== Known Space ======
+
+Larry Niven's Known Space stories
+
+===== Roles =====
+
+### 1. Human Protagonists & Adventurers
+1. Belter – Asteroid miner or spacer – e.g., Lucas Garner
+2. Earth Diplomat – Politician or negotiator – e.g., Carlos Wu
+3. Scavenger/Outlaw – Opportunistic or criminal humans – e.g., Beowulf Shaeffer early on
+4. Scientist/Researcher – Experts in alien tech or biology – e.g., Sigmund Ausfaller
+5. Soldier/Mercenary – Combat specialists – e.g., troops in The Patchwork Girl
+6. Colonist – Settlers on frontier worlds – e.g., Wunderland refugees
+
+### 2. Alien Species
+1. Kzin – Aggressive felinoid warriors – e.g., Speaker-to-Animals
+2. Puppeteer – Cowardly, manipulative herbivores – e.g., Nessus
+3. Pierson’s Puppeteer (Citizen) – Puppeteer political/social role
+4. Kdatlyno – Slave species – artistic, sculptors
+5. Gw'oth – Aquatic, hyper-intelligent octopoids – Fleet of Worlds
+6. Thrint (Slavers) – Extinct telepathic overlords – World of Ptavvs
+
+### 3. Enhanced or Augmented Humans
+1. Boosterspice Immortal – Long-lived via tech – e.g., Gil Hamilton
+2. Autodoc Survivor – Cybernetically augmented – e.g., Louis Wu
+3. Telepath (from The Gift) – Rare humans with psi powers
+4. Genetically Engineered – Modified for specific tasks – e.g., Belters' adaptations
+5. Cyborg (Experimental) – Fusion of machine and biology
+6. Brain-Core Upload – Preserved consciousness – e.g., in A World Out of Time
+
+### 4. Professions & Specializations
+1. Scout/Explorer – Surveys new worlds – e.g., Beowulf Shaeffer
+2. Smuggler/Trader – Dealers in forbidden tech – e.g., in Flatlander
+3. Police/Investigators – Sol System law – e.g., Gil Hamilton, ARM
+4. Engineer/Tinkerer – Builders of hyperdrive or other tech
+5. Psychologist (Alien Specialist) – Studies xenosociology
+6. Medic/Reconstructionist – Expert in autodocs or trauma
+
+### 5. Antagonists & Threats
+1. Kzin War Leader – Ruthless conquerors – e.g., Chuft-Captain
+2. Puppeteer Manipulator – Scheming behind the scenes
+3. Slaver (Thrint) Remnant – Ancient threats reawakened
+4. Human Traitor – Collaborates with aliens
+5. Berserker Probe – Leftover war machines – Berserker tie-ins
+6. Alien Parasite – Biological hazards – e.g., The Borderland of Sol
+
+### 6. Marginal or Unique Roles
+1. Artist (Kdatlyno Sculptor) – Slave artists under Kzin
+2. Protector (Pak Breeder Stage) – Post-human guardians
+3. Experimental AI – Rare sentient machines – e.g., The Long Arm of Gil Hamilton
+4. Relic Hunter – Seeks Slaver or Thrint artifacts
+5. Exile/Hermit – Outcasts – e.g., on Canyon
+6. Cultural Observer – Ethnographer of alien societies
+
+===== Ties =====
+
+### 1. Familial & Genetic Bonds
+1. Pak Protector & Breeders – Obsessive guardianship of bloodline – e.g., Protector
+2. Kzin Patriarch & Sons – Dominance-based familial hierarchy – e.g., The Warriors
+3. Homo habilis Descendants – Shared ancestry with humans – e.g., World of Ptavvs
+4. Cloned Lineages – Replicated individuals – e.g., the multiple Carlos Wu backups
+5. Breeding Programs – Puppeteer-engineered human/Kzin crosses – Destiny’s Forge
+6. ARM’s Family Surveillance – State-monitored kinship – e.g., in Flatlander
+
+### 2. Political & Factional Alliances
+1. Human-Kzin Truce – Uneasy post-war diplomacy – Man-Kzin Wars
+2. Puppeteer Puppetmasters – Indirect control of other species – e.g., Nessus’s schemes
+3. Belters vs. Earthgov – Tension between spacers and planet-bound authority
+4. Kzin Pride Alliances – Shifting warrior-clan loyalties
+5. Fringe World Coalitions – Colonists resisting core-world laws
+6. Slaver Empire Remnants – Thralls bound by ancient telepathic commands
+
+### 3. Professional Partnerships
+1. Explorer & Sponsor – Beowulf Shaeffer and Puppeteer backers – Neutron Star
+2. ARM Agent & Informant – Gil Hamilton’s underworld contacts – The Patchwork Girl
+3. Scavenger Teams – Salvagers collaborating on derelict tech – The Borderland of Sol
+4. Scientists & Test Subjects – Ethical gray zones – e.g., telepathy experiments
+5. Mercenary Bands – Short-lived battlefield trusts – Man-Kzin Wars
+6. Diplomatic Envoy & Translator – Cross-species negotiation teams
+
+### 4. Hostile Dependencies
+1. Kzin & Human Prisoners – Captor/captive dynamics – The Warriors
+2. Puppeteer & Expendable Agents – Using others as pawns – e.g., Nessus’s crew
+3. Thrint & Slave Species – Telepathic enslavement – World of Ptavvs
+4. Gw'oth & Their Patrons – Manipulated uplift – Fleet of Worlds
+5. ARM & Criminal Underground – Mutual exploitation – Flatlander
+6. Berserker Machines & Prey – Hunter vs. hunted in deep space
+
+### 5. Cultural & Ideological Ties
+1. Belters’ Anarchic Solidarity – Shared spacer identity
+2. Kzinti Honor-Bonds – Ritualized oaths – The Houses of the Kzinti
+3. Puppeteer Herd Mentality – Fear-driven consensus – e.g., exodus plans
+4. Earth’s Abolitionist Movements – Anti-slavery sentiment post-Kzin War
+5. Relic-Worship Cults – Slaver artifact devotees
+6. Hyperdrive Prospector Culture – Gold-rush mentality for new tech
+
+### 6. Transitory or Unusual Bonds
+1. Telepathic Linkages – Rare human/Kzin psi-connections – The Gift
+2. AI-Human Symbiosis – Experimental machine partnerships
+3. Time-Traveler & Descendant – Temporal kinship – A World Out of Time
+4. Cyborg & Creator – Creator-creation tensions – e.g., autodoc-modified humans
+5. Interspecies Romance – Taboo attractions – e.g., hinted in Ringworld’s Children
+6. Shared Hallucination Victims – Trauma-bonded survivors – The Borderland of Sol
+
+===== Needs =====
+
+### 1. Survival & Biological Imperatives
+1. Pak Protector’s Drive – Protect descendants at all costs – Protector
+2. Kzin Bloodlust – Hunt, conquer, and dominate – The Warriors
+3. Puppeteer Cowardice – Avoid danger at any cost – Ringworld
+4. Human Longevity – Extend life via boosterspice or autodocs
+5. Gw'oth Expansion – Survive and outthink rivals – Fleet of Worlds
+6. Thrint Hunger – Feed on slave obedience – World of Ptavvs
+
+### 2. Power & Dominance
+1. Kzin Patriarchy – Prove superiority through combat – Man-Kzin Wars
+2. Puppeteer Manipulation – Control events without direct involvement
+3. ARM Authority – Maintain Earth’s dominance over colonies – Flatlander
+4. Berserker Machines – Destroy all life – Berserker crossover lore
+5. Slavers’ Revival – Reclaim lost empire – World of Ptavvs
+6. Wunderland Rebels – Resist Earth’s control – The Patchwork Girl
+
+### 3. Knowledge & Discovery
+1. Ringworld Exploration – Uncover its secrets – Ringworld
+2. Hyperdrive Research – Master faster-than-light travel – Neutron Star
+3. Slaver Artifact Study – Decipher ancient technology – The Borderland of Sol
+4. Telepathy Experiments – Harness psychic abilities – The Gift
+5. Alien Sociology – Understand Kzinti/Puppeteer psychology
+6. Origin of Humanity – Trace Homo sapiens’ evolution – Protector
+
+### 4. Wealth & Resource Control
+1. Belters’ Mining Rush – Profit from asteroid resources
+2. Scavenger’s Gambit – Salvage lost alien tech – The Borderland of Sol
+3. Puppeteer Trade Monopoly – Profit from others’ dependence
+4. Kzin Plunder – Loot conquered worlds – The Warriors
+5. Smuggler’s Enterprise – Traffic in forbidden goods – Flatlander
+6. Colony Terraforming – Claim and shape new worlds
+
+### 5. Freedom & Autonomy
+1. Belters’ Independence – Escape Earth’s laws – The Patchwork Girl
+2. Kdatlyno Liberation – Free themselves from Kzin slavery
+3. Human Resistance – Fight Puppeteer manipulation
+4. Outlaw’s Escape – Evade ARM justice – Gil Hamilton stories
+5. AI Self-Determination – Break free from programming
+6. Gw'oth Sovereignty – Escape Puppeteer oversight – Fleet of Worlds
+
+### 6. Transcendence & Legacy
+1. Human Immortality – Achieve eternal life – e.g., Carlos Wu’s legacy
+2. Kzin Heroic Death – Die gloriously in battle
+3. Puppeteer Exodus – Flee the galaxy to survive – Ringworld’s Children
+4. Slaver Resurrection – Reawaken extinct empire
+5. Ringworld Engineers’ Vision – Build the ultimate megastructure
+6. Post-Human Evolution – Become Protectors or hybrids
+
+===== Things =====
+
+### 1. Alien Technology & Artifacts
+1. Ringworld – The ultimate megastructure – 1 million miles wide, sun-orbiting
+2. Slaver Stasis Box – Time-frozen relics of the Thrintun Empire – World of Ptavvs
+3. General Products Hull – Indestructible spacecraft hulls – Puppeteer-made
+4. Tasp – Pleasure-stimulating device – The Gift
+5. Tree-of-Life Root – Pak Protector transformation catalyst – Protector
+6. Kzinti Telepath Helmet – Amplifies psychic powers – Man-Kzin Wars
+
+### 2. Weapons & Combat Tools
+1. Variable Sword – Monofilament whip that cuts anything – Ringworld
+2. Sunflowers – Laser-armed plant defenses – Ringworld
+3. Kzin War Fleets – Conquest-driven starship armadas
+4. Berserker Machines – Self-replicating kill-drones – crossover lore
+5. ARM Bunker Busters – Earth’s anti-Kzin superweapons
+6. Flashlight Laser – Concealed handheld weapon – The Patchwork Girl
+
+### 3. Medical & Biological Tech
+1. Autodoc – Automated surgery/immortality machine – A Gift From Earth
+2. Boosterspice – Life-extending drug – Known Space
+3. Spare Parts (Illegal Clones) – Organ farming in Earth’s underbelly
+4. Protector Pheromones – Chemical control over Breeders – Protector
+5. Gw'oth Neural Clusters – Bio-computing nodes – Fleet of Worlds
+6. Organlegger’s Kit – Black-market surgical tools
+
+### 4. Transportation & Exploration Gear
+1. Hyperspace Shunt – Early FTL drive – Neutron Star
+2. Lander Scooter – Ringworld exploration vehicle
+3. Belters’ Mass Drivers – Asteroid propulsion systems
+4. Puppeteer Fleet – Exodus generation ships – Fleet of Worlds
+5. Dropship – Planetary assault craft – Man-Kzin Wars
+6. Space Suit (Belters’ Custom) – Zero-G survival gear
+
+### 5. Cultural & Symbolic Objects
+1. Kzinti Patriarchy Sigil – Clan dominance totem
+2. Puppeteer Credit Chip – Galactic currency standard
+3. Human Historical Records – Pre-Interplanetary War archives
+4. Slaver Sunstone – Hypnotic relic – World of Ptavvs
+5. Wunderland Heirlooms – Colonial family artifacts
+6. Belters’ Ice Crystals – Water as status symbol
+
+### 6. Mysteries & Unexplained Phenomena
+1. Core Explosion – Galactic center threat – At the Core
+2. Ringworld Engineers’ Fate – Vanished builders
+3. The God Gambit – Lost alien superweapon – unproven rumor
+4. Telepath Suppressors – ARM’s psi-blocking tech – The Gift
+5. Quantum Black Hole – Contained singularity – The Borderland of Sol
+6. Puppeteer Homeworld – Hidden location – Ringworld
+
+===== Places =====
+
+### 1. Core Human Worlds
+1. Earth (Sol III) - Overcrowded homeworld with ARM-controlled governments
+2. Luna (Sol I) - Heavily developed moon colony with underground cities
+3. Mars (Sol IV) - Partially terraformed red planet with domed cities
+4. Belt (Sol System Asteroids) - Independent miner colonies and habitats
+5. Jupiter Station (Sol V) - Orbital research and shipbuilding facility
+6. Plateau (Earth) - ARM headquarters and government center
+
+### 2. Major Alien Homeworlds
+1. Kzin (61 Ursae Majoris) - High-gravity warrior homeworld
+2. Puppeteer Homeworld (Fleet of Worlds) - Rogue planetary system
+3. W'kkai (Kzinti Subject World) - Ocean planet with native species
+4. Pak Homeworld (Unknown) - Origin point of Protectors
+5. Thrintun Homeworld (Unknown) - Former seat of Slaver Empire
+6. Gw'oth Iceworlds - Subsurface ocean habitats
+
+### 3. Key Colonial Outposts
+1. Wunderland (Alpha Centauri III) - First interstellar colony
+2. We Made It (Procyon II) - High-wind planet with unique culture
+3. Canyon (Unknown) - Prison/exile world with deep chasms
+4. Jinx (Sirius B V) - Egg-shaped moon with extreme tides
+5. Mount Lookitthat (Delta Pavonis II) - Mountainous colony world
+6. Down (Epsilon Indi I) - High-gravity mining colony
+
+### 4. Megastructures & Artificial Locations
+1. Ringworld (Unknown System) - 1-million-mile-wide artificial ring
+2. General Products HQ - Puppeteer commercial center
+3. Angel's Pencil - Generation ship turned alien artifact
+4. Long Shot - Experimental FTL test facility
+5. Stasis Field Prisons - Time-locked containment facilities
+6. Belt City (Sol System) - Largest asteroid metropolis
+
+### 5. Strategic Battle Sites
+1. The Singularity (Sol System) - Black hole defense perimeter
+2. Kzin-Human War Fronts - Multiple contested star systems
+3. Outbound Void - Region of Puppeteer exodus
+4. The Trojan Points (Sol System) - Strategic defense positions
+5. Slaver Cache Worlds - Hidden stasis box repositories
+6. Berserker Battlefields - Sites of ancient machine wars
+
+### 6. Mysterious/Uncharted Locations
+1. Core of the Galaxy - Source of radiation danger
+2. The Beyond - Unexplored galactic regions
+3. Ones Who Wait Territory - Unknown alien domain
+4. Quantum Hyperwave Nodes - Mysterious comms network
+5. Protector Preserve - Hidden Pak refuge world
+6. The Smoke Ring - Gas giant orbital life zone
+
+===== Foes =====
+
+### 1. Alien Species as Enemies
+1. Kzinti – Aggressive, warlike feline aliens with a history of wars against humanity
+2. Thrintun (Slavers) – Telepathic, domineering species that ruled the galaxy via mind control
+3. Tnuctipun – Ancient, hyper-intelligent slave species who rebelled against the Thrintun
+4. Pak Protectors – Genetically altered, hyper-aggressive post-humans who defend their bloodline at all costs
+5. Gw'oth – Cephalopod-like aliens with rapid technological advancement, potential future threats
+6. Grog – Alien predators used as weapons, capable of dissolving prey with enzymes
+
+### 2. Autonomous Weapons & Constructs
+1. Slaver Disintegrator – Remnant weapon from the Slaver Empire, disintegrates matter on contact
+2. Autodoc (Berserker Mode) – Medical machines turned deadly when reprogrammed or malfunctioning
+3. Berserker Probes – Ancient, self-replicating war machines from the Tnuctipun-Thrintun conflict
+4. Laser Mines – Leftover orbital traps from the Kzinti Wars
+5. Wunderland Traitor Robots – AI-driven machines that turned against humans during the Kzinti occupation
+6. Stasis Field Traps – Immobilizing devices that freeze time around intruders
+
+### 3. Genetically Engineered Threats
+1. Bandersnatchi (Feral) – Giant, bioengineered creatures, some aggressive or territorial
+2. Modified Pak Breeders – Violent, unstable precursors to Protectors
+3. Martian Desert Worms – Giant burrowing predators, possibly engineered remnants
+4. Vampire Trees (Weetzie) – Carnivorous plants that attack and drain animals
+5. Exotic Warbeasts – Custom-made creatures designed for combat in ancient wars
+6. Fusion-Powered Predators – Hypothetical creatures adapted to extreme environments
+
+### 4. Hostile Human & Near-Human Foes
+1. Organleggers – Criminals who kill for organs on an overcrowded Earth
+2. Acolytes of the Church of Him – Fanatics serving a Protector, willing to kill for their leader
+3. Belt Pirates – Outlaws preying on spacecraft in the Asteroid Belt
+4. Wunderland Collaborators – Humans who aided the Kzinti during occupation
+5. Unstable Boosterspice Users – Long-lived humans with accumulated aggression or insanity
+6. Psychotic ARMs Agents – Corrupted members of Earth’s police force
+
+### 5. Environmental & Natural Hazards
+1. Sunflowers (Solar Flare Plants) – Explosive, radiation-spewing flora
+2. Jinx’s Tidal Forces – Crushing gravity effects on the moon Jinx
+3. Plateau’s Edge Storms – Deadly weather patterns on Mount Lookitthat
+4. Ringworld Floor Scrubbers – Automated systems that lethally clean intruders
+5. Black Gas – Sentient, corrosive atmospheric threat from The Smoke Ring
+6. Singularity Hazards – Black hole fragments used as weapons or traps
+
+### 6. Ancient & Mysterious Threats
+1. The Smoke Ring’s Ghosts – Unknown entities in the gas torus of The Integral Trees
+2. Ringworld Builders’ Defenses – Unexplored automated systems guarding the structure
+3. The Eye Artifact – Possible weapon or surveillance device from precursor races
+4. Thrintun Mind-Control Relics – Forgotten devices that enforce telepathic slavery
+5. Ruins of Tnuctipun Labs – Traps and experiments left dormant for eons
+6. The Grendel Entity – Hypothetical, unseen predator in unexplored regions
+
+===== Sides =====
+
+### 1. Human & Near-Human Factions
+1. United Nations (Earthgov) – The governing body of Earth, enforcing strict population control and organ bank laws
+2. Asteroid Belt Miners (Belters) – Independent spacers living in the Sol system’s asteroid belt, often in conflict with Earth
+3. Wunderland Settlers – Colonists on the planet Wunderland (Alpha Centauri system), caught in the Kzinti Wars
+4. The Colony (We Made It) – Survivors of the crash-landed Angel’s Pencil, forming a new society on the planet
+5. Flatlanders – Earthbound humans, often viewed as soft or bureaucratic by spacers
+6. The Church of Him – A cult-like faction worshipping a Pak Protector as a god
+
+### 2. Alien Species & Empires
+1. Kzinti Patriarchy – A hierarchical, warlike feline empire that repeatedly invades human space
+2. Thrintun Empire (Slavers) – The ancient, telepathic dominion that enslaved the galaxy before its collapse
+3. Tnuctipun Rebellion – A hyper-intelligent slave species that secretly engineered weapons against the Thrintun
+4. Pak Colonists – Pre-Protector spacefaring Pak, spreading their kind before their transformation into Protectors
+5. Gw’oth Hegemony – A rapidly advancing cephalopod civilization in the Jovian-like oceans of a gas giant
+6. Grog Packs – Semi-sentient alien predators used as bioweapons by various factions
+
+### 3. Military & Law Enforcement Groups
+1. ARM (Amalgamated Regional Militia) – Earth’s ruthless police force, suppressing threats like organleggers and unrest
+2. Kzinti Naval Fleets – The warship armadas of the Kzinti Patriarchy, constantly probing human defenses
+3. Belter Militias – Loosely organized defense forces of the Asteroid Belt, resisting Kzinti and Earth interference
+4. Outsider Mercenaries – The enigmatic Outsiders occasionally sell advanced tech or services to the highest bidder
+5. Slaver-Hunting Teams – Archaeologists and soldiers searching for lost Slaver stasis boxes – and their dangers
+6. Ringworld Expedition Teams – Mixed-species crews exploring the Ringworld, often with conflicting agendas
+
+### 4. Criminal & Underground Organizations
+1. Organleggers – Black-market dealers in human organs, operating outside Earthgov’s strict laws
+2. Belt Pirates – Outlaws preying on shipping lanes in the Sol system’s outer reaches
+3. Wunderland Resistance – Guerrilla fighters opposing the Kzinti during their occupation of Wunderland
+4. Smuggler Rings – Trafficking illegal tech – like suppressed weapons or boosterspice
+5. Hyperdrive Saboteurs – Groups trying to suppress or monopolize FTL technology
+6. Protectorate Fanatics – Followers of Pak Protectors, willing to kill for their gods
+
+### 5. Ancient & Lost Civilizations
+1. The Builders of the Ringworld – The mysterious, hyper-advanced species that constructed the Ringworld
+2. Thrintun Survivors – Rare, dormant remnants of the Slaver Empire, still wielding telepathic powers
+3. Tnuctipun Sleeper Cells – Hidden caches of their bioengineered weapons, waiting to activate
+4. The Pak Homeworld Inhabitants – The original, unmodified Pak before their Protector-stage evolution
+5. Precursor Artifact Hoarders – Unknown factions (possibly Outsiders) collecting ancient relics
+6. The Ghosts of the Smoke Ring – Possible descendants or constructs of a lost civilization in the gas torus
+
+### 6. Neutral or Ambiguous Factions
+1. The Outsiders – Ancient, starfaring traders who observe and sell information but avoid direct conflict
+2. Bandersnatchi Herds – Mostly docile, but some are territorial or manipulated into aggression
+3. Martian War Memorial AI – A possibly sentient, dormant war machine from humanity’s past
+4. The Puppeteers (Fleeing Faction) – The cowardly, manipulative aliens who secretly influence events before their exodus
+5. The Grendel Observers – Hypothetical unseen watchers in deep space or the Ringworld’s shadows
+6. The Free Jotoki – Former slave species of the Kzinti, now independent but with unclear allegiances
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Alliances
+1. The Puppeteer Was Playing You All Along – Your benefactor’s emergency was a test/experiment
+2. ARM Has Been Watching This Whole Time – Your illegal operation was a sanctioned sting
+3. The Kzin ‘Ally’ Never Left Their Pride – Their loyalty was a ruse to gather intel
+4. Your Crewmember Is a Protector – They’ve been hiding their true species/evolution
+5. The Gw'oth Outsmarted Everyone – Their primitive act was a deception
+6. The Slave Revolts – Kdatlyno/gene-engineered servants turn violent
+
+### 2. Technological Disasters
+1. The Stasis Box Wasn’t Empty – It releases a Thrint/Slaver remnant
+2. The General Products Hull Has a Flaw – Puppeteers lied about its invulnerability
+3. The Autodoc Is Rewriting Your Brain – It’s installing hidden commands
+4. The Ringworld’s Systems Are Failing – Weather control/defenses go haywire
+5. Your Hyperspace Jump Goes Wrong – You arrive before you left
+6. The Berserker Wakes Up – A dormant kill-machine reactivates
+
+### 3. Biological Nightmares
+1. The Tree-of-Life Root Is Here – Someone is forcibly evolving people into Protectors
+2. Boosterspice Is Contaminated – It causes psychosis/obedience to [faction]
+3. The Telepath Isn’t Human – They’re a Kzin/Puppeteer experiment
+4. Your DNA Was Altered – You’re a clone/sleeper agent
+5. The Virus Targets Only Your Species – Bioweapon with racial specificity strikes
+6. The Pak Are Coming – A Protector fleet arrives to save humanity
+
+### 4. Political & Social Upheavals
+1. The Puppeteers Are Leaving Known Space – Their exodus begins today
+2. Kzin Civil War Erupts – Your ally’s Pride is purged mid-mission
+3. Earth Outlaws All Offworlders – Sol System locks down
+4. The Belt Declares Independence – Withhold vital resources/sabotage
+5. A New Slaver Empire Rises – Thrint tech mind-controls a faction
+6. The Gw'oth Demand Equal Status – They reveal hidden tech/power
+
+### 5. Cosmic Revelations
+1. The Ringworld Has a Builder Onboard – And they’re furious
+2. The Core Explosion Is Man-Made – A weapon/Puppeteer experiment
+3. Hyperspace Is Alive – Your jumps attract something
+4. Humanity Was Engineered – By [Puppeteers/Thrint/Pak]
+5. The Outsiders Are Watching – They intervene for the first time
+6. The Gods Were Real – Ancient aliens left behind a superweapon
+
+### 6. Personal Tragedies
+1. Your Sponsor Is Dead – And their rivals blame you
+2. Your Memories Are Implants – You’re someone else entirely
+3. Your Immortality Has a Price – Autodoc demands servitude
+4. The Love Interest Is a Spy – For [faction you hate]
+5. Your Family Was Targeted – To control you
+6. You Triggered the Disaster – Your past actions caused the current crisis
+
+===== Ships =====
+
+### 1. Human Civilian & Commercial Vessels
+1. Angel's Pencil – A ramscoop-powered colony ship – The Borderland of Sol
+2. Lazy Eight III – A luxury yacht owned by the billionaire Lucas Garner – Flatlander
+3. Hobo Kelly – A slow, ramshackle interstellar freighter – A Gift From Earth
+4. Star Seed – A repurposed ramscoop ship used in an alien experiment – The Borderland of Sol
+5. Argos – A commercial freighter involved in the discovery of the Ringworld – Ringworld
+6. Celerity – A fast courier ship – Neutron Star
+
+### 2. Military & Patrol Craft
+1. Fafnir – A UN Navy warship – Protector
+2. Long Shot – A warship retrofitted with a hyperdrive – The Warriors
+3. Sword – A police patrol ship – The Patchwork Girl
+4. Needle – A high-speed pursuit vessel – The Patchwork Girl
+5. Valiant – A UN Navy ship lost near the galactic core – At the Core
+6. Dolphin – A submarine warship – The Patchwork Girl
+
+### 3. Alien Vessels
+1. Hunting Lodge – A Kzin warship – The Warriors
+2. Traitor’s Claw – A Kzin vessel involved in a Ringworld expedition – Ringworld’s Children
+3. General Products #4 Hull – A standard Puppeteer-built ship – various stories
+4. Liar’s Tool – A Kzin ship with experimental drive – The Warriors
+5. Fleet of Worlds – The Puppeteers' migrating homeworlds – Fleet of Worlds series
+6. Catspaw – A Kzin diplomatic vessel – The Borderland of Sol
+
+### 4. Experimental & One-of-a-Kind Ships
+1. Lying Bastard – The first human-built starship – A Gift From Earth
+2. Hot Needle of Inquiry – Beowulf Shaeffer’s exploration ship – Neutron Star
+3. Synchronizer – A ship testing time-manipulation tech – The Borderland of Sol
+4. Prospector – A mining ship with an experimental drive – The Borderland of Sol
+5. Rammer – A ramscoop ship converted into a weapon – The Borderland of Sol
+6. Slower Than Infinity – A ship testing relativity effects – Flatlander
+
+### 5. Ringworld & Outsider-Related Vessels
+1. Halo – Louis Wu’s flycycle on the Ringworld – Ringworld
+2. Spirit of Freedom – A floating city-ship – Ringworld
+3. Outsider Shiptrader – A mysterious vessel dealing in technology – The Warriors
+4. Liar’s Bane – A Kzin ship modified with Outsider tech – Ringworld’s Children
+5. Repair Center #2 – A floating maintenance hub on the Ringworld – Ringworld Engineers
+6. Sky Castle – A floating fortress – Ringworld Throne
+
+### 6. Ground & Non-Starship Vehicles
+1. Stet – A Kzin ground combat vehicle – The Warriors
+2. Float Scooter – A personal anti-grav vehicle – Ringworld
+3. Sunliner – A luxury ground car – The Patchwork Girl
+4. Tanker – A massive fuel transport – A Gift From Earth
+5. Turbine Truck – A heavy-duty cargo hauler – The Patchwork Girl
+6. Flycycle – A personal flying vehicle – Ringworld
+
+===== Folk =====
+
+### 1. Major Known Space Species
+1. Humans (Homo sapiens) – Earth’s dominant species, expanding into space
+2. Kzinti – Aggressive, carnivorous felinoids with a warrior culture – The Warriors, Ringworld
+3. Puppeteers (Pierson’s Puppeteers) – Cowardly, two-headed herbivores with advanced tech – Neutron Star, Fleet of Worlds
+4. Thrintun (Slavers) – Telepathic, long-extinct overlords who ruled the galaxy – World of Ptavvs
+5. Pak Protectors – Hyper-intelligent, hyper-aggressive post-humans – Protector
+6. Grogs – Slow, sessile aliens with telepathic abilities – The Borderland of Sol
+
+### 2. Minor Known Space Species
+1. Kdatlyno – Former slave race of the Kzinti, sculptors with touch-sensitive hands – The Warriors
+2. Jotoki – Five-limbed aquatic creatures who once ruled the Kzinti – Man-Kzin Wars
+3. Gw’oth – Octopus-like, rapidly evolving aliens from beneath ice worlds – Fleet of Worlds
+4. Bandersnatchi – Giant, slow-moving white creatures from the planet Jinx – Neutron Star
+5. Martians – Extinct native race of Mars, possibly wiped out by the Thrintun – World of Ptavvs
+6. Grog – Another name for the sessile, telepathic aliens – The Borderland of Sol
+
+### 3. Ringworld & Outsider-Related Species
+1. Ringworld Engineers – Builders of the Ringworld, possibly related to the Pak – Ringworld Engineers
+2. Vampires – Native to the Ringworld, descended from Pak Protector experiments – Ringworld
+3. Ghouls – Scavengers on the Ringworld, symbiotic with vampires – Ringworld
+4. Spill Mountain People – A primitive Ringworld species – Ringworld
+5. Outsiders – Enigmatic, cold-dwelling traders of advanced technology – The Warriors
+6. City Builders – The most advanced native species on the Ringworld – Ringworld
+
+### 4. Extinct & Ancient Races
+1. Thrintun – Galactic overlords who used telepathic mind control – World of Ptavvs
+2. Tnuctipun – Slave race of the Thrintun, masters of bioengineering – World of Ptavvs
+3. Slavers – Another name for the Thrintun – The Slaver Weapon
+4. The Pak – Ancestors of humanity, creators of the Protectors – Protector
+5. The Jotoki – Former rulers of the Kzinti, now a minor species – Man-Kzin Wars
+6. Martians – Mysterious extinct race from Mars – World of Ptavvs
+
+### 5. Hybrid & Modified Beings
+1. Protectors – Hyper-intelligent, long-lived Pak/Human hybrids – Protector
+2. Boosterspice Humans – Long-lived humans using advanced anti-aging tech – Ringworld
+3. Wunderland Humans – Genetically adapted humans from the colony Wunderland – Man-Kzin Wars
+4. Belter Humans – Low-gravity-adapted humans from the Asteroid Belt – Neutron Star
+5. Autodoc-Modified Humans – People enhanced by advanced medical tech – Flatlander
+6. Cyborgs – Humans with machine augmentations – A Gift From Earth
+
+### 6. Mysterious & Rare Species
+1. The Smoke Ring Inhabitants – Floating gas giant ecosystem dwellers – The Integral Trees
+2. The Sea Statue Creators – Unknown race that left mysterious artifacts – Neutron Star
+3. The Floating People – Possibly related to the Outsiders – The Borderland of Sol
+4. The Gligstith(opt) – A hypothetical alien species mentioned in passing – Ringworld
+5. The Night People – A nocturnal Ringworld species – Ringworld Throne
+6. The Grass Giants – A Ringworld species with unknown origins – Ringworld
+
+===== Planets =====
+
+### 1. Major Human & Alien Homeworlds
+1. Earth – Humanity’s origin world, later dominated by the Protectors – Protector
+2. Wunderland (Alpha Centauri III) – First human colony, conquered by the Kzinti – Man-Kzin Wars
+3. Kzin (61 Ursae Majoris IV) – Homeworld of the warlike Kzinti – The Warriors
+4. Hearth (Puppeteer Homeworld) – Capital of the Fleet of Worlds – Fleet of Worlds
+5. Jinx (Sirius B-V) – High-gravity moon inhabited by squat, strong humans – Neutron Star
+6. We Made It (Procyon II) – Colonized by crash survivors, known for fast runners – The Patchwork Girl
+
+### 2. Notable Colony & Outpost Worlds
+1. Plateau (Epsilon Indi I) – A tidally locked world with a habitable ring – A Gift From Earth
+2. Canyon – A planet with deep fissures, home to a human colony – The Borderland of Sol
+3. Down – A high-gravity world settled by Belters – Flatlander
+4. Silvereyes – A colony world with unique native life – The Borderland of Sol
+5. Fafnir – A human colony world near Kzinti space – Man-Kzin Wars
+6. Shasht – A former Kzinti slave world – Ringworld’s Children
+
+### 3. Space Stations & Orbital Habitats
+1. General Products Hull #2 – A Puppeteer-built space station – Neutron Star
+2. The Argus Array – A massive solar observatory – The Borderland of Sol
+3. Angel’s Pencil Debris Field – Remains of a sabotaged colony ship – The Borderland of Sol
+4. The Slowboat Station – A hub for sub-light colony ships – A Gift From Earth
+5. The L5 Colonies – Earth-orbiting habitats – Various Stories
+6. The Long Shot Station – A refueling outpost near the galactic core – At the Core
+
+### 4. Nebulae & Cosmic Phenomena
+1. The Gummidgy Nebula – A region hiding Outsider activity – The Warriors
+2. The Core Explosion – A galaxy-altering event triggered by antimatter – At the Core
+3. The Smoke Ring – A gas torus with floating ecosystems – The Integral Trees
+4. The Thrintun War Relics – Ancient battle remnants – World of Ptavvs
+5. The Puppeteer Fleet’s Wake – Disturbances from migrating worlds – Fleet of Worlds
+6. The Ringworld’s Shadow Squares – Artificial occulters creating night – Ringworld
+
+### 5. Ringworld & Megastructures
+1. The Ringworld – A million-mile-wide artificial ring – Ringworld
+2. The Map of Mars – A detailed replica on the Ringworld – Ringworld Engineers
+3. The Repair Center – A hidden control facility – Ringworld Engineers
+4. The Great Ocean – A vast sea on the Ringworld – Ringworld
+5. The Floating Cities – Anti-gravity habitats – Ringworld Throne
+6. The Spill Mountain – A massive geological feature – Ringworld
+
+### 6. Mysterious & Dead Worlds
+1. Mars – Dead world with ancient ruins – World of Ptavvs
+2. The Slaver Homeworld – A frozen, lifeless planet – The Slaver Weapon
+3. The Black Hole Planet – A world near a collapsed star – The Borderland of Sol
+4. The Thrintun Tomb World – A burial site for the extinct species – World of Ptavvs
+5. The Pak Homeworld – A radioactive ruin – Protector
+6. The Outsider Trading Post – A drifting station in deep space – The Warriors
+
+===== Vibes =====
+
+### 1. Signature Technologies & Their Feel
+1. General Products Hulls – Transparent, indestructible (except to visible light), giving a false sense of security – Neutron Star
+2. Stasis Fields – Time-freezing tech used for everything from art to warfare; eerie and silent – World of Ptavvs
+3. Boosterspice – The ultimate anti-aging drug, making centuries-long lives casual – Ringworld
+4. Tasp – Pleasure-inducing device, weaponized by the rich; addictive and sinister – Ringworld
+5. Autodocs – Brutal-looking medical machines that can rebuild a body overnight – A Gift From Earth
+6. Hyperdrive Shunts – Faster-than-light travel with a gut-wrenching wrongness – The Warriors
+
+### 2. Cultural Aesthetics & Daily Life
+1. Belters – Long-limbed, claustrophobic in gravity, speak in clipped slang – Flatlander
+2. Wunderland Aristocrats – German-influenced, sword-carrying, post-Kzin-occupation trauma – Man-Kzin Wars
+3. Puppeteer Cities – Curved, panic-proof architecture with no sharp edges – Fleet of Worlds
+4. Kzinti Decor – Trophy walls of defeated enemies, furniture built for aggression – The Warriors
+5. Ringworld Villages – Thatched huts next to ancient supertech ruins – Ringworld
+6. Earth in 2120s – Overcrowded, organ-legging black markets, birthright lottery – A Gift From Earth
+
+### 3. Alien Biologies & Unsettling Details
+1. Puppeteer Voices – Melodic, two-toned (each head speaks in harmony) – Neutron Star
+2. Kzinti Laugh – A throat-clearing sound that terrifies humans – The Warriors
+3. Pak Protectors – Wrinkled, fanged, with too many joints; smell like burnt sugar – Protector
+4. Bandersnatchi – Giant white slugs that sing in ultrasound when prodded – Neutron Star
+5. Vampires (Ringworld) – Blue-skinned, obsessively polite, allergic to sunlight – Ringworld
+6. Grogs – Sessile telepaths that taste thoughts like wine – The Borderland of Sol
+
+### 4. Materials & Cosmic Oddities
+1. Scrith – Ringworld foundation material; dull gray, impervious to everything – Ringworld
+2. Slaver Disintegrator – A weapon that leaves targets as fine blue powder – The Slaver Weapon
+3. Liquid Nitrogen Oceans – On Pluto, with floating icebergs of frozen oxygen – World of Ptavvs
+4. Outsider Ships – Black, unreflective, colder than space itself – The Warriors
+5. Droud Wiring – Brain implants for addiction to wirehead pleasure – Ringworld
+6. Thrintun Power Tap – Drains energy from stars; leaves a rotten tooth glow – World of Ptavvs
+
+### 5. Vibes & Recurring Themes
+1. Paranoia – Puppeteers always have three exit strategies – Neutron Star
+2. Hubris – Humans/Pak thinking they can master the Ringworld – Ringworld Engineers
+3. Isolation – Belters stranded for years, talking to AI – Flatlander
+4. Galactic Senescence – The universe feels used up post-Thrintun – World of Ptavvs
+5. Black Comedy – Kzinti accidentally teleporting into solid rock – The Warriors
+6. Cosmic Horror – The Gw’oth evolving too fast to comprehend – Fleet of Worlds
+
+### 6. Little Telling Details
+1. Kzinti Names – Speaker-to-Animals, Chmee, Rarrgh – all growls and status – Ringworld
+2. Puppeteer Fear – They faint by curling into a ball and playing dead – Fleet of Worlds
+3. Belters’ Coffee – Sipped through tubes in zero-G; spills are lethal – Flatlander
+4. Ringworld Sunset – Two shadows (from sun + shadow squares) – Ringworld
+5. The Lying Bastard – First starship’s name tells you everything – A Gift From Earth
+6. Outsider Bargains – They trade tech for stories of desperation – The Warriors
+
+===== Plot =====
+
+### 1. The Discovery
+1. [HUMAN EXPLORER] stumbles upon [ALIEN ARTIFACT] in [UNCHARTED SYSTEM]
+2. [BELTER PROSPECTOR] detects [ANOMALOUS SIGNAL] from [NEUTRON STAR’S SHADOW]
+3. [KZIN WARLORD] plunders [LOST HUMAN COLONY], uncovering [FORBIDDEN TECH]
+4. [PUPPETEER MANIPULATOR] secretly guides [CURIOUS SCIENTIST] toward [FATEFUL EXPERIMENT]
+5. [SMUGGLER CREW] finds [DERELICT SHIP] with [MUTATED CORPSES] near [RINGWORLD RUINS]
+6. [STAR CHILD] awakens with [UNKNOWN PSIONICS] after [SOLAR FLARE EXPOSURE]
+
+### 2. The Revelation
+1. [XENOARCHAEOLOGIST] deciphers [ARTIFACT’S PURPOSE], realizing it’s a [DOOMSDAY WEAPON]
+2. [AI COPILOT] reveals [SHIP’S TRUE MISSION] was programmed by [SECRETIVE FACTION]
+3. [KZIN DEFECTOR] learns [HUMAN FLEET] is heading to [VULNERABLE HOMEWORLD]
+4. [PUPPETEER TRAITOR] confesses [RINGWORLD’S FLAW] to [DISBELIEVING CREW]
+5. [HYPERDRIVE MECHANIC] discovers [FUEL IS SENTIENT], now [DEMANDING FREEDOM]
+6. [PROTECTOR-STAGE HUMAN] deduces [UPCOMING EXTINCTION EVENT] from [STELLAR DATA]
+
+### 3. The Conflict
+1. [HUMAN-KZIN WAR] reignites over [CONTROL OF HYPERSPACE LANE]
+2. [RINGWORLD EXPEDITION] fractures when [NATIVE SPECIES] turns hostile
+3. [BELTER REBELS] hijack [TROJAN ASTEROID] to crash into [EARTH’S ORBIT]
+4. [PSIONIC MUTANT] is hunted by [CORPORATE MERCENARIES] for [EXPERIMENTATION]
+5. [PUPPETEER FLEET] blockades [OUTER COLONY] to suppress [DANGEROUS DISCOVERY]
+6. [STARLOST PROBES] return, carrying [PARASITIC INTELLIGENCE] that [INFECTS MINDS]
+
+### 4. The Descent
+1. [HERO’S SHIP] is crippled by [SABOTAGE], drifting toward [BLACK HOLE’S EDGE]
+2. [PLANETARY DEFENSE GRID] fails as [KZIN ARMADA] begins [ORBITAL BOMBARDMENT]
+3. [RINGWORLD ENGINEERING TEAM] realizes [STRUCTURE IS UNRAVELING]
+4. [PROTECTOR] turns on [OWN ALLIES] to enforce [LOGICAL BUT RUTHLESS PLAN]
+5. [PSIONIC HIVEMIND] consumes [ENTIRE COLONY], leaving [ONE SURVIVOR]
+6. [THOLIAN AMBASSADOR] betrays [PEACE SUMMIT], unleashing [QUANTUM PLAGUE]
+
+### 5. The Turning Point
+1. [MAD SCIENTIST] sacrifices self to [OVERLOAD REACTOR], destroying [ENEMY FLEET]
+2. [TELEPATHIC CHILD] brokers [CEASEFIRE] between [KZIN AND HUMAN FORCES]
+3. [RINGWORLD NATIVE] reveals [HIDDEN CONTROL ROOM] to [DESPERATE CREW]
+4. [PUPPETEER EXILE] provides [CLOAKING TECH] to [REBEL CELL]
+5. [SLAVE SPECIES] revolts using [STOLEN WARSHIPS] from [ORION’S ARMORY]
+6. [TIME-DILATED EXPLORER] returns with [FUTURE KNOWLEDGE] to [ALTER PRESENT]
+
+### 6. The Resolution
+1. [RINGWORLD STABILIZED] as [STAR ENGINEERS] reroute [SOLAR LASERS]
+2. [KZIN EMPIRE] signs [TREATY OF WE MADE PEACE], ceding [OUTER TERRITORIES]
+3. [HUMAN-PUPPETEER ALLIANCE] forms to confront [EXTRAGALACTIC THREAT]
+4. [PROTECTOR] ascends to [ORBITAL FORTRESS], becoming [SILENT WATCHER]
+5. [PSIONIC GESTALT] dissolves, freeing [ENSLAVED MINDS] but [LOSING POWER]
+6. [LONE EXPLORER] charts [BEYOND KNOWN SPACE], finding [PRECURSOR’S LEGACY]

@@ -1,0 +1,615 @@
+====== Women ======
+
+Generic Female Descriptives
+
+===== Body =====
+
+1. Slender / Graceful
+1. Slender
+2. Graceful
+3. Lithe
+4. Willowy
+5. Delicate
+6. Slim
+
+2. Curvy / Voluptuous
+1. Curvy
+2. Voluptuous
+3. Hourglass
+4. Shapely
+5. Busty
+6. Full-figured
+
+3. Athletic / Toned
+1. Toned
+2. Athletic
+3. Fit
+4. Sculpted
+5. Firm
+6. Defined
+
+4. Petite / Small-framed
+1. Petite
+2. Dainty
+3. Tiny
+4. Compact
+5. Small-framed
+6. Diminutive
+
+5. Average / Balanced
+1. Average
+2. Proportional
+3. Balanced
+4. Typical
+5. Regular
+6. Moderate
+
+6. Plus-size / Full-bodied
+1. Full-bodied
+2. Rubenesque
+3. Plush
+4. Rounded
+5. Soft
+6. Sturdy
+
+===== Hair =====
+
+1. Straight Styles
+1. Pin-straight
+2. Silky smooth
+3. Heavy blunt cut
+4. Center-parted long
+5. Sleek bob
+6. Flat-ironed
+
+2. Wavy Textures
+1. Loose beach waves
+2. Natural shoulder waves
+3. S-shaped waves
+4. Textured shag waves
+5. Soft layered waves
+6. Wind-tousled waves
+
+3. Curly Patterns
+1. Spiral curls
+2. Corkscrew curls
+3. Ringlet curls
+4. Voluminous afro curls
+5. Defined 3C curls
+6. Cascading curls
+
+4. Coily/Kinky Types
+1. Tight coils (4A)
+2. Zig-zag pattern (4B)
+3. Afro-textured
+4. Faux-hawk coils
+5. Wash-and-go kinks
+6. Braided coils
+
+5. Common Cuts & Styles
+1. Shoulder-length lob
+2. Pixie cut
+3. Layered shag
+4. Long layers with bangs
+5. Blunt bangs with straight cut
+6. Asymmetrical bob
+
+6. Cultural or Stylistic Variations
+1. Box braids
+2. Fulani braids
+3. French twist
+4. High bun
+5. Dreadlocks
+6. Headwrap-ready natural hair
+
+===== Eyes =====
+
+1. Color
+1. Gray
+2. Hazel
+3. Deep brown
+4. Sky-blue
+5. Emerald green
+6. Amber
+
+2. Shape
+1. Almond-shaped
+2. Upturned
+3. Round
+4. Hooded
+5. Downturned
+6. Monolid
+
+3. Expression & Gaze
+1. Luminous
+2. Piercing
+3. Dreamy
+4. Knowing
+5. Soft
+6. Watchful
+
+4. Condition & Clarity
+1. Bright
+2. Glassy
+3. Dewy
+4. Clouded
+5. Sparkling
+6. Tired
+
+5. Size & Placement
+1. Large
+2. Small
+3. Close-set
+4. Wide-set
+5. Prominent
+6. Deep-set
+
+6. Overall Impression
+1. Inviting
+2. Mysterious
+3. Gentle
+4. Intense
+5. Warm
+6. Haunting
+
+
+===== Nose =====
+
+1. Shape
+1. Snub
+2. Straight
+3. Button
+4. Aquiline
+5. Upturned
+6. Hooked
+
+2. Size
+1. Petite
+2. Delicate
+3. Small
+4. Average
+5. Prominent
+6. Refined
+
+3. Bridge & Profile
+1. Low-bridged
+2. High-bridged
+3. Sloped
+4. Arched
+5. Flat
+6. Sculpted
+
+4. Tip Characteristics
+1. Rounded
+2. Pointed
+3. Blunt
+4. Dimpled
+5. Narrow
+6. Flared
+
+5. Texture & Surface
+1. Smooth
+2. Freckled
+3. Soft-contoured
+4. Veined
+5. Sun-kissed
+6. Rosy-tipped
+
+6. Overall Impression
+1. Elegant
+2. Classic
+3. Charming
+4. Subtle
+5. Distinctive
+6. Graceful
+
+
+===== Mouth =====
+
+1. Shape & Structure
+1. Petite
+2. Bow-shaped
+3. Full-lipped
+4. Heart-shaped
+5. Thin-lipped
+6. Wide
+
+2. Expression & Demeanor
+1. Smiling
+2. Pouty
+3. Serene
+4. Playful
+5. Reserved
+6. Sultry
+
+3. Lip Texture & Condition
+1. Plump
+2. Smooth
+3. Glossy
+4. Chapped
+5. Soft
+6. Defined
+
+4. Movement & Speech
+1. Expressive
+2. Delicate
+3. Animated
+4. Quiet
+5. Articulate
+6. Whispering
+
+5. Color & Tone
+1. Rosy
+2. Pale
+3. Natural
+4. Blushed
+5. Deep-toned
+6. Matte
+
+6. Overall Impression
+1. Inviting
+2. Elegant
+3. Youthful
+4. Mysterious
+5. Warm
+6. Refined
+
+
+===== Face =====
+
+1. Shape & Structure
+1. Angular
+2. Oval
+3. Heart-shaped
+4. Round
+5. Square
+6. Diamond
+
+2. Skin Texture & Tone
+1. Porcelain
+2. Dewy
+3. Freckled
+4. Radiant
+5. Silken
+6. Sun-kissed
+
+3. Expression & Demeanor
+1. Gentle
+2. Luminous
+3. Serene
+4. Playful
+5. Contemplative
+6. Approachable
+
+4. Features & Definition
+1. High-cheekboned
+2. Soft-featured
+3. Delicate
+4. Symmetrical
+5. Refined
+6. Expressive
+
+5. Age & Vitality
+1. Youthful
+2. Ageless
+3. Mature
+4. Fresh-faced
+5. Gracefully lined
+6. Timeless
+
+6. Overall Impression
+1. Elegant
+2. Warm
+3. Ethereal
+4. Classic
+5. Striking
+6. Unassuming
+
+
+===== Chin =====
+
+1. Shape
+1. Cleft
+2. Rounded
+3. Pointed
+4. Heart-shaped
+5. Square
+6. Sloped
+
+2. Prominence
+1. Delicate
+2. Defined
+3. Subtle
+4. Strong
+5. Recessed
+6. Protruding
+
+3. Contour & Line
+1. Smooth
+2. Sculpted
+3. Softly curved
+4. Angular
+5. Tapered
+6. Blunt
+
+4. Size
+1. Petite
+2. Proportional
+3. Small
+4. Prominent
+5. Narrow
+6. Balanced
+
+5. Texture & Surface
+1. Smooth
+2. Dimpled
+3. Freckled
+4. Rosy
+5. Silken
+6. Unmarked
+
+6. Overall Impression
+1. Graceful
+2. Refined
+3. Charming
+4. Elegant
+5. Youthful
+6. Distinctive
+
+
+===== Ears =====
+
+1. Size
+1. Tiny
+2. Petite
+3. Small
+4. Average
+5. Delicate
+6. Proportionate
+
+2. Shape
+1. Rounded
+2. Lobed
+3. Adherent (close to head)
+4. Flared
+5. Oval
+6. Asymmetrical
+
+3. Prominence
+1. Subtle
+2. Recessed
+3. Barely visible
+4. Gracefully set
+5. Tucked
+6. Neatly framed by hair
+
+4. Position & Angle
+1. High-set
+2. Low-set
+3. Symmetrical
+4. Slightly tilted
+5. Level
+6. Evenly aligned
+
+5. Texture & Features
+1. Smooth
+2. Soft-contoured
+3. Veined
+4. Freckled
+5. Silken
+6. Unadorned
+
+6. Overall Impression
+1. Elegant
+2. Refined
+3. Unobtrusive
+4. Feminine
+5. Natural
+6. Discreet
+
+
+===== Skin =====
+
+
+1. Tone & Hue
+1. Deep cocoa
+2. Porcelain
+3. Olive
+4. Fair
+5. Warm beige
+6. Golden
+
+2. Texture
+1. Silken
+2. Smooth
+3. Dewy
+4. Velvety
+5. Luminous
+6. Supple
+
+3. Condition
+1. Clear
+2. Glowing
+3. Radiant
+4. Dry
+5. Oily
+6. Sensitive
+
+4. Signs of Age or Sun
+1. Youthful
+2. Sun-kissed
+3. Freckled
+4. Fine-lined
+5. Weathered
+6. Ageless
+
+5. Surface Features
+1. Freckled
+2. Blush-prone
+3. Rosy-cheeked
+4. Unblemished
+5. Veined
+6. Scarred
+
+6. Overall Impression
+1. Ethereal
+2. Healthy
+3. Delicate
+4. Resilient
+5. Flawless
+6. Natural
+
+
+===== Features =====
+
+1. Facial Marks
+1. Beauty mark near lip
+2. Small scar on brow
+3. Freckle cluster on nose
+4. Birthmark on cheek
+5. Faint chin dimple
+6. Mole along hairline
+
+2. Eye & Gaze Traits
+1. One green eye, one brown (heterochromia)
+2. Perpetual wide-eyed look
+3. Deep-set eyes with dramatic lashes
+4. Slight squint from sun exposure
+5. Sparkling, animated eyes
+6. Heavy-lidded, sleepy gaze
+
+3. Hair Distinctions
+1. Silver streak at temple
+2. Naturally curly bangs
+3. Asymmetrical haircut
+4. Waist-length braid
+5. Two-toned hair (dark roots, light ends)
+6. Permanent side part with cowlick
+
+4. Facial Hair or Style
+1. Sculpted bold eyebrows
+2. Thin unibrow
+3. Light upper lip shadow
+4. Always wears red lipstick
+5. Glitter freckles (cosmetic)
+6. Signature winged eyeliner
+
+5. Posture & Physical Quirks
+1. Tilts head when listening
+2. Constantly tucks hair behind ear
+3. Rolls shoulders back proudly
+4. Fidgets with necklace
+5. Walks with graceful stride
+6. Always crosses arms at rest
+
+6. Accessories or Modifications
+1. Nose stud
+2. Multiple ear piercings
+3. Delicate facial tattoo (e.g., under eye)
+4. Signature oversized earrings
+5. Wrist cuffs or stacked bracelets
+6. Ever-present silk scarf or hairpin
+
+===== Scars =====
+
+1. Facial Scars
+1. Faint C-section scar peeking above neckline
+2. Childhood fall scar on chin
+3. Burn mark from curling iron near ear
+4. Surgical scar from mole removal on cheek
+5. Thin line from eyebrow laceration
+6. Faint scratch across bridge of nose
+
+2. Body Scars
+1. Stretch marks on hips or abdomen
+2. Appendectomy scar
+3. Knee surgery scar
+4. Wrist scar from old accident
+5. Biopsy or mole removal on shoulder
+6. Faint cesarean or abdominal scar
+
+3. Wrinkles & Fine Lines
+1. Delicate crow’s feet
+2. Smile lines (nasolabial folds)
+3. Forehead creases from expression
+4. Vertical lines above upper lip
+5. Soft neck bands
+6. “Worry lines” between brows
+
+4. Hair & Pigment Changes
+1. Silver strands at temples
+2. Gradual overall graying
+3. Thinning hair at crown
+4. Lighter eyebrows with age
+5. Wispy baby hairs turning white
+6. Subtle loss of body hair density
+
+5. Skin Texture & Tone Shifts
+1. Sunspots on décolletage
+2. Dry patches on cheeks
+3. Translucent skin on hands
+4. Rosacea or flushed cheeks
+5. Crepey skin on neck or arms
+6. Faint spider veins on legs
+
+6. Posture & Physical Maturity Signs
+1. Gentle forward head tilt
+2. Softer shoulder slope
+3. Slight sway in gait from joint wear
+4. Veined hands with age
+5. Subtle loss of hand plumpness
+6. Calm, unhurried movements from experience
+
+
+===== Breasts =====
+
+1. Size
+1. Small
+2. Modest
+3. Average
+4. Full
+5. Ample
+6. Voluptuous
+
+2. Shape
+1. Rounded
+2. Teardrop
+3. Conical
+4. Sloped
+5. Perky
+6. Natural-drape
+
+3. Firmness & Tone
+1. Firm
+2. Soft
+3. Supple
+4. Yielding
+5. Taut
+6. Relaxed
+
+4. Symmetry & Proportion
+1. Symmetrical
+2. Slightly asymmetrical
+3. Balanced
+4. Proportional
+5. Uneven
+6. Harmonious
+
+5. Nipple & Areola Traits
+1. Rosy
+2. Subtle
+3. Prominent
+4. Pale
+5. Wide-areoled
+6. Inverted
+
+6. Overall Impression
+1. Youthful
+2. Mature
+3. Graceful
+4. Unadorned
+5. Natural
+6. Elegant
+
+===== = =====
+===== = =====

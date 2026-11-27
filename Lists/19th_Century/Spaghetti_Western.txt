@@ -1,0 +1,657 @@
+====== Spaghetti Western ======
+
+A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barboni's Trinity movies.
+
+===== Roles =====
+
+## 1. The Gunslinger
+1. Fast-draw specialist with lightning reflexes
+2. Haunted veteran of countless gunfights
+3. Methodical marksman who never misses
+4. Drunken gunfighter with hidden depths
+5. Young hotshot looking to make a name
+6. Retired killer trying to live peacefully
+
+## 2. The Lawman
+1. Corrupt sheriff in a company town
+2. Federal marshal tracking dangerous outlaws
+3. Bumbling local law with good intentions
+4. Ex-outlaw turned peace officer
+5. Hard-nosed Texas Ranger
+6. Judge with unlimited jurisdiction
+
+## 3. The Outlaw
+1. Noble bandit who robs from the rich
+2. Cold-blooded killer for hire
+3. Charismatic gang leader
+4. Desperate farmer turned criminal
+5. Professional bank robber
+6. Vengeful ex-convict seeking justice
+
+## 4. The Professional
+1. Grizzled bounty hunter with a price list
+2. Mysterious stranger with unknown motives
+3. Traveling gambler and card sharp
+4. Newspaper reporter seeking stories
+5. Pinkerton detective in disguise
+6. Medicine show con artist
+
+## 5. The Innocent
+1. Preacher trying to save lost souls
+2. Schoolmarm bringing civilization west
+3. Immigrant seeking a better life
+4. Young orphan with nothing to lose
+5. Widowed farmer protecting family
+6. City dweller lost in the wilderness
+
+## 6. The Villain
+1. Railroad baron destroying communities
+2. Sadistic bounty killer
+3. Crooked politician pulling strings
+4. Rival gunslinger with personal vendetta
+5. Native leader fighting encroachment
+6. Former friend turned bitter enemy
+
+===== Ties =====
+
+## 1. Blood Oaths
+1. Sworn brotherhood forged in a desert gunfight  
+2. Vow to avenge a murdered sibling  
+3. Pact to protect each other’s last living family member  
+4. Mutual promise to die before being captured  
+5. Oath taken over a shared bottle of whiskey at dawn  
+6. Binding promise made at a grave, sealed with a bullet  
+
+## 2. Shared Trauma
+1. Survivors of the same massacre that wiped out their town  
+2. Both witnessed the same man kill a child—and did nothing  
+3. Captured and tortured together by the same militia  
+4. Lost their horses and supplies in the same sandstorm  
+5. Both were framed for crimes they didn’t commit  
+6. Witnessed each other break under torture—and still trust each other  
+
+## 3. Debt & Duty
+1. One saved the other’s life—now they owe a year’s service  
+2. Borrowed money to buy a gun—and now must repay it in blood  
+3. Took care of the other’s child during a raid  
+4. Stole a horse for them—and now must return it… or die trying  
+5. Swore to deliver a letter to someone who’s now dead  
+6. Left a partner behind in a burning saloon—must make it right  
+
+## 4. Forbidden Affections
+1. In love with the enemy’s daughter  
+2. Married to a woman who doesn’t know he’s an outlaw  
+3. Secretly caring for the lawman who hunts them  
+4. A former lover turned bounty hunter  
+5. Romantic bond across racial lines in a town that hates it  
+6. Obsessed with a ghost—someone they loved who vanished in the desert  
+
+## 5. Rivalries & Resentments
+1. Once best friends—now enemies over a woman and a betrayal  
+2. Twin brothers fighting on opposite sides of a war  
+3. The gunslinger who stole their reputation—and their name  
+4. A mentor who turned traitor and left them for dead  
+5. The man who shot their horse—and still rides it  
+6. A rival who keeps surviving every showdown—and won’t die  
+
+## 6. Sacred Trusts
+1. Guarding a secret that could burn a town to ash  
+2. Carrying a child who’s the last heir to a murdered dynasty  
+3. Holding a letter that names the real killer of a beloved sheriff  
+4. Protecting a sacred relic stolen from a native tribe  
+5. Keeping the location of a hidden gold mine—knowing it’ll destroy them all  
+6. Sworn to deliver a locket to a woman who doesn’t know she’s still alive
+
+===== Needs =====
+
+## 1. Vengeance
+1. Hunt the man who murdered your father—no matter how long it takes  
+2. Make the railroad baron pay for burning your village  
+3. Kill every member of the gang that left you for dead in the canyon  
+4. Find the judge who framed you—and make him confess in the town square  
+5. Avenge your lover’s death by destroying the man who ordered it  
+6. Wipe out a bloodline that wronged your family a generation ago  
+
+## 2. Redemption
+1. Atone for massacring an innocent village by saving another  
+2. Protect someone as pure as the soul you once took  
+3. Return stolen gold to the people you betrayed  
+4. Become the lawman you once killed  
+5. Raise an orphan whose parents you gunned down  
+6. Die saving a town that hates your name  
+
+## 3. Freedom
+1. Escape the noose, the law, and your past—once and for all  
+2. Buy a boat and sail east, never looking back at the West  
+3. Break your partner out of the territorial prison  
+4. Get your name cleared so you can live openly again  
+5. Secure enough gold to vanish into Mexico forever  
+6. Free a loved one from indentured servitude to a mining tycoon  
+
+## 4. Fortune
+1. Find the buried payroll from the Great Santa Fe Robbery  
+2. Win a high-stakes poker game that’ll change your life  
+3. Steal the deed to the richest ranch in three territories  
+4. Claim a reward so big it buys you respect  
+5. Locate the lost Jesuit mine whispered about in Apache legends  
+6. Swindle a railroad baron out of his private train car—and everything in it  
+
+## 5. Legacy
+1. Build a town where outcasts like you can live in peace  
+2. Pass your guns to a worthy heir before your final duel  
+3. Leave behind a name children will whisper with awe, not fear  
+4. Write your story—truthful or not—so history remembers you  
+5. Plant an orchard on the ashes of your enemy’s estate  
+6. Father a child who’ll never have to pull a trigger  
+
+## 6. Truth
+1. Uncover who really killed the governor—and why  
+2. Learn your true name, hidden since childhood  
+3. Find out if your brother’s ghost is real… or guilt  
+4. Prove the preacher is the same man who led the massacre  
+5. Discover what’s inside the locked box your dying mentor gave you  
+6. Face the man who claims to be your father—before he dies
+
+===== Things =====
+
+1. Wanted Posters & Secrets  
+1. Torn bounty notice revealing a hidden alias  
+2. Burnt map to a forgotten silver mine  
+3. Confession letter signed with a judge’s seal  
+4. Ledger listing bribes paid to the local sheriff  
+5. Train schedule with a heist window circled in blood  
+6. Dossier on a Pinkerton agent’s true identity  
+
+2. Mysterious MacGuffins  
+1. Jade medallion said to curse whoever draws first  
+2. Pocket watch that only ticks backward near graves  
+3. Bottle of “ghost whiskey” that never runs dry (but causes visions)  
+4. Doll with eyes that follow the guilty  
+5. Harmonica that plays a dead man’s last tune when held to the wind  
+6. Silver spurs that chime whenever bandits are near  
+
+3. Forgotten Treasures  
+1. Chest of Confederate gold buried beneath a gallows  
+2. Necklace of Aztec jade, stolen from a mission priest  
+3. Saddlebags stuffed with uncut emeralds  
+4. Iron strongbox filled with French francs and love letters  
+5. Religious icon encrusted with stolen diamonds  
+6. Barrel of rare Kentucky bourbon—worth more than a ranch  
+
+4. Rustic Tools & Oddities  
+1. Barbed-wire reel used for both fencing and trapping  
+2. Blacksmith’s tongs still glowing faintly red  
+3. Dowsing rods that point toward buried secrets (or lies)  
+4. Broken telegraph key that taps out warnings at night  
+5. Preacher’s collapsible pulpit with hidden compartment  
+6. One-eyed prospector’s magnifying monocle  
+
+5. Signature Weapons  
+1. Sawed-off double-barrel shotgun named “Widowmaker”  
+2. Revolver with ivory grips carved with scorpion motifs  
+3. Whip coiled around a handle of human bone  
+4. Brass-knuckle dagger etched with outlaw clan markings  
+5. Rifle with a silencer made from a hollowed cattle horn  
+6. Throwing knives wrapped in serape cloth  
+
+6. Haunted or Cursed Things  
+1. Mirror that shows your death if stared into past midnight  
+2. Playing cards where the joker always appears on top  
+3. Harmonica that plays only when someone nearby is about to die  
+4. Rope that tightens on its own when a liar speaks  
+5. Boot filled with rattlesnake bones—shakes before ambushes  
+6. Sheriff’s badge that grows heavier with each life taken  
+
+===== Places =====
+
+1. Abandoned & Decaying Structures  
+1. Crumbling adobe hacienda with a collapsed roof and bones in the courtyard  
+2. Rusting steam locomotive buried up to its axles in desert sand  
+3. Ghost town general store with rotting shelves and flies swarming the cash register  
+4. Half-buried water tower with a broken ladder and a noose still hanging inside  
+5. Burnt-out church with stained glass saints missing their faces  
+6. Sun-bleached schoolhouse, desks overturned, a single child’s doll on the teacher’s chair  
+
+2. Working but Grimy Dwellings  
+1. Saloon backroom where the owner sleeps on a straw mattress under the bar  
+2. Blacksmith’s shack reeking of coal smoke, with a rusted anvil and bloodstained leather apron  
+3. Dust-choked boarding house with seven doors, six locked, one cracked open  
+4. Mexican casa with a single oil lamp, a sleeping dog, and a rifle propped by the door  
+5. Stagecoach stop cabin with a dead horse still harnessed outside, flies on the window  
+6. Miner’s lean-to built into a cliffside, filled with empty liquor bottles and a child’s toy wagon  
+
+3. Functional Strongholds & Fortified Spots  
+1. Bank vault with a rusted door and a single dead guard still slumped over the combination lock  
+2. Railroad guardhouse with a broken telegraph, a half-eaten meal on the table, and blood on the floorboards  
+3. Sheriff’s jail cell with a broken bar, a broken mirror, and a dried bloodstain beneath the cot  
+4. Ranch barn with a hidden trapdoor under hay bales and a rope ladder dangling into darkness  
+5. Water mill with a spinning wheel, a hidden cache of gold coins behind the gears  
+6. Telegraph station with a dead operator, a half-written message: “They’re coming—”  
+
+4. Isolated & Remote Outposts  
+1. Desert well with a windlass and a rope frayed from repeated use — and a single boot dangling in the shaft  
+2. Lonely crossroads stand with a rotting sign pointing to “Nowhere” and “Hell”  
+3. Abandoned lighthouse on a mesa, its lantern shattered, its stairs slick with owl droppings  
+4. Cattle branding post under a lone mesquite tree — still warm, still smelling of charred hide  
+5. Rainwater cistern covered by a stone slab, with fresh scratches on the rim — someone’s been drinking here  
+6. Burial mound with a wooden cross, no name, and fresh footprints circling it  
+
+5. Everyday Places with Hidden Secrets  
+1. Barber shop — the chair hides a compartment under the seat, filled with stolen letters  
+2. Laundress’s shed — clotheslines hold more than shirts; one dress has a bullet hole and a gold tooth sewn into the hem  
+3. Bakery oven — the ashes still hold a charred ledger page with names and numbers  
+4. Church confessional — the velvet curtain is torn, and a revolver lies beneath it, barrel still warm  
+5. Stable stall — the hay is too fresh. Beneath it: a hidden saddlebag with a child’s locket and a map  
+6. Post office counter — the inkwell is empty, but the blotter has fingerprints… and a single red smudge  
+
+6. Public Spaces Turned Dangerous  
+1. Courthouse steps where a hanging was botched — the rope still sways in the wind  
+2. Cemetery gate at midnight — fresh graves, no names, but footprints leading out of them  
+3. Town square fountain — dry now, but the bottom is littered with bullets and a wedding ring  
+4. Train depot platform — a single suitcase sits open, spilling out blood-soaked bandages and a pocket watch stopped at 3:17  
+5. Dance hall floor — the planks creak in a pattern only the dead know — step wrong, and the trapdoor opens  
+6. Watering trough — cattle drink here, but the shadows under the trough hold the glint of a buried pistol  
+
+===== Foes =====
+
+1. Bandits & Outlaws  
+1. Dust-caked highwayman with a sawed-off shotgun  
+2. Knife-throwing desperado with a bounty on his head  
+3. One-eyed horse thief leading a stolen mustang herd  
+4. Poison-tongued gang lieutenant with brass knuckles  
+5. Barefoot teen outlaw armed with a stolen revolver  
+6. Scarred ex-Confederate raider in tattered cavalry gear  
+
+2. Corrupt Lawmen & Hired Guns  
+1. Sheriff with a silver badge and bloodstained ledger  
+2. Pinkerton agent in a long duster, tracking runaways  
+3. Town marshal who rigs poker games at gunpoint  
+4. Bounty hunter with a ledger full of dead men’s names  
+5. Deputy with a hidden bottle of laudanum and shaky aim  
+6. Railroad enforcer with a repeating rifle and cold eyes  
+
+3. Mercenaries & Foreign Soldiers  
+1. Ex-French Foreign Legionnaire with a yataghan blade  
+2. Austrian dragoon deserter in moth-eaten blue uniform  
+3. Mexican rurales sergeant with a coiled lariat and spurs  
+4. Prussian duelist turned hired pistolero  
+5. Canadian Mountie gone rogue, seeking gold in the south  
+6. Chilean huaso mercenary with a bolas and Winchester  
+
+4. Ranchers & Land Barons’ Enforcers  
+1. Cattle baron’s head wrangler with a bullwhip and no mercy  
+2. Foreman with a shotgun and a grudge against homesteaders  
+3. Feral ranch hand who rides with a pack of feral dogs  
+4. Land surveyor who “accidentally” marks graves for squatters  
+5. Corral boss who fights dirty with spurs and fists  
+6. Silent ranch cook who poisons rivals’ stew  
+
+5. Townsfolk Gone Bad  
+1. Drunken blacksmith with a sledgehammer and temper  
+2. Preacher who collects “tithes” at gunpoint  
+3. Saloon girl who slips knockout drops in whiskey  
+4. Undertaker who stages “accidents” to fill coffins  
+5. Barber-surgeon with rusty tools and sadistic curiosity  
+6. General store owner who sells faulty dynamite  
+
+6. Native & Frontier Scouts Turned Hostile  
+1. Ex-Army scout turned scalp hunter for gold  
+2. Banished Apache warrior with a repeating bow  
+3. Traitorous Comanchero trading weapons for blood  
+4. Half-breed tracker hired to eliminate witnesses  
+5. Ex-Pony Express rider turned stagecoach raider  
+6. Disgraced cavalry scout now leading guerrilla raids  
+
+===== Sides =====
+
+1. Outlaw Gangs  
+1. The Black Spurs – Horse thieves who brand their victims with inverted crosses.  
+2. Los Hermanos del Polvo – Three brothers who never speak, only signal with revolvers.  
+3. The Iron Posse – Ex-Confederate cavalrymen riding stolen Union armor wagons.  
+4. The Coyote Pack – Masked raiders who howl before attacks and leave no survivors.  
+5. Dutch’s Burn Brigade – Arsonists-for-hire led by a nihilist from Amsterdam.  
+6. The Hangman’s Dozen – A rotating gang where one member is hanged monthly as “offering to chaos.”  
+
+2. Bloodlines & Feuding Families  
+1. The Cordovas – A Mexican ranching dynasty cursed by betrayal; sons kill fathers for inheritance.  
+2. The Cade Clan – American homesteaders who intermarry to keep land “pure”—and secrets buried.  
+3. The O’Malley Brothers (All Seven) – Irish immigrants turned stagecoach robbers, bound by Gaelic oath.  
+4. The Fontaines – French-descended land barons who duel each other over honor and water rights.  
+5. The Holloways – A preacher’s family running a fake revival circuit—scamming towns into slavery.  
+6. The Rojas Line – Heirs to a lost silver mine; each carries a piece of the map tattooed in blood.  
+
+3. Secret Conspiracies  
+1. The Silver Veil – Bankers and politicians manipulating wars to control mineral routes.  
+2. The Eclipse Society – Cultists who believe the sun must die so justice can be reborn in darkness.  
+3. The Telegraph Cabal – Wire-tappers who sell secrets via coded train signals.  
+4. The Bone Network – Gravediggers smuggling corpses carrying hidden messages or gold fillings.  
+5. La Santa Compañía – A church within the Church that assassinates corrupt priests.  
+6. The Dust Covenant – Former slaves building an underground railroad across the desert dunes.  
+
+4. Law & Order Sides  
+1. The Mariposa Rangers – Bounty hunters who only collect heads, not bodies.  
+2. Pinkerton’s Desert Cell – Corporate spies using mechanical birds to track fugitives.  
+3. Judge Morrow’s Circuit – A roving judge who hangs first, reads law second, vanishes third.  
+4. The Border Watch – Ex-soldiers enforcing a nonexistent treaty between two dead nations.  
+5. The White Hats – A mythic peacekeeping order—some say they don’t exist; others fear them.  
+6. The Ledger Men – Accountants with revolvers who audit towns and execute those “in deficit.”  
+
+5. Towns & Territories at War  
+1. Crimson Flats vs. Dry Mercy – Twin towns feuding over a shared well poisoned long ago.  
+2. El Purgatorio – A town run entirely by widows after all men vanished overnight.  
+3. New Prussia – Settled by exiled German soldiers building a fortress in the badlands.  
+4. Sanctuary Nine – A Mormon splinter colony practicing polygamy… and assassination.  
+5. The Salt Republic – A rebel commune harvesting salt flats, declaring independence from all nations.  
+6. Ghostrail – A moving town built on old railcars, always fleeing something unseen.  
+
+6. Foreign Powers & Forgotten Nations  
+1. The Apache Sovereignty – A once-erased tribe reclaiming land with ancient weapons and prophecy.  
+2. The Texican Free State – Rebels claiming Texas was never part of Mexico or the USA.  
+3. The French Mining Enclave – Colonial engineers drilling deep for uranium beneath a false mission.  
+4. The Imperial Remnant – Survivors of Maximilian’s court plotting a Mexican monarchy’s return.  
+5. The Buffalo Nation – Freed Black cavalrymen forming a sovereign desert nation under buffalo banners.  
+6. The Mojave Confederacy – A union of outcast tribes, outlaws, and mad scientists in the nuclear wastes (rumored).  
+
+===== Twists =====
+
+1. BETRAYAL  
+1. Your trusted ally was paid off by the rival gang last night.  
+2. The saloon owner has been feeding your movements to the law… or worse.  
+3. Your horse was swapped for a slower one—sabotage by someone close.  
+4. The deed you’ve been fighting for is a forgery.  
+5. Your mentor framed you for the crime you’ve been avenging.  
+6. Your sibling has joined the enemy—out of love, not malice.
+
+2. IDENTITY  
+1. The mysterious stranger is your long-lost child, grown and hardened.  
+2. You’re not who you think you are—the amnesia was staged.  
+3. Your nemesis is actually your half-brother, born of shame.  
+4. The mute barmaid is a retired bounty hunter hiding from her past.  
+5. The town preacher is the outlaw you’ve hunted across three territories.  
+6. Your face was borrowed—you’re a lookalike hired to impersonate a dead man.
+
+3. SECRETS OF THE TOWN  
+1. The whole town is built atop a stolen Comanchero gold cache.  
+2. Every adult in town took a blood oath to never speak of "The Night of Fire."  
+3. The well is poisoned—on purpose—and someone’s been covering it up.  
+4. The railroad won’t come through here… because the land is cursed.  
+5. The graveyard’s been dug up—the bodies are gone, but not by coyotes.  
+6. The sheriff hasn’t left his office in years… because he’s already dead.
+
+4. REVENGE REDIRECTED  
+1. The man you swore to kill already died saving your life last week.  
+2. Your real enemy is the one who whispered the lie that started your quest.  
+3. The widow you’re protecting ordered your lover’s death.  
+4. The blood feud was sparked by a stolen letter—never delivered.  
+5. You’ve been avenging the wrong victim—the real one watches you silently.  
+6. Your vengeance is just a distraction—the true crime is still unfolding.
+
+5. FATE & COINCIDENCE  
+1. The coin you flipped to decide your path was double-headed.  
+2. The storm that stranded you in town also washed up evidence of your past.  
+3. You and your enemy share the same last surviving relative—a sick old woman.  
+4. The pistol that misfired saved your life… and doomed an innocent.  
+5. Your lucky charm is carved from the bone of someone you once betrayed.  
+6. Every stranger you meet knew your name before you spoke it.
+
+6. HIDDEN AGENDAS  
+1. The banker’s lending you money to keep you close—while he hunts your father.  
+2. The dance hall girl flirts to steal your map to the Apache gold.  
+3. The priest offers confession, but he’s really counting your sins for a rival.  
+4. The ranch hand working for you is a Pinkerton watching your every move.  
+5. The bounty on your head was posted by your own family to keep you away.  
+6. The dying man’s last words weren’t a warning—they were a trap.
+
+===== Rides =====
+
+## 1. Horses & Steeds
+1. Painted Mustang - Wild horse with distinctive white and black markings, skittish but fast
+2. Old War Horse - Battle-tested mare, steady under gunfire, missing an eye
+3. Racing Colt - Young, untrained but lightning quick, throws riders easily
+4. Pack Mule - Sure-footed but stubborn, carries twice the gear, makes noise at worst times
+5. Lame Stallion - Once proud, now limping, but still responds to the right touch
+6. Stolen Horse - Fresh mount with a bullet wound in its side, blood trail following
+
+## 2. Wheeled Conveyances
+1. Busted Wagon - Broken wheel, covered in bloodstains, still has supplies inside
+2. Fast Coach - Six horses, leather suspension, belongs to someone important
+3. Gypsy Cart - Colorful, loaded with mysterious goods, fortune teller inside
+4. Supply Wagon - Military, loaded with ammunition, no driver in sight
+5. Prison Wagon - Bars on windows, chains hanging loose, keys still in the lock
+6. Empty Hearse - Black carriage, wide doors open, coffin-sized space waiting
+
+## 3. River & Water Craft
+1. Dingy Rowboat - Rotted hull, single oar, crosses the river in three trips
+2. Fishing Boat - Small sail, hidden weapons under the seats, old fisherman aboard
+3. River Ferry - Cable-guided, takes passengers and horses, operator long dead
+4. Raft of Driftwood - Makeshift, barely floats, but gets you across
+5. Paddle Boat - Steam-powered, luxury seats, runs on whiskey instead of coal
+6. Sinking Boat - Hole in the bottom, taking on water, worth saving?
+
+## 4. Exotic Mounts
+1. Camel - Desert bred, spits at strangers, can go days without water
+2. Oxen Team - Slow but strong, won't run from danger, good for heavy loads
+3. Wild Burro - Nervous, kicks hard, but knows every trail in a hundred miles
+4. Rented Mules - Three of them, trained for mountain trails, expensive to maintain
+5. Bull - Massive, unpredictable, but no bandit wants to tangle with one
+6. Mountain Goat - Sure-footed as a horse, climbs cliffs, rider must be skilled
+
+## 5. Mechanized Transport
+1. Steam Carriage - Belches smoke, loud as thunder, breaks down every twenty miles
+2. Motor Wagon - Early automobile, four cylinders, attracts every eye in town
+3. Train Car - Passenger car, full of sleeping passengers, no conductor aboard
+4. Locomotive - Abandoned, coal still hot, could get it running with some effort
+5. Motorcycle - Single cylinder, dangerous to ride, faster than any horse
+6. Biplane - Crashed in the desert, pilot dead, engine might still work
+
+## 6. Miscellaneous Conveyances
+1. Hand Cart - Small, quiet, good for sneaking, carries one person's gear
+2. Sedan Chair - Carried by four men, luxurious but slow, draws attention
+3. Sleigh - No horses attached, runners bloody, recent use obvious
+4. Mine Cart - On rails, rolls fast downhill, no way to stop easily
+5. Bull Cart - Covered wagon on a flatbed, carries the whole gang, moves slow
+6. Coffin Wagon - Two riders, fake undertakers, real coffins, real corpses inside
+
+===== Politics =====
+
+1. Revolutionary Ideals  
+1. The Land Belongs to Those Who Work It – peasants seize haciendas  
+2. Abolish All Titles – a masked bandit targets nobles and clergy alike  
+3. The Railroad Must Serve the People – saboteurs strike corporate surveyors  
+4. Women Lead the New Dawn – an all-female militia storms the corrupt sheriff’s office  
+5. No More Blood for Gold – miners revolt against foreign company rule  
+6. The Church Should Feed the Hungry, Not the Rich – rogue priests preach revolution
+
+2. Corrupt Power Structures  
+1. The New Governor Is a Puppet of East Coast Bankers  
+2. The Sheriff Sells Prisoners to the Mine Owners  
+3. Preacher Runs a Sin-Tax Racket on Whiskey and Whores  
+4. Land Deeds Are Forged by the Mayor’s Son  
+5. The Railroad Pays Bounties for “Indian Scalps” – Real or Fake  
+6. Company Town Script Is Worth Less Every Day
+
+3. Frontier Fashions & Symbols  
+1. Red Sashes = Syndicalist Sympathizers  
+2. Black Gloves = Mourning for a Martyred Outlaw  
+3. Silver Spurs = Former Confederate Officers in Exile  
+4. Patched Dusters = Survivors of the Apache Wars  
+5. Brass Goggles = Railroad Saboteurs (for night raids)  
+6. Rosary Made of Train Nails = Anti-Corporate Zealots
+
+4. Shadowy Plots & Conspiracies  
+1. The Bank Vault Holds More Than Gold – It’s a Federal Weapons Cache  
+2. The New Telegraph Line Is Spying on Every Town  
+3. Preacher’s “Miracles” Are Opium-Laced Sermons  
+4. The Saloon Girls Are Secretly Mapping Underground Tunnels  
+5. A Ghost Train Delivers Weapons to Rebels Every Full Moon  
+6. The Judge Is Writing a Secret Constitution… in Blood
+
+5. Wandering Philosophies  
+1. “Justice Is What You Carry On Your Hip” – lone gunfighter ethos  
+2. “The Desert Teaches Silence, Not Sermons” – stoic mystic cowboys  
+3. “God Helps Those Who Load First” – cynical survivalism  
+4. “Revenge Is a Dish Best Shared” – collectivist vengeance  
+5. “Gold Rusts. Honor Doesn’t.” – romantic outlaw code  
+6. “The Law Is a Rope – Either Hang You or Pull You Up” – anarchist pragmatism
+
+6. Populist Movements  
+1. The Dust Union – farmhands, beggars, and broken vaqueros  
+2. Sons of the Saguaro – indigenous and mestizo land defenders  
+3. The Dry Gulch Temperance Front – teetotalers with sawed-offs  
+4. The Gravediggers’ Guild – bury the rich, feed the poor  
+5. The Lantern League – night-school radicals teaching literacy and revolt  
+6. The Broken Spur Brotherhood – ex-soldiers demanding pensions or blood
+
+===== Vibes =====
+
+1. LIGHT & WEATHER  
+1. Sunlight like hot lead—blinding, bleaching everything to bone-white.  
+2. Dust devils spiraling lazily through empty plazas at high noon.  
+3. Long, exaggerated shadows at dawn and dusk—perfect for ambushes.  
+4. Sudden thunderstorms that turn trails to red mud and silence gunfire.  
+5. Moonlight silvering the sweat on a gambler’s brow during a tense standoff.  
+6. Heat haze shimmering over distant mesas—making enemies look like ghosts.  
+
+2. CLOTHING & GEARS  
+1. Frayed serapes stained with coffee, blood, or cheap wine.  
+2. Boots worn soft at the heel, crusted with dried mud and old gunpowder.  
+3. Belts studded with mismatched bullets—some spent, some still live.  
+4. Wide-brimmed hats with bullet holes patched by cigar wrappers.  
+5. Fingerless gloves hiding calloused trigger fingers and old knife scars.  
+6. Bandoliers slung low, half-empty, the leather cracked like desert earth.  
+
+3. SOUNDSCAPES  
+1. The creak of saddle leather as a rider scans the horizon.  
+2. A harmonica wheezing a sad, off-key tune in the saloon corner.  
+3. Distant coyote yips echoing just before a shootout begins.  
+4. The shink-shink of a whetstone on a straight razor in a barber’s tent.  
+5. A broken piano playing the same three notes over and over.  
+6. Silence so thick you hear flies landing on your revolver.  
+
+4. MATERIALS & TEXTURES  
+1. Sun-baked adobe walls crumbling like stale bread.  
+2. Rough-hewn pine tables sticky with spilled tequila and tobacco juice.  
+3. Cold iron of a jail cell door, pitted with rust and old bullet dents.  
+4. Oiled saddle leather smelling of sweat, smoke, and sagebrush.  
+5. Dry riverbed stones smooth as bone under bare, dusty feet.  
+6. Rawhide lassos stiff with dried blood and desert grit.  
+
+5. SMELLS & TASTES  
+1. Charred beans and rancid lard from a chuckwagon at dawn.  
+2. Gunsmoke clinging to clothes like cheap cologne.  
+3. Sweet rot of overripe cactus fruit fermenting in the sun.  
+4. Whiskey so harsh it tastes like licking a spur.  
+5. Dust kicked up by hooves—chalky, metallic, inevitable.  
+6. Fresh tortillas slapped onto a hot comal in a hidden cantina.  
+
+6. QUIRKS & DETAILS  
+1. A wanted poster flapping on a post—one eye torn out by the wind.  
+2. A stray dog trailing a drifter, hoping for scraps or a fight.  
+3. A lone church bell tolling for no reason, miles from any town.  
+4. Dice rattling in a tin cup during a high-stakes game in a goat pen.  
+5. A tumbleweed impaled on a broken fence post like a warning.  
+6. A child’s chalk drawing of a hangman’s noose on a saloon floor.  
+
+===== Events =====
+
+1. Banditry & Outlawry  
+1. The Ghost Riders of Diablo Pass have returned—robbing stagecoaches blind and leaving no witnesses.  
+2. A notorious gang known as “La Llorona’s Sons” has seized control of the border town of Santa Roja.  
+3. A prison train derails outside Deadwater Junction—ten of the West’s most dangerous convicts are loose.  
+4. A masked outlaw calling himself “El Justiciero” is robbing corrupt bankers and distributing gold to peasants.  
+5. The outlaw queen “Bloody Belle” has issued a duel challenge to every lawman in three territories.  
+6. A gang of ex-Confederate raiders is looting Union gold shipments and blaming it on Apaches.  
+
+2. Wars & Conflicts  
+1. The U.S. Army mobilizes to suppress a growing Apache rebellion led by the shaman-warrior Nahuel.  
+2. Mexican revolutionaries cross the Rio Grande, drawing U.S. Marshals and bounty hunters into a civil war.  
+3. A secret war erupts between rival railroad barons—each hiring mercenaries to sabotage the other’s tracks.  
+4. Former Union and Confederate sharpshooters are being hired en masse for a shadow war over silver mines.  
+5. Texas Rangers clash with a private militia hired by the cattle king “Big Iron” Calhoun.  
+6. A border skirmish flares into open conflict between Mexican federales and American prospectors.  
+
+3. Natural Disasters  
+1. A drought turns the Rio Sangre dry—triggering violent water wars between ranchers and townsfolk.  
+2. Flash floods wash out the only bridge across the Serpent Gorge, isolating half the territory.  
+3. A freak blizzard buries the desert town of Frost Gulch under three feet of snow in mid-July.  
+4. Tremors signal the awakening of “La Bestia,” a long-dormant volcano near the gold fields.  
+5. Locust swarms devour every crop from Nuevo Laredo to Blackwater Bend—famine looms.  
+6. A sandstorm of biblical proportions strips paint from buildings and blinds an entire cavalry patrol.  
+
+4. Political Scandals & Power Shifts  
+1. The Governor of New Mexico is exposed as the secret financier of the Blackwater Bandits.  
+2. A shadowy cabal called “The Silver Hand” buys up every deed in Copperhead County.  
+3. The newly appointed U.S. Marshal is actually an escaped convict using a dead man’s identity.  
+4. A corrupt mayor declares martial law in Redemption Falls to cover up a massacre of striking miners.  
+5. The Pope sends an envoy to investigate rumors of a blasphemous cult growing in the Badlands.  
+6. The President pardons the entire “Hell’s Choir” gang—in exchange for damning secrets on his rivals.  
+
+5. Economic Turmoil & Gold Fever  
+1. A new vein of silver is discovered under Boot Hill Cemetery—sparking a chaotic land rush.  
+2. The National Bank collapses, rendering paper money worthless; towns revert to barter or gold.  
+3. Chinese railroad workers strike, halting the Transcontinental Line and stranding thousands.  
+4. A counterfeit gold coin scheme floods the territory—causing banks to close and merchants to arm up.  
+5. A mysterious investor buys every saloon, brothel, and livery stable in a 200-mile radius.  
+6. Rumors swirl that the U.S. Treasury is smuggling gold through the desert via unmarked wagons.  
+
+6. Mysterious Phenomena & Supernatural Events  
+1. Cattle across three counties are found mutilated—eyes removed, blood drained, no tracks.  
+2. A ghostly stagecoach appears each midnight on Blood Moon Road—passengers never return.  
+3. The town of Dusthaven vanishes overnight—only a circle of cold campfires remains.  
+4. A cursed amulet from a forgotten Aztec temple resurfaces—driving its owners to violent madness.  
+5. A preacher with burning eyes claims the desert is the “New Jerusalem”—and gathers a fanatical army.  
+6. Every clock in the territory stops at 3:33 a.m.—the same hour a mass grave was unearthed near Fort Sorrow.  
+
+===== Plot =====
+
+1. The Arrival — The Stranger Comes to Town  
+1. [STRANGER] rides into [TOWN NAME] wearing [SPECIAL CLOTHING] and carrying [UNUSUAL WEAPON], ignored by everyone except [CHILD/OLD MAN].  
+2. [STRANGER] saves [INNOCENT VICTIM] from [BRUTAL GANG] — but refuses reward, only asking for [SILLY FAVOR] in return.  
+3. [STRANGER] is recognized by [EX-LOVER/FORMER PARTNER] in [SALOON], but neither speaks — just stares until the piano stops.  
+4. [STRANGER] arrives on a dead horse, bloodied but smiling, carrying a letter sealed with [BLOOD OR WAX] addressed to [TOWN SHERIFF].  
+5. [STRANGER] walks into [CHURCH] at high noon and kneels before the altar — not to pray, but to leave [OBJECT OF GUILT] on the pulpit.  
+6. [STRANGER] is turned away from [BANK/RAILROAD OFFICE] — but the door opens behind them anyway. No one saw who did it.
+
+2. The Web Tightens — Alliances and Betrayals  
+1. [HERO] is hired by [CORRUPT BOSS] to kill [TARGET], but discovers [TARGET] is [HIDDEN RELATIVE] — and [BOSS] knew all along.  
+2. [TRUSTED ALLY] sells out [HERO] to [ENEMY] for [GOLD/LOVE/REVENGE], leaving [HERO] wounded in [DESERT/RUINS] with only [LAST BULLET].  
+3. [SHERIFF] and [OUTLAW] shake hands over a whiskey — both knowing one will die before sundown, but neither knows which.  
+4. [WOMAN WITH SECRETS] offers [HERO] information about [MURDER/STOLEN TREASURE] — if they kill [HERO’S FORMER MENTOR].  
+5. [PRIEST] confesses to [HERO] that he once wore the same hat as [VILLAIN]… and buried the man who wore it.  
+6. [CHILD] gives [HERO] a locket — inside: a photo of [HERO] and [VILLAIN] as boys, standing together in front of [FAMOUS LANDMARK].
+
+3. The Descent — The Hero Loses Everything  
+1. [HERO] is double-crossed by [TRUSTED ALLY], losing [KEY ITEM] — which turns out to be [FALSE MAP/FAKE TREASURE/REAL CURSE].  
+2. [VILLAIN] burns down [HERO’S HOMESTEAD] — but leaves behind [PERSONAL EFFECT] pinned to the ashes with a knife: “You were always late.”  
+3. [HERO] is framed for [CRIME] and hanged — but wakes up in a coffin, buried alive, with [BOTTLE OF WHISKEY] and [LAST NOTE] in hand.  
+4. [LOVE INTEREST] is taken by [ENEMY] — and the ransom demand is [HERO’S GUN]… which was never loaded.  
+5. [HERO] drinks poison to save [INNOCENT] — and survives… but now hears the voices of everyone they’ve ever killed.  
+6. [HERO] finds [TREASURE] — but it’s not gold. It’s [BONES OF 12 CHILDREN] wrapped in a flag with [VILLAIN’S NAME] stitched on it.
+
+4. The Revelation — Truth in the Dust  
+1. [VILLAIN] reveals they are [HERO’S LOST BROTHER] — and the whole war was to make [HERO] feel the pain of [PAST TRAGEDY].  
+2. [PRIEST] confesses he wrote the letter [HERO] received — and the “prophecy” was his own lie to lure [HERO] here.  
+3. [MERCENARY] drops their mask — it’s [HERO’S DEAD SISTER]… alive, scarred, and holding the same knife.  
+4. The [TREASURE] isn’t buried — it’s the name of [TOWN’S TRUE FOUNDING FATHER]… and [HERO] is their last descendant.  
+5. [VILLAIN] shows [HERO] a photograph: the real killer of [VICTIM] was [HERO’S OWN HAND] — during a blackout, years ago.  
+6. The “curse” haunting [TOWN]? It’s not supernatural. It’s a ledger — and every name on it belongs to someone [HERO] forgot to kill.
+
+5. The Reckoning — No Mercy, No Redemption  
+1. [HERO] and [VILLAIN] face each other at [SUNSET CROSSROADS] — both armed, both silent — until [CHILD] walks between them.  
+2. [HERO] chooses to kill [VILLAIN]… but lets [TRUSTED ALLY] live — and [ALLY] shoots [HERO] in the back as they kneel.  
+3. [HERO] rides into [BANK] alone, unarmed, wearing [VILLAIN’S OLD HAT] — and the entire town opens fire.  
+4. [VILLAIN] offers [HERO] peace — if they walk away. [HERO] smiles, pulls out a detonator, and says: “I’m already dead.”  
+5. [HERO] duels [ENEMY] with knives — no guns. They both fall. Neither moves. The wind blows dust over their faces.  
+6. [HERO] stands over [VILLAIN’S BODY] — then turns and walks away. The townsfolk cheer. But the camera lingers on the [BLOODSTAIN]… growing.
+
+6. The Ghost — What Remains After the Gun Smoke  
+1. [HERO] vanishes — leaving behind only [SADDLE] and [HAT] on a grave marked “He was kind.” No one knows who he was.  
+2. A child finds [HERO’S GUN] in the dirt — points it at the sky. It fires. No one heard it.  
+3. [VILLAIN’S LETTER] is found in a saloon’s fireplace — written in blood: “Tell them I didn’t want to be the monster.”  
+4. A new stranger rides into town. Wears [HERO’S CLOTHING]. Carries [HERO’S WEAPON]. Says nothing. Just tips their hat.  
+5. The town rebuilds. The saloon’s sign reads “The Last Good Man.” No one remembers who that was.  
+6. A preacher preaches a sermon on forgiveness — holding a locket with a photo of [HERO] and [VILLAIN], smiling together… in life.
+
+
+
+

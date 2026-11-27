@@ -1,0 +1,653 @@
+====== Feywild ======
+
+The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, with a lyrical Disney vibe and Jungian twists.
+
+===== Roles =====
+
+### 1. The Noble Courtiers
+1. The Silver-Tongued Herald
+2. The Moonlit Duelist
+3. The Rose-Crowned Monarch
+4. The Whispering Chamberlain
+5. The Lantern-Bearer Diplomat
+6. The Masquerade Spy
+
+### 2. The Wildborn
+1. The Thornweaver Druid
+2. The Howling Songshaper
+3. The Stormdancer Barbarian
+4. The Moss-Clad Oracle
+5. The Runaway Beast-Tamer
+6. The Laughing Predator
+
+### 3. The Tricksters
+1. The Riddle-Spinning Jester
+2. The Shadowmime Illusionist
+3. The Borrowed-Face Doppelgänger
+4. The Everlost Traveler
+5. The Chaos-Blessed Gambler
+6. The Mirror-Grin Prankster
+
+### 4. The Dreamweavers
+1. The Lullaby Witch
+2. The Story-Eater Bard
+3. The Somnia Knight
+4. The Threadspinner Fate
+5. The Forgotten Muse
+6. The Dusklight Prophet
+
+### 5. The Cursed
+1. The Waning Star Paladin
+2. The Hollow Courtier
+3. The Glass-Handed Artificer
+4. The Beast in Gilded Chains
+5. The Last Remembered Hero
+6. The Sundered Twin
+
+### 6. The Eldertouched
+1. The Rootbound Archfey
+2. The Clockwork Dryad
+3. The Echo of the First Laugh
+4. The Drowned King’s Shadow
+5. The Lanternless Warden
+6. The God That Used to Be
+
+===== Ties =====
+
+### 1. Bonds of Fate
+1. The One Who Owes a Life Debt
+2. The Reflection That Became a Rival
+3. The Forgotten Childhood Promise
+4. The Prophesied Lover – or Enemy
+5. The Twin Souls Split at Birth
+6. The Bargain That Can Never Be Repaid
+
+### 2. Bonds of Whimsy
+1. The Dance Partner You’ll Never See Again
+2. The Prank War Turned Friendship
+3. The Muse Who Abandoned You – But Still Visits in Dreams
+4. The Rival Who Knows All Your Secrets
+5. The Pet That’s Actually a Spy – For You or Against You?
+6. The Stranger Who Remembers You from a Past Life
+
+### 3. Bonds of Blood & Thorns
+1. The Sibling Who Stole Your True Name
+2. The Parent Who is Also Your Worst Critic
+3. The Ancestor Whose Curse You Inherited
+4. The Changeling Who Took Your Place – And Regrets It
+5. The Cousin Who Always Wins – But Cheats
+6. The Grandparent Who Remembers the World Before Time
+
+### 4. Bonds of Art & Magic
+1. The Duet Partner Whose Voice Matches Your Soul
+2. The Rival Poet Who Steals Your Best Lines
+3. The Apprentice Who Outshines You
+4. The Painting That Comes to Life – And Hates You
+5. The Instrument That Only Plays Your Memories
+6. The Story That Writes Itself – Using You as a Character
+
+### 5. Bonds of Shadows
+1. The One Who Knows Your Greatest Shame
+2. The Silent Bodyguard – Who is Also Your Jailer
+3. The Lover You Were Never Supposed to Meet
+4. The Friend Who Died – But Still Visits as a Ghost
+5. The Enemy You Secretly Admire
+6. The Shadow That Switched Places With You
+
+### 6. Bonds of the Lost & Found
+1. The Wanderer You Keep Meeting in Different Lives
+2. The Friend Who Forgot You – But You Remember Them
+3. The Guide Who Leads You Astray – On Purpose?
+4. The Stranger Who Feels Like Home
+5. The Lover You Can Only Meet in Dreams
+6. The Child You Saved – Who Will One Day Save You
+
+===== Needs =====
+
+### 1. The Hungry Heart
+1. To Be Remembered Before Fading Away
+2. To Feel Real Love – Not Just The Idea Of It
+3. To Escape The Role Fate Assigned
+4. To Find Where They Truly Belong
+5. To Be Seen As They Are, Not As They Appear
+6. To Forgive The Unforgivable – Themselves Or Another
+
+### 2. The Wild Dream
+1. To Catch The Moon In A Net
+2. To Dance At Every Court Before Dawn
+3. To Collect All The Lost Laughter In The World
+4. To Paint A Masterpiece Using Only Sunset Colors
+5. To Win A Game Against Death Itself
+6. To Taste Every Flavor Of Magic
+
+### 3. The Cunning Scheme
+1. To Steal A Name And Wear It Better
+2. To Trap A Shadow And Sell Its Secrets
+3. To Turn An Enemy's Strength Into A Curse
+4. To Outwit Time In A Single Conversation
+5. To Bargain With Their Own Reflection
+6. To Make The Perfect Lie Come True
+
+### 4. The Sacred Oath
+1. To Guard A Door That Must Never Open
+2. To Remember What Everyone Else Forgot
+3. To Keep A Song From Being Sung To Completion
+4. To Hunt The Thing That Hunts Them
+5. To Burn Every Letter They Ever Wrote
+6. To Break A Vow Without Breaking Themselves
+
+### 5. The Hollow Longing
+1. To Hold A Moment That Can't Be Kept
+2. To Unhear A Secret That Changed Everything
+3. To Return To A Home That No Longer Exists
+4. To Love Without The Pain Of Loss
+5. To Unmake A Choice They Never Wanted
+6. To Stop Being Afraid Of Their Own Magic
+
+### 6. The Eldritch Want
+1. To Devour A God's Last Nightmare
+2. To Wear Mortality Like A Borrowed Coat
+3. To Teach The Stars A New Constellation
+4. To Unweave Their Name From History
+5. To Turn The World Into A Story And Close The Book
+6. To Forget What It Means To Be Fey
+
+===== Things =====
+
+### 1. Weapons of Whimsy & Woe
+1. The Thornblade – Sword that grows flowers from wounds it inflicts
+2. Liar’s Dagger – Only harms those who believe it’s fake
+3. The Gossamer Bow – Fires arrows made of memories—forgets the shot afterward
+4. Moonlit Rapier – Gleams brightest when fighting for a hopeless cause
+5. The Unkindness – A flock of dagger-birds that return bloodied to their perch
+6. The Last Laugh – A jester’s scepter that kills if the victim doesn’t laugh first
+
+### 2. Tools of Trickery
+1. Everfull Teapot – Pours what the drinker thinks is inside
+2. Thimble of Mending – Repairs anything—but replaces missing pieces with dreams
+3. The Snipsnap Scissors – Cuts through lies—and occasionally the truth
+4. Lantern of Lost Faces – Shows the visage of whoever last held it
+5. The Bottomless Purse – Always has exact change—but coins bear future dates
+6. The Silent Bell – Rings only for things that shouldn’t be heard
+
+### 3. MacGuffins of Power
+1. The Unfinished Song – Completing it rewrites reality’s rules
+2. The Crown of Maybe – Grants rulership over possibilities—not certainties
+3. The Last Leaf – Prevents autumn from ending while held
+4. The Glass Heart – Holds one pure emotion—shatters if the feeling fades
+5. The Nameless Key – Opens every door—including ones that shouldn’t exist
+6. The Mirror of Elsewhere – Reflects a version of you that made different choices
+
+### 4. Living Objects
+1. The Cloak of Many Owners – Whispers previous wearers’ secrets in storms
+2. The Hungry Lute – Sings on its own—but only using stolen voices
+3. The Wanderer’s Map – Changes destinations to match the holder’s fears
+4. The Clockwork Owl – Knows every secret—but tells them in riddles
+5. The Parasol of Passing Storms – Creates rain wherever it’s opened
+6. The Doll That Remembers – Acts out scenes from its past owners’ lives
+
+### 5. Ships & Vehicles
+1. The Moon’s Bargain – Skiff that sails on moonbeams—but only for the lovelorn
+2. The Rootworm – Living train that tunnels through giant trees
+3. The Cloud Thief – Floating gondola pulled by captive winds
+4. The Dusk-Diver – Submersible that explores dreams like oceans
+5. The Ever-Turning Carriage – Arrives before it leaves—passengers age backward
+6. The Starback Tortoise – Rides between realms—slowly, and only if fed riddles
+
+### 6. Cursed Treasures
+1. The Kindness Coin – Compels honesty—but flips to reveal the holder’s worst act
+2. The Ever-Blooming Rose – Never wilts—but roots grow in the owner’s veins
+3. The Lover’s Quill – Writes perfect letters—but sends them to the wrong person
+4. The Weighted Dice – Always win—but each roll erases a memory of victory
+5. The Symphony in a Box – Plays a tune that compels dance—until exhaustion
+6. The Hourglass of Almost – Grants extra time—taken from someone random
+
+===== Places =====
+
+### 1. Courts of Whimsy & Woe
+1. The Ever-Shifting Palace – Hallways rearrange to match guests’ secrets
+2. The Drowning Ballroom – Gilded dance floor that floods at midnight
+3. The Court of Lost Hats – Rule: no one remembers whose crown is whose
+4. The Paper Throne – Monarch’s power wanes as their edicts burn away
+5. The Chessboard Citadel – Living pieces wage endless war for visitors’ amusement
+6. The Hollow Coronation Hall – Where rulers are crowned—then immediately forgotten
+
+### 2. Wild & Untamed
+1. The Forest of Folded Time – Trees grow in reverse during moonlight
+2. The River of Whispers – Carries confessions to the sea of secrets
+3. The Glade of Second Chances – First mistake forgiven, second fatal
+4. The Orchards of Elsewhen – Fruit tastes like almost and what if
+5. The Canyon of Echoing Regrets – Shouts return as apologies from your past self
+6. The Meadow of Mismatched Shadows – Sundials tell everyone’s time but yours
+
+### 3. Hideouts & Haunts
+1. The Inn Between – Vanishes at dawn; guests must settle debts with stories
+2. The Cobweb Vault – Safehold guarded by spiders that spin memories into silk
+3. The Oubliette of Small Favors – Prison where escape requires granting a wish
+4. The Tilted Tower – Leans toward temptation; straightens when resisting
+5. The Fox’s Post Office – Letters arrive before being written—if you can find it
+6. The Cabinet of Lost Things – Drawers contain objects you didn’t know you’d lost
+
+### 4. Roads & Crossings
+1. The Bridge of Half-Steps – Middle span exists only if you don’t look down
+2. The Fork of Fickle Fate – Left path takes you where, right where you should go
+3. The Lane of Lingering Goodbyes – Walk it alone to meet ghosts of departed friends
+4. The Turnpike of Tiny Tyrants – Toll paid in childhood fears
+5. The Staircase of Almost – Steps appear only when you stop trying to climb
+6. The Midnight Caravan – Ride only if you can name what moonlight weighs
+
+### 5. Forgotten & Cursed
+1. The Clocktower of Stopped Sighs – Frozen at the moment of its keeper’s despair
+2. The Library of Buried Endings – Books missing their final chapters
+3. The Gazebo of Unanswered Proposals – Echoes with phantom yes and no
+4. The Dollhouse Cathedral – Perfect replica of a real church—inhabited by tiny saints
+5. The Well of Spilled Secrets – Drink to learn one—and forget another
+6. The Black Carnival – Sets up at crossroads to tempt the directionless
+
+### 6. Eldritch Wonders
+1. The Edge of the Map – Where geography becomes metaphor
+2. The Cabinet of Infinite Drawers – Each contains a world’s dawn
+3. The Theater of Unacted Plays – Stages dramas that never happened—but could
+4. The Garden of Rootless Trees – Their fruits grant knowledge of unborn futures
+5. The Clockwork Eclipse – Artificial moon that ticks like a bomb
+6. The Door That Is Also a Key – Opens differently for everyone—including itself
+
+===== Foes =====
+
+### 1. The Gentry’s Guard
+1. Glasshelm Sentinels – Armored knights whose visors show victims’ fears
+2. Thornsworn Blades – Duelists with rosevine swords that root in wounds
+3. Moonbow Archers – Arrows phase through everything but the intended target
+4. Laughing Pikemen – Giggle while impaling foes; wounds vanish if victim laughs
+5. Hollowplate Champions – Animated suits of armor containing hungry voids
+6. Silver Tongue Executioners – Behead with compliments that linger like curses
+
+### 2. Wild Hunters
+1. Clockwork Foxes – Pursue prey in perfect patterns; reassemble if broken
+2. Gossamer Wolves – Semi-transparent; phase between trees like mist
+3. Bramble Bears – Hibernates inside victims; sprouts thorns when threatened
+4. Harpy Wasps – Human-faced insects that sing lullabies while stinging
+5. Riverjackals – Liquid-bodied canines that drown prey in their own lungs
+6. Frostfret Owls – Feathers steal warmth; hoots erase memories of summer
+
+### 3. Cursed & Twisted
+1. Hollow Children – Kids with porcelain skin; steal faces to feel real
+2. Wicker Men – Living scarecrows stuffed with forbidden knowledge
+3. The Clockwork Cursed – Flesh replaced by gears; wind them up to fight
+4. Dapple-Rot Stags – Celestial beasts decaying from shadowy infections
+5. Lantern Ghasts – Souls trapped in feylights; burn brighter when fed pain
+6. The Forgotten Regiment – Soldiers who fade if anyone acknowledges their deaths
+
+### 4. Minions & Mooks
+1. Pixie Grenadiers – Toss explosive acorns filled with laughing gas
+2. Goblin Barterers – Demand absurd trades mid-combat: Your shadow for this knife!
+3. Mossling Swarm – Ambulatory lichen that overgrows weapons and wounds
+4. Spindlefingers – Gangly fey that tie opponents’ limbs with invisible thread
+5. Teapot Gremlins – Scald foes with cursed brews that cause poetic madness
+6. Lost Pages – Animated storybook creatures that alter reality when read aloud
+
+### 5. Seasonal Terrors
+1. Autumn Reapers – Scythe-wielders who harvest maturity from victims
+2. Midwinter Hags – Blue-skinned crones who trade warmth for wishes
+3. Spring Fever Spirits – Flower-masked revelers who dance foes to death
+4. Solstice Hounds – Two-headed dogs—one head lies, one tells unbearable truths
+5. Equinox Marionettes – Puppets controlled by the balance of day/night
+6. Storm’s Lullaby – A singing thunderhead that drowns out all other sounds
+
+### 6. Eldritch Horrors
+1. The Missing Monarch – Invisible ruler whose subjects act as its limbs
+2. The Thirteen O’Clock – Living hour that eats moments from timelines
+3. The Weightless Knight – Fights with a sword made of forgotten promises
+4. The God of Small Lost Things – Manifests as a swarm of keys, teeth, and buttons
+5. The Laughing Root – Gigantic underground fungus that thinks in riddles
+6. The Unfinished – Clay golems that reshape based on critics’ complaints
+
+===== Sides =====
+
+### 1. The Seelie Courts
+1. The Dawn Regency – Rule-bound aristocrats who trade in sunlit favors
+2. The Moonlit Concord – Scholars and diplomats who weaponize secrets
+3. The Rose Throne Alliance – Chivalric orders with flower-based heraldry
+4. The Gilded Pact – Merchant-lords who deal in dreams and memories
+5. The Ever-Summer Host – Warriors who fight to preserve eternal joy
+6. The Silver Tongue Tribunal – Judges who rewrite laws mid-trial
+
+### 2. The Unseelie Alliances
+1. The Thorned Rebellion – Anarchists who believe all rules must bleed
+2. The Dusk Raiders – Pillagers who ride shadowsteeds into twilight
+3. The Hollow Crown Collective – Nobles who sacrificed their hearts for power
+4. The Laughing Plague – Revolutionaries who spread chaos through humor
+5. The Frostbite Cartel – Smugglers dealing in forbidden seasons
+6. The Wicker Horde – Living scarecrow soldiers fueled by lost hope
+
+### 3. The Wild Freeholds
+1. The Bramble Republic – Sentient thickets with democratic roots
+2. The Gossamer Fleet – Pirate armada sailing on spider-silk ships
+3. The Stormborn Tribes – Nomads who follow sentient thunderstorms
+4. The Rootless Caravans – Merchants without a homeland, only routes
+5. The Lantern Bearers – Philosophers who light paths through chaos
+6. The Unaligned Echoes – Refugees from forgotten factions
+
+### 4. The Lost & Stolen
+1. The Changeling Accord – Half-fey fighting for recognition
+2. The Stolen Legion – Human soldiers trapped in an eternal war
+3. The Clockwork Resistance – Mechanical beings seeking fey souls
+4. The Hollowhearts – Those who traded emotions for power
+5. The Memory Keepers – Mortals holding onto fading pasts
+6. The Bargain Hunters – Adventurers seeking to undo bad deals
+
+### 5. The Elder Powers
+1. The First Laughter – Primordial trickster collective
+2. The Endless Moment – A frozen instant given consciousness
+3. The Weightless Ones – Beings who traded shadows for flight
+4. The Godshards – Fragments of dead deities
+5. The Neverborn – Fey that exist only in potential
+6. The Silence – The absence where a faction once stood
+
+### 6. The Outsider Intrusions
+1. The Clockwork Crusade – Mechanical invaders from another realm
+2. The Mourning Mist – Sentient fog that devours stories
+3. The Grief Worms – Parasites that feed on lost loves
+4. The Paper Court – Origami assassins and diplomats
+5. The Hollow Parade – Marching festival that consumes towns
+6. The Unfinished Symphony – A musical entity seeking its finale
+
+===== Twists =====
+
+### 1. Identity Revelations
+1. The Doppelgänger Deal – Your reflection steps out of the mirror—with rights to your life
+2. The Name Thief – Someone just stole your true name from your own memory
+3. The Forgotten Birthright – You’re heir to a throne that shouldn’t exist
+4. The Hollow Mask – Your face is a borrowed glamour—the original owner wants it back
+5. The Split Shadow – Your shadow now has its own opinions… and agenda
+6. The Ancestor’s Eyes – You’re seeing through the eyes of your future descendant
+
+### 2. Twisted Bargains
+1. The Literal Wish – Your heartfelt desire was granted… exactly as worded
+2. The Unpaid Debt – A favor you owe has been called in—by your worst enemy
+3. The Gift That Grows – That harmless trinket? It’s now consuming the local magic
+4. The Time-Locked Promise – You swore an oath in a moment that no longer exists
+5. The Inherited Curse – Someone just willed you their divine punishment
+6. The Reverse Geas – You’re compelled to prevent someone from fulfilling their vow
+
+### 3. Nature’s Revolt
+1. The Hungry Land – Local flora now considers you fertilizer
+2. The River’s Judgment – Water refuses to carry/reflect anyone who’s lied today
+3. The Moon’s Displeasure – Lunar phases now align with your worst decisions
+4. The Animal Jury – Beasts gather to put you on trial for a crime you forgot
+5. The Climate of Emotion – Weather now mirrors your inner turmoil—publicly
+6. The Singing Stones – Every lie you’ve told is now being broadcast by pebbles
+
+### 4. Social Upheavals
+1. The New Etiquette – Misspelling someone’s name is now a capital offense
+2. The Reverse Masquerade – Everyone must wear their heart on their sleeve—literally
+3. The Chain of Command – Leadership is determined by who holds a literal chain
+4. The Rumor Plague – Whatever you deny becomes true for everyone else
+5. The Dance Diplomacy – All conflicts must be settled via competitive waltzing
+6. The Truth Carnival – Lying gets you carnival prizes—but the prizes are curses
+
+### 5. Time & Memory Warps
+1. The Unhappened Event – Something important never occurred—but only you recall it
+2. The Borrowed Yesterday – You’re reliving today… but as someone else
+3. The Future Heirloom – An artifact from your descendant’s era appears in your hand
+4. The Age Theft – Every compliment about your youth makes someone else older
+5. The Echo Marriage – You’re suddenly wed to a historical/future figure
+6. The Untold Story – A book details your life… but the ending’s missing pages
+
+### 6. Existential Crises
+1. The Background Reveal – You’re an extra in someone else’s prophecy
+2. The Metaphor Made Flesh – Your greatest flaw manifests as a doppelgänger
+3. The Audience Demand – Fourth-wall-breaking fey insist you “act more heroic”
+4. The Genre Shift – The world suddenly operates on new narrative rules
+5. The Lost Archetype – A fundamental concept [Love/Time/etc.] has vanished
+6. The Chessboard Realization – You’re a pawn in a game you didn’t know was being played
+
+===== Ships =====
+
+### 1. Skyborne Conveyances
+1. The Gossamer Galleon – Sails woven from spider silk and unkept promises
+2. The Moonbeam Schooner – Flies only when both pilot and vessel cast shadows
+3. The Stormcrow Dirigible – Powered by bottled laughter and lightning
+4. The Wicker Sky-Chariot – Pulled by giant hornets; dissolves in rain
+5. The Cloud Shepherd’s Sled – Carves new weather patterns as it travels
+6. The Starling Squadron – Flocks of birds that form temporary flying carpets
+
+### 2. Landbound Steeds
+1. The Clockwork Stag – Gears instead of organs; winds down at dramatic moments
+2. The Brambleback Boar – Thorny hide grows armor based on rider’s courage
+3. The Silverhoof Hare – Leaves temporary portals where it kicks
+4. The Shadowsteed – Only exists when not being directly observed
+5. The Ever-Turning Carriage – Wheels rotate backward in time
+6. The Snail of Lost Hours – Slow, but erases travel time from memory
+
+### 3. Aquatic Oddities
+1. The Lilypad Gondola – Grows larger with each secret shared aboard
+2. The Minnow Submersible – Small exterior, vast interior—if you believe it
+3. The Wine-Dark Bark – Sails better when crew is intoxicated
+4. The Salmon’s Regret – Swims upstream through time
+5. The Frogmouth Ferry – Giant amphibian that swallows passengers for safekeeping
+6. The Mirror Barge – Only travels between reflective surfaces
+
+### 4. Dream Rides
+1. The Pillow-Chariot – Pulled by sleepwalkers to destinations from dreams
+2. The Somnambulist’s Sleigh – Rides on frozen tears of forgotten memories
+3. The Nightmare Stallion – Gets faster the more afraid its rider becomes
+4. The Lullaby Locomotive – Runs on tracks of rhyming couplets
+5. The Inkwell Canoe – Paddles through the margins of storybooks
+6. The Reverie Rider – Hovers inches above ground—except when dreaming
+
+### 5. Time-Twisting Transport
+1. The Yesterday Caravan – Arrives before it departs
+2. The Equinox Cycle – Pedals change seasons with each rotation
+3. The Pendulum Palanquin – Sways between past and future versions of locations
+4. The Sundial Sled – Speed depends on current hour’s emotional weight
+5. The Anniversary Coach – Only appears on dates of personal significance
+6. The Paradox Pony – Always remembers routes it hasn’t taken yet
+
+### 6. Living Vehicles
+1. The Tumbleweed Tortoise – Rolls like a wheel until startled into walking
+2. The Cathedral Crab – Ancient crustacean with stained-glass shell
+3. The Gossip Trolley – Knows everyone’s secrets and announces stops accordingly
+4. The Bride’s Palanquin – Married to its own occupant in a cursed ceremony
+5. The Library Sloth – Carries books in its fur; moves slower when borrowed
+6. The Ouroboros Omnibus – A serpent-bus that consumes its own tail at last stop
+
+===== Folk =====
+
+### 1. The Gentry
+1. The Moon-Crowned – Rule the Night Court; their moods change the tides
+2. The Sunspurned – Exiled daylight aristocracy; skin burns in direct sun
+3. The Hollow Monarchs – Rule ruined palaces; their crowns are made of lost time
+4. The Laughing Lords – Govern through jokes—the crueler, the higher their rank
+5. The Mirrorbloods – Nobles who trade reflections instead of faces
+6. The Starvelings – Once-glorious, now sustain themselves on others’ memories
+
+### 2. The Wild Tribes
+1. The Thornborn – Raised by sentient brambles; bleed sap when cut
+2. The Mistwalkers – Live in perpetual fog; their voices echo from the past
+3. The Riversingers – Marry streams; drown but never die
+4. The Ashenkin – Born from wildfires; carry their ancestors’ cinders in jars
+5. The Hollowfolk – Tree-dwelling fey with bark skin and hollow hearts
+6. The Everdancers – Celebrate endless festivals—stopping means fading away
+
+### 3. The Cursed
+1. The Unseen – Forgotten by all; only animals remember them
+2. The Clockwork Fey – Cursed with immortality—wind them up or they rust
+3. The Last Lovers – Share a single heart between two bodies
+4. The Wickerborn – Fey of living twigs; burn easily but regrow from ashes
+5. The Sundered – Split into twins at birth—one gets the face, the other the voice
+6. The Ghostlings – Died in the Feywild—now stuck between worlds
+
+### 4. The Artisans
+1. The Glassblowers – Shape emotions into fragile sculptures
+2. The Dreamtailors – Stitch nightmares into coats that grant visions
+3. The Songsmiths – Forget every melody after singing it once
+4. The Puzzlewrights – Build labyrinths that rearrange the mind
+5. The Inkbloods – Tattoo living stories onto skin
+6. The Candlemakers – Use memories as wax—burning one erases it forever
+
+### 5. The Lost & Stolen
+1. The Changelingborn – Half-fey, half-human; belong to neither world
+2. The Ever-Afters – Children who never grew up; don’t realize they’re aging now
+3. The Bargain-Struck – Traded something vital for magic—and regret it
+4. The Hollowhearts – Left their souls as collateral in the mortal world
+5. The Clock-Chasers – Trying to reclaim time stolen by the fey
+6. The Storyeaten – Their past was rewritten by fey tales
+
+### 6. The Eldritch
+1. The First Laughter – Eldest fey; its giggles spawn new tricksters
+2. The Endless Moment – A living fragment of frozen time
+3. The Weightless Ones – Fey who traded their shadows for flight—and their morals
+4. The Godshards – Pieces of forgotten deities, pretending to be mortal
+5. The Neverborn – Fey that haven’t happened yet—but already remember you
+6. The Silence – Not a fey at all—the absence where one used to be
+
+===== Magic =====
+
+### 1. Glamours & Illusions
+1. As You Believe – Object becomes what the viewer most expects
+2. The Thief’s Reflection – Steals the face of someone who admires you
+3. Moonlit Mendacity – Weaves truth and lies into a single unbreakable story
+4. Dapplelight Disguise – Takes on the appearance of whatever the shadows resemble
+5. Silver Tongue – Words manifest as literal gold… but only if spoken sincerely
+6. Ever-After Echo – Repeats a moment of joy endlessly—until someone cries
+
+### 2. Curses & Bargains
+1. Heart’s Heavy Anchor – Love becomes literal weight—the deeper, the harder to move
+2. The Unfinished Riddle – Victim must complete a story or remain trapped in it
+3. Laughter’s Leash – Bound to obey anyone who makes you laugh genuinely
+4. Seven-Year Sigh – Age only when sighing; live centuries if you never relent
+5. Favor for a Favor – Helping someone binds them to reciprocate—with interest
+6. The Hollow Promise – Words vanish from memory unless kept—even accidental ones
+
+### 3. Nature’s Whimsy
+1. Dewdrop Divination – See the future in a drop of water… but only what’s already forgotten
+2. Rootbound Loyalty – A tree grows where you swear an oath; breaking it withers the tree—and you
+3. Butterfly Bargain – Carry a message as a butterfly, but forget it upon returning to human form
+4. Thorned Blessing – Wounds heal faster, but scars grow flowers that whisper your secrets
+5. The River’s Memory – Drink to remember everything the water has seen… including your own death
+6. Fickle Harvest – Plants grow abundantly, but only if you sing to them—off-key, and they grow thorns
+
+### 4. Time & Memory
+1. Yesterday’s Reflection – Swap places with your past self for an hour—but they might not want to switch back
+2. The Missing Hour – Erase 60 minutes from the world’s memory—including your own
+3. Ever-Turning Page – Re-live a day repeatedly until you change one key detail
+4. Name Upon the Wind – Whisper a forgotten name to summon its owner—alive, dead, or never-born
+5. Clock of Lost Chances – See every path not taken… but only the ones that lead to ruin
+6. The Slowest Sunset – Stretch a moment into an eternity—but age accordingly
+
+### 5. Emotions Given Form
+1. Sorrow’s Spire – Tears crystallize into a tower—the taller it grows, the harder it is to leave
+2. Joy’s Unseen Wings – Laughter lets you fly… but only as long as someone else is crying nearby
+3. The Envy Mirror – Reflects what you desire most—and steals it from whoever owns it
+4. Wrath’s Red Thread – Strike anyone who’s ever angered you—but the thread connects you forever
+5. Fear’s Favorite Shadow – Your shadow acts out your deepest dread when you’re not looking
+6. Love’s Unfinished Symphony – Compose a melody that binds souls—but the last note is always missing
+
+### 6. Feywild’s Absurdity
+1. The Backwards Law – The harder you try to do something, the less likely it is to work
+2. Cat’s Cradle Fate – Weave a destiny from string—but the more precise you are, the more tangled it becomes
+3. The Lost-and-Found Wind – Breeze steals unimportant items, returns them with minor curses
+4. Rule of Three – Third request must be granted, third lie must come true, third step always stumbles
+5. The Ever-Changing Rulebook – Magic follows strict guidelines… which change when least convenient
+6. The Uninvited Guest – Any celebration you host must include someone you’ve wronged—alive or dead
+
+===== Vibes =====
+
+### 1. Whimsical Yet Uncanny
+1. Laughter that echoes a second too long
+2. Trees with bark like polished violin wood
+3. Fruit that tastes like childhood memories
+4. Paths that shift when you blink
+5. Clocks that tick in reverse at midnight
+6. Portraits where the eyes follow you—but a beat too late
+
+### 2. Nature Alive With Intent
+1. Rivers that hum lullabies in a forgotten tongue
+2. Flowers that bloom only for those who don’t pick them
+3. Vines that curl into cursive when no one’s looking
+4. Mushrooms that glow in colors unnamed in mortal tongues
+5. Stones warm to the touch, pulsing like a slow heartbeat
+6. Wind that carries whispers of your deepest secret
+
+### 3. Opulence With a Price
+1. Chandeliers made of frozen tears
+2. Silk gowns that change color with the wearer’s mood
+3. Cutlery that bites back if used rudely
+4. Mirrors that show your face as others see you
+5. Crowns that grow heavier with each lie spoken
+6. Doors that only open if you answer a riddle—or tell one
+
+### 4. Shadows That Dance
+1. Candle flames that burn blue when someone lies
+2. Moonlight that leaves silver footprints on the grass
+3. Shadows that detach and mimic passersby
+4. Dappled sunlight that moves like liquid gold
+5. Lanterns fueled by bottled starlight
+6. A sun that never rises or sets—just lingers in perpetual twilight
+
+### 5. Time Out of Joint
+1. Pocket watches filled with sand from an hourglass that shattered centuries ago
+2. Calendars where holidays appear and vanish at random
+3. Clocks that chime thirteen times at midnight
+4. A ballroom where the dancers never tire—because they’re all ghosts of the same party, forever looping
+5. Books where the endings rewrite themselves
+6. A season that lasts only a day, but feels like a lifetime
+
+### 6. The Language of Objects
+1. Broken toys that weep when abandoned
+2. Quills that write in the ink of the writer’s memories
+3. Keys that fit every lock—but only once
+4. Teacups that refill with whatever the drinker most desires
+5. Hats that whisper advice—but only in rhymes
+6. Shoes that dance on their own when music plays
+
+===== Plot =====
+
+### 1. The Mortal’s Call
+1. [CHILD] discovers a [GLIMMERING PORTAL] hidden in [AN OAK TREE], beckoned by [WHISPERING SONG]
+2. [SKEPTIC HERO] ignores the [FAERIE WARNING], plucking a [CURSED FLOWER] for [LOVE]
+3. [ELDER] recounts the [LEGEND OF THE LOST KING], urging [WANDERER] to [SEEK THE THRONE]
+4. [MUSICIAN] plays a [MELODY OF LONGING], unwittingly summoning a [MISCHIEVOUS SPRITE]
+5. [DREAMER] wakes with [FAE MARKS] on their palms, haunted by [PROPHETIC VISIONS]
+6. [EXILE] is offered a [GOLDEN COMPASS] by a [BLIND SEER], pointing to [THE UNSEELIE COURT]
+
+### 2. Crossing the Threshold
+1. [HERO] steps into the [TWILIGHT GLADE], greeted by a [GRINNING CAT] with [TWO SHADOWS]
+2. [TRICKSTER FAE] demands a [TRUE NAME] in exchange for [SAFE PASSAGE], leaving [HERO] [NAMELESS]
+3. [PARTY] is separated by the [SHIFTING MAZE], each confronted by their [GREATEST REGRET]
+4. [QUEEN’S HERALD] offers a [GILDED INVITATION], hiding the [COST OF ENTRY]
+5. [RIVER SPIRIT] drowns a [SACRIFICIAL TOKEN], revealing the [PATH OF MOONLIGHT]
+6. [SHADOW SELF] emerges from a [POOL OF MEMORY], mirroring [HERO’S] unspoken [DESIRE]
+
+### 3. The Illusion of Wonder
+1. [HERO] attends the [ETERNAL MASQUERADE], dancing until [THEIR HAIR TURNS SILVER]
+2. [KIND-HEARTED BEAST] gifts a [MAP OF THORNS], warning of the [HOLLOW QUEEN’S FEAST]
+3. [INNOCENT] is crowned [MAY QUEEN], unaware the title binds them to [100 YEARS OF SERVITUDE]
+4. [ARTIST] paints a [PORTRAIT OF THEIR SOUL], only for it to [STEP OUT OF THE CANVAS]
+5. [FAE LORD] challenges [HERO] to a [GAME OF MIRRORS], where every loss erases a [MEMORY]
+6. [GLAMOUR] fades, revealing the [TRUE ROT] beneath the [CASTLE’S GOLDEN SPIRES]
+
+### 4. The Shadow’s Bargain
+1. [HERO] strikes a deal with the [LONELY SHADOW KING], trading [THEIR REFLECTION] for [POWER]
+2. [BETRAYER] is revealed as the [TRUE HEIR] to the [THRONE OF THISTLES], sparking [WAR]
+3. [WITCH OF THE WYRD] demands [HERO’S FIRSTBORN TEAR] to brew the [ELIXIR OF CLARITY]
+4. [SENTIENT FOREST] weeps [BLOOD SAP], accusing [HERO] of [BREAKING THE OLD PROMISE]
+5. [MIRROR PRINCE] offers [HERO] a [DAGGER OF SELF], urging them to [CUT AWAY THEIR FEAR]
+6. [THE WILD HUNT] rides forth, claiming [HERO’S GUIDE] as their [PREY]
+
+### 5. The Unraveling
+1. [HERO] drinks from the [WELL OF TRUTHS], vomiting [LIVING BUTTERFLIES]
+2. [CURSE] reaches its peak as [HERO’S SKIN] turns to [BARK], roots anchoring them to [FAERIE]
+3. [LOYAL BEAST] sacrifices its [VOICE] to break the [SILENCE SPELL] on [THE TOWER]
+4. [CLOCKWORK STARLING] reveals the [QUEEN’S TRUE NAME], but its [WINDING KEY] is [ALMOST SPENT]
+5. [HERO] confronts their [SHADOW SELF], who pleads, Let me [LIVE], or we both [PERISH]
+6. [THE MOON] cracks, spilling [TIME] like [LIQUID SILVER] across the [SKY]
+
+### 6. The Crown or the Crucible
+1. [HERO] ascends the [THRONE OF ASHES], offered the [CHOICE]: [RULE] or [SHATTER IT]
+2. [GREAT OAK] burns, releasing [THOUSAND STOLEN SOULS] as [HERO] plays the [LAST NOTE]
+3. [TRICKSTER GOD] returns [HERO’S NAME], but it now [TASTES OF BITTER HONEY]
+4. [PORTAL HOME] appears, but stepping through means [FORGETTING EVERYTHING]
+5. [HERO] plants the [SEED OF MEMORY] in the [MORTAL WORLD], sprouting a [TREE OF WHISPERS]
+6. [EPILOGUE]: [CHILD] finds a [FAE TOY] under their pillow, and the [CYCLE BEGINS ANEW]

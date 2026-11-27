@@ -1,0 +1,653 @@
+====== Witcher ======
+
+The Witcher by Andrzej Sapkowski
+
+===== Roles =====
+
+### 1. Witchers & Monster Hunters
+1. Witcher – School of the Wolf
+2. Witcher – School of the Cat
+3. Witcher – School of the Griffin
+4. Monster Hunter – Non-Witcher
+5. Witch Hunter – Religious Zealot
+6. Bounty Hunter – Human Targets
+
+### 2. Mages & Sorceresses
+1. Court Sorceress – Political Manipulator
+2. Hermit Mage – Ancient Knowledge
+3. Necromancer – Taboo Magic
+4. Hedge Mage – Untrained but Powerful
+5. Alchemist – Potion Specialist
+6. Seer – Prophetic Visions
+
+### 3. Warriors & Soldiers
+1. Kingsguard – Elite Royal Protector
+2. Mercenary – Sellsword
+3. Bandit – Outlaw Fighter
+4. Temerian Infantryman – Loyal Soldier
+5. Nilfgaardian Knight – Black Armor
+6. Skellige Berserker – Fury Warrior
+
+### 4. Rogues & Criminals
+1. Thief – Master Pickpocket
+2. Assassin – Silent Killer
+3. Crime Boss – Underworld Leader
+4. Smuggler – Contraband Specialist
+5. Spy – Double Agent
+6. Pirate – Coastal Raider
+
+### 5. Supernatural Beings
+1. Higher Vampire – Elder Blood
+2. Cursed One – Lycanthrope
+3. Druid – Nature Magic
+4. Doppelgänger – Shape-Shifter
+5. Ghost – Vengeful Spirit
+6. Leshen – Forest Entity
+
+### 6. Civilians & Non-Combatants
+1. Village Elder – Wise Leader
+2. Herbalist – Healing Knowledge
+3. Merchant – Traveling Salesman
+4. Bard – Storyteller/Musician
+5. Peasant – Common Folk
+6. Noble – Aristocratic Elite
+
+===== Ties =====
+
+### 1. Familial Ties
+1. Estranged Sibling – Love buried under old grudges
+2. Adopted Child – Raised by someone not their blood
+3. Lost Parent – Vanished or killed under mysterious circumstances
+4. Black Sheep – Disgraced or exiled from the family
+5. Twisted Kin – A relative who became a monster
+6. Secret Heir – Unknown claim to a throne or legacy
+
+### 2. Romantic Entanglements
+1. Doomed Lovers – Love that cannot last
+2. Ex-Lovers Turned Enemies – Passion curdled into hate
+3. Unrequited Love – One-sided devotion
+4. Political Marriage – Duty over affection
+5. Forbidden Affair – Crossing social or magical boundaries
+6. Love Beyond Death – A ghost, curse, or vow keeps them tied
+
+### 3. Mentors & Protégés
+1. Harsh Teacher – Cruel lessons for survival
+2. Failed Student – Couldn’t live up to expectations
+3. Betrayed Mentor – Taught someone who turned against them
+4. Reluctant Guide – Doesn’t want to teach but must
+5. Dead Master – Now only memories remain
+6. Rival Apprentices – Once peers, now bitter competitors
+
+### 4. Friends & Comrades
+1. War Brothers/Sisters – Survived battles together
+2. Old Drinking Buddy – Shared many nights in taverns
+3. Reluctant Ally – Works together out of necessity
+4. Childhood Friend – Knew them before the world hardened them
+5. Loyal Retainer – Would die for them without question
+6. Jaded Companions – Stuck together by fate, not choice
+
+### 5. Rivalries & Feuds
+1. Sworn Enemy – A vendetta that will never end
+2. Professional Rival – Same trade, constant competition
+3. Former Friend Turned Foe – Trust broken long ago
+4. Cultural Hatred – Hate passed down through generations
+5. One-Sided Obsession – One is consumed by rivalry, the other indifferent
+6. Mutual Respect, Mutual Contempt – Admire each other’s skill, despise their methods
+
+### 6. Supernatural Bonds
+1. Cursed Together – Linked by a shared hex
+2. Fate-Bound – Destiny entwines their paths
+3. Soul Debt – Owed a life or favor to a being of power
+4. Possessed by the Same Spirit – Two hosts, one entity
+5. Magical Contract – A bargain that cannot be broken
+6. Reincarnated Lovers/Enemies – Past lives echo in the present
+
+===== Needs =====
+
+### 1. Survival & Necessity
+1. Cure the Curse – Before the next full moon transforms you
+2. Escape the Hangman – Outrun your past crimes
+3. Find the Last Dose – Of a life-saving elixir
+4. Feed the Village – Before winter starves them
+5. Survive the Hunt – Someone powerful wants you dead
+6. Break the Geas – Before its terms destroy you
+
+### 2. Power & Dominance
+1. Claim the Throne – By blood or deception
+2. Control the Portal – To monopolize interdimensional trade
+3. Master Forbidden Magic – No matter the cost
+4. Unite the Clans – Through war or wedding
+5. Destroy the Witchers – Eradicate their kind forever
+6. Become Immortal – And you’ve found a way
+
+### 3. Revenge & Vendettas
+1. Kill the Witcher – Who slaughtered your family
+2. Burn the Manor – Where your love was betrayed
+3. Hunt the Mage – Who experimented on you
+4. Crush the Guild – That exiled you
+5. Avenge the Massacre – No witnesses will remain
+6. Destroy the Relic – That doomed your bloodline
+
+### 4. Knowledge & Secrets
+1. Decipher the Prophecy – Before it’s too late
+2. Learn Your True Name – Stolen at birth
+3. Map the Unseen World – Where monsters are born
+4. Steal the Sorceress’s Grimoire – At any cost
+5. Uncover Your Origins – Who were your parents?
+6. Solve the Noble’s Murder – The truth will start a war
+
+### 5. Protection & Loyalty
+1. Save the Child – Destined to die at dawn
+2. Guard the Secret – That could burn the Continent
+3. Repay the Debt – Before your creditor comes collecting
+4. Defend the Village – From what comes in the mist
+5. Hide the Fugitive – Even if it dooms you
+6. Preserve the Order – The world isn’t ready for revolution
+
+### 6. Redemption & Legacy
+1. Atone for the Massacre – You led the charge
+2. Free the Cursed Lover – Trapped for centuries
+3. Rebuild the School – Restore the Witchers’ glory
+4. Die with Honor – Before the sickness takes your mind
+5. Create a New Law – To protect the innocent
+6. Write the True History – Before the lies become fact
+
+===== Things =====
+
+### 1. Weapons of Legend
+1. Silver Sword of Lainfan – Glows near monsters, but drains the wielder’s life
+2. Nilfgaardian Sunburst Mace – Each strike leaves a burning brand
+3. Elven Moonbow – Never misses, but only under moonlight
+4. Cursed Dagger of Mettina – Thirsts for blood and can’t be sheathed until it kills
+5. Aedirn War Pike – Said to have slain a dragon
+6. Skellige Storm Axe – Calls thunder with every hit
+
+### 2. Mystical Artifacts
+1. The Obsidian Mirror – Shows the truth, but drives viewers mad
+2. Melitele’s Tear – A gem that heals any wound, but steals memories
+3. The Black Pearl of Cintra – Controls sea currents, sought by pirates
+4. Dragon’s Scale Amulet – Makes the wearer fireproof, but attracts dragons
+5. The Witcher Medallion – Vibrates near magic, but whispers dark secrets
+6. The Eternal Candle – Never burns out, but casts shadows of the dead
+
+### 3. Alchemical Wonders
+1. Phoenix Elixir – Resurrects the drinker—once
+2. Doppler’s Draught – Changes appearance, but each use steals a memory
+3. Basilisk Venom Vial – Kills instantly, but can be used to cure certain curses
+4. Mandrake Cordial – Restores youth, but the user dreams of their death
+5. Wolven Hourglass – Slows time for 60 seconds, but ages the user a year
+6. The Black Blood – Turns a Witcher’s blood into poison for monsters
+
+### 4. Tools & Travel Gear
+1. Sorcerer’s Traveling Trunk – Bigger inside, but occasionally eats items
+2. Dwarven Compass – Points to what the holder desires most
+3. The Raven’s Map – Updates in real-time, but shows only dangerous paths
+4. Cursed Smith’s Hammer – Forges unbreakable blades, but demands a life per weapon
+5. Dryad’s Rope – Never frays, but tightens if you tell a lie while holding it
+6. The Phantom Spyglass – See through walls, but also glimpses into other worlds
+
+### 5. Ships & Vehicles
+1. The Redanian Ghost Ship – Sails without a crew, appears before disasters
+2. Skellige Longboat – Carved with runes to calm storms
+3. Nilfgaardian War Barge – Floating fortress, powered by captive mages
+4. The Flying Freya – Elven airship, lost for centuries
+5. Pirate’s Cursed Cog – Never sinks, but the crew slowly turns to salt
+6. The River Wraith – Ferry that only appears to the doomed
+
+### 6. MacGuffins & Plot Devices
+1. The Elder Blood Vial – Contains the key to unlocking interdimensional travel
+2. The Last Wish Scroll – Holds a Djinn’s unfulfilled promise
+3. The Black Sun Codex – Details a forbidden ritual to control kings
+4. The Witcher Mutagen Recipe – Lost formula to create new Witchers
+5. The Crown of Cintra – Whoever wears it is fated to rule—and die violently
+6. The Unseen Elder’s Ring – Grants command over higher vampires
+
+===== Places =====
+
+### 1. Fortresses & Castles
+1. Kaer Morhen – Crumbling Witcher stronghold in the mountains
+2. Vizima Royal Castle – Seat of Temerian power, full of intrigue
+3. Stygga Citadel – Remote Nilfgaardian prison-fortress
+4. Dol Blathanna – Elven Valley of Flowers now a militarized zone
+5. Castle Carreras – Haunted ruins where nobles duel for honor
+6. Henselt’s War Camp – Mobile Kaedweni command center
+
+### 2. Cities & Urban Sprawl
+1. Novigrad Free City – Den of thieves, zealots, and vice
+2. Oxenfurt – University town with dark secrets in its sewers
+3. Nilfgaard’s Golden City – All marble and propaganda
+4. Cintra’s Ashen Ruins – Lioness’ fallen kingdom
+5. Lan Exeter – Skellige’s largest trading port
+6. Vengerberg – Aedirn capital, sorceress-influenced
+
+### 3. Wilderness & Ruins
+1. The Perdun Hills – Bandit-infested no-man’s land
+2. The Korath Desert – Where madmen go to die
+3. Angren’s Cursed Forests – Leshen territory
+4. The Yaruga Delta – Smugglers’ wetland labyrinth
+5. Mahakam Pass – Dwarven tunnels through the mountains
+6. The Fiery Mountains – Active volcanoes with ancient secrets
+
+### 4. Supernatural Sites
+1. The Tower of the Swallow – Portal-riddled mage’s folly
+2. Fyke Isle – Ghost-haunted plague ruin
+3. The Circle of Elements – Druidic standing stones
+4. Vizima’s Eternal Fire Chapel – Burning heretics by day, cults by night
+5. The Unseen Elder’s Lair – Vampire nest beneath Beauclair
+6. Crookback Bog – Hag-controlled swamp with whispering trees
+
+### 5. Criminal Underworld
+1. The Rosemary & Thyme – Novigrad’s most dangerous tavern
+2. Oxenfurt’s Rat Tunnel Network – Smugglers’ underground city
+3. The Bits – Novigrad’s slum where laws don’t reach
+4. Skelige’s Pirate Cove – Hidden inlet for reaver ships
+5. Temerian Rebel Cache – Forest hideout full of insurgents
+6. The Cat School’s Ruined Keep – Assassins’ abandoned HQ
+
+### 6. Strategic Crossroads
+1. The Pontar River Bridge – Toll station and battlefield
+2. Ard Carraigh – Kaedwen’s northern garrison town
+3. The Sansretour River Mouth – Toussaint’s wine trade lifeline
+4. The Yaruga Crossing – Where armies clash annually
+5. Brenna’s Fields – Site of the legendary battle
+6. The Mahakam Trade Road – Dwarven-engineered, monster-haunted
+
+===== Foes =====
+
+### 1. Humanoid Enemies
+1. Nilfgaardian Black Infantry – Elite shock troops in obsidian armor
+2. Scoia'tael Ambushers – Elven guerillas with poisoned arrows
+3. Temerian Free Company – Disgraced knights turned mercenaries
+4. Witch Hunters – Pyre-builders with silver-tipped flails
+5. Redanian Secret Service – Spies with concealed daggers
+6. Ofieri Mercenaries – Exotic warriors with curved blades
+
+### 2. Cursed Beings
+1. Werewolf Pack – Moon-crazed, regenerating hunters
+2. Bruxa Coven – Siren-like vampires that shatter steel
+3. Leshen – Ancient forest spirit with root-woven flesh
+4. Doppler – Shape-shifter copying your allies' forms
+5. Penitent – Self-flagellating zealots turned monsters
+6. Botchling – Stillborn infant risen as clawed horror
+
+### 3. Bestiary Monsters
+1. Fiend – Three-eyed demon bull that hypnotizes
+2. Kikimora – Swamp-dwelling spider-scorpion hybrid
+3. Rotfiend – Corpse that explodes in necrotic bile
+4. Griffin – Lion-eagle monstrosity that dive-bombs
+5. Foglet – Mist-cloaked amphibious predator
+6. Shaelmaar – Armored rolling death-ball
+
+### 4. Undead Horrors
+1. Wraith of Morhen – Spectral Witcher trainer
+2. Grave Hag – Cannibalistic corpse-eater
+3. Nightwraith – Sickle-wielding harvest spirit
+4. Devourer – Giant that absorbs victims into its flesh
+5. Plague Maiden – Disease spirit in tattered robes
+6. Draugr – Drowned sailor warriors
+
+### 5. Constructs & War Machines
+1. Golem – Animated stone guardian
+2. Nilfgaardian Ballista Crew – Armor-piercing artillery
+3. Dwarven Automaton – Runed metal sentry
+4. Siege Tower – Mobile fortress scaling walls
+5. Cursed Armor – Animated suits with trapped souls
+6. Alchemical Horror – Failed experiment gone berserk
+
+### 6. Elite Forces
+1. Wild Hunt Riders – Spectral elf warriors
+2. Viper School Assassins – Poison-wielding Witcher-killers
+3. Toussaint Knights-Errant – Tournament champions in gilded plate
+4. Skellige Berserkers – Fenris-wolf pelt wearing madmen
+5. Ofieri Mage-Guard – Sand-magic wielding warriors
+6. Order of the Flaming Rose – Zealot paladins with burning swords
+
+===== Sides =====
+
+### 1. Northern Kingdoms
+1. Temeria – Geralt’s adopted home, now fractured
+2. Redania – Spymaster Dijkstra’s web of intrigue
+3. Kaedwen – Rugged north, home to Kaer Morhen
+4. Aedirn – Sorceress-ruled, torn by wars
+5. Kovir & Poviss – Neutral, wealthy, and isolationist
+6. Lyria & Rivia – Small but fiercely independent
+
+### 2. Southern Powers
+1. Nilfgaard – Expansionist empire, civilizing the North
+2. Ofir – Distant desert kingdom, exotic mercenaries
+3. Zerrikania – Warrior women and dragon lore
+4. Hakland – Savage lands beyond Nilfgaard’s reach
+5. Metinna – Rebellious province with a vampire problem
+6. Nazair – Former slave-state, now imperial pawn
+
+### 3. Nonhuman & Outcast Factions
+1. Scoia’tael – Elven guerrilla fighters
+2. Mahakam Dwarves – Stoic mountain holds
+3. Vran Exiles – Winged warriors seeking a homeland
+4. Witcher Schools – Wolf, Cat, Griffin – remnants clinging to purpose
+5. Free Elven Colonies – Hidden villages in deep forests
+6. The Blackbloods – Half-elves turned crime lords
+
+### 4. Magical & Arcane Orders
+1. The Lodge of Sorceresses – Puppeteers of kings
+2. Banished Mages – Exiled for forbidden arts
+3. Druids of Caed Myrkvid – Old Faith practitioners
+4. Alchemists’ Guild – Poisoners and healers for hire
+5. The Order of the Flaming Rose – Zealots with pyres
+6. Cursed Bloodlines – Families hiding magical taints
+
+### 5. Criminal Underworlds
+1. Novigrad Thieves’ Guild – Cutpurses to kingpins
+2. Viper School Assassins – Witcher-killers for hire
+3. Skellige Pirates – Reavers with clan loyalties
+4. The Rats – Child-gang turned revolutionaries
+5. Redanian Secret Service – Dijkstra’s legal criminals
+6. The Salamandra – Monster-organ traffickers
+
+### 6. Supernatural Forces
+1. The Wild Hunt – Spectral invaders from another world
+2. Higher Vampires – Ancient, plotting their own games
+3. Leshy Cultists – Forest-worshippers feeding sacrifices
+4. The Unseen Elder’s Brood – Vampires ruling in shadow
+5. Cursed Ones’ Rebellion – Lycanthropes fighting for rights
+6. The Draugir Alliance – Drowned dead serving a sea wraith
+
+===== Twists =====
+
+### 1. Betrayals & Reveals
+1. I Know What You Are – Someone exposes a hidden monster/curse
+2. The Doppelgänger Swap – An ally was replaced days/hours ago
+3. Bounty Suddenly Triples – New parties want the target alive/dead
+4. The Contract Was Fake – The real employer has darker motives
+5. We Served Together At... – Enemy recognizes you from past battles
+6. Blood Oath Triggered – An old vow forces you to act against your interests
+
+### 2. Sudden Disasters
+1. Monster Stampede – Drawn by blood/battle/something you’re carrying
+2. Sorcerous Backfire – A spell goes catastrophically wrong
+3. The Bridge is Out – Flood/fire/sabotage blocks escape
+4. Plague Quarantine – Doors barred, guards shoot escapees
+5. Assassin’s Mistake – They kill the wrong target—now it’s your problem
+6. The Beer is Poisoned – And half the tavern just collapsed
+
+### 3. Shifting Alliances
+1. Join or Die Ultimatum – The enemy offers a terrible choice
+2. Common Enemy Emerges – Forces bitter rivals to cooperate
+3. The Third Party Arrives – Mercenaries/wild hunt/monsters crash the scene
+4. He Was My Brother – A victim’s kin joins the hunt against you
+5. Religious Fanatics Intervene – Declare the conflict heresy
+6. Mage’s Gambit – A sorcerer manipulates both sides
+
+### 4. Cursed Complications
+1. Geas Takes Effect – Magical compulsion forces action
+2. The Silver Sword Breaks – Mid-fight against a monster
+3. You’ve Been Marked – A vengeful spirit now follows you
+4. Doppler’s Gift – You wake up in someone else’s body
+5. The Potion is Addictive – And you’re out of doses
+6. Language Curse – You can only speak in lies/riddles/eldritch tongues
+
+### 5. Moral Quandaries
+1. Innocent Shield – Enemy hides behind noncombatants
+2. Kill Me, You’ll Doom Them – Victim’s death triggers a curse
+3. The Greater Evil – Stopping one horror unleashes another
+4. Child Witness – They saw everything—what now?
+5. Last Dose Dilemma – Only enough medicine for one person
+6. The Bread or the Blade – Feed starving villagers or arm rebels?
+
+### 6. Cosmic Irony
+1. The Prophecy Misread – You fulfilled it by accident
+2. Right Weapon, Wrong Foe – Your prep was perfect… for a different enemy
+3. The Priceless Relic – Is just a cheap fake… but who swapped it?
+4. Dead Man’s Vengeance – A ghost holds you to a promise you never made
+5. The Cure is Worse – The ritual works… but demands a new sacrifice
+6. I Lied About the Reward – The coin pouch is full of nails/ashes/teeth
+
+===== Ships =====
+
+### 1. Naval Vessels
+1. Skellige Longship – Dragon-prowed raider with blood-red sails
+2. Nilfgaardian War Galley – Slave-rowed, with spiked rams
+3. Novigrad Trade Cog – Fat-bellied merchant ship hiding contraband
+4. Pirate’s Karve – Black-sailed with a crew of exiles
+5. Elven Swan Ship – Moonlit vessel that never casts a shadow
+6. The Flying Freya – Cursed ship that sails on fog
+
+### 2. Land Vehicles
+1. Oxenfurt Caravan – Scholar’s wagon with hidden compartments
+2. Nilfgaardian Supply Train – Heavy-laden, guarded by assassins
+3. Dwarven Steam Wagon – Clanking, coal-fueled monstrosity
+4. Nomad’s Covered Wagon – Painted with wardings against evil
+5. Siege Tower – Rolling death-trap for castle assaults
+6. Scoia’tael Ambush Cart – False-bottomed for guerrilla weapons
+
+### 3. Mounts & Beasts of Burden
+1. Nilfgaardian Destrier – Jet-black warhorse trained to kill
+2. Kaedweni Elk – Giant-antlered, surefooted in snow
+3. Zerrikanian Zebra – Striped and temperamental
+4. Witcher’s Roach – Unremarkable but always turns up
+5. Mahakam Goat – Surefooted in mountain passes
+6. Cursed Steed – Never tires, but drinks blood
+
+### 4. Supernatural Conveyances
+1. Wild Hunt Naglfar – Bone ship sailing between worlds
+2. Leshen’s Root-Stag – Living wood and antler construct
+3. Vampire’s Mist Coach – Phantom horses and silent wheels
+4. Djinn’s Wind Skiff – Floats on air, obeys no mortal
+5. Doppler’s Shadow Mare – Takes the form of rider’s fear
+6. Hag’s Living Hut – Chicken-legged and ill-tempered
+
+### 5. Tactical Vehicles
+1. Ballista Wagon – Mobile artillery for monster hunts
+2. Temerian Armored Litter – Noble transport with arrow slits
+3. Ofieri Sand Skimmer – Sails on dunes like water
+4. Alchemist’s Poison Cart – Leaks toxic fumes when raided
+5. Witcher’s Gear Travois – Pulled by a grudging mule
+6. Bard’s Rolling Tavern – Endless ale, frequent brawls
+
+### 6. Rare & Exotic
+1. Dragonback – Only for those who survive the encounter
+2. Gryphon Saddle – Requires a freshly severed hand to steer
+3. Unicorn – Appears to virgins… or clever liars
+4. Cintran Royal Barge – Sunken treasure now haunted
+5. Kikimora-Drawn Sled – Icy swamp transport
+6. The Toussaint Tourney Chariot – Gilded and garish
+
+===== Folk =====
+
+### 1. Nobility & Ruling Classes
+1. Imperial Aristocracy – Nilfgaard’s scheming elite
+2. Northern Kings & Queens – Petty monarchs constantly at war
+3. Elder Blood Descendants – Those with Lara Dorren’s lineage
+4. Banished Royals – Exiled heirs plotting their return
+5. Sorcerous Advisors – Mages who pull political strings
+6. Landless Knights – Nobles fallen into mercenary work
+
+### 2. Common Folk
+1. Peasant Farmers – Oppressed by taxes and monsters
+2. Free City Burghers – Merchants and artisans climbing socially
+3. Village Elders – Keepers of tradition and local wisdom
+4. Serfs & Bondsmen – Tied to the land, little better than slaves
+5. Refugees & Displaced – Fleeing war or pogroms
+6. Herbalists & Wise Women – Feared as much as they’re needed
+
+### 3. Marginalized & Outcasts
+1. Nonhumans (Dwarves/Elves) – Second-class citizens in human lands
+2. Vrani & Zerrikanians – Exotic outsiders viewed with suspicion
+3. Witchers – Tolerated but never trusted
+4. Dopplers & Cursed Ones – Forced into hiding
+5. Heretics & Apostates – Those who defy the Eternal Fire
+6. Beggars & Lepers – The Continent’s invisible wretched
+
+### 4. Military Orders
+1. Temerian Blue Stripes – Loyal to Foltest’s memory
+2. Nilfgaardian Impera Brigade – The Emperor’s elite guard
+3. Order of the Flaming Rose – Religious fanatic knights
+4. Redanian Secret Service – Dijkstra’s spies and assassins
+5. Scoia’tael Commandos – Nonhuman guerrilla fighters
+6. Free Company Mercenaries – Sellswords with shifting loyalties
+
+### 5. Arcane Societies
+1. Lodge of Sorceresses – Powerful women shaping kingdoms
+2. Banished Mages – Stripped of rank, seeking revenge
+3. Alchemy Guild – Potion-makers and poisoners
+4. Druidic Circles – Keepers of the old nature magic
+5. Viziman Academy Dropouts – Failed students turned charlatans
+6. Cursed Bloodlines – Families with inherited magical afflictions
+
+### 6. Underworld & Criminal Elements
+1. Novigrad Thieves’ Guild – Cutpurses to kingpins
+2. River Pirates – Preying on trade ships
+3. Bandit Kings – Outlaw warlords ruling the wilds
+4. Smugglers’ Networks – Moving everything from dwarven goods to mages
+5. Assassins for Hire – The infamous Cats and others
+6. Cult Leaders – Preying on desperate followers
+
+===== Magic =====
+
+### 1. Witcher Signs
+1. Aard – Telekinetic blast, knocks foes back
+2. Igni – Flaming burst from fingertips
+3. Quen – Protective magical shield
+4. Yrden – Magic trap to slow enemies
+5. Axii – Mind-influencing compulsion
+6. Heliotrop – Rare, deflects magical attacks
+
+### 2. Sorcerous Spells
+1. Illusory Double – Perfect mimicry for 1 hour
+2. Flesh Freeze – Paralyzes target in agony
+3. Dimensional Pocket – Small portal for storage
+4. Memory Scour – Erases recent recollections
+5. Summon Storm – Conjures localized tempest
+6. Glamour – Alters perceived appearance
+
+### 3. Curses & Hexes
+1. Beastblood Plague – Slow transformation into a monster
+2. Weeping Scar – Wound that never heals, always bleeds
+3. Hag’s Bargain – Granted wish with cruel twist
+4. Dancing Death – Victim dances until bones break
+5. Stone Sleep – Petrification at each sunrise
+6. Hunger of the Grave – Can never feel full
+
+### 4. Ritual Magic
+1. Elder Blood Invocation – Channeling ancestral power
+2. Moon Summoning – Forces full moon to rise early
+3. Threshold Ward – Seals a doorway against evil
+4. Heartbinding – Links two people’s lifeforces
+5. Necromantic Pact – Speak with recent dead
+6. Wild Hunt Beacon – Accidentally calls spectral riders
+
+### 5. Alchemical Wonders
+1. Black Blood – Poisonous to vampires who bite you
+2. Cat’s Eye – See perfectly in darkness for 3 hours
+3. Doppler’s Drape – Briefly adopt another’s face
+4. Swallow – Accelerates healing dramatically
+5. Tawny Owl – Magical stamina surge
+6. Wolven Hour – Induces controlled berserker rage
+
+### 6. Geas & Oaths
+1. Sorcerer’s Debt – Unbreakable magical obligation
+2. Knightly Vow – Supernaturally enforced oath
+3. The Last Wish – Djinn-bound destiny
+4. Hanse’s Curse – Must complete task before dying
+5. Silent Tongue – Cannot speak of what you’ve seen
+6. Blood Oath – Break it and your veins ignite
+
+===== Vibes =====
+
+### 1. Weapons & Armor
+1. Witcher Silver Sword – Runed, monster-blood-stained
+2. Blackened Nilfgaardian Plate – Polished, intimidating
+3. Rusty Bandit Dagger – Notched, poorly maintained
+4. Elven Curve Blade – Ancient, elegant, slightly glowing
+5. Skellige Axe – Chipped, wrapped in leather
+6. Temerian Gambeson – Worn, patched, smells of sweat and ale
+
+### 2. Clothing & Garb
+1. Sorceress’s Silk Gown – Low-cut, shimmering with enchantments
+2. Witcher Traveling Gear – Stained leather, lined with wolf fur
+3. Peasant’s Roughspun Tunic – Frayed, mud-splattered
+4. Noble’s Velvet Doublet – Embroidered with a family crest
+5. Druid’s Moss-Covered Robe – Smells of earth and herbs
+6. Pirate’s Salt-Crusted Coat – Faded, smelling of the sea
+
+### 3. Locations & Atmospheres
+1. Haunted Forest – Mist-shrouded, distant howls
+2. Nilfgaardian War Camp – Orderly, black banners snapping in the wind
+3. Village Tavern – Smoky, filled with drunken laughter
+4. Sorcerer’s Tower – Glowing runes, floating books
+5. Battlefield Aftermath – Crows circling, the stench of death
+6. Elven Ruins – Overgrown, faint echoes of the past
+
+### 4. Materials & Textures
+1. Tarnished Silver – Used in amulets, slightly warm to the touch
+2. Blood-Stained Parchment – Cracked ink, old secrets
+3. Blackened Iron – From a cursed forge
+4. Witcher Potion Vials – Glowing faintly, smells toxic
+5. Werewolf Pelt – Coarse, still twitching occasionally
+6. Dimeritium Shackles – Cold, magic-dampening
+
+### 5. Small Telling Details
+1. A Coin with a Lion’s Head – From a forgotten kingdom
+2. A Broken Melitele Pendant – Once blessed, now cracked
+3. A Bloody Handprint – On a tavern door
+4. A Child’s Wooden Toy – Left in the ruins of a burned village
+5. A Love Letter – Half-burned, the ink smudged with tears
+6. A Witcher Medallion – Vibrating faintly near magic
+
+### 6. Aesthetic Vibes
+1. Gritty Medieval Fantasy – Mud, blood, and politics
+2. Melancholic Folklore – Old songs of lost love and war
+3. Gothic Horror – Shadows that move, whispers in the dark
+4. High Sorcery Glamour – Gold, silk, and deadly smiles
+5. Northern Brutalism – Stone keeps, roaring fires, and mead
+6. Elder Blood Mystery – Ancient prophecies, forgotten magic
+
+===== Plot =====
+
+### 1. The Path of White Wolf
+1. [VILLAGE ELDER] hires [WITCHER] to kill [BEAST IN WOODS] - but it's [CURSED NOBLE]
+2. [MERCHANT CARAVAN] attacked by [UNUSUAL NECROPHAGES] - tracks lead to [SECRET LAB]
+3. [DROWNED DEAD] rise near [ABANDONED PORT] - local [PRIEST KNOWS WHY]
+4. [BARON'S DAUGHTER] suffers [STRANGE AFFLICTION] - symptoms match [ANCIENT ELVEN CURSE]
+5. [WITCHER MEDALLION] vibrates near [INNOCENT-LOOKING CHILD] - [ELDER BLOOD MANIFESTING]
+6. [CONTRACT DISPUTE] turns violent when [TOWNSFOLK LYNCH MONSTER] that was [PROTECTING THEM]
+
+### 2. Thorns of Sovereignty
+1. [TEMERIAN SPY] offers [GOLD/FORGOTTEN KNOWLEDGE] to [SABOTAGE NILFGAARDIAN CAMP]
+2. [SORCERESS' PARTY] becomes [DEADLY GAME] when [POLITICAL RIVAL POISONS WINE]
+3. [WITCHER] caught between [SCOIA'TAEL RAID] and [ROYAL DRAGOONS] - neither side takes prisoners
+4. [ARRANGED MARRIAGE] threatens [LOCAL BALANCE] - [GROOM IS DOPPLER]
+5. [BURNING LIBRARY] contains [SINGLE SURVIVING TOME] - [PROPHECY ABOUT WITCHER'S DEATH]
+6. [EXECUTION SQUAD] hunts [NONHUMANS] - leader wears [WITCHER SCHOOL MEDALLION]
+
+### 3. Blood of Elves
+1. [DRUID CIRCLE] performs [FORBIDDEN RITUAL] to [AWAKEN SLEEPING DRAGON]
+2. [CHILD SURVIVOR] from [DESTROYED VILLAGE] shows [SIGNS OF VOYNIKA MUTATION]
+3. [RUINED ELVEN TEMPLE] houses [ARTIFACT] that [REVERSES WITCHER MUTATIONS]
+4. [SORCERESS CONCLAVE] debates [FATE OF CIRI] - factions want to [TRAIN/KILL/STUDY HER]
+5. [WITCHER TRIAL] conducted by [RENEGADE SCHOOL] - subjects [DIE SCREAMING]
+6. [WILD HUNT RIDER] captured - its [ARMOR BEARS FAMILIAR HERALDRY]
+
+### 4. The Tower of Swallows
+1. [CIRI] trains with [DESERT ASSASSINS] - learns [FATAL TECHNIQUE]
+2. [ENEMY INQUISITOR] tortures [REBEL LEADER] for [LOVED-ONES WHEREABOUTS]
+3. [DIMENSION-HOPPING] through [STONE CIRCLE] leaves [PHANTOM SCARS]
+4. [BLOODY BARON'S] men hunt [WITCHER] for [PAST DEBT] - [DAUGHTER'S SOUL AT STAKE]
+5. [SORCERESS SUICIDE PACT] goes wrong - one [BECOMES FROST SPECTER]
+6. [VILEM VON EVEREC] appears with [OFFER] - [GAME OF REAL CHESS]
+
+### 5. Lady of the Lake
+1. [WIZARDS'S LAB] reveals [HORRIFIC EXPERIMENTS] with [ELDER BLOOD]
+2. [CIRI] stands trial before [LODGE OF SORCERESSES] - [DESTINY VS FREE WILL]
+3. [WITCHER SCHOOLS AT WAR] - [CAT SCHOOL] employs [DARK MAGICS]
+4. [LAST WISH] resurfaces - [BARD'S VERSION DIFFERS FROM GERALT'S]
+5. [WILD HUNT ARMADA] crosses into [OUR WORLD] - [SKIES BLEED]
+6. [FINAL BATTLE] at [STILL CASTLE] - [FATE OF TWO WORLDS] hangs in balance
+
+### 6. Season of Storms
+1. [AGING WITCHER] takes [ONE LAST CONTRACT] - target is [HIS OWN MUTATION]
+2. [CIRI'S CHILD] appears with [STRANGE EYES] - [ELDER BLOOD CONTINUES]
+3. [SORCERERS' TOWER] collapses - [MAGIC ITSELF FADING]
+4. [NEW WITCHER SCHOOL] emerges - [ETHICS QUESTIONABLE]
+5. [BARD'S FINAL SONG] tells [ALTERNATE ENDING] where [GERALT LIVES]
+6. [EPILOGUE]: [PEASANT CHILD] kills [MONSTER] with [SILVER BUTTON] - [LEGEND BEGINS ANEW]

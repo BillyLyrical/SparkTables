@@ -1,0 +1,655 @@
+====== US Police ======
+
+An Authentic and Gritty 20th century USA Police Procedural Roleplaying Game 
+
+===== Roles =====
+
+### 1: The Precinct House
+1. Burnt-out Detective
+2. Over-eager Rookie
+3. Desk-bound Sergeant
+4. Cynical Undercover Op
+5. Hard-nosed Captain
+6. Forensic Lab Technician
+
+### 2: The Legal Machine
+1. Ambitious District Attorney
+2. Exhausted Public Defender
+3. High-priced Defense Attorney
+4. No-nonsense Judge
+5. Slick Bail Bondsman
+6. Courtroom Stenographer
+
+### 3: The Street Beat
+1. Beat Cop
+2. Plainclothes Narc
+3. Mounted Patrol Officer
+4. K-9 Handler
+5. Evidence Technician
+6. Police Chaplain
+
+### 4: The Underworld
+1. Small-time Bookie
+2. Career Burglar
+3. Street-level Dealer
+4. Mob Enforcer
+5. Professional Fence
+6. Getaway Driver
+
+### 5: The City Desk
+1. Crime Reporter
+2. Police Radio Dispatcher
+3. Tabloid Photographer
+4. Investigative Journalist
+5. Political Fixer
+6. Corrupt City Official
+
+### 6: The Neighborhood
+1. Professional Snitch
+2. Community Leader
+3. Night Shift Bartender
+4. Private Investigator
+5. Former Convict
+6. Social Worker
+
+===== Ties =====
+
+### 1: Professional Links
+1. Former Academy Roommates
+2. Current Patrol Partners
+3. Mentor - Protégé Relationship
+4. Internal Affairs Investigation
+5. Shared Commendation Medal
+6. Mutual Career Rivalry
+
+### 2: Debt and Obligation
+1. Unpaid Gambling Debt
+2. Life-saving Favour Owed
+3. Financial Support Source
+4. Blackmail Material Held
+5. Secret Bribe Recipient
+6. Cover-up Co-conspirator
+
+### 3: Personal History
+1. Childhood Best Friends
+2. Ex-Spouse or Lover
+3. Estranged Family Member
+4. High School Sweethearts
+5. Distant Blood Relative
+6. Neighbourhood Growing Pains
+
+### 4: The Street Connection
+1. Trusted Confidential Informant
+2. Reliable "Street" Source
+3. Former Arresting Officer
+4. Friendly Shop Owner
+5. Protection Racket Victim
+6. Parole Officer Oversight
+
+### 5: Shared Scars
+1. Surviving Same Shootout
+2. Shared Military Service
+3. Department Scandal Survivors
+4. Witnessed Partner's Death
+5. Undercover Mission Fallout
+6. Wrongful Conviction Bond
+
+### 6: Community Ties
+1. Religious Congregation Members
+2. Local Pub Regulars
+3. Political Party Allies
+4. Same Social Club
+5. Sports Team Teammates
+6. Volunteer Group Peers
+
+===== Needs =====
+
+### 1: The Badge
+1. Uphold Lawful Order
+2. Clean Up Streets
+3. Protect The Innocent
+4. Earn Gold Shield
+5. Clear Clearance Rate
+6. Close Cold Cases
+
+### 2: Personal Survival
+1. Reach Full Pension
+2. Avoid Internal Affairs
+3. Pay Off Debts
+4. Keep Family Safe
+5. Hide Dirty Secret
+6. Escape The City
+
+### 3: Power and Status
+1. Oust Current Leadership
+2. Gain Political Leverage
+3. Control Local Territory
+4. Build Media Profile
+5. Secure Early Promotion
+6. Command Respect/Fear
+
+### 4: Justice and Revenge
+1. Avenge Fallen Partner
+2. Take Down Kingpin
+3. Expose Department Corruption
+4. Right Wrongful Conviction
+5. Find Missing Person
+6. Settle Old Grudge
+
+### 5: The Daily Grind
+1. Supplement Low Income
+2. Prove Worthiness Daily
+3. Maintain Status Quo
+4. Secure Reliable Intel
+5. Buy Local Silence
+6. Win Precinct Approval
+
+### 6: Moral Turmoil
+1. Redeem Past Sins
+2. Protect Personal Informant
+3. Find True Purpose
+4. Break The Cycle
+5. Seek Public Forgiveness
+6. Challenge Systemic Bias
+
+===== Things =====
+
+### 1: Tools of the Trade
+1. Standard Issue Revolver
+2. Heavy Steel Handcuffs
+3. Scratched Leather Notepad
+4. High-Powered Flashlight
+5. Bulky Walkie-Talkie
+6. Fingerprint Dusting Kit
+
+### 2: Incriminating Evidence
+1. Bloody Pocket Knife
+2. Unmarked Manila Envelope
+3. Missing Ledger Book
+4. Illicit Audio Tape
+5. Stolen Diamond Necklace
+6. Spent Shell Casing
+
+### 3: Personal Effects
+1. Tarnished Silver Lighter
+2. Hip Flask - Bourbon
+3. Frayed Family Photograph
+4. Lucky Poker Chip
+5. Gold Pocket Watch
+6. Half-Empty Pill Bottle
+
+### 4: Street Contraband
+1. Bricks of Heroin
+2. Illegal Numbers Slip
+3. Sawed-off Shotgun
+4. Counterfeit Bill Stack
+5. Weighted Leather Blackjack
+6. Lockpick Tension Wrench
+
+### 5: Institutional Assets
+1. Master Key Ring
+2. Confidential Personnel File
+3. Signed Search Warrant
+4. Impounded Getaway Car
+5. Precinct Duty Roster
+6. Surveillance Camera Film
+
+### 6: The MacGuffins
+1. Encrypted Microfilm Strip
+2. Key to Locker
+3. Political Blackmail Photo
+4. Blood-Stained Payoff Map
+5. Untraceable Burner Phone
+6. Missing Murder Weapon
+
+===== Places =====
+
+### 1: Official Sanctuaries
+1. Fluorescent-lit Squad Room
+2. Smoke-stained Interrogation Suite
+3. Echoing Courthouse Hallway
+4. Sterile Morgue Basement
+5. Crowded Precinct Lockup
+6. Secure Evidence Locker
+
+### 2: Domestic Fronts
+1. Cramped Studio Apartment
+2. Suburban Split-level Home
+3. Run-down Residential Hotel
+4. Leafy Public Park
+5. Dilapidated Tenement Block
+6. High-rise Luxury Penthouse
+
+### 3: The Night Shift
+1. Smoke-filled Jazz Club
+2. Neon-lit All-night Diner
+3. Windowless Backroom Bar
+4. Underground Gambling Den
+5. Seedy 24-hour Cinema
+6. Waterfront Dive Bar
+
+### 4: Industrial Shadows
+1. Abandoned Meat-packing Plant
+2. Rusty Shipping Container
+3. Clanging Auto Garage
+4. Derelict Subway Tunnel
+5. Overgrown Railway Siding
+6. Windswept Construction Site
+
+### 5: Civic Spaces
+1. Grand Central Terminal
+2. Marble City Hall
+3. Dust-choked Public Library
+4. Catholic Parish Church
+5. Fog-shrouded Harbor Pier
+6. Bustling Hospital Ward
+
+### 6: Criminal Strongholds
+1. Fortified Social Club
+2. Heavily Guarded Warehouse
+3. Remote Hunting Cabin
+4. Suburban Safe House
+5. Hidden Basement Distillery
+6. Posh Private Vineyard
+
+===== Foes =====
+
+### 1: Organized Muscle
+1. Stone-faced Bodyguard
+2. Greasy Mob Soldier
+3. Street Gang Enforcer
+4. Hired Union Thug
+5. Professional Hitman
+6. Club Bouncer
+
+### 2: Corrupt Authorities
+1. Shakedown Cop
+2. Bought Off Inspector
+3. Vigilante Patrolman
+4. Dirty Vice Detective
+5. Arrogant Federal Agent
+6. Armed Security Guard
+
+### 3: The Desperate
+1. Twitchy Junkie
+2. Corner Lookout
+3. Panicked Stick-up Kid
+4. Disgruntled Ex-Employee
+5. Angry Protest Leader
+6. Debt-ridden Gambler
+
+### 4: Specialized Threats
+1. Expert Sharpshooter
+2. Silent Knife Specialist
+3. Martial Arts Instructor
+4. Ex-Military Mercenary
+5. Crazed Pyromaniac
+6. Lethal Femme Fatale
+
+### 5: The System's Teeth
+1. Aggressive Process Server
+2. Hard-nosed Bailiff
+3. Prison Yard Kingpin
+4. Relentless Bounty Hunter
+5. Ruthless Political Fixer
+6. Intimidating Loan Shark
+
+### 6: Street Elements
+1. Hostile Homeless Squatter
+2. Rabid Guard Dog
+3. Armed Store Owner
+4. Vigilante Neighborhood Watch
+5. Underworld Courier
+6. Belligerent Drunk
+
+===== Sides =====
+
+### 1: The Old Guard
+1. Irish Mob Syndicate
+2. Italian Crime Family
+3. Jewish Gambling Ring
+4. Waterfront Labour Union
+5. Fraternal Police Order
+6. Backroom Political Machine
+
+### 2: The New Wave
+1. Cartel Supply Chain
+2. Street Level Gang
+3. Motorcycle Outlaw Club
+4. Student Activist Cell
+5. Militant Survivalist Group
+6. Counter-Culture Commune
+
+### 3: The Brass
+1. Mayor's Task Force
+2. Internal Affairs Bureau
+3. Federal Bureau Agents
+4. District Attorney's Office
+5. State Police Command
+6. City Council Caucus
+
+### 4: The Shadow Brokers
+1. Corporate Board Members
+2. High-Society Social Club
+3. Secret Masonic Lodge
+4. Intelligence Agency Front
+5. Real Estate Syndicate
+6. Private Security Firm
+
+### 5: The Neighborhoods
+1. Tenants' Rights Association
+2. Church Vestry Board
+3. Vigilante Watch Group
+4. Local Business Alliance
+5. Immigrant Aid Society
+6. Veteran's Legion Post
+
+### 6: The Outsiders
+1. Tabloid News Syndicate
+2. Independent Truckers' Guild
+3. Underground Press Collective
+4. Mercenary Solo Operatives
+5. Displaced Migrant Camp
+6. Rival City Faction
+
+===== Twists =====
+
+### 1: Identity Flips
+1. Informant is Undercover
+2. Partner is Dirty
+3. Victim is Perpetrator
+4. Witness is Dead
+5. Relative is Involved
+6. Enemy is Brother
+
+### 2: Evidence Shifts
+1. Murder Weapon Planted
+2. Alibi is Fabricated
+3. Prints don't Match
+4. Ledger is Coded
+5. Tape is Looped
+6. Blood is Animal
+
+### 3: The Big Picture
+1. Frame-up from Above
+2. Case is Distraction
+3. Orders are Fake
+4. Money is Counterfeit
+5. Target is Protected
+6. Crime hasn't Happened
+
+### 4: Hidden Links
+1. Mayor is Related
+2. Mob funds Police
+3. Rivals are Partners
+4. Victim knew Killer
+5. Witness is Blackmailing
+6. Evidence was Stolen
+
+### 5: Sudden Escalation
+1. Hitman Arrives Now
+2. Building is Rigged
+3. Reinforcements are Bought
+4. Witness changes Story
+5. Warrant is Rescinded
+6. Hostage has Gun
+
+### 6: The Cold Truth
+1. Suicide was Murder
+2. Hero is Villain
+3. Innocent is Guilty
+4. Case already Closed
+5. Truth ruins City
+6. Justice is Impossible
+
+===== Rides =====
+
+### 1: Department Wheels
+1. Black-white Patrol Cruiser
+2. Unmarked Sedan Sleeper
+3. Armoured SWAT Van
+4. Heavy Precinct Wagon
+5. High-speed Interceptor
+6. Rugged Police Jeep
+
+### 2: Civil Servant Transit
+1. Yellow Checker Cab
+2. Rusted City Bus
+3. Grimy Subway Train
+4. Municipal Garbage Truck
+5. Stained Medical Ambulance
+6. Official Mayoral Limo
+
+### 3: The Underworld Fleet
+1. High-end European Coupe
+2. Souped-up Muscle Car
+3. Tinted Executive SUV
+4. Stolen Delivery Truck
+5. Stripped-down Getaway Beater
+6. Chrome Heavy Chopper
+
+### 4: Working Class Iron
+1. Battered Pickup Truck
+2. Faded Family Station-wagon
+3. Smoke-belching Diesel Semi
+4. Reliable Commuter Compact
+5. Boxy Courier Van
+6. Rusting Flatbed Hauler
+
+### 5: Specialized Transport
+1. Police Harbour Launch
+2. Twin-engine Prop Plane
+3. News Division Helicopter
+4. Industrial Cargo Barge
+5. Armoured Payday Truck
+6. Vintage Steam Locomotive
+
+### 6: Street Mobility
+1. Scuffed Messenger Bicycle
+2. Greasy Pizza Moped
+3. Maintenance Utility Cart
+4. Clattering Tow Truck
+5. Heavy Construction Excavator
+6. Classic Plectrum Motorcycle
+
+===== Politics =====
+
+### 1: Civic Ideologies
+1. Law and Order
+2. Civil Rights Reform
+3. Social Safety Net
+4. Anti-Corruption Crusade
+5. Urban Renewal Project
+6. Workers' Rights Strike
+
+### 2: Social Movements
+1. Pro-Temperance League
+2. Radical Student Protest
+3. Anti-War Demonstration
+4. Neighbourhood Watch Initiative
+5. Tenants' Union Boycott
+6. Veteran Outreach Group
+
+### 3: Fashion and Style
+1. Sharp Tailored Suits
+2. Grimy Working Overalls
+3. Counter-culture Denim
+4. Formal Military Uniforms
+5. High-fashion Silk Gowns
+6. Leather Biker Jackets
+
+### 4: Philosophical Slants
+1. Hard-boiled Nihilism
+2. Strict Moral Absolutism
+3. Pragmatic Street Justice
+4. Fatalistic Bureaucratic Apathy
+5. Idealistic Public Service
+6. Cynical Corporate Greed
+
+### 5: Hidden Agendas
+1. Real Estate Land-grab
+2. Systematic Voter Suppression
+3. Union Racketeering Plot
+4. Police Budget Reallocation
+5. Judicial Appointment Bribery
+6. Media Smear Campaign
+
+### 6: Cultural Trends
+1. Tabloid Sensationalism
+2. Post-war Consumerism
+3. Underground Jazz Scene
+4. Suburban Flight Panic
+5. Occultist Spiritualism
+6. Hard-hitting Investigative Gonzo
+
+===== Vibes =====
+
+### 1: Sensory Grime
+1. Stale Cigarette Smoke
+2. Cold Pizza Grease
+3. Cheap Bourbon Breath
+4. Damp Wool Smell
+5. Burnt Coffee Aroma
+6. Industrial Solvent Reek
+
+### 2: Textures and Materials
+1. Scratched Linoleum Floors
+2. Peeling Lead Paint
+3. Rusted Corrugated Iron
+4. Cracked Vinyl Seating
+5. Polished Brass Railings
+6. Gritty Concrete Dust
+
+### 3: Lighting and Vision
+1. Flickering Fluorescent Tubes
+2. Harsh Desk Lamps
+3. Blinking Neon Signs
+4. Rain-slicked Asphalt Reflections
+5. Long Morning Shadows
+6. High-beam Headlight Glare
+
+### 4: Audio Backdrop
+1. Distant Siren Wails
+2. Clattering Typewriter Keys
+3. Muffled Radio Chatter
+4. Constant City Hum
+5. Squealing Brake Pads
+6. Rhythmic Fog Horns
+
+### 5: Visual Clutter
+1. Overflowing Glass Ashtrays
+2. Yellowing Newspaper Stacks
+3. Tangled Telephone Cords
+4. Coffee-stained Evidence Files
+5. Frayed Reward Posters
+6. Shattered Glass Fragments
+
+### 6: Atmospheric Weather
+1. Persistent Gray Drizzle
+2. Choking Summer Humidity
+3. Bone-chilling Winter Wind
+4. Swirling Trash Eddies
+5. Thick Morning Fog
+6. Sudden Thunderstorm Deluge
+
+===== Events =====
+
+### 1: Political Shocks
+1. Mayor Arrested Mid-Speech
+2. Governor Declares Emergency
+3. City Hall Bombing
+4. Scandalous Election Recount
+5. Landmark Civil Reform
+6. State Of Emergency
+
+### 2: Civil Unrest
+1. Massive Labour Strike
+2. Violent Street Riot
+3. University Student Siege
+4. Anti-Corruption Protest
+5. Precinct Blockade Strike
+6. Curfew Defiance March
+
+### 3: Public Disasters
+1. Bridge Structural Collapse
+2. Tenement Fire Inferno
+3. Subway Tunnel Flood
+4. Chemical Plant Leak
+5. Great City Blackout
+6. Hospital Power Failure
+
+### 4: Underworld Wars
+1. Syndicate Leadership Vacuum
+2. Waterfront Turf War
+3. Drive-by Shooting Spree
+4. Mob Peace Summit
+5. High-Profile Witness Execution
+6. Federal Racketeering Sweep
+
+### 5: The System Fails
+1. Department-wide Budget Freeze
+2. Mass Police Resignation
+3. Prison Breakout Chaos
+4. Judicial Bribery Scandal
+5. Evidence Room Heist
+6. National Guard Deployment
+
+### 6: Global Impact
+1. Foreign War Draft
+2. High-Level Spy Exposure
+3. Military Base Lockdown
+4. Returning Veteran Tensions
+5. International Trade Embargo
+6. Strategic Resource Shortage
+
+===== Plot =====
+
+### 1: The Incident (The Opening Hook)
+1. [VICTIM] is found at [GRITTY LOCATION] with [CRITICAL CLUE].
+2. [OFFICER] responds to [ROUTINE CALL] which escalates into [VIOLENCE].
+3. [CLIENT] hires [PROTAGONIST] to recover [STOLEN ITEM] from [FACTION].
+4. [HEIST] goes wrong at [PLACE], leaving [UNINTENDED CONSEQUENCE].
+5. [SNITCH] contacts [OFFICER] regarding [HIGH-LEVEL CONSPIRACY] involving [BRASS].
+6. [OLD FLAME] reappears at [LOCATION] seeking help with [DANGEROUS DEBT].
+
+### 2: The Investigation (Legwork and Leads)
+1. [WITNESS] refuses to talk until [PROTAGONIST] provides [BRIBES/FAVOURS].
+2. [PROTAGONIST] shakes down [STREET FOE] to learn the location of [HIDEOUT].
+3. [LEAD] takes [OFFICER] to [NIGHT SHIFT LOCATION], revealing a link to [POLITICAL PLOT].
+4. [FORENSICS] reveals that [ITEM] is actually [TWISTED REVELATION].
+5. [PROTAGONIST] conducts surveillance on [TARGET], witnessing a meeting with [SURPRISE ALLY].
+6. [PAPER TRAIL] leads from [INCIDENT] directly to the door of [POWERFUL FIGURE].
+
+### 3: The Heat (Pressure and Escalation)
+1. [INTERNAL AFFAIRS] begins investigating [OFFICER] to halt the [INVESTIGATION].
+2. [FOE] sends [ORGANISED MUSCLE] to [HOME/HIDEOUT] as a "warning".
+3. [KEY WITNESS] is silenced by [HITMAN] before [PROTAGONIST] can secure [TESTIMONY].
+4. [BRASS] demands [PROTAGONIST] drop [CASE] due to [POLITICAL PRESSURE].
+5. [PROTAGONIST] is framed for [CRIME] and must go [UNDERGROUND].
+6. [FACTION] declares war on [RIVAL], turning [STREETS] into a [BATTLEGROUND].
+
+### 4: The Turning Point (The Shift in Stakes)
+1. [TRUSTED ALLY] is revealed to be working for [OPPOSING SIDE].
+2. [PROTAGONIST] discovers that [VICTIM] was actually [HIDDEN IDENTITY].
+3. [EVIDENCE] is stolen from [SECURE LOCATION] by [INSIDE MAN].
+4. [NEW INFORMATION] proves that [INNOCENT PARTY] is being set up for [INCIDENT].
+5. [PROTAGONIST] is forced to make a deal with [ENEMY] to stop [GREATER THREAT].
+6. [PERSONAL BOND] is threatened when [BONDED PERSON] is taken [HOSTAGE].
+
+### 5: The Confrontation (The Climax)
+1. [PROTAGONIST] corners [FOE] at [INDUSTRIAL SHADOWS] for a final [STANDOFF].
+2. [OFFICER] raids [STRONGHOLD] to prevent [MAJOR EVENT] from occurring.
+3. [PROTAGONIST] interrupts [MEETING] to expose [CORRUPT OFFICIAL] to [MEDIA].
+4. [CHASE] through [CITY LOCATION] ends in a crash involving [VEHICLE].
+5. [PROTAGONIST] must choose between [LAW/DUTY] and [PERSONAL REVENGE] at [GUNPOINT].
+6. [FACTION LEADER] is betrayed by [MINION] during the final [NEGOTIATION].
+
+### 6: The Fallout (The Bitter End)
+1. [CRIME] is solved, but [POWERFUL FIGURE] remains [UNTOUCHABLE].
+2. [PROTAGONIST] earns [PROMOTION/REWARD] but loses [PERSONAL TIE].
+3. [CASE] is closed and buried by [SYSTEM] to prevent [PUBLIC SCANDAL].
+4. [OFFICER] hands in [BADGE] after witnessing [SYSTEMIC FAILURE].
+5. [FOE] is dead, but [NEW THREAT] rises to take over [TERRITORY].
+6. [PROTAGONIST] sits alone at [NIGHT SHIFT LOCATION], haunted by [PAST SINS].
+
+

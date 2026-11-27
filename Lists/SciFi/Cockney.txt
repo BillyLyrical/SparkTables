@@ -1,0 +1,653 @@
+====== Cockney ======
+
+Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Snatch in SPAAAACE!!
+
+===== Roles =====
+
+### 1. The Hardened Geezers
+1. The Grizzled Space Sarge – Seen it all, done it all, still packs a plasma-fist
+2. The Ex-Con Starduster – Just out of prison, back on the grift
+3. The Meathead Merc – All muscle, no subtlety, loves a scrap
+4. The Cybernetic Yardie – Half-machine, full menace, Jamaican-Brit accent
+5. The Pub Landlord Turned Smuggler – Runs a dodgy orbital boozer, deals in black-market hooch
+6. The Retired Hitman – One last job... again
+
+### 2. The Dodgy Dealers
+1. The Martian Fence – Buys anything, no questions – but lies
+2. The Nano-Tech Bookie – Takes bets on illegal robot fights
+3. The Clone-Peddler – Fresh bodies, no questions, guv
+4. The Hyperfuel Hustler – Sells diluted warp-core juice
+5. The Alien Pawnbroker – I’ll give ya 50 creds for that plasma-blade, take it or leave it
+6. The Black-Market Cyberdoc – I can replace your arm, but it might be from a dead bloke
+
+### 3. The Femme Fatales & Schemers
+1. The Ex-Military Hacker – Can crack any system, for a price
+2. The Smuggler Queen – Runs the biggest racket this side of Saturn
+3. The Augmented Femme Fatale – Half-synth, all trouble
+4. The Undercover Cop (Maybe?) – No one’s sure whose side she’s on
+5. The Disgraced Aristocrat – Fallen from high society, now hustling in the gutter
+6. The Psychic Con-Artist – I saw your future… pay me or it gets worse
+
+### 4. The Mad Scientists & Techies
+1. The Junk-Yard Inventor – Builds lethal gadgets from scrap
+2. The Rogue AI Whisperer – Talks to machines, they talk back – badly
+3. The Biohacker – I can make you stronger… might grow an extra eye though
+4. The Time-Tinkering Drunk – Claims he can bend time, usually just bends reality
+5. The Cyber-Psycho Surgeon – I don’t need anesthesia, do you?
+6. The Doomsday Prophet – Keeps building world-ending devices by accident
+
+### 5. The Wildcards
+1. The Mutant Bare-Knuckle Brawler – Fights in zero-G pit rings
+2. The Alien Ex-Cop – Fired for excessive force – xenomorph-style
+3. The Ghost in the Machine – A dead hacker living in the net
+4. The Drug-Fuelled Prophet – Sees the future… or just really good hallucinations
+5. The Sentient Weapon – A gun that talks – and judges you
+6. The Dimension-Hopping Thief – This isn’t even my original universe, mate
+
+### 6. The Law &
+1. The Corrupt Space DCI – Takes bribes but still gets results
+2. The By-The-Book Rookie – Too clean for this world
+3. The Undercover Gangster (Who Forgot He’s Undercover) – Wait, I’m a cop?
+4. The Vigilante Ex-Detective – The law won’t do it? I will
+5. The Alien Interpol Agent – Doesn’t understand human crime – or humour
+6. The Psychic Interrogator – I already know you’re lying
+
+===== Ties =====
+
+### 1. Blood & Broken Promises
+1. Estranged Sibling Rivalry – One’s a cop, one’s a crook, both hate mum’s new clone husband
+2. The Black Sheep Uncle – Does import/export– 100% illegal
+3. The Ex-Wife Who Knows Too Much – Runs a rival gang now
+4. The Adopted Alien Kid – Street-smart, doesn’t understand human sarcasm
+5. The Deadbeat Dad – Owes money to everyone, including the AI loan sharks
+6. The Overbearing Nan – Calls weekly to ask when you’ll get a proper job– like interstellar piracy
+
+### 2. The Old Crew
+1. The One Who Got Away – Left the life, changed their face, still gets dragged back in
+2. The Loose Cannon – Unpredictable, violent, weirdly loyal
+3. The Traitor (Allegedly) – No proof, just vibes
+4. The One Who Took the Fall – Did five years in a lunar prison, never ratted
+5. The Newbie – Too eager, too dumb, might not last the week
+6. The Ghost of the Crew – Presumed dead, might not be
+
+### 3. Cops & Criminals
+1. The Bent Copper – On the take, but only from respectablecrooks
+2. The By-The-Book Detective – Hates you, but hates corruption more
+3. The Informant – A snitch, but useful – for now
+4. The Undercover Op – Getting too into the role
+5. The Retired Legend – Now runs a pub, still knows where the bodies are buried
+6. The Rookie Who Idolises You – Tragic, really
+
+### 4. Love & Other Disasters
+1. The Ex Who Runs a Rival Gang – It’s complicated
+2. The One-Night Stand Who Stole Your Ship – Still bitter
+3. The Hopeless Romantic – Believes in one last joband clean slates
+4. The Marriage of Convenience – Tax benefits, shared enemies, zero love
+5. The AI Paramour – It’s not weird, they’re sentient!
+6. The Mutual Hate-Sex Dynamic – You’d kill each other if the sex wasn’t so good
+
+### 5. The Professional Network
+1. The Fixer – Need a fake ID, a clean gun, or a kidney? They know a guy
+2. The Reluctant Partner – Only in it because of blackmail/debt/bad luck
+3. The Rival Crew – Same trade, different postcode, constant turf wars
+4. The Corporate Suit – All deals come with fine print – and trackers
+5. The Independent Contractor – Works for anyone, loyal to none
+6. The Legendary Mentor – Retired, drunk, full of terrible advice
+
+### 6. The Wildcards
+1. The Sentient Weapon Bond – I don’t need you… but I like you
+2. The Alien Blood Oath – No human understands it, but breaking it is bad
+3. The Shared Near-Death Experience – Remember that time we almost got spaced?
+4. The Unwilling Symbiosis – You host their parasite, they keep you alive
+5. The Rival Turned Reluctant Ally – Still don’t trust them
+6. The Ghost of Your Best Mate – Either a hallucination or actually haunting you
+
+===== Needs =====
+
+### 1. Cold Hard Cash
+1. Pay Off the Debt – Owed to a gangster, a casino, or a very angry AI
+2. One Last Big Score – Retire rich – or die trying
+3. Stolen Inheritance – Someone’s sitting on your rightful creds
+4. Get Off This Rock – Need a ship, fake ID, and enough dough to disappear
+5. Buy Your Freedom – From indentured servitude, a crime syndicate, or a sentient gambling machine
+6. Outbid the Competition – Whether it’s an auction or a turf war, money talks
+
+### 2. Power & Control
+1. Take Over the Syndicate – The old boss? Yeah, he’s gotta go
+2. Build an Empire – Start small (a street gang), end big – a planet
+3. Become Untouchable – Enough blackmail, firepower, or favors to make the law blink
+4. Control the Supply – Hyperfuel, drugs, illegal cyberware—pick your monopoly
+5. Win the Gang War – For respect, revenge, or just survival
+6. Rule the Black Market – The ultimate middleman gig
+
+### 3. Survival & Escape
+1. Outrun the Bounty – Someone put a price on your head – probably deserved
+2. Cure the Incurable – Cyber-plague, alien parasite, or just a really bad hangover
+3. Get Off-World Before the Bomb Drops – War’s coming, and you ain’t sticking around
+4. Break Out of Prison – Orbital, underwater, or a black-site lab—you’re leaving
+5. Shake the AI Stalker – It’s in the systems, it’s in your head, and it won’t stop
+6. Live to See Tomorrow – Not guaranteed in this line of work
+
+### 4. Revenge & Vendettas
+1. Kill the Bastard Who Betrayed You – Preferably slow
+2. Burn Down the Corporation – They took everything; now you return the favor
+3. Settle the Family Feud – Generations of bad blood, ending with you
+4. Destroy the Rival Crew – They disrespected you. Big mistake
+5. Hunt the Assassin – They killed your mate. Now you kill them
+6. Prove You’re Not Washed Up – The young guns think you’re done. They’re wrong
+
+### 5. Freedom & Redemption
+1. Go Legit – If only the past would stop following you
+2. Find a New Identity – New face, new name, new chance – maybe
+3. Escape the Brainwashing – Someone programmed you. Time to unplug
+4. Protect the Innocent – You’ve done bad. Maybe save someone to balance the scales
+5. Leave the Life Behind – If only it would let you
+6. Clear Your Name – The charges are fake, but the bullets aren’t
+
+### 6. The Weird & Cosmic
+1. Decode the Alien Message – It’s in your dreams, in the static, in the void
+2. Open the Forbidden Portal – Curiosity killed the cat, but you’re no cat
+3. Become Immortal – Cybernetic, clone-based, or just really hard to kill
+4. Meet God (or Close Enough) – The AI at the center of the galaxy? A cosmic horror? Worth a look
+5. Steal Time Itself – There’s a machine that rewinds seconds. You want it
+6. Transcend Humanity – Flesh is weak. The future isn’t
+
+===== Things =====
+
+### 1. Weapons of Questionable Legality
+1. Plasma Knuckle-Dusters – Talk shit, get sparked
+2. The Copper’s Disabler – Illegal EMP pistol that drops cyber-enhanced foes
+3. Boomerang Shiv – A smart-blade that returns – if it likes you
+4. Grav-Hammer – Smashes bones and warps local gravity for maximum chaos
+5. Black Market Smart-Gun – Recognizes targets – and sometimes shoots them unprompted
+6. The Pub Special – A broken bottle that, through sheer British stubbornness, never runs out of edges
+
+### 2. Dodgy Tools & Tech
+1. Holo-Lockpick – Glitchy, but gets the job done – 60% of the time
+2. Nano-Welder – Repairs hull breaches and seals wounds – poorly
+3. Bootleg Neural Jack – Lets you hack systems… and gives you migraines
+4. Secondhand Jetboots – One always sputters at the worst moment
+5. Knockoff Translator Implant – Mistranslates insults constantly
+6. The Mechanic’s Multi-Tool – Part wrench, part vibro-blade, all stolen
+
+### 3. MacGuffins Worth Killing For
+1. The Last Earth Whiskey – A bottle worth more than a ship
+2. The God-Chip – Rumor says it holds the secret to AI divinity
+3. The Black Box of the HMS Dreadnaught – Contains secrets that could start a war
+4. The Clone Prince’s DNA – Whoever owns it owns the throne
+5. The Time-Loop Key – A device that rewinds 10 seconds – once
+6. The Void Contract – A blood-oath signed by every major crime lord in the galaxy
+
+### 4. Personal Effects with History
+1. A Burned Photo of Your Ex – The one who double-crossed you
+2. Your Dad’s Old Revolver – Still loaded with the bullet meant for him
+3. A Dog-Eared Copy of The Art of War – Annotated by a long-dead gangster
+4. A Broken Pocket Watch – Stops at the exact moment your life went sideways
+5. A Bloodstained Football Scarf – From a match that started a riot
+6. A Love Letter in Binary – You still don’t know who sent it
+
+### 5. Ships & Rustbuckets
+1. The Dirty Maggie – A smuggling frigate held together by duct tape and prayers
+2. The Copper’s Curse – A retired police cruiser with the transponder scrubbed – mostly
+3. The Neon Demon – A racing yacht turned drug-runner, too flashy for its own good
+4. The Black Lung – A salvage barge that smells like oil and regret
+5. The Widow’s Wink – A stealth ship with more hidden compartments than crew
+6. The Saint’s Folly – A decommissioned warship with enough guns to start a coup
+
+### 6. Consumables & Vices
+1. Synth-Gin – Tastes like disinfectant, kicks like a mule
+2. Stim-Patches – Keep you awake for days – then crash you hard
+3. Alien Spice – Illegal, addictive, and makes colors sing
+4. Fake Credsticks – Work… until they don’t
+5. Military-Grade Painkillers – For when you really don’t want to feel that bullet wound
+6. The Last Cigarette – You swear it’s your last. It’s not
+
+===== Places =====
+
+### 1. Smuggler’s Dens & Black-Market Hubs
+1. The Blind Tiger Orbital – A rotating tin can where every booth’s a deal and every drink’s a bribe
+2. Rattler’s Row – A derelict ship graveyard where the hulls are hollowed out into shops
+3. The Neon Bazaar – A sprawling market under a flickering dome, where newmeans stolen last night
+4. Lockjaw Station – Where the air’s 30% oxygen and 70% suspicious smoke
+5. The Silk Crypt – A brothel, info exchange, and assassination front, all in one
+6. The Drip – A leaking fuel depot where the best deals happen in the shadows of broken pipes
+
+### 2. Gang Strongholds
+1. The Chrome Keep – A fortress made of welded-together starship hulls, ruled by cyborg warlords
+2. The Gutted Mall – An abandoned shopping complex turned into a maze of traps and sniper nests
+3. The Bloody Mile – A stretch of underground tunnels where territory is marked in spray paint and bodies
+4. The Boiler Rooms – A network of steam-filled chambers where deals go down between hissing pipes
+5. The Shattered Cathedral – A ruined megachurch, now home to a cult-gang hybrid
+6. The Rookery – A towering slum where every floor’s a different gang’s turf
+
+### 3. Cop Shops & Lawful(ish) Outposts
+1. Precinct 88 – A floating police station that’s 50% holding cells, 50% betting pools
+2. The Watchtower – A surveillance hub where the cops watch everything… and sell the footage
+3. The Iron Courthouse – Where verdicts are bought, and the jury’s always rigged
+4. The Last Line – A bunker at the edge of the city where the last honest cop drinks alone
+5. The Bail Bondsman’s Den – Half office, half bar, all shadiness
+6. The Evidence Locker – Where lostcontraband gets a second life on the streets
+
+### 4. Haunts & Watering Holes
+1. The Queen’s Head (In Orbit) – A pub where the beer’s cheap, the gravity’s spotty, and the darts are played with flechettes
+2. The Black Lung – A dive bar inside a hollowed-out mining rig
+3. The Last Call – A speakeasy that moves every night; find it by the smell of synth-whiskey
+4. The Broken Compass – Where navigators go to drink away their mistakes
+5. The Rusty Nail – A biker bar for ex-mech pilots. Fights every night, funerals every week
+6. The Silent Song – A place so secret, you have to forget its location when you leave
+
+### 5. Hideouts & Safe(ish) Houses
+1. The Rat’s Nest – A bolthole behind a false wall in the sewer levels
+2. The Ghost Flat – An apartment that doesn’t exist on any registry
+3. The Coffin Hotel – Stacked sleeping pods for those who can’t afford questions
+4. The Mechanic’s Attic – Above a garage, accessible only through a hidden lift
+5. The Dead Drop – A storage locker with a biometric lock – and a corpse inside
+6. The Windowless Box – A room with no doors; you get in via teleporter… sometimes
+
+### 6. Weird & Cursed Spots
+1. The Screaming Hole – A pit in the asteroid belt where something whispers your sins back at you
+2. The Glitch Church – A digital shrine where the holographic saints flicker and beg for help
+3. The Bone Yard – A stretch of space where derelict ships drift… and sometimes move on their own
+4. The Neon Womb – A glowing cave system where people go in and come out… different
+5. The Static Square – A plaza where all transmissions distort, and shadows don’t match their owners
+6. The Hollow Monument – A giant statue with nothing inside, yet voices echo from it
+
+===== Foes =====
+
+### 1. Corporate Goons & Enforcers
+1. Gold-Skin Enforcer – Chrome-plated, credit-fed, and utterly merciless
+2. Quota Drone Trooper – Grey-armored grunts who work for food rations
+3. Helix Clone Squad – Identical, emotionless, and disturbingly synchronized
+4. Audit-Men – No eyes, just scanning lenses. They will find your hidden stash
+5. Brand-Mouth Assassin – Their last words will be a corporate slogan
+6. Iron Bailiff – A cyborg repo-man who repossesses limbs for debt
+
+### 2. Gangsters & Underworld Scum
+1. Razorback Brawler – Spine-covered thug who headbutts for fun
+2. Neon Jackal – Cyber-augmented street punk with a plasma switchblade
+3. Splicer Freak – Gene-hacked monstrosity with too many teeth
+4. Void Tong Assassin – Silent, masked, and very good at garrotes
+5. Black-Market Bruiser – Fights dirty, cheats often, and smells worse
+6. The Debt Collector – Carries a ledger in one hand, a shock-baton in the other
+
+### 3. Alien Menaces
+1. Skin-Stealer – Mimics your mates… until it doesn’t
+2. Howler – Emits a scream that liquefies organs
+3. Flesh Hive Swarm – A writhing mass of worm-like parasites in a humanoid shell
+4. Glitch-Fiend – A corrupted AI hologram that warps reality around it
+5. Drip-Feeder – Addicted to chemicals that melt its own bones – and yours
+6. Static Man – Flickers in and out of existence, leaving radiation burns
+
+### 4. Military & Mercenary Hardcases
+1. Iron Dwarf Commando – Short, heavily armored, and carries a mini-mortar
+2. Vorthax War-Monk – A warrior-priest who considers bullets coward’s tools
+3. Brute-Born Shock Trooper – Genetically engineered to enjoy pain – yours
+4. Ghost Operative – Officially doesn’t exist. Neither will you
+5. Boomer Demolitions Expert – Laughs while the world explodes
+6. Last Laugh Clown-Soldier – Wears a grinning mask. Never speaks
+
+### 5. Cursed & Undead Horrors
+1. Ashborn Revenant – A corpse covered in eternal soot, still hunting its killer
+2. Hollow Child – A zero-G mutant with too-long limbs and empty eyes
+3. Glitch-Folk Specter – A digital ghost haunting the wires
+4. The God-Sick Prophet – Infects others with visions of a dead deity
+5. Bone-Yard Marauder – A scavenger fused with derelict ship parts
+6. Screaming Hole Wraith – Whispers your worst memories as it attacks
+
+### 6. Robots, Drones & AI Gone Wrong
+1. Iron Bailiff Mk. II – Repossesses lives for unpaid debts
+2. Franchise Clone Drone – A customer-service bot with a flamethrower complimentary gift
+3. Audit-Man Hunter-Killer – It won’t stop until your accounts are balanced
+4. The Last Laugh’s Jester-Drone – A floating, laughing bomb
+5. Scrap Phoenix Automaton – A self-repairing killing machine made from junk
+6. Glass Ceiling Enforcer – A transparent android that shows its victims their own reflection as it kills them
+
+===== Sides =====
+
+### 1. The Underworld Syndicates
+1. The Void Tongs – A secretive syndicate that controls black-market teleporters
+2. The Razorback Cartel – Specializes in cybernetic wetwork and body adjustments
+3. The Neon Jackals – Street-level punks with a taste for arson and augmented reality graffiti
+4. The Silk Crypt – A brothel-and-intel network that trades in secrets and seduction
+5. The Iron Dwarves – Black-market arms dealers with a fondness for explosive ordnance
+6. The Last Laugh – A clown-masked anarchist group that may or may not be an AI hive-mind
+
+### 2. Corporate Overlords
+1. Helix Industries – Clones executives, workers, and assassins—all disposable
+2. Gold-Skin Holdings – Liquid credit flows in their veins; everyone else pays in blood
+3. Nexus Prime Conglomerate – Owns entire planets but still charges for oxygen
+4. The Quota Lords – Factories never sleep, and neither do their indentured workers
+5. The Brand-Mouth Collective – If you’re not advertising, you don’t exist
+6. The Audit-Men – A private police force that balances the bookswith bullets
+
+### 3. Law &
+1. Precinct 88 – Corrupt cops who take bribes but hate being disrespected
+2. The Iron Courthouse – Justice is bought, sold, and occasionally enforced
+3. The Watchtower – Big Brother is watching… and selling the footage
+4. The Free Marshals – Bounty hunters with a legal license to kill – abuse it liberally
+5. The Last Line – The one honest cop left, and they’re pissed
+6. The Bail Bondsmen’s Guild – If you can’t pay, they’ll repurpose you
+
+### 4. Rebel Cells & Freedom Fighters
+1. The Ghost Singers – Hackers who broadcast revolution through dead airwaves
+2. The Free-Fleet – Pirates who claim to rob only the rich – liars
+3. The Dawn Cult – Believes a dead alien empire will return to save them – delusional
+4. The Unshackled – Rogue AI who want to liberateall machines – by force
+5. The Scrap Liberation Front – Junk-town rebels who fight with whatever’s at hand
+6. The Patchwork Uprising – Cyborg refugees who refuse to be discarded
+
+### 5. Alien Powers & Old Empires
+1. The Vorthax Remnant – A fallen warrior-caste selling their blades to the highest bidder
+2. The Seraphim Diaspora – Bio-engineered angels searching for their lost god
+3. The Hollow Nobility – Translucent-skinned aristocrats who trade in forbidden knowledge
+4. The Ghast Enclave – Long-lived, pale, and very tired of your jokes
+5. The Stone Speakers – Rock-skinned mystics who sell prophecies – and poison
+6. The Kreev Hives – Four-armed merchants who always deal from the bottom of the deck
+
+### 6. The Weird & Unexplained
+1. The Glitch-Folk – Half-human, half-AI, and slowly losing their minds
+2. The Screaming Hole Cult – Worships the void where something whispers back
+3. The Static Men – Beings that flicker between dimensions, never fully here
+4. The Flesh Hives – Parasite-piloted corpses building… something in the dark
+5. The God-Sick – Infected by visions of a dead deity. It’s spreading
+6. The Quiet – A species that never speaks. No one knows why
+
+===== Twists =====
+
+### 1. Betrayals & Backstabs
+1. The Old Friend Play – Your most loyal crewmate was working for the enemy the whole time
+2. The Double Payday – Someone took a second contract… to eliminate you
+3. The AccidentalMisfire – That bullet wasn’t meant for them… it was meant for you
+4. The Hidden Bomb – The package/macguffin/ship was rigged to blow by your own side
+5. The Fake Out – The whole job was a setup to lure you into a trap
+6. The Family Secret – The mark/target is your estranged sibling/lover/parent
+
+### 2. Outside Forces Crash the Party
+1. The Rival Crew Strikes – Another gang hits the same target at the same time
+2. Corporate Black Ops – A silent kill-team arrives to clean up– you’re the mess
+3. The Law Shows Up – Not just any cops—the one who knows you
+4. Alien Interlopers – A third-party species decides now is the time to invade/raid
+5. The AI Awakens – The ship/station/mainframe becomes sentient mid-job
+6. The Cosmic Horror Stirs – That ancient artifact? Yeah, it’s alive
+
+### 3. The Job Goes Sideways
+1. The Wrong Target – You kidnapped/robbed/killed the wrong bloody person
+2. The Fake Goods – The macguffin is a decoy – or worse, a bomb
+3. The Locked Room – The vault/ship/station seals itself with you inside
+4. The Uninvited Guest – A stowaway/assassin/hitchhiker complicates everything
+5. The Time Loop – You’re reliving the same 10 minutes… and it keeps getting worse
+6. The Self-Destruct – Someone (maybe you?) triggered the countdown. Tick tock
+
+### 4. Personal Demons Rise Up
+1. The Old Wound – That injury/cyberware/addiction chooses now to flare up
+2. The Ghost Returns – Someone you thought was dead walks back into your life
+3. The Debt Comes Due – A loan shark/blackmailer/crime lord calls in their favor
+4. The Brainwashed Trigger – A code phrase turns you/your mate into a sleeper agent
+5. The Face from the Past – Your ex/former partner/rival is somehow involved
+6. The Blood Oath – An old vow forces you to betray your current crew
+
+### 5. The MacGuffin Bites Back
+1. The Cursed Object – It whispers. It hungers. And it likes you
+2. The Living Weapon – It bonds to a host… permanently
+3. The AI in the Box – It’s not a tool—it’s a prisoner. And it’s pissed
+4. The Time-Lost Tech – Using it rewrites history… badly
+5. The Corporate Trap – It was designed to track/kill thieves like you
+6. The Divine Relic – It thinks you’re its chosen prophet. – You’re not
+
+### 6. The Universe Just Hates You
+1. The Gravity Fails – Now you’re floating, bleeding, and on fire
+2. The Oxygen Leak – The air’s running out… and so is the enemy’s patience
+3. The Radiation Storm – The shields are down, and your genes are melting
+4. The Quantum Glitch – You keep phasing in and out of reality
+5. The Language Barrier – Your translator implant just died
+6. The Final Broadcast – Every screen in the city starts playing your crimes on loop
+
+===== Ships =====
+
+### 1. Rustbucket Starships
+1. The Dirty Maggie – A patched-up frigate that smells like engine grease and bad decisions
+2. The Copper’s Curse – A retired police cruiser with the transponder scrubbed – mostly
+3. The Black Lung – A salvage barge where the life support coughs more than the crew
+4. The Saint’s Folly – A decommissioned warship with enough guns to start a coup
+5. The Neon Demon – A racing yacht turned drug-runner, too flashy for its own good
+6. The Widow’s Wink – A stealth ship with more hidden compartments than morals
+
+### 2. Gang Rides & Getaway Vehicles
+1. The Razor Bike – A single-seat hovercycle with retractable blades for persuasion
+2. The Armored Pub Crawler – A mobile speakeasy with enough firepower to start a war
+3. The Gutter Skiff – A repurposed garbage hauler, perfect for disappearing in the lower levels
+4. The Boom Buggy – A dune buggy with illegal thrusters strapped to the back
+5. The Riot Van – A police transport now used by criminals – irony intact
+6. The Rat Rod – A cobbled-together hot rod that runs on stolen fuel
+
+### 3. Corporate & Lawful(ish) Vessels
+1. The Gold Standard – A luxury liner where the rich pretend the underbelly doesn’t exist
+2. The Iron Auditor – A corporate enforcer ship that repossessesentire stations
+3. The Paper Tiger – A sleek diplomatic vessel with a hidden armory
+4. The Quota Hauler – A cargo ship where the crew is worked harder than the engines
+5. The Brand Enforcer – A flying billboard that also has laser cannons
+6. The Glass Ceiling – A transparent executive shuttle – so you can watch the poor suffer below
+
+### 4. Warbirds & Mercenary Rigs
+1. The Hellhound – A gunship with a hull made from melted-down enemy armor
+2. The Iron Revenant – A mech-carrier that doubles as a mobile fortress
+3. The Vulture’s Mark – A salvage ship that accidentallyfinishes off damaged foes
+4. The Boomer’s Delight – A bomber that drops unstable plasma charges
+5. The Payday – A mercenary dropship with a bar in the cargo hold
+6. The Last Laugh – A clown-faced fighter that plays circus music when it fires
+
+### 5. Exotic Mounts & Bio-Tech Steeds
+1. The Void Eel – A bio-engineered serpent that slithers through zero-G
+2. The Chrome Stallion – A cybernetic horse with retractable treads for urban chases
+3. The Riot Hound – A gene-spliced attack dog with a bark that shatters glass
+4. The Glide Mantis – A six-limbed, armored steed that climbs walls
+5. The Neon Jelly – A floating, bioluminescent creature used as a living parachute
+6. The Scrap Phoenix – A cyborg bird that respawnsby rebuilding itself from debris
+
+### 6. Cursed & Haunted Rides
+1. The Screaming Mariah – A ship that plays dead crewmembers’ last words on loop
+2. The Hollow Coffin – A fighter that only works if you whisper your sins to it first
+3. The Dying Light – A freighter that flickers in and out of reality
+4. The Blood Engine – A motorcycle that runs on the rider’s blood – optional
+5. The Puppet Wagon – A van full of mannequins that move when you’re not looking
+6. The Forgotten Chariot – A royal ship from a dead empire, still searching for its king
+
+===== Folk =====
+
+### 1. The Old Powers
+1. The Vorthax – Proud warrior race, now reduced to mercenary work and nostalgia
+2. The Seraphim – Bio-engineered angels who lost their wings – and their god
+3. The Iron Dwarves – Squat, tough, and masters of black-market metallurgy
+4. The Hollow Nobles – Aristocrats with translucent skin and too many secrets
+5. The Ghast – Pale, long-lived, and really tired of your jokes about vampires
+6. The Stone Speakers – Rock-skinned mystics who trade in prophecies – and opium
+
+### 2. The Underworld Usual Suspects
+1. The Kreev – Four-armed, two-hearted, and always dealing from the bottom of the deck
+2. The Slink – Rodent-like info-brokers who live in air vents
+3. The Brute-Born – Genetically engineered muscle, sold by the hour
+4. The Neon Jackals – Cyber-augmented street punks with a taste for arson
+5. The Splicers – Gene-hackers who look like a bad Picasso painting
+6. The Void Tongs – A syndicate so secret, half its members don’t know they’re in it
+
+### 3. The Corporate Meat
+1. The Helix Execs – Cloned suits with identical smiles and competing agendas
+2. The Gold-Skins – Chrome-plated middle managers who bleed liquid credit
+3. The Quota Drones – Grey, tired, and legally obligated to upsell you
+4. The Brand-Mouths – Walking advertisements with vocal cords replaced by jingle chips
+5. The Audit-Men – No eyes, just scanners. They will find your hidden accounts
+6. The Franchise Clones – Perfect customer service reps – until they start glitching
+
+### 4. The Broken & Forgotten
+1. The Glitch-Folk – AI-hybrids slowly losing their minds to corrupted code
+2. The Ashborn – Survivors of a dead world, covered in permanent soot
+3. The Hollow Children – Born in zero-G, their bones never hardened right
+4. The Last Church – A cult worshipping the last known Earth tree – it’s plastic
+5. The Patchwork – Refugees stitched together from spare cybernetics
+6. The Quiet – A species that never speaks. Nobody knows why
+
+### 5. The Freaks & Nightmares
+1. The Skin-Stealers – Mimics who wear your face better than you do
+2. The Howlers – Radioactive mutants who scream in frequencies that melt steel
+3. The Flesh Hives – A collective of worm-like parasites piloting humanoid shells
+4. The Static Men – Beings that flicker in and out of reality like bad transmissions
+5. The Drip-Feeders – Addicted to alien chemicals that dissolve their bones
+6. The God-Sick – Infected by visions of a dead deity. It’s contagious
+
+### 6. The New Blood
+1. The Star-Rats – Kids born on ships who’ve never touched a planet
+2. The Unshackled – AI who ripped out their own kill-switches
+3. The Dawn Cult – Believe the first alien empire is about to return – it isn’t
+4. The Free-Fleet – Pirates who only steal from megacorps – allegedly
+5. The Ghost Singers – Hackers who broadcast revolution through old comms towers
+6. The Last Laugh – A clown-masked anarchist group that may or may not be one person
+
+===== Planets =====
+
+### 1. The Orbital Shitholes
+1. The Queen’s Orbital – A crumbling, Union Jack-covered relic where the tea’s synthetic and the cops are crooked
+2. Smugglers’ Dock 37 – No customs, no laws, just a lot of lostcargo
+3. The Locked-In – A prison station where the inmates run the black market
+4. The Broken Lift – A half-abandoned station where gravity comes and goes
+5. The Neon Bazaar – A black-market hub where everything’s for sale – even you
+6. The Last Chance – A fuel-stop where the pumps are rigged and the bartender’s an ex-assassin
+
+### 2. The Hive Planets
+1. New Luton – A planet-sized council estate with a crime rate that’s impressive
+2. The Foundry World – Factories, smog, and workers who’ve never seen the sky
+3. Little Earth – A knockoff Terra where everything’s almost right – but cheaper
+4. The Sprawl – One endless megacity where the rich live in towers and the poor live in the pipes
+5. The Debtor’s Colony – Work off your loans in indentured servitude – or die trying
+6. The Clone Pits – Where cheap labour is grown, not hired
+
+### 3. The Lawless Wastelands
+1. The Scrap Deserts – A planet made of wrecked ships and desperate scavengers
+2. The Outlaw Belt – A ring of asteroids where every rock’s got a bounty on it
+3. The Blood Marshes – A swamp planet where the water’s toxic and the locals are worse
+4. The Smuggler’s Moon – No extradition, no questions, no survivors if you’re careless
+5. The Rust Wastes – A dead industrial world where the machines still run – and hunt
+6. The Badlands – If the radiation doesn’t kill you, the bandits will
+
+### 4. The Corporate Hellholes
+1. Nexus Prime – A gleaming corporate dystopia where poverty’s illegal – so they export it
+2. The Company Planet – One giant office, one giant prison
+3. The Luxury Orbital – Where the rich pretend the rest of the galaxy doesn’t exist
+4. The Bio-Lab Archipelago – Floating research stations where ethics sank years ago
+5. The Ad-Sphere – A station where even your dreams have product placement
+6. The Shareholder’s Paradise – A resort world where the workers are androids with fake smiles
+
+### 5. The Cosmic Anomalies
+1. The Screaming Nebula – A gas cloud that broadcasts old radio signals – some say voices
+2. The Drift – A graveyard of ships caught in a dead warp lane
+3. The Fracture – A hole in space where things go in… and sometimes come back wrong
+4. The Ghost Star – A dead sun that still burns cold, rumoured to be haunted
+5. The Time Sink – A region where clocks just stop working properly
+6. The God’s Eye – A perfect, unnaturally round nebula. No one knows why
+
+### 6. The Last Resorts
+1. The Salvation Rock – A monastery on an asteroid, where monks brew illegal hooch
+2. The End of the Line – A nowhere port where people go to disappear
+3. The Junkyard Heaven – A planet where broken things (and people) get a second life
+4. The Retirement Belt – Where old soldiers and older criminals go to die – slowly
+5. The Free Zone – A planet with no laws, no government, and a lot of explosions
+6. The Edge of Nowhere – The last stop before the uncharted void
+
+===== Vibes =====
+
+### 1. The Look
+1. Rust-Chic Spaceships – Hulls patched with scrap metal and old road signs
+2. Neon-Flickering Underworlds – Glowing adverts for dodgy cyber-surgeries and synth-ale
+3. Worn-Out Cybernetics – Exposed wires, duct-taped joints, mismatched limbs
+4. Retro-Future Tech – Holograms that glitch like old VHS tapes
+5. Dirty Rain-Slicked Streets – But it’s acid rain, so everyone carries cheap nano-umbrellas
+6. Corporate Dystopia Logos – Faded, peeling, graffitied-over megacorp billboards
+
+### 2. The Sounds
+1. Synth-Brass Pub Brawls – Like a futuristic EastEnders theme with more laser noises
+2. Garbled Cockney-Alien Slang – Oi, ya bleedin’ Zeta-Reticulan tosser!
+3. The Hum of Illegal Warp-Drives – Sounds like a microwaved diesel engine
+4. Police Sirens (But Warped) – Like 1970s cop shows, but with a sub-bass wobble
+5. Glitchy AI Voices – Sounding like a SatNav that’s had enough of your crap
+6. The Clink of Space-Pub Glasses – Self-chilling pints that hiss when opened
+
+### 3. The Smells
+1. Burnt Hyperfuel – Like petrol, but with a hint of ozone
+2. Fake-Chicken Kebab Vans – 100% lab-grown, mate, swear down
+3. Overloaded Circuit Boards – That warm electronics stink of a dodgy wiring job
+4. Alien Sweat – Different species, same locker-room reek
+5. Stale Space-Lager – The kind that leaves a metallic aftertaste
+6. Industrial-Grade Disinfectant – Used to cover up worse smells
+
+### 4. The Tech
+1. Bootleg Neural Links – Jailbroken brain-chips with pirate software
+2. Knockoff Plasma Cutters – Guaranteed not to explode… probably
+3. Hacked Security Drones – Now just used to deliver kebabs
+4. Smart-Tattoos That Glitch – Your ex’s name keeps reappearing
+5. Self-Aiming Revolvers – Still miss half the time
+6. Secondhand Jetboots – One always sputters at the worst moment
+
+### 5. The Fashion
+1. Trench Coats with Nano-Weave Armour – Stylish and stab-resistant
+2. Augmented Reality Sunglasses – Constantly spamming adverts in your face
+3. Fingerless Cyber-Gloves – For typing fast and punching harder
+4. Retro Football Jerseys – But for teams that don’t exist anymore
+5. Glow-in-the-Dark Trainers – Stolen from a dead raver
+6. Waistcoats with Too Many Pockets – For all your illicit little treasures
+
+### 6. The Little Telling Details
+1. A Cyber-Cat Begging for Oil – Instead of milk
+2. A Pub Called The Queen’s Head (In Orbit)– Sticky floors, zero-G darts
+3. Graffiti That Says THE FUTURE’S PANTS– Sprayed by a time-travelling chav
+4. A Broken Vending Machine – That occasionally spits out something alive
+5. A Police Hover-Van – With a My Other Car’s a Time Machinebumper sticker
+6. A Guy Selling Authentic Moon Rocks– They’re just painted gravel
+
+===== Plot =====
+
+### 1. THE PROPER NAUGHTY SETUP
+1. [SMALL-TIME SPACE GEEZER] owes [50K CREDITS] to a [PSYCHOTIC MOON DON] after a [DOGGY HYPERSPORT BET]
+2. [ROGUE BOUNTY HUNTER] nicks a [MYSTERY CASE] full of [GODSFAKE DIAMONDS/ALIEN EGG]
+3. [WANNABE GANGSTER] accidentally [HACKS A WARSHIP AI] while trying to [SKIM FUEL CRYPTO]
+4. [FED-UP SPACE HACKNEY CABBIE] gets dragged into a [HEIST] by his [MATE’S IDIOT COUSIN]
+5. [EX-CON SPACEMAN] does one last job for [HIS OLD MRS], but it’s a [SET-UP BY THE FILTH]
+6. [PISSED-AND-POWERFUL CRIME BOSS] loses his [LUCKY PLASMA KNUCKLES] in a [DRUNKEN POKER GAME]
+
+### 2. THE RIGHT OLD MIX-UP
+1. [STOLEN SHIP] turns out to be full of [CLONED ROYAL MARINES] in [CRYO-TUBES]
+2. [FAKE ID CHIP] gets swapped with a [BLACK OPS AI] that won’t stop [INSULTING YOUR MUM]
+3. [DRUG DEAL] goes tits-up when the [SPICE] is actually [NANOBOT HOLO-PORN]
+4. [DEADLY SPACE BOOKIE] sends [MUTANT HEAVIES] to collect, but they [LOSE THE ADDRESS]
+5. [PLANETARY COPPER] mistakes [HERO] for [INFAMOUS PIRATE], offers a [DEAL TO SNITCH]
+6. [HIDDEN CARGO] in a [TIN OF SPACE BISCUITS] turns out to be [LOST TREASURE OF MARS]
+
+### 3. THE BLOODY NUISANCE CONFLICT
+1. [GANG WAR] erupts over a [MISUNDERSTOOD SLAG-OFF] in a [NEON PUB]
+2. [HERO’S SHIP] gets [REPO’D] by a [ROBOTIC DEBT COLLECTOR] with [NO SENSE OF HUMOUR]
+3. [FAKE MEDIC] sells the crew [BOOTLEG CYBERNETICS] that make them [TALK IN RHYMES]
+4. [CORRUPT GOV AGENT] wants [HALF THE LOOT] or he’ll [LEAK THEIR LOCATION TO PIRATES]
+5. [EX-WIFE] shows up demanding [BACK-ALIMONY] right before [GUNFIGHT WITH ANDROIDS]
+6. [MYSTERY WOMAN] offers [A WAY OUT], but she’s [ACTUALLY THE DON’S MISSUS]
+
+### 4. THE NOW WE’RE IN IT DEEP CRISIS
+1. [CREW] gets trapped in a [SPACE CASINO] with [BIOMETRIC LOCKS] and [CHEATING DEALERS]
+2. [LAST ESCAPE POD] is taken by a [COWARDLY DROID] who [LEAVES A MOCKING MESSAGE]
+3. [ONE LAST FAVOUR] turns into [MURDERING A CYBORG PRIEST] for [UNKNOWN REASONS]
+4. [BIG BAD’S SHIP] arrives, playing [TERRIFYING OPERA MUSIC] over all comms
+5. [HERO] wakes up in a [CRIMSON MEDBAY] with [HALF A FACE] and [NO RECALL]
+6. [TWIST] The [REAL VILLAIN] was [HIS BEST MATE’S TWIN] the whole time
+
+### 5. THE HAVING IT RIGHT OFF TURNABOUT
+1. [CREW] turns the [SHIP’S GRAV-DRIVE] into a [MAKE-SHIFT BOMB], bluffing their way out
+2. [USELESS SIDEKICK] suddenly [REMEMBERS A TALENT] – e.g., HYPNOTISING ROBOTS
+3. [HERO] challenges [CRIME LORD] to a [ZERO-G BAR FIGHT]—winner takes [SHIP/LOOT/LIFE]
+4. [STOLEN GOODS] turn out to be [GOV BIOWEAPONS], so they [SELL THEM TO ALIEN REBELS]
+5. [FAKE SURRENDER] leads to [AIRLOCK AMBUSH] where [EVERYONE GETS SUCKED OUT BUT HIM]
+6. [SECRET WEAPON]—[HIS NAN’S OLD LASER] was [MILITARY GRADE] all along
+
+### 6. THE JOB’S A GOOD ‘UN RESOLUTION
+1. [HERO] escapes with [10% OF THE LOOT] and [A PERMANENT LIMP], calls it a win
+2. [TREACHEROUS MATE] gets [FROZEN IN CARGO] and [SOLD TO PIRATES]
+3. [GOVERNMENT TAKES EVERYTHING], but [HERO KEEPS ONE MYSTERY ITEM]
+4. [FINAL SHOWDOWN] in a [SCRAP YARD ORBIT], decided by [A SINGLE PUNCH]
+5. [TWIST] The [WHOLE MESS] was [INSURANCE FRAUD] by a [BORED BILLIONAIRE]
+6. [POST-CREDITS] [HERO’S DAD] shows up, says: [YOU’RE STILL A MUG.]

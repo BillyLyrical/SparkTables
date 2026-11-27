@@ -1,0 +1,703 @@
+====== WW2 ======
+
+World War Two
+
+===== Roles =====
+
+### 1. Military Roles
+1. Infantryman (Rifleman)
+2. Sniper
+3. Machine Gunner
+4. Medic
+5. Engineer (Sapper)
+6. Radio Operator
+
+### 2. Specialized Soldiers
+1. Paratrooper
+2. Commando (Special Forces)
+3. Tank Crewman
+4. Anti-Tank Soldier
+5. Flamethrower Trooper
+6. Mortar Operator
+
+### 3. Leadership & Command
+1. Platoon Leader (Lieutenant)
+2. Sergeant (Squad Leader)
+3. Field Captain
+4. Intelligence Officer (Spy Handler)
+5. Resistance Cell Leader
+6. Propaganda Officer
+
+### 4. Espionage & Irregulars
+1. Undercover Spy
+2. Saboteur
+3. Partisan Fighter
+4. Double Agent
+5. Courier (Message Runner)
+6. Assassin (Silent Operative)
+
+### 5. Support & Civilian Roles
+1. War Correspondent (Journalist)
+2. Field Nurse (Non-combat Medic)
+3. Mechanic (Vehicle Repair)
+4. Supply Truck Driver
+5. Local Collaborator (Volkssturm/Militia)
+6. Black Market Dealer
+
+### 6. Axis/Allied Archetypes
+1. Nazi SS Officer (Fanatic)
+2. Soviet Political Commissar
+3. British SOE Agent
+4. US Airborne Screaming Eagle
+5. Japanese Kamikaze Pilot
+6. French Resistance Fighter
+
+===== Ties =====
+
+### 1. Familial Bonds
+1. Sibling Soldiers (Brothers/Sisters in the Same Unit)
+2. Parent & Child (One Fights, the Other Waits at Home)
+3. War Orphan & Protector (Soldier Adopts a Lost Child)
+4. Estranged Relatives (On Opposite Sides of the War)
+5. Last Living Relative (Only Family Left After Losses)
+6. Family Feud (Personal Grudge Overshadows Duty)
+
+### 2. Comradeship & Brotherhood
+1. Battle-Tested Buddies (Survived Hell Together)
+2. Mentor & Rookie (Veteran Guides a Green Soldier)
+3. Forgiven Traitor (Betrayed but Redeemed)
+4. Rival Soldiers (Competing for Glory/Recognition)
+5. Secret Allies (Enemy Soldiers Who Respect Each Other)
+6. Dead Man’s Oath (Promise to a Fallen Friend)
+
+### 3. Love & Romance
+1. War-Time Lovers (Separated by Duty)
+2. Forbidden Romance (Across Enemy Lines)
+3. Letters from Home (Distant Love Keeps Them Going)
+4. Lost & Reunited (Thought Dead, Found Alive)
+5. Love Triangle (Two Soldiers, One Sweetheart)
+6. Proposal in the Trenches (Engaged Amidst Chaos)
+
+### 4. Leadership & Loyalty
+1. Blind Loyalty (Follows Orders Without Question)
+2. Disobeyed for Good (Went Against Command to Do Right)
+3. Father-Figure Officer (Leads with Compassion)
+4. Mutinous Distrust (Unit Turns Against Their Leader)
+5. Hero-Worship (Young Soldier Idolizes a Legend)
+6. Shared Burden (Officer & Subordinate Share a Dark Secret)
+
+### 5. Enemy Dynamics
+1. Personal Vendetta (Hunts a Specific Foe)
+2. Former Friends, Now Enemies (Pre-War Bonds Broken)
+3. Reluctant Foes (Respect but Must Fight)
+4. POW & Captor (Strange Bond Forms)
+5. Traitor in the Ranks (Spy or Defector)
+6. Enemy Savior (Risked Life to Spare Them)
+
+### 6. Survival & Necessity
+1. Reluctant Partnership (Cooperate or Die)
+2. Debt of Life (Owed for Being Saved)
+3. Shared Secret (Crime or Shame Binds Them)
+4. Scavenger Alliance (Civilians & Soldiers Rely on Each Other)
+5. Desperate Bargain (Temporary Truce for Survival)
+6. Last Survivors (Only Ones Left After a Massacre)
+
+===== Needs =====
+
+### 1. Military Objectives
+1. Hold the Line (Defend a Key Position at All Costs)
+2. Behind Enemy Lines (Infiltrate & Sabotage Critical Target)
+3. Rescue POWs (Extract Captured Allies)
+4. Secure Intelligence (Steal Enemy Plans or Codes)
+5. Scorched Earth (Destroy Resources to Deny the Enemy)
+6. Breakthrough Assault (Lead a Daring Offensive)
+
+### 2. Personal Duties
+1. Last Promise (Fulfill a Dying Comrade’s Request)
+2. Letters Home (Ensure Fallen Friends’ Families Are Notified)
+3. Protect the Innocent (Shield Civilians from Harm)
+4. Clear Your Name (Prove You’re Not a Coward/Traitor)
+5. Find a Missing Loved One (Search Battlefields or Camps)
+6. Honor the Fallen (Bury the Dead with Dignity)
+
+### 3. Desires & Longings
+1. Go Home Alive (Survive Against All Odds)
+2. Deserter’s Hope (Escape the War & Start Anew)
+3. Glory & Recognition (Earn Medals or Promotion)
+4. Revenge (Hunt Down Those Who Wronged You)
+5. Love in Wartime (Find Romance Amidst Chaos)
+6. See the Enemy’s Face (Confront the Man Behind the War)
+
+### 4. Survival Needs
+1. Food & Ammo (Scavenge Supplies in Hostile Territory)
+2. Medical Aid (Find a Doctor Before It’s Too Late)
+3. Escape Capture (Avoid Interrogation & Torture)
+4. Winter Survival (Endure Harsh Conditions)
+5. Fake Your Death (Disappear to Survive)
+6. Find Safe Passage (Cross Borders Illegally)
+
+### 5. Ambitions & Hidden Agendas
+1. War Profiteer (Exploit Conflict for Personal Gain)
+2. Ideological Crusade (Fight for Belief, Not Country)
+3. Secret Peacemaker (Undermine the War from Within)
+4. Rise in Rank (Scheme for Power & Authority)
+5. Cover Up a Crime (Hide Atrocities or Mistakes)
+6. Turncoat’s Gambit (Switch Sides for Survival or Profit)
+
+### 6. Post-War Dreams
+1. Rebuild a Life (Return to a Home That No Longer Exists)
+2. Expose the Truth (Reveal War Crimes & Corruption)
+3. Veteran’s Redemption (Atone for Wartime Sins)
+4. Start a New Nation (Fight for Independence Post-War)
+5. Never Fight Again (Pledge Pacifism After the Horror)
+6. Legacy of Honor (Ensure History Remembers the Fallen)
+
+===== Things =====
+
+### 1. Weapons of War
+1. M1 Garand Rifle (Iconic U.S. Infantry Weapon)
+2. STG-44 (First Assault Rifle, German Elite)
+3. PPSh-41 (Soviet Burp Gun with High Rate of Fire)
+4. Luger P08 (Prized German Officer’s Sidearm)
+5. Fairbairn-Sykes Dagger (British Commando Knife)
+6. Type 99 Arisaka (Japanese Sniper Rifle with Monopod)
+
+### 2. Military Gear & Tools
+1. Enigma Machine (German Cipher Device)
+2. Medic’s Field Kit (Morphine, Bandages, Scissors)
+3. Trench Watch (Officer’s Waterproof Timepiece)
+4. Folding Shovel (German Grabenhandspaten for Digging/Fighting)
+5. Radio Set SCR-536 (U.S. Handie-Talkie)
+6. Gas Mask & Canister (Fear of Chemical Attacks)
+
+### 3. Personal Treasures & Mementos
+1. Soldier’s Diary (Secret Thoughts & Battlefield Truths)
+2. Lock of Hair/Love Letter (Keepsake from Home)
+3. Pocket Bible (With Bullet-Stopping Legend)
+4. Dog Tags (Identity & Superstitions)
+5. Pilot’s Silk Escape Map (Hidden in Uniform)
+6. Lucky Charm (Coin, Rabbit’s Foot, Saint Medal)
+
+### 4. MacGuffins & Plot Devices
+1. Hitler’s Lost Orders (Fake or Real Decisive Plans)
+2. Nazi Gold Train (Rumored Hidden Loot)
+3. Atomic Research Papers (Stolen Uranium Secrets)
+4. The Amber Room (Looted Treasure, Cursed?)
+5. Resistance Codebook (Names of Spies at Risk)
+6. Prisoner’s Last Words (Dying Intel Scrawled on Walls)
+
+### 5. Vehicles & Heavy Equipment
+1. Sherman Tank (U.S. Workhorse, Vulnerable but Reliable)
+2. Tiger Tank (German Unkillable Beast)
+3. Jeep Willys MB (All-Purpose Allied Transport)
+4. Messerschmitt Bf 109 (German Fighter Plane)
+5. RAF Spitfire (British Symbol of Defense)
+6. U-Boat Enigma Key (Submarine Codebreaker Prize)
+
+### 6. Mysterious & Cursed Items
+1. Occult Officer’s Ring (SS Ahnenerbe Artifact)
+2. Cursed Nazi Flag (From a Massacred Unit)
+3. Stolen Religious Relic (Saints’ Bones, Torah Scrolls)
+4. Experiment Blueprints (Human Experiments Data)
+5. Ghost Soldier’s Helmet (Found in Impossible Places)
+6. The Führer’s Blood (Rumored for Dark Rituals)
+
+===== Places =====
+
+### 1. Military Installations
+1. Coastal Bunker Network (German Atlantic Wall defenses)
+2. Airfield Forward Base (Hidden among farm buildings)
+3. Flak Tower Fortress (Massive urban anti-aircraft complex)
+4. Trench System Outpost (Forgotten WW1 positions reused)
+5. POW Camp Stalag (With secret escape tunnels)
+6. Radar Station (Isolated cliff-top listening post)
+
+### 2. Urban Strongholds
+1. Bombed-Out Apartment Block (Sniper's nest overlooking square)
+2. Catacombs & Sewers (Resistance smuggling routes)
+3. Gestapo Safehouse (Innocent-looking townhouse)
+4. Church Bell Tower (Observation post/partisan meeting point)
+5. Factory Complex (Weapons production under air raids)
+6. Hotel Commandeered (Officers' quarters with black market)
+
+### 3. Rural Hideouts
+1. Forest Partisan Camp (Hidden among ancient trees)
+2. Mountain Monastery (Neutral sanctuary with secrets)
+3. Farmhouse Cellar (Hiding refugees or weapons cache)
+4. Abandoned Windmill (Lookout and signaling position)
+5. Caves System (Amphibious commandos' base)
+6. Isolated Lighthouse (Radio operator's lonely post)
+
+### 4. Transportation Sites
+1. Railway Switching Yard (Sabotage hotspot for supplies)
+2. Destroyed Bridge (Strategic chokepoint)
+3. Submarine Pen (Concrete U-boat fortress)
+4. Merchant Ship Graveyard (Scuttled vessels in harbor)
+5. Alpine Cable Car Station (High-altitude observation)
+6. Abandoned Metro Tunnel (Underground resistance HQ)
+
+### 5. Civilian Havens
+1. Village Pub Backroom (Whispers over warm beer)
+2. Clockmaker's Shop (Hiding place behind false wall)
+3. Orphanage Attic (Children sheltering downed pilots)
+4. Hospital Basement (Medics working under fire)
+5. Library Archives (Secret messages in book codes)
+6. Graveyard Crypt (Dead drops among the tombs)
+
+### 6. Mysterious/Uncanny Sites
+1. Sunken U-boat (With experimental cargo)
+2. Abandoned Asylum (SS medical experiments)
+3. Haunted Chateau (Where a battalion vanished)
+4. Arctic Research Station (Lost Nazi expedition)
+5. Gypsy Caravan Circle (Spies in plain sight)
+6. V2 Rocket Silo (Half-built wonder weapon site)
+
+===== Foes =====
+
+### 1. Axis Infantry
+1. Wehrmacht Rifleman (German standard infantry)
+2. Waffen-SS Stormtrooper (Elite Nazi shock troops)
+3. Imperial Japanese Army Soldier (Banzai-charging infantry)
+4. Italian Bersaglieri (Fast-moving light infantry)
+5. Hungarian Honvéd (Axis-aligned Eastern European soldier)
+6. Romanian Mountain Troop (Skilled in rough terrain)
+
+### 2. Allied Infantry
+1. US Army GI (Standard American rifleman)
+2. British Tommy (Lee-Enfield-equipped infantry)
+3. Soviet Red Army Conscript (Mass-wave attacker)
+4. Free French Resistance Fighter (Guerrilla urban combatant)
+5. Canadian Sniper (Marksman in winter gear)
+6. ANZAC Digger (Australian/New Zealander jungle fighter)
+
+### 3. Special Forces & Commandos
+1. German Fallschirmjäger (Paratrooper with FG-42)
+2. British SAS Operative (Covert raider)
+3. US Ranger (Assault expert)
+4. Japanese Kempeitai Officer (Brutal military police)
+5. Soviet NKVD Agent (Political enforcer)
+6. Italian Decima MAS Frogman (Underwater saboteur)
+
+### 4. Vehicle Crews & Operators
+1. Panzer Tank Commander (Tiger/Panther crew)
+2. Sherman Tank Gunner (Allied armor specialist)
+3. Japanese Zero Pilot (Naval aviator)
+4. Soviet Katyusha Rocket Crew (Artillery operator)
+5. German 88mm Flak Gunner (Anti-tank/air specialist)
+6. US Higgins Boat Coxswain (Amphibious landing driver)
+
+### 5. Support & Heavy Weapons
+1. German MG-42 Gunner (Deadly machine gunner)
+2. Soviet Maxim Gun Team (Sustained fire support)
+3. US Bazooka Trooper (Tank hunter)
+4. Japanese Knee Mortar Operator (Grenade launcher)
+5. British PIAT Soldier (Infantry anti-tank)
+6. Italian Breda 30 Shooter (Light machine gunner)
+
+### 6. Irregulars & Auxiliaries
+1. Volkssturm Militiaman (Last-ditch German conscript)
+2. Polish Home Army Fighter (Underground rebel)
+3. Finnish Sissi Sniper (Winter warfare expert)
+4. Indian National Army Soldier (Axis-aligned volunteer)
+5. Collaborationist Militia (Local traitor forces)
+6. Osttruppen (Eastern conscripts in German service)
+
+===== Sides =====
+
+### 1. Major Axis Powers
+1. Nazi Germany (Third Reich, SS, Wehrmacht)
+2. Imperial Japan (Dai Nippon Teikoku, IJA/IJN)
+3. Fascist Italy (Mussolini’s regime, Blackshirts)
+4. Kingdom of Hungary (Horthy’s authoritarian state)
+5. Kingdom of Romania (Antonescu’s Iron Guard)
+6. Independent State of Croatia (Ustaše regime)
+
+### 2. Major Allied Powers
+1. United States of America (US Army, OSS, Marines)
+2. British Empire (UK, Commonwealth, SOE)
+3. Soviet Union (Red Army, NKVD, Partisans)
+4. Free France (De Gaulle’s government, Resistance)
+5. Republic of China (Nationalist forces under Chiang)
+6. Polish Government-in-Exile (Home Army, Intelligence)
+
+### 3. Neutral & Opportunist States
+1. Francoist Spain (Falangists, Blue Division volunteers)
+2. Switzerland (Armed neutrality, espionage hub)
+3. Sweden (Iron ore supplier to both sides)
+4. Turkey (Balancing Axis/Allied pressure)
+5. Argentina (Pro-Axis leanings, Nazi refuge post-war)
+6. Portugal (Salazar’s authoritarian neutrality)
+
+### 4. Resistance & Underground Movements
+1. French Resistance (Maquis, SOE-backed cells)
+2. Polish Underground State (Home Army, Warsaw Uprising)
+3. Yugoslav Partisans (Tito’s communist guerrillas)
+4. Greek Resistance (ELAS vs. royalist factions)
+5. Jewish Partisans (Bielski Brigade, ghetto fighters)
+6. Italian Partisans (Anti-fascist CLN groups)
+
+### 5. Collaborator & Puppet Regimes
+1. Vichy France (Pétain’s collaborationist government)
+2. Slovak Republic (Tiso’s clerical fascist state)
+3. Manchukuo (Japanese puppet state in China)
+4. Quisling’s Norway (Nasjonal Samling regime)
+5. Independent State of Serbia (Nedic’s collaboration)
+6. Philippine Second Republic (Japanese-sponsored)
+
+### 6. Shadow Conspiracies & Secret Networks
+1. SS Ahnenerbe (Nazi occult-archaeology division)
+2. Black Orchestra (German anti-Hitler plotters)
+3. Soviet SMERSH (Stalin’s counter-intelligence)
+4. Japanese Kempeitai (Secret police & espionage)
+5. OSS Jedburgh Teams (Allied covert ops in Europe)
+6. Gehlen Organization (Post-war Nazi-intel network)
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The Defector – A trusted ally secretly works for the enemy
+2. False Flag – Your mission was staged by your own side to justify war
+3. The Judas Protocol – Your squad leader is an enemy plant
+4. Turncoat Hero – A celebrated war hero switches sides mid-battle
+5. The Ideological Crisis – Your faction’s war crimes make you question everything
+6. The Bitter Truce – You must cooperate with a hated enemy to survive
+
+### 2. Secrets & Hidden Agendas
+1. The Lost Intel – Critical orders were never delivered—who sabotaged them?
+2. The Phantom Unit – A rogue squad is impersonating your side, causing chaos
+3. The Stolen Weapon – A superweapon prototype vanishes—who took it?
+4. The Forgotten Prisoner – A POW knows a secret that could end the war
+5. The Ghost Division – A supposedly destroyed battalion returns
+6. The Cursed Orders – Your mission was designed to get you killed
+
+### 3. Sudden Disasters & Chaos
+1. Friendly Fire – Your own artillery is shelling your position
+2. The Bridge Too Far – Your retreat route is destroyed—now what?
+3. The Frozen Hell – A blizzard cuts off all communication
+4. The Ammo Dump Blow – Your supplies explode—was it sabotage?
+5. The Plague Outbreak – A biological weapon leaks into your ranks
+6. The Last Train – The only escape is a train already packed with enemies
+
+### 4. Moral Quandaries & War Crimes
+1. The Massacre Order – You’re told to execute civilians—do you obey?
+2. The Hostage Dilemma – Enemy soldiers use children as human shields
+3. The Prisoner’s Secret – A captured spy claims your side is lying
+4. The War Trophy – A comrade loots something that could doom you all
+5. The Forgotten Village – You find a town untouched by war—do you protect or exploit it?
+6. The Surrender Gambit – The enemy fakes surrender—do you take prisoners?
+
+### 5. Unexpected Alliances
+1. The Enemy of My Enemy – A hated foe offers to help against a greater threat
+2. The Partisan Truce – Resistance fighters demand your aid—or they’ll turn on you
+3. The Deserters’ Pact – Soldiers from both sides abandon the war together
+4. The Wounded Officer – Saving an enemy commander could change everything
+5. The Neutral Mediator – A Swiss or Swedish observer forces negotiations
+6. The Scientist’s Plea – A defecting researcher begs for asylum
+
+### 6. Supernatural & Unexplained
+1. The Cursed Relic – An ancient artifact causes madness in the ranks
+2. The Phantom Battalion – Ghost soldiers haunt the battlefield
+3. The Nazi Occult Experiment – A dark ritual goes horrifically wrong
+4. The Radio from the Future – Intercepted signals warn of impending doom
+5. The Immortal Soldier – A man who won’t die fights in every major battle
+6. The Vanishing Village – A town disappears overnight—what’s left is unexplainable
+
+===== Rides =====
+
+### 1. Tanks & Armored Vehicles
+1. Panzer IV (Germany) – Versatile medium tank
+2. T-34 (Soviet Union) – Rugged, mass-produced workhorse
+3. Sherman M4 (USA) – Reliable Allied mainstay
+4. Churchill (UK) – Heavy infantry tank
+5. Type 97 Chi-Ha (Japan) – Light/medium Pacific tank
+6. Semovente (Italy) – Tank destroyer/self-propelled gun
+
+### 2. Aircraft & Fighters
+1. Messerschmitt Bf 109 (Germany) – Iconic Luftwaffe fighter
+2. Supermarine Spitfire (UK) – Legendary British interceptor
+3. P-51 Mustang (USA) – Long-range escort fighter
+4. Yak-9 (Soviet Union) – Agile Eastern Front dogfighter
+5. Mitsubishi A6M Zero (Japan) – Naval fighter (dominant early war)
+6. Fiat G.55 (Italy) – Underrated late-war fighter
+
+### 3. Warships & Naval Vessels
+1. Bismarck (Germany) – Feared battleship (short-lived)
+2. USS Enterprise (USA) – Legendary aircraft carrier
+3. HMS Hood (UK) – Ill-fated battlecruiser
+4. Yamato (Japan) – Largest battleship ever built
+5. Soviet Gnevny-class Destroyer – Fast torpedo attacker
+6. Italian MAS Boat – Small, fast torpedo boat
+
+### 4. Transport & Utility Vehicles
+1. Opel Blitz (Germany) – Standard Wehrmacht truck
+2. Dodge WC (USA) – Versatile Allied military truck
+3. GAZ-67 (Soviet Union) – Rugged Soviet jeep
+4. Universal Carrier (UK) – Bren Gun Carrier tracked transport
+5. Type 94 Truck (Japan) – Small, unreliable but widely used
+6. Kettenkrad (Germany) – Half-track motorcycle
+
+### 5. Unconventional & Specialized
+1. Goliath Tracked Mine (Germany) – Remote-controlled explosive
+2. Schwimmwagen (Germany) – Amphibious Volkswagen
+3. LVT Water Buffalo (USA) – Amphibious landing vehicle
+4. Kaiten (Japan) – Manned suicide torpedo
+5. Panjandrum (UK) – Failed experimental rocket-wheel mine
+6. T-60 with Parachute (Soviet Union) – Air-droppable light tank
+
+### 6. Mounts & Beasts of War
+1. Cavalry Horses (Poland/Soviet Union) – Still used early war
+2. Armored War Dogs (Soviet Union) – Explosive-laden anti-tank hounds
+3. Camel Patrols (North Africa) – Used by British/SAS in deserts
+4. Reindeer Sleds (Finland) – Arctic logistics
+5. Carrier Pigeons (All Sides) – Vital communication method
+6. Elephant Log Transport (Burma Campaign) – British/Japanese use
+
+===== Politics =====
+
+### 1. Political Ideologies & Regimes
+1. Fascism (Ultranationalism, authoritarian control, cult of personality)
+2. Communism (Marxist-Leninist revolution, proletarian dictatorship)
+3. Liberal Democracy (Individual rights, free elections, capitalism)
+4. Monarchism (Royalist restoration movements)
+5. Militarism (Rule by military junta, expansionist ethos)
+6. Neutralism (Non-alignment, survival over ideology)
+
+### 2. Resistance & Underground Movements
+1. Partisan Warfare (Hit-and-run guerrilla tactics)
+2. Espionage Networks (Spies, saboteurs, double agents)
+3. Propaganda Warfare (Leaflets, radio broadcasts, morale ops)
+4. Defiance Through Culture (Banned music, covert art, hidden schools)
+5. Religious Dissent (Churches sheltering refugees, clergy resistance)
+6. Labor Strikes (Factory slowdowns, covert sabotage)
+
+### 3. Cultural Trends & Fashions
+1. Utility Fashion (Rationed fabrics, unisex workwear)
+2. Propaganda Aesthetics (Bold posters, nationalist kitsch)
+3. Noir Underground (Jazz clubs, black markets, coded dissent)
+4. Military Chic (Repurposed uniforms, trench coats)
+5. Traditionalist Revival (Folk dress as resistance symbol)
+6. Victory Hair & Makeup (Victory rolls, red lipstick as defiance)
+
+### 4. Philosophical & Ethical Conflicts
+1. Just War Theory (When is violence morally permissible?)
+2. Duty vs. Conscience (Following orders vs. moral rebellion)
+3. Survival Ethics (Collaboration vs. resistance—costs of living)
+4. Scientific Responsibility (Weapons research, medical experiments)
+5. National Identity (What defines a true patriot?)
+6. Postwar Reckoning (Justice, vengeance, or reconciliation?)
+
+### 5. Clandestine Plots & Schemes
+1. Coup d’État (Officers plotting to overthrow their government)
+2. False Flag Operation (Staging attacks to blame enemies)
+3. Assassination Plot (Targeting leaders, scientists, or defectors)
+4. Treason for Profit (Selling secrets to the highest bidder)
+5. Puppet Government (Installing a quisling regime)
+6. The Great Escape (POW breakout plans)
+
+### 6. Postwar Visions & Dreams
+1. World Government (UN precursor, never again idealism)
+2. Colonial Liberation (Independence movements gain momentum)
+3. Techno-Utopianism (Atomic energy as a peaceful miracle)
+4. Vengeance Fantasies (Death squads, vigilante justice)
+5. Cultural Renaissance (Artistic rebirth from ashes)
+6. Historical Revisionism (Rewriting the war’s narrative)
+
+===== Vibes =====
+
+### 1. Tactile Materials & Objects
+1. Oil-Stained Maps – Smudged with pencil marks and cigarette burns
+2. Waxed Canvas – Rain-slicked tarps, rucksacks, and gas mask bags
+3. Bakelite Radios – Crackling with propaganda or distant Morse code
+4. Hand-Stitched Repairs – Uniforms mended with mismatched thread
+5. Carbon Paper – Smudged duplicates of typed orders
+6. Brass Shell Casings – Warm to the touch, littering battlefields
+
+### 2. Sounds of War & Occupation
+1. Typewriters at Midnight – Clattering in makeshift HQ offices
+2. Needle on Vinyl – Jazz played softly in a blackout-curtained room
+3. Air Raid Sirens – A rising, wailing pitch that chills the blood
+4. Boots on Cobblestones – Marching or fleeing, never casual
+5. Pigeon Wings – Messenger birds released from rooftop coops
+6. The Click of a Safety – Off or on—never ambiguous
+
+### 3. Smells & Scents
+1. Diesel and Cordite – The acrid perfume of tank battalions
+2. Lye Soap – Harsh, hospital-clean on scrubbed hands
+3. Damp Wool – Uniforms that never fully dry in trenches
+4. Black Market Coffee – Burnt and bitter, but precious
+5. Mildewed Bunkers – Underground rot and stale sweat
+6. Orange Peel & Chlorine – A rare treat eaten in a gas drill
+
+### 4. Lighting & Visual Moods
+1. Candlelit Bunkers – Flickering shadows on concrete walls
+2. Searchlight Beams – Cutting through fog over the coast
+3. Glowing Cigarettes – The only light allowed during blackouts
+4. Blood-Red Sunsets – Filtered through smoke or desert dust
+5. Neon Bar Signs – Flickering in occupied cities, written in two languages
+6. Film Noir Shadows – Slatted blinds stripe a spy’s safehouse
+
+### 5. Telling Details & Ephemera
+1. Dog Tags – Notched to be wedged between teeth for ID
+2. Propaganda Matchbooks – Printed with slogans or enemy caricatures
+3. Folded Love Letters – Creased from rereading, hidden in helmet liners
+4. Chalked Symbols – Resistance codes on doorframes or curbs
+5. Pocket Mirrors – Used for signaling or checking for snipers
+6. Bloodstained Snow – Pink and granular where a body fell
+
+### 6. Cultural Aesthetics & Symbols
+1. War Bonds Posters – Bold typography, soaring eagles, grim-faced soldiers
+2. Graffiti Swastikas – Scratched over defaced murals of kings
+3. Victory Gardens – Neat rows of vegetables in bomb-scarred lots
+4. Trench Art – Shell casings hammered into roses or ashtrays
+5. Silk Escape Maps – Hidden in Monopoly boards or sewn into jackets
+6. Shrapnel Souvenirs – Polished and kept as luck charms
+
+===== Events =====
+
+### 1. Major Battles & Campaigns
+1. Operation Barbarossa (1941) – Nazi Germany invades the Soviet Union
+2. Battle of Stalingrad (1942-43) – Turning point on the Eastern Front
+3. D-Day (1944) – Allied invasion of Normandy
+4. Battle of Midway (1942) – Decisive Pacific naval battle
+5. Siege of Leningrad (1941-44) – 900 days of starvation and resistance
+6. Operation Market Garden (1944) – Failed Allied airborne offensive
+
+### 2. Political & Diplomatic Events
+1. Munich Agreement (1938) – Appeasement fails to stop Hitler
+2. Molotov-Ribbentrop Pact (1939) – Nazi-Soviet non-aggression treaty
+3. Yalta Conference (1945) – Allies discuss postwar Europe
+4. Pearl Harbor (1941) – Japan attacks, U.S. enters the war
+5. Wannsee Conference (1942) – Nazi Final Solution formalized
+6. V-E Day (1945) – Germany surrenders, Europe celebrates
+
+### 3. Atrocities & War Crimes
+1. The Holocaust (1933-45) – Systematic genocide of 6 million Jews
+2. Rape of Nanking (1937-38) – Japanese massacre in China
+3. Katyn Massacre (1940) – Soviets execute Polish officers
+4. Dresden Bombing (1945) – Controversial Allied firebombing
+5. Unit 731 (1936-45) – Japanese biological warfare experiments
+6. Lidice Massacre (1942) – Nazi reprisal against Czech village
+
+### 4. Home Front & Civilian Crises
+1. The Blitz (1940-41) – German bombing of British cities
+2. Japanese Internment (1942-45) – U.S. incarcerates citizens
+3. Warsaw Ghetto Uprising (1943) – Jews resist deportation
+4. Bengal Famine (1943) – British policies worsen starvation
+5. Rosie the Riveter (1942-45) – Women enter wartime workforce
+6. Vichy Collaboration (1940-44) – French regime aids Nazis
+
+### 5. Technological & Scientific Events
+1. Manhattan Project (1942-45) – Atomic bombs developed
+2. Enigma Code Broken (1941) – Allies crack Nazi communications
+3. V-2 Rockets (1944-45) – First ballistic missiles terrorize London
+4. Penicillin Mass Production (1943) – Revolutionizes battlefield medicine
+5. Radar Advances (1939-45) – Turns tide in Battle of Britain
+6. Operation Paperclip (1945-59) – U.S. recruits Nazi scientists
+
+### 6. Postwar & Legacy Events
+1. Nuremberg Trials (1945-46) – Nazi leaders prosecuted
+2. Berlin Airlift (1948-49) – Allies defy Soviet blockade
+3. Partition of Germany (1945-49) – East vs. West divide begins
+4. Hiroshima & Nagasaki (1945) – Atomic bombs end Pacific War
+5. UN Founded (1945) – Attempt to prevent future conflicts
+6. Cold War Begins (1947) – USSR vs. U.S. tensions escalate
+
+===== Plot =====
+
+### 1. The Calm Before the Storm
+1. [CIVILIAN] ignores [RADIO BROADCAST] warning of [INVASION], focused on [DAILY CHORE]
+2. [SOLDIER] says goodbye to [LOVED ONE] at [TRAIN STATION], promising [RETURN]
+3. [LOCAL LEADER] dismisses [DIPLOMAT]’s warnings, insisting [NEUTRALITY] will protect them
+4. [CHILD] trades [TOY] with [FRIEND] as [SOLDIERS] march through [TOWN SQUARE]
+5. [JOURNALIST] documents [PROPAGANDA POSTER] while [OFFICER] watches from [SHADOWS]
+6. [FAMILY] hides [HEIRLOOM] in [FLOORBOARDS] as [AIR RAID SIREN] sounds in [DISTANCE]
+
+### 2. The Storm Breaks
+1. [BOMB] destroys [HOMETOWN], leaving [PROTAGONIST] clutching [PHOTO OF LOVED ONE]
+2. [SOLDIER] abandons [MORAL CODE] to save [COMRADE] during [AMBUSH]
+3. [REFUGEE] bribes [SMUGGLER] with [LAST COIN] for passage on [ESCAPE SHIP]
+4. [SPY] slips [FALSE INTEL] to [ENEMY OFFICER], triggering [BATTLE]
+5. [MEDIC] tends to [WOUNDED CHILD] while [ARTILLERY] shakes [FIELD HOSPITAL]
+6. [RESISTANCE FIGHTER] steals [WEAPON CACHE] from [OCCUPIED POLICE STATION]
+
+### 3. The Darkness Deepens
+1. [MOTHER] trades [WEDDING RING] for [LOAF OF BREAD] at [BLACK MARKET]
+2. [BETRAYER] points [GUN] at [NEIGHBOR], revealing [HIDING JEWS] to [GESTAPO]
+3. [PRISONER] scratches [FAMILY NAME] into [CELL WALL] before [EXECUTION SQUAD]
+4. [SOLDIER] finds [ENEMY’S LETTER FROM HOME], questioning [WAR’S PURPOSE]
+5. [CHILD] delivers [SECRET MESSAGE] past [CHECKPOINT], hiding it in [DOLL]
+6. [PARTISAN] blows up [RAILWAY], delaying [TROOP TRANSPORT] but costing [LIVES]
+
+### 4. The Turning Tide
+1. [ALLIED PILOT] crash-lands near [FARMHOUSE], saved by [LOCAL TEENAGER]
+2. [UNDERGROUND PRINTER] distributes [LIBERATION LEAFLETS], mocking [TYRANT]
+3. [SPY NETWORK] intercepts [ENEMY PLAN], saving [DOOMED BATTALION]
+4. [DEFECTOR] reveals [WAR CRIME EVIDENCE] to [JOURNALIST], sealing [FATE]
+5. [VILLAGE] cheers as [NAZI FLAG] is torn down, replaced with [OLD BANNER]
+6. [SCIENTIST] sabotages [SECRET WEAPON], dooming [FÜHRER’S DREAM]
+
+### 5. The Final Push
+1. [TANK CREW] rams [LAST SHELL] into [ENEMY BUNKER], knowing [SURVIVAL IS HOPELESS]
+2. [SNIPER] spares [YOUNG ENEMY SOLDIER], then is shot by [HIS COMMANDER]
+3. [HOMELESS ORPHAN] leads [LOST SQUAD] through [BOMBED-OUT CITY]
+4. [GENERAL] ignores [ORDERS] to save [CIVILIANS], dooming [HIS CAREER]
+5. [WAR CORRESPONDENT] films [MASS GRAVE], vomiting at [THE SCENT]
+6. [LOVERS] reunite in [RUINED CHURCH], only for [ONE] to die in [FINAL SHELLING]
+
+### 6. The Ashes Settle
+1. [SURVIVOR] returns to [HOMETOWN], finding only [CHARRED PHOTO ALBUM]
+2. [SOLDIER] drops [DOG TAGS] on [GRAVE], whispering [EMPTY APOLOGY]
+3. [WAR CRIMINAL] is hanged, but [VICTIM’S SON] feels no [SATISFACTION]
+4. [WIDOW] plants [TREE] where [HOUSE] stood, vowing [NEVER AGAIN]
+5. [CHILD OF WAR] asks [GRANDPARENT], “Why did [THEY] fight?”, holding [OLD MEDAL]
+6. [HISTORIAN] closes [ARCHIVE FILE], realizing [NO ONE REMEMBERS THE NAMES]
+
+===== War =====
+
+### 1. The Gathering Storm
+1. [HITLER] violates [TREATY OF VERSAILLES] by remilitarizing [RHINELAND], testing [ALLIED RESPONSE]
+2. [MUSSOLINI] invades [ETHIOPIA], exposing [LEAGUE OF NATIONS’ WEAKNESS]
+3. [SPANISH CIVIL WAR] becomes proxy conflict, with [GERMAN/ITALIAN] backing [FRANCO]
+4. [JAPAN] launches [FULL-SCALE INVASION] of [CHINA], committing [NANKING MASSACRE]
+5. [MUNICH AGREEMENT] appeases [NAZI GERMANY], sacrificing [CZECHOSLOVAKIA]
+6. [GERMANY] signs [NON-AGGRESSION PACT] with [USSR], secretly dividing [POLAND]
+
+### 2. Blitzkrieg & Conquest
+1. [GERMANY] invades [POLAND] with [BLITZKRIEG TACTICS], triggering [WWII]
+2. [SOVIET UNION] invades [FINLAND], suffering [HUMILIATING LOSSES] in [WINTER WAR]
+3. [FRANCE] collapses after [DUNKIRK EVACUATION], leaving [BRITAIN ALONE]
+4. [BATTLE OF BRITAIN] begins as [LUFTWAFFE] bombs [LONDON], but fails to [BREAK MORALE]
+5. [ITALY] invades [GREECE], but is pushed back by [DETERMINED RESISTANCE]
+6. [ROMMEL] arrives in [NORTH AFRICA], turning [DESERT WAR] into [AXIS ADVANTAGE]
+
+### 3. Global War Escalates
+1. [OPERATION BARBAROSSA] begins as [GERMANY] betrays [USSR], racing toward [MOSCOW]
+2. [JAPAN] bombs [PEARL HARBOR], forcing [USA] to abandon [ISOLATIONISM]
+3. [NAZIS] implement [FINAL SOLUTION] at [WANNSEE CONFERENCE], systematizing [GENOCIDE]
+4. [BATAAN DEATH MARCH] follows [JAPANESE VICTORY] in [PHILIPPINES], shocking [ALLIES]
+5. [STALINGRAD] becomes [TURNING POINT] as [SOVIETS] encircle [6TH ARMY]
+6. [MIDWAY] cripples [JAPANESE NAVY] after [CODEBREAKERS] predict [AMBUSH]
+
+### 4. The Tide Turns
+1. [SOVIETS] win at [KURSK], the largest [TANK BATTLE] in history
+2. [ALLIES] invade [SICILY], toppling [MUSSOLINI] and forcing [ITALIAN SURRENDER]
+3. [D-DAY] lands [ALLIED FORCES] on [NORMANDY BEACHES], opening [SECOND FRONT]
+4. [MARIANAS TURKEY SHOOT] decimates [JAPANESE AIR POWER], securing [PACIFIC AIR SUPERIORITY]
+5. [WARSAW UPRISING] is crushed by [NAZIS] as [SOVIETS] watch from [OUTSKIRTS]
+6. [BATTLE OF THE BULGE] becomes [HITLER’S LAST GAMBLE], but fails to [SPLIT ALLIES]
+
+### 5. Collapse of the Axis
+1. [SOVIETS] storm [BERLIN], forcing [HITLER] to commit [SUICIDE IN BUNKER]
+2. [FDR DIES], leaving [TRUMAN] to decide [ATOMIC BOMB USE] against [JAPAN]
+3. [MACARTHUR] returns to [PHILIPPINES], fulfilling [“I SHALL RETURN” PROMISE]
+4. [DRESDEN] is firebombed, sparking [ETHICAL DEBATES] over [CIVILIAN CASUALTIES]
+5. [MUSSOLINI] is executed by [PARTISANS], his body displayed in [MILAN]
+6. [OKINAWA] becomes [BLOODIEST PACIFIC BATTLE], foreshadowing [JAPAN’S FANATICISM]
+
+### 6. Aftermath & Reckoning
+1. [POTSDAM CONFERENCE] divides [GERMANY] and sets [JAPANESE ULTIMATUM]
+2. [HIROSHIMA & NAGASAKI] are destroyed by [ATOMIC BOMBS], forcing [JAPANESE SURRENDER]
+3. [NUREMBERG TRIALS] prosecute [NAZI LEADERS] for [CRIMES AGAINST HUMANITY]
+4. [UNITED NATIONS] is founded to prevent [FUTURE WARS], but [COLD WAR TENSIONS] rise
+5. [ISRAEL] is created amid [JEWISH DISPLACEMENT], igniting [MIDDLE EAST CONFLICTS]
+6. [EUROPE] lies in ruins, as [Marshall Plan] rebuilds [WEST] while [USSR] tightens [IRON CURTAIN]

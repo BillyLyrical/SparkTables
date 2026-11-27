@@ -1,0 +1,656 @@
+====== Barfly ======
+
+A Roleplaying Game about Charles Bukowski, Tom Waits, barflys and brawlers, American blue collar losers in urban squalor.
+
+===== Roles =====
+
+1. THE DRUNKS  
+1. The Philosophical Drunk – Quotes Nietzsche between shots of rotgut.  
+2. The Reluctant Teetotaler – Swore off the bottle… yesterday.  
+3. The Bottle Collector – Not for recycling; each holds a memory (or a ghost).  
+4. The Barstool Philosopher – Offers life advice no one asked for.  
+5. The Blackout Poet – Writes brilliant verses they can’t remember by dawn.  
+6. The Functional Alcoholic – Holds a job, barely, and a grudge better.
+
+2. THE WORKERS  
+1. The Burned-Out Mechanic – Knows engines better than people.  
+2. The Night Janitor – Cleans up other people’s messes, literally and spiritually.  
+3. The Ex-Con Line Cook – Flips burgers with the same intensity as prison shivs.  
+4. The Taxi Driver – Has seen it all, remembers half, charges extra for silence.  
+5. The Garbage Man – Picks up what the world discards—including secrets.  
+6. The Factory Ghost – Punches a clock that stopped ticking decades ago.
+
+3. THE ARTISTS  
+1. The Failed Novelist – Carries a manuscript no one will ever read.  
+2. The Streetcorner Bluesman – Plays for change and catharsis.  
+3. The Graffiti Prophet – Tags truths the city tries to whitewash.  
+4. The Junk Sculptor – Builds beauty from alley scrap and broken dreams.  
+5. The Open Mic Tragedian – Reads poetry that makes drunks cry into their beer.  
+6. The Haunted Photographer – Captures souls the subjects didn’t know they’d lost.
+
+4. THE LOVERS & LOSERS  
+1. The Heartbreak Mechanic – Fixes cars, not relationships.  
+2. The One-Night Stand Regular – Knows every motel clerk by first name.  
+3. The Eternal Divorcée – Wears wedding rings from three failed marriages like medals.  
+4. The Lonely Phone Booth Romantic – Still calls exes from payphones out of habit.  
+5. The Barfly Casanova – Charms with stories, pays with IOUs.  
+6. The Ghost of a Good Girlfriend – Haunts her own life, wondering what went wrong.
+
+5. THE FIGHTERS  
+1. The Retired Brawler – Knuckles scarred, pride intact, liver failing.  
+2. The Pool Shark with a Switchblade – Wins games and starts wars.  
+3. The Bouncer with a Conscience – Lets poets in free, throws out bullies.  
+4. The Street Preacher of Pain – Believes suffering is the only truth.  
+5. The Barroom Boxer – Takes beatings for beer money and dignity.  
+6. The Knife Collector – Doesn’t like to talk about it. Doesn’t have to.
+
+6. THE OUTCASTS  
+1. The Neighborhood Witch – Reads tarot, brews bathtub gin, knows your secrets.  
+2. The War Vet Nobody Thanks – Talks to ghosts only he can see.  
+3. The Runaway Saint – Lives in abandoned buildings, feeds stray cats and lost souls.  
+4. The Radio Static Mystic – Hears prophecies in between AM stations.  
+5. The Exiled Union Man – Blacklisted, bitter, but still union to the bone.  
+6. The Alley Cat Whisperer – Speaks fluent feral, sleeps under dumpsters, owns nothing but freedom.
+
+===== Ties =====
+
+1. Drinking Buddies  
+1. Shared a bottle under a busted streetlamp every Tuesday for 12 years.  
+2. Once drank each other under the table—now it’s a sacred rivalry.  
+3. Know where the other hides their emergency flask.  
+4. Split a fifth during a blackout and confessed everything.  
+5. You owe them a drink they’ll never collect—out of respect.  
+6. Stole their favorite barstool… and they let you keep it.  
+
+2. Blood or Chosen Family  
+1. Raised each other’s kids when the other was in county.  
+2. Buried their old man together in a rainstorm.  
+3. Share a P.O. box for letters nobody else should read.  
+4. Got matching tattoos after a fight that nearly killed you both.  
+5. Their kid calls you “Uncle,” even though you’re not.  
+6. Swore a blood oath over cheap whiskey at 17—and kept it.  
+
+3. Debts & Grudges  
+1. They covered your tab when you were broke—and never mentioned it again.  
+2. You took the fall for their mistake. They know it. You never speak of it.  
+3. Broke their nose once. Now you buy their coffee every morning.  
+4. They know about the night you ran. You know why they won’t leave town.  
+5. Still owe them $47, but it’s not about the money anymore.  
+6. They ratted you out… but saved your life doing it.  
+
+4. Shared Haunts  
+1. Used to sleep in the same flophouse room—different shifts, same mattress.  
+2. Met at a dive so bad it’s now condemned. Still meet there on anniversaries.  
+3. Share a secret spot behind the old cannery where the world can’t find you.  
+4. Both got banned from The Rusty Nail for life—but sneak in through the back.  
+5. Took turns sleeping in the same bus shelter during that winter.  
+6. You know which booth at Denny’s they always sit in—even when they’re not there.  
+
+5. Wreckage & Redemption  
+1. They pulled you out of the gutter—literally—and you never thanked them.  
+2. You both tried to quit drinking… failed… now you watch each other’s backs.  
+3. Wrote a bad poem about them that ended up on the jukebox.  
+4. Their dog died. You showed up with a shovel and a six-pack.  
+5. You’re the only one who knows they can actually sing.  
+6. They’re the reason you stopped fighting… or started again.  
+
+6. Quiet Understandings  
+1. Nod when you pass on the street—no words needed.  
+2. Know exactly how they take their coffee (black, one sugar, always lukewarm).  
+3. Never ask about the scar on their neck. They never ask about your limp.  
+4. Save the last cigarette for each other—without saying a word.  
+5. You both know who really started the fire at O’Malley’s.  
+6. They’ll call you at 3 a.m. You’ll answer. No explanations.  
+
+===== Needs =====
+
+1. SURVIVAL  
+1. Keep the lights on this month—any way you can.  
+2. Find enough cash for tomorrow’s bottle, today.  
+3. Stay off the streets long enough to sleep without getting rolled.  
+4. Keep your landlord from changing the locks—one more day.  
+5. Eat something that isn’t from a dumpster.  
+6. Dodge the cops long enough to sober up.
+
+2. REDEMPTION  
+1. Write that poem/novel/song that finally makes sense of the mess.  
+2. Apologize to the one person you really hurt—before it’s too late.  
+3. Stay clean for a week. Just one damn week.  
+4. Reconnect with your kid before they forget your face.  
+5. Make good on a promise you broke years ago.  
+6. Do one decent thing—no payoff, no audience, just you knowing.
+
+3. REVENGE  
+1. Find the bastard who stole your last good thing—and make him bleed.  
+2. Ruin the foreman who fired you for no reason.  
+3. Shame the lover who left you in the rain without a word.  
+4. Burn down the bar that banned you unjustly.  
+5. Expose the crooked cop who framed your brother.  
+6. Make someone feel the humiliation you’ve carried for years.
+
+4. ESCAPE  
+1. Hitch a ride out of this town—any direction, just go.  
+2. Lose yourself in a bottle until the memories fade.  
+3. Fake your death and start over as someone nobody knows.  
+4. Win just enough at cards to buy a bus ticket to nowhere.  
+5. Get locked up—jail’s quieter than this life.  
+6. Chase a rumor of work out west where no one knows your name.
+
+5. LOYALTY  
+1. Protect your regular barstool buddy—no matter how deep the trouble.  
+2. Watch your sister’s back while she tries to get clean.  
+3. Repay the old bartender who fed you when you had nothing.  
+4. Keep your word to a dead friend—even if it gets you killed.  
+5. Stand by your union brothers, even when the strike turns ugly.  
+6. Guard your dog with your life—he’s the only one who never judged you.
+
+6. GLORY (OF A SORT)  
+1. Get your name in a song—true or not, just make it last.  
+2. Win the neighborhood arm-wrestling title and hold it for a year.  
+3. Be remembered as the guy who stood up to Dirty Frank at O’Malley’s.  
+4. Have your poem read aloud at the dive’s open mic night—sober.  
+5. Be the last one standing after the brawl clears out.  
+6. Leave behind one thing worth stealing—so someone keeps you alive in memory.
+
+===== Things =====
+
+## 1. Liquor & Vessels
+1. A half-empty bottle of cheap whiskey with a bullet hole through it
+2. A chipped ceramic mug with "World's Best [Obscure Job]" painted on the side
+3. A hip flask filled with something that burns going down
+4. A mason jar containing mysterious fermented liquid
+5. A beer bottle with the label torn off, full of change
+6. A wine glass with lipstick stains from someone long gone
+
+## 2. Tools of the Trade
+1. A well-worn fountain pen with dried ink stains on the grip
+2. A set of lock picks wrapped in an oily rag
+3. A typewriter ribbon case containing rolled-up cash
+4. A hammer with a handle worn smooth by desperate hands
+5. A crowbar that's seen too much action
+6. A screwdriver with a broken tip and a handle held together with electrical tape
+
+## 3. Weapons & Instruments of Violence
+1. Brass knuckles with blood still under the metal rings
+2. A switchblade with a pearl handle and a wonky spring
+3. A broken pool cue with sharp splintered edges
+4. A tire iron wrapped in duct tape and old bandages
+5. A .38 Special with the serial number filed off
+6. A broken bottle with a piece of cloth still wrapped around the neck
+
+## 4. Personal Effects & Memorabilia
+1. A photograph of someone who left, torn but not completely destroyed
+2. A letter from a lawyer about back rent or child support
+3. A key to a place that might not exist anymore
+4. A pack of cigarettes with a phone number written on the box
+5. A worn-out lucky charm or religious medallion
+6. A pay stub from a job that ended badly
+
+## 5. Cash & Valuables
+1. A wad of crumpled bills held together with a rubber band
+2. A pocket watch that stopped working years ago
+3. A gold ring that's seen better days and better fingers
+4. A handful of casino chips from a place that closed down
+5. A money clip holding mostly singles and regret
+6. A small bag of what might be drugs or might be sugar
+
+## 6. Miscellaneous Junk & Artifacts
+1. A newspaper clipping about a crime or accident
+2. A bus ticket to nowhere, dated last Tuesday
+3. A piece of paper with numbers that might be lottery numbers or phone numbers
+4. A lighter with a pornographic picture under the transparent plastic
+5. A set of dice that have never seen a clean table
+6. A can of beer that's been sitting in the sun too long
+
+===== Places =====
+
+1. APARTMENTS  
+1. A studio above a shuttered laundromat, walls sweating mildew, bathtub in the kitchen.  
+2. Rent-by-the-week flophouse with flickering fluorescents and neighbors who vanish mid-shift.  
+3. Former railroad worker’s tenement, now held together by duct tape and spite.  
+4. Top-floor walk-up with a collapsed ceiling, rain pools like holy water in the bedroom.  
+5. Apartment with no door—just a hanging shower curtain printed with old newspaper clippings.  
+6. Rent-controlled unit inherited from a dead uncle, filled with his unpaid utility bills and taxidermied cats.
+
+2. BARROOMS & DINERS  
+1. A bar where the stools are bolted to the floor and everyone knows your tab by heart.  
+2. All-night greasy spoon where the waitress calls you “honey” but won’t make eye contact.  
+3. Dive with a jukebox that only plays Tom Waits and static.  
+4. Former brothel turned into a karaoke bar—still smells like regret and cheap perfume.  
+5. Hole-in-the-wall beer joint with a payphone that rings once a night, always at 3:07 a.m.  
+6. Corner bar where the regulars play chess with bottle caps and never speak above a whisper.
+
+3. ABANDONED SPOTS  
+1. Gutted factory cafeteria—rusted tables, graffiti saints on the walls, raccoons in the freezer.  
+2. Vacant movie theater with one flickering projector and a ghost who sings showtunes.  
+3. Derelict ambulance parked behind a junkyard—mattress in the back, still smells like iodine.  
+4. Collapsed church basement used for underground boxing and whispered confessions.  
+5. Boarded-up library where someone’s turned the Dewey Decimal shelves into a bunkhouse.  
+6. Burnt-out bowling alley with one working lane—used for target practice and late-night sermons.
+
+4. VEHICLES & TRAILERS  
+1. 1972 Cadillac with no engine, parked permanently in a vacant lot—bed, booze, and a shotgun inside.  
+2. Trailer on cinderblocks in a floodplain, tin roof held down by old tires and hubcaps.  
+3. Converted school bus painted black, windows covered in duct tape and dead moths.  
+4. Abandoned ice cream truck repurposed as a mobile whiskey still—siren still works.  
+5. Houseboat sinking slowly into a polluted canal, radio always tuned to static gospel.  
+6. Semi-truck sleeper cab with a stained futon, 40 empty pint bottles, and a .38 under the pillow.
+
+5. PUBLIC & LIMINAL ZONES  
+1. 24-hour bus station bathroom stall—someone’s been living in it for weeks.  
+2. Rooftop water tower access platform, strung with fairy lights and stolen road signs.  
+3. Underpass graffiti den beneath the interstate, fire pit ringed with cracked porcelain sinks.  
+4. Empty laundromat after hours—sleeping on folding tables, dryer used as a closet.  
+5. Public library reading room at closing time—guy in the corner won’t leave, muttering poetry.  
+6. Rooftop garden tended by an old vet who trades tomatoes for canned meat and silence.
+
+6. UNEXPECTED REFUGES  
+1. Abandoned phone booth wired to a car battery—used as a confessional and nap spot.  
+2. Storage unit rented under a fake name, filled with typewriters, whiskey, and unsent letters.  
+3. Back room of a pawn shop where the owner lets you crash if you bring in something interesting.  
+4. Stairwell between the 4th and 5th floors of a condemned hotel—cots, candles, no questions asked.  
+5. Inside a giant roadside owl statue (motel sign)—hollowed out, just enough room to curl up.  
+6. Empty coffin in a defunct funeral parlor—lined with old newspapers, smells like cedar and gin.
+
+===== Foes =====
+
+1. Drunkards & Regulars  
+1. The Weeping Widower – Sobers up just enough to start fights over imagined slights.  
+2. The Pool Shark – Never carries a weapon but knows how to break a cue across your ribs.  
+3. The Ex-Con Bartender – Keeps a baseball bat under the counter and a grudge in his gut.  
+4. The Coughing Mechanic – Grease-stained, chain-smoking, and always spoiling for a scrap.  
+5. The Two-Fisted Taxi Driver – Off-shift and itching to pick up fares… or fights.  
+6. The Barroom Philosopher – Talks a big game until someone punches him—then cries like a baby.
+
+2. Street Toughs & Thugs  
+1. The Scrapyard Brawler – Smells like rust and sweat, swings like a dropped engine block.  
+2. The Motorcycle Courier – Leather vest, no helmet, and a switchblade taped to his thigh.  
+3. The Union Goon – Sent to rough up scabs or freelancers stepping on turf.  
+4. The Parking Lot Enforcer – Claims every curb like it’s his birthright.  
+5. The Dog-Fighting Hood – Knuckle tattoos, pit bull on a chewed leash, zero patience.  
+6. The Dumpster Diver with a Grudge – Knows every alley, carries a tire iron “just in case.”
+
+3. Law & Semi-Law  
+1. The Beat Cop on Overtime – Tired, cynical, and not above planting evidence.  
+2. The Parking Enforcement Officer – Surprisingly vicious when challenged.  
+3. The Off-Duty Bouncer – Still thinks he’s working, even at 3 a.m. in a diner.  
+4. The Repo Man – Will tow your soul if you’re late on payments.  
+5. The Fire Marshal – Suspicious eyes, clipboard, and a habit of shutting down dives.  
+6. The Meter Maid with Brass Knuckles – Nobody messes with her route.
+
+4. Hustlers & Small-Time Crooks  
+1. The Three-Card Monte Dealer – Fast hands, faster mouth, and two buddies watching your back.  
+2. The Bootlegger – Sells bathtub gin that’ll blind you or kill you—your choice.  
+3. The Pawnshop Fence – Knows every stolen watch in the city and who’s dumb enough to buy it.  
+4. The Street Bookie – Always got a pencil behind his ear and a grudge against winners.  
+5. The Fake Vietnam Vet – Sells “medals” and sob stories outside the VFW hall.  
+6. The Laundromat Launderer – Runs quarters through dryers to clean dirty cash—and beat up snoops.
+
+5. Workplace Rivals & Blue-Collar Betrayals  
+1. The Foreman Who Hates Dreamers – Believes poetry is for queers and slackers.  
+2. The Line Cook with a Cleaver – Never forgets who shorted him on tips.  
+3. The Janitor Who Knows Too Much – Sees everything, says nothing—until he’s paid to talk.  
+4. The Garbage Man Union Steward – Controls the routes… and who gets “accidentally” compacted.  
+5. The Tow Truck Driver Who Picks Fights – Claims your car was illegally parked—then tows your dignity.  
+6. The Dishwasher with a Napkin Full of Secrets – Overhears everything, trades gossip like ammo.
+
+6. Strays & Oddballs of the Gutter  
+1. The Rat-Catcher – Wears gloves made of tire rubber, carries a sack of twitching tails.  
+2. The Human Statue Gone Feral – Used to pose for quarters—now mugs for bus fare.  
+3. The One-Eyed Shoeshine – Polishes your shoes while picking your pockets.  
+4. The Newspaper Seller with a Grudge – Yells headlines like accusations.  
+5. The Street Preacher with Brass Knuckles – “Repent—or I’ll knock your teeth out for Satan.”  
+6. The Feral Pigeon Feeder – Throws seeds and broken glass with equal enthusiasm.
+
+===== Sides =====
+
+1. The Families (Blood & Bottle)  
+1. The O’Leary Clan – Irish dockworkers turned barroom kings, their loyalty sealed with cheap whiskey and knuckle-dusters.  
+2. La Familia Roja – A Mexican-American crew running numbers, protection, and poetry slams out of a taqueria basement.  
+3. The Holloways – Appalachian transplants who run moonshine, cockfights, and folk-blues funerals.  
+4. The Petroviches – Eastern European ex-cons who launder money through a failing cabaret and a chain of laundromats.  
+5. The Nguyens – A tight-knit refugee family running a pho shop by day, loan-sharking by night—with a soft spot for poets who pay in sonnets.  
+6. The Blackwell Twins – Inseparable siblings who lead a crew of ex-junkies turned vigilante debt collectors, armed with switchblades and dog-eared Bukowski paperbacks.
+
+2. The Street Gangs (Concrete & Cigarettes)  
+1. The Rust Hounds – Graffiti-tagging brawlers who worship decay, muscle cars, and Tom Waits lyrics like scripture.  
+2. The Neon Reapers – Drag queens, streetwalkers, and ex-cons who control the after-hours club scene with glitter and brass knuckles.  
+3. The Inkwell Syndicate – Tattoo artists, forgers, and ex-librarians who deal in black-market books and bootleg jazz records.  
+4. The Bottle Brigade – Homeless veterans and gutter punks who “tax” drunks outside bars and run underground dice games in storm drains.  
+5. The 4th Street Apostles – A quasi-religious cult of barflies who believe the next great American prophet will be found passed out in a booth at Lou’s Tavern.  
+6. The Chrome Vultures – Bike mechanics and grease monkeys who hijack repo’d vehicles and run chop-shop poetry readings.
+
+3. The Conspiracies (Whispers in the Smoke)  
+1. The Bureau of Forgotten Men – A shadowy cabal of ex-cops, union bosses, and washed-up boxers who manipulate bar fights to control district elections.  
+2. The Paper Moon Society – Librarians, journalists, and typewriter repairmen who leak truths through pulp zines and coded crossword puzzles.  
+3. The 3AM Choir – A network of insomniac janitors, taxi drivers, and graveyard-shift nurses who believe the city’s soul is spoken only in the dead of night.  
+4. The Last Typewriter League – Anarchists who sabotage digital surveillance by flooding the city with hand-typed manifestos and mimeographed curses.  
+5. The Hollow Dollar Pact – A coalition of pawnbrokers, gamblers, and coin collectors who track the flow of cursed money through dive bars and bus stations.  
+6. The Gutter Illuminati – Self-styled philosophers who meet in flophouse basements to plot the downfall of sobriety, capitalism, and clean shirts.
+
+4. The Ideological Sides (Scars & Screeds)  
+1. The Bottle Pessimists – Believe hope is the first symptom of delirium tremens; only despair is honest.  
+2. The Barstool Anarchists – Preach chaos, free drinks, and the abolition of clocks—all from the same rickety stool.  
+3. The Whiskey Marxists – Union loyalists who quote Engels between shots and unionize strippers, dishwashers, and alley cats.  
+4. The Neon Nihilists – Flaunt style over substance, believing nothing matters—so why not look damn good while it all collapses?  
+5. The Gospel of the Gutters – Street preachers who say God speaks through broken glass, bad checks, and last-call regrets.  
+6. The Romantic Ruinists – Artists and drunks who fetishize decay, claiming beauty only blooms in rot.
+
+5. The Underground Nations (Borders Drawn in Spilled Beer)  
+1. The Republic of Last Call – A sovereign zone declared nightly from 1:30–2:00 AM in any bar that still serves after hours.  
+2. The Free State of Flophouse Row – A cluster of SROs, hostels, and abandoned storefronts where rent is paid in stories or blood.  
+3. The Diners’ Confederacy – All-night diners form a loose alliance; their booths are embassies, coffee is currency.  
+4. The Bus Station Caliphate – Transient prophets rule the terminals; departure boards are sacred texts.  
+5. The Laundromat League – Spin cycles dictate law; detergent is contraband; lint traps hide secrets.  
+6. The Alleyway Accord – A neutral zone between territories where disputes are settled with dice, cards, or bare fists—no guns allowed.
+
+6. The Barroom Factions (Booze, Blood, Brotherhood)  
+1. The Whiskey Trust – Spirits peddlers who control the good stuff and decide who gets a second round.  
+2. The Pool Sharks of Purgatory – Hustlers who take souls (and wallets) one game at a time.  
+3. The Jukebox Jury – Self-appointed music judges who ban songs—and patrons—for bad taste.  
+4. The Bartender’s Guild – Silent, all-seeing, and all-knowing; they remember every tab, every sin, every unspoken confession.  
+5. The Last Round Coalition – A rotating alliance of regulars who fund one another’s final drinks when the money runs out.  
+6. The Clean Glass Conspiracy – Staff and patrons who believe a truly clean glass means the bar’s lost its soul—and they’ll fight to keep it grimy.
+
+===== Twists =====
+
+1. The Bottle Betrays You  
+1. The last shot of rotgut you downed was spiked—with truth serum.  
+2. Your “lucky” flask is bugged by a rival or a fed.  
+3. That hangover isn’t from booze—it’s from poison slipped in your drink last night.  
+4. Your favorite dive bar’s well whiskey has been replaced with holy water by a vengeful ex-preacher.  
+5. You wake up with a tattoo you don’t remember getting… and it’s a confession.  
+6. The bottle you’ve been nursing all week is empty—but you swear you never poured the last glass.
+
+2. The Wrong Kind of Friend  
+1. Your drinking buddy sold you out to the cops for bus fare outta town.  
+2. The quiet woman at the end of the bar is your estranged daughter.  
+3. Your only true pal has been dead for three days—you just haven’t noticed yet.  
+4. The guy buying your rounds is an undercover narc… or maybe just lonely.  
+5. Your oldest friend owes your worst enemy a life debt—and you’re the payment.  
+6. The stray dog that follows you home knows more about your past than you do.
+
+3. Debt Comes Due  
+1. The loan shark forgives your debt… but now you owe him a favor worse than money.  
+2. Your tab at the bar has been paid—but the price was your future.  
+3. You find a winning lottery ticket in your pocket… dated tomorrow.  
+4. The bar owner says you’ve already died once in this place—and your soul’s still on layaway.  
+5. You wake up married to a stranger who claims you promised them everything.  
+6. Your rent’s been covered… by someone who now owns your name.
+
+4. The Past Drags You Back  
+1. A newspaper clipping from 20 years ago shows you at a crime scene you don’t recall.  
+2. Your childhood home is now a flophouse—and your old room still has your name carved in the wall.  
+3. A voice on a payphone knows your real name—the one you buried with your old life.  
+4. The jukebox only plays songs you wrote in a life you don’t remember living.  
+5. A photograph surfaces showing you with people who all died last week.  
+6. Your reflection in the bar mirror is ten years younger… and scared.
+
+5. The City Has Teeth  
+1. The alley you always cut through has grown a new dead end… with your name on it.  
+2. Pigeons start delivering notes written in your handwriting.  
+3. Streetlights go out one by one whenever you walk beneath them.  
+4. Rain only falls on you—everyone else stays dry.  
+5. Your apartment number changes every time you come home drunk.  
+6. The city bus only stops for you when you’re running from something.
+
+6. The Lie You Swallowed  
+1. You never actually got fired—you walked out and forgot.  
+2. The war you fought in never happened.  
+3. Your memoir was published… but you never wrote it.  
+4. You’ve been writing letters to someone who’s been dead since ’78.  
+5. The kid you thought was yours ain’t—but you love ‘em anyway.  
+6. You’re not the writer of your life—you’re just a character in someone else’s sad poem.
+
+===== Rides =====
+
+1. Rusted Rides (Cars & Trucks)  
+1. ’78 Ford Pinto – Runs on fumes, spite, and a prayer; door handle held on with baling wire.  
+2. ’83 Chevy Caprice – Police surplus with bullet holes patched with duct tape and hubcaps stolen for beer money.  
+3. ’69 Dodge Dart – “Runs when it wants to.” Smells faintly of regret and spilled whiskey.  
+4. ’91 Ford F-150 – Missing passenger door, back window held up with a license plate from ’03.  
+5. ’73 VW Bug – Formerly yellow, now just rust with ambition. Back seat full of empty bottles and unpaid parking tickets.  
+6. Abandoned School Bus – Parked permanently behind a dive bar; used as a crash pad and impromptu stage for drunks with harmonicas.
+
+2. Two-Wheeled Misery (Bikes & Scooters)  
+1. Stolen 10-Speed – No brakes, no lights, no conscience.  
+2. Harley-Davidson Fat Boy (’87) – Loud, unreliable, and covered in hand-painted demons drawn during a bender.  
+3. Moped with a Lawnmower Engine – Barely street legal, smells like burning oil and bad decisions.  
+4. BMX Frankenbike – Cobbled together from three different junkyard frames; one pedal’s a soup can.  
+5. Police Evidence Bike – Confiscated from a tweaker; handlebars wrapped in electrical tape and desperation.  
+6. Schwinn Sidewinder – Belonged to someone’s kid, now chained to a lamppost outside a flophouse—key long lost.
+
+3. Public Transit Purgatory  
+1. Night Bus #442 – Runs once an hour after midnight; driver mutters poetry nobody listens to.  
+2. Subway Car (Off the Rails) – Stripped for parts, now a shelter for the chronically unlucky.  
+3. Greyhound from Hell – Always delayed, always smells like feet, onions, and existential dread.  
+4. Trolley Car (Decommissioned) – Sits on rusted tracks downtown; used as a shelter or a venue for back-alley poker.  
+5. Paratransit Van – Government-issued, smells like urine and disinfectant; driver’s seen it all and cares less.  
+6. Amtrak Sleeper (Last Class) – Broken AC, flickering lights, and a conductor who might or might not be real.
+
+4. Maritime Misfits (Boats & Vessels)  
+1. Leaky Skiff – Tied to a rotting dock under a highway overpass; oars are broomsticks.  
+2. Houseboat on Its Last Screw – Floats only when the river’s high; radio plays nothing but static and old country.  
+3. Stolen Police Patrol Boat – Abandoned in a canal after a failed drug run. Engine flooded, hull tagged with cryptic symbols.  
+4. Fishing Trawler "The Last Chance" – Crewed by ex-cons and dreamers; never catches fish, only trouble.  
+5. Rubber Raft (Inflated with Cigarette Lighter) – Found floating near a toxic spill; nobody asks where it came from.  
+6. Decommissioned Ferry – Moored in the bay, repurposed as a squatter hotel and occasional boxing ring.
+
+5. Beasts of Burden (Actual Animals)  
+1. One-Eyed Pit Bull – Rides shotgun in any vehicle; growls at ghosts and landlords.  
+2. Mangy Horse – Tied to a parking meter downtown; eats cigarette butts and spits defiance.  
+3. Rooster Named “Bukowski” – Wakes up the neighborhood at 3 a.m., pecks at bottle caps like they owe him money.  
+4. Three-Legged Mutt – Follows drunks home, sleeps under diners, barks only at full moons.  
+5. Feral Tomcat – Rides on the hood of parked cars like a hood ornament from hell.  
+6. Donkey from the County Fair – Escaped years ago; now roams the industrial district eating old takeout.
+
+6. Other / Unclassifiable  
+1. Shopping Cart (Three Good Wheels) – The noble steed of the dispossessed; clatters like bones on concrete.  
+2. Rolling Mattress – Tied to a rope; pulled by two guys after bar close.  
+3. Wheelchair (Manual, No Brakes) – Not for the disabled—modified as a getaway chariot or mobile card table.  
+4. Laundry Cart from the Hospital Basement – Smells like bleach and bad news; used to smuggle contraband or unconscious drunks.  
+5. Pushcart Full of Scrap Metal – Pulled by an old man who claims it sings to him at night.  
+6. Barstool on Skateboard Wheels – For the true GZT purist who refuses to leave the stool, even when the bar’s closed.
+
+===== Politics =====
+
+## 1. Political Leanings
+1. Anarchist Book Club - Intellectuals with bombs in their briefcases
+2. Union Organizers - Fighting the machine one strike at a time
+3. Neo-Conservative Drunk - Preaching order through whiskey-soaked sermons  
+4. Socialist Saloon Keepers - Everyone's equal when they're buying rounds
+5. Libertarian Loner - Government is just another guy asking for money
+6. Communist Poets - Revolution through verse and vinegar
+
+## 2. Philosophical Outlooks
+1. Nihilistic Pragmatist - Nothing matters, so you might as well finish the bottle
+2. Existential Barfly - Finding meaning in the bottom of glasses
+3. Cynical Humanist - People are terrible but worth saving anyway
+4. Absurdist Fighter - Punch the void, it deserves it
+5. Stoic Washout - Take your lumps without complaint
+6. Pragmatic Dreamer - Tomorrow might be better, but probably not
+
+## 3. Social Movements
+1. Anti-Gentrification Punks - Fighting developers with broken bottles
+2. Labor Rights Activists - Standing up for the working stiff
+3. Housing Squatters - Occupying abandoned buildings and abandoned lives
+4. Anti-War Veterans - Protesting the wars they were forced to fight
+5. Community Gardeners - Growing hope in urban wastelands
+6. Street Philosophers - Debating revolution over garbage can fires
+
+## 4. Fashion Statements
+1. Ripped Work Clothes - Permanent blue-collar uniform
+2. Vintage Military Gear - War surplus, life surplus
+3. Poet's Black Turtleneck - Pretentious poverty aesthetic
+4. Leather Jacket Culture - Armor against the world's indifference
+5. Washed-Out Denim - America's dreams faded to pale blue
+6. Bartender's Apron - Service industry battle standard
+
+## 5. Plot Hooks
+1. Union Strike Goes Wrong - Bosses have hired muscle, workers have nothing but anger
+2. Missing Person in the Underbelly - Someone important has vanished into the city's gutters
+3. Bar War Erupts - Two establishments fight for territorial dominance
+4. Gentrification Bulldozer - The old neighborhood faces demolition
+5. Political Scandal Brews - Corrupt alderman takes bribes from organized crime
+6. Literary Prize Conspiracy - Poetry contest rigged by wealthy literary establishment
+
+## 6. Ideological Conflicts
+1. Art vs. Commerce - Selling out versus selling nothing at all
+2. Individual vs. Community - Me versus us in the urban jungle
+3. Past vs. Future - Old ways dying, new ways failing to be born
+4. Dreams vs. Reality - Hope versus the bottle on the nightstand
+5. Order vs. Chaos - Structure strangling the soul or chaos destroying everything
+6. Authenticity vs. Pretension - Real life versus the poseur's performance
+
+===== Vibes =====
+
+
+1. Smells  
+1. Stale beer soaked into cracked vinyl booths  
+2. Burnt coffee and cigarette butts smoldering in a tin ashtray  
+3. Wet wool coats drying on radiator grates in January  
+4. Fried onions from the all-night diner next door  
+5. Cheap cologne trying (and failing) to mask two-day-old sweat  
+6. The sharp tang of blood under a veneer of whiskey  
+
+2. Surfaces  
+1. Sticky bar tops ringed with decades of glass-bottomed imprints  
+2. Peeling linoleum with gum wads fossilized in the seams  
+3. Rust-flaked fire escapes clinging to brick like barnacles  
+4. Bathroom mirrors fogged with spiderweb cracks and old graffiti  
+5. Faded tattoo ink on knuckles, faded further by time and booze  
+6. Cardboard boxes softening in alley puddles after last night’s rain  
+
+3. Sounds  
+1. A jukebox skipping on the same heartbreak ballad for the third time  
+2. Coughing that rattles like dice in a tin cup  
+3. Distant sirens harmonizing with a neighbor’s off-key shower singing  
+4. The clink-thud of bottle caps on a warped pool table  
+5. A payphone ringing in an empty hallway at 3 a.m.  
+6. The hiss-pop of rain hitting a neon “OPEN” sign  
+
+4. Light & Shadow  
+1. Fluorescent tubes flickering like a nervous tic over the bar  
+2. Streetlamp halos bleeding orange through greasy windowpanes  
+3. Cigarette embers glowing like dying stars in the back booth  
+4. The ghostly blue flicker of a muted TV above the liquor shelves  
+5. Headlights sweeping across ceiling cracks at 4 a.m.  
+6. Candle stubs melted into old whiskey glasses on a windowsill  
+
+5. Clothing & Accoutrements  
+1. Work boots held together with duct tape and spite  
+2. Flannel shirts with coffee stains shaped like continents  
+3. Wallets so thin they fold in half by themselves  
+4. Sunglasses worn indoors to hide bloodshot eyes or fresh bruises  
+5. Faded union pins clinging to jacket lapels like last rites  
+6. Fingers wrapped in gauze that’s seen better days (and cleaner hands)  
+
+6. Atmosphere & Mood  
+1. The silence right after someone says something they can’t take back  
+2. Laughter that’s two parts joy, three parts despair, and one part gin  
+3. The feeling that the bartender knows your name but not your worth  
+4. Waiting for a bus that never comes, knowing you’ll take it anyway  
+5. A jukebox playing your life story—but you don’t remember giving permission  
+6. The kind of loneliness that smells like someone else’s perfume on your collar  
+
+===== Events =====
+
+1. Economic Collapses & Layoffs  
+1. The factory shutters overnight—locks changed, gates chained, pensions vanished  
+2. The bank repossesses half the block; still leaves the bottle-o open “for morale”  
+3. Rent doubled while wages froze—now everyone’s couch is someone else’s floor  
+4. The union hall’s been sold to a crypto bro; they turned the bar into a kombucha taproom  
+5. Welfare checks start bouncing like bad pool cues—nobody’s surprised, everyone’s hungry  
+6. The local paper folds; last headline: “City Declares Itself Post-Industrial & Moves On”  
+
+2. Urban Decay & Infrastructure Failures  
+1. The bridge collapses during third shift—three souls lost, seven more just shrug  
+2. Water main bursts on Elm Street; now every basement’s got its own indoor pond  
+3. Power’s out for a week after the storm—candles and arguments light the dark  
+4. The subway tunnel floods again; rumor says it’s now home to something that wasn’t on the MTA map  
+5. Garbage strike lasts a month; rats unionize and start demanding hazard pay  
+6. The old slaughterhouse downtown catches fire—smells like regret and burning fat for days  
+
+3. Political Scandals & Street Unrest  
+1. The mayor’s caught taking bribes in a back booth at Rosie’s—same booth where you drowned your dog’s funeral  
+2. Cops raid the flophouse looking for “subversives”; they find poets, drunks, and one very confused accordion player  
+3. A protest turns into a block party when someone wheels out a piano from a pawn shop  
+4. The governor declares your neighborhood a “sacrifice zone”—they start painting red X’s on doors  
+5. Election day rolls around; ballot boxes “mysteriously” end up in the river—still lighter than your hopes  
+6. City council votes to rename your street after a dead billionaire; locals keep calling it “Whiskey Alley”  
+
+4. Natural Disasters (With a Human Stink)  
+1. Heatwave so bad the tar on the road softens—tires leave ghosts of themselves behind  
+2. Winter freeze kills the pipes, the pigeons, and two old-timers in Room 3B  
+3. Flash flood sweeps through the bar district—brings up decades of trash, secrets, and one unopened time capsule  
+4. Drought turns the riverbed into a cracked mosaic of beer cans and broken promises  
+5. A freak hailstorm shatters every window on 5th Street—next morning, everyone’s sweeping glass like confetti  
+6. Earth tremor knocks over the church steeple; congregation moves services to the pool hall  
+
+5. War, Conscription & Homefront Rot  
+1. Draft notices arrive the same day as the unemployment letter—double whammy in a manila envelope  
+2. The VA hospital’s understaffed, overgrown, and haunted by ghosts who still salute in their sleep  
+3. Veterans come home changed—some with medals, most with bottles, all with eyes that don’t blink enough  
+4. Recruitment posters peel off billboards; someone’s scribbled “COME BACK IN ONE PIECE (LOL)” beneath them  
+5. The National Guard rolls through town “keeping order”—they look more scared than the folks they’re guarding  
+6. War ends, but nobody tells the factory; they keep making shell casings out of habit  
+
+6. Rumors, Conspiracies & Urban Myths  
+1. They say the mayor’s building a bunker under City Hall—stocked with whiskey, not water  
+2. A train derailed out past the junkyard; cargo was never listed, but something’s been howling in the dunes since  
+3. The local preacher claims the end’s coming Tuesday—bar’s packed every night that week  
+4. Someone swears they saw the ghost of a steelworker walking the old furnace line at midnight  
+5. A radio host whispers that the water’s been laced with something to “keep the rabble docile”—everyone switches to gin  
+6. Word is the whole block’s gonna be condemned for a “transit hub”—but the only thing moving is the roaches  
+
+===== Plot =====
+
+1. THE FALL: How It All Went to Hell  
+1. [CHARACTER] loses [JOB/LOVE/REASON TO STAY SOBER] after [PUBLIC HUMILIATION/ACCIDENT/SCHEME BACKFIRES]  
+2. [CHARACTER] wakes up in [ALLEY/STRANGER’S BED/LOCKUP] with no memory of [LAST NIGHT/THE BETRAYAL/THE LAST GOOD THING]  
+3. [CHARACTER] is served an [EVICTION NOTICE/DRAFT LETTER/DEATH CERTIFICATE] while [DOING SOMETHING MEANINGLESS]  
+4. [CHARACTER] tries to do the right thing—[HELP A FRIEND/SAVE A DOG/PLAY IT STRAIGHT]—and gets [BEATEN/ROBBED/ABANDONED] for it  
+5. [CHARACTER]’s [LAST POSSESSION/ONE GOOD MEMORY/ONLY FRIEND] is destroyed or stolen during [BAR BRAWL/RAID/ACCIDENT]  
+6. [CHARACTER] realizes [THEY’RE ALONE/THEY’VE LOST CONTROL/THEY’RE THE VILLAIN] while staring at [CRACKED MIRROR/BAR TAB/EMPTY BOTTLE]  
+
+2. THE CALL (OR THE STUMBLE): Something to Chase or Avoid  
+1. [CHARACTER] is offered [DIRTY CASH/LAST CHANCE/SECRET INFO] by [MYSTERIOUS STRANGER/OLD FLAME/DESPERATE FOE] at [DINER/BAR/ABANDONED LOT]  
+2. [CHARACTER] overhears [INCREDIBLE LIE/DEADLY SECRET/LOST HOPE] while [EAVESDROPPING/DRUNK/IN THE MEN’S ROOM]  
+3. [CHARACTER] finds [MYSTERIOUS OBJECT/LOST LETTER/WANTED POSTER] that ties them to [UNSOLVED CRIME/PAST MISTAKE/FUTURE TROUBLE]  
+4. [CHARACTER] is blackmailed or threatened into retrieving [STOLEN ITEM/MISSING PERSON/OLD DEBT]  
+5. [CHARACTER] is challenged to a [FIGHT/BET/CONFESSION] that they can’t refuse—even though they should  
+6. [CHARACTER] swears they’re done with [BOOZE/VIOLENCE/LOVE]—but then [SOMETHING TEMPTS THEM] walks through the door  
+
+3. THE DESCENT: Running on Fumes and Bad Decisions  
+1. [CHARACTER] teams up with [UNLIKELY ALLY/KNOWN LIAR/LOST CAUSE] to find [TRUTH/MONEY/ESCAPE]—but trust is thin as bar napkins  
+2. [CHARACTER] is pursued by [COPS/RIVAL GANG/OLD GHOST] while hiding in [FLOPHOUSE/RIVERBANK/BACKROOM KITCHEN]  
+3. [CHARACTER] trades [MORAL PRINCIPLE/LAST DOLLAR/FRIENDSHIP] for [SHORT-TERM GAIN/DRINK/INFO]—and immediately regrets it  
+4. [CHARACTER] gets a glimpse of [WHAT COULD’VE BEEN/WHO THEY ONCE WERE]—then smashes it with [FIST/BOTTLE/WORDS]  
+5. [CHARACTER] is forced to choose between [LOVED ONE/SURVIVAL/TRUTH]—and picks wrong (or maybe right, but it feels wrong)  
+6. [CHARACTER] crashes a [FUNERAL/WEDDING/CHURCH SUPPER] looking for [ANSWERS/REVENGE/ONE LAST DRINK]  
+
+4. THE RECKONING: Truth in a Shot Glass  
+1. [CHARACTER] confronts [TRUSTED BETRAYER/OWN PAST/DEMON] in [RUNDOWN BAR/RAIN-SOAKED ALLEY/EMPTY APARTMENT]  
+2. [CHARACTER] learns the real reason behind [THEIR MISFORTUNE/THE DISAPPEARANCE/THE LIE]—and it’s worse than they imagined  
+3. [CHARACTER] must decide whether to [BURN IT ALL DOWN/WALK AWAY/TAKE THE FALL] for someone else  
+4. [CHARACTER] is offered redemption—but only if they give up [PRIDE/LOVE/ADDICTION], and they’re not sure they can  
+5. [CHARACTER] realizes [THEY WERE USED/THEY WERE THE PROBLEM/THEY NEVER STOOD A CHANCE] during a [QUIET MOMENT/LOUD FIGHT/DRUNK MONOLOGUE]  
+6. [CHARACTER] finds [THE ITEM/THE PERSON/THE TRUTH]—only to discover it’s broken, gone, or never mattered  
+
+5. THE FALL-OUT: Blood, Regret, and Last Calls  
+1. [CHARACTER] survives—but [LOSES AN EYE/A FRIEND/THEIR NAME IN TOWN] in the process  
+2. [CHARACTER] is left holding [BLOODIED SHIRT/EMPTY WALLET/UNSENT LETTER] as sirens wail in the distance  
+3. [CHARACTER] tries to explain what happened—but no one’s listening, or they’ve already made up their minds  
+4. [CHARACTER] is exiled from [NEIGHBORHOOD/BAR/RELATIONSHIP]—the door slams, the neon flickers off  
+5. [CHARACTER] visits [GRAVE/HOSPITAL BED/ABANDONED HOME] to say what they couldn’t say before  
+6. [CHARACTER] sits alone at the bar, staring at [LAST COIN/FADED PHOTO/UNOPENED LETTER], wondering if it was worth it  
+
+6. THE AFTERMATH: Dawn with a Hangover  
+1. [CHARACTER] walks out of town at sunrise, [BACKPACK LIGHT/HEAD BANDAGED/HEART EMPTY], heading nowhere in particular  
+2. [CHARACTER] returns to their old haunt—but it’s been gutted, renamed, or burned down  
+3. [CHARACTER] finally stops drinking… but not because they’re healed—just because there’s nothing left to drown  
+4. [CHARACTER] writes a letter they’ll never send—to [LOST LOVE/DEAD FRIEND/YOUNGER SELF]—then burns it in a trash can  
+5. [CHARACTER] takes a menial job at [BUS STATION/WAREHOUSE/LAUNDROMAT], trading dreams for bus fare and coffee  
+6. [CHARACTER] hears a familiar song on a busted radio—and for one second, smiles before the static swallows it whole  
+
+

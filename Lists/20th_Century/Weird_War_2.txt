@@ -1,0 +1,653 @@
+====== Weird War 2 ======
+
+Weird War 2
+
+===== Roles =====
+
+### 1. Frontline Fighters
+1. Grizzled Sergeant
+2. Bayonet Charger
+3. Flamethrower Trooper
+4. Trench Raider
+5. Suicide Bomber (Desperation Troop)
+6. Shock Trooper (Elite Assault)
+
+### 2. Specialists & Saboteurs
+1. Sapper (Demolitions Expert)
+2. Infiltrator (Disguised Spy)
+3. Sniper (Silent Death)
+4. Radio Operator (Commander’s Link)
+5. Poisoner (Chemical Saboteur)
+6. Occult Saboteur (Ritual Disruptor)
+
+### 3. Occult & Unnatural
+1. Cursed Soldier (Haunted by the Dead)
+2. Blood Pact Fanatic (Dark Blessings)
+3. Possessed Machinegunner (Demon-Ammo)
+4. Zombie Grenadier (Undead Explosives)
+5. Werewolf Commando (Lycanthrope Squad)
+6. Ghost Spotter (Sees the Unseen)
+
+### 4. Support & Logistics
+1. Field Medic (Stitch & Salvage)
+2. War Priest (Blessed Bullets)
+3. Ration Forager (Scavenger Chef)
+4. Armorer (Gun Fixer)
+5. Propagandist (Morale Booster)
+6. Grave Digger (Body Cleaner)
+
+### 5. Command & Control
+1. Iron Colonel (Ruthless Leader)
+2. Mad Scientist (Experimental Weapons)
+3. Political Officer (Loyalty Enforcer)
+4. Traitor Captain (Double Agent)
+5. Necromancer Officer (Raised Battalions)
+6. Ace Pilot (Grounded but Deadly)
+
+### 6. Irregulars & Outcasts
+1. Deserter (Survivor at Any Cost)
+2. Child Soldier (Lucky Mascot)
+3. Mutant Conscript (Freak of War)
+4. Resistance Fighter (Back-Alley Killer)
+5. Prisoner Legionnaire (Cannon Fodder)
+6. War Profiteer (Black Market Dealer)
+
+===== Ties =====
+
+### 1. Military Hierarchy
+1. Superior Officer (Strict but Fair)
+2. Rival Platoon Leader (Friendly Competition)
+3. Disgraced Veteran (Seeking Redemption)
+4. Fresh Recruit (Idealistic & Naïve)
+5. Court-Martialed Soldier (Holds a Grudge)
+6. Propaganda Officer (Charismatic Liar)
+
+### 2. Civilian Ties
+1. War Profiteer (Smarmy Opportunist)
+2. Resistance Fighter (Secretly Allied)
+3. Draft Dodger (Guilty or Proud?)
+4. War Orphan (Looks Up to You)
+5. Collaborator (Hated but Useful)
+6. Scientist (Unethical Experiments)
+
+### 3. Supernatural Links
+1. Cursed Artifact (Whispers to You)
+2. Ghost of a Fallen Comrade (Seeks Vengeance)
+3. Eldritch Cultist (Wants Your Soul)
+4. Werewolf in the Ranks (Unwilling Monster)
+5. Vampire Spy (Feeding on the Enemy)
+6. Haunted Tank (Possessed by a Dead Crew)
+
+### 4. Enemy Bonds
+1. Defector (Knows Too Much)
+2. Brainwashed Ally (Now Fights for Them)
+3. Enemy Officer (Respects You)
+4. Prisoner of War (Holds a Secret)
+5. Traitor (Was Once a Friend)
+6. Propaganda Icon (Their Perfect Soldier)
+
+### 5. Strange Alliances
+1. Mad Scientist (Offers Experimental Tech)
+2. Rogue AI (From a Secret Program)
+3. Mutant Experiment (Escaped Lab Subject)
+4. Occult Scholar (Knows Forbidden Secrets)
+5. Time-Lost Soldier (From Another War)
+6. Alien Observer (Studying Humanity)
+
+### 6. Personal Struggles
+1. Survivor’s Guilt (Can’t Move On)
+2. Secret Deserter (Living a Double Life)
+3. Addicted to Combat Drugs (Enhanced but Unstable)
+4. War Correspondent (Twisting Your Story)
+5. Loved One Back Home (Waiting… or Not?)
+6. Doppelgänger (Replaced You Somehow)
+
+===== Needs =====
+
+### 1. Military Objectives
+1. Secure a supernatural artifact for your faction
+2. Assassinate an enemy officer with occult knowledge
+3. Hold a strategic position against inhuman forces
+4. Retrieve classified documents from a haunted bunker
+5. Escort a defecting scientist who knows too much
+6. Sabotage a Nazi wunderwaffe (wonder weapon) facility
+
+### 2. Personal Desires
+1. Find a lost comrade rumored to be alive
+2. Gain revenge against a traitor or war criminal
+3. Earn a medal to prove your worth
+4. Escape the war and disappear
+5. Protect a loved one caught in the conflict
+6. Uncover the truth about your own mysterious past
+
+### 3. Supernatural Quests
+1. Destroy a vampire coven operating behind the lines
+2. Steal a cursed relic before the enemy does
+3. Investigate a town where time loops endlessly
+4. Free a squad possessed by demonic forces
+5. Learn forbidden magic to turn the tide of battle
+6. Seal a rift that’s unleashing monsters
+
+### 4. Survival Needs
+1. Scavenge food in a war-torn wasteland
+2. Find medicine for a dying ally
+3. Avoid detection by enemy patrols
+4. Fortify a safehouse against the undead
+5. Purify contaminated water
+6. Navigate a minefield while being hunted
+
+### 5. Political Agendas
+1. Prove a rival officer is a traitor
+2. Smuggle refugees out of an occupied zone
+3. Negotiate with a rogue faction for aid
+4. Spread propaganda to boost morale
+5. Infiltrate and dismantle a resistance cell – if playing as the enemy
+6. Expose a war crime to the world press
+
+### 6. Long-Term Ambitions
+1. Rise through the ranks to command your own unit
+2. Found a post-war organization to hunt the occult
+3. Write a memoir exposing the war’s darkest secrets
+4. Master forbidden knowledge for power
+5. Disappear and start a new life after the war
+6. Ensure history never forgets your deeds
+
+===== Things =====
+
+### 1. Occult Artifacts
+1. The Black Sun Medallion – Grants visions of alternate timelines
+2. Necromancer’s Skull Compass – Points to the nearest mass grave
+3. Blood-Cursed Iron Cross – Absorbs wounds but demands sacrifices
+4. Vril Generator Core – Powers unknown tech, hums with eerie energy
+5. Fragment of the Spear of Destiny – Allegedly Hitler’s greatest secret
+6. Mummified Occultist’s Hand – Writes prophetic messages in its owner’s blood
+
+### 2. Experimental Tech
+1. Sonic Resonance Cannon – Disintegrates matter at a specific frequency
+2. Stealth Field Generator – Makes the wearer invisible… mostly
+3. Psi-Amplifier Helmet – Boosts telepathy but causes migraines
+4. Clockwork Rat Bomb – A tiny, creeping explosive
+5. Tesla’s Lost Blueprint – Instructions for a city-sized death ray
+6. Nightvision Goggles (Prototype) – Also reveals ghostly apparitions
+
+### 3. Battlefield Treasures
+1. Officer’s Coded Luger – Fires normally, but the serial number is a cipher
+2. Trench-Shovel Axe – A brutal melee hybrid favored by shock troops
+3. Molotov Cocktail (Phosphorus) – Burns even underwater
+4. Stolen Intelligence Dossier – Lists traitors… or scapegoats
+5. Prisoner’s Hand-Carved Chess Set – Each piece hides a tiny map
+6. Lucky Zippo Lighter – Never runs out of fuel… but why?
+
+### 4. Alien Relics
+1. Frozen Foo Fighter Core – Glows under UV light
+2. Metallic Fibers (From a Crash Site) – Uncuttable, lighter than silk
+3. The Bell (Die Glocke Schematic) – Allegedly bends time
+4. Black Liquid in a Vial – Heals wounds but induces nightmares
+5. Hollow Earth Map Fragment – Shows tunnels to Agartha
+6. Alien Handgun – No trigger; fires when the user feels fear
+
+### 5. Survival Gear
+1. Gas Mask (Modified) – Filters toxins… and sometimes whispers
+2. Bone Saw (Sterilized?) – Used for field surgery… or worse
+3. Syringe of Adrenaline-X – Grants 24hrs awake… then collapse
+4. Camouflage Netting (Chameleon) – Blends in too well
+5. Canned Rations (Meat) – Never spoils. Never satisfies hunger
+6. Pocket Watch with Two Hour Hands – One ticks backward
+
+### 6. Cursed Items
+1. SS Occultist’s Ring – Grants understanding of ancient runes… and their curses
+2. Dagger of the Betrayed – Always strikes true when used against a former ally
+3. Radio That Picks Up Dead Voices – Sometimes they answer
+4. The Iron Veil (Mask) – Lets the wearer see ghosts… who see them back
+5. Final Letter from a Lost Soldier – Reading it aloud summons their spirit
+6. The 13th Panzer’s Flag – Units carrying it win battles… but never survive them
+
+===== Places =====
+
+### 1. Secret Bases & Bunkers
+1. The Wolf’s Lair (Abandoned Wing) – A sealed section with strange scorch marks
+2. Subterranean Vault (Swiss Neutrality Front) – A bank turned arms cache
+3. Sunken U-Boat Pen – Half-flooded, haunted by drowned crewmen
+4. The Icebound Forschungsstation – A Nazi lab buried in Arctic ice
+5. Partisan Cave Network – Maps change when no one’s looking
+6. The Phantom Airfield – Appears only under a full moon
+
+### 2. Urban Strongholds
+1. The Hotel of Spies – Every room is bugged… by different factions
+2. Rubble Cathedral – A bombed-out church where angels are said to weep
+3. The Black Market Sewers – Traders deal in bullets, blood, and whispers
+4. The Last Jazz Club – A neutral zone where enemies drink together
+5. The Clocktower Sniper’s Nest – Perfect vantage… and a ticking curse
+6. The Mayor’s Secret Panic Room – Now a prison for something unnatural
+
+### 3. Wilderness & Ruins
+1. The Ghost Forest – Trees grow in perfect soldier-shaped formations
+2. The Howling Trenches – A WW1 battlefield that still echoes with screams
+3. The Witch’s Cabin (Bavarian Alps) – She offers cures… for a price
+4. The Bridge of Lost Voices – Cross at midnight to hear the dead speak
+5. The Cursed Hunting Lodge – Trophy heads watch visitors
+6. The Overgrown Tank Graveyard – Some engines still rumble at dawn
+
+### 4. Mystical & Occult Sites
+1. The Black Sun Ritual Chamber – Walls are lined with mirrored obsidian
+2. The Druid’s Standing Stones – Align to reveal a hidden bunker
+3. The Blood Spring – Waters heal wounds but carry memories of the dead
+4. The Hollow Tree (Portal?) – Swallows people who step inside at dusk
+5. The Midnight Chapel – Only appears during an air raid
+6. The Frozen Oracle’s Cave – A corpse encased in ice whispers prophecies
+
+### 5. Enemy Fortifications
+1. The Nightwatch Fortress – Guards patrol in shifts… but some aren’t human
+2. The Railway of Bones – A supply line built by prisoners who never left
+3. The Flak Tower (Experiment Zone) – Anti-air guns defend something worse
+4. The Officer’s Casino – High-stakes games where the currency is secrets
+5. The “Medical” Ward – Patients are far too quiet
+6. The Arctic U-Boat Dock – Rumored to house a submarine that never surfaced
+
+### 6. Safe(?) Havens
+1. The Shepherd’s Farmhouse – No war ever reaches this valley. Why?
+2. The Librarian’s Archive – A vault of forbidden knowledge under a school
+3. The Neutral Embassy – Diplomats smile, but the basement hums strangely
+4. The Lighthouse (Isolated) – The keeper hasn’t aged since 1918
+5. The Underground Cinema – Screens propaganda reels… and something else
+6. The “Abandoned” Orphanage – Children’s laughter echoes at night
+
+===== Foes =====
+
+### 1. Elite Infantry
+1. Nachtjäger (Night Hunters) – Stealth troops w/ experimental infrared scopes
+2. Sturmpionier Flamethrowers – Brutal trench-clearers with asbestos suits
+3. SS Occult Stormtroopers – Wear blood-rune armor; chant in battle
+4. Soviet Penal Battalion Volunteers – Criminals given guns, no ammo until charging
+5. British Commando Saboteurs – Silent, knife-focused, explosives experts
+6. U.S. Psi-Ops Rangers – Claim to predict enemy movements via hunches
+
+### 2. Experimental Troops
+1. Panzerhund Handlers – Cybernetic war dogs with hydraulic jaws
+2. Revenant Soldiers – Revived corpses with crude life-support rigs
+3. Tesla Troopers – Backpack coils that electrocute at close range
+4. Frozen Legionnaires – WW1 veterans thawed from ice, still in blue coats
+5. Berserker Serum Test Subjects – Hulking, pain-blind, bleed black fluid
+6. Cloned Doppelgänger Spies – Identical faces, blank expressions
+
+### 3. Foreign Legion & Mercenaries
+1. Nepalese Gurkha Blade-Masters – Smile as they close to melee range
+2. French Resistance Witch Bombers – Saboteurs using hallucinogenic gas
+3. Spanish Blue Division Fanatics – Fight for Hitler to atone for sins
+4. Desert Fox’s Afrika Korps Survivors – Sun-maddened, water-hoarding snipers
+5. Japanese Zero Pilots (Stranded) – Samurai codes, desperate last stands
+6. Italian Blackshirt Torturers – Carry piano wire and vintage tools
+
+### 4. Monstrous & Occult Forces
+1. Werewolf Commandos – Lycanthrope SS troops – silver weakness
+2. Vampiric Nachtwölfe – Pale, blood-transfusion-dependent officers
+3. Golem Troopers – Clay bodies with engraved bulletproof runes
+4. Possessed Tank Crews – Speak in unison, eyes pitch black
+5. Totenkopf Reanimates – Skeletons in uniform, follow last orders
+6. Höllenhund Pack – Demonic war dogs with too many teeth
+
+### 5. Guerrillas & Irregulars
+1. Polish Cursed Partisans – Blow up trains; leave no footprints
+2. Alpine White Ghost Snipers – Never miss, never speak
+3. Balkans Blood Oath Cult – Fight with antique weapons and poison
+4. Maquis Shadow Cells – Use dead drops and assassin’s knots
+5. Children of the Resistance – Courier networks… and tiny assassins
+6. The Railway Butchers – Ambush supply trains, leave corpses posed
+
+### 6. Mechanical & Constructed
+1. Clockwork Grenadiers – Wind-up automatons with bayonets
+2. Goliath Mine Drones – Tiny tracked bombs with faulty triggers
+3. Gigant Exo-Suits – Prototype powered armor – prone to overheating
+4. Screaming Stuka Sirens – Mechanized speakers inducing panic attacks
+5. Radio-Controlled Teletanks – No crew… but something’s inside
+6. The Iron Revenant – A hollow suit of armor that moves anyway
+
+===== Sides =====
+
+### 1. Axis Powers & Their Shadows
+1. Ahnenerbe Obskurakorps – Nazi occultists seeking Atlantis’ weapons
+2. Black Sun Division – SS splinter group testing dimensional rifts
+3. The Berlin Thule Club – Aristocrats dabbling in vampiric immortality
+4. Hitler’s Silent Guard – Mute, cybernetically enhanced bodyguards
+5. Project Nachtvolk – Werewolf shock troops deployed full moons
+6. The Iron Architects – Engineers building a New World in secret bunkers
+
+### 2. Allied Forces & Their Secrets
+1. MI-13 Occult Warfare – British wizard commandos and cursed artifacts
+2. OSS Nightingale – U.S. psychic spies with recovered alien tech
+3. The Red Hand Society – Soviet NKVD squad hunting Nazi warlocks
+4. Free French La Lune Noire – Resistance using hallucinogenic poisons
+5. Operation Paperclip’s Subjects – Captured Axis scientists… now allies
+6. The Ghost Brigades – Allied POWs officially dead, sent on suicide missions
+
+### 3. Resistance & Underground
+1. The Warsaw Blood Pact – Polish rebels who ritually mark traitors
+2. Les Fantômes de Paris – Faceless saboteurs who vanish into crowds
+3. The Alpine White Foxes – Smugglers with a network of ice caves
+4. Balkans Zmaj Order – Dragon-worshipping assassins in priest robes
+5. The Oslo Whisper Chain – Spy nuns using confessions as intel drops
+6. The Black Orchestra – German officers plotting to kill Hitler… for worse
+
+### 4. Neutral & Third Parties
+1. The Swiss Silberfuchs – Bankers selling secrets to both sides
+2. The Vatican’s Section Omega – Exorcists hunting Nazi demons
+3. The Lisbon Spider’s Web – Smugglers trading in souls and uranium
+4. The Argentinian Cabal Dorado – Post-war escape planners for war criminals
+5. The Istanbul Yılan Bazaar – A black market where even time is for sale
+6. The Greenland Silent Pact – Eskimo shamans guarding sleeping gods
+
+### 5. Esoteric & Supernatural
+1. The Hollow Earth Society – Nazi explorers seeking Agartha’s power
+2. The Vril-ya Cult – Believers in ancient UFO tech beneath Tibet
+3. The Order of the Black Virgin – Nuns wielding cursed relics
+4. The Luminous Lodge – Astronauts who claim the moon is watching
+5. The 13th House – A phantom battalion that appears in doomed battles
+6. The Clockwork Illuminati – Steampunk assassins predicting the future
+
+### 6. Criminal & Mercenary
+1. The Rattenkrieg Brigade – Tunnel-fighting convicts turned mercenaries
+2. The Shanghai Jade Serpents – Opium smugglers dealing in occult formulas
+3. The Corsican Blood Vine – Mafia selling clean assassinations
+4. The Bombay Blackout Gang – Cut power grids to loot battlefields
+5. The Chicago Typewriter Syndicate – U.S. mobsters selling guns to both sides
+6. The Phantom Corsairs – Pirate radio hackers spreading chaos
+
+===== Twists =====
+
+### 1. Supernatural Intrusions
+1. Werewolf in the Ranks – A soldier transforms under stress
+2. Haunted Bunker – The dead whisper battle plans… or gibberish
+3. Nazi Vampire Hunters – They’re also hunting you
+4. Living Fog – It drains memories; whose side is it on?
+5. Cursed Relic – Grants power but demands blood
+6. Ghostly Ace Pilot – A phantom plane strafes both sides
+
+### 2. Mad Science Gone Wrong
+1. Zombie Serum Leak – The wounded won’t stay dead
+2. Time-Skip Field – Random squads vanish/reappear decades off
+3. Robot Doppelgänger – Replaces a key officer. Badly
+4. Animal Uplift – Battlefield critters now talk. And unionize
+5. Gravity Anomaly – A trench now floats upside-down
+6. Hive-Mind Gas – Victims share thoughts. And screams
+
+### 3. Treachery & Paranoia
+1. Doppelgänger Infiltrator – Who’s not who they seem?
+2. Propaganda Hypnosis – A broadcast makes troops defect
+3. The Traitor’s Tell – Someone leaks intel… via bad poetry
+4. Cult Sympathizers – Worship the real enemy
+5. Fake Surrender – Their white flag hides a bomb
+6. Possessed Radio – Orders are lies from something else
+
+### 4. Battlefield Chaos
+1. Map is Wrong – The village isn’t on any charts
+2. Allies Minefield – Friendly engineers misplaced the plans
+3. False Armistice – Both sides celebrate… then keep shooting
+4. Weather Machine – Lightning targets officers
+5. Tank Crew Mutiny – They’ve renamed it The People’s Tank
+6. Amnesia Gas – No one recalls the mission
+
+### 5. Homefront Weirdness
+1. Ration Riots – The tea is alive and angry
+2. Spy Celebrity – A double agent stars in propaganda films
+3. Black Market Eldritch Art – Cursed statues for sale
+4. Draft-Dodging Ghouls – They’re hiding in the sewers
+5. Sentient Rations – The spam pleads not to be eaten
+6. Mail Call Horror – Letters from dead soldiers keep arriving
+
+### 6. Cosmic Horror & Despair
+1. The True Enemy – Both sides fight to feed something worse
+2. Stars Are Right – Battlefield deaths open a portal
+3. Elder Thing POW – It wants to be captured
+4. Endless Trenches – The front stretches into a non-Euclidean hell
+5. Victory is a Signal – Winning triggers the apocalypse
+6. The War Never Happened – Memories rewrite daily
+
+===== Rides =====
+
+### 1. Experimental War Machines
+1. Sonic Tank – Shatters fortifications… and eardrums
+2. Jetpack Stormtroopers – Unreliable, prone to mid-air explosions
+3. Spider-Tread Walker – Climbs ruins; crew hates the swaying
+4. Tesla Coil Truck – Frying enemies (and nearby birds) since 1943
+5. Submersible Jeep – Works once, then smells like wet dog
+6. Clockwork Panzer – Winds down at the worst moments
+
+### 2. Occult Steeds & Haunted Rides
+1. Necromantic Motorcycle – Runs on blood, whispers to its rider
+2. Phantom Warhorse – Only visible under moonlight
+3. Demon-Possessed Halftrack – Demands souls as fuel
+4. Cursed Chariot – Pulled by skeletal war dogs
+5. Ghost U-Boat – Crewed by drowned sailors
+6. Infernal Sidecar – The passenger never comes back the same
+
+### 3. Captured & Repurposed
+1. Stolen Nazi Flying Disc – Handles like a drunk brick
+2. Soviet T-34 (With Tentacles) – Found in a crater, changed
+3. British Borrowed Panzer – Painted hastily with Union Jacks
+4. Japanese Mecha-Kamikaze – Missing its self-destruct module
+5. Italian Amphibious Tank – Mostly floats. Sometimes
+6. French Wine Truck (Armed) – Crew insists it’s a mobile distillery
+
+### 4. Beasts of War
+1. Armored War Bears – Soviet answer to tanks
+2. Giant Battle Ravens – Deliver bombs… and omens
+3. Trained Werwolf Cavalry – Loyal until the full moon
+4. Radioactive Wolves – Glow, mutate, and hate everyone
+5. Mechanical Elephant – Leftover from a colonial experiment
+6. Deep One Cavalry – Amphibious, smell like low tide
+
+### 5. Airborne Oddities
+1. Stealth Dirigible – Silenced propellers, very flammable
+2. Jet-Powered Glider – One-use only – landing optional
+3. Living Bomber – Its fleshy wings scream during dives
+4. Gyrocopter with a Mind of Its Own – Prone to joyrides
+5. Haunted Fighter Plane – Ace pilot’s ghost still mans the guns
+6. Rocket-Assisted Stuka – Takes off great, lands… poorly
+
+### 6. Naval Nightmares
+1. Submarine with a Glass Hull – Crew sees things in the deep
+2. Fog-Phantom Destroyer – Appears, attacks, vanishes
+3. Concrete Battleship – Floats (barely), sinks – often
+4. Mine-Laying Ghost Ship – Only visible to those it rams
+5. Living Torpedo – Wriggles toward targets. Screams
+6. Riverboat of the Damned – Stops to collect souls
+
+===== Politics =====
+
+### 1. Political Nightmares
+1. Esoteric Nazism – Hitler’s inner circle seeks something in the Arctic
+2. Stalin’s Anti-God Crusade – Churches burned, occult labs rise
+3. Anarcho-Occultism – Bombs and summoning circles
+4. Fascist Transhumanism – The New Aryan is Mechanical
+5. Royalist Vampires – Monarchists who never died… or aged
+6. The Technocratic Reich – Rule by rational mad scientists
+
+### 2. Resistance & Rebellion
+1. Werewolf Partisans – Full moon ambushes
+2. Ghost Brigade – Dead soldiers still fighting
+3. The Sewer Soviets – Mutants and deserters plotting revolution
+4. Cult of the Black Madonna – Miracles or eldritch blessings?
+5. Deserter Utopia – A hidden village where no side exists
+6. The Laughing Plague – Insurgents spread chaos via contagious hysteria
+
+### 3. Fashion & Wartime Subculture
+1. Gas Mask Chic – Respirators as high fashion
+2. Trenchcoat Occultists – Hidden sigils, stranger weapons
+3. Radioactive Glow – Daring youths paint themselves with radium
+4. Prisoner-Stripe Rebellion – Wearing camp uniforms as defiance
+5. Propaganda Glamour – Makeup mimicking war posters
+6. Bone Jewelry – A little too fresh
+
+### 4. Secret Plots & Conspiracies
+1. The Moonbase Project – Nazis aren’t just going there…
+2. Stalin’s Undead Army – Mass graves stir at night
+3. Churchill’s Dream Spies – Agents trained to walk in dreams
+4. The Manhattan Other Project – What if nukes… opened doors?
+5. The Vatican’s Demon Brigade – Possessed saints for hire
+6. Japan’s Kamikaze of the Mind – Suicide bombers who leave curses
+
+### 5. Philosophies of War
+1. The War is a Ritual – Bloodshed fuels something else
+2. Only the Damned Can Win – Embrace atrocity as power
+3. Pacifism as Heresy – Refusing to fight gets you worse than death
+4. The Last Battalion Theory – If we all die, we still win
+5. War as Art – Battles staged for unseen audiences
+6. The Eternal Front – This war never ends—by design
+
+### 6. Cultural Insanities
+1. The Blood Flag Movement – Soldiers believe their banner drinks
+2. Dancing Plague of ’44 – Troops collapse in manic fits
+3. The Silent Choir – POWs hum a tune that spreads muteness
+4. New Edenists – A cult that thinks the war cleanses the world
+5. The Laughing Führer – A doppelgänger spreading madness
+6. The Rat King’s Army – Followers speak in squeaks, swarm like vermin
+
+===== Vibes =====
+
+### 1. Tactical Grotesque
+1. Bullets with Names – Soldiers carve them for luck… or vengeance
+2. Trench Walls That Breathe – Warm, damp, alive
+3. Gas Masks with Teeth – Hand-painted snarls on filters
+4. Fingerbone Wind Chimes – Hanging from ruined church steeples
+5. Puppets in Foxholes – Dummies rigged to scream when shot
+6. Blood-Stained Snow – It never melts, just soaks deeper
+
+### 2. Materials of War
+1. Black Iron from Meteorites – Weapons that hum in the dark
+2. Frozen Diesel – Thaws into something slick and wriggling
+3. Paper Armor – Prayer sheets folded into bulletproof vests
+4. Glass Grenades – Shards scream as they fly
+5. Bone Charcoal – Used for propaganda ink; whispers when burned
+6. Rubber from Unknown Trees – Stretches too far, smells like rot
+
+### 3. Ruin Aesthetics
+1. Crater Gardens – Flowers bloom in perfect concentric rings
+2. Frozen Mid-Blast – A town encased in an explosion-shaped ice sculpture
+3. Book Barricades – Encyclopedias stop bullets better than sandbags
+4. Mirror Shard Fields – Reflects the sky as it was years ago
+5. Statues Wearing Uniforms – Slowly turning to face the front lines
+6. The Singing Wire – Barbed wire that hums folk songs at dawn
+
+### 4. Occult Atmosphere
+1. Shadowless Noon – The sun casts no light, only heat
+2. Blood-Rain Prophecy – Every droplet has a face inside
+3. Graveyard Shift – The dead work the factories at night
+4. The Whispering Front – Wind carries last words of the fallen
+5. Reverse Footprints – Something walks toward the trenches
+6. Clockwork Storms – Lightning ticks like a metronome
+
+### 5. Soldier Life
+1. Cigarettes That Never Burn Out – Just get heavier with ash
+2. K-Ration Haikus – Poetic despair scribbled on cans
+3. Socks That Whisper – You’ll die on Thursday
+4. Dice Made from Teeth – Roll for your fate
+5. The Eternal Latrine – A pit that’s always half-full
+6. Pocket Altars – Miniature shrines to saints who deserted
+
+### 6. Propaganda & Madness
+1. Radio Static Hymns – Voices chant between frequencies
+2. Newspapers That Update Before Events – Headlines predict deaths
+3. Recruiting Posters That Watch – Eyes follow you
+4. Film Reels of Future Wars – Projected on ruined walls
+5. Typewriters That Weep Ink – Writing in blood-red tears
+6. The Leader’s Voice – Plays from every phonograph, even unplugged
+
+===== Events =====
+
+### 1. Theatres of War
+1. The Siege of Leningrad (But the Dead Walk) – Starvation and necromancy
+2. D-Day at Devil’s Reef – Allies storm a beach… and what’s beneath it
+3. The Battle of Kursk (Mechanized Horrors) – Soviet cyber-tanks vs. Nazi biomechs
+4. The Tokyo Fireball – A nuke… or a summoned sun?
+5. The Arctic Expedition Massacre – Something woke up under the ice
+6. The Balkan Shadow War – Entire divisions vanish into fog
+
+### 2. Supernatural Disasters
+1. The Blood Flood (1943) – Rivers turn to clotting gore for 13 days
+2. The Silent Blitz – London bombed by planes with no pilots
+3. The Berlin Eclipse – The sun vanishes for a week; things crawl out
+4. The Angel of Stalingrad – A winged thing decides who lives
+5. The Rotterdam Howl – A scream levels the city. No bodies found
+6. The Vatican’s Black Miracle – Every crucifix in Rome bleeds
+
+### 3. Scientific Catastrophes
+1. The Philadelphia Incident – A ship teleports… partially
+2. The Götterdämmerung Engine Test – A Nazi superweapon rips a hole in the sky
+3. The Soviet Sleep Gas Leak – An entire frontline won’t wake up
+4. The Jetpack Mutiny – Experimental troops vanish into the stratosphere
+5. The Synthetic Food Plague – Rations turn eaters into glass statues
+6. The Radioactive Coral Reef – Pacific atolls grow and pulse
+
+### 4. Political Upheavals
+1. Hitler’s Doppelgänger Crisis – Three Führers demand obedience
+2. Stalin’s Night Cabinet – A secret Politburo meets in his dreams
+3. The British Crown’s Occult Regency – King George VI… or something wearing him?
+4. The French Resistance Schism – Splits into living vs. ghost factions
+5. The Tokyo Silent Coup – Emperor Hirohito replaced by a voiceless double
+6. The Neutrality Pact Violation – Switzerland bombs everyone. No one knows why
+
+### 5. Cultural Collapses
+1. The Great Propaganda Crash – People stop believing any news
+2. The Children’s Crusade (1944) – Youth march to the front, singing
+3. The Laughing Flu – Victim’s last words are always a joke
+4. The New Language Edict – Nazis ban verbs; chaos ensues
+5. The Cinema Plague – Viewers forget which war is real
+6. The Paper Shortage – All documents now written on human skin
+
+### 6. The War Beyond
+1. The Moon’s Red Eye Opens – Something stares back through telescopes
+2. The Atlantic Rift – A trench opens, revealing older ruins
+3. The Ghost Draft – Fallen soldiers conscripted by the other side
+4. The Eternal Winter Offensive – Both sides fight in a storm that never ends
+5. The False Armistice – Peace is signed… in a language that doesn’t exist
+6. The War Repeats – Soldiers relive the same battle, forever
+
+===== Plot =====
+
+### 1. SHADOWS OF THE FRONT
+1. [SOLDIER] finds [DEAD NAZI OCCULTIST] clutching [BLACK RUNE STONE] in [ABANDONED CHURCH]
+2. [RESISTANCE FIGHTER] intercepts [CODED MESSAGE] about [EXPERIMENT] at [WOLFSSCHANZE]
+3. [BRITISH SPY] infiltrates [SECRET BASE], witnessing [PRISONERS FUSED INTO FLESH-WALL]
+4. [AMERICAN GI] hears [VOICES IN STATIC] on [RADIO], describing [BATTLE THAT HAPPENED IN 1945… TODAY]
+5. [SOVIET COMMISSAR] executes [DESERTER], only for the corpse to whisper [NAME OF ELDRITCH ENTITY]
+6. [MEDIC] treats [WOUNDED MAN] whose [BLOOD] forms [SIGIL OF YOG-SOTHOTH] when spilled
+
+### 2. OCCULT MACHINATIONS
+1. [SS OFFICER] oversees [RITUAL] using [STOLEN RELIC] to summon [THULE DEMON]
+2. [ALLIED SCIENTIST] deciphers [ANCIENT TEXT], realizing [HITLER] seeks [PACT WITH OUTER GOD]
+3. [PARTISAN] sabotages [TRAIN] carrying [UNKNOWN CARGO], releasing [HUMAN EXPERIMENTS]
+4. [JOURNALIST] photographs [MASS GRAVE], but the [DEAD] are all wearing [HIS FACE]
+5. [NAZI ASTRONAUT] returns from [VOYAGE BEYOND EARTH] with [BLACK SUN EYES]
+6. [COMMANDO TEAM] raids [UNDERGROUND FACILITY], finding [HYBRID OF MAN AND MACHINE]
+
+### 3. THE WAR TURNS UNHOLY
+1. [BATTALION] vanishes in [ARDENNES FOREST], replaced by [SHAPE-SHIFTING MIMICS]
+2. [FLAMETHROWER TROOPER] burns [OCCULT BUNKER], igniting [INVISIBLE ENTITIES] that scream in [ENOCHIAN]
+3. [SNIPER] realizes [HIS RIFLE] is possessed when it [KILLS TARGETS HE NEVER AIMED AT]
+4. [TANK CREW] drives over [BLOOD-STEEL TRACKS], awakening [BURIED WAR-GOLEM]
+5. [PILOT] dogfights with [LUFTWAFFE PLANE] that has [NO PILOT, JUST A SKULL IN THE COCKPIT]
+6. [FRENCH VILLAGERS] reveal they’ve been [SACRIFICING TO OLD GODS] to keep [NAZIS AWAY]
+
+### 4. REALITY UNRAVELS
+1. [SURVIVORS] enter [BOMBED-OUT CITY] where [TIME LOOPS], replaying [THE SAME MASSACRE] endlessly
+2. [SCIENTIST] discovers [ATOMIC BOMB] is actually a [GATEWAY TO DIMENSION OF MADNESS]
+3. [SOLDIER] touches [ARTIFACT], seeing [FUTURE WHERE NAZIS WON… AND IT’S WORSE THAN HE IMAGINED]
+4. [ENTIRE REGIMENT] is [ERASED FROM HISTORY], leaving only [ONE MAN WHO REMEMBERS]
+5. [RADIO OPERATOR] hears [CHANTING] that matches [HIS OWN VOICE… FROM THE FUTURE]
+6. [CHURCH BELLS] ring across [NO MAN’S LAND], summoning [ANGELS WITH TOO MANY EYES]
+
+### 5. THE FINAL RITUAL
+1. [HITLER] performs [GRAND RITUAL] in [BERLIN BUNKER], merging with [ELDRITCH ABOMINATION]
+2. [ALLIED FORCES] storm [CASTLE], only to find [IT’S A LIVING ORGANISM] feeding on [WAR]
+3. [SACRED RELIC] is stolen by [NAZI CULTISTS], triggering [PLAGUE OF NIGHTMARES]
+4. [NUCLEAR TEST SITE] opens [RIFT], revealing [TRUE FORM OF THE WAR’S ARCHITECTS]
+5. [LAST BATTALION] fights [NOT-NAZIS], creatures wearing [HUMAN SKINS LIKE UNIFORMS]
+6. [SURVIVORS] learn [THE WAR WAS NEVER ABOUT COUNTRIES—IT WAS A HARVEST]
+
+### 6. AFTERMATH OF THE UNKNOWN
+1. [VICTORIOUS GENERAL] signs [CEASEFIRE], unaware [HIS SIGNATURE IS A SUMMONING CIRCLE]
+2. [SOLDIER] returns home to find [HIS FAMILY DOESN’T RECOGNIZE HIM… OR CLAIM HE DIED IN 1943]
+3. [SECRET ORGANIZATION] forms to [COVER UP THE SUPERNATURAL TRUTH], labeling files [PROJECT: BLACK SUN]
+4. [HISTORIAN] uncovers [PHOTOGRAPH] of [CHURCHILL AND HITLER SHAKING HANDS… IN 1929]
+5. [OLD VETERAN] begins [WRITING IN UNKNOWN LANGUAGE], claiming [THE WAR ISN’T OVER, JUST HIDING]
+6. [FINAL SCENE]: A [RADIO BROADCAST] suddenly cuts to [CHANTING], then [STATIC… AND A SINGLE VOICE: ‘WE ARE COMING.’]

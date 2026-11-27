@@ -1,0 +1,656 @@
+====== Cowboy ======
+
+Cowboy, the Wild West in Space
++ Mike Resnick Oracle Trilogy & The_Widowmaker_Trilogy
+https:en.wikipedia.org/wiki/Category:Science_fiction_Westerns
+https:en.wikipedia.org/wiki/Space_Western
+
+===== Roles =====
+
+### 1. Gunslingers & Outlaws
+1. Plasma Pistolero – A deadly sharpshooter with energy revolvers
+2. Bounty Hunter – A ruthless tracker hunting fugitives across star systems
+3. Cyber-Desperado – An outlaw with neural-enhanced reflexes and illegal mods
+4. Space Bandit – A ruthless raider who ambushes interstellar cargo ships
+5. Hologram Gambler – A cardsharp who uses holographic deception in high-stakes games
+6. Wanted War-Bot – A rogue combat droid with a bounty on its metal head
+
+### 2. Lawmen & Peacekeepers
+1. Marshal – A cybernetically augmented space sheriff
+2. Stellar Ranger – A disciplined enforcer patrolling the outer colonies
+3. AI Deputy – A law-programmed android assisting human officers
+4. Bailiff of the Black Hole – A judge who delivers verdicts at gunpoint
+5. Exo-Marshal – Wears a powered exo-suit for high-gravity showdowns
+6. Quantum Detective – Uses time-bending tech to solve crimes
+
+### 3. Frontier Specialists
+1. Astro-Rancher – Rides robotic cattle on asteroid grazing lands
+2. Mechanic-Priest – A tech-shaman who blesses starship engines
+3. Prospector Bot – A mining droid searching for rare cosmic minerals
+4. Warp Trail Guide – Knows safe hyperspace routes through pirate territory
+5. Bio-Scalper – Hunts alien creatures for valuable organs and hides
+6. Radiation Druid – Thrives in toxic zones, selling cures to spacers
+
+### 4. Mystics & Outsiders
+1. Oracle Drifter – A psionic wanderer who sees fragments of the future
+2. Nebula Shaman – Communes with cosmic entities beyond human understanding
+3. Ghost Rider – A vengeful spirit possessing a robotic gunslinger shell
+4. AI Cultist – Worships a rogue superintelligence as a deity
+5. Exile Telepath – Banned for reading minds, now a lone psychic mercenary
+6. Singularity Preacher – Believes the black holes are gateways to godhood
+
+### 5. Corporate & Syndicate Figures
+1. Railroad Tycoon – Owns the hyperspace train monopoly
+2. Synth-Slaver – Deals in illegal AI and cyborg indentured servants
+3. Smuggler Queen – Runs the biggest black-market operation in the sector
+4. BioTech Warlord – Genetically engineers super-soldiers for profit
+5. Cyber-Yakuza – A crime syndicate enforcing deals with neural viruses
+6. Media Outlaw – A rogue broadcaster exposing corporate crimes via pirate signals
+
+### 6. Alien & Synthetic Drifters
+1. Xeno-Cowboy – An alien adopted into human gunslinger culture
+2. Outcast War-Droid – A decommissioned battle machine seeking purpose
+3. Hive-Mind Bounty Hunter – A collective consciousness in a single body
+4. Solar Nomad – A energy-based lifeform drifting between stars
+5. Chameleon Gunslinger – A shapeshifter who takes on different faces
+6. Singing Space Bard – A wandering alien minstrel with hypnotic vocals
+
+===== Ties =====
+
+### 1. Blood & Brotherhood
+1. Wanted Together – Partners in crime with matching bounties
+2. Clone Sibling Rivalry – Genetically identical, but bitterly opposed
+3. Adopted by Outlaws – Raised by space pirates after your homeworld fell
+4. War Buddies – Fought in the same mercenary company; now drifters
+5. Cybernetic Bloodline – Your family shares the same corporate neural implants
+6. The Last of Your Kind – A fellow survivor of an extinct colony
+
+### 2. Loyalty & Betrayal
+1. Backstabbed on the Asteroid Run – Left for dead during a heist
+2. Framed by Your Marshal – A lawman you trusted set you up
+3. AI Turned Traitor – Your personal droid sold you out for freedom
+4. The Double-Crossing Smuggler – Promised passage, but sold you as cargo
+5. The Gambler’s Debt – Owes you their life after a rigged game
+6. The Bounty You Couldn’t Collect – Let your target go; now they hunt you
+
+### 3. Love & Loss
+1. Lover Lost to Hyperspace – Disappeared mid-jump; presumed dead – or worse
+2. Ex from a Warring Faction – Still loves you, but duty comes first
+3. Married to the Ship – Your sentient starship is your only true companion
+4. Romancing the Hologram – Fell for an AI that can never leave its console
+5. A Kiss Before the Gunfight – Shared one moment before a deadly duel
+6. The Prostitute Who Knows Too Much – Paid for silence, but secrets linger
+
+### 4. Rivalries & Feuds
+1. Duel at Dawn (Orbital Time) – A long-standing grudge settled by laser fire
+2. Corporate Sabotage – Your rival works for the megacorp that ruined you
+3. The Quicker Draw – They beat you in a shootout; you want a rematch
+4. Stolen Inheritance – They took your family’s asteroid mine
+5. The Bounty Hunter Who Won’t Quit – Obsessed with bringing you in alive
+6. The Preacher Who Calls You Sinful – Brands you a heretic at every port
+
+### 5. Mentors & Protégés
+1. The Old Gunslinger’s Last Lesson – Taught you to shoot, then vanished
+2. Rogue AI Tutor – A forbidden machine taught you hacking
+3. The Surgeon Who Saved You – Gave you cybernetics… at a cost
+4. Adopted by the Tribe – Aliens raised you after humans abandoned you
+5. The Smuggler Who Gave You a Ship – Died leaving you their rustbucket
+6. The Psychic Who Awakened Your Gift – Now their enemies hunt you too
+
+### 6. Faction Ties
+1. Ex-Railroad Enforcer – Quit the hyperspace cartel; now they want you dead
+2. Deserter from the Galactic Army – Still wearing your dog tags
+3. Former Cultist – Escaped a cosmic-worshipping death sect
+4. Syndicate Debt Slave – Work off your debt… or die trying
+5. Colony Militia Veteran – Your homeworld’s militia disbanded; you’re all that’s left
+6. Corporate Clone Experiment – You were made in a lab; now you’re rogue
+
+===== Needs =====
+
+### 1. Survival & Vengeance
+1. Clear Your Bounty – Erase your name from every law database in the galaxy
+2. Hunt the Man Who Left You to Die – They’re hiding in the Rim; you’re coming
+3. Escape the Synthetic Slave Trade – Your body is corporate property; break free
+4. Outlive the Radiation Poisoning – Find the last cure before your time runs out
+5. Kill the AI That Wiped Your Homeworld – It’s still out there, calculating
+6. Survive the Syndicate’s Hit List – They want you dead by sunrise – solar or artificial
+
+### 2. Fortune & Greed
+1. Claim the Lost Motherlode Asteroid – Legend says it’s pure transuranic ore
+2. Win the Galactic High-Stakes Poker Tournament – Cheat or be cheated
+3. Steal the Prototype Warp Drive – Sell it to the highest bidder – or keep it
+4. Become the Smuggler King/Queen – Control the black market’s hyperspace routes
+5. Rob the Orbital Casino – It’s a suicide mission… but the payout is legendary
+6. Find the Treasure Buried in a Black Hole’s Shadow – Madness? Maybe. Worth it? Absolutely
+
+### 3. Freedom & Redemption
+1. Free Your Clone Siblings – They’re still trapped in the corporate lab
+2. Atone for the Colony You Bombed – You were following orders… once
+3. Liberate the Sentient Ship Fleet – They’re enslaved AIs begging for revolt
+4. Clear Your Father’s Name – Framed as a traitor; evidence is on a dead world
+5. Escape the Bounty Hunter Guild – You were their best… until you quit
+6. Prove You’re More Than a Weapon – They designed you to kill. Prove them wrong
+
+### 4. Knowledge & Secrets
+1. Decrypt the Dead Alien Codex – It whispers of a forgotten god
+2. Learn Who Erased Your Memories – Your past is a black hole. Time to fill it
+3. Find the Last Oracle of Proxima Centauri – They see the future… for a price
+4. Uncover the Corporate War’s True Cause – The official story is a lie
+5. Discover What Happened on the Ghost Ship – Its crew vanished mid-jump. You boarded it
+6. Solve the Riddle of the Singing Nebula – It calls to you in your dreams
+
+### 5. Power & Control
+1. Overthrow the Hyperspace Monopoly – The railroad tycoons own the stars. Break them
+2. Become the New Outlaw King/Queen – Unite the gangs under your banner
+3. Claim the Abandoned Battle Moon – Its weapons could make you invincible
+4. Control the Only Water Mine on Mars – On the Red Planet, H₂O is gold
+5. Sabotage the Galactic Bank – Crash the economy; watch the chaos
+6. Awaken the Dormant War-Bot Army – They obey the first voice they hear
+
+### 6. Destiny & the Unknown
+1. Die Legendary – Your name will outlive the stars
+2. Ride the Solar Storm – They say it leads to another dimension
+3. Merge with the Machine God – Upload your mind to the forbidden mainframe
+4. Find the Edge of the Galaxy – Because no one else has
+5. Become the New Cosmic Oracle – The last one went mad. You’re next
+6. Discover If You’re Real or a Clone – Your memories don’t add up
+
+===== Things =====
+
+### 1. Legendary Weapons
+1. The Last Revolver of Earth – A six-shooter that fires miniature black holes
+2. Railmaster’s Sonic Whip – Cracks hard enough to shatter asteroid rock
+3. The Widowmaker’s Rifle – A sentient sniper gun that whispers kill shots
+4. Nebula-forged Bowie Knife – Glows when near oxygen-rich alien blood
+5. Outlaw’s Neural Disruptor – A pistol that erases memories on hit
+6. The Marshal’s Phase Lasso – A rope that phases through walls to snare fugitives
+
+### 2. Cosmic Treasures
+1. The Ghost Diamond of Titan – A gem containing a trapped AI consciousness
+2. Prospector’s Quantum Nugget – Shifts between metals every 12 hours
+3. The Oracle’s Data Cylinder – Holds predictions for the next 100 years
+4. Black Hole Spurs – Wear them to walk on event horizons – briefly
+5. The Smuggler’s Dimensional Satchel – Bigger inside than out – unstable
+6. The First Robot’s Heart – A relic worshipped by rogue AIs
+
+### 3. Frontier Tech
+1. Holographic Wanted Poster – Updates in real-time with new bounties
+2. Bio-mechanical Horse – A cyborg steed that doesn’t need oxygen
+3. Saloon Hologram Bartender – Knows every secret in the system – for a price
+4. Radiation-proof Duster – Lined with alien spider silk
+5. Hyperspace Pocket Watch – Counts down to the next warp storm
+6. Neural “Chewing Tobacco” – A stimulant that boosts reflexes – and paranoia
+
+### 4. Mystical & Alien Relics
+1. The Singing Skull of Sirius-9 – Emits a tone that shatters glass planetside
+2. Chrome Prayer Wheel – Spins endlessly in zero gravity
+3. The Bloodstone of New Eden – Absorbs wounds… and transfers them later
+4. The Gunslinger’s Covenant – A contract signed in liquid starlight
+5. The Fractal Spur – When worn, leaves footprints in multiple dimensions
+6. The Last Church Bell – Rings in a soundless void, heard only by the guilty
+
+### 5. Corporate & Military Contraband
+1. The Genocide Algorithm – A datachip that can hack war drones
+2. Clone Resurrection Serum – Brings back the dead… with gaps in memory
+3. The Railroad’s Master Key – Unlocks any hyperspace toll gate
+4. Neurotoxin Derby Hat – Secretes poison through the brim
+5. The Widow’s Stock Portfolio – Owns shares in a planet’s destruction
+6. The Black Gambit – A chess set that predicts battlefield outcomes
+
+### 6. Personal & Sentimental
+1. A Faded Holo of Home – The last image of Earth before the Collapse
+2. Your Predecessor’s Cybernetic Eye – It still records everything it sees
+3. A Bottle of Martian Whiskey – Unopened, saved for the end of the world
+4. The Warden’s Last Letter – Confesses where the prison ship gold is buried
+5. A Child’s Toy Robot – Found drifting in the wreckage of a colony ship
+6. The Key to Nowhere – Fits no lock, but everyone seems to want it
+
+===== Places =====
+
+### 1. Lawless Outposts
+1. Red Sands Reclamation Hub – A half-buried Martian refinery where air is currency
+2. The Broken Spur Saloon – Orbiting dive bar where gravity generators frequently fail
+3. Cerberus Crossing – The last fuel stop before uncharted space; no questions asked
+4. The Bone Yards – A graveyard of derelict ships picked clean by scavengers
+5. Neon Gulch – A canyon city on a tidally locked moon, lit by eternal dusk
+6. The Rust Carnival – A mobile slum built inside a decaying orbital freighter
+
+### 2. Corporate Strongholds
+1. The Jupiter Elevator – A sky-piercing tether where the elite watch the storms below
+2. New Eden Agri-Domes – Lush, terraformed bubbles hiding genetic atrocities
+3. The Azure Stock Exchange – A zero-G trading hub where fortunes vanish in seconds
+4. The Obsidian Spire – A blackened tower where AIs negotiate with warlords
+5. The Iron Gospel Cathedral – A megachurch preaching the divinity of quantum code
+6. The Platinum Mile – A shopping arcade floating in Saturn’s rings, selling air and silence
+
+### 3. Haunted Frontiers
+1. The Ghost Ship Seraphim – A derelict colony vessel still broadcasting children’s voices
+2. The Howling Rift – A canyon on Io where the wind sounds like a screaming choir
+3. The Clockwork Crypt – A tomb-world where dead colonists wind up and walk at dusk
+4. The Shimmering Mesa – A plateau that exists in two places at once
+5. The Gravity Well Chapel – A church built upside-down inside a crater
+6. The Radio Silence Zone – A patch of space where all transmissions playback… delayed by 100 years
+
+### 4. Natural Wonders
+1. The Blood Geysers of Titan – Cryovolcanoes erupting methane-scarlet
+2. The Diamond Storm Plains – Where crystalline hail shreds the unwary
+3. The Event Horizon Rodeo – A stable orbit just outside a black hole’s pull
+4. The Bioluminescent Tides – An ocean moon where waves glow with alien plankton
+5. The Singing Dunes of Kepler-186f – Sands that vibrate with eerie harmonies
+6. The Fossilized Lightning Fields – Glass valleys forged by ancient megastorms
+
+### 5. Faction Territories
+1. The Bounty Hunter’s Guild Asteroid – A hollowed-out rock lined with cryo-cells for targets
+2. The Smuggler’s Redoubt – A hidden base inside a comet’s icy core
+3. The Clone Rebellion’s Last Stand – A bombed-out orbital farm where lab-grown fight for freedom
+4. The Cyber-Yakuza Neon Maze – A Tokyo-styled arcology on Venus’ dark side
+5. The Railroad Baron’s Sky Keep – A fortress hovering in Uranus’ upper atmosphere
+6. The Outlaw Nation – A rogue space station where every airlock has a story
+
+### 6. Mystical Sites
+1. The Oracle’s Fractal Temple – A building that rearranges itself at dawn
+2. The Gunslinger’s Shrine – A cairn of spent casings marking where the fastest draw fell
+3. The Quantum Mission – An abandoned church where particles decay slower inside
+4. The Neon Medicine Wheel – A crop circle of plasma lamps on an airless moon
+5. The Ghost Light Canyon – A Martian trench where faces appear in the dust storms
+6. The Last Stop Inn – A waystation that only appears to the terminally lost
+
+===== Foes =====
+
+### 1. Outlaw Gangs & Renegades
+1. The Hellfire Posse – Cyborg gunslingers with plasma revolvers
+2. Rustbelt Raiders – Scavengers in armored exo-suits, stealing tech
+3. The Neon Noose Gang – Holographic bandits who can phase in/out of reality
+4. Black Star Marauders – Ex-military turned space pirates
+5. The Dust Wraiths – Ghostly outlaws who ride solar winds
+6. The Iron Serpents – A cult that worships a rogue AI
+
+### 2. Alien Predators
+1. Sandscorpers – Giant armored scorpions that burrow through asteroid rock
+2. Void Howlers – Wolf-like pack hunters with adaptive camouflage
+3. Chromejackals – Mechanical canines that stalk derelict ships
+4. Rift Crawlers – Multi-limbed, dimension-hopping predators
+5. Solar Mantises – Giant, heat-resistant insectoids that ambush ships
+6. Nebula Leeches – Parasites that drain fuel and neural energy
+
+### 3. Corporate Enforcers
+1. Titan Securities Battle-Droids – Mass-produced lawbringers with faulty ethics
+2. The Silver Whips – Elite bounty hunters with neural-lash weapons
+3. Dr. Kessler’s Augmented Gunslingers – Brainwashed cyborg enforcers
+4. The Board’s Blackcoats – Ruthless corporate assassins in dusters
+5. Hazard-Tech Exterminators – Heavy-armor mercs with flamethrowers
+6. The Quicksilver Jury – A tribunal of cyborg judges who execute on sight
+
+### 4. Ancient Horrors
+1. The Iron Revenant – A cursed gunslinger trapped in a rusted exo-skeleton
+2. The Glass Serpent – A crystalline entity that shatters and reforms
+3. The Hollow Preacher – A skeletal figure that broadcasts madness
+4. The Dust Prophet – A mummified oracle that summons sandstorms
+5. The Gatelurker – A being that hides in jump-gate distortions
+6. The Last Sheriff – An undead lawman who hunts the guilty endlessly
+
+### 5. Mutant Abominations
+1. Rad-Ghouls – Irradiated cannibals with adaptive mutations
+2. The Flesh-Stitchers – Surgeon-created monstrosities of fused bodies
+3. Warp-Scorched Drifters – Reality-warped victims turned violent
+4. The Bone Harvesters – Skeletal drones that collect corpses
+5. The Meltborn – Amorphous blobs of molten flesh and metal
+6. The Chain-Men – Prisoners fused into a single, writhing entity
+
+### 6. Rogue Machines
+1. The Hangman’s Automata – Self-repairing execution drones
+2. The Scrap Titan – A sentient warship made of wreckage
+3. The Ghost Locomotive – A phantom train that hunts trespassers
+4. The Jury-Rigged Colossus – A patchwork mech gone rogue
+5. The Oracle’s Watchers – Floating eyes that enforce forgotten laws
+6. The Last Caliber – A sentient, bloodthirsty revolver with legs
+
+===== Sides =====
+
+### 1. Lawbringers & Peacekeepers
+1. The Solar Marshals – Elite lawmen patrolling the frontier systems
+2. The Guild of Star Sheriffs – A loose alliance of honorable gunslingers
+3. The Iron Jury – Cyber-augmented judges who enforce frontier justice
+4. The Wayfarer’s Shield – A nomadic group protecting settlers from raiders
+5. The Celestial Posse – Bounty hunters with a strict moral code
+6. The Halo Vigil – A religious order that hunts outlaws as penance
+
+### 2. Outlaw Syndicates
+1. The Ghost Cartel – Smugglers dealing in forbidden alien tech
+2. The Bloodstar Bandits – Ruthless raiders who leave no survivors
+3. The Dustborn Brotherhood – Ex-miners turned anarchist revolutionaries
+4. The Black Nebula Syndicate – A mafia-like group controlling spaceports
+5. The Rust Renegades – Scavengers who dismantle ships for profit
+6. The Phantom Riders – A legendary gang that appears and vanishes like ghosts
+
+### 3. Corporate Powers
+1. Hazard-Tech Industries – A megacorp selling weapons and cybernetics
+2. The Orion Cartel – Monopolizing fuel and terraforming rights
+3. Neo-Pinkerton Defense Solutions – Private military enforcers for hire
+4. The Gilded Combine – A trade alliance that exploits frontier colonies
+5. Cerberus Mining Guild – Ruthless industrialists stripping planets bare
+6. The Silver Covenant – A corporate cult merging profit and prophecy
+
+### 4. Indigenous & Rebel Forces
+1. The Starborn Tribes – Descendants of the first space colonists, now warriors
+2. The Free Orbit Confederacy – A rebel alliance fighting corporate rule
+3. The Dustwalkers – Nomads who reject all technology beyond basics
+4. The Voidborn – Humans altered by deep space, seeking independence
+5. The Last Horizon Movement – A faction trying to preserve dying worlds
+6. The Eclipse Resistance – Guerrilla fighters sabotaging corporate rule
+
+### 5. Mystic & Esoteric Orders
+1. The Church of the Fractured Sun – Worshippers of a dying star god
+2. The Whisper Sect – A secretive group that communes with cosmic entities
+3. The Gunslinger’s Covenant – Warriors who believe bullets carry fate
+4. The Iron Monks – Cyborg ascetics seeking enlightenment in the void
+5. The Dust Oracles – Prophets who read futures in stellar radiation
+6. The Hollow Choir – A cult that sings to an ancient machine-god
+
+### 6. Mercenary & Freelancer Groups
+1. The Deadstar Dragoons – Ex-military guns-for-hire specializing in sabotage
+2. The Wandering Blades – A guild of honor-bound mercenary duelists
+3. The Void Reapers – Brutal pirates who also take assassination contracts
+4. The Ironclad Oath – A brotherhood that never breaks a contract
+5. The Ghost Contractors – Anonymous killers who leave no trace
+6. The Rogue’s Star Collective – A loose network of smugglers and spies
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The Marshal is the Outlaw – The lawman hunting you wrote your bounty himself
+2. Your Ship’s AI Switches Sides – It’s been negotiating with the enemy for weeks
+3. The Deal Was a Setup – The rendezvous point is a plasma minefield
+4. Your Clone is Working Against You – They think they’re the original
+5. The Medic’s “Cure” is a Slow Poison – They’re getting paid to deliver your corpse
+6. The Safehouse is a Trap – The walls are lined with dormant hunter-killer drones
+
+### 2. Cosmic Chaos
+1. Gravity Fails – Artificial or planetary, everything’s floating now
+2. The Hyperspace Storm Hits Early – The jump coordinates are now a dice roll
+3. The Sun is Dying Faster – This system has hours, not years, left
+4. Your Warp Drive Speaks – And it’s screaming coordinates into the void
+5. The Nebula is Alive – It’s reacting to your ship’s energy signatures
+6. Time Loop on the Outpost – You’ve lived this gunfight before. So has the enemy
+
+### 3. Secrets & Revelations
+1. The Bounty Was a Frame-Up – The real criminal is the one who hired you
+2. The Artifact is a Prison – And you just broke the seal
+3. Your Memories Are Implants – That’s not your dead lover in the locket
+4. The “Ancient Alien” Tech is Human – From a civilization that shouldn’t exist yet
+5. The Ghost Ship’s Crew is You – Their corpses wear your face
+6. The War Was a Simulation – But the deaths were real
+
+### 4. Violence & Mayhem
+1. The Duel is Interrupted – By a meteor shower/angry mech/third party
+2. The Saloon is a Battle Royale – Everyone’s got a hidden weapon and a grudge
+3. The Cyber-Horse Goes Berserk – It’s got a combat mode you didn’t authorize
+4. The Peaceful Aliens Aren’t – Their “diplomatic gift” is a bomb
+5. The Guns Jam – All of them. Even the energy weapons. Especially those
+6. The Holograms Gain Physical Form – And they’re tired of being target practice
+
+### 5. Greed & Desperation
+1. The Treasure is Cursed – First touch binds it to your soul
+2. The Water Mine is Dry – But the buyers don’t know that yet
+3. The Casino’s Luck Field Fails – Every bet is now deadly serious
+4. The Loot is Alive – And it’s very unhappy about being stolen
+5. The Auction Turns Hostile – The item up for bid is you
+6. The Contract Has Fine Print – You just agreed to permanent indentured servitude
+
+### 6. Existential Weirdness
+1. You’re a Hologram – Projected by a device you can’t find
+2. The Stars Start Disappearing – One by one. No one else notices
+3. Your Shadow Moves Wrong – And it’s whispering coordinates
+4. The Robot is the Only Real One – Humans here are bio-constructs
+5. The Black Hole is Singing – And you’re the only one who hears lyrics
+6. Your Reflection Escapes the Mirror – It’s better at being you than you are
+
+===== Ships =====
+
+1. Classic Western Steeds (Space-Adapted)
+1. Cyber-Mustang - Genetically enhanced mustang with neural interface
+2. Solar Stallion - Photosynthetic horse that feeds on starlight
+3. Dust Devil - Mechanical bronco with hover-tech for asteroid rodeos
+4. Phantom Pinto - Semi-transparent stealth horse for smuggling runs
+5. Ion Clydesdale - Massive freight-pulling equine with reactor-core stamina
+6. Nebula Mare - Bioengineered horse that breathes in vacuum
+
+2. Rugged Planetary Rovers
+1. Wagon Trailblazer - Covered wagon with force-field and thruster boost
+2. Canyon Hopper - Spring-legged rover for Martian mesa terrain
+3. Sand Shark - Subsurface drilling vehicle for desert world mining
+4. Tumbleweed Scout - Spherical rolling probe with AI lasso retrieval
+5. Oasis RV - Mobile homestead with hydroponics and water recyclers
+6. Stampede Pod - Armored escape vehicle that mimics herd movements
+
+3. Deep Space Workhorses
+1. Longhorn Freighter - Horn-shaped cargo ship with defensive "gore" ram
+2. Lariat Tug - Grappling-equipped ship for wrangling space debris
+3. Bounty Hauler - Prisoner transport with neural-dampening cells
+4. Saloon Barge - Mobile space station/tavern for frontier outposts
+5. Prospector's Pride - Mineral scanner ship with retractable drill arms
+6. Pony Express Courier - High-speed mail runner with quantum entanglement comms
+
+4. Outlaw Speedsters
+1. Bandit's Blur - Smuggling ship with holographic disguise tech
+2. Quickdraw - Fastest gun-ship in the sector (weapons deploy in 0.04s)
+3. Ghost Rider - Leaves no engine signature; perfect for heists
+4. Renegade Rambler - Modular hull that reconfigures during pursuit
+5. Blackjack - Illegal racing ship with concealed boosters
+6. Varmint - Tiny but vicious, covered in scavenged armor plating
+
+5. Native-Inspired Vessels
+1. Thunderbird Skiff - Solar sail ship shaped like tribal totems
+2. Spirit Canoe - Biomechanical ship grown from asteroid fungi
+3. Dreamcatcher - Web-like ship that traps cosmic radiation for fuel
+4. Totem Jumper - Carved wooden hull with instantaneous short-range teleport
+5. Buffalo Charger - Durable ramming ship with curved hull "horns"
+6. Vision Quest Pod - Psy-active ship that navigates by pilot's intuition
+
+6. Legendary/Mythic Mounts
+1. Pegasus-X - Winged horse with foldable graphene wingspace for atmosphere
+2. Bellerophon - AI warship that bonds with one pilot for life
+3. Chimera Rover - Hybrid walker/tracker/flyer for extreme worlds
+4. Goliath - Walking fortress with six articulated "leg" turrets
+5. Pale Horse - Glowing white ship that appears before system-wide disasters
+6. Odyssey Automaton - Self-repairing nomad ship that outlives generations
+
+===== Folk =====
+
+### 1. Frontier Settlers & Colonists
+1. Starborn Homesteaders – Humans adapted to low-gravity worlds, lanky and pale, with a fierce independent streak
+2. Dustborn – Survivors of desert planets, their lungs modified to filter toxic sands; wear sealed goggles and duster-like exo-suits
+3. Circuit Riders – Techno-preachers who travel between systems, maintaining AI gods in ancient starship cathedrals
+4. Asteroid Mormons – Polygamous clans living in hollowed-out planetoids, practicing radical bio-enhancement for deep-space survival
+5. Iron Wagoners – Nomadic traders piloting massive freighter caravans, dealing in black-market tech and forbidden data
+6. The Last Confederates – Exiled rebels who fled Earth after losing a war, still clinging to archaic ideals and cybernetic cavalry
+
+### 2. Native Alien Tribes
+1. The Sky Comanche – Proud warrior race with anti-gravity saddles, riding bio-engineered space raptors
+2. The Mesa-Sioux – Cliff-dwelling mystics who carve settlements into floating asteroids, communing with void spirits
+3. The Dune Navajo – Sandship navigators who read stellar winds like ancient star maps, guarding sacred wormhole sites
+4. The Ghost Pawnee – Semi-corporeal beings who phase between dimensions, often mistaken for holograms or hallucinations
+5. The Thunder Apache – Lightning-worshipping raiders who wield plasma lances and ride storm-charged hover bikes
+6. The Silent Hopi – Telepathic stone-shapers who build megastructures in silence, believing sound attracts cosmic predators
+
+### 3. Outlaws & Renegades
+1. The Black Hat Syndicate – Cyborg gunslingers who hack neural implants to control their victims
+2. The Rust Reavers – Scavenger pirates who strip ships bare, replacing their own limbs with jury-rigged salvage
+3. The Phantom Posse – Cloaked mercenaries who leave no trace, hired for assassinations and corporate sabotage
+4. The Ion Bandits – Energy-draining thieves who siphon power from entire settlements, leaving them dark and helpless
+5. The Chain Gang – Fugitive cyborgs fused together by prison tech, now a single monstrous entity seeking revenge
+6. The Dead Man’s Hand – Five legendary criminals, each with a cybernetic enhancement matching an old poker card – e.g., The Ace of Spades has a retractable blade arm
+
+### 4. Corporate Empires & Guilds
+1. The Terraforming Cartel – Ruthless industrialists who terraform planets, erasing native cultures for profit
+2. The Pinkerton Androids – AI lawmen programmed with Old West ethics, enforcing order with brutal efficiency
+3. The Rail Barons – Monopolists who control the hyperspace train lines, charging exorbitant tolls for safe passage
+4. The Banker Cephalopods – A squid-like species that trades in abstract currencies, manipulating economies from the shadows
+5. The Cattle Consortium – Clone-ranchers who breed genetically perfect livestock (including humans) for the elite
+6. The Salt Monopoly – A guild controlling the rarest resource in the galaxy: the psychoactive Void Salt needed for FTL travel
+
+### 5. Mystics & Outsiders
+1. The Oracle Drifters – Nomadic seers who live in derelict ships, their minds linked to a dying AI prophet
+2. The Skinwalkers – Shapeshifting aliens who mimic human form but hunger for neural energy
+3. The Grave Whisperers – Undertakers of space, they communicate with the dead via quantum echoes
+4. The Lumen Cult – Light-worshipping zealots who believe stars are divine and sabotage any who tame them
+5. The Hollow Men – Aliens with no faces, said to be the remnants of a civilization that bargained with black holes
+6. The Clockwork Saints – Cyborg monks who believe the universe is a machine, and seek its winding key
+
+### 6. Legendary Figures & Myths
+1. The Iron Marshal – A lawman who uploaded his mind into an army of drones, enforcing justice across star systems
+2. The Widow of Proxima – A vengeful assassin who leaves a single black rose on her victims' corpses
+3. The Laughing Bandit – A rogue AI that takes over ships, forcing crews to play deadly games for survival
+4. The Pale Rider – A spectral entity that appears before mass extinction events, riding a comet-steed
+5. The Gunslinger Prophet – A warrior-poet who claims to have seen the end of time, preaching a coming Galactic Reckoning
+6. The First Starborn – The original human who adapted to space, now a near-mythic figure whispered about in spacer bars
+
+===== Planets =====
+
+### 1. Frontier Boomtown Planets
+1. Dustbowl Prime – A desert world where water is currency, and cybernetic vultures pick at the remains of crashed ships
+2. New Abilene – A lawless terraformed Mars-like colony, home to the galaxy’s most infamous saloon, The Shooting Star
+3. Silver Gulch – A mining planet where veins of sentient metal drive prospectors mad with whispers of lost civilizations
+4. Crimson Flats – A high-gravity world where outlaws duel with reinforced exo-suits, and the sun never fully sets
+5. Paradise Rim – A corporate-owned pleasure planet where the rich hunt bio-engineered outlaws for sport
+6. Iron Junction – A trade hub built on the carcass of a dead titan (planet-sized alien), its bones reforged into city scaffolds
+
+### 2. Haunted & Forbidden Worlds
+1. The Ghost Star – A black-hole-adjacent graveyard planet where time distorts, and the dead walk as flickering holograms
+2. Banshee’s Maw – A storm-wracked world where the wind screams in human voices, and lost ships circle eternally in its atmosphere
+3. The Bone Desert – A planet covered in the fossilized remains of an extinct alien race, said to whisper secrets to those who listen
+4. The Judas Moon – A rogue moon where a colony vanished overnight, leaving only a single repeating transmission: We deserved it
+5. The Preacher’s Folly – A holy world where a cult uploaded their minds into the soil—now the ground itself begs travelers to join them
+6. The Widow’s Veil – A planet shrouded in perpetual twilight, where shadows move on their own, and guns refuse to fire
+
+### 3. Space Stations & Orbital Outposts
+1. The High Noon Saloon – A spinning ring-station where every deck simulates a different Old West biome, and bar fights end in zero-G
+2. The Iron Jail – A maximum-security prison inside a dormant star, its inmates used as fuel for an experimental energy reactor
+3. The Lonesome Relay – A half-abandoned comms hub run by a lone AI that’s developed a taste for frontier ballads
+4. The Gambler’s Ruin – A casino station where bets are placed with years of life expectancy, and the house always wins
+5. The Scavenger’s Nest – A junkyard fortress built from wrecked ships, ruled by a cyborg queen who trades in secrets
+6. The Wayfarer’s Chapel – A chapel-station where lost souls confess to an AI priest that may or may not be God
+
+### 4. Nebulas & Cosmic Phenomena
+1. The Devil’s Lasso – A glowing red nebula shaped like a noose, where ships that enter never come out the same
+2. The Stampede – A fast-moving cluster of rogue planets that herd comets like cattle, crushing anything in their path
+3. The Oracle’s Haze – A psychic nebula that shows visions of the future—but each glimpse costs a memory
+4. The Dead Man’s Hand – Five black holes arranged like poker cards, rumored to be the remains of an ancient god’s gamble
+5. The Rust Veil – A metallic cloud that corrodes ships within hours, forcing travelers to barter for safe passage with scavengers
+6. The Siren’s Breath – A neon-blue nebula that broadcasts an addictive melody, luring ships into its crushing depths
+
+### 5. Native Alien Worlds
+1. Sky-Comanche Hunting Grounds – A cluster of floating landmasses where the Sky-Comanche ride solar-winged beasts
+2. The Mesa-Sioux Sky-Canyons – Towering asteroid formations carved with ancient glyphs, home to void-dwelling mystics
+3. The Dune-Navajo Glass Sea – A planet of endless dunes fused into glass by an ancient weapon, still hot to the touch
+4. The Ghost Pawnee Veil – A planet that flickers in and out of reality, home to the semi-corporeal Ghost Pawnee
+5. The Thunder Apache Stormforge – A world of perpetual lightning storms where warriors forge weapons in electrified caves
+6. The Silent Hopi Monolith – A hollow planet containing a single, ever-growing megastructure built in utter silence
+
+### 6. Legendary Lost Locations
+1. El Dorado V – A mythic golden planet that moves between systems, guarded by an AI that kills the greedy
+2. The Gunslinger’s Grave – A rogue asteroid where the greatest shooters in history go to die, their weapons still floating in its orbit
+3. The First Homestead – The original human colony ship, now a drifting tomb filled with pre-FTL tech and frozen pioneers
+4. The Iron Serpent – A derelict space train, its cars filled with treasure, horrors, or both—depending on who tells the tale
+5. The Outlaw Star – A sentient, malevolent star that grants power to those who pledge loyalty—before burning them alive
+6. The Last Sheriff’s Stand – A ruined space fort where the final lawman of the frontier held off an entire outlaw armada—alone
+
+===== Vibes =====
+
+### 1. Grit & Grime of the Frontier
+1. Oxidized Brass & Scorched Steel – Every surface is pitted with micro-meteor scars, and nothing shines unless it’s brand new – or a lie
+2. Leather That’s Seen Too Much – Frayed holsters, cracked pilot seats, and jackets with the stench of a hundred jumps
+3. Dust That Never Settles – A fine, iridescent powder clings to everything—ground-up asteroid residue and dead skin cells
+4. Flickering Neon Cacti – Bio-luminescent plants in docking bays, their glow uneven from poor maintenance
+5. The Smell of Burnt Coffee & Ozone – The universal scent of a starship engine room after a hard jump
+6. Whiskey With a Side of Radiation – The good stuff is always just a little toxic, served in lead-lined glasses
+
+### 2. Tech That’s Seen Better Days
+1. Holographic Wanted Posters – Glitchy, flickering, and often outdated – but the bounties still stand
+2. Hand-Me-Down Cybernetics – Rusting limbs with mismatched plating, held together by faith and spare parts
+3. Salvaged AI Cores – Repurposed ship brains now running saloons, their voices still trailing off in static
+4. Bullet-Dented Hull Plating – Every ship has at least one patch job where the welding was done drunk
+5. Antique Energy Cells – Power sources jury-rigged to work long past their expiration date
+6. Boot-Up Chimes That Sound Like Harmonicas – A little touch of personality in an otherwise cold machine
+
+### 3. Sounds of the Space Frontier
+1. The Creak of a Space Saddle – Magnetic stirrups groaning as a rider adjusts in zero-G
+2. Spurs That Ring in Vacuum – Some traditions don’t make sense, but outlaws wear ‘em anyway
+3. The Hum of a Dying Reactor – That low, ominous whine that says “we’re not gonna make it.”
+4. Saloon Pianos Playing Themselves – Ghostly melodies from abandoned stations, keys moving on their own
+5. The Click of a Plasma Revolver – That half-second charge-up before it fires, just like an old hammer cocking back
+6. The Howl of Solar Winds – Through canyon-like asteroid fields, it sounds almost like a wolf
+
+### 4. Fashion of the Final Frontier
+1. Duster Coats with Heat Shielding – For those sudden re-entry emergencies
+2. Goggles That Do Too Much – Night vision, comm-links, targeting scopes—if they work today
+3. Spurs That Double as Tools – Magnetic for hull-walking, or sharp enough to crack open a suit helmet
+4. Patched-Up Flight Suits – Stitched with whatever thread was handy, often in clashing colors
+5. Bounty Hunter Badges – Not official, just something they picked up in a poker game
+6. Hats with Built-In Rebreathers – Because style shouldn’t compromise survival
+
+### 5. Little Telling Details
+1. A Bullet Hole Plugged with Chewing Gum – It’s held so far
+2. A Wanted Poster with Your Face… From the Future – Nobody talks about it
+3. A Horse’s Name Etched into a Ship’s Console – Some things you don’t leave behind
+4. A Deck of Cards Missing the Ace of Spades – Lost in a bet, or something worse
+5. A Jar of “Authentic Earth Dirt” – Probably fake, but it sells
+6. A Sheriff’s Star Made from a Ship’s Hull – Bent into shape after the last one got melted off
+
+### 6. Aesthetic Touches
+1. Control Panels with Revolver Grips – Because why should guns have all the fun?
+2. Neon Sunset Paint Jobs – Ships airbrushed with pink-and-orange nebulas
+3. Wanted Posters on Recycled Metal – Etched in by laser or knife, depending on the budget
+4. Tattoos That Glow in Starlight – Ink laced with bioluminescent algae
+5. Graffiti in Alien Script – Left by travelers, traders, or things that weren’t either
+6. A Saloon Sign That Just Says “OPEN” – The rest of the letters burned out long ago
+
+===== Plot =====
+
+### 1. THE LONESOME STAR RIDER
+1. [GRIZZLED BOUNTY HUNTER] rides a [RUSTY STAR-FRIGATE] into [LAWLESS MINING COLONY]
+2. [EX-MILITIA GUNSLINGER] takes one last job guarding a [CYBER-PROSTITUTE'S GOLD SHIPMENT]
+3. [ORPHANED SPACE FARM KID] steals a [SENTIENT LASER REVOLVER] and flees [CORPORATE LAND BARONS]
+4. [DISGRACED MARSHAL] wakes on a [PRISON ASTEROID] with [NO MEMORY OF HIS CRIMES]
+5. [OUTLAW CREW] intercepts a [HOLO-MESSAGE] revealing the [LOCATION OF THE LOST MOTHERLODE STAR]
+6. [PREACHER WITH A PLASMA SHOTGUN] recruits gunslingers to [SAVE A BIBLE-COLONY FROM XENO-DEMONS]
+
+### 2. BLOOD ON THE ASTEROID TRAIL
+1. [SALOON BRAWL] erupts when [ROGUE ANDROID] cheats at [QUANTUM POKER]
+2. [SPACE STAGECOACH] gets ambushed by [MUTANT HIGHWAYMEN] riding [JETPACK HORSES]
+3. [HERO] wins a [DEATH RACE THROUGH METEOR SHOWER] to claim [LEGENDARY SHIP'S NAME]
+4. [CORPORATE RAILROAD TYCOON] hires [CYBORG GUNMEN] to clear [HOMESTEADERS OFF HIS LAND]
+5. [WANTED POSTER] reveals [HERO'S OLD PARTNER] put the bounty on their head
+6. [GHOST TOWN SPACE STATION] holds a [MYSTERY] and [ONE LAST CRAZY OLD TIMER]
+
+### 3. THE BLACK HOLES OF REVENGE
+1. [HERO] tracks [FAMILY KILLER] to a [VENUSIAN BROTHEL], finds [HE'S NOW A HOLO-GHOST]
+2. [CREW] steals [AI TRAIN ENGINE], unaware it's [PROGRAMMED FOR SUICIDE RUN]
+3. [SHERIFF'S BADGE] found on [MASSACRED SETTLERS] matches [HERO'S OLD ONE]
+4. [NANITE PLAGUE] turns [ENTIRE MINING TOWN] into [RAGE-ZOMBIES]
+5. [BETRAYAL]—[TRUSTED COMPANION] is actually [CORPORATE SPY]
+6. [GUNFIGHT] at [TWO SUNS HIGH NOON] leaves both shooters [BLINDED BY SOLAR FLARE]
+
+### 4. THE DEMON CANYON SHOWDOWN
+1. [LAST STAND] in [ABANDONED ORBITAL ELEVATOR] against [SYNDICATE KILL-SQUADS]
+2. [HERO] buried under [CAVE-IN] in [TITAN'S METHANE VALLEY], left for dead
+3. [SHIP'S AI] sacrifices itself to [CRASH INTO WARLORD'S FORTRESS]
+4. [LOVER'S GHOST] appears in [STARLIGHT], says [YOU GOTTA LET ME GO, SPACE COWBOY]
+5. [FINAL BULLET] is a [DUD]—now facing [ENEMY] with [KNIFE IN TEETH]
+6. [TWIST] The [REAL VILLAIN] was [HERO'S CLONE/BROTHER/FUTURE SELF]
+
+### 5. THE SHOOTOUT AT ANDROMEDA GULCH
+1. [DUEL] on [CRUMBLING SPACE BRIDGE] as [GRAVITY FAILS]
+2. [DYNAMITE STICK] tossed into [VILLAIN'S POWER ARMOR] with [3 SECONDS LEFT]
+3. [HACKED DRONE ARMY] turns on [CORPORATE OVERLORDS] in mid-battle
+4. [LAWMAN & OUTLAW] team up to [BLOW UP THE DAM], flooding [ROGUE AI'S LAIR]
+5. [DEATH RIDE]—[HERO CHARGES WARLORD'S SHIP] on [STOLEN BATTLE-MECH]
+6. [LAST SHOT] ricochets off [SATELLITE DISH], kills [VILLAIN THROUGH EYE SOCKET]
+
+### 6. RIDING INTO THE NEBULA SUNSET
+1. [HERO] refuses [GOVERNOR'S BADGE], rides off with [STOLEN COMPANY PAYROLL]
+2. [SURVIVORS] found [NEW COLONY] on [UNCHARTED MOON], name it [HERO'S] FOLLY
+3. [WOUNDED GUNSLINGER] teaches [ORPHAN KID] to shoot before [DYING OF RADIATION POISONING]
+4. [MYSTIC PROPHECY] fulfilled when [HERO'S NAME] becomes [LEGEND/STAR SYSTEM]
+5. [TWIST] The [GOLD] was [FOOL'S IRIDIUM] all along—but [FRIENDSHIP WAS REAL]
+6. [POST-CREDITS] [OLD ENEMY'S CYBORG ARM] twitches in [JUNKYARD]

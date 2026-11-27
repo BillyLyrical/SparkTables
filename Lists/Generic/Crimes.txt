@@ -1,0 +1,49 @@
+====== Crimes ======
+
+### 1. Violent Crimes
+1. Murder
+2. Manslaughter
+3. Assault
+4. Battery
+5. Robbery
+6. Armed Robbery
+
+### 2. Property Crimes
+1. Burglary
+2. Theft/Larceny
+3. Arson
+4. Vandalism
+5. Shoplifting
+6. Embezzlement
+
+### 3. Financial Crimes
+1. Fraud
+2. Identity Theft
+3. Money Laundering
+4. Tax Evasion
+5. Insider Trading
+6. Counterfeiting
+
+### 4. Public Order Crimes
+1. Rioting
+2. Disorderly Conduct
+3. Perjury
+4. Obstruction of Justice
+5. Bribery
+6. Contempt of Court
+
+### 5. Cyber & White-Collar Crimes
+1. Hacking
+2. Cyberstalking
+3. Phishing
+4. Ponzi Scheme
+5. Forgery
+6. Extortion
+
+### 6. Moral & Vice Crimes
+1. Prostitution
+2. Solicitation
+3. Drug Trafficking
+4. Public Intoxication
+5. Illegal Gambling
+6. Obscenity Violations

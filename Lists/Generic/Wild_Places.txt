@@ -1,0 +1,49 @@
+====== Wild Places ======
+
+### 1. Forests & Woods
+1. Deep Pine Forest
+2. Mysterious Foggy Woods
+3. Ancient Oak Grove
+4. Bamboo Thicket
+5. Enchanted Fairy Glen
+6. Overgrown Jungle Trail
+
+### 2. Mountains & Cliffs
+1. Lonely Mountain Pass
+2. Windy Cliffside Ledge
+3. Hidden Cave Entrance
+4. Snow-Capped Peak
+5. Rocky Outcrop Overlook
+6. Volcanic Fissure
+
+### 3. Deserts & Wastelands
+1. Endless Sand Dunes
+2. Cracked Salt Flats
+3. Scorched Badlands
+4. Oasis at Dusk
+5. Abandoned Dust Bowl
+6. Mirage-Strewn Wastes
+
+### 4. Waters & Wetlands
+1. Murky Swamp
+2. Rushing River Ford
+3. Glassy Alpine Lake
+4. Hidden Waterfall Pool
+5. Tidal Marsh
+6. Forgotten Coral Lagoon
+
+### 5. Plains & Valleys
+1. Rolling Golden Prairie
+2. Misty Highland Meadow
+3. Sunflower Field Maze
+4. Canyon River Valley
+5. Wildflower Tundra
+6. Thunderstorm-Swept Savanna
+
+### 6. Strange & Untamed
+1. Twisting Labyrinth Canyon
+2. Glowing Fungal Cavern
+3. Petrified Forest
+4. Quicksand Bog
+5. Whispering Dune Valley
+6. The Ever-Shifting Mire

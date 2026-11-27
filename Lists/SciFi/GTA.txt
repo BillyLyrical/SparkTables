@@ -1,0 +1,654 @@
+====== GTA ======
+
+the Grand Theft Auto video game franchise set in a cliched classic Science Fiction setting.
+
+===== Roles =====
+
+### 1. The High-Tech Underworld
+1. Bio-hacker Street Surgeon
+2. Neural-link Data Thief
+3. Black-market Tech Broker
+4. Synthetic Organ Legger
+5. Glitch-core Malware Artist
+6. Cryo-vault Grave Robber
+
+### 2. Corporate Shadows
+1. Disavowed Junior Executive
+2. Corporate Extraction Specialist
+3. Rogue AI Auditor
+4. Industrial Espionage Agent
+5. High-rise Security Consultant
+6. Asset Liquidation Mercenary
+
+### 3. Space-port Drifters
+1. Lunar Colony Fugitive
+2. Asteroid Belt Belter
+3. Exiled Orbital Tourist
+4. Freight Ship Stowaway
+5. Deep-space Salvage Crew
+6. Warp-drive Grease Monkey
+
+### 4. Law and Disorder
+1. Corrupt Sector Marshal
+2. Bounty Hunting Freelancer
+3. Undercover Precinct Mole
+4. Private Eye Investigator
+5. Ex-Military Enforcer
+6. Vigilante Drone Pilot
+
+### 5. Media and Influence
+1. Gonzo Holo-journalist
+2. Brain-dance Sensation Seeker
+3. Underground Signal Pirate
+4. Celebrity Bodyguard Detach
+5. Social Credit Fixer
+6. Virtual Reality Escapist
+
+### 6. The Fringe Elements
+1. Cyber-cult Proselytizer
+2. Augmented Street Brawler
+3. Hover-bike Courier
+4. Waste-zone Scavenger
+5. Rebel Android Fugitive
+6. Neon-district Hustler
+
+===== Ties =====
+
+### 1. Criminal Ties
+1. Old Cell-block Mate
+2. In-debt To Kingpin
+3. Former Heist Partner
+4. Getaway Driver Mentor
+5. Rival Gang Associate
+6. Underworld Safehouse Host
+
+### 2. Corporate & Professional
+1. Ex-employer Blackmail Victim
+2. Corporate Ladder Rival
+3. Discredited Research Partner
+4. Fixer-Client Professional Link
+5. Deep-cover Handler
+6. Severance Package Enforcer
+
+### 3. Blood & Found Family
+1. Estranged Clone Sibling
+2. Adopted Tech-scavenger Kin
+3. Genetic Donor Parent
+4. Protective Street Guardian
+5. Black-sheep Family Heir
+6. Vow-bound Blood Brother
+
+### 4. Technical & Neural
+1. Shared Neural-link Ghost
+2. Hardware Upgrade Supplier
+3. Remote Support Technician
+4. Co-dependent AI Construct
+5. Cyber-surgery Debt Holder
+6. Encryption Key Guardian
+
+### 5. Past Traumas & Secrets
+1. Botched Operation Survivor
+2. Witness Protection Contact
+3. Shared Secret Keeper
+4. Vengeful Ex-lover
+5. Betrayed Squad Member
+6. Accidental Killing Witness
+
+### 6. Social & Civic
+1. Sector Block Neighbour
+2. Local Bar Keep
+3. Corrupt Official Liaison
+4. Political Movement Ally
+5. Street-racing Circuit Rival
+6. Informant On Payroll
+
+===== Needs =====
+
+### 1. Financial Gain
+1. Clear Massive Debt
+2. Fund Private Moon
+3. Launder Dirty Credits
+4. Corner Local Market
+5. Secure Luxury Retirement
+6. Buy Out Rival
+
+### 2. Status and Power
+1. Dethrone Current Kingpin
+2. Gain Corporate Boardroom
+3. Control Sector Police
+4. Earn Street Cred
+5. Infiltrate Elite Circles
+6. Rule Underground Circuit
+
+### 3. Survival and Security
+1. Escape Bounty Hunter
+2. Fix Failing Augmentations
+3. Find Secure Haven
+4. Erase Digital Identity
+5. Acquire Bodyguard Detail
+6. Purchase Legal Immunity
+
+### 4. Knowledge and Tech
+1. Steal Prototype Hardware
+2. Crack Infinite Encryption
+3. Unlock Forbidden AI
+4. Locate Lost Archive
+5. Expose Corporate Conspiracy
+6. Achieve Digital Immortality
+
+### 5. Personal Justice
+1. Avenge Fallen Partner
+2. Rescue Kidnapped Kin
+3. Exonerate False Charges
+4. Sabotage Former Employer
+5. Retrieve Stolen Legacy
+6. Punish Traitorous Friend
+
+### 6. Chaos and Change
+1. Crash Global Network
+2. Spark Sector Riot
+3. Topple Megacorp Pillar
+4. Spread Viral Truth
+5. Disrupt Space-port Flow
+6. Burn Every Bridge
+
+===== Things =====
+
+### 1. Kinetic and Energy Weapons
+1. Fold-out Rail Pistol
+2. Overcharged Plasma Cutter
+3. Smart-aim Flechette Carbine
+4. Monofilament Garrote Wire
+5. Sonic Pulse Grenade
+6. Carbon-fibre Trench Bat
+
+### 2. High-Tech Hardware
+1. Military-grade Decking Rig
+2. Optical Camouflage Cloak
+3. Remote Uplink Jammer
+4. Neural Interface Jack
+5. Auto-doc Med-injector
+6. Mag-lock Sequential Cracker
+
+### 3. Data and MacGuffins
+1. Encrypted Black Box
+2. Prototype AI Core
+3. Corporate Ledger Shard
+4. Genetic Sequence Map
+5. Launch Code Briefcase
+6. Illegal Memory Chip
+
+### 4. Street Gear and Tools
+1. High-speed Courier Drone
+2. Disposable Burner Phone
+3. Atmospheric Filter Mask
+4. Grav-skate Boot Inserts
+5. Industrial Welding Torch
+6. Synthetic Skin Disguise
+
+### 5. Narcotics and Bio-mods
+1. Adrenaline Reflex Booster
+2. Neon-blue Focus Stim
+3. Vial of Nanites
+4. Neural-dampening Nerve Gas
+5. Experimental Healing Serum
+6. Counterfeit Identity Badge
+
+### 6. Vehicles and Transport
+1. Armoured Hover Limo
+2. Modified Street Racer
+3. Heavy Lift Lifter
+4. Stealth Recon Cycle
+5. Rusty Scavenger Tug
+6. Luxury Orbital Shuttle
+
+===== Places =====
+
+### 1. High-Tech Heights
+1. Penthouse Server Farm
+2. Corporate Boardroom Fortress
+3. Orbital Research Lab
+4. Automated Sky Garden
+5. Private Gravity Well
+6. Luxury Zeppelin Lounge
+
+### 2. The Industrial Core
+1. Smog-choked Refinery
+2. Automated Assembly Line
+3. Subterranean Power Hub
+4. Freight Transit Tunnel
+5. Robot Maintenance Bay
+6. Chemical Processing Plant
+
+### 3. Urban Decay
+1. Condemned Hab-block
+2. Neon-lit Back Alley
+3. Overcrowded Capsule Hotel
+4. Basement Brain-dance Den
+5. Rooftop Sniper Nest
+6. Flooded Subway Station
+
+### 4. Commercial Zones
+1. Megaplex Shopping Mall
+2. High-street Augmentation Clinic
+3. Holographic Casino Floor
+4. Underground Fight Club
+5. 24-hour Synth-noodle Bar
+6. Black-market Tech Bazaar
+
+### 5. Outposts and Fringe
+1. Desert Scrap Yard
+2. Abandoned Satellite Dish
+3. Radioactive Border Crossing
+4. Walled Survivalist Compound
+5. Offshore Oil Rig
+6. Crashed Colony Ship
+
+### 6. Law and Infrastructure
+1. Fortified Police Precinct
+2. High-security Data Vault
+3. Orbital Elevator Base
+4. Customs Checkpoint Alpha
+5. Mental Health Sanitarium
+6. Maximum Security Gulag
+
+===== Foes =====
+
+### 1. Corporate Enforcers
+1. Tactical Breach Specialist
+2. Heavy Shield Trooper
+3. Corporate Hit Squad
+4. Cloaked Extraction Unit
+5. Private Security Guard
+6. Executive Bodyguard Droid
+
+### 2. Automated Menaces
+1. Quad-pedal Sentry Bot
+2. Swarm of Micro-drones
+3. Automated Ceiling Turret
+4. Heavy Industrial Loader
+5. Malfunctioning Service Android
+6. Tracked Riot Tank
+
+### 3. Street Gangs
+1. Augmented Chrome Thug
+2. Leather-clad Bike Raider
+3. Chem-crazed Street Slasher
+4. Graffiti-tagging Scout
+5. Zip-gun Desperado
+6. Pit-fighting Brawler
+
+### 4. Bio-engineered Horrors
+1. Feral Lab Chimera
+2. Escaped Super Soldier
+3. Gen-engineered Guard Dog
+4. Toxic Waste Mutant
+5. Parasitic Neural Hive
+6. Subway Shambling Horror
+
+### 5. Government Forces
+1. Sector Peacekeeper Officer
+2. High-altitude Sniper
+3. K-9 Unit Handler
+4. Anti-riot Mech Pilot
+5. Intelligence Field Operative
+6. Prison Transport Warden
+
+### 6. Specialized Killers
+1. Monofilament Wire Assassin
+2. Neural-link Sniper Drone
+3. Combat-hacked Construction Bot
+4. Explosive-vest Fanatic
+5. Heavy Weapon Mercenary
+6. Infiltrator Mimic Android
+
+===== Sides =====
+
+### 1. The Hyper-Corps
+1. Omni-Dyne Logic Systems
+2. Aegis Private Security
+3. Bio-Synthetica Genetics
+4. Vertex Energy Cartel
+5. Celerity Orbital Shipping
+6. Mind-Meld Media Group
+
+### 2. State & Law
+1. Sector Central Command
+2. Federal Bureau Intelligence
+3. Orbital Customs Agency
+4. Metropolitan Peacekeeper Force
+5. High-Security Prison Board
+6. Bureau of Augmented Rights
+
+### 3. Organized Crime
+1. Steel Fang Syndicate
+2. Neon Dragon Triad
+3. The Carbon-Copy Cartel
+4. Vapor-Ware Heist Crew
+5. The Black-Market Guild
+6. Data-Broker Information Ring
+
+### 4. Ideological Rebels
+1. The Humanity-First Front
+2. Circuit-Breaker Anarchist Cell
+3. The New-Eden Ecologists
+4. Digital Liberation Army
+5. The Sovereign Belter Union
+6. Anti-Augmentation Purists
+
+### 5. Fringe Faiths
+1. Church of Singularity
+2. The Void-Worshipping Cult
+3. Temple of Flesh-Transcendence
+4. The Machine-Spirit Priesthood
+5. Solar-Flare Fatalist Sect
+6. Ancestral Heritage Clan
+
+### 6. The Dispossessed
+1. The Waste-Zone Nomads
+2. Hab-Block Tenancy Union
+3. The Scavenger-Fleet Collective
+4. Underground Transit Drifters
+5. The Glitch-Town Refugees
+6. Exiled Martian Miners
+
+===== Twists =====
+
+### 1. Identity and Memory
+1. You Are The Clone
+2. False Memory Implant Detected
+3. Target Is Long Dead
+4. Employer Is Your Future-Self
+5. Wiped Neural Link Restored
+6. Undercover Identity Exposed Early
+
+### 2. Betrayal and Loyalty
+1. Fixer Sold Your Location
+2. Partner Is Corporate Spy
+3. Enemy Is Actually Kin
+4. Victim Planned Own Kidnapping
+5. Benefactor Orchestrated The Crime
+6. Heist Crew Already Fled
+
+### 3. Corporate Deception
+1. MacGuffin Is A Bomb
+2. Contract Contains Lethal Clause
+3. Company Does Not Exist
+4. Prototype Is Purposefully Flawed
+5. Project Is Social Experiment
+6. Data Shard Is Tracking-Beacon
+
+### 4. Technical Glitches
+1. AI Controller Goes Rogue
+2. System Shutdown In Progress
+3. Reality Is Simulated Environment
+4. Neural-link Contains Viral Payload
+5. Teleporter Misplaces Essential Item
+6. Backup Server Is Corrupted
+
+### 5. Hidden Agendas
+1. War Is Staged Marketing
+2. Cure Is Actually Poison
+3. Police Are Paid Escorts
+4. Relic Is Alien Key
+5. Peace Treaty Is Ambush
+6. Bounty Is For Rescue
+
+### 6. Environmental Shifts
+1. Sector Air Supply Failing
+2. Orbital Station Falling Upward
+3. Radiation Storm Hits Early
+4. Local Gravity Inversion Event
+5. Sun Goes Supernova Early
+6. City Locked Down Permanently
+
+===== Ships =====
+
+### 1. Urban Transit
+1. Hydrogen-cell Yellow Cab
+2. Mag-lev Commuter Rail
+3. Armoured Courier Van
+4. Heavy-duty Garbage Hauler
+5. Electric Micro-compact Pod
+6. Luxury Hover-limo stretch
+
+### 2. Pursuit and Speed
+1. Neon-trim Super-bike
+2. Intersector Interceptor Special
+3. Turbo-charged Drift Classic
+4. Low-slung Wedge Super-car
+5. Stealth Reconnaissance Cycle
+6. Nitrous-injected Muscle Car
+
+### 3. Industrial and Heavy
+1. Six-wheel All-terrain Rig
+2. Heavy-lift Flatbed Lifter
+3. Automated Freight Hauler
+4. Deep-core Mining Drill
+5. Clamping Salvage Tug
+6. Armoured Bull-dozer Crawler
+
+### 4. Low-Orbit Craft
+1. Vertical-takeoff Sky Crane
+2. Executive Personnel Shuttle
+3. Short-range Dropship Transporter
+4. Orbital Taxi Skiff
+5. News-feed Media Heli-drone
+6. High-altitude Patrol Sloop
+
+### 5. Deep Space Vessels
+1. Long-haul Asteroid Freighter
+2. Modular Fuel Tanker
+3. Exiled Colony Ark
+4. Luxury Starliner Cruiser
+5. Rust-bucket Smuggler Corvette
+6. Automated Probe Carrier
+
+### 6. Combat and Enforcement
+1. Swarm-class Fighter Wing
+2. Mobile Command Frigate
+3. Close-support Gunship
+4. Stealth-plated Prowler Ship
+5. Heavy-armour Riot Tank
+6. Anti-orbital Battery Platform
+
+===== Folk =====
+
+### 1. The High-Tech Elites
+1. Glass-skinned Solar Siphons
+2. Ascended Digital Entities
+3. Tall Elongated Grey Sophists
+4. Golden-armoured Avian Aristocrats
+5. Crystalline Hive-mind Architects
+6. Ancient Bioluminescent Elders
+
+### 2. Industrial Labourers
+1. Four-armed Chitinous Carapaces
+2. Dense-muscle Gravity Miners
+3. Subterranean Mole-like Diggers
+4. Amphibious Silt-dwelling Scavengers
+5. Multi-legged Engine Parasites
+6. Six-eyed Crustacean Mechanics
+
+### 3. Space-port Outcasts
+1. Scaly Desert Nomad Raiders
+2. Furry Rodent-like Stowaways
+3. Slug-like Black-market Slimes
+4. Pale Void-dwelling Wraiths
+5. Moth-winged Signal Thieves
+6. Spindly Long-limbed Drifters
+
+### 4. Bio-engineered Oddities
+1. Rapid-growth Clone Batches
+2. Photosynthetic Leaf-skinned Humanoids
+3. Tentacled Cephalopod Scientists
+4. Living Fungus Spore-hosts
+5. Gelatinous Translucent Blobs
+6. Symbiotic Brain-parasite Pairs
+
+### 5. Mercenary & Martial
+1. Tusked Saurian Warlords
+2. Heavy-set Rhino-hide Enforcers
+3. Lean Insectoid Stalkers
+4. Cyber-enhanced Beast-kin
+5. Predatory Feline Assassins
+6. Obsidian-skinned War Golems
+
+### 6. The Truly Alien
+1. Gaseous Cloud Intelligence
+2. Floating Magnetic Polyhedrons
+3. Shifting Liquid-metal Mimics
+4. Hyper-dimensional Shadow Beings
+5. Radioactive Living Shards
+6. Swarming Nanite Clusters
+
+===== Planets =====
+
+### 1. High-Security Hubs
+1. Orbital Custom Enforcement Ring
+2. Maximum Security Prison Moon
+3. Black-hole Research Outpost
+4. Corporate Archive Vault Satellite
+5. Sector Command Citadel Station
+6. Fortified Communication Relay Array
+
+### 2. Industrial Wastelands
+1. Smog-choked Foundry World
+2. Stripped Asteroid Mining Colony
+3. Acid-rain Chemical Processing Planet
+4. Geothermal Power Station Alpha
+5. Scrap-metal Graveyard Nebula
+6. Toxic Sludge Refining Moon
+
+### 3. Leisure and Luxury
+1. Neon-drenched Pleasure Planet
+2. Luxury Resort Ring-world Segment
+3. Artificial Ocean Paradise Station
+4. Low-gravity Casino Cluster
+5. High-society Orbital Garden
+6. Synthetica-wine Vineyard Moon
+
+### 4. Fringe and Lawless
+1. Lawless Smuggler Asteroid Hideout
+2. Derelict Space-hulk Drifting Colony
+3. Pirate-infested Gas Giant Moon
+4. Uncharted Frozen Nomad World
+5. Black-market Trading Hub Station
+6. Desert-bound Scavenger Outpost
+
+### 5. Natural Anomalies
+1. Luminous Pulsar Nebula Cloud
+2. Crystalline Shard Planetoid
+3. Bio-luminescent Jungle World
+4. Magnetic Storm Dust Belt
+5. Living Coral Space Reef
+6. Super-massive Gas Giant Vortex
+
+### 6. Civilized Infrastructure
+1. Mega-city Ecumenopolis Capital
+2. Interstellar Warp-gate Terminus
+3. Orbital Elevator Base Station
+4. Agriculture Dome Colony World
+5. Mass-transit Junction Hub
+6. Hydro-fuel Siphoning Gas Station
+
+===== Vibes =====
+
+### 1. Materials and Textures
+1. Pitted Brushed Aluminium
+2. Oily Synthetic Leather
+3. Scratched Translucent Plastic
+4. Rusty Corrugated Steel
+5. Cracked Ceramic Plating
+6. Gritty Carbon-fibre Weave
+
+### 2. Lighting and Atmosphere
+1. Flickering Pink Neon
+2. Harsh Sodium Yellow
+3. Strobe-light Data Bursts
+4. Low-power Emergency Red
+5. Hazy Blue Smog
+6. Blinding Chrome Glare
+
+### 3. Audio and Sensory
+1. Distorted Radio Static
+2. Distant Industrial Thrum
+3. Hum Of High-voltage
+4. Squelch Of Wet Metal
+5. Bitter Ozone Scent
+6. Grinding Hydraulic Hiss
+
+### 4. Urban Decay Details
+1. Faded Corporate Decals
+2. Graffiti On Viewscreens
+3. Overflowing Trash Chutes
+4. Bundle Of Exposed Wires
+5. Leaking Coolant Puddles
+6. Tattered Propaganda Posters
+
+### 5. High-Tech Interface
+1. Jittery Holographic Glitches
+2. Scrolling Green Code
+3. Pixelated Face Filters
+4. Low-battery Warning Chirps
+5. Lagging Neural Feedback
+6. Biometric Scan Chimes
+
+### 6. Fashion and Persona
+1. Mirrored Aviator Visors
+2. Sleeveless Kevlar Vests
+3. Glowing Fibre-optic Braids
+4. Heavy Combat Boots
+5. Oversized Puffer Jackets
+6. Mismatched Cybernetic Limbs
+
+===== Plot =====
+
+### 1. The Setup (Inciting Incidents)
+1. [PROTAGONIST] accepts a job from [FIXER] to steal [OBJECT].
+2. [PROTAGONIST] is released from [LOCATION] with only a [TOOL].
+3. [FOE] burns down [LOCATION], forcing [PROTAGONIST] to flee.
+4. [TRUSTED ALLY] offers [PROTAGONIST] a chance to erase [AMBITION].
+5. [FACTION] mistakes [PROTAGONIST] for a high-value [CHARACTER-TYPE].
+6. [PROTAGONIST] discovers a [MACGUFFIN] inside a stolen [VEHICLE].
+
+### 2. The Ascent (Building Momentum)
+1. [PROTAGONIST] performs a low-level hit on [FOE] for [FACTION].
+2. [PROTAGONIST] uses [TOOL] to infiltrate [LOCATION] for [BOND].
+3. [PROTAGONIST] wins a high-stakes race against [FOE] using [VEHICLE].
+4. [PROTAGONIST] blackmails [CHARACTER-TYPE] to gain access to [LOCATION].
+5. [FACTION] rewards [PROTAGONIST] with a specialized [TOOL] for loyalty.
+6. [PROTAGONIST] forms a shaky [BOND] with [ALIEN] to bypass [LOCATION].
+
+### 3. The Complication (Midpoint Twists)
+1. [PLOT TWIST] reveals that [TRUSTED ALLY] is working for [FOE].
+2. [PROTAGONIST] loses [OBJECT] during a chaotic ambush at [LOCATION].
+3. [FACTION] places a massive bounty on [PROTAGONIST] after a [PLOT TWIST].
+4. [PROTAGONIST] is forced to choose between [BOND] and [AMBITION].
+5. [OBJECT] is revealed to be a [PLOT TWIST] instead of a payout.
+6. [PROTAGONIST] is stranded at [LOCATION] after [VEHICLE] is sabotaged.
+
+### 4. The Heat (Rising Stakes)
+1. [FOE] kidnaps [BOND] to force [PROTAGONIST] into a suicide mission.
+2. [PROTAGONIST] must survive a massive wave of [FOE] at [LOCATION].
+3. [FACTION] declares total war on [FACTION], caught in [LOCATION].
+4. [PROTAGONIST] burns through [AMBITION] to acquire a legendary [TOOL].
+5. [PROTAGONIST] leads a desperate heist on [LOCATION] using [VEHICLE].
+6. [FOE] deploys a specialized [FOE] to hunt [PROTAGONIST] across [PLANET].
+
+### 5. The Payback (Climax)
+1. [PROTAGONIST] corners [FOE] at the heart of [LOCATION].
+2. [PROTAGONIST] triggers [PLOT TWIST] to topple [FACTION] dominance.
+3. [PROTAGONIST] uses [TOOL] to permanently delete [FOE] from the net.
+4. [PROTAGONIST] fights through [LOCATION] to reclaim their lost [OBJECT].
+5. [PROTAGONIST] sacrifices [VEHICLE] to destroy [FOE] and their [PLANET].
+6. [PROTAGONIST] settles the score with [TRUSTED ALLY] over a [BOND].
+
+### 6. The Fallout (Resolution)
+1. [PROTAGONIST] disappears into [LOCATION] with a new [OBJECT].
+2. [PROTAGONIST] watches [FACTION] crumble from the seat of [VEHICLE].
+3. [PROTAGONIST] finally achieves [AMBITION], but at the cost of [BOND].
+4. [PROTAGONIST] is seen as a hero/villain by [FACTION] at [LOCATION].
+5. [PROTAGONIST] leaves [PLANET] behind, seeking a new life as [CHARACTER-TYPE].
+6. [PROTAGONIST] sits alone at [LOCATION], waiting for the next [FIXER].
+

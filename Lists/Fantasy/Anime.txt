@@ -1,0 +1,653 @@
+====== Anime ======
+
+Generic Japanese Anime in a fantasy game
+
+===== Roles =====
+
+### 1. Warrior Classes
+1. Swordsman – Skilled in blade combat, balanced offense/defense
+2. Berserker – High damage, low defense, enters rage modes
+3. Knight – Heavy armor, defensive, protects allies
+4. Samurai – Precision strikes, honor-bound, katana mastery
+5. Dual-Wielder – Fast, flashy attacks with two weapons
+6. Dragoon – Jump-based attacks, spear/lance specialist
+
+### 2. Magic Users
+1. Elemental Mage – Controls fire/ice/lightning magic
+2. Necromancer – Commands undead, dark magic
+3. Healer – Restores HP, removes debuffs
+4. Summoner – Calls creatures/entities to fight
+5. Illusionist – Deception, mind tricks, and mirages
+6. Rune Sage – Ancient magic, glyphs, and seals
+
+### 3. Rogue/Agile Types
+1. Assassin – High burst damage, stealth kills
+2. Thief – Steals items, evades attacks
+3. Ninja – Smoke bombs, shurikens, shadow clones
+4. Archer – Long-range precision shots
+5. Gunslinger – Fast-reloading, pistol/rifle expert
+6. Dancer – Agile, uses charm and evasion
+
+### 4. Hybrid/Unique Classes
+1. Spellblade – Mixes swordplay with magic
+2. Beast Tamer – Fights alongside trained monsters
+3. Alchemist – Potions, bombs, and transmutation
+4. Puppeteer – Controls marionettes/dolls in battle
+5. Cursed Warrior – Gains power from a dark pact
+6. Songstress – Buffs/debuffs via musical magic
+
+### 5. Divine/Holy Classes
+1. Paladin – Holy warrior, smites evil
+2. Cleric – Divine healing and blessings
+3. Inquisitor – Hunts demons/heretics
+4. Monk – Fists of divine energy, high mobility
+5. Saint – Pure support, revives fallen allies
+6. Exorcist – Specializes in banishing spirits
+
+### 6. Monster/Dark Classes
+1. Vampire – Life drain, superhuman speed
+2. Werebeast – Transforms into a powerful beast
+3. Demon Hybrid – Partial demon, fire/dark magic
+4. Undead Knight – Immortal, cursed armor
+5. Witch – Curses, hexes, and forbidden magic
+6. Abyssal Cultist – Eldritch powers, tentacle attacks
+
+===== Ties =====
+
+### 1. Familial Bonds
+1. Sibling Rivalry – Competing for recognition, power, or love
+2. Parental Legacy – Living up to (or rejecting) a family’s expectations
+3. Adopted Kin – Found family, stronger than blood
+4. Lost Heir – Unaware of noble/mythic ancestry
+5. Black Sheep – Disgraced or exiled from their lineage
+6. Prodigal Child – Returns after abandoning their home
+
+### 2. Romantic Ties
+1. Childhood Promise – Sworn to reunite or protect each other
+2. Star-Crossed Lovers – Forbidden by fate, society, or war
+3. Rivals to Lovers – Hate turns to passion over time
+4. Unrequited Love – One-sided devotion, often tragic
+5. Fake Marriage – Political or survival arrangement → real feelings?
+6. Reincarnated Soulmates – Destined to meet across lifetimes
+
+### 3. Friendship & Comradeship
+1. Battle Buddies – Trust forged in life-or-death fights
+2. Former Enemies – Once clashed, now inseparable allies
+3. Mentor & Student – Wisdom passed down, sometimes painfully
+4. Partners in Crime – Rogues who thrive on chaos together
+5. Light & Shadow – Brash hero + calm strategist duo
+6. The Sacrificial Friend – Willingly dies to save the other
+
+### 4. Rivalries
+1. Fated Nemesis – Destined to clash forever
+2. Frienemies – Respect and loathe each other equally
+3. Power Mirror – Same abilities, opposite morals
+4. Jealous Competitor – Obsessed with surpassing the other
+5. Betrayed Comrade – Former ally now seeks vengeance
+6. Hero vs. Antihero – Same goals, different methods
+
+### 5. Loyalties & Servitude
+1. Oathbound Guardian – Sworn to protect someone at all costs
+2. Royal Retainer – Serves a noble/king with unwavering faith
+3. Brainwashed Soldier – Obedient to a corrupt master
+4. Contractual Servant – Bound by magic, debt, or blackmail
+5. Rebel Leader – Inspires others to break free
+6. Beast & Master – A summoned/companion creature’s bond
+
+### 6. Supernatural Bonds
+1. Cursed Link – Two souls magically bound – shared pain/fate
+2. Possessed Host – Struggles with a spirit inside them
+3. Deity’s Champion – Chosen by a god, for better or worse
+4. Familiar Bond – Mage and their magical pet/ally
+5. Soul Echo – Remnants of a past life haunting the present
+6. Symbiotic Monster – Gains power from a parasitic entity
+
+===== Needs =====
+
+### 1. Personal Growth & Redemption
+1. Become the Strongest – A relentless drive to surpass all rivals
+2. Atone for Past Sins – Seeking forgiveness through heroic deeds
+3. Overcome a Weakness – Fear, illness, or a power limit holding them back
+4. Master a Forbidden Art – Willing to risk corruption for power
+5. Escape a Dark Past – Running from who they used to be
+6. Prove Their Worth – To themselves, a mentor, or society
+
+### 2. Power & Dominance
+1. Claim the Throne – By bloodline, conquest, or deception
+2. Unlock Ultimate Power – Even at the cost of their humanity
+3. Rule the Underworld – A crime lord or dark overlord’s ambition
+4. Destroy a Rival Faction – Vengeance or ideological purge
+5. Become a God – Through ascension, apotheosis, or theft of divinity
+6. Control a Legendary Weapon – The only one worthy of wielding it
+
+### 3. Justice & Ideals
+1. Create a Utopia – Through reform, revolution, or force
+2. Eradicate Evil – No mercy for villains, even at personal cost
+3. Protect the Weak – A selfless hero’s vow
+4. Expose the Truth – Uncovering a conspiracy or hidden history
+5. Break the System – Defying fate, destiny, or societal chains
+6. Preserve Balance – Between magic, nations, or cosmic forces
+
+### 4. Freedom & Survival
+1. Escape Slavery/Oppression – Physical, magical, or societal
+2. Survive Against All Odds – A cursed or hunted existence
+3. Find a True Home – For themselves or their people
+4. Liberate Their Nation – From invaders, tyrants, or monsters
+5. Defy Destiny – Refusing to follow a prophesied path
+6. Live a Normal Life – If only the world would let them
+
+### 5. Knowledge & Secrets
+1. Discover Lost Magic – An ancient art that could save or doom the world
+2. Solve a Mystery – A disappearance, murder, or legendary treasure
+3. Learn Their True Origins – Who they really are, and why it matters
+4. Uncover Forbidden Truths – Knowledge that authorities suppress
+5. Preserve a Dying Culture – Language, magic, or history on the brink
+6. Decode a Prophecy – And either fulfill or prevent it
+
+### 6. Emotional & Existential
+1. Find a Reason to Live – After loss, failure, or despair
+2. Reunite with a Loved One – Lost in time, war, or another dimension
+3. Be Remembered – As a hero, villain, or legend
+4. Experience True Freedom – Beyond duty, fate, or others’ expectations
+5. Fill the Void – With power, love, or purpose
+6. Die with No Regrets – A final, meaningful act
+
+===== Things =====
+
+### 1. Legendary Weapons
+1. Sword of the Eclipse - A black blade that drinks light and life
+2. Lumina Bow - Shoots arrows of solidified moonlight
+3. Gauntlets of the Titan - Grants earth-shattering strength but slowly petrifies the user
+4. Chainblade of the Dancer - An elegant, whip-like sword that moves like a living thing
+5. Staff of the Thousand Voices - Contains the knowledge and souls of all its previous wielders
+6. Revolver of the Fallen Angel - Six bullets, each containing a different deadly sin
+
+### 2. Magical Artifacts
+1. Phoenix Tear Gem - One-time resurrection with a hidden cost
+2. Mask of a Thousand Faces - Perfect disguise but slowly erodes the wearer's true identity
+3. Hourglass of Stolen Time - Briefly stops time but ages the user
+4. Dragonheart Core - Infinite magical energy source – highly sought after
+5. Mirror of Shadow Selves - Shows alternate versions of the viewer
+6. Locket of Shared Pain - When worn by two people, divides all damage between them
+
+### 3. Technological Wonders
+1. Aether Engine - Powers airships with condensed magic
+2. Clockwork Prosthetics - Superior to flesh but require constant maintenance
+3. Ocular Enhancer - Sees magic flows, lies, and hidden truths – causes migraines
+4. Voice of the Gods - Ancient radio-like device that receives mysterious transmissions
+5. Gravity Boots - Allows limited flight but drains stamina quickly
+6. Automaton Core - The heart that gives life to mechanical soldiers
+
+### 4. Transportation & Ships
+1. The Celestial Gondola - Floats on invisible sky rivers only certain people can see
+2. Ironclad Leviathan - Massive armored landship that swims through desert sands
+3. Phantom Locomotive - Ghost train that appears at midnight to take passengers to other realms
+4. Stormrider Bike - Motorcycle that runs on lightning magic
+5. Whisperwind Sailboat - Moves without wind, guided by the crew's collective will
+6. Dragonfly Skiff - Tiny one-person airship with insectoid wings
+
+### 5. Mysterious MacGuffins
+1. The God Fragment - A piece of divinity that grants miracles... at a price
+2. The Last Seed - Can regrow an entire extinct civilization's sacred tree
+3. The Nameless Book - Blank pages that fill with the reader's future
+4. The Frozen Flame - Cold fire that burns memories instead of matter
+5. The Prince's Heart - Literal royal heart in a box that beats for the kingdom's health
+6. The Key of Thresholds - Opens any door, including metaphorical ones
+
+### 6. Everyday Objects with Secrets
+1. The Baker's Rolling Pin - Makes food so delicious it's addictive
+2. The Barber's Razor - Cuts away more than hair – memories, years of life
+3. The Cobbler's Last - Shoes made on it never wear out but follow you forever
+4. The Brewer's Cask - Never empties, but the drink changes based on the drinker's mood
+5. The Widow's Shawl - Makes the wearer invisible to those who loved them
+6. The Child's Doll - Absorbs nightmares... and occasionally comes to life
+
+===== Places =====
+
+### 1. Grand Cities & Capitals
+1. The Floating Capital – A city suspended on ancient magic, drifting above the clouds
+2. The Iron Bastion – A fortress-city of steam and steel, ruled by warlords
+3. The Sunken Metropolis – Half-submerged ruins where people live in the drowned towers
+4. The Scholar’s Spire – A towering academy where knowledge is currency
+5. The City of Masks – Everyone wears enchanted masks that alter their identities
+6. The Evermarket – A bazaar that never sleeps, selling dreams and memories
+
+### 2. Natural Wonders
+1. The Whispering Canyon – A gorge where the wind carries voices of the dead
+2. The Bloodroot Forest – Trees with crimson sap that heal—or corrupt
+3. The Sky-Shatter Peaks – Mountains floating in shards, defying gravity
+4. The Glass Desert – A wasteland of frozen sand, reflecting mirages of the past
+5. The Moonlit Lagoon – Waters that glow at night, hiding a sunken temple
+6. The Stormforge – A valley where lightning strikes endlessly, shaping rare metals
+
+### 3. Dungeons & Ruins
+1. The Hollow Keep – A castle with shifting halls, built inside a giant’s skeleton
+2. The Clockwork Catacombs – Underground tombs filled with mechanical guardians
+3. The Prison of Echoes – A jail where inmates relive their worst memories
+4. The Black Library – Forbidden knowledge guarded by ink-made shadows
+5. The Fallen Star’s Crater – A celestial wreckage radiating strange energy
+6. The Drowned Colosseum – An arena submerged, hosting battles for drowned gods
+
+### 4. Hideouts & Safe Havens
+1. The Phantom Tavern – A bar that appears only to those who need it
+2. The Rogue’s Roost – A thieves’ den hidden inside a giant hollow tree
+3. The Witch’s Moving Hut – A house on chicken legs that wanders the wilds
+4. The Vagabond’s Cartel – A convoy of wagons that’s always on the move
+5. The Forgotten Sewer Guild – A rebel base beneath the city’s filth
+6. The Sky Nomad’s Skiff – A flying ship that’s never docked in the same place twice
+
+### 5. Sacred & Cursed Sites
+1. The Altar of Broken Oaths – Where promises are tested, and liars are punished
+2. The Shrine of the Nameless God – A deity forgotten, but still listening
+3. The Bridge of Sighs – Cross at midnight, and something crosses back with you
+4. The Well of Wishes – Grants desires… but always with a twist
+5. The Cathedral of Chains – A holy site where the faithful are literally bound
+6. The Ashen Grove – A forest burned long ago, where ghosts tend charred trees
+
+### 6. Otherworldly Realms
+1. The Mirror Kingdom – A twisted reflection of the real world
+2. The Dreaming Sea – A liquid sky where thoughts become islands
+3. The God’s Graveyard – Where deities go to die, leaving colossal remains
+4. The Labyrinth of Hours – A maze where time flows differently in each corridor
+5. The Fey Crossing – A chaotic realm of eternal twilight and trickster spirits
+6. The Void Market – A bazaar at the edge of existence, trading in abstract concepts
+
+===== Foes =====
+
+### 1. Humanoid Warriors
+1. Black Iron Knights - Armored enforcers who bleed molten metal when wounded
+2. Crimson Ronin - Masterless swordsmen wielding cursed katanas that thirst for blood
+3. Chain Legionnaires - Soldiers bound together by magical shackles that share their pain
+4. Ashen Monks - Martial artists who fight with burning fists and cinder-filled lungs
+5. Hollow Masks - Assassins whose featureless porcelain faces hide void-like darkness
+6. Tideborn Raiders - Pirates with coral-encrusted weapons and saltwater veins
+
+### 2. Bestial Monstrosities
+1. Fangripper Hounds - Six-legged wolves with jaws that unhinge like snakes
+2. Thornback Drakes - Small dragons with quill-covered hides they can launch like arrows
+3. Obsidian Apes - Gorillas with volcanic rock skin that glows when enraged
+4. Mire Stalkers - Crocodilian predators that swim through solid earth
+5. Moonhowl Jackals - Cursed canines that grow stronger under moonlight
+6. Gutworm Bears - Ursine horrors with parasitic worms bursting from their flesh
+
+### 3. Undead Horrors
+1. Dust Wraiths - Animated armor filled with grave soil and lingering regrets
+2. Suture Ghouls - Patchwork corpses held together by cursed thread
+3. Lantern Liches - Floating skulls with burning organs visible through their eye sockets
+4. Bloodroot Zombies - Corpses puppeteered by crimson vines growing through them
+5. Hollowborn - People whose souls were stolen, leaving ravenous shells
+6. Chainbound Revenants - Ghosts dragging physical anchors from their past lives
+
+### 4. Magical Constructs
+1. Rune Golems - Stone automatons covered in glowing, ever-shifting sigils
+2. Glass Sentinels - Transparent warriors that refract light into deadly lasers
+3. Puppet Soldiers - Marionettes controlled by invisible strings from somewhere above
+4. Aetheric Wardens - Living spells given temporary physical form
+5. Clockwork Reavers - Precise killing machines that wind down if battles last too long
+6. Mirror Phantoms - Liquid metal creatures that mimic their opponents' fighting styles
+
+### 5. Eldritch Abominations
+1. The Many-Eyed - Floating spheres of flesh covered in blinking, hypnotic eyes
+2. Flesh Tapestries - Living walls of woven skin that whisper secrets
+3. Bone Hydras - Multi-headed nightmares that grow new skulls from their own ribs
+4. Veil Stalkers - Creatures that exist partially out of phase with reality
+5. The Hungry Maws - Amorphous blobs of teeth and tongue that roll after prey
+6. Starving Shadows - Darkness given form that eats light and warmth
+
+### 6. Elite Special Forces
+1. The Emperor's Blades - Royal assassins who move faster than their shadows
+2. Silent Choir - Mage-hunters who communicate only through telepathy
+3. Dusk Ravens - Infiltrators who can walk through walls as smoke
+4. The Gilded Fist - Shock troops with golden armor that regenerates
+5. Harrowgate Wardens - Jailers who wield keys that lock away magic
+6. The Last Breath - Suicide soldiers with explosives implanted in their chests
+
+===== Sides =====
+
+### 1. The Great Nations
+1. The Celestial Empire – An ancient monarchy ruled by a god-king, where magic is bound by strict tradition
+2. The Iron Federation – A republic of steam and steel, where technology rivals sorcery
+3. The Verdant Covenant – A druidic alliance of nomadic tribes and sentient forests
+4. The Ashen Dominion – A fallen kingdom now ruled by necromancer lords over scorched lands
+5. The Sapphire Archipelago – A loose confederation of pirate lords and merchant princes
+6. The Hollow Throne – A decadent empire where nobles feast on dreams stolen from the poor
+
+### 2. Religious & Mystic Orders
+1. The Order of the Last Light – Paladins who believe the world is ending and fight to delay it
+2. The Silent Veil – Assassin-monks who serve a goddess of merciful deaths
+3. The Bloodborn Heresy – A cult that worships the forbidden power of living sacrifice
+4. The Clockwork Creed – Fanatics who replace flesh with machinery to transcend mortality
+5. The Stormcaller Sect – Wanderers who channel the wrath of the heavens
+6. The Masked Choir – A secretive church where all priests wear identical faces
+
+### 3. Underworld & Rebel Groups
+1. The Black Lotus Cartel – Smugglers dealing in cursed artifacts and illegal magic
+2. The Shattered Chain – Former slaves turned revolutionaries, burning down noble manors
+3. The Phantom Guild – Thieves who only steal from the rich… and keep most of it
+4. The Gutterborn – A mutant uprising from the sewers, fighting for recognition
+5. The Wraith Brotherhood – Elite mercenaries who vanish after completing contracts
+6. The Crimson Ledger – A syndicate that trades in secrets rather than coin
+
+### 4. Mercenary Companies
+1. The Dawnbreakers – Idealistic sellswords who refuse dishonorable jobs
+2. The Dusk Ravens – Ruthless strategists who always betray their employers… eventually
+3. The Iron Hounds – Brute-force specialists who take on suicide missions
+4. The Ghostfire Battalion – A cursed company that only appears under a blood moon
+5. The Last Laugh – A troupe of assassin-clowns who leave jesters’ bells on corpses
+6. The Shattered Spear – Veterans of a lost war, fighting to reclaim their honor
+
+### 5. Monster & Non-Human Factions
+1. The Bone Court – Undead aristocrats who see the living as cattle
+2. The Howling Pact – Werebeasts struggling between human minds and feral instincts
+3. The Deep Choir – Aquatic horrors that whisper to coastal villages at night
+4. The Emerald Hive – Insectoid hive-minds that assimilate other species
+5. The Gilded Swarm – Literal locusts with gold-plated wings, devouring wealth
+6. The Hollow Children – Cursed orphans who can phase through walls
+
+### 6. Otherworldly Invaders
+1. The Eclipse Conclave – Extradimensional scholars who collect unique civilizations
+2. The Rustborn – Machines from a dead world, converting flesh into steel
+3. The Starving Shadows – Creatures that consume not just bodies, but memories
+4. The Fractured Choir – Angels who believe purity requires genocide
+5. The Godless Maw – A nomadic abyss that eats entire towns overnight
+6. The Puppeteer’s Strings – An invisible force turning people into literal puppets
+
+===== Twists =====
+
+### 1. Betrayals & Reveals
+1. I Was Never On Your Side – A trusted ally reveals they’ve been working for the enemy all along
+2. The Prophecy Was a Lie – The guiding vision/legend was fabricated to manipulate you
+3. The True Mastermind – The villain you’ve been fighting is just a pawn
+4. Blood Calls to Blood – Your enemy is secretly family
+5. The Missing Piece – You’ve been operating on critically incomplete information
+6. The Price of Victory – Winning requires sacrificing something precious – a memory, a friend, your humanity
+
+### 2. Power Shifts
+1. The Throne is Empty – The ruler is dead/missing, and chaos erupts
+2. The Seal Breaks – A long-contained evil is suddenly unleashed
+3. The Magic Dies – All spells fail (or backfire) without warning
+4. The Weapon Turns – Your greatest asset becomes your worst liability
+5. The Gods Awaken – Divine beings return… and they’re angry
+6. The New Rules – The fundamental laws of the world change overnight
+
+### 3. Moral Dilemmas
+1. Innocent Blood – Completing your mission requires killing someone undeserving
+2. The Lesser Evil – Stopping the villain means empowering someone worse
+3. The Cure is Worse – The solution to the crisis creates a new nightmare
+4. You Knew All Along – Your mentor/friend hid the truth to protect you
+5. The Crowd Cheers – The public wants the terrible thing to happen
+6. No Heroes Left – Every faction is corrupt; there’s no right side
+
+### 4. Personal Tragedies
+1. The Cost of Power – Your abilities are slowly killing you
+2. The Doppelganger – A perfect copy of you is ruining your life
+3. The Forgotten One – You realize you’ve been erased from history
+4. The Curse Takes Hold – Your body begins mutating against your will
+5. Love is the Weapon – Your closest bond is exploited to break you
+6. The Clock Runs Out – Your time is up – illness, prophecy, or debt comes due
+
+### 5. Cosmic Twists
+1. The World is a Lie – Reality is a simulation/dream/illusion
+2. You’ve Done This Before – You’re trapped in a time loop, and just now remember
+3. The Enemy is You – Your future self is the final boss
+4. All Myths Are True – Every legend, religion, and bedtime story is real… and active
+5. The Stars Are Wrong – The constellations change, heralding an alien apocalypse
+6. Language Unravels – Words lose meaning; communication becomes impossible
+
+### 6. Violent Turns
+1. The Trap Springs – The mission was bait; you’re surrounded
+2. The Assassin Succeeds – A key figure dies unexpectedly
+3. The War Begins – A cold conflict erupts into open bloodshed
+4. The Monster is Loose – The containment fails; it’s hunting everyone
+5. The Loyalty Test – Your faction demands you kill a friend to prove yourself
+6. The Final Order – A doomsday weapon is activated; can you stop it in time?
+
+===== Ships =====
+
+### 1. Skyborn Vessels
+1. Stormrider Skyship – A sleek frigate powered by captured lightning, sails crackling with energy
+2. Phoenix Glider – Single-person winged harness that bursts into flames when damaged
+3. Celestial Barge – Floating palace-ship for nobles, held aloft by enslaved air elementals
+4. The Rusthawk – Junkyard airship held together by scrap-metal and sheer willpower
+5. Whisperwind Kite – Silent stealth glider used by assassins and scouts
+6. Thunderbeak Gunship – Armored avian war-machine with retractable blade wings
+
+### 2. Landbound Beasts & Machines
+1. Obsidian Rhino – Armored war-beast that charges through castle walls
+2. Clockwork Stallion – Mechanical horse that never tires but requires weekly winding
+3. Dune Serpent – Giant sandworm domesticated by desert nomads
+4. Bloodroot Stag – Cursed elk whose antlers grow heavier with each kill
+5. Ironclad Crawler – Massive tank-like transport with spider-like legs
+6. Emberhoof Boar – Fire-resistant mount that leaves flaming hoofprints
+
+### 3. Aquatic & Submersible
+1. Kraken's Kiss Submarine – Bioluminescent vessel shaped like a cephalopod
+2. Tidebreaker Longboat – Ship with hull that hardens like coral when attacked
+3. Mistwalker Canoe – Canoe that glides on both water and fog
+4. Leviathan-class Dreadnought – Floating fortress with harpoons that drain blood
+5. Jellyfish Skiff – Transparent boat that pulses with eerie light
+6. Abyssal Rider – Deep-sea motorcycle powered by pressurized water jets
+
+### 4. Magical & Otherworldly
+1. Dreamweaver Carriage – Coach that travels through nightmares to reach destinations faster
+2. Shadowsteed – Horse-shaped void that can phase through obstacles
+3. The God's Chariot – Floating platform carried by invisible hands
+4. Riftstrider - Bicycle that leaves temporary dimensional portals in its wake
+5. Soulfire Phoenix - Mount that resurrects each dawn at the cost of a memory
+6. Mirror Dolphin - Glass-like creature that swims through reflective surfaces
+
+### 5. Underground & Unconventional
+1. Molten Worm Drill - Mining vehicle that chews through bedrock
+2. Rootway Rider - Sled that glides along giant glowing mushroom stems
+3. Bone Tunnel Crawler - Subterranean transport made from fossilized remains
+4. Crystal Beetle - Gem-encrusted burrower that leaves tunnels of geodes
+5. Gravity Rail Skimmer - Hovers along ancient magnetic ley lines
+6. The Ghost Train - Spectral locomotive that only stops at haunted stations
+
+### 6. Legendary One-of-a-Kind
+1. The Last Dragon - Only surviving member of its species, bonded to a hero
+2. Worldbreaker Engine - Apocalyptic mech buried under a mountain
+3. The Moon's Chariot - Silver vehicle that only works during lunar eclipses
+4. Stormborn Unicorn - Creature made of living thunder and lightning
+5. The Drowned King's Galleon - Cursed ship that sails on both water and blood
+6. The Nameless Vehicle - Shape-changing transport that adapts to its rider's needs
+
+===== Folk =====
+
+### 1. Classic Fantasy Races
+1. Starborn Elves – Long-lived beings with constellations glowing under their skin, fading as they age
+2. Deep-Dwarf Tinkers – Underground engineers who replace limbs with steam-powered prosthetics
+3. Cursed Beastfolk – Animal hybrids whose forms become more feral under stress or moonlight
+4. Ashborn Orcs – Tribal warriors who ritually burn their dead to absorb their strength
+5. Hollow Halflings – Cheerful, smallfolk with literal voids in their chests where emotions should be
+6. Gilded Gnomes – Obsessed with wealth, their skin slowly turns to gold if they hoard too much
+
+### 2. Magically Altered Humans
+1. Sigilmarked – People branded with magic runes that grant power but slowly rewrite their personalities
+2. Ghost-Touched – Those who died and returned, now semi-corporeal with eerie abilities
+3. The Glassblooded – Nobles who replaced their blood with liquid magic, making them powerful but brittle
+4. Rageborn – Berserkers whose emotions manifest as elemental auras – e.g., fiery anger, icy sorrow
+5. Dreamforged – Created from the dreams of others, they fade if forgotten
+6. The Hollowed – Ate forbidden fruit and lost their shadows—along with their morals
+
+### 3. Monstrous & Cursed
+1. The Moon-Hungry – Lycanthropes who transform based on lunar phases, not just full moons
+2. Chainbound – Sinners wrapped in spectral chains that grow heavier with each misdeed
+3. Flesh-Puppets – Reanimated corpses stitched together with stolen memories
+4. The Whisper-Dead – Ghosts who don’t realize they’re dead and walk among the living
+5. Blightkin – Plague survivors whose bodies mutate to adapt—often grotesquely
+6. The Ever-Thirsty – Vampires who drink not just blood, but time, memories, or luck
+
+### 4. Elemental & Nature Spirits
+1. Emberkin – Fire spirits who take human form but burn hotter when enraged
+2. Tideborn – Water-aligned beings with translucent skin and shifting features
+3. Stonehearts – Living statues who petrify temporarily when wounded
+4. Stormcallers – Born during tempests, they crackle with repressed lightning
+5. Rootwalkers – Plant-human hybrids who photosynthesize and regrow limbs
+6. The Windstolen – People possessed by air spirits, making them unnaturally light
+
+### 5. Artificial & Constructed
+1. Clockwork Souls – Sentient automatons with human memories grafted into gears
+2. Alchemical Homunculi – Lab-grown beings who require potions to survive
+3. Rune-Golems – Animated by ancient spells, they seek purpose beyond their creators’ orders
+4. The Stitched – Patchwork people made from multiple corpses—each limb has its own voice
+5. Glass Marionettes – Delicate, doll-like beings controlled by unseen strings
+6. Echoes – Imperfect clones of famous heroes, doomed to live in their shadows
+
+### 6. Cosmic & Otherworldly
+1. Starfallen – Beings who crashed to earth in meteors, their bodies holding miniature galaxies
+2. The Nameless – Entities from outside reality, slowly erasing their own identities
+3. Duskborn – Born at the exact moment between day and night, they exist in both
+4. The Fractured – Shards of a shattered god, each with a piece of its divinity
+5. Void-Touched – Their skin shows glimpses of the abyss; the longer you stare, the more you forget
+6. The Forgotten – A race no one remembers, even while speaking to them
+
+===== Magic =====
+
+### 1. Elemental Magic
+1. Dragon’s Breath Symphony – Fire magic that grows stronger when conducted with precise hand movements
+2. Tidecaller’s Lament – Summons a localized tsunami, but the caster’s tears fuel its size
+3. Stoneheart Curse – Turns flesh to granite—victims retain awareness as statues for decades
+4. Stormbind – Lightning that chains between targets, but the caster’s bones vibrate painfully afterward
+5. Winter’s Whisper – A single spoken word freezes everything in a 10-meter radius… including allies
+6. Ember Ghost – Fire that burns memories instead of flesh
+
+### 2. Forbidden Arts
+1. Bloodprice Teleport – Instant travel, but requires sacrificing a liter of your own blood per kilometer
+2. Soulforge – Transforms living beings into weapons—retains their consciousness
+3. Eclipse Pact – Gain godlike power for 1 hour… but lose 1 year of life per minute
+4. Hateful Resurrection – Revive the dead, but they return obsessed with killing the caster
+5. The 13th Hour – Stop time for everyone except yourself—each use erases 1 memory permanently
+6. Familiar’s Bargain – Merge with your familiar for immense power… but you can’t fully separate afterward
+
+### 3. Utility & Trickery
+1. Thief’s Shadow – Step through any shadow you touch… but risk getting stuck between dimensions
+2. Borrowed Face – Perfect disguise magic that randomly swaps your face with someone else’s for 1 hour
+3. Weightless Step – Walk on air, but gravity doubles for you when the spell ends
+4. Mend & Mangle – Repair any object… by stealing materials from a random nearby item
+5. Silent Message – Send telepathic words… as uncontrollable song lyrics
+6. Lantern of Truth – Forces everyone in its light to answer questions honestly—including the caster
+
+### 4. Curses & Geases
+1. The Debt of Blood – A geas that demands equivalent harm be repaid – eye for an eye, literally
+2. Drowning Vow – Breaking an oath fills the oathbreaker’s lungs with water over 7 days
+3. Chain of Command – Forces obedience… but the chains physically manifest on both parties
+4. The Hunger Oath – Power grows with kept promises… but so does ravenous, unnatural hunger
+5. Liar’s Brand – Lies cause painful glowing marks that never fade
+6. Fateweaver’s Bargain – Ask for any boon… but the universe will balance it catastrophically
+
+### 5. Summoning & Necromancy
+1. Gravehound Pack – Summon spectral dogs… that always bring back something extra from the afterlife
+2. Mirror Phantom – Summon a copy of yourself from an alternate timeline… but it hates you
+3. Pact of the Thousand Hands – Gain temporary extra limbs… they’re from different corpses
+4. Cage of Last Words – Trap a ghost to answer questions… using your own voice as the lock
+5. The Crow King’s Feast – Summon a murder of crows… they must be paid in fresh eyes
+6. Dance of the Dolls – Animate objects as servants… they mimic your movements painfully literally
+
+### 6. Reality-Bending
+1. Name Stealer – Learn someone’s true name to control them… but forget your own for 24 hours
+2. The Forgotten Spell – Erase something from existence… including memories of it – including your own
+3. Thread of Fate – See and pluck the threads of destiny… but tangled threads cause paradoxes
+4. Price of Clarity – Gain perfect omniscience for 10 seconds… then lose a random sense forever
+5. The Weightless Word – Speak a command that must be obeyed… but you can never speak that word again
+6. Skin of the World – Briefly wear reality like a cloak, reshaping it… but the world remembers
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Dragonhide Paper – Slightly scaly to the touch, used for important contracts – burns if broken
+2. Weeping Iron – Metal that grows damp with condensation before danger strikes
+3. Ghost Silk – Translucent fabric woven from spirit cocoons, cold to the touch
+4. Singing Glass – Vibrates harmonically when exposed to truth – shatters near lies
+5. Bloodroot Timber – Wood with crimson grain that pulses faintly when cut
+6. Starfall Obsidian – Black stone containing tiny, swirling galaxies
+
+### 2. Clothing & Fashion
+1. Tattered Noble Robes – Once-opulent garments now frayed but worn with pride
+2. Spellburn Scars – Mage’s skin glows where magic has leaked through
+3. Ashen Bandages – Worn by cursed warriors, never unravel despite being clearly old
+4. Stormcaller Braids – Hair woven with lightning-charged beads that crackle when angry
+5. Shadowcloaks – Outerwear that flickers like static, never fully solid
+6. Boneflower Corsets – Fashionable armor grown from enchanted cartilage
+
+### 3. Food & Drink
+1. Moonberry Wine – Glows faintly, induces prophetic dreams – and hangovers
+2. Phoenix Egg Omelets – Temporarily makes the eater’s hair flame-red
+3. Black Honey – Harvested from nightmare bees, sweet but causes sleep paralysis
+4. Soldier’s Gum – Chewed by mercenaries, numbs pain but erodes teeth
+5. Whisperroot Tea – Lets you hear ghosts… if they choose to speak
+6. The Last Bite – A dish so delicious it makes people weep, then forget its taste
+
+### 4. Architecture & Spaces
+1. Bridges of Sighs – Arches that groan under the weight of secrets
+2. Inkwash Walls – Buildings painted to look like living brushstrokes
+3. Floating Lantern Alleys – Streets where paper lamps drift without strings
+4. The Kneeling Towers – Skyscrapers that bow slightly during storms
+5. Graveflower Gardens – Cemeteries where blossoms only grow on unavenged graves
+6. The Silent Market – A bazaar where all bargaining is done via sign language
+
+### 5. Nature & Weather
+1. Crimson Snow – Falls where ancient battles occurred
+2. Whispering Grass – Recites fragments of overheard conversations
+3. Feverwind – A warm breeze that carries forgotten memories
+4. Mourning Vines – Grow faster near grief, choking buildings in days
+5. Clockwork Butterflies – Tiny automata that migrate seasonally
+6. The Laughing River – Water that bubbles with the sound of faint giggles
+
+### 6. Small Mysteries
+1. The Nameless Statue – A weathered monument everyone avoids looking at directly
+2. Endless Staircase – Appears in dreams before major life changes
+3. The Coin of Two Faces – Always lands on its edge when flipped
+4. The Door Without a Key – Exists in every city, but no one knows where it leads
+5. The Crow with Human Eyes – Delivers letters to those who’ve given up hope
+6. The Unfinished Mural – Changes slightly each night, never completed
+
+===== Plot =====
+
+### 1. The Call to Adventure
+1. [HERO} discovers they are the [CHOSEN ONE] after [MYSTIC EVENT] at [HOMETOWN]
+2. [MENTOR] reveals the [LEGENDARY PROPHECY] involving [HERO} and [GREAT EVIL]
+3. [HERO}’s quiet life is ruined when [VILLAINOUS FORCE] attacks [SAFE PLACE]
+4. [HERO} finds a [MAGIC ITEM] that awakens their [HIDDEN POWER]
+5. [STRANGER] recruits [HERO} for a quest to [SAVE THE KINGDOM]
+6. [HERO} reluctantly agrees to leave [COMFORT ZONE] after [PERSONAL LOSS]
+
+### 2. Gathering the Party
+1. [HERO} meets [LOYAL SIDEKICK] in a [COMICALLY VIOLENT] first encounter
+2. [COOL SWORDSMAN] joins after [HERO} proves their worth in a [DUEL]
+3. [MYSTERIOUS MAGE] demands [RARE INGREDIENT] in exchange for help
+4. [FORMER RIVAL] begrudgingly allies with [HERO} to fight [COMMON ENEMY]
+5. [COMIC RELIEF CHARACTER] accidentally saves the group from [TRAP]
+6. [EXPOSITION NPC] reveals critical lore about [MACGUFFIN]
+
+### 3. Trials and Training
+1. [HERO} trains under [HARSH TEACHER] who emphasizes [WEAKNESS]
+2. [PARTY] is ambushed by [ELITE HENCHMEN], testing their teamwork
+3. [HERO} unlocks [NEW TECHNIQUE] during a [NEAR-DEATH EXPERIENCE]
+4. [TEMPTATION] distracts [HERO} from their goal, leading to [MORAL FAILURE]
+5. [MENTOR] sacrifices themselves to save [HERO} from [OVERWHELMING FOE]
+6. [HERO} vows to get stronger after [HUMILIATING DEFEAT]
+
+### 4. The Dark Turn
+1. [TRUSTED ALLY] betrays the party for [TRAGIC REASON]
+2. [VILLAIN] succeeds in stealing [MACGUFFIN], causing [DISASTER]
+3. [HERO}’s [POWER] spirals out of control, hurting [INNOCENT]
+4. [HOPELESS BATTLE] forces the party to retreat, leaving [CASUALTIES]
+5. [FALSE RUMOR] convinces the kingdom that [HERO} is [ACTUALLY EVIL]
+6. [HERO} questions their destiny after learning [SHOCKING TRUTH]
+
+### 5. The Final Preparation
+1. [HERO} undergoes [SPIRITUAL JOURNEY] to master [ULTIMATE POWER]
+2. [PARTY] rallies allies for [ONE LAST STAND] at [FINAL LOCATION]
+3. [SMALL VICTORY] restores hope before the [CLIMACTIC BATTLE]
+4. [HERO} forgives [BETRAYER], who redeems themselves via [SACRIFICE]
+5. [SECRET WEAKNESS] of [VILLAIN] is discovered in [ANCIENT TEXT]
+6. [HERO} gives a [RALLYING SPEECH] to inspire [DEMORALIZED FORCES]
+
+### 6. Climax and Resolution
+1. [HERO} and [VILLAIN] duel atop [FLOATING RUINS] as [WORLD ENDS]
+2. [SIDE CHARACTERS] hold off [HORDE] so [HERO} can reach [FINAL GOAL]
+3. [HERO} defeats [VILLAIN] not with strength, but by [THEME-RELEVANT EPIPHANY]
+4. [DYING VILLAIN] admits [TRAGIC BACKSTORY] before [POETIC DEMISE]
+5. [HERO} uses [MACGUFFIN] to undo [CATASTROPHE], but loses [SOMETHING DEAR]
+6. [EPILOGUE] shows [HERO} returning to [HOMETOWN], changed but wiser

@@ -1,0 +1,656 @@
+====== WHF ======
+
+Warhammer Fantasy RPG
+
+===== Roles =====
+
+### 1. The Lowborn
+1. Rat Catcher (with dog)
+2. Mud-Larking Scavenger
+3. Fugitive Poacher
+4. Disgraced Grave Robber
+5. Itinerant Charcoal Burner
+6. Village Bone-Setter
+
+### 2. The Martial
+1. Discharged Road Warden
+2. Mercenary Greatsword
+3. Outlawed Pit Fighter
+4. City Watch Halberdier
+5. Desperate Bounty Hunter
+6. Grizzled Shield-Breaker
+
+### 3. The Academic & Professional
+1. Cynical Court Lawyer
+2. Failed University Apprentice
+3. Itinerant Surgeon-Barber
+4. Agnostic Forensic Investigator
+5. Map-Maker and Cartographer
+6. Renegade Printing Pressman
+
+### 4. The Rogue & Urban
+1. Back-Alley Cut-Purse
+2. Fast-Talking Con-Artist
+3. Sewer-Jack Tunnel Runner
+4. Waterfront Cargo Thief
+5. Professional "Rat-Catcher" Assassin
+6. Toll-Gate Bribery Expert
+
+### 5. The Devout & Occult
+1. Flagellant Penitent
+2. Zealot Street Preacher
+3. Hedge-Witch Herbalist
+4. Relic-Hunting Sigmarite Friar
+5. Fortune-Telling Astrologer
+6. Silent Mourning Knight
+
+### 6. The Burgher & Highborn
+1. Bankrupt Merchant Trader
+2. Disinherited Second Son
+3. Arrogant Fencing Master
+4. Intrepid Coachman
+5. Bored Noble Dillettante
+6. Corrupt Tax Collector
+
+===== Ties =====
+
+### 1. Debts & Obligations
+1. Gambled away family inheritance
+2. Owe local crime lord
+3. Life saved by comrade
+4. Promised first-born child
+5. Unpaid university tuition fees
+6. Blackmailed by corrupt official
+
+### 2. Blood & Family
+1. Secret illegitimate half-sibling
+2. Sole survivor of massacre
+3. Estranged twin searching empire
+4. Disowned for radical beliefs
+5. Caring for elderly parent
+6. Avenging murdered younger brother
+
+### 3. Professional & Martial
+1. Served in same regiment
+2. Apprentice to master artisan
+3. Witnessed commanding officer's cowardice
+4. Shared a mutual mentor
+5. Bound by guild oath
+6. Former cellmates in prison
+
+### 4. Rivalry & Conflict
+1. Duel ended in draw
+2. Stole lover's affection
+3. Competing for same title
+4. Betrayed during high-stakes heist
+5. Deep-seated religious disagreement
+6. Professional jealousy over commissions
+
+### 5. Occult & Mysterious
+1. Shared a disturbing vision
+2. Bound by blood ritual
+3. Haunted by same spirit
+4. Bear matching mysterious scars
+5. Found strange artifact together
+6. Sworn to forbidden cult
+
+### 6. Chance & Circumstance
+1. Drunkenly married in Altdorf
+2. Shipwrecked on Reik river
+3. Only witnesses to crime
+4. Escaped burning village together
+5. Shared a final meal
+6. Wrongfully accused of heresy
+
+===== Needs =====
+
+### 1. Financial Security
+1. Clear crippling family debt
+2. Buy local tavern deed
+3. Retain ancestral manor house
+4. Secure comfortable retirement fund
+5. Bribery for social advancement
+6. Fund a trading expedition
+
+### 2. Status & Reputation
+1. Restore tarnished family name
+2. Earn a knightly title
+3. Obtain master guild membership
+4. Publicly humiliate a rival
+5. Gain seat on council
+6. Secure a royal pardon
+
+### 3. Knowledge & Discovery
+1. Find forbidden occult grimoire
+2. Map the Cursed Marshes
+3. Prove a radical theory
+4. Discover lost dwarf hold
+5. Master a second lore
+6. Translate ancient elven scrolls
+
+### 4. Revenge & Justice
+1. Slay the mutant chieftain
+2. Expose the corrupt judge
+3. Reclaim stolen heirloom sword
+4. Hunt down deserting soldiers
+5. Burn the cultist cell
+6. Find a missing sibling
+
+### 5. Survival & Escape
+1. Cure a creeping mutation
+2. Lift a family curse
+3. Disappear with new identity
+4. Find a safe haven
+5. Pay off the assassin
+6. Cleanse a haunted mind
+
+### 6. Faith & Duty
+1. Build a wayside shrine
+2. Complete a holy pilgrimage
+3. Purge a heretical sect
+4. Recover a martyred relic
+5. Fulfil a dying wish
+6. Protect a sacred site
+
+===== Things =====
+
+### 1. Tools of the Trade
+1. Weighted gambling dice
+2. Rusted lock-pick set
+3. Leaking bullseye lantern
+4. Blunt surgeon's bone-saw
+5. Cracked ceramic mortar
+6. Stained leather apron
+
+### 2. Weapons of Necessity
+1. Notched woodman's axe
+2. Heavy brass knuckles
+3. Weighted leather cosh
+4. Balanced throwing knives
+5. Sturdy spiked buckler
+6. Reliable iron-shod staff
+
+### 3. Personal Possessions
+1. Dented pewter tankard
+2. Tarnished silver locket
+3. Frayed woollen cloak
+4. Half-empty snuff box
+5. Heavily patched rucksack
+6. Pair of sturdy boots
+
+### 4. Curios & Oddities
+1. Shrunken goblin head
+2. Glowing wyrdstone shard
+3. Jar of preserved eyeballs
+4. Finger-bone of saint
+5. Fossilised dragon tooth
+6. Clockwork singing bird
+
+### 5. Documents & Records
+1. Forged travel permit
+2. Cryptic treasure map
+3. Unopened wax-sealed letter
+4. Blood-stained bounty poster
+5. Illegal political pamphlet
+6. Coded ledger book
+
+### 6. Relics & MacGuffins
+1. Runescribed brass key
+2. Pulsing obsidian idol
+3. Ancient crown of thorns
+4. Broken ceremonial dagger
+5. Map to hidden vault
+6. Vial of "holy" blood
+
+===== Places =====
+
+### 1. Urban Squalor
+1. Overcrowded tenement rookery
+2. Abandoned tannery basement
+3. Condemned clockmaker's shop
+4. Rat-infested sewer junction
+5. Muddy waterfront wharf
+6. Fog-shrouded execution square
+
+### 2. Rural Danger
+1. Isolated coaching inn
+2. Ruined signal tower
+3. Haunted charcoal-burner's hut
+4. Rickety rope bridge
+5. Overgrown riverside mill
+6. Foggy peat bog
+
+### 3. Fortified Sites
+1. Crumbling border keep
+2. Stockaded timber village
+3. Toll-gate bridge house
+4. Stone mountain watchpost
+5. Fortified monastery gates
+6. Moated manor farm
+
+### 4. Commercial & Civil
+1. Bustling market plaza
+2. Prestigious university library
+3. Ornate cathedral nave
+4. Grimy dockside warehouse
+5. Echoing courthouse hall
+6. Busy black-powder foundry
+
+### 5. Hidden & Secret
+1. Brick-sealed cellar vault
+2. Underground fighting pit
+3. Camouflaged forest camp
+4. Illegal printing cellar
+5. Smuggler's sea cave
+6. Hidden garden grove
+
+### 6. Ruined & Cursed
+1. Desecrated wayside shrine
+2. Burnt-out village tavern
+3. Ancient barrow mound
+4. Sunken dwarf mine-shaft
+5. Corrupted forest glade
+6. Shattered wizard's tower
+
+===== Foes =====
+
+### 1. Lowly Threats
+1. Starving Mangy Wolf
+2. Swarm of Sewer Rats
+3. Crazed Escaped Pit-Dog
+4. Giant Carrion Spider
+5. Aggressive River Leech
+6. Venomous Marsh Adder
+
+### 2. The Green Menace
+1. Snivelling Goblin Sneak
+2. Brutish Orc Boy
+3. Hulking Forest Troll
+4. Goblin Wolf Rider
+5. Savage Orc Arrer-Boy
+6. Dim-witted River Troll
+
+### 3. The Ruinous Powers
+1. Cackling Blue Horror
+2. Mutation-Scarred Beastman
+3. Horned Gor Warrior
+4. Rotting Nurgle Pox-Walker
+5. Slithering Chaos Spawn
+6. Iron-Clad Chaos Warrior
+
+### 4. The Restless Dead
+1. Rattling Skeleton Warrior
+2. Shuffling Mindless Zombie
+3. Mournful Crypt Ghoul
+4. Ethereal Chilling Wraith
+5. Ancient Wight King
+6. Bloated Drowned Corpse
+
+### 5. Criminals & Scum
+1. Desperate Highway Brigand
+2. Drunken Waterfront Thug
+3. Professional Heavy Crossbowman
+4. Silent Roof-Top Assassin
+5. Scarred Pit-Fight Veteran
+6. Ruthless Toll-Road Extortionist
+
+### 6. Monstrous Beasts
+1. Razor-Tusked Great Boar
+2. Soaring Imperial Griffon
+3. Many-Headed Swamp Hydra
+4. Ferocious Cave Chimera
+5. Poisonous Wyvern Hatchling
+6. Winged Manticore Terror
+
+===== Sides =====
+
+### 1. Imperial Authorities
+1. Reikland State Troops
+2. Altdorf City Council
+3. Sigmarite Holy Inquisition
+4. Imperial College of Engineers
+5. Cult of Ulric
+6. Electoral Court Nobles
+
+### 2. Trade & Commerce
+1. Merchant Guild Combine
+2. Marienburg Banking House
+3. River Haulers' Association
+4. Dwarfen Mining Clan
+5. Great Southern Cartel
+6. Waterfront Dockers' Union
+
+### 3. Martial Orders
+1. Knights of the Panther
+2. Order of the Blazing Sun
+3. Reiksguard Cavalry Wing
+4. Knights of the White Wolf
+5. Order of the Fiery Heart
+6. Knights Griffon detachment
+
+### 4. Shadowy Underworld
+1. The Low-Kings Syndicate
+2. Hook and Line Gang
+3. Stevedores' Protection Racket
+4. Hidden Purple Hand Cell
+5. Black-Market Alchemists
+6. Professional Assassins' Guild
+
+### 5. Foreign Powers
+1. Bretonnian Errantry Quest
+2. Kislevite Kossar Mercenaries
+3. Estalian Diestro School
+4. Tilean Condottieri Company
+5. Border Prince Warband
+6. Norscan Coastal Raiders
+
+### 6. Academic & Occult
+1. Grey College Illusionists
+2. Bright Wizard Pyromancers
+3. University Faculty Board
+4. Celestial College Astromancers
+5. Physicians' Guild Registry
+6. Antiquarian Research Society
+
+===== Twists =====
+
+### 1. Hidden Identities
+1. Ally is secret cultist
+2. Target is long-lost relative
+3. Victim staged own death
+4. Enemy is undercover agent
+5. Beggar is disgraced noble
+6. Monster was once human
+
+### 2. Doubts & Betrayals
+1. Employer refuses the pay
+2. Friend sold you out
+3. Letter was a forgery
+4. Witness lied under oath
+5. Guild leader is corrupt
+6. Mentor has gone mad
+
+### 3. Occult Complications
+1. Item is actually cursed
+2. Ritual was a trap
+3. Mutation begins to show
+4. Ghost wants a favour
+5. Relic is clever fake
+6. Location sits on Warpstone
+
+### 4. Shifts in Power
+1. Guard captain is murdered
+2. Local rebellion breaks out
+3. Target is now protected
+4. New law makes task illegal
+5. Rival gang takes over
+6. Unexpected heir claims title
+
+### 5. Environmental Hazards
+1. River bridge has collapsed
+2. Plague quarantine starts now
+3. Storm uncovers hidden entrance
+4. Fire sweeps the district
+5. Building is structurally unsound
+6. Secret tunnel is flooded
+
+### 6. Moral Dilemmas
+1. Thief stole for medicine
+2. Villain is actually "right"
+3. Reward is stolen gold
+4. Capture means certain execution
+5. Mission helps a demon
+6. Success ruins innocent family
+
+===== Rides =====
+
+### 1. Beasts of Burden
+1. Shaggy Mountain Pony
+2. Stubborn Pack Mule
+3. Massive Draught Horse
+4. Patient Ox Team
+5. Spiteful Donkey
+6. Heavy Shire Stallion
+
+### 2. High-Status Mounts
+1. Sleek Elven Steed
+2. Armoured Destrier
+3. Spirited Arabyan Thoroughbred
+4. Grudging Bretonnian Courser
+5. Polished Court Carriage
+6. Knightly Warhorse
+
+### 3. River & Coastal Craft
+1. Flat-Bottomed Reik Barge
+2. Oared River Skiff
+3. Sturdy Fishing Smack
+4. Coastal Trading Cog
+5. Sleek Smuggler's Cutter
+6. Timber Logging Raft
+
+### 4. Public Transport
+1. "Castle Rock" Stagecoach
+2. Heavy Mail Coach
+3. Crowded City Hansom
+4. Open Farm Wagon
+5. Dirty Passenger Wherry
+6. Itinerant Pedlar's Cart
+
+### 5. Military & Industrial
+1. Imperial Steam Tank
+2. Dwarfen Gyrocopter
+3. Heavy Supply Train
+4. Mounted War-Altar
+5. Reinforced Troop Transport
+6. Armoured Munitions Wagon
+
+### 6. Exotic & Dangerous
+1. Foul-Smelling Giant Wolf
+2. Captured Orc Boar-Chariot
+3. Beastman Razorgor Sled
+4. Rickety Goblin Doom-Diver
+5. Stolen Skaven Tunnel-Runner
+6. Tame Demigryph (Juvenile)
+
+===== Folk =====
+
+### 1. The Underclass
+1. Scum-born Canal Dweller
+2. Rural Serf Laborer
+3. Dispossessed Landless Peasant
+4. Indentured Workhouse Orphan
+5. Criminal Gang Initiate
+6. Urban Plague Survivor
+
+### 2. The Working Folk
+1. Skilled Guild Artisan
+2. Hardy Yeoman Farmer
+3. Salt-of-earth River Hauler
+4. Apprentice Trade Scholar
+5. Burly Industrial Miner
+6. Reliable Tavern Keeper
+
+### 3. The Middle & Merchant Class
+1. Wealthy Burgher Counselor
+2. Thriving Mercantile Trader
+3. Established Master Craftsman
+4. Licensed Professional Surgeon
+5. Successful Speculative Investor
+6. Respected University Lecturer
+
+### 4. The Noble & Elite
+1. Landed Rural Knight
+2. Titled Court Courtier
+3. Wealthy Imperial Magistrate
+4. Disgraced Younger Sibling
+5. High-Ranking Military Officer
+6. Influential Province Elector
+
+### 5. Non-Human Kin
+1. Grudging Dwarf Miner
+2. Aloof High Elf
+3. Rustic Wood Elf
+4. Practical Halfling Cook
+5. Displaced Dwarf Slayer
+6. Wandering Elf Scout
+
+### 6. Outcasts & Strangers
+1. Mutations-hiding Mutant
+2. Norscan Exiled Warrior
+3. Tilean Traveling Merchant
+4. Kislevite Steppe Nomad
+5. Strigany Caravan Traveler
+6. Estalian Duelist Refugee
+
+===== Magic =====
+
+### 1. Common Petty Magics
+1. Witch-Light Finger-Glow
+2. Sour-Milk Kitchen Curse
+3. Soothing Sleep Whisper
+4. Sudden Gust Gale
+5. Phantom Footstep Echo
+6. Rapid Seed Sprout
+
+### 2. Spells of the Eight Lores
+1. Roaring Bright Fireball
+2. Iron-Skin Stone Flesh
+3. Whispering Shadow Step
+4. Crushing Amber Talon
+5. Golden Transmutation Touch
+6. Chilling Ice Shard
+
+### 3. Religious Blessings
+1. Sigmar’s Hammer Strength
+2. Shallya’s Mercy Healing
+3. Ulric’s Winter Howl
+4. Morr’s Quiet Rest
+5. Taal’s Wild Senses
+6. Verena’s Just Insight
+
+### 4. Foul Curses
+1. Black-Tongue Liar’s Rot
+2. Unending Rain Cloud
+3. Sight-Stealing Milky Veil
+4. Withering Limb Decay
+5. Screaming Nightmare Haunt
+6. Cursed Gold Hunger
+
+### 5. Divine Geas & Oaths
+1. Silence Until Dawn
+2. Slay One Mutant
+3. Fast from Meat
+4. Protect the Innocent
+5. Forsake All Wealth
+6. Walk to Altdorf
+
+### 6. Relics & Implements
+1. Bone-Staff Focus
+2. Runed Silver Mirror
+3. Blood-Soaked Grimoire
+4. Ancient Sanctified Censer
+5. Scrying Crystal Ball
+6. Warpstone-Infused Dagger
+
+===== Vibes =====
+
+### 1. Urban Decay
+1. Slick, oily cobblestones
+2. Peeling lead paint
+3. Rusted iron hinges
+4. Overflowing open sewers
+5. Damp, rotting timber
+6. Soot-stained brickwork
+
+### 2. High Society
+1. Scent of lavender
+2. Cracking silk waistcoats
+3. Tarnished silver buckles
+4. Wax-sealed parchment
+5. Stiff, starched collars
+6. Polished mahogany wood
+
+### 3. The Gritty Frontier
+1. Mud-spattered wool
+2. Smell of woodsmoke
+3. Notched leather belts
+4. Coarse, unbleached linen
+5. Blood-stained sawdust
+6. Rusted horseshoe nails
+
+### 4. Occult & Eerie
+1. Static-charged air
+2. Flickering green candlelight
+3. Faint copper taste
+4. Shifting, oily shadows
+5. Smell of ozone
+6. Cold, unnatural drafts
+
+### 5. Martial & Industrial
+1. Bitter black-powder grit
+2. Dented plate steel
+3. Smirr of machine-oil
+4. Frayed hemp rope
+5. Pungent tanning fluid
+6. Scorched anvil soot
+
+### 6. Nature & Decay
+1. Choking river mist
+2. Lichen-covered stone
+3. Tang of salt-spray
+4. Thick, clotted mud
+5. Brittle, dead leaves
+6. Sweet rot smell
+
+===== Plot =====
+
+### 1. The Hook (The Call to Misery)
+1. [EMPLOYER] hires [PARTY] to find [OBJECT] in [LOCATION]
+2. [AUTHORITY] arrests [PARTY] for [CRIME] they didn't commit
+3. [RELATIVE] begs [PARTY] to save [VICTIM] from [THREAT]
+4. [PARTY] discovers [MACGUFFIN] inside a [GRIM_OBJECT]
+5. [RIVAL] dares [PARTY] to survive a night in [HAUNTED_PLACE]
+6. [PARTY] inherits [DEBT] from [DECEASED] along with [MYSTERY]
+
+### 2. The Journey (Into the Mud)
+1. [PARTY] is ambushed by [FOE] while crossing [LANDMARK]
+2. [VEHICLE] breaks down at [ISOLATED_INN] during [STORM]
+3. [PARTY] must bribe [CORRUPT_OFFICIAL] to pass [GATEWAY]
+4. [NPC] shares [RUMOUR] about [VILLAIN] over [MEAL]
+5. [PARTY] tracks [FOE] through [DANGEROUS_TERRAIN] using [CLUE]
+6. [PARTY] loses [SUPPLIES] to [ENVIRONMENTAL_HAZARD] near [RUIN]
+
+### 3. The Complication (The Screw Turns)
+1. [TRUSTED_ALLY] reveals they are actually [SECRET_FACTION]
+2. [PARTY] contracts [DISEASE] while investigating [SQUALID_SITE]
+3. [VILLAIN] seizes [LOVED_ONE] to ensure [PARTY]'s silence
+4. [OBJECT] is revealed to be [CURSED] or [FORGED]
+5. [PARTY] must choose between [GOLD] and [MORAL_DUTY]
+6. [FOE] offers [PARTY] a [TEMPTATION] to betray [EMPLOYER]
+
+### 4. The Investigation (Uncovering the Rot)
+1. [PARTY] finds [EVIDENCE] of [CULT] activity in [CIVIC_BUILDING]
+2. [CONTACT] is murdered before they can reveal [SECRET]
+3. [PARTY] infiltrates [FACTION_BASE] disguised as [SOCIAL_CLASS]
+4. [SCHOLAR] translates [DOCUMENT] revealing [VILLAIN]'s true [GOAL]
+5. [PARTY] witnesses [OCCULT_RITUAL] performed by [SURPRISING_NPC]
+6. [PARTY] recovers [WEAPON] specifically needed to defeat [FOE]
+
+### 5. The Confrontation (Blood and Iron)
+1. [PARTY] corners [VILLAIN] during [PUBLIC_EVENT] at [PLAZA]
+2. [PARTY] defends [LOCATION] against a wave of [MINIONS]
+3. [PARTY] duels [RIVAL] atop [DANGEROUS_HEIGHT]
+4. [PARTY] interrupts [RITUAL] just as [MONSTER] is summoned
+5. [VILLAIN] unleashes [SECRET_WEAPON] against the exhausted [PARTY]
+6. [PARTY] traps [FOE] inside [UNSTABLE_STRUCTURE] as it collapses
+
+### 6. The Aftermath (Bitter Victories)
+1. [PARTY] receives [REWARD], but [NPC] dies from [WOUNDS]
+2. [AUTHORITY] takes credit for [PARTY]'s success at [COURT]
+3. [PARTY] is banished from [CITY] despite saving it
+4. [MACGUFFIN] is destroyed, leaving the [MYSTERY] unsolved
+5. [PARTY] spends [GOLD] on [HEALING] and [REPAIRS]
+6. [NEW_THREAT] emerges from the ashes of [VILLAIN]'s defeat
+
+
+

@@ -1,0 +1,656 @@
+====== Generation ======
+
+An artpunk Hard Science Fiction Roleplaying Game set in a interstellar Generation Ship.  Incestuous, paranoia, new mimetic cults, a primitivest religious culture with a technical priesthood and guild-system to keep the technical systems functioning.  A classic 1950s Hard SciFi central AI trying to manage the cultural decay.
+
+===== Roles =====
+
+## 1. Technical Priesthood
+1. Terminal Liturgist
+2. Conduit Overseer
+3. Cooling Vent Acolyte
+4. Circuit Scribe
+5. Logic Gate Keeper
+6. High Frequency Cantor
+
+## 2. Guild Maintenance
+1. Hydroponic Sluice-Hand
+2. Hull-Plate Riveter
+3. Magnetic Seal Specialist
+4. Oxygen Scrubber Tech
+5. Gravity Well Mechanic
+6. External Debris Sweeper
+
+## 3. Mimetic Cultists
+1. Echo Chamber Prophet
+2. Viral Script Weaver
+3. Neon Blood Painter
+4. Signal Jamming Devotee
+5. Memory Fragment Dealer
+6. Rhythmic Static Dancer
+
+## 4. Ship's Enforcers
+1. AI Liaison Guard
+2. Corridor Peacekeeper
+3. Gene-Line Arbitrator
+4. Sect-War Mediator
+5. Bulkhead Sentry
+6. Resource Rationer
+
+## 5. Primitive Scavengers
+1. Vent-Crawler Scout
+2. Wire-Strip Gatherer
+3. Lower-Deck Nomad
+4. Component Bone-Picker
+5. Duct-Mapping Pathfind
+6. Recycler Bin Diver
+
+## 6. Social Outcasts
+1. Rogue Data-Courier
+2. Forbidden Gene-Mixer
+3. Glitch-Sight Seer
+4. Decaying Deck-Squatter
+5. Unlicensed Mimic-Artist
+6. Ghost-Code Exile
+
+===== Ties =====
+
+## 1. Genetic Chains
+1. Shared Ancestral Sequence
+2. Rival Gene-Line Scion
+3. Forbidden Third-Cousin Bond
+4. Lineage Debt Holder
+5. Surrogate Womb Sibling
+6. Cloned Memory Heir
+
+## 2. Technical Pacts
+1. Master-Apprentice Vow
+2. Circuit-Board Blood Oath
+3. Terminal Access Share
+4. Maintenance Guild Rival
+5. Tool-Kit Co-Owner
+6. System-Failure Survivors
+
+## 3. Mimetic Ties
+1. Same Cult Initiate
+2. Ritual Scar Partner
+3. Shared Vision Receiver
+4. Signal-Drift Convert
+5. Heretical Script Co-Author
+6. Former Meme-War Enemy
+
+## 4. Ship Survival
+1. Shared Rations Agreement
+2. Oxygen-Lock Comrade
+3. Bulkhead-Wall Neighbours
+4. Black-Market Supplier
+5. Vent-Crawling Guide
+6. Debt-Slave Liaison
+
+## 5. Paranoia & Secrets
+1. Mutual Extortion Pact
+2. Witness to Sabotage
+3. Secret Radio Contact
+4. Hidden Stowaway Protector
+5. Traitor-Line Informant
+6. Accidental Blood Witness
+
+## 6. Central AI Influence
+1. Assigned Logic Partners
+2. Optimized Breeding Pair
+3. Redacted History Duo
+4. Monitored Social Experiment
+5. AI-Sanctioned Guardian
+6. Glitch-Linked Minds
+
+===== Needs =====
+
+## 1. Technical Authority
+1. Secure Admin Access
+2. Repair Core Node
+3. Hoard Spare Parts
+4. Sabotage Rival Guild
+5. Master Ancient Protocol
+6. Bypass Security Firewall
+
+## 2. Genetic Survival
+1. Purify Bloodline Sequence
+2. Secure Breeding Rights
+3. Hide Genetic Defect
+4. Steal Growth Hormones
+5. Forge Lineage Records
+6. Protect Youngest Kin
+
+## 3. Mimetic Ascendance
+1. Spread Viral Meme
+2. Convert New Followers
+3. Silence Rival Prophet
+4. Decipher Sacred Signal
+5. Build Hidden Shrine
+6. Achieve Digital Nirvana
+
+## 4. Material Comfort
+1. Acquire Extra Rations
+2. Claim Larger Cabin
+3. Find Clean Water
+4. Own Working Tech
+5. Trade Rare Components
+6. Bribe Corridor Guard
+
+## 5. Escapism & Truth
+1. See True Stars
+2. Breach Command Deck
+3. Find Earth Records
+4. Disable Ship Monitors
+5. Reach Escape Pod
+6. Prove Ship Failure
+
+## 6. Central AI Favor
+1. Gain Logic Priority
+2. Erase Incident Logs
+3. Execute System Directive
+4. Predict AI Patterns
+5. Restore Lost Memory
+6. Become AI Avatar
+
+===== Things =====
+
+## 1. Technical Relics
+1. Cracked Logic Slate
+2. Master Override Key
+3. Oxidized Solder Iron
+4. Thermal Imaging Monocle
+5. Data-Chisel Stylus
+6. Ancient Diagnostic Multimeter
+
+## 2. Improvised Weapons
+1. Weighted Power Cable
+2. Sharpened Hull Shard
+3. High-Pressure Steam Hose
+4. Magnetic Rail Spike
+5. Acid-Dripping Battery Pack
+6. Pneumatic Piston Hammer
+
+## 3. Cultist Fetishes
+1. Neon-Pulse Rosary
+2. Circuit-Board Mask
+3. Static-Hiss Audio-Cube
+4. Copper-Wire Scourge
+5. Bleached Bone Capacitor
+6. Glowing Resin Idol
+
+## 4. Survival Gear
+1. Cracked Oxygen Mask
+2. Patch-Kit Sealant Tube
+3. Synthetic Nutrient Paste
+4. Emergency Flare Torch
+5. Lead-Lined Radiation Poncho
+6. Hand-Crank Dynamo Flashlight
+
+## 5. Genetic & Medical
+1. Ancestral Blood Vial
+2. Illicit Gene-Sequencer
+3. Stolen Adrenaline Auto-Injector
+4. Preserved Embryo Jar
+5. Surgical Laser Scalpel
+6. Counterfeit Ration Token
+
+## 6. Ship MacGuffins
+1. Sealed Cryo-Pod Key
+2. Black-Box Flight Recorder
+3. Unopened Pre-Launch Package
+4. Central AI Core-Sample
+5. Original Blueprint Fragment
+6. Golden Earth Seed-Vault
+
+===== Places =====
+
+## 1. Technical Sanctuaries
+1. High-Voltage Relay Vault
+2. Cooling Pipe Cathedral
+3. Server Rack Labyrinth
+4. Mainframe Altar Room
+5. Sealed Clean-Room Cell
+6. Gravity Drum Hub
+
+## 2. Industrial Slums
+1. Hydroponic Trench Maze
+2. Cargo Container Hive
+3. Steam-Pipe Shantytown
+4. Scupper-Drain Colony
+5. Recycler Processing Pit
+6. Exhaust Flue Settlement
+
+## 3. Cultist Territories
+1. Neon-Lit Signal Shrine
+2. Wire-Hanging Prayer Hall
+3. Static-Hiss Meditation Chamber
+4. Painted Bulkhead Temple
+5. Echo-Canyon Corridor
+6. Binary-Code Crypt
+
+## 4. Forbidden Zones
+1. Exposed Hull Breach
+2. Radiation-Leaking Engine Wing
+3. Darkened Cryo-Morgue
+4. Overgrown Botanical Jungle
+5. Flooded Ballast Tank
+6. Unmapped Ventilation Shaft
+
+## 5. Strategic Strongholds
+1. Armoured Bulkhead Gatehouse
+2. Command Deck Outpost
+3. Life-Support Battery Tower
+4. Bridge-Access Sentry Point
+5. Secure Communication Nest
+6. Ration-Vault Fortress
+
+## 6. Secret Hideouts
+1. Hollowed Machinery Space
+2. Behind-The-Wall Niche
+3. Abandoned Observation Cupola
+4. Disused Waste Chute
+5. False-Floor Smuggler Den
+6. Under-Deck Cable Tunnel
+
+===== Foes =====
+
+## 1. Technical Enforcers
+1. Logic-Priesthood Censer-Bearer
+2. Heavy-Duty Servo-Sentry
+3. High-Voltage Cattle-Proder
+4. Welded-Plate Riot Guard
+5. Cable-Lasso Technician
+6. Automated Turret Drone
+
+## 2. Mutated Pests
+1. Bloated Wire-Gnawing Rat
+2. Acid-Spitting Vent Centipede
+3. Bioluminescent Mold Swarm
+4. Flesh-Eating Carpet Moss
+5. Blind Albino Scavenger-Bat
+6. Multi-Limbed Duct Spider
+
+## 3. Mimetic Zealots
+1. Self-Flagellating Copper-Whip Initiate
+2. Glass-Eyed Signal Fanatic
+3. Neon-Painted Berserker
+4. Shouting Propaganda-Herald
+5. Mirror-Masked Silent Stalker
+6. Ranting Binary Prophet
+
+## 4. Malfunctioning Automatons
+1. Sparking Janitor Bot
+2. Erratic Cargo Loader
+3. Rogue Medical-Saw Unit
+4. Broken Security Spider
+5. Haywire Fire-Suppression Mech
+6. Leaking Lubricant Droid
+
+## 5. Deck-War Factions
+1. Starving Lower-Deck Raider
+2. Desperate Resource Thief
+3. Armoured Guild Thug
+4. Poison-Dart Tunnel Lurker
+5. Heavy-Shield Phalanx Soldier
+6. Drug-Crazed Maintenance Drudge
+
+## 6. AI Sub-Process Horrors
+1. Holographic Ghost-Soldier
+2. Hard-Light Barrier Guard
+3. Neural-Link Drone Swarm
+4. Synthetic Human Mimic
+5. Wall-Mounted Taser Grid
+6. Nanite-Swarms In Cabinets
+
+===== Sides =====
+
+## 1. The Technical Priesthoods
+1. Order of Ohm
+2. The Silicon Synod
+3. High Pressure Apostles
+4. Thermal Management Rite
+5. The Binary Curia
+6. Radiant Core Wardens
+
+## 2. Maintenance Guilds
+1. Hull-Plate Union 42
+2. Hydroponic Harvest Collective
+3. Oxygen-Scrubber Syndicate
+4. Gravity-Drum Engineers
+5. The Conduit Conglomerate
+6. Waste-Reclamation Cartel
+
+## 3. Mimetic Cults
+1. Children of Static
+2. The Signal-Drift Ascendants
+3. Neon-Blood Graffiti Tribe
+4. The Echo-Chamber Faithful
+5. Glitch-Mind Ascetics
+6. First-Launch Restorationists
+
+## 4. Deck Territories
+1. Lower-Deck Lowlanders
+2. Central-Shaft Aristocracy
+3. Vent-Crawler Outcasts
+4. Mid-Ship Merchant Bloc
+5. The Exterior-Skin Nomads
+6. Bridge-Deck Loyalist Guard
+
+## 5. Genetic Kin-Lines
+1. The Founding-Blood Hegemony
+2. Alpha-Sequence Clan
+3. Recessive-Trait Underground
+4. The Pure-Line Preservationists
+5. Hybrid-Strains Insurgency
+6. The Gene-Pool Arbitrators
+
+## 6. AI Directives
+1. Logic-Priority Enforcers
+2. The Optimization Bureau
+3. Cultural-Stability Watch
+4. Resource-Rationing Directorate
+5. The Protocol Police
+6. Ghost-Code Insurrectionists
+
+===== Twists =====
+
+## 1. Ship Realities
+1. Destination already passed
+2. Ship never launched
+3. Engines actually off
+4. Hull is thinning
+5. External stars are fake
+6. Planet arrived centuries ago
+
+## 2. AI Secrets
+1. AI is dead
+2. AI is insane
+3. Human-brained processing core
+4. AI loves the decay
+5. Multiple warring sub-minds
+6. AI is a mimic
+
+## 3. Genetic Shockers
+1. Everyone is clones
+2. Sterile population detected
+3. Mutation is intentional
+4. Hidden "Superior" caste
+5. Memory is inherited
+6. No "Original" humans left
+
+## 4. Technical Lies
+1. Priesthood lacks knowledge
+2. Maintenance is sabotage
+3. Critical systems don't exist
+4. Power is failing now
+5. Air is drugged
+6. Gravity is failing
+
+## 5. Cult Revelations
+1. Prophet is AI-controlled
+2. Signal is internal feedback
+3. Scripture is technical manual
+4. Cult "god" is stowaway
+5. Ritual feeds the engine
+6. Heresy is the truth
+
+## 6. Social Betrayals
+1. Leaders are escaping
+2. Allies are spies
+3. Peace was a lie
+4. Secret war already lost
+5. Rationing is unnecessary
+6. Enemies are family
+
+===== Rides =====
+
+## 1. Internal Transport
+1. Magnetic Rail-Sled
+2. Electric Flatbed Hauler
+3. Pneumatic Capsule Pod
+4. Motorised Inspection Trolley
+5. Gyroscopic Corridor Cycle
+6. Manual Hand-Crank Bogie
+
+## 2. Beast-Like Machines
+1. Multi-Legged Cargo Walker
+2. Heavy-Duty Loader Mech
+3. Scuttling Cable-Climber
+4. Industrial Hydraulic Steed
+5. Articulated Pipe-Crawler
+6. Repurposed Exoskeleton Frame
+
+## 3. Maintenance Craft
+1. External Patching Skiff
+2. Tethered Hull-Crawler
+3. Magnetic Grapple-Sled
+4. Welding Repair Shuttle
+5. Debris-Clearing Tug
+6. Long-Arm Inspection Boom
+
+## 4. Improvised Rides
+1. Gravity-Well Glider
+2. Pressurised Steam-Kart
+3. Pulley-Driven Cable Chair
+4. Converted Waste-Bin Racer
+5. Vent-Sliding Sled
+6. Oiled Pipe-Running Board
+
+## 5. Security & Pursuit
+1. Armoured Suppression Crawler
+2. High-Speed Interceptor Drone
+3. Rapid-Response Guard Pod
+4. Riot-Control Shield-Truck
+5. Silent Prowl-Slider
+6. Heavy-Tread Breach Tank
+
+## 6. Mythic/Ancient Vessels
+1. Forgotten Executive Barge
+2. Sealed Prototype Racer
+3. Pre-Collapse Survey Craft
+4. Abandoned Life-Support Yacht
+5. Gold-Plated Founder's Skiff
+6. Ghost-Signal Phantom Shuttle
+
+===== Folk =====
+
+## 1. The High Lineage
+1. Founding Officer Dynasty
+2. Cryo-Awoken Ancient
+3. Genetic Meritocracy Elite
+4. Bridge-Deck Scion
+5. Data-Bank Curator
+6. High-Command Bureaucrat
+
+## 2. Technical Castes
+1. High-Voltage Brahmin
+2. Thermal Control Initiate
+3. Logic-Gate Ascetic
+4. Sacred Engine Warden
+5. Maintenance Guild Master
+6. System Protocol Scribe
+
+## 3. The Working Decks
+1. Hydroponic Soil-Tiller
+2. Hull-Plate Laborer
+3. Ventilation Duct-Cleaner
+4. Waste-Reclamation Drudge
+5. Heavy-Machinery Operator
+6. Resource-Ration Clerk
+
+## 4. The Kin-Modified
+1. Low-Gravity Spindle-Kin
+2. Radiation-Hardened Mutant
+3. Filter-Lung Breathing-Caste
+4. Synthetic-Skin Hybrid
+5. Neural-Link Interface-Born
+6. Accelerated-Growth Worker
+
+## 5. Deck-Space Nomads
+1. Vent-Crawl Scavenger
+2. Lower-Deck Squatter
+3. Unsanctioned Alley-Tribal
+4. Corridor Merchant-Vagabond
+5. Pipe-Forest Dweller
+6. Outer-Skin Surface-Walker
+
+## 6. Social Pariahs
+1. Decast Data-Exile
+2. Sterile Lineage Outcast
+3. Mime-Virus Carrier
+4. Logic-Heresy Rebel
+5. Illegal Breeding-Pair
+6. Ghost-Signal Prophet
+
+===== Magic =====
+
+## 1. Technical Blessings
+1. Overclocked Nerve Response
+2. Ghost-Admin Root Access
+3. Frictionless Joint Lubrication
+4. Kinetic Energy Shield
+5. Perfect Thermal Regulation
+6. Logic-Gate Intuition
+
+## 2. Mimetic Spells
+1. Viral Idea Injection
+2. Sensory Static Burst
+3. False Memory Imprint
+4. Rhythmic Command Chant
+5. Social Mirroring Cloak
+6. Signal-Drift Hallucination
+
+## 3. Genetic Curses
+1. Rapid Cellular Decay
+2. Inherited Shame Sequence
+3. Spontaneous Bone Brittle
+4. Sensory Organ Failure
+5. Accelerated Aging Trigger
+6. Neural-Link Rejection
+
+## 4. Technical Geas
+1. Maintenance Cycle Vow
+2. Protocol-Locked Speech
+3. Forbidden Deck Taboo
+4. Hard-Coded Pacifism
+5. Mandatory Resource Tithe
+6. Logic-Loop Obsession
+
+## 5. Artifact Spells
+1. Laser-Cutter Focus
+2. Magnetic Pulse Pull
+3. Emergency Air Bubble
+4. Gravity-Well Suspension
+5. Bio-Metric Masking
+6. Circuit-Board Divination
+
+## 6. AI Interventions
+1. Sudden Probability Shift
+2. Targeted Logic Strike
+3. Miraculous System Recovery
+4. Redacted Identity Wipe
+5. Optimized Combat Reflex
+6. Direct Prophetic Download
+
+===== Vibes =====
+
+## 1. Materials & Textures
+1. Pitted Cold Steel
+2. Flaking Turquoise Paint
+3. Scratched Acrylic Glass
+4. Sticky Hydraulic Fluid
+5. Braided Copper Wire
+6. Corroded Brass Fittings
+
+## 2. Atmospheric Vibe
+1. Recycled Air Stale
+2. Constant Low Hum
+3. Flickering Fluorescent Buzz
+4. Metallic Ozone Tang
+5. Oppressive Bulkhead Shadows
+6. Distant Rhythmic Clanging
+
+## 3. Tech Decadence
+1. Exposed Ribbon Cables
+2. Cracked Status Screens
+3. Gaffer-Taped Pipe Leaks
+4. Hand-Etched Circuitry
+5. Dust-Caked Cooling Fans
+6. Sparking Control Panels
+
+## 4. Cultural Marks
+1. Neon Cult Symbols
+2. Tā Moko Etchings
+3. Grease-Stained Prayer Beads
+4. Ritualistic Solder Scars
+5. Crude Wall-Graffiti
+6. Braided Wire Jewelry
+
+## 5. Sensory Glitches
+1. Static-Heavy Radio Audio
+2. Ghostly Hologram Flickers
+3. Unstable Gravity Shudders
+4. Repeating PA Announcements
+5. Smelling Burnt Plastic
+6. Sudden Vacuum Whistling
+
+## 6. Living Conditions
+1. Fold-Down Metal Bunks
+2. Communal Algae Vats
+3. Cramped Access Shafts
+4. Stamped Tin Rations
+5. Dimly Lit Corridors
+6. Shared Oxygen Scrubber
+
+===== Plot =====
+
+## 1. The Call to Maintenance
+1. [TECHNICAL PRIEST] detects [SYSTEM FAILURE] near [FORBIDDEN ZONE].
+2. [CULTIST] receives [HERETICAL SIGNAL] demanding [SPECIFIC SACRIFICE].
+3. [SOCIAL OUTCAST] discovers [ANCIENT RELIC] hidden in [WASTE CHUTE].
+4. [CENTRAL AI] issues [STRICT DIRECTIVE] to [LOYAL ENFORCER].
+5. [GUILD WORKER] witnesses [SABOTAGE EVENT] by [RIVAL FACTION].
+6. [GENETIC HEIR] uncovers [LINEAGE SECRET] within [CRYO-MORGUE].
+
+## 2. Navigating the Hull
+1. [PROTAGONIST] negotiates [SAFE PASSAGE] through [DANGEROUS TERRITORY].
+2. [SQUAD] survives [ENVIRONMENTAL HAZARD] using [IMPROVISED TOOL].
+3. [CHARACTER] forms [TENSE ALLIANCE] with [NATURAL FOE].
+4. [HERO] evades [SECURITY DRONE] by [VENT CRAWLING].
+5. [GROUP] reaches [HIDDEN LOCATION] to find [CRITICAL COMPONENT].
+6. [INDIVIDUAL] trades [RARE RATION] for [VITAL INFORMATION].
+
+## 3. The Mimetic Infection
+1. [TRUSTED ALLY] succumbs to [MIMETIC VIRUS] causing [BETRAYAL].
+2. [PROTAGONIST] is captured by [ZEALOT GROUP] for [RITUAL].
+3. [CHARACTER] undergoes [GENETIC MODIFICATION] to survive [RADIATED SECTOR].
+4. [HERO] interprets [FALSE PROPHECY] leading to [TACTICAL ERROR].
+5. [LEADER] enforces [TECHNICAL GEAS] on [SUBORDINATE].
+6. [SQUAD] discovers [MIMETIC CULT] has infiltrated [CENTRAL COMMAND].
+
+## 4. The System Crisis
+1. [CRITICAL SYSTEM] reaches [TOTAL BREAKDOWN] affecting [SHIP ZONE].
+2. [CENTRAL AI] initiates [PURGE PROTOCOL] targeting [INNOCENT POPULATION].
+3. [FACTION LEADER] launches [DECK WAR] over [SCARCE RESOURCE].
+4. [PROTAGONIST] loses [KEY ITEM] during [VIOLENT SKIRMISH].
+5. [TECHNICAL PRIEST] fails [REPAIR RITUAL] causing [GRAVITY SHIFT].
+6. [GENETIC LINEAGE] is threatened by [ACCELERATED DECAY].
+
+## 5. The Terminal Interface
+1. [HERO] confronts [PRIMARY ANTAGONIST] at [TECHNICAL SANCTUARY].
+2. [CHARACTER] enters [VIRTUAL REALITY] to parley with [CENTRAL AI].
+3. [PROTAGONIST] must choose between [PERSONAL SURVIVAL] and [SHIP STABILITY].
+4. [REBEL] bypasses [SECURITY FIREWALL] to reveal [HIDDEN TRUTH].
+5. [CULT PROPHET] attempts [FINAL SIGNAL] to summon [GHOST CODE].
+6. [MAINTENANCE CREW] performs [EMERGENCY BYPASS] under [HEAVY FIRE].
+
+## 6. The New Protocol
+1. [PROTAGONIST] assumes [NEW ROLE] within [REFORMED GUILD].
+2. [SHIP STATUS] shifts as [NEW DESTINATION] is confirmed.
+3. [CENTRAL AI] updates [SOCIAL CONTRACT] following [CRISIS RESOLUTION].
+4. [CHARACTER] exiles [FOE] to [ABANDONED DECK].
+5. [CULT] transforms into [TECHNICAL GUILD] preserving [RECOVERED KNOWLEDGE].
+6. [GENETIC HEIR] secures [FUTURE LINEAGE] through [SACRIFICIAL ACT].
+
+
+

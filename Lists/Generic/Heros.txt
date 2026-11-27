@@ -1,0 +1,52 @@
+====== Heros ======
+
+### 1. Fantasy Heroes  
+1. The Swordmage  
+2. The Elven Archer  
+3. The Dwarven Berserker  
+4. The Necromancer Hunter  
+5. The Sacred Paladin  
+6. The Rogue Illusionist  
+
+### 2. Sci-Fi Heroes  
+1. The Cybernetic Mercenary  
+2. The Quantum Scientist  
+3. The Alien Peacekeeper  
+4. The Space Pirate Captain  
+5. The Android Rebel  
+6. The Time-Jumping Agent  
+
+### 3. Superheroes  
+1. The Thunder Fist  
+2. The Shadow Veil  
+3. Captain Titanium  
+4. The Psionic Healer  
+5. The Frost Phoenix  
+6. The Crimson Judge  
+
+### 4. Mythic Heroes  
+1. The Sun God’s Champion  
+2. The Moonlit Wanderer  
+3. The Trickster’s Heir  
+4. The Giant Slayer  
+5. The Stormcaller  
+6. The Eternal Guardian  
+
+### 5. Action Heroes  
+1. The Ex-Special Forces Operative  
+2. The Master Thief  
+3. The Martial Arts Prodigy  
+4. The Vigilante Driver  
+5. The Survivalist Sniper  
+6. The Undercover Spy  
+
+### 6. Horror/Hunter Heroes  
+1. The Vampire Slayer  
+2. The Cursed Exorcist  
+3. The Paranormal Investigator  
+4. The Undead Bounty Hunter  
+5. The Alchemist of Shadows  
+6. The Silent Stalker  
+
+
+

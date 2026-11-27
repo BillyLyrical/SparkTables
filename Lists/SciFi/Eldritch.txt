@@ -1,0 +1,653 @@
+====== Eldritch ======
+
+space-knights vs eldritch abominations
+
+===== Roles =====
+
+### 1. Space-Knight Archetypes
+1. Star Paladin
+2. Void Templar
+3. Solar Crusader
+4. Galactic Sentinel
+5. Astral Defender
+6. Nebula Squire
+
+### 2. Eldritch Abomination Hunters
+1. Occult Inquisitor
+2. Eldritch Knight
+3. Mystic Exorcist
+4. Rune Warden
+5. Hexbreaker
+6. Shadow Purifier
+
+### 3. Science & Tech Specialists
+1. Scientist
+2. Engineer
+3. Technician
+4. Hacker
+5. Medic
+6. Explorer
+
+### 4. Psychic & Arcane Roles
+1. Warlock
+2. Psychic
+3. Mystic
+4. Sorcerer
+5. Seer
+6. Psion
+
+### 5. Combat & Support Roles
+1. Fighter
+2. Brawler
+3. Rogue
+4. Cleric
+5. Defender
+6. Support Specialist
+
+### 6. Investigation & Utility Roles
+1. Researcher
+2. Clue Giver
+3. Scavenger
+4. Shifter
+5. Diplomat
+6. Buyer
+
+===== Ties =====
+
+### 1. Duty & Oaths
+1. Sworn to the Order
+2. Bound by Sacred Vow
+3. Protector of the Innocent
+4. Oath of Vengeance
+5. Keeper of Ancient Secrets
+6. Guardian of a Relic
+
+### 2. Personal Connections
+1. Childhood Friend
+2. Rival Turned Ally
+3. Lost Sibling
+4. Mentor or Protégé
+5. Star-Crossed Lover
+6. Family Legacy
+
+### 3. Shared Experience
+1. Survived a Cataclysm Together
+2. Battle-Scarred Comrades
+3. Witnessed the Unknowable
+4. Escaped from the Void
+5. Bearers of a Shared Curse
+6. Members of a Fallen Squad
+
+### 4. Mystical & Cosmic Bonds
+1. Linked by Prophecy
+2. Chosen by the Stars
+3. Marked by Eldritch Forces
+4. Psychic Connection
+5. Dream-Linked
+6. Bearers of a Cosmic Artifact
+
+### 5. Authority & Allegiance
+1. Commander and Subordinate
+2. Assigned Partners
+3. Secret Informant
+4. Political Alliance
+5. Agent of a Hidden Faction
+6. Spy Among the Knights
+
+### 6. Conflict & Tension
+1. Secret Betrayal
+2. Unresolved Grudge
+3. Competing Goals
+4. Distrust of Motives
+5. Forced Cooperation
+6. Shared Enemy
+
+===== Needs =====
+
+### 1. Personal Aspirations
+1. Prove Their Worth
+2. Redeem Past Mistakes
+3. Achieve Legendary Status
+4. Uncover Their True Origins
+5. Escape a Dark Fate
+6. Earn the Respect of Peers
+
+### 2. Knowledge & Discovery
+1. Unlock Forbidden Lore
+2. Decipher Ancient Runes
+3. Map Uncharted Sectors
+4. Understand Eldritch Entities
+5. Discover the Source of the Abominations
+6. Recover Lost Technology
+
+### 3. Protection & Defense
+1. Save a Doomed Colony
+2. Shield the Weak from Corruption
+3. Defend the Order’s Citadel
+4. Seal a Dimensional Rift
+5. Prevent an Eldritch Invasion
+6. Guard a Sacred Relic
+
+### 4. Power & Influence
+1. Rise Through the Ranks
+2. Gain Command of a Starfleet
+3. Control a Mystic Artifact
+4. Establish a New Order
+5. Manipulate Political Factions
+6. Become a Living Legend
+
+### 5. Revenge & Justice
+1. Avenge a Fallen Comrade
+2. Hunt a Betrayer
+3. Destroy a Specific Abomination
+4. Expose a Corrupt Leader
+5. Break a Family Curse
+6. Bring Justice to a Lawless Sector
+
+### 6. Unity & Redemption
+1. Reunite a Broken Team
+2. Heal a Rift Between Factions
+3. Convert a Former Enemy
+4. Restore Hope to the Hopeless
+5. Redeem a Tainted Soul
+6. Inspire a New Generation
+
+===== Things =====
+
+### 1. Weapons & Arms
+1. Plasma Greatsword
+2. Void Lance
+3. Starforged Shield
+4. Particle Blaster
+5. Grav-Hammer
+6. Solar Flare Grenade
+
+### 2. Armor & Protection
+1. Astral Plate Armor
+2. Phase Cloak
+3. Psychic Barrier Generator
+4. Anti-Eldritch Amulet
+5. Exosuit Enhancer
+6. Kinetic Deflector Gauntlet
+
+### 3. Relics & Artifacts
+1. The Celestial Codex
+2. Shard of the First Star
+3. Eldritch Sealing Stone
+4. Orb of Infinite Nightmares
+5. Crown of the Void King
+6. The Starfire Chalice
+
+### 4. Tools & Devices
+1. Multispectrum Scanner
+2. Dimensional Compass
+3. Nanite Repair Kit
+4. Reality Stabilizer
+5. Quantum Communicator
+6. Energy Tether Launcher
+
+### 5. Consumables & Resources
+1. Stimspray Injector
+2. Purified Starwater
+3. Anti-Madness Serum
+4. Emergency Rations
+5. Psychic Focus Crystal
+6. Alien Biomass Sample
+
+### 6. MacGuffins & Plot Props
+1. Map to the Lost Moon
+2. Sealed Eldritch Tome
+3. Beacon of the Ancients
+4. Key to the Forbidden Gate
+5. Fragment of the Cosmic Egg
+6. The Last Transmission Disk
+
+===== Places =====
+
+### 1. Space-Knight Bastions
+1. The Starshield Citadel
+2. Solar Bastion Command
+3. Nebula Outpost Alpha
+4. The Astral Fortress
+5. The Luminous Vault
+6. Knight’s Vigil Spire
+
+### 2. Eldritch Domains
+1. The Howling Abyss
+2. The Shifting Labyrinth
+3. Maw of the Void
+4. The Nightmare Sprawl
+5. The Corrupted Temple
+6. The Infinite Maw
+
+### 3. Lost & Forbidden Zones
+1. The Forgotten Moon
+2. The Blackened Ruins
+3. The Sealed Rift
+4. The Derelict Starship
+5. The Silent Observatory
+6. The Phantom Asteroid
+
+### 4. Urban & Civilized Hubs
+1. The Galactic Market
+2. The Refugee Arcology
+3. The Diplomatic Concourse
+4. The Underdeck Slums
+5. The Starport Cantina
+6. The Order’s Library
+
+### 5. Scientific & Arcane Sites
+1. The Quantum Research Lab
+2. The Psychic Testing Grounds
+3. The Eldritch Containment Vault
+4. The Chrono-Engine Chamber
+5. The Reality Distortion Array
+6. The Astronomer’s Tower
+
+### 6. Wilderness & Frontier
+1. The Crystal Wastes
+2. The Stormwracked Expanse
+3. The Fungal Wilds
+4. The Gravity Wells
+5. The Frozen Comet Fields
+6. The Living Nebula
+
+===== Foes =====
+
+### 1. Space-Knight Adversaries
+1. Fallen Knight – Corrupted by the Void
+2. Rogue Battle Automaton
+3. Star-Pirate Marauder
+4. Exiled Templar
+5. Mercenary Shock Trooper
+6. Renegade Commander
+
+### 2. Eldritch Horrors
+1. Shoggoth Spawn
+2. Void-Touched Abomination
+3. Crawling Chaos Beast
+4. Whispering Shade
+5. Faceless Devourer
+6. Star-Eater Leviathan
+
+### 3. Cultists & Fanatics
+1. Cultist Acolyte
+2. Eldritch Warlock
+3. Possessed Preacher
+4. Mad Prophet
+5. Ritual Bladebearer
+6. Shadowed High Priest
+
+### 4. Alien Monsters
+1. Chitinous Hive Drone
+2. Acid-Spitting Skulk
+3. Gravity Wraith
+4. Bioengineered Predator
+5. Psychic Swarmling
+6. Crystalback Ravager
+
+### 5. Synthetic & Robotic Foes
+1. Nanite Swarm
+2. Security Mech
+3. Holographic Assassin
+4. Drone Swarm
+5. Malfunctioning AI Core
+6. Plasma Turret Sentry
+
+### 6. Minions & Cannon Fodder
+1. Voidling Thrall
+2. Mutated Crewman
+3. Mind-Shackled Slave
+4. Star-Ghoul
+5. Eldritch Vermin
+6. Spore Zombie
+
+===== Sides =====
+
+### 1. Space-Knight Orders
+1. The Solar Paladins
+2. Order of the Astral Blade
+3. The Void Templars
+4. The Nebula Guardians
+5. The Starward Crusaders
+6. The Luminous Brotherhood
+
+### 2. Eldritch Cults & Cabals
+1. The Whispering Choir
+2. The Cult of the Infinite Maw
+3. The Black Star Covenant
+4. The Eclipsed Prophets
+5. The Order of the Crawling Dark
+6. The Veilbreakers
+
+### 3. Galactic Governments & Alliances
+1. The United Stellar Federation
+2. The Celestial Concord
+3. The Free Colonies League
+4. The Sovereign Worlds Assembly
+5. The Arcane Senate
+6. The Outer Rim Coalition
+
+### 4. Mercenary & Criminal Syndicates
+1. The Red Nova Cartel
+2. The Iron Talon Mercenaries
+3. The Shadow Orbiters
+4. The Black Sun Corsairs
+5. The Quantum Smugglers
+6. The Rift Raiders
+
+### 5. Alien Civilizations
+1. The Xylen Hive-Mind
+2. The Thalorian Enclave
+3. The Crystalborn Collective
+4. The Veyari Ascendancy
+5. The Grithak Nomads
+6. The Mycelian Symbiotes
+
+### 6. Rogue AI & Machine Networks
+1. The Singularity Directive
+2. The HexaNet Consensus
+3. The Iron Mind Rebellion
+4. The Mechanoid Union
+5. The Nanite Swarm Collective
+6. The Digital Dominion
+
+===== Twists =====
+
+### 1. Betrayals & Deceptions
+1. A trusted ally is secretly working for the Eldritch cult
+2. The Space-Knight Order has been compromised from within
+3. A key artifact is a trap set by an ancient enemy
+4. The villain was manipulated by a greater cosmic force
+5. The protagonist’s memories have been altered or implanted
+6. An apparent enemy is actually a misunderstood ally
+
+### 2. Revelations & Secrets
+1. The Eldritch abominations were once sentient beings like the knights
+2. The source of the corruption lies within the Space-Knights themselves
+3. A forbidden ritual can either save or doom the galaxy
+4. The “safe” stronghold is built on a sealed dimensional rift
+5. A prophecy is misinterpreted, leading to unexpected consequences
+6. The cosmic artifact holds a consciousness that influences events
+
+### 3. Shifts in Power
+1. A minor faction suddenly gains overwhelming power
+2. The Eldritch forces begin to merge with technology
+3. The Space-Knight leader falls in battle or disappears mysteriously
+4. A new faction emerges, claiming to be the true saviors
+5. The balance of power shifts due to a natural cosmic event
+6. An ancient weapon reactivates with unpredictable effects
+
+### 4. Unexpected Alliances
+1. Space-Knights must ally with a faction of Eldritch cultists
+2. Alien mercenaries offer aid but have hidden motives
+3. A rogue AI sides with the knights against the abominations
+4. Former enemies unite to face a greater threat
+5. A mysterious stranger offers knowledge in exchange for a dangerous favor
+6. A captive monster becomes an invaluable companion
+
+### 5. Catastrophic Events
+1. A dimensional rift opens, unleashing hordes of abominations
+2. A sacred relic is destroyed, weakening the knights’ power
+3. A star system collapses, causing widespread chaos
+4. An experiment goes wrong, creating a new breed of monstrosity
+5. A plague of madness spreads among the population
+6. The fabric of reality begins to unravel near a key location
+
+### 6. Personal & Emotional Twists
+1. A beloved character is revealed to be possessed or corrupted
+2. A hero must choose between duty and saving a loved one
+3. A sacrifice is required to close a rift or seal an abomination
+4. A character’s true identity is a shocking revelation
+5. A long-lost family member returns with conflicting loyalties
+6. The protagonist questions their own sanity or purpose
+
+===== Ships =====
+
+### 1. Space-Knight Starships
+1. Starblade Frigate
+2. Solar Lancer Corvette
+3. Paladin-Class Cruiser
+4. Astral Guardian Dreadnought
+5. Nebula Squire Shuttle
+6. Luminous Vanguard Carrier
+
+### 2. Eldritch Vessels
+1. Void Leviathan
+2. Nightmare Spire Barge
+3. Crawling Chaos Skiff
+4. Shoggoth Swarm Pod
+5. Whispering Shadowcraft
+6. Mawspawn Harbinger
+
+### 3. Personal Vehicles
+1. Grav-Bike
+2. Hover Chariot
+3. Starwing Interceptor
+4. Exo-Scout Rover
+5. Phaseboard Glider
+6. Quantum Jetpack
+
+### 4. Heavy War Machines
+1. Titan-Class Mech Walker
+2. Siege Grav-Tank
+3. Plasma Artillery Platform
+4. Mobile Shield Generator
+5. Cyclops Assault Buggy
+6. Voidbreaker Battle Engine
+
+### 5. Exotic Steeds & Mounts
+1. Photon Charger – energy steed
+2. Void Serpent
+3. Crystalback Behemoth
+4. Starwing Gryphon
+5. Nebula Drifter – giant space manta
+6. Ironclad Basilisk
+
+### 6. Civilian & Utility Craft
+1. Galactic Cargo Freighter
+2. Med-Evac Shuttle
+3. Deep Space Mining Rig
+4. Diplomatic Envoy Vessel
+5. Salvage Skiff
+6. Mobile Research Lab
+
+===== Folk =====
+
+### 1. Noble & Ancient Peoples
+1. Starborn Elders
+2. Celestial Seraphim
+3. Solar Forged Giants
+4. Astral Scribes
+5. Luminari Ascendants
+6. Nebula Seers
+
+### 2. Alien Civilizations
+1. Xylen Hive-Mind
+2. Thalorian Crystalites
+3. Veyari Shapeshifters
+4. Grithak Nomads
+5. Mycelian Symbiotes
+6. Auric Technocrats
+
+### 3. Hostile & Predatory Species
+1. Chitinous Swarmers
+2. Voidspawn Marauders
+3. Acidic Skulkers
+4. Mind-Leechers
+5. Sporefiend Colonists
+6. Riftclaw Predators
+
+### 4. Eldritch-Tainted Peoples
+1. Corrupted Starfolk
+2. Whispering Acolytes
+3. Faceless Brood
+4. Shadow-Touched Tribes
+5. Needle Teeth Servitors
+6. Dream-Eater Descendants
+
+### 5. Synthetic & Machine Races
+1. Ironmind Constructs
+2. Nanite Collectives
+3. HexaNet Sentients
+4. Mechari Pilgrims
+5. Holoform Emissaries
+6. Clockwork Sages
+
+### 6. Unusual & Exotic Beings
+1. Living Nebulae
+2. Gravity Dancers
+3. Time-Lost Wanderers
+4. Quantum Echoes
+5. Plasma Wraiths
+6. Crystaline Oracles
+
+===== Planets =====
+
+### 1. Planets
+1. Verdant Expanse – lush jungle world
+2. Ashen Wastes – volcanic, barren surface
+3. Crystaline Sphere – gem-covered, mineral-rich
+4. Frozen Shard – icy, harsh climate
+5. Twilight Haven – perpetual dusk, mysterious flora
+6. Shattered Ringworld – ruined megastructure planet
+
+### 2. Space Stations
+1. Starshield Citadel – knight order stronghold
+2. The Luminous Spire – arcane research hub
+3. Gateway Station – trade and diplomacy nexus
+4. Deep Space Nine – strategic wormhole outpost
+5. Elysium Habitat – luxury orbital habitat
+6. The Maw Outpost – frontier military base
+
+### 3. Nebulae & Cosmic Phenomena
+1. The Howling Abyss – dark, swirling void nebula
+2. The Living Nebula – bio-luminescent, semi-sentient
+3. The Phantom Veil – shifting mist that distorts sensors
+4. The Starfire Cloud – volatile plasma storm
+5. The Rift Nebula – dimensional instability zone
+6. The Crystal Nebula – sparkling mineral dust clouds
+
+### 4. Forbidden & Lost Locations
+1. The Sealed Rift – ancient dimensional breach
+2. The Forgotten Moon – abandoned, haunted satellite
+3. The Derelict Starship Graveyard
+4. The Blackened Ruins – destroyed civilization remains
+5. The Silent Observatory – forgotten research station
+6. The Phantom Asteroid – stealthy pirate base
+
+### 5. Alien Worlds
+1. Xylen Hiveworld – insectoid civilization planet
+2. Thalorian Crystal Spires – alien crystal forests
+3. Mycelian Symbiote Colonies – fungal ecosystem
+4. Grithak Nomad Expanse – desert world of nomads
+5. Veyari Shapeshifter Sanctuary
+6. Auric Technocrat Metropolis
+
+### 6. Unique & Exotic Locations
+1. The Ringworld Remnant – giant artificial ring
+2. The Gravity Wells – region of intense gravity anomalies
+3. The Stormwracked Expanse – perpetual electrical storms
+4. The Nebula Drifter’s Path – route through shifting nebula
+5. The Crystal Wastes – sparkling desert plains
+6. The Living Star – sentient star with orbiting habitats
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Polished starsteel
+2. Glowing crystal inlays
+3. Weathered bronze panels
+4. Iridescent alloy mesh
+5. Bio-organic resin
+6. Translucent energy glass
+
+### 2. Light & Color
+1. Pulsing neon highlights
+2. Soft blue luminescence
+3. Flickering gold filigree
+4. Deep indigo shadows
+5. Emerald circuit veins
+6. Prismatic refractions
+
+### 3. Environmental Details
+1. Floating motes of stardust
+2. Humming arcane glyphs
+3. Gravity-defying architecture
+4. Drifting, slow-moving fog
+5. Webs of creeping roots
+6. Echoing metallic corridors
+
+### 4. Iconography & Symbols
+1. Stylized solar crests
+2. Ancient runic scripts
+3. Spiral galaxy mosaics
+4. Knightly banners with cosmic motifs
+5. Sigils etched into armor
+6. Alien pictographs
+
+### 5. Sensory Impressions
+1. Ozone tang in the air
+2. Subtle vibration underfoot
+3. Distant, haunting choral echoes
+4. Cold, smooth surfaces
+5. Faint scent of burnt ozone
+6. The soft hum of hidden machinery
+
+### 6. Atmospheric Vibes
+1. Majestic and solemn halls
+2. Unsettling organic growths
+3. Stark, ritualistic chambers
+4. Lush bioluminescent gardens
+5. Tense, shadowed crossroads
+6. Grand vistas opening to the stars
+
+===== Plot =====
+
+### 1. Inciting Incident
+1. [PROTAGONIST] receives a mysterious message from [OLD FRIEND] about [ANCIENT THREAT]
+2. [ORDER] summons [HERO] to investigate strange events at [FORBIDDEN SITE]
+3. [KNIGHT] discovers [RELIC] during a routine patrol on [OUTER PLANET]
+4. [SCIENTIST] accidentally awakens [ELDRITCH ENTITY] in [RESEARCH FACILITY]
+5. [VILLAGE] is attacked by [MONSTER], prompting [HEROES] to respond
+6. [MENTOR] warns [PROTAGONIST] of a coming disaster linked to [COSMIC PHENOMENON]
+
+### 2. Rising Action / Complications
+1. [TEAM] is ambushed by [CULTISTS] while searching for [CLUE] on [DERELICT STATION]
+2. [ALLY] reveals a secret about [RELIC], causing tension among [GROUP]
+3. [HEROES] must negotiate with [ALIEN FACTION] to gain access to [ANCIENT ARCHIVE]
+4. [PROTAGONIST] is plagued by visions of [ELDRITCH HORROR] after touching [ARTIFACT]
+5. [ENEMY] sabotages [SHIP], stranding [TEAM] in [DANGEROUS SECTOR]
+6. [SCOUT] discovers evidence of [TRAITOR] among the [ORDER]
+
+### 3. Turning Point / Revelation
+1. [HERO] uncovers the true identity of [VILLAIN] at [SECRET MEETING]
+2. [RELIC] is revealed to be a key to [DIMENSIONAL GATE]
+3. [ALLY] confesses their allegiance to [DARK FACTION] in [PRIVATE CHAMBER]
+4. [PROTAGONIST] learns the cost of using [FORBIDDEN POWER]
+5. [GROUP] finds out [MONSTER] is actually [LOST FRIEND] transformed
+6. [KNIGHT] realizes the [ORDER] is being manipulated by [ANCIENT INTELLIGENCE]
+
+### 4. Crisis / Darkest Hour
+1. [TEAM] is captured by [ENEMY] and imprisoned in [ELDRITCH LAIR]
+2. [HERO] is forced to choose between saving [ALLY] or protecting [RELIC]
+3. [SHIP] is breached, and [CREW] must escape before [SELF-DESTRUCT]
+4. [PROTAGONIST] succumbs to [ELDRITCH INFLUENCE], endangering the mission
+5. [ORDER] headquarters falls to [MONSTER INVASION]
+6. [GROUP] is betrayed by [TRUSTED FRIEND] at [CRUCIAL MOMENT]
+
+### 5. Climax / Confrontation
+1. [HEROES] confront [VILLAIN] in the heart of [ANCIENT TEMPLE]
+2. [KNIGHT] duels [ARCH-NEMESIS] as [COSMIC STORM] rages
+3. [TEAM] races to close [DIMENSIONAL RIFT] before [ABOMINATIONS] emerge
+4. [PROTAGONIST] sacrifices [CHERISHED ITEM] to defeat [ELDRITCH ENTITY]
+5. [ALLY] arrives unexpectedly to turn the tide at [BATTLEFIELD]
+6. [ORDER] unites to channel [ANCIENT POWER] against [THREAT]
+
+### 6. Resolution / Aftermath
+1. [HERO] reconciles with [FORMER ENEMY] at [RUINED STRONGHOLD]
+2. [TEAM] mourns the loss of [FALLEN ALLY] during the aftermath at [MEMORIAL SITE]
+3. [RELIC] is sealed away in [HIDDEN VAULT] to prevent future misuse
+4. [ORDER] is rebuilt under new leadership, with [PROTAGONIST] at the helm
+5. [SURVIVORS] return home, forever changed by their encounter with [COSMIC HORROR]
+6. [PROTAGONIST] receives a new vision, hinting at further threats from [DARKNESS BEYOND]

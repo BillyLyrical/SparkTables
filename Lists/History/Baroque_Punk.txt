@@ -1,0 +1,654 @@
+====== Baroque Punk ======
+
+an rpg based on the game "Dungeon Bitches" but set in renaissance Italy, think the massive catholic church, religious supersitiion, alchemy, da vinci machines, condottieri, peasant pagan myths, sinister dark occult msyteries, satanists, secret societies, great power competition, the heavy oppressive weight of the Papacy, the Medicis, st Francis, the childrens crusade, the plague, Machiavell, Shakespeare, the inquisition, the reformation, ancient knowledge coming to light, great artists, duels, bravos and love, characters represent the adventuerers, protagonists and heroes that players would enjoy playing. Be Creative, Evocative and Eloquent.
+
+===== Roles =====
+
+### 1. The Holy and the Heretical
+1. Flagellant Penitent – A zealot who mortifies their flesh for divine power, wielding scourges and holy visions
+2. Heretical Preacher – A firebrand who spreads forbidden gospels, drawing strength from dissent and secret rites
+3. Exorcist Inquisitor – A grim hunter of demons, armed with relics and the authority to burn the unclean
+4. Stigmatic Mystic – Bearing Christ’s wounds, they channel miracles—but are their visions divine or diabolical?
+5. Schismatic Priest – Torn between Rome and Reformation, they wield scripture like a blade and doubt like a shield
+6. Cultist of the Black Mass – A false shepherd who leads their flock into Satan’s embrace with honeyed blasphemies
+
+### 2. The Scholars and the Occultists
+1. Alchemist-Apothecary – Brewing curatives by day, transmuting lead into gold—or summoning homunculi—by night
+2. Da Vincian Engineer – A visionary who crafts war machines, flying contraptions, and locks that defy mortal hands
+3. Astrologer-Spy – Reading the stars to divine fate, selling secrets to the highest bidder
+4. Necromantic Antiquarian – Delving into Etruscan tombs to resurrect forbidden knowledge – and the dead
+5. Rosicrucian Adept – A member of a shadowy fraternity seeking enlightenment through esoteric geometry
+6. Plague Doctor – A masked savior (or charlatan) wielding experimental cures and dubious miasma theory
+
+### 3. The Warriors and the Rogues
+1. Condottiero Captain – A mercenary warlord, equal parts strategist and butcher, loyal only to coin
+2. Bravo Duellist – A swaggering blade-for-hire, quick to insult and quicker to draw their rapier
+3. Highwayman Poet – A romantic rogue who steals from nobles and leaves sonnets in their place
+4. Peasant Rebel – A hardened veteran of bread riots, armed with a sickle and a hatred for lords
+5. Papal Guardsman – The iron fist of the Vatican, clad in sanctified armor and unshakable dogma
+6. Assassin of the Old Man – A disciple of the legendary Hashashin, striking from crowds with poison and grace
+
+### 4. The Folk and the Forgotten
+1. Strega Witch – A cunning-woman feared for her curses and loved for her remedies, keeper of pagan ways
+2. Pilgrim-Omen – A wanderer marked by prophecy, either blessed or doomed by their visions
+3. Plague Survivor – Immune to the Black Death, but shunned as a carrier of doom—or touched by God
+4. Fool-Saint – A mad beggar whose ramblings hide divine truths – or just madness
+5. Child of the Crusade – One of the lost children who marched to Jerusalem… and returned changed
+6. Miller-Bandit – A peasant turned outlaw, grinding stolen grain and plotting revenge
+
+### 5. The Courtiers and the Conspirators
+1. Medici Banker-Spy – A master of loans and lies, pulling strings from Florence to Constantinople
+2. Machiavellian Schemer – A diplomat who knows that virtue is a weakness and betrayal an art
+3. Courtesan-Informant – A beauty who trades in secrets as much as affection, armed with wit and poison
+4. Borgia Poisoner – A refined killer who dines with their victims before serving them the last sacrament
+5. Shakespearean Actor – A thespian whose performances hide coded messages—or summon eldritch horrors
+6. Humanist Scholar – A philosopher who challenges the Church with reason, risking the pyre for truth
+
+### 6. The Strange and the Supernal
+1. Fae-Touched Duelist – A swordsman gifted with unearthly grace by the Fair Folk… for a price
+2. Homonculus – A flesh-crafted servant, yearning for a soul—or vengeance on their creator
+3. Revenant Condottiero – A slain mercenary who rose from the grave, seeking their murderer or their lost love
+4. Angelus Daemonium – A being torn between heaven and hell, their wings half-light, half-shadow
+5. Living Saint – A mortal who performs miracles, but are they a vessel of God or something older?
+6. Masked One of Venice – A figure in a porcelain mask, whispering secrets that unravel minds
+
+===== Ties =====
+
+### 1. Bonds of Blood and Betrayal
+1. Disinherited Scion – Your sibling stole your birthright, and you’ll either reclaim it or burn the family name to ash
+2. Bastard of a Noble House – A Medici, Sforza, or Borgia acknowledges you only when useful—until you make them
+3. Avenging Kin – Your family was slaughtered, and you hunt the killers through ballrooms and back alleys
+4. Black Sheep Redeemer – Your kin are heretics, criminals, or worse—can you save them, or must you destroy them?
+5. Arranged Marriage Pawn – Your spouse is a stranger, and love is a political calculation. Will you play the game or break it?
+6. Cursed Bloodline – Your lineage carries an ancient sin, and the Devil whispers in your dreams
+
+### 2. Ties of Faith and Heresy
+1. Confessor and Penitent – You know a companion’s darkest sin. Will you absolve them, or use it against them?
+2. Inquisitor and Suspect – You hunt heresy, but your closest ally hides a blasphemous secret
+3. Split by Reformation – One of you follows Luther, the other the Pope. Will faith divide you or forge a new path?
+4. Shared Vision – You both witnessed the same divine (or demonic) omen. Was it a blessing or a curse?
+5. False Saint and True Believer – One of you is a fraud, the other thinks you’re holy. How long before the mask slips?
+6. Cult Initiate and Apostate – You escaped a Satanic sect together—but one of you misses its dark embrace
+
+### 3. Bonds of War and Survival
+1. Condottieri Brothers-in-Arms – You fought side by side in a mercenary company. Now, old debts resurface
+2. Plague Shelter Companions – You survived the Pestilence together in a boarded-up palazzo. What did you do to live?
+3. Rival Duelists – You’ve crossed blades before. Next time, will it be to first blood—or the death?
+4. Peasant Revolt Veterans – You stood together in the uprising. Now, the nobles want your heads
+5. POW Camp Escapees – You crawled out of an enemy oubliette. The torturer still hunts you
+6. Childhood Oath – As orphans, you swore to protect each other. But the world has made that vow impossible
+
+### 4. Ties of Love and Ruin
+1. Forbidden Lovers – Society forbids your union—a nun and a heretic, a noble and a thief. Will you defy heaven?
+2. Ex-Lovers Turned Enemies – Once, you shared a bed. Now, you hunt each other. What broke you?
+3. Artist and Muse – You inspire greatness in them, but their obsession consumes you both
+4. Courtesan’s Favorite – They sell affection to nobles but reserve true tenderness for you. How long can that last?
+5. Love Letters from the Grave – Your beloved died, yet their letters keep arriving. Who sends them?
+6. Possessive Spirit – A ghost claims you as theirs, murdering your new loves in jealousy
+
+### 5. Bonds of Knowledge and Madness
+1. Fellow Alchemists – You sought the Philosopher’s Stone together. One of you found something… else
+2. Da Vinci’s Apprentices – You studied under the master. Now, his unfinished designs tempt you with terrible power
+3. Shared Forbidden Text – You both read a book that should have stayed buried. Its words haunt your dreams
+4. Rival Scholars – You compete to uncover ancient truths, but the cost of victory may be your soul
+5. Plague Doctor Partners – You sought a cure. Instead, you unleashed something worse. Now, only you know the truth
+6. Possessed by the Same Demon – The entity that whispers to you also speaks to them. Are you rivals or pawns?
+
+### 6. Ties of Fate and the Supernatural
+1. Doppelgängers – You share a face, though you’re not related. Is it coincidence, or something darker?
+2. Oathbound to a Spirit – A saint, demon, or fae holds your vow. Will you fulfill it or seek to break it?
+3. Cursed Together – You offended a witch, and now your fates are entwined in suffering
+4. Reincarnated Lovers – In a past life, you died tragically. Now, history repeats itself
+5. Bound by Prophecy – An astrologer foretold you’d die together. Do you fight fate or embrace it?
+6. Hunted by the Same Nightmare – You dream of the same monstrous thing. It’s getting closer each night
+
+===== Needs =====
+
+### 1. Power and Dominion
+1. Seize a Noble Title – Legitimacy is a lie; you’ll take your birthright by dagger or deceit
+2. Overthrow the Medici – The bankers rule Florence—until you break their vaults and their necks
+3. Become a Cardinal – The papal throne is too obvious; real power lurks in the shadows of the Vatican
+4. Command a Mercenary Company – Gold buys swords, but fear buys loyalty. You’ll have both
+5. Rule a Secret Society – The Rosicrucians, the Illuminati, or your own cabal—knowledge is power
+6. Crown Yourself King of the Outcasts – The beggars, thieves, and heretics will bow to you
+
+### 2. Faith and Heresy
+1. Start a New Sect – The Church is corrupt. You’ll build a purer faith—or a darker one
+2. Summon an Angel (or Demon) – Divine intervention is too slow; you’ll force Heaven’s hand
+3. Destroy the Inquisition – Their pyres burn the innocent. You’ll tear down their holy tyranny
+4. Become a Living Saint – Let them witness miracles, and they’ll worship you as divine
+5. Uncover the Lost Gospel – The Vatican hides the truth. You’ll reveal it—no matter the cost
+6. Corrupt a Cardinal – Turn God’s chosen into Satan’s pawn, and watch the Church crumble
+
+### 3. Knowledge and Forbidden Truths
+1. Master Da Vinci’s Lost Designs – His unfinished work could reshape the world—or end it
+2. Brew the Elixir of Immortality – Death is for the weak. You’ll drink eternity from a poisoned cup
+3. Decipher the Voynich Manuscript – The answers are there, if you’re willing to go mad
+4. Resurrect a Dead Language – Etruscan, Enochian—speak the words that command spirits
+5. Steal the Library of Alexandria’s Last Scrolls – The Vatican hoards them. You’ll set knowledge free
+6. Learn the True Name of God – With it, you can command creation itself
+
+### 4. Revenge and Retribution
+1. Kill the Man Who Burned Your Village – He wears a bishop’s mitre now. That won’t save him
+2. Destroy a Noble House – They took everything from you. You’ll erase their name from history
+3. Hunt the Plague Doctor Who Poisoned Your Love – Their cure was murder. Now, you’ll return the favor
+4. Expose the Inquisitor Who Framed You – They branded you a heretic. You’ll show the world their sins
+5. Avenge Your Fallen Mercenary Band – Betrayed by their employer, left to rot. Now, you collect
+6. Make the Borgias Pay – Their poisons, their schemes—you’ll bury them in their own corruption
+
+### 5. Love and Obsession
+1. Win Back a Lost Love – They married another for duty. You’ll prove passion conquers all
+2. Resurrect a Dead Lover – The grave is no barrier. You’ll bargain with Hell itself
+3. Seduce a Saint – They’ve sworn chastity, but you’ll make them renounce Heaven for you
+4. Protect a Forbidden Love – Society will never accept you. Let them try to tear you apart
+5. Become Someone’s Muse – You’ll inspire art so great, your name will live forever
+6. Turn Love Into a Weapon – Make your enemy adore you, then destroy them with devotion
+
+### 6. Survival and Escape
+1. Flee the Inquisition – They’ve marked you for heresy. Run, or make them regret it
+2. Escape a Marriage Contract – Your betrothed is a monster. You’ll vanish into the night
+3. Survive the Plague (Again) – You cheated death once. Now, it hunts you like a scorned lover
+4. Break a Faustian Bargain – The Devil owns your soul. You’ll steal it back
+5. Outlive Your Prophesied Death – The stars say you die tomorrow. You’ll rewrite fate
+6. Leave Italy Behind – This land is cursed. You’ll find a new world—or die trying
+
+===== Things =====
+
+### 1. Weapons of Sin & Salvation
+1. The Rosary Garrote – A blessed strangling cord that leaves no mark, only a whisper of absolution
+2. St. Sebastian’s Arrows – Bolts tipped with martyr’s bone; they seek out the guilty but never miss twice
+3. The Infernal Rapier – A blade that grows hotter with each kill, its hilt carved from a demon’s tooth
+4. The Penitent’s Flail – A spiked chain that wounds the wielder as much as the target—pain purifies
+5. The Black Cardinal’s Dagger – A knife that drinks light, leaving wounds that never stop bleeding shadow
+6. The Alchemist’s Pistol – A hand cannon that fires liquid silver—or philosopher’s mercury, depending on the moon
+
+### 2. Tools of Trade & Treachery
+1. The Mercury Mirror – A polished metal glass that shows not reflections, but intentions
+2. The Surgeon’s Bloodletting Kit – Instruments that heal… unless used after midnight, when they diagnose sins
+3. The Poisoner’s Chess Set – Each piece contains a different toxin; the loser must drink from a captured piece
+4. The Blind Cartographer’s Map – A parchment that fills itself in with places no living person has seen
+5. The Clockwork Confessional – A brass booth that records and replays whispered sins in random strangers’ voices
+6. The Last Rites Lantern – A candle that burns without wax, fueled only by unconfessed guilt
+
+### 3. Relics & Cursed Objects
+1. The Veil of Veronica (Fake?) – A cloth bearing Christ’s face… but the eyes follow you, and the mouth sometimes moves
+2. Judas’ Thirty Pieces – Silver coins that always return to their owner—each one weighs heavier with betrayal
+3. The Iron Crown of Lombardy (Splinter) – A single thorn from the relic, which pricks the finger of any unworthy ruler
+4. The Black Gospel – A Bible written in reverse; reading it aloud summons the opposite of what’s described
+5. The Saint’s Mummified Hand – A relic that points toward heresy… or creeps toward it when no one’s looking
+6. The Cask of Amontillado (The Other One) – A wine barrel that, when opened, exhales the last breath of a murdered man
+
+### 4. MacGuffins of Power & Mystery
+1. The Last Medici Will – A document that names the true heir to the family’s fortune—and its curses
+2. Da Vinci’s Forbidden Sketchbook – Designs for machines that should not exist, penned in mirrored cipher
+3. The Key to the Vatican’s Seventh Vault – It opens a door no pope has acknowledged, hidden beneath St. Peter’s
+4. The Plague Bride’s Ring – A wedding band that grants immunity to disease… but dooms the wearer to loneliness
+5. The Contract of the Immortal Condottiere – A mercenary’s pact signed in 1356—and he’s still fulfilling it
+6. The Moonlit Treaty – A peace accord between Italy’s nobles and something else, signed in werewolf blood
+
+### 5. Ships & Vehicles of Renown
+1. The Sanguine Tide – A crimson-sailed galley crewed by plague survivors; its hull leaks black bile
+2. The Hull of Saint Erasmus – A ship built from the bones of a drowned saint; it never sinks but always lists
+3. The Merchant of Shadows – A black cog that trades in cursed goods, appearing only under a new moon
+4. The Leonardo’s Folly – A half-submerged war barge with a malfunctioning steam cannon
+5. The Coffin of Venice – A silent gondola that ferries the dead—and sometimes takes the living
+6. The Floating Inquisition – A papal gunship armed with flame-throwing reliquaries
+
+### 6. Oddities & Dark Curiosities
+1. The Laughing Mask – A carnival face that, when worn, makes the wearer chuckle at everything—even pain
+2. The Etruscan Burial Bell – Ringing it summons the dead… but they’re always angry
+3. The Blood Candle – A taper that burns slower when dipped in the wielder’s own veins
+4. The Marionette of Naples – A puppet that moves without strings, mimicking its owner’s secrets when alone
+5. The Hourglass of the Damned – When flipped, someone nearby dies—but the sand is almost out
+6. The Mirror of the Two Popes – A glass that shows not your reflection, but which pope would excommunicate you
+
+===== Places =====
+
+### 1. The Holy & the Fallen
+1. The Bone Cathedral – A chapel built from the remains of a forgotten plague, its walls whispering prayers
+2. The Drowning Basilica – A half-submerged church where heretics are chained to the altar at high tide
+3. The Sepulcher of Living Saints – A catacomb where entombed mystics still speak through the walls
+4. The Ashen Convent – A nunnery that burned with its sisters inside—yet their hymns still echo at night
+5. The Heretic’s Theater – A ruined playhouse where banned scriptures are performed in secret
+6. The Chapel of Unfinished Prayers – A shrine where every Mass was interrupted by massacre, leaving ghosts frozen mid-liturgy
+
+### 2. The Shadows of Power
+1. The Medici’s Black Vault – A subterranean bank where loans are secured with blood oaths
+2. The Silk Noose Gambling Den – A high-stakes salon where losers are quietly strangled with their own cravats
+3. The Condottieri’s Last Stand – A fortress where a mercenary company starved to death—still guarding their unpaid wages
+4. The Poisoner’s Atelier – An apothecary shop where perfumes and poisons share the same bottles
+5. The Forgotten Embassy – A diplomatic palace lost to time, now home to things that wear ambassadors’ faces
+6. The Rat King’s Court – A sewer chamber where beggar lords hold mock trials for thieves of air
+
+### 3. The Wild & the Untamed
+1. The Witches’ Vineyard – A grape-growing estate where the wine ferments with cursed tears
+2. The Howling Grotto – A seaside cave where the wind screams with the voices of drowned sailors
+3. The Etruscan Blood Grove – An ancient forest where trees bleed when cut, and sacrifices hang from the branches
+4. The Moonlit Orchard – A grove where fruit grows only at night, and those who eat it dream others’ deaths
+5. The Fisherman’s Graveyard – A stretch of beach where the tide exhumes coffins instead of shells
+6. The Bridge of Sighing Stones – A crossing where the bricks sob with the regrets of those who jump
+
+### 4. The Forgotten & the Forbidden
+1. The Alchemist’s Broken Tower – A leaning spire where failed experiments still crawl in the rubble
+2. The Silent Scriptorium – A monastery library where scribes worked in eternal silence—now their ghosts write endlessly
+3. The Prison of the Seven Sins – A dungeon where each level embodies a vice, and prisoners become what they’re punished for
+4. The Lost Foundry – A workshop where cannons were cast from melted-down angels’ statues
+5. The Buried Forum – A Roman marketplace unearthed beneath a city, its stalls now selling cursed relics
+6. The Clockwork Labyrinth – A mechanical maze built by a mad inventor, its gears still turning—and grinding
+
+### 5. The Haunted & the Cursed
+1. The Plague Hospital – A quarantined ruin where the sick were walled in alive—some still scratch at the bricks
+2. The Duelist’s Crossroads – A field where every duel ends in mutual death, and new fighters rise at dawn
+3. The Widow’s Balcony – A high ledge where noblewomen leapt to escape bad marriages—their ghosts still fall nightly
+4. The Carnival’s Last Stand – A square where revelers burned during a masquerade, their masks fused to their skulls
+5. The Inquisitor’s Dinner Hall – A banquet room where accused heretics were force-fed their own confessions
+6. The Children’s Crusade Camp – A meadow where thousands of youths vanished—their small footprints still appear in dew
+
+### 6. The Strange & the Otherworldly
+1. The Door to Nowhere – A stone archway in the countryside that opens to a different city each night
+2. The Mirror Cathedral – A church made entirely of glass, where reflections move independently
+3. The Library of Last Words – A vault containing the final utterances of the dying—some still pleading
+4. The Garden of Frozen Lovers – A courtyard where embracing statues slowly turn to flesh at midnight
+5. The Well of Unfinished Stories – A pit where discarded tales take physical form and crawl out
+6. The Staircase to the Black Sun – A spiral stair leading upward into a sky that shouldn’t exist
+
+===== Foes =====
+
+### 1. The Cursed & the Damned
+1. Stigmata Ghouls – Plague victims whose wounds never heal, oozing black blood that spreads disease
+2. The Iron Penitents – Heretics encased in molten armor, their screams echoing from within
+3. Hollow Confessors – Priests with gaping chest cavities, their ribs forming a cage for stolen souls
+4. The Bleeding Marbles – Church statues that animate at night, weeping blood as they strangle the guilty
+5. Chain Seraphs – Winged horrors bound in sacred iron, lashing out at any who approach
+6. The Last Pope’s Guard – Mummified Swiss Guards who rise to defend a dead pontiff’s secrets
+
+### 2. The Unnatural Beasts
+1. Carrion Lambs – Sheep with human faces, their bleats forming cursed prayers
+2. The Venetian Rat-King – A writhing mass of plague rats with a single, human mind
+3. Moon-Mad Boars – Tusked beasts that hunt under the full moon, their hides immune to steel
+4. Hounds of the Inquisition – Mastiffs bred on martyr’s blood, able to sniff out heresy
+5. The Glass Fox – A translucent predator that shatters and reforms, stalking liars
+6. Etruscan Gravejackals – Undead canines that dig up and consume buried secrets
+
+### 3. The Shadow Warriors
+1. Rosary Assassins – Stranglers who kill with blessed cords, ensuring victims die absolved
+2. The Silent Bravos – Duelists who cut out their own tongues to focus solely on the blade
+3. The Mercury Blades – Poison-wielding killers whose daggers melt after one use
+4. The Black Tabard Knights – Fallen Templars who now serve the highest bidder’s darkest wish
+5. The Crimson Masks – Executioners who wear the faces of their victims as trophies
+6. The Apostate Arbalesters – Crossbowmen who fire bolts carved from saintly bones
+
+### 4. The Forgotten Dead
+1. Drowned Gondoliers – Phantom boatmen who ferry the living to watery graves
+2. The Buried Choir – A chorus of suffocated monks, singing dirges that induce madness
+3. The Lantern Wraiths – Lost souls carrying cursed lights that burn away memories
+4. The Bricked-Up Martyrs – Wall-embedded skeletons that whisper heresies to those who listen
+5. The Legion’s Shade – A ghostly Roman century marching to reclaim lost territory
+6. The Forgotten Bride – A specter in a rotting wedding gown, strangling unfaithful lovers
+
+### 5. The Constructs & Homunculi
+1. Leonardo’s Rejects – Failed war machines, now half-alive and ravenous
+2. The Golem of Bologna – A clay giant that grows stronger with each sin it witnesses
+3. The Clockwork Confessor – An automaton that extracts confessions via scalpel gears
+4. The Flesh Marionettes – Stitched-together corpses animated by trapped souls
+5. The Silver Homunculi – Tiny, quicksilver assassins that slip under doors
+6. The Basilisk Engine – A rolling siege weapon that petrifies those who meet its gaze
+
+### 6. The Infernal & the Possessed
+1. The Contracted – Humans warped by demonic pacts into bestial forms
+2. The False Innocents – Children with black eyes and needle teeth, offering cursed favors
+3. The Hanged Saints – Demons masquerading as martyrs, dangling from invisible nooses
+4. The Seven-Throated Choir – A single body with multiple mouths, each singing a different heresy
+5. The Coin-Fed Fiend – A merchant who trades in souls, his purse never emptying
+6. The Devil’s Advocate – A silver-tongued prosecutor who always wins his cases—at a cost
+
+===== Sides =====
+
+### 1. The Holy & the Heretical
+1. The Inquisition’s Black Choir – Zealots who torture confessions into prophecies, hunting signs of the End Times
+2. The Franciscan Ghosts – A radical sect claiming St. Francis whispers to them, demanding the Church return to poverty
+3. The Lumen Dei – A secret papal order using alchemy to recreate Christ’s miracles… with mixed results
+4. The Apostate Cardinals – Princes of the Church who secretly venerate older, darker gods
+5. The Children’s Crusade Remnant – A wandering band of pure souls who see demons in every shadow
+6. The Order of the Ninth Hour – Monks who believe the Apocalypse is a math equation—and are solving it
+
+### 2. The Powers of Italy
+1. The Medici Bloodline – Bankers who deal in curses, their gold tainted by something hungry in the ledger
+2. The Venetian Serenissima Obscura – A shadow council ruling La Serenissima through blackmail and drowned saints
+3. The Sforza Nightguard – Milanese warlords who employ condottieri resurrected by unholy rites
+4. The Borgia Ascendancy – A dynasty climbing the papal throne on poison and bastardy, their crest a fanged cross
+5. The Florentine Dreamweavers – Artists who paint the future into existence—and erase enemies from frescoes
+6. The Roman Mob’s Silent King – A faceless ruler of the underworld, said to be the ghost of Nero in a beggar’s flesh
+
+### 3. The Hidden Blades
+1. The Rosary Killers – A sacred order of stranglers who murder only in confessionals, leaving absolution notes
+2. The Carnival of Knives – A guild of masked assassins who strike during festivals, their crimes lost in revelry
+3. The Mercury Couriers – Poisoners who deliver death in sealed letters, perfumed with almond-sweet venom
+4. The Glass Arrow – A Florentine sniper cult that kills with vitriol-tipped bolts from cathedral rooftops
+5. The Lovers’ Pact – A duo of assassins bound by a curse: if one dies, the other withers within a year
+6. The Invisible College – Scholars who trade in murder, believing knowledge is best kept exclusive
+
+### 4. The Old Ways
+1. The Etruscan Bone Readers – Necromancers who divine the future through the entrails of stolen saints
+2. The Saturnalia Cult – Nobles who revert to wolf-priests during the winter solstice
+3. The Witches of the Apennines – A sisterhood brewing storms in cauldrons and birthing changelings
+4. The Brotherhood of the Broken Column – Architects who sabotage churches to weaken God’s hold on Italy
+5. The Green Court – Fae exiles hiding in vineyards, trading curses for the laughter of drunkards
+6. The Cult of the Veiled Isis – Egyptian rites surviving in crypts beneath Rome, promising resurrection—for a price
+
+### 5. The Mercenary Legions
+1. The Company of the Raven – A mercenary band led by a man who never removes his helmet—because he has no head
+2. The White Company’s Ghosts – Dead condottieri bound to their banner, fighting until their contracts are fulfilled
+3. The Bronze Hounds – A free company that only takes payment in secrets, hoarding blackmail like gold
+4. The Laughing Dead – Plague survivors turned sellswords, their laughter infectious—literally
+5. The Order of the Severed Hand – Knights who mutilate themselves to prove loyalty, wielding cursed prosthetics
+6. The Black Standard – A company that flies no colors, rumored to be the damned from the Crusades
+
+### 6. The Foreign Shadows
+1. The Ottoman’s Italian Hand – Turkish spies weaving rebellion through silk and coffeehouse whispers
+2. The Habsburg’s Silent War – Austrian agents buying Italian souls with promises of order—and iron
+3. The Moorish Exiles – Muslim scholars trading forbidden sciences for sanctuary in Christian basements
+4. The French King’s Poets – Troubadours whose songs carry subliminal treason, softening cities for invasion
+5. The Breton Heretics – A radical sect smuggling Wyrd-saints into Italy, their miracles smelling of salt and seaweed
+6. The Hanseatic Black Market – German merchants dealing in relics, plague cures, and things that pray when unwrapped
+
+===== Twists =====
+
+### 1. Divine Interventions
+1. The Weeping Madonna – A statue of the Virgin begins bleeding, sparking hysteria—but whose blood is it really?
+2. The False Crusade – A charismatic child declares a new Children’s Crusade, and the desperate actually follow
+3. The Unholy Stigmata – A sinner manifests sacred wounds… but they whisper heresies when pressed
+4. The Second Coming (of Someone Else) – A peasant claims to be Christ reborn—and starts performing very convincing miracles
+5. The Relic That Refuses – A holy artifact rejects its owner, burning their flesh—what secret sin do they hide?
+6. The Inquisitor’s Doubt – A hardened torturer begins hearing the voices of his victims defending him to God
+
+### 2. Blood & Betrayal
+1. The Poisoned Peace – A treaty signing ends with everyone collapsing—except the one who planned it
+2. The Duel of the Century – Two legendary bravos agree to fight… but both are assassinated mid-clash
+3. The Missing Heir – A noble house’s last scion vanishes the night before their arranged marriage
+4. The Banker’s Last Laugh – A Medici dies, leaving a will that publicly exposes everyone’s debts
+5. The Condottieri Mutiny – A mercenary company turns on its employer—and every other employer in the city
+6. The Pope’s Bastard – A cardinal’s secret child appears, wielding a claim that could shatter the Church
+
+### 3. The Occult Rises
+1. The Grimoire Awakens – A forbidden book starts writing itself in the reader’s blood
+2. The Plague Saints – Victims of the Black Death rise as revenants, preaching an inverted gospel
+3. The Alchemist’s Folly – A transmutation experiment goes wrong, turning a city block into living gold
+4. The Possessed Puppet – A noble’s prized automaton begins moving on its own—and reciting dark prophecies
+5. The Shadow Conclave – A secret society’s meeting is infiltrated… by something wearing their faces
+6. The Devil’s Contract – A signed pact is found—but none of the names belong to the living
+
+### 4. Nature Rebels
+1. The Cursed Vintage – This year’s wine turns to blood in the barrel—or something like blood
+2. The Animals’ Judgment – Livestock refuse to obey, attacking sinners and sparing the guiltless
+3. The Moon Stalls – The night stretches unnaturally long, and creatures of the dark grow bold
+4. The Crows Speak – Birds begin repeating secrets no one alive should know
+5. The River Runs Backward – The Tiber reverses course, revealing bodies and relics in its bed
+6. The Statues Move – Marble saints step down from their pedestals to punish the wicked
+
+### 5. The Masks Slip
+1. The Doppelgänger’s Gambit – Someone important has been replaced—but no one knows who
+2. The Forgotten Man – A stranger arrives, claiming to be a PC’s oldest friend—but they don’t remember him
+3. The Actor’s Real Role – A famous playwright is revealed to have lived the tragedies he wrote
+4. The Saint’s Dark Past – A beloved holy figure’s hidden sins are exposed—by their own ghost
+5. The Noble Blood Test – A lineage trial proves half the aristocracy are bastards or imposters
+6. The Name That Kills – Learning someone’s true name erases them from existence—who’s next?
+
+### 6. The Inevitable Fiasco
+1. The Burning Carnival – A masked revel spirals into anarchy as the city literally burns around it
+2. The Siege Within – A city under attack discovers its own walls are turning against it
+3. The Trial of the Century – A public inquisition goes off-script when the accused starts performing miracles
+4. The Wedding from Hell – A noble marriage ends in bloodshed when every guest pulls a dagger
+5. The Plague Ship – A vessel drifts into harbor, crewed only by corpses… and one laughing child
+6. The Final Revelation – A prophecy unfolds—but it was a lie planted by the Devil all along
+
+===== Ships =====
+
+### 1. The Grand Vessels
+1. The Sanguine Tide – A Venetian trireme with sails dyed red by plague-tainted dye, crewed by penitent lepers
+2. The Hull of Saint Erasmus – A rotting galleon said to be built from the bones of a martyred saint, never sinking
+3. The Merchant of Shadows – A Genoese trader ship that only appears at midnight, carrying cursed relics
+4. The Leonardo’s Folly – A half-submerged war machine, part ship, part siege engine, abandoned in a lagoon
+5. The Coffin of Venice – A black gondola that ferries the dead to unhallowed burial isles—for a fee
+6. The Floating Inquisition – A papal barge armed with flame cannons, hunting heresy on the open sea
+
+### 2. The Noble Steeds
+1. The Medici Stallions – Warhorses bred with alchemical blood, their eyes reflecting the future
+2. The Pale Rouncey – A ghostly steed that rides without sound, claimed to be the mount of a betrayed condottiere
+3. The Cardinal’s Mule – A stubborn beast that refuses to carry anyone unworthy, judging with uncanny insight
+4. The Salamander Courser – A fire-resistant destrier, its hooves leaving smoldering prints
+5. The Plague Mare – A skeletal horse that appears in dying cities, its breath spreading miasma
+6. The Barghest Hound – Not a horse, but a monstrous black mastiff large enough to ride, loyal only to assassins
+
+### 3. The Carts & Carriages
+1. The Poisoner’s Phaeton – A noblewoman’s carriage with hidden compartments for toxins and love letters
+2. The Brazen Bull Cart – A prisoner transport disguised as an execution device, its victims vanishing en route
+3. The Alchemist’s Wagon – A mobile laboratory that brews miracles and disasters in equal measure
+4. The Masquerade Coach – A mirrored carriage that shifts its appearance to match the viewer’s desires
+5. The Leper’s Pilgrimage Cart – A wheeled shrine pulled by the diseased, seeking miracles at cursed sites
+6. The Witch’s Hearse – A black wagon carrying not corpses, but stolen shadows bound in silver chains
+
+### 4. The War Machines
+1. The Archangel Cannon – A bombard inscribed with scripture, said to fire the screams of the damned
+2. Da Vinci’s Scorpion – A mobile ballista that fires glass bolts filled with Greek fire or plague vapors
+3. The Iron Confessional – A armored siege tower where soldiers whisper sins to absolve themselves before battle
+4. The Titan’s Fist – A trebuchet that uses cursed masonry from pagan ruins as ammunition
+5. The Rosary Catapult – A holy war machine that flings blessed stones to purify enemy fortifications
+6. The Infernal Drill – A tunneling device rumored to have broken into Hell itself
+
+### 5. The Uncanny Mounts
+1. The Basilisk Courser – A reptilian war-steed whose gaze turns flesh to stone when enraged
+2. The Clockwork Charger – A mechanical horse that never tires but slowly replaces its rider’s limbs with gears
+3. The Bridge Troll’s Goat – A giant, cloven-hooved beast that can walk on water—for a toll of blood
+4. The Saint’s Paladin – A living statue of a warhorse, animated by relics embedded in its stone flesh
+5. The Drowned Stallion – A waterlogged ghost-horse that rises from canals to drag the wicked under
+6. The Carnival Beast – A patchwork creature of stitched-together animal parts, ridden by masked lunatics
+
+### 6. The Vagabond’s Transport
+1. The Beggar’s Barge – A raft of lashed-together debris, piloted by a blind ferryman who trades in secrets
+2. The Chain-Gang Cart – A prisoner’s wagon where the condemned pull their own mobile prison
+3. The Gypsy’s Vardo – A brightly painted wagon hiding occult symbols, its wheels never leaving tracks
+4. The Smuggler’s Submersible – A crude diving bell used to sneak beneath Venetian patrols
+5. The Leper’s Sled – Dragged by martyred dogs, carrying the contagious to forgotten pest-houses
+6. The Wraith’s Skiff – A phantom boat that glides above water, only visible in moonlight
+
+===== Folk =====
+
+### 1. The High & Mighty
+1. The Medici Puppeteers – Bankers who trade in gold and souls, their ledgers filled with infernal interest rates
+2. The Black Cardinals – Church princes who whisper with demons and call it divine revelation
+3. Condottieri Kings – Mercenary warlords who carve out petty duchies in blood and broken contracts
+4. The Alchemist-Popes – A secretive cabal within the Vatican, seeking Godhood through forbidden sciences
+5. The Silk Mask Aristocracy – Nobles who host decadent salons where art, poison, and heresy are equally prized
+6. The Exiled Byzantines – Last heirs of Constantinople, trading in lost knowledge and curses written in Greek fire
+
+### 2. The Learned & the Cunning
+1. Da Vinci’s Disciples – Engineers and artists who blur the line between genius and madness
+2. The Inquisition’s Archivists – Monks who hunt forbidden texts… and sometimes become what they study
+3. The Mercury Guild – Apothecaries who sell cures, poisons, and glimpses of the future—all for a price
+4. The Bravosi – Duelists and bodyguards who follow a code older than chivalry, written in knife scars
+5. The Carnival Spies – Actors and prostitutes who trade secrets under the cover of masquerade
+6. The Forgery Saints – Counterfeiters who can replicate anything—even miracles
+
+### 3. The Low & the Desperate
+1. The Plague-Blessed – Beggars who survived the Black Death and now see things… elsewhere
+2. The Moon-Touched – Heretics who worship the old gods in cellars and groves, marked by crescent scars
+3. The Chain-Serfs – Peasants bound to cursed land, their bodies withering if they stray too far
+4. The Rat Kings – Beggar lords who rule underground Rome, trading in stolen relics and sewer secrets
+5. The Ghost Fishers – Venetian outcasts who dredge up corpses—and sometimes what clings to them
+6. The Children’s Crusade Survivors – Haunted youths who never aged, still searching for the Holy Land
+
+### 4. The Unholy & the Otherworldly
+1. The Etruscan Revenants – Ancient spirits in mortal flesh, seeking to rebuild their forgotten empire
+2. The Contracted – Those who bargained with devils and now wear their sins as physical deformities
+3. The Hollow Masks – Beings that wear human faces, but remove them at night to feed on dreams
+4. The Candlelight Saints – Martyrs who refuse to stay dead, their bodies burning with perpetual flame
+5. The Fae Exiles – Creatures of the old woods, trapped in human cities, trading glamours for warmth
+6. The Book-Born – Living manifestations of grimoires, their skin inked with shifting spells
+
+### 5. The Warriors & the Zealots
+1. The Penitent Blades – Fallen knights who fight with spiked chains, seeking redemption through pain
+2. The Hussar Ghosts – Dead cavalrymen who ride on fog-shrouded nights, still fighting old wars
+3. The Flagellant Choir – A brotherhood who scourge themselves to visions, their blood singing prophecies
+4. The Rosary Assassins – Killers who strangle with blessed cords, ensuring their victims die in grace
+5. The Scholae Palatinae – The Pope’s last surviving Roman legion, armed with relics and blind faith
+6. The Lantern Bearers – Mystics who wield witchlight, burning away sin and flesh alike
+
+### 6. The Strangers & the Lost
+1. The Moorish Occultists – Exiled scholars preserving Arabic necromancy under Christian noses
+2. The Gypsy Cartomancers – Fortune-tellers whose cards show too much, and demand payment in years
+3. The Jewish Golem-Makers – Kabbalists who animate clay protectors, walking a razor’s edge of persecution
+4. The Northern Berserkers – Pagan warriors selling their axes, their fury a divine (or demonic) gift
+5. The Silk Road Phantoms – Merchants who trade in spices, slaves, and things that shouldn’t exist
+6. The Wandering Stars – A cult of astrologers who believe the heavens demand human sacrifice
+
+===== Magic =====
+
+### 1. The Blood Miracles
+1. Stigmata of the Betrayer – A curse that causes a victim’s hands to weep blood, marking them as Judas’ kin
+2. The Third Nail – A whispered prayer that summons an invisible spike to pierce a foe’s shadow, pinning them in agony
+3. Chalice of the Unworthy – Drinking from a cursed communion cup forces the imbiber to speak only in scripture… or lies
+4. Sanctus Ignis – A priest’s blessing sets a weapon aflame with pale, smokeless fire that burns only the guilty
+5. The Geas of St. Francis – A vow of poverty that, if broken, summons a spectral wolf to hunt the oathbreaker
+6. The Last Rite of Marana – A deathbed spell that traps a dying man’s soul in his own rotting corpse until his debts are paid
+
+### 2. The Alchemist’s Art
+1. Vitriolic Kiss – A poison distilled from a scorned lover’s tears; kills only when the victim next speaks of love
+2. Leonardo’s Wings – A mechanical harness that lets the wearer glide—until the gears lock up at the worst moment
+3. The Homunculus Contract – A tiny, grotesque familiar grown in a jar, bound to serve… but always watching
+4. Mercurial Doppelgänger – A quicksilver mirror that briefly mimics the viewer’s form to act in their stead
+5. The Four Humors Rot – A malady inflicted by balancing a foe’s bodily fluids too perfectly—they calcify alive
+6. The Golem of Bologna – A clay soldier animated by Kabbalistic rites, slowly growing more willful each night
+
+### 3. The Witch’s Bargain
+1. The Honeyed Tongue – A hex that makes the target’s words irresistibly persuasive… but only when lying
+2. La Strega’s Lullaby – A song that puts children to sleep—permanently, unless the singer is paid in silver
+3. The Black Goat’s Favor – A blessing that ensures fertile crops… in exchange for the firstborn’s shadow
+4. Moon-Drenched Blade – A dagger that cuts not flesh, but memories, stealing a year’s worth with each wound
+5. The Bargain of the Oak – A pact that grants strength and endurance—but roots begin growing under the skin
+6. The Carnival’s Smile – A mask that, once worn, cannot be removed, and slowly reshapes the face beneath
+
+### 4. The Infernal Deals
+1. The Devil’s Gambit – A cursed dice roll where the loser’s soul is forfeit… but the winner’s luck turns foul
+2. The Inquisitor’s Blindness – A hex that makes the target see only sin in others, driving them to fanaticism
+3. The Hellfire Concord – A contract signed in blood that grants power—but each use leaves a visible mark of damnation
+4. The Wandering Plague – A demon bound into a rat, spreading disease until its true name is spoken
+5. The Kiss of Judas – A single touch compels the victim to betray their closest ally before dawn
+6. The Black Cardinal’s Hymn – A chant that summons a choir of damned souls to drown out all other sound
+
+### 5. The Forgotten Rites
+1. The Augur’s Curse – A prophecy spoken backward, ensuring the opposite comes true in the worst way
+2. The Lar’s Vengeance – A household spirit bound into a statue, punishing those who disrespect the hearth
+3. The Tiber’s Grasp – A drowned ghost’s spell that drags a victim toward the nearest water to join them
+4. The Broken Column – An ancient curse that causes a foe’s bones to slowly petrify into marble
+5. The Sibyl’s Bargain – A deal for knowledge, paid in years of life… but the years are stolen at random
+6. The Legion’s Oath – A spectral Roman soldier enforces an ironclad vow—breaking it means death by phantom gladius
+
+### 6. The Bard’s Enchantments
+1. The Shakespearean Tragedy – A play recited aloud that subtly rewrites reality to match its plot
+2. The Lover’s Sonnet – A poem that, when read to another, binds their heart to the speaker—until the ink fades
+3. The Duelist’s Waltz – A melody that guides the listener’s blade with inhuman precision… but only for three steps
+4. The Masquerade’s Veil – A costume that, when worn, makes the wearer indistinguishable from another person
+5. The Final Act – A dramatic soliloquy that, if performed perfectly, can cheat death—once
+6. The Carnival’s Echo – A laugh or scream that lingers in the air, repeating at the worst possible moment
+
+===== Vibes =====
+
+### 1. The Weight of Faith & Sin
+1. A gilded reliquary, cracked open, revealing not bones but writhing black worms
+2. A fresco of the Last Judgment, where the damned have the faces of living nobles
+3. A priest’s stole embroidered with protective sigmas, frayed from constant gripping in fear
+4. The scent of incense undercut by the iron tang of blood in a back-alley chapel
+5. A whispered confession that implicates the Pope himself in heresy
+6. A vial of Saint’s Tears—holy water mixed with mercury, said to reveal demons
+
+### 2. Shadows of the Occult
+1. A grimoire bound in human skin, its pages shifting when not observed
+2. A coven of aristocrats performing a Black Mass with a stolen Eucharistic host
+3. A street urchin who speaks in tongues, predicting deaths with eerie accuracy
+4. A mechanical bird, one of da Vinci’s designs, that whispers secrets in the dark
+5. A cursed Caravaggio painting that changes to show the viewer’s future demise
+6. A dagger with a hollow pommel, hiding a sliver of wood claimed to be from the True Cross
+
+### 3. The Masquerade of Power
+1. A Medici banker’s ledger, its margins filled with alchemical notations
+2. A duelist’s lace cuff, stiffened with dried blood from a dozen encounters
+3. A love letter written in invisible ink, revealing a plot to poison a cardinal
+4. A condottiero’s battle standard, stitched with protective pagan charms
+5. A Shakespearean actor who never removes his mask—some say he has no face beneath
+6. A banquet where every dish is rumored to contain a different slow-acting toxin
+
+### 4. The Plague & the Forgotten
+1. A child’s doll, half-burnt, stuffed with plague herbs and a lock of hair
+2. A plague doctor’s beak mask, inside of which something still squirms
+3. A ghostly procession of the Children’s Crusade, seen marching at midnight
+4. A peasant’s charm made of rat bones and parchment scraps of half-remembered prayers
+5. A noble’s abandoned palazzo, its walls scratched with desperate last words
+6. A vial of Angel’s Breath—an alchemical cure that may be worse than the disease
+
+### 5. The Art of War & Intrigue
+1. A crossbow disguised as a lute, favored by a bardish assassin
+2. A mercenary’s contract signed in blood—and the ink still moves
+3. A coded message hidden in the embroidery of a courtesan’s gown
+4. A suit of armor etched with astrological symbols, said to grant invincibility at certain hours
+5. A spy’s mirror-polished dagger, doubling as a confessional for traitors
+6. A map of Italy where the borders shift when exposed to moonlight
+
+### 6. The Old Myths Stirring
+1. A peasant girl who claims the Virgin Mary speaks to her—in Etruscan
+2. A standing stone in the countryside, oozing black sap on holy days
+3. A satyr’s hoofprint found in the mud near a desecrated shrine
+4. A witch’s cauldron that boils without fire, filled with silver coins and owl feathers
+5. A forbidden book claiming Rome was built over the corpse of a Titan
+6. A carnival mask that, when worn, lets the user see the true faces of others
+
+
+===== Plot =====
+
+### 1. The Gathering Storm
+1. [ROGUE] spies on [FOE] in [PLACE] to steal [THING]
+2. [HERETIC] defies [POLITIC] by invoking [MAGIC] at [EVENT]
+3. [CONDOTTIERO] betrays [SIDE] for [NEED] during [TWIST]
+4. [OCCULTIST] deciphers [THING] in [PLACE] as [VIBE] grows
+5. [INQUISITOR] hunts [FOLK] through [PLACE] to silence [NEED]
+6. [ARTIST] paints [THING] that reveals [TWIST] to [SIDE]
+
+### 2. Blood & Prayer
+1. [ASSASSIN] stalks [FOE] at [EVENT] to claim [THING]
+2. [PRIEST] condemns [FOLK] in [PLACE] as [MAGIC] awakens
+3. [MERCENARY] fights for [SIDE] to secure [NEED] before [TWIST]
+4. [ALCHEMIST] brews [THING] in [PLACE], risking [VIBE]
+5. [REBEL] rallies [FOLK] against [POLITIC] with [MAGIC]
+6. [SPY] uncovers [PLANET]'s influence on [EVENT], shocking [SIDE]
+
+### 3. The Devil’s Bargain
+1. [WITCH] bargains with [FOE] in [PLACE] for [THING]
+2. [CARDINAL] manipulates [POLITIC] using [TWIST] at [EVENT]
+3. [DUELIST] defends [NEED] against [SIDE] as [VIBE] darkens
+4. [SCHOLAR] unearths [THING] that dooms [PLANET], enraging [FOLK]
+5. [SCOUNDREL] steals [MAGIC] from [PLACE], sparking [EVENT]
+6. [VISIONARY] dreams of [TWIST], revealing [FOE]’s true face
+
+### 4. The Inquisition’s Shadow
+1. [INFORMER] betrays [FOLK] to [SIDE] for [NEED], damning [PLACE]
+2. [EXORCIST] battles [MAGIC] in [PLACE] as [VIBE] consumes [THING]
+3. [CONSPIRATOR] twists [POLITIC] with [TWIST], trapping [FOE]
+4. [SURVIVOR] flees [EVENT] with [THING], pursued by [SIDE]
+5. [HERALD] proclaims [PLANET]’s doom, dividing [FOLK]
+6. [SORCERER] sacrifices [NEED] to summon [FOE] in [PLACE]
+
+### 5. The Unholy Revelation
+1. [ANTI-POPE] crowns [FOE] at [EVENT], defying [POLITIC]
+2. [SAINT] wields [THING] against [MAGIC], saving [FOLK]
+3. [TRAITOR] delivers [SIDE] to [TWIST], dooming [PLANET]
+4. [PROPHET] reveals [NEED] will destroy [PLACE], horrifying [VIBE]
+5. [AVENGER] slays [FOE] in [PLACE], but [THING] is lost
+6. [DEMON] possesses [SIDE] during [EVENT], laughing at [POLITIC]
+
+### 6. The Final Judgement
+1. [USURPER] seizes [THING] from [PLACE], ruling [SIDE] with [TWIST]
+2. [MARTYR] dies for [NEED], inspiring [FOLK] to defy [POLITIC]
+3. [ARCHITECT] rebuilds [PLACE] under [PLANET]’s eerie [VIBE]
+4. [SURVIVOR] burns [MAGIC] to ashes, freeing [FOE]’s grip
+5. [HERO] vanishes with [THING], leaving [EVENT] forever changed
+6. [FOOL] laughs as [TWIST] unfolds—was it all [NEED]’s design?

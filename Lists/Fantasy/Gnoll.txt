@@ -1,0 +1,665 @@
+====== Gnoll ======
+
+Fantasy D&D Gnolls, Hyena headed humanoids, hunters, scavengers, eaters of the dead.  African/Egyptian inspired beastmen.
+
+===== Roles =====
+
+1. Bone-Singers (Ritualists & Necro-Scavengers)  
+1. Carrion Chanter – Recites dirges over fresh kills to quicken rot and summon spirits of decay.  
+2. Skull-Speaker – Wears the craniums of ancestors; interprets omens in cracked bone patterns.  
+3. Grave-Gnawer – Chews burial relics to commune with the dead and steal their last secrets.  
+4. Ash-Walker – Smears corpse-ash on fur to become invisible to the living; thrives in charnel pits.  
+5. Marrow Diviner – Sucks marrow from bones to prophesy battles and betrayals.  
+6. Dustweaver – Spins burial shrouds into binding cords that trap restless souls.
+
+2. Sun-Scarred Hunters (Desert Stalkers & Ambush Predators)  
+1. Dune Howler – Screams across canyons to disorient prey before leaping from blinding mirages.  
+2. Bloodtracker – Follows scent-trails days old, licking stone to taste fear and fatigue.  
+3. Sunshade Stalker – Wears a cloak of jackal pelts; moves only in shadows cast at high noon.  
+4. Mirage-Binder – Uses heat-haze illusions to split into phantom selves during the chase.  
+5. Bonebow Archer – Crafts bows from enemy femurs; arrows fletched with buzzard feathers.  
+6. Dustfang Trapper – Lays pits lined with scorpion-barbed stakes beneath false dunes.
+
+3. Scavenger-Priests (Zealots of Waste & Recycle)  
+1. Rag-Worshipper – Wraps self in torn funerary linens; believes decay is divine renewal.  
+2. Offal Oracle – Reads entrails of battlefield corpses to divine the will of the Hyena God.  
+3. Scrap-Saint – Blesses broken weapons and rusted tools, turning junk into sacred relics.  
+4. Gut-Gardener – Cultivates maggot-farms in hollowed torsos; uses larvae for healing or curses.  
+5. Ruin Pilgrim – Wanders collapsed cities collecting shards of shattered idols to reassemble.  
+6. Feast-Seer – Hosts ritual cannibal feasts where each bite reveals a shared vision.
+
+4. Scar-Clan Warriors (Brutal Tribal Champions)  
+1. Fang-Taker – Collects teeth from every foe; wears them as necklaces that grant strength.  
+2. War-Howler – Leads charges with ululating cries that shatter morale and summon hyena packs.  
+3. Scar-Scribe – Carves battle deeds into own flesh; wounds never fully heal, only deepen.  
+4. Bonebreaker – Wields a massive femur club wrapped in chain; specializes in shattering armor.  
+5. Rage-Dancer – Enters trances before combat, whirling until blood sprays from self-inflicted cuts.  
+6. Oath-Skinner – Flays oathbreakers alive; wears their skin as a second pelt for a moon-cycle.
+
+5. Dustwalkers (Nomads & Wasteland Wayfinders)  
+1. Dune-Singer – Navigates by humming to shifting sands; knows every whispering ruin.  
+2. Star-Eater – Drinks dew from meteor-fragments; claims to taste the dreams of dead stars.  
+3. Wind-Tongue – Deciphers messages in desert gusts; warns of sandstorms and hidden armies.  
+4. Oasis-Sworn – Guards secret watering holes with poison fangs and hallucinogenic pollen.  
+5. Salt-Eyed Scout – Sees for miles through stinging salt-crusted lashes; never blinks.  
+6. Sand-Scribe – Carries a slate of baked clay; etches maps that vanish when rain falls.
+
+6. Cursed Kin (Outcasts, Freaks & Pariahs)  
+1. Moon-Mauled – Transforms under full moons into something more hyena than gnoll—uncontrollable.  
+2. Blightmarked – Glows faintly green; carries a plague that rots meat but preserves bone.  
+3. Silent Maw – Mouth sewn shut by elders; communicates through bone-rattles and claw-signs.  
+4. Two-Tongued – Speaks both gnollish and the language of jackals; trusted by neither.  
+5. Ash-Blooded – Bleeds black soot; immune to fire but withers in rain.  
+6. Grave-Touched – Was buried alive and dug self out; now haunted by the dead’s unfinished hungers.
+
+===== Ties =====
+
+1. Blood Oaths of the Scarred Maw  
+1. Sworn to devour the corpse of a fallen rival’s kin — a ritual to absorb their strength and silence their spirit.  
+2. Shared a single meal from the same skull — now bound by “bone-sisterhood” or “bone-brotherhood,” unable to raise a claw against each other.  
+3. Bled into the same desert well — their blood mixed with the sacred dust of Anubis’ forgotten shrine; now they feel each other’s pain at dawn.  
+4. One gnoll saved the other from being devoured by their own pack — debt written in teeth and ash; the savior now commands one favor, no matter the cost.  
+5. Both wore the same ritual necklaces made from the fingers of a priest they killed — the amulets whisper the priest’s last prayers, driving them mad together.  
+6. They buried their first kill together under a lightning-struck acacia — now, when thunder rolls, they both howl in unison, regardless of distance.
+
+2. The Scavenger’s Sacred Debt  
+1. One gnoll ate the heart of the other’s dead cub — not in rage, but in mourning ritual; now they share the cub’s ghost, which speaks only through dreams.  
+2. Stole meat from the other’s cache during a famine — later returned it with a human child’s silver locket… the locket still hums with the child’s last scream.  
+3. One gnoll refused to eat a corpse the other deemed “holy” — a priestess wrapped in linen, still clutching her amulet. Now they are outcasts, bound by forbidden reverence.  
+4. Shared a single vulture-feather fan — used to ward off flies from a dying chieftain’s body. Now it glows faintly when death is near.  
+5. One gnoll carried the other’s broken spear for three moons — a trophy of shame turned relic; now it grows thorns when held by a liar.  
+6. They both licked the same bleeding wound on a dying war-elephant — its spirit now haunts both, whispering forgotten names of the dead.
+
+3. Whispers from the Bone Temples  
+1. Both heard the same voice in the bones of a collapsed tomb — a queen who begged them to “finish the feast” before the sun sets. Now they dream of her crown made of molten gold teeth.  
+2. One gnoll carved their name into the inner wall of a burial chamber the other was forbidden to enter — now the wall bleeds black dust when either is near.  
+3. They both touched the same mummified hand — still clutching a key to a door that doesn’t exist. Now they both wake with phantom fingers curled around their throats.  
+4. One gnoll stole a funerary mask from the other’s ancestral shrine — the mask now speaks in the voice of their dead mother, alternating between praise and curses.  
+5. Both performed the “Eyes of the Jackal” ritual — staring into the hollow sockets of a skull until their own eyes turned milky. Now they see ghosts… and each other’s secrets.  
+6. They were both present when the sand swallowed a tomb and its guardians — now, every night at midnight, the wind carries the sound of their names being called… from below.
+
+4. Pack Bonds Forged in the Aftermath  
+1. One gnoll howled the death-song of the other’s mate — a dirge so haunting, the pack now refuses to hunt near the singer.  
+2. They shared a single rotting limb for three days — each took one bite, passing it back and forth like a sacrament. Now they cannot eat unless they’re touching.  
+3. One gnoll chewed the tendons from the other’s wounded leg — not to kill, but to heal. The wound never scarred… but now it pulses when the other lies.  
+4. They were the only two to survive the “Sun-Searing” trial — where gnolls were left in the desert with no water, no meat, only the bones of the fallen. Now they walk with no shadows.  
+5. One gnoll took the blame for a pack murder the other committed — was exiled, but the guilty one now wears their stolen fur cloak… and it itches with the dead’s rage.  
+6. They both licked the same child’s tears — after the child was sacrificed to the Sand-Sphinx. Now they weep blood when they dream of laughter.
+
+5. Curses of the Feast-That-Wasn’t  
+1. One gnoll refused to eat the body of their own child — the other ate it anyway. Now the first gnoll’s jaws lock shut when they try to bite anything that isn’t rotting flesh.  
+2. They both drank from a skull-cup filled with the blood of a dead god’s servant — now their shadows move independently, hunting the living on their behalf.  
+3. One gnoll buried the other’s favorite weapon in a grave they didn’t dig — now the weapon sings lullabies to the dead, and only the buried gnoll can hear them.  
+4. They both bit the same vulture that ate a king’s eyes — now their own eyes flicker with stolen vision, showing them the final moments of anyone who dies nearby.  
+5. One gnoll stole the other’s name from the Bone-Scribe’s ledger — now the stolen name is spoken only in dreams, and when it’s said, the real gnoll collapses in agony.  
+6. They shared a feast where the meat was still breathing — the creature’s final scream fused their souls. Now, if one dies, the other feels it… and begins to rot from within.
+
+6. Echoes of the Desert’s Forgotten Dead  
+1. Both carried a single sand-buried doll made of human hair and bone — it giggles when they’re near each other, and whispers the name of the next to die.  
+2. One gnoll found the other’s name carved into the inside of a mummy’s ribcage — now they both have the same scar on their left flank, shaped like the hieroglyph for “hunger.”  
+3. They both dreamed the same funeral procession — led by a hyena-headed god wearing their faces. Now, when they sleep, their bodies levitate six inches off the ground.  
+4. One gnoll wore the other’s mother’s funeral veil — now the veil is alive, wrapping around their necks when they lie. It smells of myrrh and burnt meat.  
+5. They both drank from the same oasis where the last priest of Sekhmet drowned — now their tongues are split, and they can only speak in ancient tongues… or screams.  
+6. They each buried a piece of their own tail in the same dune — claiming it as “the seed of the pack.” Now, when the wind blows from the west, a second tail grows from their spines… and it hungers.
+
+===== Needs =====
+
+1. The Feast of the Fallen  
+1. Devour the Last Breath — Must consume the corpse of a slain enemy before sunset to absorb their courage.  
+2. Bone Chalice Ritual — Drink the marrow of a fallen hero in a ritual cup carved from a ribcage; gain fleeting visions of their final moments.  
+3. Mourning Feast — Host a banquet on a battlefield at midnight, eating only those who died screaming — silence is blasphemy.  
+4. Trophy Tongue — Pluck the tongue of a priest or wizard and wear it as a pendant to steal their magic words.  
+5. The Last Meal Pact — If a prisoner offers their body in exchange for mercy, the gnolls must honor it… or risk divine rot.  
+6. Carrion Crown — Wear the skull of a king or chieftain as a helmet — only the most feared gnoll may claim it after eating their brain.
+
+2. The Scavenger’s Oath  
+1. Ritual Reclamation — Strip armor, weapons, and clothing from corpses and bury them in sacred dust mounds to “return them to the earth’s memory.”  
+2. Bone-Weaver’s Loom — Weave tapestries from sinew and dried skin depicting battles — these tapestries whisper the names of the dead to those who sleep near them.  
+3. Ash-Seed — Plant the cremated ashes of a fallen enemy in the heart of a dead tree — if it blooms, the gnoll is deemed blessed by the Bone Mother.  
+4. The Hungry Earth — Gnolls believe the soil remembers every death — they dig up old graves to “reawaken” the bones and hear their stories.  
+5. Shadow Pouch — Carry a leather pouch filled with ground bone dust — sprinkle it on weapons to make them bleed more when they strike.  
+6. Cursed Relic — A gnoll must steal one personal item from every noble they kill — a ring, a locket, a child’s toy — and keep it in a hollowed-out femur.
+
+3. The Howl of the Ancestors  
+1. Dream-Eater’s Whisper — Gnolls who dream of a dead ancestor must find their grave and sleep upon it for seven nights — failure brings madness.  
+2. Bone-Oracle — A gnoll shaman cracks the skull of a dead seer and reads the patterns of cracks like hieroglyphs to divine the future.  
+3. Wind-Sung Names — At dusk, gnolls chant the names of the dead into the wind — if the hyenas answer in chorus, the ancestors approve.  
+4. The Silent Choir — A group of gnolls must remain mute for a moon cycle while carrying a corpse to a sacred cliff — if they speak, the soul is lost forever.  
+5. Mummy-Mother — A preserved, mummified gnoll ancestor is carried on a litter — it is fed fresh meat daily and its eyes are said to follow enemies.  
+6. Echo-Bone — A femur that, when held to the ear, plays back the final words of whoever died holding it — often corrupted, always haunting.
+
+4. The Pride of the Pack  
+1. Challenge the Alpha — To rise in rank, a gnoll must defeat their leader in a duel… after eating the leader’s left hand.  
+2. The Blood-Mark — A gnoll who kills a rival in single combat paints their face with the victim’s blood in the shape of a hyena’s snarl — it lasts until the next kill.  
+3. Litter of the Vile — Gnoll pups are raised in a pit with starving wolves — only the ones who kill and eat a wolf before their first birthday survive.  
+4. The Scarred Throne — The chieftain sits on a throne of fused skulls — anyone who dares sit on it without earning it is fed to the pack.  
+5. The Last Stand — A gnoll who is gravely wounded must be left on a battlefield — if they survive three nights without aid, they are crowned “Wound-King.”  
+6. Pack-Name Theft — A rising gnoll may steal the name of a fallen hero — only by killing three who bore that name can they truly claim it.
+
+5. The Desert’s Sacred Hunger  
+1. Blood-Soil Pact — Every full moon, the pack must bury a living prisoner in the desert — if the sand swallows them without a sound, the land is satisfied.  
+2. Sunken Oasis — A hidden oasis is fed the blood of the sacrificed — drinking from it grants visions of a time when the land was green.  
+3. The Dying Dune — A massive sand dune shaped like a hyena’s head is slowly collapsing — gnolls believe if it vanishes, the world will starve.  
+4. Sand-Flesh — Gnolls who eat the dust of a cursed ruin gain temporary skin as hard as baked clay — but lose the ability to weep.  
+5. The Last Rain — A gnoll must carry a jar of their own blood to the highest dune and pour it out during a storm — if the rain turns red, the gods smile.  
+6. Cursed Well — A well that only fills with the tears of the dying — gnolls drink from it to commune with the spirits of the drought-stricken dead.
+
+6. The God-That-Eats-The-World  
+1. The Silent Offering — Every year, the pack must bury a living child of a rival tribe deep in the desert — if the earth does not swallow them whole, the god is angry.  
+2. Teeth of the Devourer — Gnolls file their fangs into jagged, curved spikes — each tooth represents a soul they’ve consumed.  
+3. The Maw-Gate — A stone archway shaped like a gaping throat — any gnoll who walks through it must leave behind a body part (ear, finger, eye) as tribute.  
+4. Dream-Sacrifice — A gnoll who dreams of the Devourer must carve its face into their chest with obsidian knives — survivors become prophets.  
+5. The Last Bite — The chieftain must consume the heart of a captured priest of a rival god — if they vomit it back, the god rejects them.  
+6. The Awakening — Legends say when the last star vanishes, the Devourer will rise — gnolls now hunt to collect 1000 souls to “feed it to sleep”… or to wake it.
+
+===== Things =====
+
+1. Bone & Tooth Artifacts  
+1. Skull-Drum of Laughterless Rites: A hollowed jackal skull stretched with dried hyena hide; when beaten, it mimics a dying man’s gasp, summoning carrion spirits.  
+2. Fang Dagger of the First Kill: A serrated blade forged from the tooth of a gnoll patriarch; whispers hunger when near blood.  
+3. Rib-Cage Lantern: A human ribcage wired open, holding a flickering green flame that only burns over unburied corpses.  
+4. Ancestor Mandible Mask: Worn during mourning feasts; lets the wearer speak one phrase from a dead kin once per moon.  
+5. Thigh-Bone Flute: Plays a haunting melody that attracts starving hyenas—or lost souls wandering the dunes.  
+6. Spine-Tally Beads: A necklace of vertebrae strung on sinew; each bead represents a consumed enemy, granting strength when gnawed.
+
+2. Desert Survival Gear  
+1. Sand-Slither Goggles: Wraparound lenses made from polished scarab shells; see heat ripples as living serpents, revealing hidden oases.  
+2. Dune-Skitter Cloak: Patchwork of lizard and jackal pelts; grants silent movement across loose sand, leaving no tracks after sundown.  
+3. Canteen of Coagulated Dew: A bladder lined with black moss; collects morning mist, but drinks taste of old blood.  
+4. Sun-Split Compass: A cracked obsidian disc with glowing cracks pointing toward the nearest source of water—or decay.  
+5. Burrower’s Hook: Iron claw attached to braided hyena tendon; dig through sand like a scorpion, or scale crumbling cliffs.  
+6. Whisper-Vial of Dust: Shaking it produces a low howl that mimics wind—perfect for masking movement or luring the curious.
+
+3. Ritual & Fetish Objects  
+1. Ashen Hearth Totem: Charred crocodile femur stuck in sand; if fed burnt offerings, dreams reveal tomorrow’s kill.  
+2. Pelt of the Laughing God: Striped hyena fur stitched with golden thread; worn during raids, induces uncontrollable, fearless laughter.  
+3. Carrion Chalice: Hollowed baboon skull filled with fermented locust brew; drinking it grants visions of recent deaths nearby.  
+4. Blood-Scribe Reeds: Thin bones dipped in hemlock ink; writing with them causes pain but ensures messages are remembered forever.  
+5. Spirit Snare Net: Woven from umbilical cords and thorn-vines; traps ghosts of the unburied for interrogation.  
+6. Mask of the Seven Howls: Clay mask with seven mouths; chanting through each summons a different ancestral curse.
+
+4. Weapons of the Hunt & Feast  
+1. Ripper Javelin: Barbed spear tipped with fossilized shark tooth; embeds deep and tears free when yanked, causing bleeding wounds.  
+2. Gnash-Hook Axe: Double-headed weapon: one side cleaves, the other grinds bone into powder for ritual paste.  
+3. Choke Lasso of the Silent Kill: Braided entrails coated in paralytic sap; strangling a victim renders them mute in the afterlife.  
+4. Sunderstaff: A gnarled acacia club studded with teeth; strikes echo with phantom hyena laughter, demoralizing foes.  
+5. Feast Cleaver: Heavy butcher’s blade with a gut-groove channel; drains blood into a pouch for later consumption.  
+6. Dread Drumshield: Round buckler with a taut drumhead back; banging it causes enemies to flinch as if struck by sound.
+
+5. MacGuffins of the Bleeding Sands  
+1. The Black Scarab Egg: Petrified beetle the size of a fist; hatches every century to devour a king’s soul.  
+2. Tongue of the Buried Sphinx: Mummified lion-tongue wrapped in hieroglyphed linen; speaks one truth per decade, then demands a life.  
+3. Sunken Obelisk Shard: Glows at dusk; points to a forgotten necropolis where the first gnolls were born of jackals and storm.  
+4. Veil of the Moon-Eater: Translucent cloth woven from spider-silk and shadow; conceals entire warbands under starlight.  
+5. Heartstone of the Drought King: A pulsing red geode; holds back famine when buried, but sings with the voices of the starved.  
+6. Scroll of the Last Feast: Papyrus written in bile; prophesies the end of all flesh—and who will eat whom in the final hour.
+
+6. Cursed & Corrupted Relics  
+1. Hunger Crown: Circlet of fused finger bones; grants endless stamina, but wearer must consume raw meat daily or waste away.  
+2. Eyes of the Starved Prophet: Dried gazelle eyes threaded on wire; grant foresight, but the user slowly forgets their own name.  
+3. Cloak of Molting Flesh: Shed snake skin stitched with rotting fur; disguise as any humanoid, but shed real skin each time.  
+4. Well of False Water: Miniature sand-filled sarcophagus; pour liquid in, draw out double—but it’s always tainted with madness.  
+5. Belly Drum of the Devoured: Small drum made from a child’s stomach; playing it summons the ghost of what you last ate… alive.  
+6. The Laugh That Wasn’t Yours: A glass vial containing a swirling gray vapor; inhale it to laugh uncontrollably and fearlessly… but the laugh belongs to a demon now following you home.
+
+===== Places =====
+
+1. The Bone Pyramids of Ula’khar  
+1. The Howling Apex – A summit where gnoll shamans howl at the red moon to summon spirits of famine; bones tremble as the dead whisper through teeth.  
+2. Chamber of the Hollow Crown – A burial vault where the petrified king-gnoll sits on a throne of femurs, wearing a crown of iron and lion claws; his jaw still chatters in prophecy.  
+3. The Blood Sluice – A carved channel down the pyramid’s side that once carried sacrificial blood into underground cisterns now home to blind eels.  
+4. Skull Hive – Thousands of human skulls stacked into honeycomb patterns; each contains a nesting scarab or a sleeping jackal-wasp swarm.  
+5. Pillars of the Laughing Dead – Six towering columns carved with grinning hyena faces; those who pass beneath hear echoes of their own death-laughter.  
+6. The Breath of Flesh – A fissure at the pyramid base that exhales hot, corpse-scented wind; rumored to be the nostril of a buried god-beast.
+
+2. The Sunken Caravan Necropolis  
+1. The Wheel Altar – A massive, rusted wagon wheel embedded in stone, stained black with old blood; used for offerings to Doro’maga, the Gnollish God of Rot.  
+2. Silk Tomb of the Merchant Queen – A silk-lined tomb preserved by dry air; her mummified form wears gold rings on every finger, each inscribed with a forgotten curse.  
+3. The Sand Vulture Roost – A cluster of giant vultures nested in the crook of an upturned cart; they mimic gnoll speech and hoard shiny trinkets.  
+4. Whisper Gallery – A tunnel where the wind howls through gaps in metal, sounding like pleading voices; some claim it replays the last words of the caravan’s doomed crew.  
+5. The Spice Vault – A sealed chest filled with powdered saffron, myrrh, and something darker—inhaling it causes visions of feasting on celestial flesh.  
+6. The Jackal Pit – A deep hole lined with spikes, used to trap rival tribes; now home to a pack of feral hyenas that speak in broken gnoll tongue.
+
+3. The Temple of Cracked Jaws  
+
+1. Crocodile Gate – A colossal doorway shaped like an open crocodile mouth; the jaws are studded with impaled heads that twitch when the wind blows.  
+2. The Feast Hall of Broken Teeth – A pillared chamber where gnolls gather to gnaw on marrow and chant songs of devouring kings; the floor is paved with cracked teeth.  
+3. Altar of the Black Tongue – A stone slab slick with grease and ash; sacrifices are bound here and fed alive to the sacred hyena-priest, whose tongue was cut out and replaced with obsidian.  
+4. The Whispering Pools – Underground cisterns where the water reflects not your face, but your corpse days after death. Drinking grants one nightmare truth.  
+5. Gallery of the Fallen Gods – Statues of forgotten deities lie toppled and defaced; their eyes have been pried out and replaced with gnoll fetishes made of dung and bone.  
+6. The Belly Crypt – A narrow tunnel leading into the statue of a recumbent crocodile-god; inside lies a nest of gnoll pups sucking on mummified breasts of a stolen queen.
+
+4. The Dunebone Warrens  
+
+1. Spine Bridge – A natural arch of vertebrae spanning a chasm; only the bravest cross, as ghostly ribs snap downward at midnight to snatch the unwary.  
+2. The Gall Bladder Cavern – A pulsating sac filled with thick, luminous bile; alchemists seek it to brew madness elixirs, but gnolls bathe in it to gain night vision.  
+3. Rib Cage Arena – A vast chamber where gnolls fight captives amidst curved bones; the walls absorb screams and replay them during thunderstorms.  
+4. Heart Vault – A hollow thorax chamber containing a stone heart that beats once per hour; touching it reveals a memory not your own.  
+5. Tooth Maze – A passage lined with enormous serrated teeth that slowly shift position; traps intruders in endless loops unless they offer a drop of blood to each tooth.  
+6. The Final Maw – A cavern mouth said to lead to the beast’s stomach—a pitch-black void where sounds echo backward and time slows.
+
+5. The Oasis of Thirsting Skulls  
+
+1. Well of the Seven Sisters – A circular well lined with child-sized skulls; drawing water requires singing a lullaby in Old Gnollic or waking the drowned sisters.  
+2. The Hungry Palms – Trees whose roots writhe like fingers; they drag corpses beneath the sand and excrete a narcotic sap favored by gnoll mystics.  
+3. Mirror Pool – A still sheet of water that shows visitors not as they are, but as emaciated, ravenous wretches—gnolls see themselves as gods.  
+4. The Shifting Shoreline – The edge of the oasis moves nightly; what was solid ground may become quicksand filled with grasping hands by dawn.  
+5. Camp of the Dust Widows – Ghostly figures in tattered veils wander the fringes, feeding on grief; they whisper names of the dead to lure travelers into the dunes.  
+6. The First Bite Stone – A flat rock stained brown where the first gnoll is said to have eaten human flesh; kneeling upon it awakens primal hunger for three days.
+
+6. The Sky-Spire of Khar’zul  
+
+1. Cage of the Wind-Eaten – Hanging baskets contain mummified gnoll chieftains; their jaws flap in the wind, uttering fragmented battle cries.  
+2. The Ascent of Claws – A spiral path up the spire lined with sharpened stakes; only those who climb barefoot and bleeding are allowed to speak in council.  
+3. Star Map of the Devouring Constellation – A ceiling painted with hyena-headed stars; aligns once a century to reveal the location of a buried necropolis.  
+4. The Thunder Nest – A platform where gnolls keep storm-eagles trained to snatch fleeing enemies; feathers crackle with static even on clear days.  
+5. Hall of Echoed Feasts – A hollow chamber where past banquets replay as spectral events; stepping into the light invites you to join… and never leave.  
+6. The Sky-Burial Chute – A vertical shaft dropping 200 feet into a pit of acid ants; used to dispose of traitors—or deliver sacrifices to the earth-maw below.
+
+===== Foes =====
+
+1. Bone-Eaters  
+1. Skullcrusher Gnoll – Wields a maul fused with petrified femurs; howls before shattering armor.  
+2. Gnawer Scout – Emaciated, loping gnoll with filed teeth; carries a pouch of stolen finger bones for tracking.  
+3. Carrion Crawler Rider – Mounted on a giant, scarred desert centipede; attacks with spiked whips and venomous spittle.  
+4. Grave-Tongue Shaman – Wears a necklace of mummified tongues; speaks only in the voices of the dead.  
+5. Ash-Coated Marauder – Body smeared in sacred ash from pyre-fields; immune to fire, eyes glow like embers.  
+6. Bone-Singer Butcher – Twists ribs and spines into flutes that inflict madness on those who hear their shrieking hymns.
+
+2. Jackal Riders  
+1. Jackal Chieftain – Rides a massive black jackal with golden eyes; throws cursed throwing axes that return like boomerangs.  
+2. Dust-Stalker Pack – Three gnolls mounted on lean, wiry jackals that kick up blinding sand clouds.  
+3. Moon-Fanged Rider – Wears a silver-moon amulet; mounts howl under moonlight, gaining supernatural speed.  
+4. Jackal Skinner – Drags a flayed jackal pelt behind as a banner; skin shifts to mimic surroundings.  
+5. Scent-Hound Wrangler – Commands six snarling jackal pups that swarm and hamstring foes.  
+6. Desert Reaver – Jackal-mounted raider draped in stolen caravan silks; dual-wields scimitars stained with dried blood.
+
+3. Scarab-Sworn  
+1. Scarab-Burrower – Infested with living scarabs that pour from mouth and eye sockets; explodes into swarming insects when slain.  
+2. Amulet-Bearer – Clad in beetle-shell armor; channels ancient curses through a glowing scarab talisman.  
+3. Dust-Scarab Handler – Carries a brass cage of iridescent beetles that burrow into living flesh to lay eggs.  
+4. Chitin-Bound Warrior – Armor fused with hardened scarab carapace; emits a deafening chittering when enraged.  
+5. Sun-Scarab Devotee – Basks in daylight to harden skin like obsidian; blind at night but senses heat signatures.  
+6. Scarab-Speaker Acolyte – Channels swarm-intelligence through ritual chants; shares senses with nearby scarabs.
+
+4. Mummy-Haunters  
+1. Tomb-Raider Gnoll – Wears bandages looted from pharaohs; wields a crook-and-flail stolen from a royal sarcophagus.  
+2. Grave-Wight Stalker – Skin mummified by desert wind; leaves no footprints, reeks of myrrh and decay.  
+3. Sarcophagus Guard – Hauls a shattered granite slab as a shield; growls ancient burial oaths in a dead tongue.  
+4. Necro-Sniffer – Nose slit open to better smell lingering death-essence; tracks undead as eagerly as fresh corpses.  
+5. Funerary Mask-Bearer – Face concealed behind a golden death mask etched with protective hieroglyphs; immune to fear.  
+6. Anubis-Mocker – Wears a crude jackal-headed helm made from desecrated temple relics; mimics divine judgment with cruel glee.
+
+5. Oasis Reavers  
+1. Bloodwell Drinker – Stalks near oases; carries a waterskin filled with stolen blood instead of water.  
+2. Palm-Spear Hunter – Crafts deadly spears from blackened palm wood; tips coated in paralytic frog venom.  
+3. Mirage-Caller – Drags a mirror-polished shield that projects illusory pools of water to lure travelers.  
+4. Date-Vine Strangler – Wraps victims in dried, razor-edged date fronds that constrict like serpents.  
+5. Salt-Crusted Raider – Body crusted in dried lake salt; leaves trails of blinding crystals when charging.  
+6. Crocodile-Tooth Berserker – Tusks replaced with embedded crocodile teeth; froths at the mouth when bloodied.
+
+6. Sun-Cursed  
+1. Blisterback Gnoll – Skin peeling from sunscald; oozes caustic fluid that burns on contact.  
+2. Heat-Haze Stalker – Shimmering mirage aura makes attacks pass through unless struck with cold iron.  
+3. Sun-Blast Zealot – Channels solar fury through a polished obsidian disc; casts searing light rays from eyes.  
+4. Dust-Storm Dervish – Spins wildly with hooked sickles, kicking up localized sand devils.  
+5. Solar Maw – Jaw unhinges like a hyena’s, capable of swallowing small weapons—or hands—whole.  
+6. Ember-Eyed Howler – Screams that ignite dry grass; eyes glow like hot coals in darkness.
+
+===== Sides =====
+
+1. Bone-Eaters of the Crimson Wastes  
+1. Skull-Priest Khem’Rak – Wears a necklace of 108 pharaoh skulls; chants curses that rot flesh from bone.  
+2. The Carrion Choir – A warband that sings dirges to summon swarms of flesh-eating scarabs before battle.  
+3. Grave-Tusk Raiders – Ride armored hyenas with ivory-tipped lances; specialize in desecrating royal tombs.  
+4. Ash-Maw Butchers – Cook enemies alive in clay ovens, then grind their bones into ritual flour.  
+5. Dust-Sister Huntresses – Veiled female gnolls who track prey by tasting windborne dust for blood traces.  
+6. The Hollow King – A mummified gnoll warlord entombed alive; now returns each new moon to lead raids from his bone chariot.  
+
+2. Jackal-Judges of the Obsidian Delta  
+1. The Weighing Tribunal – Judges who devour the hearts of the accused; if deemed “light,” the soul is fed to sacred crocodiles.  
+2. Scribes of the Scarab Codex – Carve laws into living prisoners’ skin using enchanted beetles that etch glowing hieroglyphs.  
+3. River-Reaper Dredgers – Patrol the delta in papyrus skiffs, dragging drowned corpses to build floating bone shrines.  
+4. The Gilded Maw – A decadent noble caste that wears masks of beaten gold and feasts on spiced mummy-flesh.  
+5. Sand-Sworn Inquisitors – Blindfolded enforcers who “see” guilt through scent; execute liars by burying them up to the neck at high tide.  
+6. Crocodile-Back Legion – Elite warriors bonded to giant, armor-plated crocodiles; ride them into flooded cities.  
+
+3. Sun-Scorched Nomads of the Shattered Steppes  
+1. Whispering Dune-Stalkers – Camouflage themselves in bleached pelts; ambush caravans by tunneling beneath the sand.  
+2. The Sun-Drunk Prophet – A mad seer who drinks molten glass and speaks in prophetic screams that blister listeners’ ears.  
+3. Bone-Wind Drums – War drums made from hollowed mammoth femurs; their beats summon sandstorms that flay skin.  
+4. Oasis-Reavers – Poison watering holes with hyena venom, then pick off desperate travelers from canyon ledges.  
+5. Scavenger-Priests of Anub’Zhar – Worship a jackal-headed god of decay; mummify fallen foes as “offerings” to stave off famine.  
+6. Dust-Dancer Marauders – Perform frenzied war dances that kick up blinding clouds; attack while foes are disoriented.  
+
+4. Necropolis Cult of the Black Pyramid  
+1. The Maw of Duat – A living dungeon beneath the pyramid; its “walls” are fused corpses that hunger for fresh flesh.  
+2. Carrion-Scribes – Preserve history by tattooing chronicles onto the flayed skins of scholars and kings.  
+3. Pyramid-Guardian Golems – Animated statues of obsidian and bone, fueled by the screams of trapped souls.  
+4. The Feast of Empty Bellies – A monthly ritual where gnolls starve for days, then gorge on a single sacrificed slave to “honor scarcity.”  
+5. Shadow-Snatchers – Assassins who steal victims’ shadows, leaving them as pale, emotionless husks.  
+6. High Cannibal of the Void – A high priest who consumes only his own regurgitated meals, claiming it grants visions of the afterlife.  
+
+5. Salt-Flats Scavenger Clans  
+1. Brine-Boil Butchers – Preserve meat by slow-cooking it in cauldrons of boiling saltwater; trade rations for weapons.  
+2. The Glass-Eyed – Gnolls blinded by salt-crusted eyes; navigate by echolocation clicks and the taste of blood on the wind.  
+3. Salt-Maw Raiders – Wear armor crusted with razor-sharp salt crystals; wounds they inflict never heal cleanly.  
+4. Mirage-Weavers – Shamans who create illusory oases to lure travelers into quicksand pits lined with teeth.  
+5. The Crusted King – A chieftain encased in a shifting shell of salt and bone; speaks only through cracks in his armor.  
+6. Salt-Flats Grave-Robbers – Specialize in looting ancient burial mounds, melting corpses down for salt and marrow-grease.  
+
+6. River-Revenant Tribes of the Silt Serpent  
+1. Drowned Choir – Gnolls who drowned in the river and returned; their lungs filled with silt, they speak in wet, gurgling hymns.  
+2. Mud-Maw Nesters – Build homes from compacted corpse-mud; their children hatch from clay eggs buried in graveyards.  
+3. Silt-Serpent Riders – Tame giant eel-like beasts that swim through flooded ruins; hunt with barbed bone harpoons.  
+4. The River-Mother’s Womb – A cult that sacrifices prisoners to a sentient whirlpool; retrieves “blessed” bones from its depths.  
+5. Flood-Warriors – Attack during seasonal floods, using reed boats to board rooftops and drag families into the current.  
+6. Silt-Scribes – Record history by pressing dead enemies’ faces into wet clay; their archives are walls of screaming visages.  
+
+===== Twists =====
+
+1. The Bone-Crowned Kings  
+1. The gnoll chieftain isn’t a beast — he’s a mummified pharaoh reanimated by a cursed scarab hive nesting in his ribcage. His jaw moves when he speaks, but his eyes are hollow sockets filled with swarming beetles.  
+2. The “royal tomb” the gnolls guard is actually a living sarcophagus that feeds on the memories of the dead — and it’s starting to remember your party.  
+3. The gnolls don’t eat the dead out of hunger — they’re preserving souls to feed a dying god buried beneath their city. Each corpse is a battery.  
+4. The gnoll shamans wear crowns made of interwoven human spines — each vertebra contains the whispered last words of a slain hero. One speaks your name.  
+5. A gnoll child was born with golden fur and human eyes — the prophesied “Bridge-Born,” destined to either resurrect the Old Kingdom… or devour its last god.  
+6. The gnolls’ war drums are made from stretched human skin — play one, and you hear the victim’s final scream in your mind… and they beg you to join them.
+
+2. The Sand-Scribed Prophecies  
+1. The gnolls’ sacred texts aren’t written — they’re etched into the flesh of living prisoners, who slowly forget their own names as the glyphs grow.  
+2. A sandstorm reveals ancient hieroglyphs only visible at dusk — they depict your party’s deaths, but the final panel is blank… and changing.  
+3. Every time a gnoll dies, their corpse rearranges itself into a new symbol on the desert floor — forming a map to a tomb that shouldn’t exist.  
+4. The gnoll oracle is a blind hyena-woman who sees the future by licking the blood of dying enemies — her tongue is covered in floating, glowing runes.  
+5. The prophecy says “When the moon bleeds black, the Bone-Queen will rise.” The moon isn’t bleeding — it’s the gnolls’ eyes that are turning black.  
+6. The “prophecy” was written by a long-dead human priestess — and she’s still alive, trapped inside the skull of the first gnoll king, whispering through their dreams.
+
+3. The Feast of the Forgotten  
+1. The gnolls don’t bury their dead — they wear them. The chieftain’s cloak is stitched from 100 faces, all still twitching when the wind blows.  
+2. Eating a corpse grants the gnoll a fragment of the dead’s skill — a warrior’s strength, a mage’s memory… but also their final terror.  
+3. A gnoll who eats a paladin begins glowing with holy light — and is slowly turning into a saintly hyena, revered by the tribe as a living relic.  
+4. The “feast” is a ritual: each member must consume a piece of someone they loved. The gnoll who refuses… becomes the next meal.  
+5. The bones left behind after a feast reconstruct themselves into ghostly figures that follow the tribe — silent, watching, waiting to reclaim their flesh.  
+6. The gnolls are starving because the souls of the dead they consume are fleeing — the afterlife has been locked shut by a higher power.
+
+4. The Whispering Dunes  
+1. The desert doesn’t just hide tombs — it swallows time. Walk too long in the dunes, and you return to find your party has aged 20 years… or never left.  
+2. The wind carries voices of the dead — but only those the gnolls ate. One voice is your dead mentor, begging you to kill the chieftain before he eats your soul.  
+3. The sand beneath the gnoll city is made of ground-up bones and ash from a thousand forgotten civilizations — and it’s hungry.  
+4. A dune shifts every night to reveal a new tomb entrance — each leads to a different version of your party’s past, where you made a different choice.  
+5. The gnolls believe the desert is the skin of a slumbering god — and their rituals are designed to keep it dreaming. If they stop… it wakes.  
+6. When you sleep in the desert, you dream in gnoll. You wake speaking their language… and your shadow no longer matches your body.
+
+5. The Cult of the Hollow Moon  
+1. The gnolls worship a god who never existed — it’s a mirror that reflects the darkest desire of whoever looks into it. The chieftain sees himself as a king. You? You see a throne of skulls.  
+2. The “moon” they revere is not celestial — it’s a floating, decaying head of a fallen deity, suspended in the sky, weeping black ichor that turns to sand when it hits the ground.  
+3. Every full moon, the gnolls shed their fur and become human — but they forget they were ever gnolls. They weep, beg for mercy… then hunt their own children at dawn.  
+4. The cult’s high priestess is a human woman who swapped her soul with a gnoll queen centuries ago — she’s been living as a beast to escape her past sins.  
+5. The gnolls’ sacred chant isn’t in their language — it’s the last prayer of every soul they’ve devoured. Recite it backward, and the dead rise… as gnolls.  
+6. The moon doesn’t rise — it descends. And when it touches the earth, the gnolls dissolve into smoke… and the desert blooms with black lotuses made of bone.
+
+6. The Bloodline of the First Gnoll  
+1. The first gnoll wasn’t cursed — he was the first human to willingly eat his god. His bloodline still carries the divine rot.  
+2. One of your party members is a descendant of the First Gnoll — their blood turns to sand when they lie. The gnolls recognize it… and kneel.  
+3. The gnoll king’s heart is made of solidified regret — it beats only when someone confesses a sin they’ve never told another soul.  
+4. To become a true gnoll shaman, you must kill and consume your own sibling — and carry their skull as a mask until your face fuses to it.  
+5. The gnolls’ howl isn’t a sound — it’s a spell that unravels the listener’s identity. Those who hear it too often forget their own names… and become gnolls.  
+6. The original gnoll wasn’t created by a curse — he was the first human to choose savagery over civilization. His soul is split into six pieces… and one lives inside each of your party members.
+
+===== Rides =====
+
+1. Desert-Adapted Mounts  
+1. Boneback Jackal-Rider – A lean, sinewy canid bred for endurance; its spine is studded with ancestral bone charms that rattle as it runs.  
+2. Carrionstrider Vulture – Flightless but swift, this featherless avian has taloned forelimbs and a hooked beak; trained to scavenge while carrying riders.  
+3. Sun-Scarred Crocback – Armored Nile crocodile with a howdah lashed to its spine; slow on land but terrifying in river ambushes.  
+4. Dusthowl Kudu – A massive spiral-horned antelope whose hooves kick up blinding sand clouds; its hide is etched with clan glyphs.  
+5. Ashmane Hyenar – A hyena-lion hybrid with a mane of charred bristles; bred from sacred beasts and fed only on ritual-offered carrion.  
+6. Graveworm Camel – A two-humped camel whose humps pulse with preserved spirits; it bleeds black ichor when wounded and never drinks water—only bloodwine.
+
+2. Battle Chariots & War Carts  
+1. Skull-Rein Chariot – Pulled by twin jackals, this chariot’s frame is woven from enemy jawbones and sinew; rattles like a death rattle at full speed.  
+2. Scavenger’s Claw-Wagon – A spiked war cart with forward-facing bone rams; used to gore and drag foes into scavenging pits.  
+3. Anubis-Drawn Deathbarge – Not a ship, but a ritual chariot pulled by four black-furred hyenas; used to ferry high-ranking GZT to battle or burial rites.  
+4. Silt-Skimmer War-Sled – A low, flat sled on bone runners; ideal for dune slopes and dry riverbeds, mounted with bone javelin racks.  
+5. Carrion Cart of the Feast-Mother – A mobile butcher-wagon where fallen foes are dismembered mid-battle; wheels are rimmed with teeth.  
+6. Sandstorm Chariot – Wrapped in tattered burial shrouds that billow like storm clouds; its axle grinds powdered bone into blinding dust.
+
+3. River & Oasis Vessels  
+
+1. Papyrus Revenant Barge – A flat-bottomed boat woven from sacred papyrus and lashed with mummified reeds; said to whisper ancestral warnings.  
+2. Bone-Hull Skiff – Constructed from the ribs and pelvises of great beasts; floats unnaturally high and silent on black water.  
+3. Crocodile-Prow Felucca – A sailboat with a crocodile-head prow that snaps shut when enemies near; crewed by silent, masked GZT rowers.  
+4. Mire-Stalker Raft – A hexagonal platform of interlocked skulls and driftwood; glides over swamp and quicksand alike.  
+5. Funerary Lotus Skiff – Painted with lotus blossoms and eye-of-horus motifs; used to ferry the honored dead—but repurposed for spies and scouts.  
+6. Blood-Oar Galley – Each oar is carved from a warrior’s femur; rowers chant dirges that calm river spirits and confuse pursuers.
+
+4. Pack Beasts & Supply Carriers  
+1. Dune-Weaver Scarab – A horse-sized dung beetle trained to roll massive supply spheres made of packed sand, bone meal, and dried meat.  
+2. Grave-Mule – A hulking, stoic quadruped with patchwork hide stitched from burial cloths; never spooks, even amidst battlefield carnage.  
+3. Bone-Burden Hyrax – Small but mighty; travels in trains of twenty, each carrying a spine-rack laden with ancestral relics or rations.  
+4. Sun-Saddle Oryx – Used for long-range resupply; its horns are hollowed to carry water or ritual incense.  
+5. Ash-Carrier Jackal Pack – Not ridden, but trained to drag sleds of scavenged armor, weapons, and corpse-fuel through war camps.  
+6. Marrow-Back Tortoise – A massive desert tortoise whose shell is hollowed into a mobile larder; stores preserved organs and fermented blood.
+
+5. Aerial & Unusual Conveyances  
+1. Bone-Kite Glider – A ritual kite made of stretched hide and scavenged ribs; launched from dunes to scout or drop bone-spears.  
+2. Spirit-Vulture Harness – Not a true mount—GZT shamans bind minor death spirits into giant vultures for short “rides” of 1–2 minutes.  
+3. Sand-Drake Saddle – A domesticated juvenile sand wyrm (serpentine, legless) that burrows just beneath the surface; riders cling to dorsal spines.  
+4. Ancestral Wind-Barge – A hovering disc of petrified wood and bone, levitated by trapped ancestral wails; unstable and rarely used.  
+5. Carrion Balloon – A hot-air balloon inflated with methane from rotting carcasses; crew basket is woven from entrails.  
+6. Dust-Djinn Cart – A tiny, self-propelled cart animated by a bound minor djinn of decay; it rolls where no beast would tread.
+
+6. Ritual & Status Conveyances  
+1. Throne-Back Jackal – A massive, blind jackal bred to carry the War-Chieftain; its eyes are replaced with polished obsidian orbs.  
+2. Bone-Carriage of the Feast-Lord – A palanquin made entirely of interlocked femurs; borne by six penitent GZT on all fours, mimicking beasts.  
+3. Maw Chariot – A rolling altar pulled by chained captives; its base is a giant hyena skull with wheels made from molars.  
+4. Sacrificial Sled – Used in rites of passage; initiates are dragged across hot sand while clutching relics of the dead.  
+5. Anubis Litter – A curtained platform shaped like a jackal god’s head; reserved for high priests communing with the dead.  
+6. Corpse-Wagon of the Final March – Used only during the Rite of the Last Howl; carries the dying or dishonored toward the Great Scavenging Mound.
+
+===== Folk =====
+
+1. Bone Speakers  
+1. Grave-Tongue Seers – Whisper to skulls to divine omens from the dead’s last meals.  
+2. Rattlebone Scribes – Etch prophecies onto knuckle-bones and rib-tablets using marrow-ink.  
+3. Carrion Cantors – Chant dirges that summon spectral hyenas from burial grounds.  
+4. Skull-Binders – Craft enchanted headdresses from the crania of fallen shamans.  
+5. Ash-Mouth Interpreters – Inhale funeral pyre smoke to receive visions of the departed.  
+6. Flesh-Memorists – Preserve clan histories by ritually consuming the brains of the honored dead.
+
+2. Dust Stalkers  
+1. Sunblind Runners – Navigate by scent and echo, eyes veiled beneath ochre cloth.  
+2. Dune-Howlers – Lure prey into ambush with mimicry of dying beasts.  
+3. Bone-Gnaw Scouts – Survive on marrow and dew, reading trails in cracked earth.  
+4. Salt-Trail Wardens – Patrol ancient caravan routes, exacting tribute in teeth and tales.  
+5. Mirage Dancers – Use desert heat and rhythmic movement to disorient enemies.  
+6. Silt-Speakers – Sense underground water by listening to shifting sands.
+
+3. Scar-Kin Clans  
+1. Ridgebacks – Bear jagged spinal scars earned in duels beneath the Blood Moon.  
+2. Gash-Brothers – Swear oaths in blood, their faces mapped with loyalty-cuts.  
+3. Throat-Slit Maidens – Female duelists who silence rivals with a single precise slash.  
+4. Ashen Maws – Warriors who ritually burn their lips to prove pain-endurance.  
+5. Bone-Clutch Elders – Clan leaders who carry the femurs of their first kills as scepters.  
+6. Scar-Weavers – Tattoosmiths who etch battle chronicles into living flesh.
+
+4. Ashen Maw Cult  
+1. Gut-Singers – Hum ancestral hymns while preparing ritual feasts of the fallen.  
+2. Rind-Eaters – Consume only skin and sinew to inherit resilience and cunning.  
+3. Marrow Monks – Meditate within ossuaries, sipping bone broth for enlightenment.  
+4. Grave-Brewers – Ferment funeral meats into intoxicating, truth-revealing stews.  
+5. Flesh-Scribes – Record sacred laws on cured enemy hides with blood-quill.  
+6. Hollow-Bellied Ascetics – Fast for days, then devour entire corpses in ecstatic rites.
+
+5. Sand-Scribes & Cartographers  
+1. Dust-Weavers – Map trade routes and battlefields in colored sands within sacred circles.  
+2. Echo-Calligraphers – Memorize entire genealogies through rhythmic chant and drum.  
+3. Clay-Scribes – Press clan sigils into sun-baked tablets using tooth and claw.  
+4. Star-Counters – Navigate and time rituals by the shifting desert constellations.  
+5. Bone-Archivists – Store laws and lineages in hollowed femurs sealed with wax and blood.  
+6. Sand-Vow Keepers – Bind oaths by mixing saliva with desert grit, forming unbreakable covenants.
+
+6. Gilded Jackals  
+1. Tomb-Tongued Brokers – Trade in funerary relics, cursed treasures, and ancestral ghosts.  
+2. Veil-Wearing Usurers – Lend gold at rates paid in teeth, memories, or firstborn howls.  
+3. Scent-Blind Perfumers – Craft poisons and pheromones from embalming spices.  
+4. Masked Auctioneers – Host black markets beneath moonlit dunes, selling secrets and slaves.  
+5. Coffer-Kings – Rule crumbling necropolises, taxing scavengers who dig in royal graves.  
+6. Silk-Muzzled Diplomats – Negotiate with outsiders while concealing their hyena jaws behind golden veils.
+
+===== Magic =====
+
+1. BONE-SPEAKERS’ BLESSINGS  
+1. Howl of the Ancestors – Your voice carries the echoes of dead kin; once per day, speak with the spirits of the recently slain to learn their final moments.  
+2. Gnaw-Blessed Teeth – Your jaws grow unnaturally strong; gain advantage on bite attacks and can chew through bone as if it were bread.  
+3. Carrion Grace – You move silently through fields of corpses, leaving no scent or sound. Undead ignore you unless provoked.  
+4. Laughing Vigor – When you cackle in battle, your wounds seal slightly; regain 1d4 HP whenever you reduce a foe to 0 HP.  
+5. Scavenger’s Third Eye – You can smell magic items within 60 feet, especially those tainted by death or decay.  
+6. Blood-Crusted Tongue – You can lick a fresh wound to taste its cause; learn how a creature died or what poison afflicts it.  
+
+2. SCORCHED-TOTEM CURSES  
+1. Maw of Regret – Your hunger consumes your memories; each time you eat humanoid flesh, forget one cherished memory forever.  
+2. Laughter That Blinds – Those who hear your manic cackle must succeed on a WIS save or be blinded by tears of mirth for 1 round.  
+3. Rot-Walker’s Stench – Your body emits the stink of the grave; all social checks with non-undead creatures have disadvantage.  
+4. Carrion Compulsion – At dusk, you must consume something dead. If you refuse, suffer 2d6 psychic damage and gain exhaustion.  
+5. Shadowed Pack-Mind – You cannot be alone; if separated from allies for more than an hour, you begin hallucinating hyena spirits.  
+6. Bone-Hunger – You must chew on bone every night or your bones grow brittle (disadvantage on STR saves and checks).  
+
+3. HYENA-HEART SPELLS  
+1. Rending Chorus – Cast as a bonus action; up to three allies within 30 ft can make a bite or claw attack with +2 damage this turn.  
+2. Scavenge the Slain – Touch a corpse; instantly learn one spell or ability it knew, usable once before it fades like smoke.  
+3. Laughing Mirage – Create illusory duplicates of yourself that cackle and dart about, granting you half-cover and distracting foes.  
+4. Gnollish Pack-Tactics – For 1 minute, you and all allies within 20 ft gain +10 ft movement and can Dash as a bonus action.  
+5. Bone Trumpet Call – Blow into a hollowed femur to summon 1d4+1 skeletal hyenas from nearby earth for 1 hour.  
+6. Fever-Howl – Emit a piercing cry that causes all enemies within 15 ft to make a CON save or gain vulnerability to slashing damage for 1 round.  
+
+4. RELICS OF THE SUN-SCORCHED DEN  
+1. Skull-Grin Fetish – A necklace of interlocking jawbones. Once per day, reroll a failed attack or damage roll involving teeth or bone.  
+2. Hide of the Fallen Alpha – A patchwork cloak of scarred hyena pelts. Grants +1 AC and resistance to necrotic damage.  
+3. Cursed Gizzard Stone – A smooth black stone swallowed by a cannibal gnoll warlock. Grants advantage on saves vs. fear, but causes nightmares.  
+4. Bonefire Lantern – Burns with ghostly blue flame fueled by powdered bone. Illuminates invisible undead within its 30-ft radius.  
+5. Mask of Sekhmet’s Wrath – A ritual mask of jackal-gnoll hybrid design. Wearer gains +2 to Intimidation but cannot speak plainly—only growl or howl.  
+6. The Ever-Hunger Canteen – Appears full of blood, but drinking from it only deepens thirst. However, grants 1 extra Hit Die per long rest.  
+
+5. GEASES OF THE BONE PROPHETS  
+1. Never Eat Alone – You must share your kill with another gnoll or suffer 2d10 necrotic damage.  
+2. Laugh at Death – You must cackle when an ally or enemy dies nearby, or lose the ability to cast spells until your next long rest.  
+3. Hunt What Bleeds First – If you see fresh blood in combat, you must attack the bleeding creature next turn or become paralyzed with shame.  
+4. Bury No Bones – You may not inter remains; all corpses must be left for scavengers. Breaking this causes your own bones to ache for a week.  
+5. Speak Only in Riddles at Night – From dusk to dawn, you cannot answer directly—only in metaphor, song, or laughter.  
+6. Wear Your Shame – Any scar you receive must remain visible; covering it nullifies all gnollish racial traits until uncovered.  
+
+6. ECHOES OF THE GREAT FEAST (RITUAL MAGIC)  
+1. The Feast of Hollow Vengeance – By consuming the heart of a traitor under a waning moon, curse their bloodline with bad luck for 7 generations.  
+2. Dance of the Bone Rain – Perform a frenzied dance atop a burial ground at midnight; summon a storm of spectral femurs that deal 3d6 bludgeoning damage.  
+3. Rite of the Laughing Maw – Sacrifice a sentient creature while chanting; all gnolls within 1 mile gain temporary hit points equal to the victim’s level.  
+4. Carrion Baptism – Anoint a non-gnoll in rotting entrails; they gain gnollish traits for one night but risk becoming a feral ghoul at dawn.  
+5. Howl That Wakes the Dunes – Echoes across the desert for miles, awakening ancient buried horrors—but also revealing hidden tombs.  
+6. The Last Laugh Pact – Make a bargain with a hyena-headed death spirit: gain one powerful boon now, but your soul fuels its next feast.  
+
+===== Vibes =====
+
+1. SCARS & MARKINGS  
+1. Salt-rimed ritual scars – Glint white in the sun, rubbed with sacred ash to honor ancestors devoured.  
+2. Glowing ochre tattoos – Swirl in patterns mimicking hyena tracks under moonlight; fade if the wearer refuses carrion.  
+3. Pierced ear flaps – Adorned with bone beads from foes they’ve eaten; more beads = higher status.  
+4. Charcoal smears – Applied before hunts, said to blind spirits of the soon-to-be-dead.  
+5. Bite-mark brands – Self-inflicted during rites of passage; healed with mud from sacred watering holes.  
+6. Dried blood war-veils – Crusted over snouts during raids; never washed off until a kill is made.
+
+2. CLOTHING & ADORNMENT  
+1. Shrouds of mummified enemy skin – Tanned and stitched into cloaks, whispering faintly in the wind.  
+2. Loincloths of lion pelt – Worn only by alphas; stitched with sinew from their first kill.  
+3. Necklaces of cracked teeth – Human and beast alike; rattle like dice when they laugh.  
+4. Bracelets of river-clay rings – Hardened in funeral pyres, worn to “taste” the dead through the skin.  
+5. Masks of stretched drumhide – Worn during death-feasts; painted with the faces of devoured heroes.  
+6. Belts of knotted intestines – Dried and oiled; hold bone daggers and pouches of grave-dust.
+
+3. WEAPONS & TOOLS  
+1. Jawbone cleavers – Huge hyena mandibles edged with obsidian shards, still twitching with residual hunger.  
+2. Bone-bladed scythes – Carved from the femurs of giant beasts, used to harvest corpses in battlefields.  
+3. Skull-rattle flails – Filled with pebbles and teeth; the sound mimics feeding hyenas to frighten prey.  
+4. Hide-wrapped throwing clubs – Infused with grave-mold spores; cause wounds to fester with spectral rot.  
+5. Rib-splinter daggers – Sharp as regret; used to carve names of the dead into bone tablets.  
+6. Ancestor-stave spears – Hafted with femurs of elders; whisper tactical advice during hunts.
+
+4. HABITAT & TERRITORY  
+1. Bone-dune camps – Shifting mounds of shattered skeletons, rearranged with each moon cycle.  
+2. Cairns of cracked skulls – Mark sacred feeding grounds; trespassers are added to the pile.  
+3. Blood-mud huts – Walls mixed with ash, marrow, and rainwater; smell faintly of iron and decay.  
+4. Carrion trees – Dead acacias hung with rotting trophies: hands, scalps, and still-beating hearts in jars.  
+5. Salt-crusted altar pits – Where the dead are ritually dismembered; the ground permanently stained rust-red.  
+6. Howling wind-chimes – Made from hollowed vertebrae; sing dirges when the pack is near.
+
+5. RITUALS & BEHAVIORS  
+1. Feast-Laughter – They cackle while eating the dead, believing joy helps the soul pass into their ancestors’ bellies.  
+2. Moon-Gnawing – Gnolls bite the air during eclipses to “consume” the darkness and renew their hunger.  
+3. Bone-Reading – Cast knucklebones onto hides to divine the tastiest targets for raids.  
+4. Death-Dance – A frenzied stomp performed around fresh corpses; mimics the spasms of dying prey.  
+5. Silent Howl Pact – New members fast for three days, then devour a still-warm enemy without sound.  
+6. Ash-Baptism – Cubs are rolled in funeral pyre ash; those who sneeze are deemed “blessed by the Laughing Maw.”
+
+6. MATERIALS & CRAFT  
+1. Marrow-glue – Thick, sticky paste made from boiled bones; binds weapons and hides alike.  
+2. Gut-string – Dried sinew used for bowstrings and snares; hums a low growl when taut.  
+3. Carrion-ink – Made from fermented blood and beetle shells; writes contracts that bind souls.  
+4. Grave-clay – Slick black mud from burial mounds; used to mold ritual masks that dream for their wearers.  
+5. Sun-baked bone plates – Used as bowls and shields; etched with the names of those eaten from them.  
+6. Hyena-fat lanterns – Rendered fat burns green and smells of iron; said to reveal spirits of the half-digested.
+
+===== Plot =====
+
+### 1. CALL TO HUNGER (Inciting Incident / Catalyst)  
+1. [GNOLL PACK] smells the rot of [ANCIENT CORPSE] rising from [FORBIDDEN BURIAL GROUND], demanding consumption.  
+2. [ALPHA] receives a dream from [LAUGHING ANCESTOR] demanding the devouring of [ENEMY CHAMPION] before the next blood moon.  
+3. [OUTCAST GNOLL] discovers [TABOO RELIC] buried in [SCAVENGED RUIN], awakening the hunger of a forgotten god.  
+4. [PACK TERRITORY] is defiled by [INTRUDERS] who burn [SACRED CARRION], provoking a blood-oath of vengeance.  
+5. [STARVING DEN] sends [YOUNG HUNTER] to steal [GRAVE-OFFERING] from [ENEMY NECROPOLIS] to stave off ancestral wrath.  
+6. [BONE ORACLE] prophesies that [KEY GNOLL] must consume [LIVING HERO] to prevent the “Great Hunger”—a curse of eternal emptiness.
+
+### 2. TRAIL OF TEETH (Rising Action / Quest Begins)  
+1. [GNOLL SQUAD] must cross [ASHEN DESERT] before their hunger fades, guided only by [WHISPERING SKULL COMPASS].  
+2. [BETA WARRIOR] undergoes [RITE OF GNAWING]—eating their own tail—to earn leadership of the hunt party.  
+3. [PACK] allies with [CROCODILE CULT] by trading [FRESH KIDNEY] for passage through [DROWNED TOMB CITY].  
+4. [TRUSTED SCOUT] is revealed to be feeding intel to [HYBRID BEAST-SPIES] of the [SAND WITCH-QUEEN].  
+5. [GNOLL SEERS] interpret omens in [SHATTERED SPLEEN], revealing that [TARGET] hides within [FLESH-MAZE DUNGEON].  
+6. [HEROIC OUTCAST] must devour [POISONED CORPSE] to prove loyalty or be cast into the [PIT OF UNMOURNED DEAD].
+
+
+### 3. FEAST OR FAMINE (Midpoint / Point of No Return)  
+1. [GNOLL HERO] devours [FALLEN ALLY] to absorb their memories—only to learn they were secretly [SPIRIT OF BETRAYAL].  
+2. [PACK] consumes [CORRUPTED SACRIFICE] and gains power—but now hungers for [INNOCENT VILLAGE].  
+3. [ALPHA] is ritually eaten by [CHALLENGER] in [CIRCLE OF BONES], but their spirit clings to [ANCESTRAL TOOTH AMULET].  
+4. [KEY GNOLL] learns the [TARGET] is their still-living [PARENT], preserved by [DEATHLESS CURSE].  
+5. [GNOLL SPIRIT-GUIDE] is devoured by [SHADOW HYENA], severing the pack’s link to the ancestor realm.  
+6. [HERO] eats from the [GOD-CARCASS]—gaining divine insight but becoming hunted by [CELESTIAL CLEANSERS].
+
+
+### 4. LAUGHTER IN THE DARK (Falling Action / Crisis)  
+1. [PACK] is ambushed at [BLOOD WATERING HOLE] by [REVENANT CORPSES] of those they devoured without proper rites.  
+2. [TRUSTED ALLY] betrays [GNOLL HERO] by stealing [DEVOURED MEMORY-STONE] and fleeing to [ENEMY FORTRESS].  
+3. [ANCESTORS] withdraw their blessing—[GNOLL RITES] now produce only bile and madness.  
+4. [GNOLL HERO] begins transforming into [HYENA TOTEM BEAST], losing speech but gaining primal hunger-sense.  
+5. [LAST DEN] is overrun by [SCARAB SWARM] sent by [PHARAOH OF EMPTY TOMBS] to punish “unholy consumption.”  
+6. [HERO] must choose: devour [INNOCENT CHILD] to regain ancestral favor… or starve their soul forever.
+
+
+### 5. THE FINAL GNAW (Climax / Ultimate Confrontation)  
+1. [GNOLL HERO] devours [ANCIENT HYENA GOD] in [SKY BURIAL ZIGGURAT], becoming a new hunger-deity.  
+2. [HERO] offers themselves to be eaten by [PACK] so their memories can guide the final assault on [DEATH-PHARAOH].  
+3. [ALPHA] and [BETA] duel atop [MOUNTAIN OF BONES], winner consuming the loser to unite the fractured clans.  
+4. [GNOLL PACK] performs the [RITUAL OF TOTAL CONSUMPTION], eating every corpse in [ENEMY CAPITAL] to erase its legacy.  
+5. [HERO] forces [CORRUPT PRIEST] to devour their own lies—literally—by feeding them pages of [FALSE SCRIPTURE].  
+6. [OUTCAST] consumes the [SILENT VOID] at the heart of [GOD’S GRAVE], becoming the Mouth That Ends All Hunger.
+
+
+### 6. ASHES AND LAUGHTER (Resolution / New Order)  
+1. [SURVIVING GNOLLS] build a [SHRINE OF DIGESTED MEMORIES] from the teeth of the fallen, where ancestors whisper new prophecies.  
+2. [NEW ALPHA] leads the pack into [DESERT EXILE], seeking a land where hunger is law and death is feast.  
+3. [HERO’S NAME] is carved into [EVER-BURNING BONE], recited during every meal so they are never forgotten.  
+4. [GNOLL TRIBE] adopts [FORMER ENEMY] as a “Sacred Un-Eaten”—a living reminder of mercy’s cost.  
+5. [ANCESTOR SPIRITS] return—but now demand the consumption of [LIVING TRUTHS], not just corpses.  
+6. [PACK] laughs around a fire made of [BURNING TOMB DOORS], knowing the next hunt has already begun in their dreams.
+
+
+

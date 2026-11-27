@@ -1,0 +1,653 @@
+====== Dune ======
+
+The Dune series by Frank Herbert
+
+===== Roles =====
+
+### 1. Political & Noble Figures
+1. Emperor – Padishah
+2. Great House Duke/Duchess – e.g., Atreides, Harkonnen
+3. Bene Gesserit-trained Princess – e.g., Irulan
+4. Landsraad Representative
+5. CHOAM Director
+6. Spacing Guild Ambassador
+
+### 2. Warriors & Fighters
+1. Fremen Naib – Tribal Leader-Warrior
+2. Sardaukar – Imperial Elite Soldier
+3. Fedaykin – Fremen Death Commandos
+4. Swordmaster of Ginaz – Trained Duelist
+5. Harkonnen Beast Rabban – Brutal Enforcer
+6. House Atreides Warmaster – e.g., Gurney Halleck
+
+### 3. Religious & Mystical Figures
+1. Kwisatz Haderach – Prophetic Superbeing
+2. Fremen Sayyadina – Holy Woman
+3. Bene Gesserit Reverend Mother
+4. Tleilaxu Face Dancer – Shapeshifting Spy
+5. Preacher – Post-Paul Wanderer
+6. Missionaria Protectiva Agent – Bene Gesserit Manipulator
+
+### 4. Advisors & Mentors
+1. Mentat – Human Computer
+2. Suk Doctor – Imperial Physician
+3. Bene Gesserit Truthsayer
+4. Duncan Idaho – Ghola Advisor
+5. Thufir Hawat – Master of Assassins
+6. Fremen Shadout – Wisdom-Keeper
+
+### 5. Outcasts & Rebels
+1. Desert Fremen Outcast
+2. Tleilaxu Renegade
+3. Heretic Preacher – Post-God Emperor
+4. Smuggler – e.g., Esmar Tuek
+5. Bene Tleilax Rebellious Scribe
+6. Exiled Bene Gesserit Sister
+
+### 6. Specialists & Craftsmen
+1. Fremen Watermaster – Stilltent Expert
+2. Ixian Technologist – Machine Philosopher
+3. Spice Miner – Arrakeen Worker
+4. Sandworm Rider – Later-Books Dune
+5. Artisan – E.g., Fremen Crysknife Maker
+6. Herald of the Change – Imperial Propagandist
+
+===== Ties =====
+
+### 1. Blood & Dynasty
+1. Atreides Father-Son (Leto/Paul) – Strained by duty and prophecy
+2. Harkonnen Uncle-Nephew (Baron/Feyd) – Manipulative grooming
+3. Corrino Sisterhood (Irulan/Wensicia) – Royal rivalry masked in courtesy
+4. Fremen Mother-Daughter (Chani/Leto II’s sisters) – Survival vs. destiny
+5. Bene Gesserit Breeding Lineage – Calculated chosen bloodlines
+6. Tleilaxu Master-Ghola – Creator and created, bound by programming
+
+### 2. Mentorship & Training
+1. Thufir Hawat & Paul – Mentat tutor and reluctant pupil
+2. Gurney Halleck & Paul – Warrior-poet and his young duke
+3. Reverend Mother Gaius Helen & Jessica – Love hidden beneath doctrine
+4. Stilgar & Muad’Dib – Fremen Naib to messiah, loyalty turned unease
+5. Duncan Idaho & Leto II – Eternal swordmaster to God Emperor
+6. Bene Tleilax Master & Face Dancer – Puppeteer and hollow puppet
+
+### 3. Loyalty & Service
+1. Fedaykin to Muad’Dib – Fanatical devotion beyond reason
+2. Sardaukar to Emperor – Brutal efficiency without question
+3. Mentat to House – Human computer bound by logic and honor
+4. Suk Doctor to Oath – First, do no harm vs. Imperial corruption
+5. Spacing Guild Navigator to Profit – Obligation to commerce over morals
+6. Slave to Harkonnen – Broken bodies, silent hatred
+
+### 4. Love & Obsession
+1. Paul & Chani – Passionate, doomed by prophecy
+2. Jessica & Leto – Political marriage turned genuine love
+3. Feyd-Rautha & Power – Narcissistic hunger for the throne
+4. Alia & Duncan (Ghola) – Twisted longing across lifetimes
+5. Baron Harkonnen & Cruelty – Perverse joy in domination
+6. Leto II & Hwi Noree – The Tyrant’s only human connection
+
+### 5. Rivalry & Betrayal
+1. Atreides vs. Harkonnen – Generational blood feud
+2. Paul vs. Guild – Emperor vs. those who fear his control
+3. Bene Gesserit vs. Tleilaxu – Secret war over genetic dominion
+4. Fremen vs. Imperial Ecologists – Natives vs. terraforming outsiders
+5. Duncan vs. His Own Gholas – Identity crisis across resurrections
+6. Leto II vs. Ixians – God Emperor vs. rebellious technocrats
+
+### 6. Cosmic & Abstract Bonds
+1. Paul & the Voice of Ancestors – Whispered past lives in his skull
+2. Leto II & the Sandworm – Symbiotic prison of flesh and power
+3. Navigator & Spice – Addiction as transcendence
+4. Bene Gesserit & Other Memory – Chain of lives carried in the mind
+5. The Golden Path & Humanity – A tyrant’s burden to save the species
+6. Arrakis & Its Prophets – Planet that breeds and devours messiahs
+
+===== Needs =====
+
+### 1. Survival & Basic Necessities
+1. Water on Arrakis – Fremen obsession, currency of life
+2. Spice (Melange) – Addiction, longevity, and galactic commerce
+3. Shelter from Worms – Cave networks, stilltents, and rock barriers
+4. Protection from Harkonnens – Armor, shields, and guerrilla tactics
+5. Escape from Sardaukar – Smugglers’ routes and bribes
+6. Cure for Spice Withdrawal – Tleilaxu substitutes or death
+
+### 2. Political & Military Dominance
+1. Control of Arrakis – Key to the Imperium’s economy
+2. Destruction of House Atreides/Harkonnen – Feud-driven vengeance
+3. Throne of the Padishah Emperor – Ultimate secular power
+4. CHOAM Directorship – Monopoly over trade and wealth
+5. Sardaukar Supremacy – Fear as the Emperor’s enforcement
+6. Landsraad Manipulation – Alliances and betrayals in the Great Houses
+
+### 3. Religious & Prophetic Visions
+1. Kwisatz Haderach Creation – Bene Gesserit breeding program
+2. Fremen Mahdi Prophecy – Manufactured messianic belief
+3. Golden Path – Leto II’s tyrannical survival plan for humanity
+4. Missionaria Protectiva – BG’s “sowing” of myths for control
+5. Tleilaxu Godhood – Genetic mastery to transcend humanity
+6. Pre-Science Fanaticism – Anti-machine zealotry post-Jihad
+
+### 4. Personal & Psychological Desires
+1. Paul’s Revenge – Against Harkonnens for Leto’s death
+2. Jessica’s Redemption – For disobeying the BG by bearing a son
+3. Baron’s Gluttony – Power, cruelty, and sensual excess
+4. Alia’s Sanity – Escape from ancestral voices in her mind
+5. Duncan’s Identity – Ghola struggling with past-life memories
+6. Chani’s Love vs. Duty – Paul’s consort vs. Fremen warrior
+
+### 5. Scientific & Technological Progress
+1. Ixian Machines – Pushing limits of Butlerian prohibitions
+2. Tleilaxu Gholas – Perfecting resurrection and cloning
+3. Spacing Guild Navigation – Spice-fueled foldspace mastery
+4. Prana-Bindu Training – BG’s bodily and mental control
+5. Ecological Terraforming – Fremen dream of a green Arrakis
+6. No-Chamber Invisibility – Hiding from prescient vision
+
+### 6. Existential & Species-Level Agendas
+1. Humanity’s Survival – Scattering to avoid stagnation
+2. Bene Gesserit Long Game – Control over human evolution
+3. Leto II’s Tyranny – Painful growth through oppression
+4. Tleilaxu Ascendancy – Replacing humanity with their design
+5. Post-Scattering Reunification – The unknown future beyond
+6. Escape from Prescience – Freedom from deterministic futures
+
+===== Things =====
+
+### 1. Weapons of War
+1. Crysknife – Sacred Fremen blade made from worm tooth
+2. Holtzman Shield – Personal force field that deflects fast attacks
+3. Lasgun – Energy weapon – deadly when hitting shields
+4. Maula Pistol – Fremen spring-loaded projectile gun
+5. Sardaukar Issue Blade – Serrated ceremonial combat knife
+6. Gom Jabbar – Poison needle for Bene Gesserit tests
+
+### 2. Tools & Survival Gear
+1. Stillsuit – Full-body suit that recycles moisture
+2. Thumper – Fremen device to summon sandworms
+3. Ornithopter – Dragonfly-inspired aircraft
+4. Glowglobe – Ixian anti-gravity light source
+5. Snooper – Radiation and poison detector
+6. Sand Compass – Fremen navigational tool
+
+### 3. Mystical & Prophetic Objects
+1. Water of Life – Poisonous Fremen psychedelic
+2. Orange Catholic Bible – Religious text of the Imperium
+3. Muad’Dib’s Sietch Tapestry – Fremen messiah iconography
+4. Leto II’s Sandworm Skin – Preserved relic of the God Emperor
+5. Other Memory Crystals – Bene Gesserit ancestral storage
+6. Tleilaxu Shere – Sacred geometric artifact
+
+### 4. Political & Economic MacGuffins
+1. Spice Melange – The most valuable substance in the universe
+2. CHOAM Shares – Galactic trade consortium stock
+3. Imperial Seal – Symbol of the Padishah Emperor’s authority
+4. Bene Gesserit Breeding Records – Secret genetic archives
+5. Harkonnen Slave Tokens – Brass chips used as currency
+6. Landsraad Charter – Document of Great Houses’ rights
+
+### 5. Ships & Vehicles
+1. Heighliner – Guild’s massive foldspace transport ship
+2. Atreides Frigate – Warship with hawk crest insignia
+3. Carryall – Large aircraft for spice mining transport
+4. Harkonnen Patrol Cutter – Agile attack ship
+5. Fremen Sandskiff – Wind-powered desert sled
+6. No-Ship – Vessel invisible to prescience
+
+### 6. Forbidden & Experimental Tech
+1. Axlotl Tank – Tleilaxu organic cloning vat
+2. Ixian Navigation Machine – AI-like device – heresy
+3. Stone Burner – Devastating nuclear-like weapon
+4. T-Probe – Mind-invasion interrogation tool
+5. Suspensor Chair – Anti-gravity throne – Baron’s favorite
+6. Ghola Vat – Tleilaxu resurrection chamber
+
+===== Places =====
+
+### 1. Desert Power
+1. Sietch Tabr - Primary Fremen stronghold – Paul's base
+2. Arrakeen - Planetary capital – imperial palace
+3. Carthag - Harkonnen industrial hell-city
+4. The Deep Desert - Where worms go to die
+5. Plastic Basin - Failed terraforming experiment
+6. Shield Wall - Natural rock formation – later destroyed
+
+### 2. Imperial Centers
+1. Kaitain - Jeweled throne world
+2. Salusa Secundus - Sardaukar training planet
+3. Ginaz - Swordmaster archipelago
+4. Tleilax - Walled geneticist cities
+5. Ix - Underground machine world
+6. Ecaz - Artistic rainforest planet
+
+### 3. Hidden & Sacred Spaces
+1. Reverend Mother's Cave - BG testing grotto
+2. Jacurutu - Fountain Fremen myth-place
+3. Sareer - Leto II's artificial desert
+4. Temple - Bene Gesserit secret school
+5. The Deathstill - Fremen water-reclamation chamber
+6. Idaho's Tomb - Ghola resurrection site
+
+### 4. Military Installations
+1. Harkonnen Keep - Giedi Prime fortress
+2. Atreides Garrison - Caladan sea castle
+3. Sardaukar Orbital - Floating barracks
+4. Guild Security Zone - Heighliner control nexus
+5. Tleilaxu Axlotl Facility - Cloning womb-vault
+6. Spice Guard Redoubt - Desert observation post
+
+### 5. Ruins & Dead Places
+1. Old Gap - Abandoned spice trench
+2. Bela Tegeuse - Radiation-scarred ruin
+3. Corrin Memorial - Jihad battlefield
+4. Rakis Wastes - Post-Leto II desert
+5. Hagga Basin - Salt pan with bones
+6. The Scattering - Unknown reaches
+
+### 6. Cosmic & Abstract
+1. The Scattering - Galactic diaspora frontier
+2. Guild Transit Void - Foldspace non-place
+3. Other Memory - Ancestral psychic space
+4. Golden Path - Temporal destiny corridor
+5. The Divided God - Leto's consciousness fragments
+6. Arrakis Prime - Original worm planet myth
+
+===== Foes =====
+
+### 1. Human Warriors
+1. Sardaukar - Emperor’s terror-troops – white uniforms, black helmets
+2. Fedaykin - Fremen death commandos – blue-within-blue eyes
+3. Harkonnen Bashar - Rabban’s elite enforcers – flame insignia
+4. Ginaz Swordmaster - Perfect-blade duelists – neuro-muscle trained
+5. Tleilaxu Fiend - Genetically augmented assassin – pupilless eyes
+6. Atreides House Guard - Hawk-crest loyalists – veterans of Caladan
+
+### 2. Biological Threats
+1. Sandworm (Shai-Hulud) - 400m desert god – spice-sensitive
+2. Sandtrout Swarm - Worm larvae – water-sealing, suffocating
+3. Laza Tigers - Giedi Prime fighting beasts – chain-fed
+4. Carrion Beetles - Harkonnen torture insects – metal-shelled
+5. Spice Mutant - Guild navigator prototype – floating in tank
+6. Axlotl Horror - Failed Tleilaxu experiment – flesh-puppet
+
+### 3. Mechanized Forces
+1. Harkonnen Hunter-Seeker - Remote assassination drone – needle-tipped
+2. Ixian Combat Mech - Legal walking weapon – no AI
+3. Ornithopter Gunship - Twin-lasgun attack craft – dragonfly profile
+4. Suspensor Artillery - Floating plasma cannon – Baron’s siege weapon
+5. CHOAM Security Bot - Patrol automaton – Jihad-era relic
+6. Stone Burner Platform - Nuclear-analogue delivery system
+
+### 4. Enhanced Humans
+1. Ghola Assassin - Resurrected killer – prime-condition body
+2. Mentat Death Planner - Tactical savant – sapho-stained lips
+3. Face Dancer Infiltrator - Perfect mimic – no original form
+4. Berserker Fremen - Spice-overdosed warrior – foaming mouth
+5. Suk Torturer - Hypnotic-oath breaker – medical precision
+6. Bene Gesserit War Witch - Nerve-strike specialist – whispering voice
+
+### 5. Environmental Hazards
+1. Coriolis Storm - 700kph sand hurricane – metal-stripping
+2. Plague Fog - Tleilaxu bioweapon – melts stillsuit filters
+3. Shield Fire - Lasgun-shield detonation – atomic-scale blast
+4. Salt Quicksand - Arrakis sink-dunes – suffocate in minutes
+5. Spice Blow - Underground melange eruption – attracts worms
+6. Hajr Line Cutter - Buried monofilament traps – leg-severing
+
+### 6. Elite Units
+1. Imperial Truthsayer Cadre - Emperor’s psychic interrogators
+2. Duncan Ghola Squad - Idaho clones – different combat specializations
+3. Bene Tleilax Master - Shape-shifting warlord – hidden among minions
+4. Guild Sanction Team - Navigator-enforced justice – gravity weapons
+5. Reverend Mother War Circle - BG tactical coven – shared other-memory
+6. Harkonnen Painmaster - Feyd’s gladiator-trainers – electro-flails
+
+===== Sides =====
+
+### 1. Great Houses of the Landsraad
+1. House Atreides - Hawk-sigil idealists – military/justice focus
+2. House Harkonnen - Griffin-banner sadists – brutality/industry
+3. House Corrino - Golden Lion throne – imperial dynasty
+4. House Ecaz - Artistic diplomats – psychotropic weaponry
+5. House Vernius - Ixian exiles – techno-exiles
+6. House Richese - Optics/rival to Ix – subtle machines
+
+### 2. Power Institutions
+1. Spacing Guild - Foldspace monopolists – mutant navigators
+2. CHOAM - Universal trade cartel – profit above all
+3. Landsraad - Great House parliament – balance of power
+4. Imperial Court - Kaitain's political theater – intrigue center
+5. Suk Medical School - Elite doctors – conditioned against harm
+6. Ginaz Swordmasters - Mercenary duelists – neuro-trained
+
+### 3. Secret Societies
+1. Bene Gesserit - Breeding program witches – missionaria protectiva
+2. Bene Tleilax - Genetic manipulators – face dancer masters
+3. Mentat Order - Human computers – logic disciples
+4. Cult of Shai-Hulud - Fremen extremist splinter – worm worship
+5. Orthodox Qizarate - Fremen priest caste – Muad'Dib dogma
+6. Ixian Underground - Techno-heretics – hidden AIs
+
+### 4. Military Forces
+1. Sardaukar - Imperial terror troops – Salusa hardened
+2. Fedaykin - Fremen fanatics – desert guerilla elite
+3. Harkonnen Beast Rabban's Legion - Slave-soldiers – shock troops
+4. Atreides House Guard - Caladan marines – hawk loyalty
+5. Guild Security - Heighliner enforcers – gravity weapons
+6. Tleilaxu Death Commandos - Ghola suicide squads
+
+### 5. Outcasts & Rebels
+1. Fremen Smugglers - Desert black market – water traders
+2. Diaspora Scattered - Post-Leto II exiles – beyond known space
+3. Heretic Preachers - Anti-God Emperor cults
+4. Bene Gesserit Lost Ones - Rogue sisters – wild talents
+5. Tleilaxu Exiles - Genetically impure outcasts
+6. Jihad Survivors - Anti-machine luddite remnants
+
+### 6. Special Interest Groups
+1. Spice Miners Union - Arrakis workers – water beggars
+2. Dune Ecologists - Terraforming scientists – Imperial hire
+3. Ghola Rights Movement - Clone liberationists
+4. Museum Fremen - Urbanized desert nostalgiaists
+5. Fish Speaker Remnants - Leto II's female army holdouts
+6. Rakis Pilgrims - Worm-worshipping tourists
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. Mentat Calculates Your Death - Cold logic demands your removal
+2. Face Dancer Replacement - Someone in the circle isn’t who they claim
+3. Suk Doctor Breaks Oath - Healing hands now wield poison
+4. Fremen Naib Withholds Water - Survival trumps tribal oaths
+5. Ghola Memories Awaken - Past-life vendettas resurface violently
+6. Bene Gesserit Test Was Sabotage - Initiation rite was an assassination attempt
+
+### 2. Secrets Exposed
+1. Spice Addiction Visible - Blue-in-blue eyes manifest at worst moment
+2. Hidden Tleilaxu Clone Vat Found - You’re someone’s expendable replica
+3. Harkonnen Bloodline Revealed - The Baron’s genes flow in a hero
+4. Illegal Ixian Tech Discovered - “Tool” is actually a thinking machine
+5. Guild Navigator Sees You - Your future is now a commodity
+6. Other Memory Ancestor Takes Over - BG player’s body hijacked
+
+### 3. Environmental Catastrophes
+1. Shield Triggers Worm Frenzy - Entire sietch now under siege
+2. Spice Blow Erupts - Melange geyser attracts EVERY worm
+3. Still Tent Ruptures - Precious water reserves evaporating
+4. Coriolis Storm Hits - 500kph winds strip flesh from bone
+5. Harkonnen Poison Dust Deployed - Air turns to slow-acting acid
+6. Ecological Sabotage - Terraforming turns Arrakis into mudflats
+
+### 4. Power Shifts
+1. Emperor’s Sardaukar Arrive - “Inspection” means executions
+2. CHOAM Freezes Assets - All credits suddenly worthless
+3. New Kwisatz Haderach Claimant - Another prophet rises
+4. Guild Denies Transport - Planet becomes your prison
+5. Bene Gesserit Recall Orders - Sisters turn on each other
+6. Leto II’s Hoard Found - God Emperor’s secret cache uncovered
+
+### 5. Psychological Torments
+1. Prescient Vision of Your Death - But the context is missing
+2. T-Probe Mind Invasion - Your worst memory weaponized
+3. Spice Trance Loop - Reliving the same 5 minutes endlessly
+4. Gom Jabbar Test Extended - Pain box with no off switch
+5. Ancestral Voices Argue - Other Memory becomes cacophony
+6. Face Dancer Identity Crisis - “Which version of me is real?”
+
+### 6. Cosmic Ironies
+1. Golden Path Contradiction - Survival requires becoming the villain
+2. Sandworm Imprinting - Shai-Hulud thinks you’re its mate
+3. Time Skip from Foldspace - Arrive decades late to your own war
+4. Spice Mutation Manifests - Your body starts evolving uncontrollably
+5. The Scattering Returns - Exiles come back… changed
+6. Abomination’s Prophecy - Alia’s voice speaks through a child
+
+===== Ships =====
+
+### 1. Imperial & Noble Vehicles
+1. Atreides Hawk Fighter - Agile ornithopter with retractable wings
+2. Harkonnen Devastator - Armored assault carrier – flame cannons
+3. Corrino Golden Barge - Levitating palace with forcefield dome
+4. Ecazi Dream Yacht - Psychotropic resin hull – hallucinogenic fumes
+5. Ginaz Dueling Cutter - Single-pilot blade-shaped racer
+6. Tleilaxu Ambassador Pod - Bio-engineered living ship
+
+### 2. Guild & Commercial Transport
+1. Heighliner - Planet-sized foldspace transport – internal hangars
+2. CHOAM Freighter - Modular cargo sphere – spice containment
+3. Smuggler's Needle - Stealth hulled dart-ship – no thermal signature
+4. Water Trader Junk - Patchwork stillsuit-repair depot ship
+5. Medical Frigate - Suk Hospital in zero-G
+6. Spice Scout - Guild-certified melange prospector
+
+### 3. Fremen & Desert Mobility
+1. Sandskiff - Wind-powered worm-avoidance sled
+2. Thumper Bike - Vibration-chassis motorcycle – attracts worms
+3. Carryall - Heavy-lift salvage aircraft – mining operations
+4. Dust Chariot - Ceremonial rig for Naib processions
+5. Spice Harvester - Crawling factory – vulnerable to worms
+6. Sietch Elevator - Hidden rock shaft pulley system
+
+### 4. Warbirds & Combat Craft
+1. Sardaukar Drop Claw - Atmospheric reentry troop pod
+2. Ixian Gravity Bomber - Silent munitions deployment
+3. Bene Gesserit Stormbird - Stealth insertion glider
+4. Face Dancer Swarm Pod - Disintegrates into attack drones
+5. Mentat Tactical Command - Holo-projection battlesphere
+6. Ghola Gunship - Regenerating organic weapon mounts
+
+### 5. Exotic & Experimental
+1. No-Ship - Prescience-blind stealth vessel
+2. Axlotl Carrier - Womb-ship growing ghola soldiers
+3. Time-Compression Frigate - Guild prototype – ages crew
+4. Sandworm Rider Rig - Harnessed segment of Shai-Hulud
+5. Thinking Machine Probe - Jihad-era relic – forbidden AI
+6. Spice Trance Navigator - Living ship fused with navigator
+
+### 6. Creature Mounts
+1. Fremen Wormhook - Short-range desert surfboard
+2. Giedi Prime Laza Hound - Armored war-beast
+3. Caladan Seahawk - Messenger bird with camera eyes
+4. Imperial Procession Worm - Juvenile Shai-Hulud in chains
+5. Tleilaxu Flesh Steed - Regenerating bio-engineered horror
+6. Dune Mouse Messenger - Cyborg spy rodents
+
+===== Folk =====
+
+### 1. Human Factions
+1. Bene Gesserit - Shadow matriarchs of bloodlines and prophecy
+2. Mentats - Human computers bred for cold logic
+3. Suk Doctors - Imperial physicians bound by hypnotic oaths
+4. Bene Tleilax - Genetic manipulators with secret masters
+5. Spacing Guild - Foldspace navigators mutated by spice
+6. Sisterhood of Rossak - Precursors to BG with wild talents
+
+### 2. Human Ethnic/Cultural Groups
+1. Fremen - Desert-dwelling warriors of Arrakis
+2. Sardaukar - Emperor’s terror-troops from Salusa Secundus
+3. Ixians - Tech-heretics working in shielded cities
+4. Tleilaxu - Pious genetic alchemists in walled citadels
+5. Ecazi - Artistic aristocracy known for psychotropic crafts
+6. Ginaz - Swordmaster clans producing elite duelists
+
+### 3. Modified Humans
+1. Guild Navigators - Spice-mutated beings in gas chambers
+2. Face Dancers - Tleilaxu shapeshifters without true faces
+3. Gholas - Cloned resurrectees with buried memories
+4. T-Probe Victims - Mentat-agents brain-scrubbed into tools
+5. Spice Trance Seers - Fremen visionaries lost in time
+6. Axlotl Hybrids - Tleilaxu bio-constructs of unclear origin
+
+### 4. Post-Human & Transcendent
+1. Kwisatz Haderach - Male Bene Gesserit super-being
+2. God Emperor - Leto II’s sandworm hybrid tyranny
+3. The Scattered - Lost humanity beyond known space
+4. Oracle of Time - Paul’s prescient ghost in the desert
+5. Other Memory Avatars - Ancestral personalities in BG minds
+6. The Divided God - Leto II’s fragmented legacy entities
+
+### 5. Non-Human Intelligences
+1. Sandworms (Shai-Hulud) - Semi-sentient desert gods
+2. Sandtrout - Worm larvae with hive-like behavior
+3. Ixian Thinking Machines - Cunningly disguised as “tools”
+4. Tleilaxu Bio-Consciousness - Amalgamated mind-archives
+5. The Voices - Ancestral whispers in spice trances
+6. The Tyrant’s Web - Leto II’s distributed awareness
+
+### 6. Mythological/Unconfirmed
+1. The Great Mother - Fremen earth-goddess archetype
+2. Machine Demons - Butlerian Jihad boogeymen
+3. Golden Path Guardians - Rumored watchers in deep space
+4. The Silent Ones - Beings beyond the Scattering’s edge
+5. Abominable Ancestors - BG taboo memory-presences
+6. The Unborn - Tleilaxu-cloned “perfect beings” in stasis
+
+===== Planets =====
+
+### 1. Major Known Worlds
+1. Arrakis (Dune) – Desert planet, sole source of melange
+2. Caladan – Oceanic homeworld of House Atreides
+3. Giedi Prime – Industrialized hellscape of House Harkonnen
+4. Kaitain – Imperial throne world, jewel of the Corrino Empire
+5. Salusa Secundus – Brutal prison planet, Sardaukar training ground
+6. Ix – Underground tech-empire, home of forbidden machines
+
+### 2. Minor & Fringe Worlds
+1. Ecaz – Lush, artistic planet known for its psychedelic wood
+2. Tleilax – Secretive home of the Bene Tleilax, cloaked in deception
+3. Richese – Rival to Ix, masters of optics and subtle tech
+4. Rossak – Jungle world, origin of the Sorceresses – pre-Bene Gesserit
+5. Harmonthep – A world of islands, known for its anti-aging orchids
+6. Buzzell – Water planet, source of the addictive amal juice
+
+### 3. Space Stations & Orbital Sites
+1. Guild Heighliner – Massive foldspace carriers, cities in transit
+2. Synchronized Worlds – Artificial habitats for the Spacing Guild
+3. Tleilaxu Axlotl Stations – Floating wombs for ghola production
+4. Imperial Watchtower – Orbiting Kaitain, scanning for threats
+5. Harkonnen Skyhook – A brutal slave-processing dock
+6. Bene Gesserit Testing Orbital – Where acolytes face the Gom Jabbar
+
+### 4. Lost & Dead Worlds
+1. Corrin – Ancient battlefield of the Butlerian Jihad
+2. Chusuk – Once a musical paradise, now a radioactive ruin
+3. Bela Tegeuse – Abandoned after a failed terraforming attempt
+4. Theta Shao – A dead world, its atmosphere stripped by war
+5. IV Anbus – A failed colony, now only inhabited by scavengers
+6. Dan – A planet scoured clean by a Stone Burner
+
+### 5. Nebulae & Cosmic Phenomena
+1. The Scattering’s Edge – A vast, uncharted nebula where exiles flee
+2. The God Emperor’s Web – A network of folded space, said to be Leto II’s doing
+3. The Spice Veil – A melange-rich dust cloud near Arrakis
+4. The Void Where Thoughts Collide – A Guild-navigator myth
+5. The Storm Wall – A hyperspace turbulence zone, feared by pilots
+6. The Golden Path’s Echo – A shimmering anomaly, rumored to be Leto’s legacy
+
+### 6. Mythical & Prophetic Places
+1. The Desert of the Real – A Bene Gesserit vision-place
+2. The Sareer – The God Emperor’s artificial desert
+3. The Divided God’s Tomb – A shrine to Leto II’s remains
+4. The Oracle of Time – A hidden cave where Paul saw futures
+5. The Rakis Wastes – Post-apocalyptic ruins of Dune
+6. The Hidden Moon – A whispered Fremen legend
+
+===== Vibes =====
+
+### 1. Desert Survival & Fremen Life
+1. Stilltent condensation collectors – precious water dripping into catch-pockets
+2. Crysknife – milky-white, curved blade from sandworm tooth
+3. Stillsuit – stained, recycled sweat, faint odor of spice
+4. Sandwalk rhythm – mimicking natural dunes to avoid worms
+5. Spice coffee – thick, bitter, faintly blue-tinged
+6. Wind-etched rock – pitted surfaces from centuries of storms
+
+### 2. Imperial Opulence & Feudal Grandeur
+1. Gold-inlaid bull’s head – Harkonnen trophy
+2. Ecazian velvet – black with silver thread, worn by Atreides
+3. Sardaukar ceremonial daggers – serrated, blood-grooved
+4. Ixian glowglobes – hovering, adjustable light orbs
+5. Ornithopter wings – polished bronze, humming like insects
+6. CHOAM contract scrolls – parchment stamped with wax seals
+
+### 3. Mysticism & Ritual
+1. Burning melange incense – blue smoke coils in sacred caves
+2. Water rings – Fremen burial tokens clinking on cords
+3. Reverend Mother’s poisoned cup – blackened inside from the Water of Life
+4. Sand-painted prophecy circles – blown away by dawn winds
+5. Tleilaxu prayer drums – hollow, rhythmic in dark chambers
+6. Fremen death chant – You cannot hide, Muad’Dib…
+
+### 4. Technology & Ancient Relics
+1. Holtzman shield flicker – static buzz before disintegration
+2. Mentat’s stained lips – from sapho juice concentration
+3. Bene Tleilax axlotl tanks – glistening, fleshy, reeking of ammonia
+4. Hajr line-scribing tools – for mapping desert safe paths
+5. Ixian no-chamber – walls that refuse to be remembered
+6. Stone Burner residue – glassified craters, faintly glowing
+
+### 5. Natural Dune Phenomena
+1. Shai-Hulud’s breath – sulfur and spice before eruption
+2. Dawn’s dust haze – pink-gold light diffused by sand
+3. Salt pan cracks – etching hexagons underfoot
+4. Spice blow – a distant plume of ochre against the sky
+5. Sandtrout squelch – slippery, seeking moisture
+6. Moon-bathed dunes – silver-edged in Arrakis’ night
+
+### 6. Cultural Artifacts & Symbols
+1. Atreides hawk crest – embroidered on torn battle standards
+2. Fremen sandworm tooth amulet – worn for luck
+3. Bene Gesserit Gom Jabbar – silver needle hidden in sleeves
+4. Harkonnen griffin graffiti – scratched into slave quarters
+5. Imperial prison collar – hot to the touch, buzzing
+6. Muad’Dib’s desert mouse – stitched onto children’s robes
+
+===== Plot =====
+
+### 1. HOUSE ATREIDES’ FALL
+1. [LETO] is betrayed by [DOCTOR YUEH], losing [ARKHOLD WEAPONRY] to [HARKONNENS]
+2. [PAUL] and [JESSICA] flee into [ARRAKEEN DESERT], pursued by [SARDUKAR]
+3. [THUFIR HAWAT] is captured by [HARKONNENS], forced to serve as [WARMASTER]
+4. [GURNEY HALLECK] escapes [HARKONNEN AMBUSH], believing [PAUL] is dead
+5. [LADY JESSICA] consumes [WATER OF LIFE], awakening [REVEREND MOTHER POWERS]
+6. [STILGAR’S FEDAYKIN] test [PAUL] in [SIETCH], judging his [WORTHINESS]
+
+### 2. PAUL’S FREMEN ASCENSION
+1. [PAUL] takes the name [USUL], accepted by [FREMEN] as [MUAD’DIB]
+2. [CHANI] teaches [PAUL] the ways of [DESERT SURVIVAL], bonding over [WATER CEREMONY]
+3. [PAUL] survives [SPICE AGONY], unlocking [PRESCIENT VISIONS]
+4. [FREMEN] raid [HARKONNEN] spice harvesters, stealing [STILLSUITS]
+5. [JESSICA] becomes [SIETCH’S REVEREND MOTHER], altering [FREMEN RELIGION]
+6. [PAUL] challenges [JAMIS] to [TRIAL BY COMBAT], proving his [STRENGTH]
+
+### 3. THE JIHAD BEGINS
+1. [PAUL] unites [FREMEN TRIBES] under [PROPHECY], declaring [WAR AGAINST EMPEROR]
+2. [ALIA] is born with [FULL MEMORIES], terrifying [BENE GESSERIT]
+3. [FREMEN] sabotage [SPICE PRODUCTION], crippling [SPACING GUILD]
+4. [BARON HARKONNEN] is poisoned by [ALIA], avenging [LETO’S DEATH]
+5. [EMPEROR SHADDAM] arrives on [ARRAKIS], underestimating [PAUL’S ARMY]
+6. [PAUL] defeats [FEYD-RAUTHA] in [GLADIATOR DUEL], claiming [GOLDEN LION THRONE]
+
+### 4. GOD EMPEROR’S REIGN
+1. [LETO II] merges with [SANDTROUT], beginning [GOLDEN PATH]
+2. [DUNCAN IDAHO GHOLA] rebels against [LETO], questioning [TYRANNY]
+3. [SIONA] survives [DESERT TEST], proving [GENETIC INDEPENDENCE]
+4. [LETO] manipulates [IXIANS], banning [THINKING MACHINES]
+5. [HWI NOREE] is sent to [TEMPT LETO], disrupting [HIS PLANS]
+6. [LETO] is assassinated by [SIONA & DUNCAN], freeing [HUMANITY’S FUTURE]
+
+### 5. SCATTERING & RETURN
+1. [TLEILAXU] mass-produce [GHOLAS], reviving [DEAD HEROES]
+2. [BENE GESSERIT] hunt [SHARED MEMORY], seeking [KWIATZ HADERACH]
+3. [DUNCAN IDAHO] leads [REBELLION] against [HONORED MATRES]
+4. [SHEEANA] controls [SANDWORMS], escaping [TLEILAXU CAPTIVITY]
+5. [MILES TEG] awakens [SUPER-SPEED], escaping [HONORED MATRES]
+6. [OMNIUS] returns with [MACHINE ARMY], threatening [OLD EMPIRE]
+
+### 6. FINAL CONFLICT
+1. [DUNCAN] unites [BENE GESSERIT & FREMEN], forging [LAST ALLIANCE]
+2. [ERASMUS] betrays [OMNIUS], seeking [HUMANITY’S REDEMPTION]
+3. [SHEEANA] merges [SANDWORMS & AXOLOTL TANKS], creating [NEW LIFE]
+4. [PAUL’S GHOLA] sacrifices himself to [DESTROY LAST ENEMY], fulfilling [PROPHECY]
+5. [BENE GESSERIT] archive [FINAL LESSONS], preserving [HUMAN LEGACY]
+6. [ARRAKIS] is terraformed into [GREEN WORLD], ending [DESERT MYTHOS]

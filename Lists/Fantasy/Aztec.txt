@@ -1,0 +1,656 @@
+====== Aztec ======
+
+A Roleplaying Game about Aztec mythology and folk lore renamed and translated into western fantasy tropes, with Gods and Demons, Heros and Villians, Elves, Dwarves and orcs, Wizards and Princesses, smoldering romance, and swashbuckling adventure.
+
+===== Roles =====
+
+### 1. The Noble Houses (Highborn/Commanders)
+1. Sun-Crowned Prince
+2. Jaguar Knight Commander
+3. Feathered Serpent Diplomat
+4. Disgraced Blood-Exile
+5. Royal Tribute Collector
+6. Jade-Masked Inquisitor
+
+### 2. The Temple Sanctum (Spellcasters/Priests)
+1. Blood-Rite Sorcerer
+2. Obsidian Visionary
+3. Rain-Bringer Oracle
+4. Star-Map Astrologer
+5. Smoke-Mirror Warlock
+6. Butterfly Spirit-Medium
+
+### 3. The Wild Marches (Outcasts/Scouts)
+1. Eagle-Eye Marksman
+2. Jungle-Stalker Rogue
+3. Beast-Skin Shifter
+4. Poison-Dart Assassin
+5. Ruin-Hunter Nomad
+6. Sacred Grove Warden
+
+### 4. The Grand Market (Experts/Artisans)
+1. Master Feather-Worker
+2. Cacao Merchant Prince
+3. Glyph-Scribe Chronicler
+4. Silver-Tongued Herald
+5. Alchemical Spice-Mixer
+6. Traveling Toll-Keeper
+
+### 5. The Common Earth (Hardy/Grounded)
+1. Brave Shield-Bearer
+2. Salt-Mine Convict
+3. Resilient Porter-Scout
+4. Village Herbalist-Healer
+5. Veteran Canal-Guard
+6. Rebellious Farm-Hand
+
+### 6. The Shadow Realm (Oddities/Cursed)
+1. Reanimated Bone-Servant
+2. Cursed Gold-Seeker
+3. Night-Wind Messenger
+4. Underworld Ferry-Pilot
+5. Blight-Touched Penitent
+6. Lost Soul-Wanderer
+
+===== Ties =====
+
+### 1. Blood & Kinship
+1. Shared ancestral heart
+2. Bitter sibling rivalry
+3. Forbidden star-crossed love
+4. Bound by adoption
+5. Last of clan
+6. Avenging murdered kin
+
+### 2. Debts & Obligations
+1. Owed life-debt
+2. Cacao-bean gambling debt
+3. Promised tribute payment
+4. Escaped indentured service
+5. Unpaid blood-tithe
+6. Contractual temple service
+
+### 3. War & Conflict
+1. Former shield-brothers
+2. Sole battlefield survivors
+3. Defector and pursuer
+4. Captured war-prize
+5. Rival for promotion
+6. Scarred by betrayal
+
+### 4. Faith & Mysticism
+1. Shared prophetic vision
+2. Master and acolyte
+3. Same spirit-patron
+4. Heretical cult co-conspirators
+5. Chosen for sacrifice
+6. Pilgrimage road companions
+
+### 5. Crime & Secrets
+1. Partners in theft
+2. Witnessed royal murder
+3. Smuggling route guides
+4. Shared secret glyphs
+5. False identity accomplice
+6. Blackmailed by peer
+
+### 6. High Society
+1. Arranged political marriage
+2. Patron and artist
+3. Disgraced house-mates
+4. Courtly intrigue rivals
+5. Childhood palace playmates
+6. Envoy and bodyguard
+
+===== Needs =====
+
+### 1. Power & Status
+1. Seize vacant throne
+2. Achieve military rank
+3. Restore fallen house
+4. Influence royal decrees
+5. Enslave bitter rivals
+6. Oust corrupt priests
+
+### 2. Wealth & Resource
+1. Control cacao trade
+2. Find lost gold-mine
+3. Settle crushing debt
+4. Hoard sacred feathers
+5. Secure fertile lands
+6. Fund grand expedition
+
+### 3. Spiritual & Divine
+1. Avert predicted apocalypse
+2. Gain god’s favour
+3. End ancient curse
+4. Cleanse spiritual impurity
+5. Build magnificent temple
+6. Master forbidden rites
+
+### 4. Knowledge & Truth
+1. Decipher elder glyphs
+2. Reveal hidden traitor
+3. Map uncharted jungles
+4. Find immortal elixir
+5. Prove false prophecy
+6. Document forbidden history
+
+### 5. Revenge & Justice
+1. Slay murderous beast
+2. Topple tyrant king
+3. Reclaim stolen relic
+4. Expose palace lies
+5. Avenge shamed ancestors
+6. Rescue captured kin
+
+### 6. Survival & Freedom
+1. Escape ritual sacrifice
+2. Flee imperial law
+3. Cure wasting plague
+4. Found new colony
+5. Break magical geas
+6. Hide true identity
+
+===== Things =====
+
+### 1. Weapons of War
+1. Obsidian-toothed broadsword
+2. Weighted throwing-spear
+3. Quilted cotton armour
+4. Copper-headed battle-axe
+5. Eagle-feathered shortbow
+6. Hardwood buckler-shield
+
+### 2. Ritual & Magic
+1. Smoking obsidian mirror
+2. Blood-stained sacrificial dagger
+3. Copal incense burner
+4. Carved jade talisman
+5. Hummingbird-bone flute
+6. Jaguar-skin drum
+
+### 3. Wealth & Currency
+1. Embroidered tribute-cloak
+2. Quetzal feather bundle
+3. Bag of cacao-beans
+4. Polished turquoise beads
+5. Gold-dust pouches
+6. Fine ceramic urn
+
+### 4. Records & Knowledge
+1. Bark-paper folding codex
+2. Knotted string ledger
+3. Stamped clay seal
+4. Star-chart mosaic
+5. Painted glyph-scroll
+6. Ancestral skull-relic
+
+### 5. Tools & Survival
+1. Flint fire-starter kit
+2. Agave-fibre rope coil
+3. Copper wood-working chisel
+4. Woven reed basket
+5. Poison-tipped blowgun darts
+6. Heavy stone mortar
+
+### 6. Relics & MacGuffins
+1. Living emerald heart
+2. Sun-god’s golden mask
+3. Eternal-burning torch
+4. Map to Underworld
+5. Rain-god’s ceramic jug
+6. Feathered Serpent’s egg
+
+===== Places =====
+
+### 1. Urban Centres
+1. Great Pyramid Plaza
+2. Floating Canal District
+3. Royal Aviary Gardens
+4. Sun-Drenched Ball Court
+5. Smoking Obsidian Tower
+6. Grand Bazaar Gates
+
+### 2. Fortifications & Power
+1. Jaguar-Gate Fortress
+2. Hidden Mountain Outpost
+3. Coastal Watcher-Spires
+4. Underground Grain Vaults
+5. Garrisoned Jungle Bridge
+6. Palace Mirror-Chamber
+
+### 3. Sacred & Mystical
+1. Mist-Wrapped Cenote Pool
+2. Volcano-Crater Shrine
+3. Petrified Cedar Grove
+4. Echoing Bone-Grotto
+5. Star-Watcher’s High Terrace
+6. Serpent-God’s Ruined Altar
+
+### 4. Wilderness & Frontier
+1. Mangrove Swamp Maze
+2. Ash-Covered Lava Field
+3. High-Altitude Cloud Forest
+4. Hidden Waterfall Cave
+5. Jagged Obsidian Canyon
+6. Termite-Mound Badlands
+
+### 5. Low-Life & Shadow
+1. Sunken Slum Alley
+2. Smuggler’s River-Cove
+3. Abandoned Clay Pits
+4. Outlaw’s Jungle-Camp
+5. Secret Tunnel Network
+6. Cursed Plague-Village
+
+### 6. The Beyond (Otherworlds)
+1. Nine-Level Underworld Gate
+2. House of Shivering Cold
+3. Eternal Battlefield Plain
+4. House of Dark Mirrors
+5. Rain-God’s Verdant Realm
+6. Infinite Star-Void Path
+
+===== Foes =====
+
+### 1. Imperial Enforcers
+1. Heavy Macuahuitl Infantry
+2. Plumed Archer Squad
+3. Royal Palace Guard
+4. Shield-Wall Phalanx
+5. War-Canoe Boarding Party
+6. Fanatical Blood-Monk
+
+### 2. Jungle Predators
+1. Man-Eating Jaguar
+2. Giant Constrictor Snake
+3. Venomous Swarm-Hornet
+4. Camouflaged Tree-Stalker
+5. Black-Maned Howler Ape
+6. Razor-Beaked Terror Bird
+
+### 3. Twisted & Cursed
+1. Skin-Stitched Abomination
+2. Blight-Covered Shambler
+3. Rabid Feral-Hound
+4. Salt-Crusted Husk
+5. Swollen Plague-Carrier
+6. Thistle-Skinned Wild-Man
+
+### 4. Underworld Horrors
+1. Skeletal Bone-Warrior
+2. Shadow-Form Wraith
+3. Flesh-Stripping Bat-Swarm
+4. Hollow-Eyed Grave-Warden
+5. Rotting Spirit-Naga
+6. Screeching Ghost-Owl
+
+### 5. Mythic Beasts
+1. Feathered Serpent Hatchling
+2. Obsidian-Clawed Stone-Golem
+3. Fire-Breathing Toad
+4. Two-Headed Jungle-Drake
+5. Armoured River-Behemoth
+6. Winged Jaguar-Chimera
+
+### 6. The Low-Life
+1. Desperate Jungle-Bandit
+2. Ruthless Slaver-Captain
+3. Hired Poison-Dart Assassin
+4. Renegade Mercenary-Scout
+5. Angry Peasant-Mob
+6. Escaped Pit-Fighter
+
+===== Sides =====
+
+### 1. The Solar Hegemony (Imperial/Law)
+1. Sun-Throne Loyalists
+2. Jade-Council Bureaucracy
+3. Imperial Tribute-Colony
+4. Golden-Standard Merchant Guild
+5. Divine-Mandate Inquisitors
+6. Hegemony Border-Legions
+
+### 2. The Jungle Confederacies (Elven/Tribal)
+1. Emerald-Canopy Elders
+2. Shadow-Stalker War-Bands
+3. Sacred-Tree Preservationists
+4. Ancient-Lineage Nomads
+5. Poison-Dart Guerrilla Cells
+6. Spirit-Bound Hermit Circles
+
+### 3. The Obsidian Union (Dwarven/Industrial)
+1. Deep-Vein Mining Cartel
+2. Black-Glass Forge-Masters
+3. Under-Mountain Trade-Lords
+4. Stone-Shield Mercenary Company
+5. Geothermal Steam-Engineers
+6. Crystalline-Vault Guardians
+
+### 4. The Shadow-Sun Covenant (Orcish/Outcast)
+1. Ash-Waste Scavenger Clans
+2. Renegade Slave-Uprising
+3. Exile-Prince's Marauders
+4. Night-Wind Raider Fleet
+5. Desolation-Edge Outposts
+6. Blood-Brotherhood Mercenaries
+
+### 5. The Temple Cults (Religious/Extreme)
+1. Rain-Bringer Priesthood
+2. Star-Prophecy Zealots
+3. Blood-Tithe Reformers
+4. Hidden-Mirror Occultists
+5. Eternal-Flame Penitents
+6. Serpent-God Revivalists
+
+### 6. The Merchant Princes (Neutral/Wealth)
+1. Cacao-Coast Shipping Syndicate
+2. Silver-Tongued Diplomatic Corps
+3. Cross-Border Smuggling Rings
+4. Free-City Trade-Barons
+5. Exotic-Beast Hunting-Company
+6. Caravan-Route Protection-Agencies
+
+===== Twists =====
+
+### 1. Identity & Bloodline
+1. Secret royal heir
+2. Assassin is kin
+3. Hero is clone
+4. Victim actually villain
+5. Long-lost twin rival
+6. Spy among us
+
+### 2. Divine Deception
+1. God is dead
+2. Demon was patron
+3. Prophecy was forged
+4. Sacrifice was unnecessary
+5. Oracle is blind
+6. Temple holds prisoner
+
+### 3. Political Betrayal
+1. Ally sells secrets
+2. Patron is murderer
+3. Peace was distraction
+4. King is puppet
+5. Rival becomes saviour
+6. Guard joins rebels
+
+### 4. Mystical Reversals
+1. Relic is cursed
+2. Magic costs life
+3. Map leads nowhere
+4. Spell targets caster
+5. Potion is poison
+6. Vision was false
+
+### 5. Environmental Shifts
+1. City is sinking
+2. Jungle is sentient
+3. Volcano starts erupting
+4. Eclipse brings monsters
+5. Bridge is trapped
+6. Vault is empty
+
+### 6. Hidden Agendas
+1. Quest was bait
+2. War is staged
+3. Gold is lead
+4. Enemy is fleeing
+5. Mentor seeks power
+6. Innocent holds key
+
+===== Rides =====
+
+### 1. Beasts of Burden
+1. Giant pack-llama
+2. Armoured lowland tapir
+3. Heavy-hauling forest elk
+4. Shaggy mountain goat
+5. Domesticated giant capybara
+6. Six-legged jungle ox
+
+### 2. Noble Steeds
+1. Great spotted jaguar
+2. Swift plains-runner lizard
+3. Flightless crested terror-bird
+4. High-altitude snow leopard
+5. Royal black panther
+6. Masked ritual stag
+
+### 3. River & Coastal Craft
+1. Carved cedar war-canoe
+2. Reed-bundle fishing raft
+3. Flat-bottomed canal barge
+4. Feathered ceremonial galley
+5. Mangrove-skimming outrigger
+6. Heavy merchant transport
+
+### 4. Aerial Mounts
+1. Giant quetzal bird
+2. High-peak condor
+3. Nocturnal fruit-bat glider
+4. Trained harpy eagle
+5. Wind-riding pterosaur
+6. Sacred hummingbird swarm
+
+### 5. Mechanical & Exotic
+1. Obsidian-wheeled war chariot
+2. Steam-venting stone walker
+3. Clockwork brass beetle
+4. Floating lotus platform
+5. Bone-framed sand-skiff
+6. Lever-action jungle palanquin
+
+### 6. Deep Sea & Underworld
+1. Giant sea-turtle shell
+2. Bioluminescent ghost-whale
+3. Submersible copper bell
+4. Skeletal ferry-skiff
+5. Massive river-crab mount
+6. Serpent-drawn water chariot
+
+===== Folk =====
+
+### 1. The Highborn (Elves/Nobility)
+1. Sun-Blooded Solar Elf
+2. Star-Gazing Moon Elf
+3. Jade-Billed Palace Courtier
+4. Eternal-Lineage Dynasty Scion
+5. High-Priest Caste Elder
+6. Feathered-Cape Aristocrat
+
+### 2. The Stone-Walkers (Dwarves/Craftsmen)
+1. Obsidian-Skinned Forge-Master
+2. Deep-Earth Tunnel Miner
+3. Mountain-Stronghold Stone-Mason
+4. Volcanic-Glass Blade-Smith
+5. Geothermal Steam-Mechanic
+6. Gem-Eyed Vault Guardian
+
+### 3. The Wild-Bloods (Orcs/Outcasts)
+1. Ash-Scarred Wasteland Raider
+2. Tusked Jungle-Marsh Warrior
+3. Nomadic Scrub-Land Hunter
+4. Painted-Skin War-Chieftain
+5. Iron-Gut Scavenger Outcast
+6. Blood-Bound Clan Shaman
+
+### 4. The Human Multitude (Commoners)
+1. Urban Canal-Merchant
+2. Highland Maize-Farmer
+3. Coastal Salt-Worker
+4. Traveling Story-Telling Minstrel
+5. Displaced Frontier Refugee
+6. Indentured Temple Servant
+
+### 5. The Spirit-Touched (Small-Folk/Half-Folk)
+1. Moss-Haired Forest Sprite
+2. Burrowing Clay-Gnome
+3. River-Dwelling Otter-Kin
+4. Winged Canopy-Glider
+5. Golden-Eyed Fox-Shifter
+6. Cursed Shadow-Bound Halfling
+
+### 6. The Underworld-Born (Cursed/Undead)
+1. Pale-Fleshed Grave-Wight
+2. Reanimated Bone-Worker
+3. Hollow-Souled Penitent
+4. Night-Mist Spirit-Husk
+5. Fallen Warrior-Wraith
+6. Bound Underworld Envoy
+
+===== Magic =====
+
+### 1. Solar & Fire Magic
+1. Searing sun-beam strike
+2. Living ember shield
+3. Eternal torch blessing
+4. Molten obsidian wave
+5. Solar-flare blindness curse
+6. Heart-fire strength geas
+
+### 2. Water & Weather Rites
+1. Torrential monsoon call
+2. Shifting mist shroud
+3. Salt-water dehydration curse
+4. Sacred spring healing
+5. Frozen hail barrage
+6. Tidal-wave force blessing
+
+### 3. Blood & Soul Sorcery
+1. Vitality-drain ritual
+2. Ancestral spirit summons
+3. Wasting-bone rot curse
+4. Shared-pain blood bond
+5. Soul-mirror entrapment
+6. Silent-heart death geas
+
+### 4. Earth & Stone Shaping
+1. Quaking ground-stomp
+2. Obsidian shard spray
+3. Petrifying gaze curse
+4. Mountain-strength endurance
+5. Instant stone-wall rise
+6. Dust-to-gold transmutation
+
+### 5. Stars & Void Occultism
+1. Gravity-well collapse
+2. Star-map navigation blessing
+3. Endless-night darkness curse
+4. Void-step teleportation
+5. Future-sight prophetic trance
+6. Total-silence geas
+
+### 6. Flora & Fauna Craft
+1. Thorny vine entangle
+2. Jaguar-spirit transformation
+3. Swarming insect plague
+4. Beast-speech blessing
+5. Rapid forest growth
+6. Feral-hunger madness curse
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Sharp flaked obsidian
+2. Coarse quilted cotton
+3. Polished green jade
+4. Iridescent quetzal feathers
+5. Rough agave-fibre rope
+6. Hammered copper sheets
+
+### 2. Sights & Colours
+1. Vibrant turquoise mosaics
+2. Ochre-stained temple walls
+3. Looming stepped silhouettes
+4. Swirling copal smoke
+5. Dazzling solar reflections
+6. Garish ritual face-paint
+
+### 3. Sounds & Audio
+1. Rhythmic drum thumping
+2. Shrieking clay whistles
+3. Clattering bone jewellery
+4. Hissing steam vents
+5. Grinding stone wheels
+6. Chanted blood-litany
+
+### 4. Scents & Atmosphere
+1. Sweet burning resin
+2. Heavy jungle humidity
+3. Metallic blood tang
+4. Pungent marigold heaps
+5. Dry mountain dust
+6. Roasting cacao beans
+
+### 5. Architectural Details
+1. Intricate glyph carvings
+2. Steep limestone stairs
+3. Sunken patio gardens
+4. Looming serpent balustrades
+5. Massive cedar lintels
+6. Floating garden mats
+
+### 6. Small Telling Details
+1. Filed-down tooth inlays
+2. Pierced earlobe plugs
+3. Stained fingernail dye
+4. Knotted record-keeping strings
+5. Clay-bead hair braids
+6. Smoking mirror charms
+
+===== Plot =====
+
+### 1. The Call (Inciting Incident)
+1. [HERO] discovers [RELIC] within [LOCATION]
+2. [SLAIDERS] attack [HOME], seizing [KIN]
+3. [GOD] demands [SACRIFICE] from [HERO]
+4. [PATRON] hires [HERO] for [HEIST]
+5. [HERO] witnesses [MURDER] by [VILLAIN]
+6. [OMEN] reveals [APOCALYPSE] to [HERO]
+
+### 2. The Journey (Rising Action)
+1. [HERO] navigates [WILDERNESS] reaching [LOCATION]
+2. [HERO] recruits [ALLY] at [LOCATION]
+3. [HERO] outwits [FOE] using [ITEM]
+4. [HERO] survives [TRAP] set by [FACTION]
+5. [HERO] gains [BLESSING] from [MYSTIC]
+6. [HERO] learns [SECRET] regarding [VILLAIN]
+
+### 3. The Complication (Midpoint)
+1. [ALLY] is captured by [FOE]
+2. [HERO] is cursed by [RELIC]
+3. [FACTION] betrays [HERO] for [WEALTH]
+4. [HERO] loses [ITEM] during [DISASTER]
+5. [VILLAIN] destroys [LOCATION] seeking [HERO]
+6. [HERO] violates [GEAS] saving [ALLY]
+
+### 4. The Descent (The Low Point)
+1. [HERO] enters [UNDERWORLD] seeking [GHOST]
+2. [VILLAIN] humbles [HERO] at [LOCATION]
+3. [ALLY] dies protecting [HERO] from [FOE]
+4. [HERO] is imprisoned by [FACTION]
+5. [HERO] questions [GOD] regarding [PROPHECY]
+6. [HERO] abandons [GOAL] fearing [CURSE]
+
+### 5. The Confrontation (Climax)
+1. [HERO] duels [VILLAIN] at [LOCATION]
+2. [HERO] performs [RITE] halting [APOCALYPSE]
+3. [HERO] infiltrates [STRONGHOLD] reclaiming [ITEM]
+4. [HERO] leads [FACTION] against [FOE]
+5. [HERO] sacrifices [POWER] defeating [VILLAIN]
+6. [HERO] reveals [TRUTH] to [FACTION]
+
+### 6. The Resolution (Aftermath)
+1. [HERO] returns [RELIC] to [GOD]
+2. [HERO] claims [THRONE] at [LOCATION]
+3. [HERO] mourns [ALLY] at [SHRINE]
+4. [HERO] exiles [VILLAIN] to [WILDERNESS]
+5. [HERO] founds [COLONY] for [PEOPLE]
+6. [HERO] enters [UNDERWORLD] forevermore
+
+
+

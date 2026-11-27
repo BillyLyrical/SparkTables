@@ -1,0 +1,906 @@
+====== ColdwarCartoon ======
+
+A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser zaps, and lurking cosmic dread beneath the cereal commercials. Freedom, friendship, and secret bases… but the adults might be the real monsters.
+
+=== ROLES ===
+
+1. Team Leaders
+1. Fearless Captain
+2. Boy Genius
+3. Girl Pilot
+4. Robot Buddy
+5. Talking Animal
+6. Cool Teacher
+
+2. Science Crew
+1. Gadget Inventor
+2. Space Biologist
+3. Code Breaker
+4. Energy Expert
+5. Robot Tinkerer
+6. Data Librarian
+
+3. Field Agents
+1. Stealth Scout
+2. Laser Marksman
+3. Jetpack Courier
+4. Alien Diplomat
+5. Trap Disarmer
+6. Signal Jammer
+
+4. Support Crew
+1. Medic Cadet
+2. Mess Hall Cook
+3. Comms Operator
+4. Map Reader
+5. Gear Mule
+6. Morale Officer
+
+5. Mystery Figures
+1. Amnesiac Stranger
+2. Time Traveler
+3. Hologram Ghost
+4. Mutant Outcast
+5. Lost Explorer
+6. Dream Prophet
+
+6. Authority Figures
+1. Base Commander
+2. Suspicious Scientist
+3. Grizzled Veteran
+4. Government Observer
+5. Alien Liaison
+6. Robot Overlord
+
+=== TIES ===
+
+1. Team Bonds
+1. Best Friends
+2. Rival Siblings
+3. Mentor–Student
+4. Robot–Human
+5. Shared Secret
+6. Oath of Loyalty
+
+2. Family Ties
+1. Missing Parent
+2. Twin Separated
+3. Adopted Alien
+4. Grandfather’s Legacy
+5. Stolen Childhood
+6. Secret Sibling
+
+3. Trust Links
+1. Saved My Life
+2. Shared Prison Cell
+3. Witnessed Transformation
+4. Co-Built Robot
+5. Survived Crash
+6. Knew Truth
+
+4. Cold War Tensions
+1. Spy in Team
+2. False Defector
+3. Brainwashed Ally
+4. Double Identity
+5. Loyalty Test
+6. Hidden Agenda
+
+5. Alien Connections
+1. Host Body
+2. Language Link
+3. Psi-Bond
+4. Shared Dream
+5. Genetic Match
+6. Ancient Pact
+
+6. Betrayals
+1. Framed Partner
+2. Leaked Plans
+3. Sabotaged Mission
+4. Sold Out
+5. Fake Rescue
+6. Stolen Tech
+
+=== NEEDS ===
+
+1. Save Earth
+1. Stop Invasion
+2. Defuse Bomb
+3. Block Signal
+4. Seal Portal
+5. Destroy Mothership
+6. Warn World
+
+2. Protect Team
+1. Cure Virus
+2. Free Captive
+3. Repair Base
+4. Locate Missing
+5. Break Mind Control
+6. Shield from Blame
+
+3. Uncover Truth
+1. Find Blueprint
+2. Decode Message
+3. Expose Spy
+4. Reveal Origin
+5. Trace Transmission
+6. Prove Innocence
+
+4. Personal Quests
+1. Find Parent
+2. Regain Memory
+3. Control Power
+4. Fix Mistake
+5. Earn Respect
+6. Leave Base
+
+5. Cold War Duties
+1. Deliver Intel
+2. Steal Tech
+3. Fake Defection
+4. Monitor Ally
+5. Sabotage Rival
+6. Secure Asset
+
+6. Survival
+1. Find Oxygen
+2. Recharge Suit
+3. Escape Lab
+4. Hide Evidence
+5. Outrun Patrol
+6. Secure Rations
+
+=== THINGS ===
+
+1. Gadgets
+1. Wrist Communicator
+2. Pocket Translator
+3. Mini Laser
+4. Holo Projector
+5. Gravity Boots
+6. Scanner Goggles
+
+2. Data
+1. Encrypted Disk
+2. Star Map
+3. Alien Diary
+4. Command Codes
+5. Research Log
+6. Broadcast Tape
+
+3. Personal Items
+1. Family Locket
+2. Robot Toy
+3. Lucky Helmet
+4. Dog Tags
+5. School ID
+6. Friendship Bracelet
+
+4. Power Sources
+1. Crystal Battery
+2. Solar Cell
+3. Fusion Core
+4. Bio Cell
+5. Anti-Matter Vial
+6. Dynamo Pack
+
+5. Keys & Passes
+1. Base Keycard
+2. Airlock Code
+3. Robot Override
+4. Vault Token
+5. Escape Pod Key
+6. Shield Frequency
+
+6. Contraband
+1. Forbidden Tech
+2. Alien Artifact
+3. Smuggled Food
+4. Censored Film
+5. Secret Blueprint
+6. Stolen Uniform
+
+=== PLACES ===
+
+1. Earth Bases
+1. Secret Bunker
+2. Abandoned Observatory
+3. Military Lab
+4. Submarine HQ
+5. Desert Outpost
+6. Mountain Hideout
+
+2. Orbit & Moon
+1. Space Station
+2. Lunar Base
+3. Satellite Array
+4. Zero-G Gym
+5. Repair Dock
+6. Observation Bubble
+
+3. Alien Worlds
+1. Crystal Caves
+2. Jungle Ruins
+3. Ice Fortress
+4. Floating Islands
+5. Acid Marsh
+6. Robot City
+
+4. Hidden Zones
+1. Underground Tunnel
+2. Storm Shelter
+3. Forest Camp
+4. Sewer Lab
+5. Warehouse Cache
+6. Cave Entrance
+
+5. Government Sites
+1. War Room
+2. Detention Center
+3. Broadcast Tower
+4. Test Range
+5. Vault Complex
+6. Command Bunker
+
+6. Danger Zones
+1. Radiation Field
+2. Quake Zone
+3. Laser Grid
+4. Mind Maze
+5. Gravity Rift
+6. Mutant Nest
+
+=== FOES ===
+
+1. Alien Invaders
+1. Rubber-Suited Commander
+2. Mind-Control Drone
+3. Mutant Beast
+4. Robot Enforcer
+5. Energy Vampire
+6. Clone Soldier
+
+2. Human Traitors
+1. Double Agent
+2. Brainwashed Soldier
+3. Greedy Scientist
+4. Power-Hungry General
+5. False Ally
+6. Puppet Leader
+
+3. Cold War Rivals
+1. Foreign Spymaster
+2. Rival Team Leader
+3. Tech Thief
+4. Propaganda Agent
+5. Saboteur
+6. Infiltrator
+
+4. Monsters
+1. Swamp Creature
+2. Cave Horror
+3. Space Leech
+4. Crystal Spider
+5. Fog Phantom
+6. Mutant Plant
+
+5. Machines
+1. Rogue AI
+2. Sentry Turret
+3. Repair Bot
+4. Mining Drone
+5. Surveillance Orb
+6. Defense Mech
+
+6. Authorities
+1. Suspicious Colonel
+2. Censor Agent
+3. Security Chief
+4. Interrogator
+5. Base Warden
+6. Compliance Officer
+
+=== SIDES ===
+
+1. Hero Teams
+1. Space Cadets
+2. Freedom Force
+3. Galaxy Rangers
+4. Earth Defenders
+5. Cosmic Kids
+6. Star Scouts
+
+2. Governments
+1. Earth Command
+2. Global Alliance
+3. Defense Directorate
+4. Science Council
+5. Security Bureau
+6. War Cabinet
+
+3. Alien Factions
+1. Galactic Empire
+2. Hive Collective
+3. Robot Uprising
+4. Exiled Royals
+5. Mutant Tribe
+6. Energy Beings
+
+4. Cold War Blocs
+1. Eastern Pact
+2. Western Coalition
+3. Neutral States
+4. Spy Network
+5. Tech Consortium
+6. Propaganda Front
+
+5. Underground
+1. Rebel Cell
+2. Whistleblower League
+3. Kid Resistance
+4. Exile Camp
+5. Truth Seekers
+6. Hidden Archive
+
+6. Ideals
+1. Peace Through Strength
+2. Knowledge is Power
+3. Kids Know Best
+4. Trust No Adult
+5. Freedom Over Order
+6. Unity in Diversity
+
+=== TWISTS ===
+
+1. Identity Secrets
+1. Hero is Clone
+2. Ally is Android
+3. Foe is Parent
+4. Robot has Soul
+5. Leader is Puppet
+6. Child is Spy
+
+2. Government Lies
+1. Invasion is Fake
+2. Virus is Weapon
+3. Base is Trap
+4. Peace Treaty is Ploy
+5. Broadcast is Brainwash
+6. War is Simulation
+
+3. Alien Truths
+1. Invaders are Refugees
+2. Planet is Prison
+3. Robot is Ancient
+4. Monster is Lab Escape
+5. Signal is Distress Call
+6. Artifact is Key
+
+4. Betrayals
+1. Mentor sells Tech
+2. Team leaks Plans
+3. Robot turns Hostile
+4. Ally fakes Death
+5. Base Commander Defects
+6. Broadcast is Trap
+
+5. Cosmic Shifts
+1. Time Loop Begins
+2. Reality Glitch
+3. Dimension Tears
+4. Sun Goes Dark
+5. Moon Disappears
+6. Stars Blink Out
+
+6. Moral Choices
+1. Sacrifice One to Save Many
+2. Destroy Evidence or Expose Truth
+3. Trust Foe or Obey Orders
+4. Erase Memory or Risk Chaos
+5. Join Rebels or Stay Loyal
+6. Use Forbidden Power or Fail
+
+=== RIDES ===
+
+1. Ground Vehicles
+1. Dune Hopper
+2. Snow Crawler
+3. Jungle Jeep
+4. Desert Bike
+5. Swamp Skiff
+6. Tunnel Drill
+
+2. Air Vehicles
+1. Jetpack
+2. Hover Cycle
+3. Sky Sled
+4. Glider Wing
+5. Balloon Scout
+6. Rocket Belt
+
+3. Watercraft
+1. Submersible Pod
+2. Hydrofoil
+3. River Skimmer
+4. Icebreaker
+5. Coral Sub
+6. Flood Rescue
+
+4. Beasts & Mounts
+1. Laser Lizard
+2. Winged Ape
+3. Crystal Crab
+4. Mutant Horse
+5. Fog Serpent
+6. Robot Steed
+
+5. Utility Rigs
+1. Repair Crane
+2. Cargo Mover
+3. Sensor Van
+4. Mobile Lab
+5. Shield Generator
+6. Comms Trailer
+
+6. Exotics
+1. Gravity Sled
+2. Dream Walker
+3. Time Scooter
+4. Thought Vehicle
+5. Energy Sled
+6. Hologram Mount
+
+=== SPACESHIPS ===
+
+1. Scouts
+1. Star Dart
+2. Comet Skiff
+3. Nebula Flyer
+4. Ion Prowler
+5. Solar Skipper
+6. Void Glider
+
+2. Transports
+1. Galaxy Hauler
+2. Starliner
+3. Colony Ship
+4. Prison Barge
+5. Diplomat Cruiser
+6. Refugee Vessel
+
+3. Fighters
+1. Sky Fang
+2. Warp Stinger
+3. Nova Claw
+4. Plasma Dart
+5. Comet Fang
+6. Ion Hawk
+
+4. Capital Ships
+1. Peacekeeper
+2. Dreadnought
+3. Science Ark
+4. Command Carrier
+5. Defense Platform
+6. Embassy Vessel
+
+5. Stealth Ships
+1. Shadow Manta
+2. Ghost Skiff
+3. Cloak Runner
+4. Phantom Needle
+5. Silent Dagger
+6. Eclipse Moth
+
+6. Derelicts
+1. Abandoned Freighter
+2. Wrecked Cruiser
+3. Drifting Lab
+4. Ghost Station
+5. Mutant Hulk
+6. Time-Lost Vessel
+
+=== PLANETS ===
+
+1. Earth-Likes
+1. Forest World
+2. Ocean Planet
+3. Desert Sphere
+4. Mountain Moon
+5. Jungle Globe
+6. Ice World
+
+2. Strange Worlds
+1. Crystal Planet
+2. Gas Giant
+3. Lava Moon
+4. Floating Rocks
+5. Mirror Earth
+6. Hollow World
+
+3. Ruined Worlds
+1. Dead City
+2. War Wastes
+3. Robot Graveyard
+4. Mutant Jungle
+5. Forgotten Library
+6. Sunken Metropolis
+
+4. Alien Homeworlds
+1. Hive Planet
+2. Energy World
+3. Fungal Sphere
+4. Mechanical Moon
+5. Dream Realm
+6. Gravity Maze
+
+5. Military Zones
+1. Test Planet
+2. Prison Moon
+3. Weapon Depot
+4. Observation Post
+5. War Forge
+6. Quarantine Zone
+
+6. Mysteries
+1. Vanishing Planet
+2. Time Loop World
+3. Living World
+4. Ghost Planet
+5. Signal Source
+6. Dimensional Crossroads
+
+=== ALIENS ===
+
+1. Humanoids
+1. Blue Skinned
+2. Tall Diplomats
+3. Rubber Monster
+4. Mutant Human
+5. Energy Being
+6. Clone Soldiers
+
+2. Beasts
+1. Crystal Spider
+2. Fog Stalker
+3. Swamp Horror
+4. Laser Lizard
+5. Mind Leech
+6. Gravity Worm
+
+3. Robots
+1. Box-Head Drone
+2. Servo Limbs
+3. Hover Brain
+4. Claw Bot
+5. Patrol Sphere
+6. Repair Spider
+
+4. Elders
+1. Ancient Guardian
+2. Cosmic Oracle
+3. Star Weaver
+4. Time Keeper
+5. Dream Speaker
+6. Planet Mind
+
+5. Parasites
+1. Mind Worm
+2. Body Snatcher
+3. Memory Leech
+4. Control Fungus
+5. Emotion Siphon
+6. Dream Invader
+
+6. Outcasts
+1. Mutant Refugee
+2. Exiled Prince
+3. Broken Android
+4. Lost Explorer
+5. Fugitive Scientist
+6. Pacifist Warrior
+
+=== WEAPONS ===
+
+1. Energy Weapons
+1. Wrist Laser
+2. Plasma Rifle
+3. Stun Baton
+4. Ion Blaster
+5. Disruptor Gun
+6. Gravity Whip
+
+2. Melee
+1. Vibro Blade
+2. Shock Fist
+3. Energy Whip
+4. Crystal Dagger
+5. Robot Claw
+6. Sonic Hammer
+
+3. Gadgets
+1. Smoke Pellet
+2. EMP Grenade
+3. Grapple Hook
+4. Sonic Blaster
+5. Cloaking Band
+6. Freeze Ray
+
+4. Defensive
+1. Force Shield
+2. Reflective Armor
+3. Energy Cloak
+4. Mind Helmet
+5. Bubble Suit
+6. Gravity Belt
+
+5. Alien Tech
+1. Mind Zapper
+2. Time Stutter
+3. Size Shifter
+4. Fear Ray
+5. Memory Eraser
+6. Truth Lens
+
+6. Improvised
+1. Wrench
+2. Fire Extinguisher
+3. Lab Acid
+4. Robot Part
+5. Broken Antenna
+6. Lunchbox Bomb
+
+=== QUESTS ===
+
+1. Rescue Missions
+1. Save Captives
+2. Extract Scientist
+3. Recover Pilot
+4. Free Prisoners
+5. Evacuate Colony
+6. Rescue Pet
+
+2. Infiltration
+1. Steal Plans
+2. Hack Mainframe
+3. Plant Bug
+4. Swap Identities
+5. Disable Shield
+6. Fake Broadcast
+
+3. Exploration
+1. Map Ruins
+2. Scan Planet
+3. Find Artifact
+4. Locate Signal
+5. Chart Anomaly
+6. Sample Mutant
+
+4. Defense
+1. Hold Base
+2. Protect VIP
+3. Shield City
+4. Guard Device
+5. Defend Ship
+6. Buy Time
+
+5. Diplomacy
+1. Negotiate Truce
+2. Exchange Prisoners
+3. Deliver Message
+4. Prove Peace
+5. Unite Tribes
+6. Stop War
+
+6. Sabotage
+1. Blow Reactor
+2. Crash Ship
+3. Corrupt Data
+4. Poison Supply
+5. Jam Comms
+6. Trigger Quake
+
+=== POLITICS ===
+
+1. Cold War Tensions
+1. Spy vs Spy
+2. Tech Race
+3. Propaganda War
+4. False Flag
+5. Defector Drama
+6. Arms Control
+
+2. Power Struggles
+1. General’s Coup
+2. Scientist Revolt
+3. Robot Rights
+4. Colony Secession
+5. Resource War
+6. Succession Crisis
+
+3. Ideologies
+1. Order vs Freedom
+2. Science vs Faith
+3. Earth First
+4. Alien Equality
+5. Kids Rule
+6. Peace Through Force
+
+4. Secrets
+1. Hidden Agenda
+2. Classified Project
+3. Forbidden Research
+4. Buried Truth
+5. Censored News
+6. Erased History
+
+5. Alliances
+1. Uneasy Truce
+2. Secret Pact
+3. Mutual Defense
+4. Tech Exchange
+5. Spy Swap
+6. Joint Mission
+
+6. Propaganda
+1. Heroic Broadcast
+2. Demonize Foe
+3. Fake News
+4. Patriot Rally
+5. Youth Indoctrination
+6. Censor Dissent
+
+=== VIBES ===
+
+1. Sound
+1. Laser Zap
+2. Robot Whir
+3. Alarm Blare
+4. Static Hiss
+5. Theme Music
+6. Distant Siren
+
+2. Light
+1. Neon Panels
+2. Flashing Console
+3. Pulsing Core
+4. Flickering Tube
+5. Hologram Glow
+6. Emergency Red
+
+3. Smell
+1. Ozone Tang
+2. Hot Plastic
+3. Lab Chemicals
+4. Burnt Wiring
+5. Synthetic Air
+6. Alien Spores
+
+4. Texture
+1. Rubber Suit
+2. Chrome Panels
+3. Foam Rocks
+4. Plastic Grass
+5. Glitter Stars
+6. Cardboard Walls
+
+5. Weather
+1. Acid Rain
+2. Neon Fog
+3. Gravity Storm
+4. Silent Snow
+5. Electric Wind
+6. Floating Debris
+
+6. Details
+1. Wobbly Set
+2. Visible Wires
+3. Cheap Helmets
+4. Reused Footage
+5. Bright Costumes
+6. Moral Message
+
+=== EVENTS ===
+
+1. Invasions
+1. Mothership Arrives
+2. Ground Troops Land
+3. Mind Control Broadcast
+4. Robot Uprising
+5. Mutant Release
+6. Portal Opens
+
+2. Disasters
+1. Reactor Meltdown
+2. Base Flood
+3. Oxygen Leak
+4. Gravity Failure
+5. Signal Blackout
+6. Time Rift
+
+3. Political Shifts
+1. General Takes Over
+2. Peace Treaty Signed
+3. Spy Exposed
+4. Defector Arrives
+5. Broadcast Censored
+6. War Declared
+
+4. Mysteries
+1. Signal from Void
+2. Lost Ship Returns
+3. Time Traveler Appears
+4. Ancient Ruin Activates
+5. Dream Plague Spreads
+6. Stars Go Dark
+
+5. Team Moments
+1. New Recruit Joins
+2. Robot Gains Soul
+3. Secret Base Found
+4. Friendship Tested
+5. Moral Choice Made
+6. Theme Song Plays
+
+6. Escalations
+1. Weapon Unleashed
+2. Planet Quarantined
+3. Alliance Breaks
+4. Hero Captured
+5. Truth Revealed
+6. Final Countdown
+
+=== PLOT ===
+
+1. Setup
+1. [HERO] receives [MISSION] from [ALLY] at [PLACE].
+2. [HERO]’s [THING] detects strange [SIGNAL] from [PLANET].
+3. [TEAM] is assigned to [QUEST] by [AUTHORITY].
+4. [HERO] witnesses [EVENT] that adults dismiss as [LIE].
+5. [ALLY] gives [HERO] secret [THING] before vanishing.
+6. [HERO] finds hidden message in [DATA].
+
+2. Complication
+1. [RIDE] is sabotaged by [FOE] en route to [PLACE].
+2. [ALLY] is revealed as [SPY] working for [SIDE].
+3. [TEAM] is framed for [CRIME] by [AUTHORITY].
+4. [QUEST] requires [THING] held by [ALIEN].
+5. [HERO]’s [TIE] is captured by [FOES] at [PLANET].
+6. [SPACESHIP] crashes on hostile [PLANET].
+
+3. Turning Point
+1. [HERO] uncovers [TWIST]: [AUTHORITY] caused [EVENT].
+2. [HERO] must choose: save [TIE] or stop [FOE].
+3. [RIDE] is destroyed, stranding team on [PLANET].
+4. [HERO] allies with [ALIEN] against common [FOE].
+5. [HERO] learns [FOE] is controlled by [THING].
+6. [TEAM] discovers true purpose of [QUEST].
+
+4. Crisis
+1. [HERO] is captured and brainwashed by [SIDE].
+2. [ALLY] sacrifices self to destroy [WEAPON].
+3. [TIE] is mutated by [ALIEN] tech.
+4. [MISSION] is a trap to steal [THING].
+5. [TEAM]’s base is infiltrated by [FOES].
+6. [HERO]’s [THING] reveals horrifying [TRUTH].
+
+5. Climax
+1. [HERO] races [FOE] through [PLACE] to reach [THING].
+2. [HERO] crashes [SPACESHIP] into [FOE]’s [PLANET].
+3. [HERO] confronts [ALLY] in [PLACE] over [TWIST].
+4. [HERO] uses [WEAPON] to break mind control.
+5. [HERO] sacrifices [RIDE] to save [TIE].
+6. [HERO] broadcasts truth via [THING], defying [AUTHORITY].
+
+6. Aftermath
+1. [HERO] is hailed as hero—but [AUTHORITY] watches.
+2. [TEAM] rebuilds [PLACE] with help from [ALIEN].
+3. [HERO] keeps [THING] hidden from [SIDE].
+4. [HERO] becomes legend—but peace feels fragile.
+5. [RIDE] is memorialized in [PLACE] with plaque.
+6. [HERO] passes [MISSION] to new [RECRUIT]—credits roll.
+
+
+

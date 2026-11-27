@@ -1,0 +1,653 @@
+====== Goblins ======
+
+Goblins, Gonzo Goblins, Warhammer Fantasy Goblins, Warcraft Goblins, DnD Goblins, Gurps Goblins, Goblins, Goblins, Goblins, 
+
+===== Roles =====
+
+### 1. The Sneaky & Devious
+1. Back-Alley Cutthroat – A goblin who thrives in shadows, specializing in silent kills
+2. Pickpocket Prophet – Claims to steal by divine will, gifts from the gods
+3. Trapmaster Saboteur – Loves explosives, deadfalls, and accidents
+4. Rat-Tamer Spy – Uses vermin to eavesdrop and deliver poison
+5. False Merchant – Sells guaranteed junk that fails spectacularly
+6. Graffiti Warlock – Magically enchants walls to curse passersby
+
+### 2. The Mad & Chaotic
+1. Shrieking Doombringer – Runs into battle with a lit fuse, no plan
+2. Mushroom Berserker – Hallucinogenic-fueled rage machine
+3. Junkpile Inventor – Builds death machines from scrap – 50% chance to explode
+4. Cackling Firestarter – Pyromaniac who laughs as everything burns
+5. Riot-Monger – Starts fights for fun, then slips away
+6. Paranoid Demolisher – Convinced everything is a trap, so preemptively smashes it
+
+### 3. The Cunning & Ambitious
+1. Wannabe Crime Lord – Tiny goblin with a huge ego and a shaky gang
+2. Dirty Alchemist – Brews potions with questionable ingredients
+3. Swindling Barrister – Twists laws to cheat clients – badly
+4. Cult Leader of Nothing – Preaches a fake religion for free labor
+5. Blackmail Collector – Hoards secrets but often misinterprets them
+6. Counterfeit Kingpin – Prints fake currency – poorly
+
+### 4. The Odd & Supernatural
+1. Trinket Witch-Doctor – Believes junk has magical power – sometimes right
+2. Possessed Scavenger – Haunted by a minor demon – or indigestion
+3. Moonlight Howler – Thinks they’re a werewolf – just has fleas
+4. Gutter Necromancer – Reanimates dead rats as armies
+5. Cursed Hoarder – Collects items that bring bad luck – unaware
+6. Echo Whisperer – Talks to ghosts – just voices in the walls
+
+### 5. The Brutish & Savage
+1. Bonebreaker Thug – Fights with a spiked club – often trips
+2. Garbage-Eater Champion – Immune to poison, smells terrible
+3. Rust Knight – Wears scavenged armor, thinks they’re noble
+4. Sewer Beast Rider – Tames a giant mutant rodent
+5. Fang Collector – Takes trophies but loses them constantly
+6. Makeshift Gladiator – Fights in underground pits with weapons like a chair leg
+
+### 6. The Unlikely & Unexpected
+1. Failed Wizard Apprentice – Knows one spell – usually backfires
+2. Overconfident Surgeon – Doctoring with a rusty knife
+3. Desperate Poet – Writes terrible ballads for scraps
+4. Haphazard Archaeologist – Digs up treasures – old bones
+5. Stubborn Pacifist – Tries (and fails) to preach peace
+6. Accidental Prophet – Keeps predicting disasters – then causing them
+
+===== Ties =====
+
+### 1. Familial & Clan Ties
+1. Sibling Rivalry – Competing for the same scraps, titles, or parental favor
+2. Disgraced Kin – One ruined the family name; the other must fix (or exploit) it
+3. Adopted by Accident – Raised by non-goblins (dwarves, humans, orcs) and torn between worlds
+4. Shared Litter-Mates – A pack-like bond, stronger than blood
+5. Black Sheep & Golden Child – One is the clan’s hope, the other its shame
+6. Stolen Heirloom Grudge – A lost family relic is now in another’s hands
+
+### 2. Greed & Opportunism
+1. Business Partners (Temporarily) – Working together until betrayal is profitable
+2. Mutual Blackmail – Each knows a secret that could ruin the other
+3. Debt Collector & Debtor – One owes the other money, teeth, or favors
+4. Last Survivors of a Heist – The only ones who escaped the doomed job
+5. Rivals for the Same Pile of Shiny – Both want it, neither will share
+6. Fake Marriage for Scams – A romance of pure convenience – and lies
+
+### 3. Fear & Survival
+1. Mutual Doom – Cursed, hunted, or marked for death together
+2. Hostage & Captor (But Sympathetic) – One could escape but stays for weird reasons
+3. Trapped in the Same Hole – Literally or metaphorically stuck together
+4. The Only Two Who Saw It – A shared horror no one else believes
+5. Reluctant Bodyguard – Forced to protect someone they despise
+6. Pact with the Same Demon – Competing for its favor or trying to cheat it
+
+### 4. Loyalty & Weird Honor
+1. Oath of Vengeance – Sworn to avenge the same (real or imagined) slight
+2. Blood-Brother/Sister Pact – A bond deeper than clan, sealed in ritual
+3. Former War Buddies – Fought side-by-side in a disastrous battle
+4. Master & Faithful Lackey – One believes utterly in the other’s greatness – delusionally
+5. The Only Goblin Who Was Nice to Me – Unshakable loyalty for one act of decency
+6. Sworn Enemy of My Enemy – Temporary alliance against a greater threat
+
+### 5. Superstition & Madness
+1. Shared Delusion – Both believe the same insane prophecy
+2. Cursed Together – Their fates are magically entwined – bad luck follows both
+3. Bound by a Trinket – A junk item they think is sacred – or haunted
+4. The Voices Told Us to Stick Together – Hallucinations give the same orders
+5. Doppelgänger Panic – Each thinks the other is their evil twin
+6. The Chosen Ones (Self-Proclaimed) – Destined for glory – they hope
+
+### 6. Unlikely & Ironic Bonds
+1. Pet & Owner – A goblin and a tamed beast – who tolerates them
+2. Jailer & Prisoner (Reversed) – The captive somehow runs the relationship
+3. Mushroom-Dealer & Addict – A toxic but symbiotic trade
+4. Ghostly Parasite – One is haunted by a spirit that only the other can see
+5. The Only Witness to My Greatness – A goblin and the one being who acknowledges them
+6. Mutual Mistaken Identity – Each thinks the other is someone important
+
+===== Needs =====
+
+### 1. Power & Dominance
+1. Become the Biggest Boss – Unite the warring tribes – through fear or fraud
+2. Steal a Warband’s Leadership – Challenge the chief in single combat – or poison
+3. Claim a Royal Title – Declare yourself Goblin King/Queen – backed by zero authority
+4. Control the Black Market – Monopolize the underground trade – of junk and secrets
+5. Tame a Monster – Ride a troll, train a wyvern, or command a swarm of rats
+6. Build a Fortress (of Garbage) – A mighty stronghold from scavenged scraps
+
+### 2. Greed & Wealth
+1. Find the Legendary Shiny – A mythic treasure – probably just a tin cup
+2. Rob the Richest Non-Goblin – Target a dwarf vault, merchant guild, or wizard’s tower
+3. Start a Scam Empire – Pyramid schemes, fake relics, or insurance fraud
+4. Dig Up the Buried Hoard – An ancestor’s lost stash – or just a septic pit
+5. Invent the Next Big Thing – A revolutionary device – that explodes 80% of the time
+6. Become a Tax Collector – Extort protection money – badly
+
+### 3. Revenge & Grudges
+1. Kill the Traitor – A former ally who betrayed the clan
+2. Humiliate the Bully – A bigger, meaner goblin (or non-goblin) who mocked you
+3. Burn Down the Rival Gang’s Hideout – Preferably while they’re inside
+4. Sabotage the Boss Who Exiled You – Destroy their reputation or their loot
+5. Avenge a Dead Litter-Mate – Their ghost won’t stop nagging you
+6. Prove You’re Not a Coward – Clear your name after a (perceived) disgrace
+
+### 4. Survival & Necessity
+1. Escape Slavery – Flee from dwarves, orcs, or a mad alchemist
+2. Find a Cure for the Green Pox – A goblin plague turning victims blue
+3. Secure a Steady Food Source – By farming (rare), stealing (likely), or cannibalism – last resort
+4. Build the Perfect Trap – To keep the gnomes/rats/kobolds out of your den
+5. Outlive Your Enemies – Through sheer stubbornness
+6. Get a Decent Weapon – Not a rusty spoon or broken chair leg
+
+### 5. Knowledge & Secrets
+1. Learn Real Magic – Not just hexes and lucky charms
+2. Decipher the Ancient Goblin Map – Leads to glory – or a death trap
+3. Discover What Happened to the Lost Clan – Vanished without a trace
+4. Steal a Wizard’s Spellbook – Even if you can’t read it
+5. Find Out Who’s Betraying the Boss – And exploit it
+6. Learn the Truth About the Great Goblin Empire – – Spoiler: It never existed.
+
+### 6. Absurd & Unhinged
+1. Marry a Dragon – Or at least convince one not to eat you
+2. Become a Famous Bard – With songs so bad they’re memorable
+3. Win a Duel Against the Sun – It burns you; you’ll have revenge
+4. Collect Every Left Shoe in the City – No one knows why
+5. Build a Monument to Yourself – Out of mud and stolen cutlery
+6. Get a Non-Goblin to Like You – Against all odds
+
+===== Things =====
+
+### 1. Weapons of Questionable Quality
+1. Rustfang Dagger – Poisoned – from tetanus, not venom
+2. Squig-Launcher – Fires explosive fungus – 50% chance to detonate early
+3. Nailbat – A club with just enough rusty nails to be concerning
+4. Glass-Shard Shiv – Breaks after first hit – but makes a mess
+5. Stolen Dwarf Revolver – One bullet left – user doesn’t know how to reload
+6. The Boss Pole – A stick with a dead rat tied to it – +1 Intimidation
+
+### 2. Tools & Survival Gear
+1. Mushroom Brew Kit – Makes healing potions – side effects: visions
+2. Grappling Hook (Made of Bones) – Holds weight… sometimes
+3. Gutterwater Canteen – Refills automatically – with questionable liquid
+4. Live Rat Compass – Points toward food – or danger, hard to tell
+5. Stolen Engineer’s Goggles – One cracked lens, but look technical
+6. Bag of Suspicious Teeth – Currency, ammunition, or snacks
+
+### 3. Mystical & Cursed Trinkets
+1. The Shiny Rock – Hypnotizes goblins – it’s just quartz
+2. Skull of the Whispering Ancestor – Gives advice – mostly insults
+3. Bottle of Captured Screams – Uncork to distract enemies – or attract ghosts
+4. Lucky Toenail – Actually cursed – roll twice, pick worst result
+5. Map to the Under-City – Drawn in blood – mostly wrong
+6. The Broken Crown – Claims to be from the True Goblin King – fake
+
+### 4. Transportation & Mounts
+1. Snotling-Powered Cart – Pulled by 12 snotlings in harnesses – they complain
+2. Giant Cave Squig – Fast but bites rider often
+3. Stolen Mine Cart – No brakes, downhill only
+4. Patchwork Hang Glider – Made of stolen sheets – disintegrates in rain
+5. War-Tortoise – Slow, armored, and very grumpy
+6. Borrowed Wizard’s Broom – Flies, but only in circles
+
+### 5. MacGuffins Worth Fighting Over
+1. The Last Sparkly – A gem that makes goblins riot if seen
+2. Deed to a Haunted Mine – Actually worthless – but no one knows
+3. The Boss’s Favorite Shoe – Symbol of authority – stolen as a prank
+4. Alchemist’s Last Formula – Instructions for gold – turns things yellow
+5. Key to the Vault of Uzkulak – Opens nothing – but everyone wants it
+6. The Green Torch – Burns forever – toxic fumes included
+
+### 6. Absurd & Unusable Objects
+1. Box of Imaginary Friends – Just an empty crate – goblins swear they see them
+2. The Invisible Cloak – A burlap sack with eyeholes
+3. Elven Salad Fork – Useless, but goblins think it’s a sacred relic
+4. Dragon Egg (Probably a Rock) – Heavy, warm, might hatch
+5. Scroll of Ultimate Knowledge – Blank – but smells wise
+6. The Button – No one knows what it does – must. press. it.
+
+===== Places =====
+
+### 1. Warrens & Underground Dens
+1. The Rotroot Tunnels - A maze of fungus-choked caves where the walls breathe
+2. Broken-Tooth Burrow - Former dwarf holdout now filled with stolen ale and traps
+3. The Sump - Flooded tunnels where goblins raft on garbage barges
+4. Glowmire Cavern - Bioluminescent pools hide quicksand and electric eels
+5. Rustgate Outpost - An iron door leads to... somewhere – mechanism half-broken
+6. The Squig Pens - Stinks of wet fur and contains at least one loose breeding male
+
+### 2. Surface Camps & Ruins
+1. Junkmire Plateau - A mesa made entirely of compacted trash – occasionally collapses
+2. The Burned Windmill - Charred remains house a tribe that worships the ashes
+3. Rat King's Bridge - A collapsed stone span now home to warring rodent-worshipers
+4. The 13 Stump Fort - Tree stumps arranged in a 'defensive' circle – it's not
+5. Old Bones Crossing - Ford littered with skeletons that get up at night
+6. The Leaning Tower of Zog - 15° tilt hasn't stopped goblins from living on all 4 floors
+
+### 3. Fortified Positions
+1. Spikehole Keep - Every surface has nails hammered through it – including the latrine
+2. The Boilpot - Natural hot springs now used as cooking pits/alchemical vats
+3. Gutwall Stockade - Palisade made from monster ribs lashed together
+4. The Screaming Gate - Entrance guarded by a rusted portcullis that shrieks when moved
+5. Arrowhead Bastion - Triangular fort that's never been attacked – they don't know why
+6. The Never-Dry Moat - Filled with suspicious green liquid – not water
+
+### 4. Unnatural & Haunted Sites
+1. The Hungry Hole - Pit that whispers promises when you throw food in
+2. Where the Big 'Un Died - Giant skeleton with shanties built between its ribs
+3. The Greenfire Pits - Eternal emerald flames that make shadows move wrong
+4. Shardspike Cathedral - Glass formations form 'stained windows' showing cruel gods
+5. The Tick-Tock Cave - Underground chamber where stalactites drip in perfect rhythm
+6. Blightbloom Hollow - Flowers here scream when picked – goblins wear them as hats
+
+### 5. Mobile & Temporary Bases
+1. The Rolling Ruin - Battlewagon turned nomadic fortress – wheels constantly falling off
+2. Bargle's Floating Shack - Leaky raft supporting a collapsing hut
+3. The Tumblehouse - Wooden structure on logs that goblins roll to new locations
+4. Squig-Drawn Palanquin - How the local boss gets around – squigs bite the carriers
+5. The Never-Same Camp - Shifts locations nightly via tunnels no one admits to digging
+6. Skyhook Nest - Rope bridges between tall trees – more rope than bridge at this point
+
+### 6. Legendary & Mythic Locations
+1. The First Gob's Grave - Allegedly where the first goblin died – pile of rocks with a stick
+2. Where the Moon Fell - Crater filled with reflective shards – it's just mica
+3. The Rust Throne - Giant corroded chair where would-be kings go to die
+4. Door to Nowhere - Stone archway in the middle of a field – sometimes whispers
+5. The Great Green Torch - Eternal flame atop a pillar of salt – tastes like blood
+6. The Last Laugh - Cave where echoes never fade – and sometimes answer back
+
+===== Foes =====
+
+### 1. Twisted Goblinoids
+1. Bogrot Stalker - Goblin fused with swamp fungi, releases toxic spores
+2. Scrapmetal Augment - Cyber-goblin with rusted prosthetics – 1d4 fall off per fight
+3. Two-Headed Thrower - Conjoined twins who argue mid-battle while hurling rocks
+4. The Tarred - Fireproof berserkers dipped in black sludge – flammable when dry
+5. Bonechewer - Cannibal goblins with filed teeth and armor made of kin
+6. Squig Possessed - Foaming-at-mouth wretch with a parasite in their skull
+
+### 2. Beastly Menaces
+1. Junkdog - Rabid canine with embedded shrapnel – critical hits cause tetanus
+2. Cave Squig Alpha - Oversized toothball that vomits acidic bile
+3. Rotbat Swarm - Disease-ridden fliers nesting in goblin hair
+4. Tunnel Crab - Armored crustacean that snaps shins with wrecking-ball claws
+5. Spineback Mole - Blind burrower that quills attackers when threatened
+6. Gutter Hydra - Three sewer eels sharing one rotting body
+
+### 3. Monster Mashups
+1. Troll-Gob Hybrid - Regenerating runt that eats its own severed limbs
+2. Goblin-Scorpion - Failed alchemical experiment with a venomous tail-stump
+3. Shroomling - Myconid-controlled goblin puppet – cordyceps victim
+4. Rat-Ogre - Stitched-together beast made of goblins and rodents
+5. Winged Mange - Malformed bat-goblin that crashes into things
+6. The Amalgam - Flesh-pit of screaming faces – failed warpstone experiment
+
+### 4. Armed & Dangerous
+1. Boomstick Crew - Suicide bombers with burning fuses in their teeth
+2. Rust Knight - Goblin in scavenged full-plate – AC 16 but can't stand up if prone
+3. Barbed Netter - Entanglers who throw hooked webs of stolen chainmail
+4. Glass Arrow Sniper - Shoots fragile projectiles that shatter inside wounds
+5. Live Grenade - Goblin with a lit explosive strapped to its chest – illiterate
+6. Shiv Swarm - 1hp minions who attack in packs of 6d6
+
+### 5. Unnatural Horrors
+1. The Hollow - Skin-suit animated by swarming beetles
+2. Warpstone Mutant - Glowing green, randomly grows/closes extra eyes each round
+3. Thing in the Pit - Bloated larval entity fed prisoners for generations
+4. Carrion Puppet - Necromantic marionette made of meat and rusty wire
+5. Echo Goblin - Phantasmal duplicate that mirrors a real goblin's movements
+6. The Hungry - Jawless wretch that vomits digestive acid – eats by melting prey
+
+### 6. Boss-Tier Threats
+1. Big Boss Zogruk - Wears a live wyvern as a cape – it bites indiscriminately
+2. Mecha-Squig - Junkpile walker piloted by 3 goblins arguing over controls
+3. The Gutter King - Hulking mutant with trash-compacted armor – weakspot: back tumor
+4. Moldmother - Pregnant with explosive fungal spores – births 1d6 shroomlings/round
+5. Warboss Skabreaker - Wields a still-spinning dwarven drill as a weapon
+6. The Green Maw - Sentient cave mouth that demands goblin sacrifices
+
+===== Sides =====
+
+### 1. Goblinoid Clans
+1. Blacktooth Raiders - Night-prowlers who file teeth into points
+2. The Rust Prophet Cult - Worship corroded metal as divine revelation
+3. Squig Hoarders - Beastmasters riding unstable mutant livestock
+4. Tunnel Jackals - Scavengers who live in other races' garbage dumps
+5. The Green Tide Remnant - Former horde now reduced to squabbling warbands
+6. Moldfather's Children - Fungal symbiotic goblins spreading plague-spores
+
+### 2. Oppressed Underdogs
+1. The Unlicked - Runts denied clan-status who paint themselves blue
+2. Bogwater Exiles - Poison-resistant swamp-dwellers – banned for being gross
+3. The Debt-Marked - Branded outcasts working to repay impossible blood-debts
+4. Scrapheap Utopia - Anarchist commune building equality from stolen parts
+5. Moonhowl Loners - Believe they're cursed were-goblins – just have mange
+6. The Unburied - Ghost-touched goblins who sleep in graves for visions
+
+### 3. Monster Alliances
+1. Trollblood Pact - Serve a bridge troll in exchange for regeneration potions
+2. Rat King's Court - Rule over intelligent vermin – or are ruled by them
+3. The Chittering Accord - Negotiated peace with giant spiders – prey provided weekly
+4. Wyvern Feeders - Supply juvenile wyverns with livestock... and volunteers
+5. Mire Hag Covens - Learned magic from hags – now partly amphibious
+6. The Hollow Men - Wear skins of dead enemies as disguises
+
+### 4. Industrial Powers
+1. Steamkrak Workshop - Mad inventors building unsafe war machines
+2. The Blacksmoke Ring - Underground arms dealers specializing in used weapons
+3. Acid Cartel - Monopolize alchemical waste dumping – and weaponization
+4. Coalbelly Miners - Tunnelers addicted to glow-rock narcotic minerals
+5. The Gearbite Confederacy - Worship a broken clockwork titan as a god
+6. Piston Revolutionaries - Believe steam power will overthrow all kings
+
+### 5. Unnatural Forces
+1. The Moon-Crooked - Mutated by lunar radiation into elongated freaks
+2. Warpstone Addicts - Glowing green and slowly crystallizing
+3. Blightbloom Cult - Ingest toxic flowers for enlightenment – it's just seizures
+4. The Flesh Debtors - Owe body parts to a demon – missing limbs regrow wrong
+5. Hollow Mask Legion - Wear faces of the dead to absorb their skills
+6. The 13th Twin - Every member surgically altered to look identical
+
+### 6. Outsider Interactions
+1. Dwarfblood Hirelings - Half-breeds employed as translators for surface raids
+2. Orc Puppet Regime - Front tribe for greenskin warlord's expansion
+3. Human Guild Pets - Civilized goblins kept as novelty servants/thieves
+4. Elven Experiment Subjects - Mutated escapees from arcane labs
+5. Undercity Cartel - Neutral brokers between goblins/duergar/kobolds
+6. The Godfinger Zealots - Believe a meteor impact was divine judgment
+
+===== Twists =====
+
+### 1. Betrayals & Backstabs
+1. The Boss Was a Doppelgänger - Real leader’s been dead for weeks
+2. The Quest Giver IS the MacGuffin - Their blood/bones are the real treasure
+3. Allies Were Cultists - That helpful faction? Sacrificing you at midnight
+4. The Traitor Was You - Hypnosis/magic made you sabotage your own team
+5. The Rival Was Right - Their crazy theory about [thing] is 100% true
+6. The Mentor Planned This - Your suffering was their experiment all along
+
+### 2. Identity Crises
+1. You’re Not a Goblin - You’re a [halfling/dwarf/human] cursed/brainwashed
+2. The Hero Is the Villain’s Child - That warlord you hate? Your parent
+3. The Mascot Is the True Leader - That pet rat/squig? Actually in charge
+4. Your God Is a Puppet - The deity you worship is a goblin in a machine
+5. Two Factions Are One - Rival groups are the same people in disguises
+6. You’ve Been Dead for Weeks - Ghostly reveal mid-campaign
+
+### 3. Power Shifts
+1. The Weakest Becomes Strongest - That 1HP wimp? Now channeling a demon
+2. The Artifact Is Useless - Legendary weapon is just a fancy club
+3. The REAL Threat Was… - [Minor enemy] was distracting from bigger doom
+4. Your Base Is Alive - The dungeon/city is a sleeping monster
+5. The War Is a Game - Factions are pawns in a bet between gods
+6. The Boss Was a Puppet - Someone/something else was pulling the strings
+
+### 4. Reality Benders
+1. Time Loop in the Lair - You’ve relived this battle 100+ times
+2. It’s All a Dream - A goblin shaman’s vision – but whose?
+3. The World Is Tiny - You’re in a giant’s dollhouse/terrarium
+4. Language Was Magic - Certain words literally reshape reality
+5. The Map Is Sentient - And it’s leading you into traps on purpose
+6. You’re the Villains - Those monsters you killed? Refugees
+
+### 5. Cosmic Revelations
+1. Goblins Created the World - As a prank – or prison
+2. The Moon Is an Egg - And it’s hatching next week
+3. Magic Is Fading - Because [artifact] was actually a plug holding it in
+4. The Gods Are Dead - Their corpses power the sun/stars
+5. You’re in the Afterlife - But which one? – All pantheons exist
+6. The Apocalypse Already Happened - You’re the rebuild
+
+### 6. Absurdist Twists
+1. The Loot Was Food - That holy grail? Just a soup pot
+2. The Prophecy Was Misheard - Key word was a sneeze
+3. The Dungeon Is a Giant - Rooms are organs, traps are immune responses
+4. The BBEG Is Your Biggest Fan - Wanted you to play hero for their drama
+5. The MacGuffin Was Inside You - Swallowed it as a baby by accident
+6. The Campaign Was a Play - NPCs are actors, sets are cardboard
+
+===== Rides =====
+
+### 1. Beastly Mounts
+1. Armored Cave Squig - Spiked saddle, bites riders who dismount
+2. Junkdog Pack - 3-5 scrap-armored canines harnessed to a sled
+3. Giant Flea Cavalry - Leaps 60ft, leaves riders nauseous
+4. Rotbat Glider - Undead bat that crumbles after 1d4 flights
+5. Spineback Lizard - Speed doubles when chased – but sheds spikes
+6. Two-Headed Ostrich - Each head wants to go different directions
+
+### 2. Mechanical Nightmares
+1. Steamkrak Trike - Boiler-powered, explodes on critical fails
+2. Clockwork Spider-Tank - 8 legs, 3 functional – roll for which
+3. Sprocketcycle - Chain-driven bike powered by screaming goblins
+4. The Tumbling Barrel - Spherical metal transport – no brakes
+5. Ratchet Wings - Glider with flapping arm-mechanism – STR check to fly
+6. Shrapnel Chariot - Drawn by explosives-shy beasts, drops caltrops
+
+### 3. Aquatic Disasters
+1. Bilge Barge - Floating trash island with questionable buoyancy
+2. Leaky Iron Sub - Dives 10ft before panic-resurfacing
+3. Turtleback Raft - Giant shell lashed to barrels – bites when annoyed
+4. Acid Gondola - Ceramic boat that dissolves in 3d6 days
+5. Fogskiff - Haunted vessel that only moves at night
+6. The Screaming Screw - Paddlewheel powered by caged imps
+
+### 4. Siege Beasts
+1. Battering Ram Tortoise - Shell reinforced with stolen gates
+2. Trebu-Squig - Flings 200lbs of goblin – or garbage
+3. Rolling Firebomb - Hollowed-out giant skull filled with burning pitch
+4. Tower Crab - Siege tower strapped to a crustacean’s back
+5. The Gutplow - Spiked cowcatcher made of bones
+6. Boom Barrel Ballista - Fires exploding casks – 25% duds
+
+### 5. Airborne Hazards
+1. Dirigible of Doom - Patchwork balloon held up by swamp gas
+2. Bat-Wing Hanglider - Requires test jumps off cliffs
+3. Featherless Roc Chick - Can’t fly but falls with style
+4. Cannon-Powered Sling - Fires goblins (and only goblins) accurately
+5. Kite Fleet - Dozens of small gliders swarming like locusts
+6. The Floating Junkpile - Held aloft by trapped air elementals
+
+### 6. Legendary Rides
+1. The Green Machine - Sentient war-wagon that eats enemies
+2. Zogruk’s Throne-Chariot - Pulled by enslaved ogres
+3. The Never-Stopping Train - Runs on cursed tracks – no exits
+4. Dragon Corpse Glider - Hollowed-out wyvern skeleton
+5. The Geargrinder - Transforms between cart/tank/boat modes – poorly
+6. The Boss’s Personal Howdah - Mini-fortress on a troll’s back
+
+===== Folk =====
+
+### 1. Goblinoid Castes
+1. Tunnelborn - Pale cave-dwellers who see moonlight as poison
+2. Junkbloods - Scrap-city elites with rusted jewelry implants
+3. Marsh Speakers - Swamp-dwellers who bargain with bog monsters
+4. Hive Goblins - Communal clones serving a fungal queen
+5. Sunscorched - Surface-raiders with blackened skin from overexposure
+6. Deep Whisperers - Blind miners who follow the hum in the earth
+
+### 2. Underworld Hierarchy
+1. Gutter Kings - Rule flooded ruins with iron shivs
+2. Ratcatcher Guild - Controls food supply via vermin monopolies
+3. The Unlicensed - Non-union thieves – hunted by official guilds
+4. Bone Orators - Lawyers who argue with stolen skulls as precedent
+5. Sootskin Smugglers - Ash-covered tunnel-runners
+6. The Debt-Marked - Branded indentured servants
+
+### 3. Monster Hybrids
+1. Trollkin - Stubborn half-breeds who regenerate when angry
+2. Batgoblins - Wing-fingered moon worshippers
+3. Ratfolk - Plague doctors with prehensile tails
+4. Frogbloods - Amphibious swamp priests
+5. Spiderhand Clan - Silk-weaving assassins
+6. Ogreblood Brutes - Bouncers with removable teeth
+
+### 4. Industrial Classes
+1. Coalbelly Stokers - Furnace-tenders with black lung
+2. Gearbite Mechanics - Cyborgs with wrench prosthetics
+3. Acid Farmers - Cultivates corrosive slime for industry
+4. Piston Priests - Worship malfunctioning machines
+5. Blacksmoke Nobles - Live atop factory towers
+6. The Replaceable - Lowest-tier factory fodder
+
+### 5. Outsider Groups
+1. Dwarfblood Halfbreeds - Translator-caste with mining instincts
+2. Orc Puppet Tribes - Kept as attack dogs by greenskin overlords
+3. Hobgoblin Exiles - Disgraced tacticians turned mercenaries
+4. Gnome Collaborators - Tinkerers tolerated for their skills
+5. Batiri Mimics - Jungle goblins who wear stolen faces
+6. The Surface-Tainted - Work directly with humans
+
+### 6. Supernatural Afflicted
+1. Warpstone Mutants - Glowing outcasts with extra limbs
+2. Moon-Touched - Sleepwalking prophets
+3. Hollow Mask Cult - Wear dead skins to absorb memories
+4. The Twice-Born - Goblins who died and crawled back
+5. Blight Singers - Spread disease through song
+6. Chainbound - Spirit-possessed warriors
+
+===== Magic =====
+
+### 1. Bloody Useful Spells
+1. Squigsummon - Conjures 1d6 explosive fungal creatures – 50% loyalty
+2. Rustbolt - Corrodes metal into toxic shrapnel clouds
+3. Junk Meld - Fuses nearby garbage into temporary tools/weapons
+4. Toof Grenade - Pull out own tooth, throw as fragmentation bomb – regrows next dawn
+5. Greenskin - Turns target temporarily into photosynthesizing plant-goblin
+6. Stink Mirage - Creates olfactory illusions of delicious food/rotting corpses
+
+### 2. Curses with Personality
+1. The Itchy Brand - Mark burns when bearer tells lies – but also when nervous
+2. Boss Voice - Victim randomly shouts orders in dead warlord's tone
+3. Ratmouth - Teeth grow continuously, must gnaw to avoid jawlock
+4. Reverse Ancestry - Slowly transforms victim into their own grandfather
+5. Squig Parasite - Live baby squig grows in stomach – grants fire breath
+6. The Giggles - Uncontrollable laughter when seeing blood – including own
+
+### 3. Dubious Artifacts
+1. The Forever Torch - Burns without fuel... using bearer's memories
+2. Mood Helmet - Grants +2 INT but argues constantly in wearer's voice
+3. Shriekcoin - Gold piece that screams when spent
+4. Boss Pole - Whoever holds it sounds authoritative – even if whispering
+5. Teef O'Plenty - Bag that always has 1d4 random teeth inside
+6. The Green Spoon - Turns any liquid into spicy soup – including poison
+
+### 4. Unstable Blessings
+1. Mushroom Vision - See through walls – but also hallucinate squirrels
+2. Gutterborn Tough - Immune to disease – because already have all of them
+3. Lucky Foot - Advantage on stealth... but it's someone else's foot
+4. Danger Twitch - Ears flap when ambush is near – also when windy
+5. Boss' Favor - Critical hits make nearby goblins cheer – drawing attention
+6. Squig Sense - Always know where nearest explosive creature is
+
+### 5. Geas with Teeth
+1. The Big Job - Must attempt one impossible heist before dying
+2. Last Laugh Curse - If bearer dies unavenged, corpse becomes a joke-telling revenant
+3. Moon Promise - Break oath under full moon? Turns skin translucent
+4. Geargrinder's Oath - Sworn mechanic must fix anything broken – including bones
+5. The Green Tongue - Compelled to insult anyone of higher status
+6. Mama's Boy - Must send 50% of loot to dear old mum – who may not exist
+
+### 6. Grand Mysteries
+1. The Great Green - Mythic shared dream all goblins sometimes see
+2. Waaagh! Science - Collective belief makes improbable tech work
+3. The Missing God - Goblin deity who deliberately forgot themselves
+4. Teef Economy - Why do teeth hold value? Even bankers don't know
+5. The 13th Moon - Invisible celestial body only drunkards can find
+6. The Laughing Plague - Contagious curse that ends civilizations with bad jokes
+
+===== Vibes =====
+
+### 1. Distinctive Materials
+1. Rust-Copper Alloy - Orange corrosion patina that never stops flaking
+2. Squig Leather - Stretchy, slightly pulsating hides stitched with wire
+3. Bone Porcelain - Thin ceramic made from powdered skeletons
+4. Blackmold Wood - Fungus-hardened timber that glows when wet
+5. Gutter Glass - Melted debris with swirling poison colors
+6. Ratgut Rope - Sticky intestinal cordage that self-knots
+
+### 2. Signature Scents
+1. Boiling Mushroom Stew - Earthy with notes of foot odor
+2. Acrid Workshop Smog - Burning hair and ozone cocktails
+3. Overripe Squig Musk - Like rotten fruit stuffed with old meat
+4. Rustvine Flowers - Metallic pollen that makes teeth tingle
+5. The Great Green Stink - Clan-specific body odor markers
+6. Liquid Fear - Alarm pheromones bottled as torture weapons
+
+### 3. Tactile Textures
+1. Warpstone Bristles - Crystalline hairs that vibrate painfully
+2. Scabplate Armor - Hardened skin grafts over metal scraps
+3. Living Graffiti - Wall carvings that bleed when touched
+4. Sewer-Silk - Woven from giant spiderwebs and old bandages
+5. Gnawing Stones - Porous rocks goblins chew for mineral highs
+6. Itch Moss - Insulation that causes delightful rashes
+
+### 4. Distinctive Sounds
+1. The Chittering - Communal tooth-clicking language
+2. Junkwind Chimes - Hollow metal fragments clattering in tunnels
+3. Squig Song - Distress calls that sound like drunken singing
+4. The Boss Drum - Skull-and-skin percussion marking shifts
+5. Rat Symphony - Coordinated squeaks used as battle signals
+6. The Never-Rhythm - Underground resonance that disrupts sleep
+
+### 5. Cultural Aesthetics
+1. Junkpunk - Functional art from scavenged tech
+2. Fungus Baroque - Elaborate mushroom growth sculptures
+3. Rust Tribal - Corrosion patterns as status symbols
+4. Gutter Gothic - Pointed arches made of broken tools
+5. Bone Minimalism - Clean lines from polished skeletons
+6. Squig Expressionism - Paintings using explosive pigments
+
+### 6. Unmistakable Flavors
+1. Tunnel Licorice - Bitter root that numbs tongues
+2. Scrapmetal Soup - Iron-flavored broth with floating bolts
+3. Live Moss Ale - Carbonated drink that moves in your stomach
+4. Crispy Cave Roach - Shells crack like burnt candy
+5. Warpstone Candy - Glowing lozenges that change your sweat color
+6. The Boss' Special - Secret stew that different species taste differently
+
+===== Plot =====
+
+### 1. The Meek Beginning
+1. [SMALLCLAN] discovers [RUSTED RELIC] that could solve [DAILY STRUGGLE], if only..
+2. [NOBODY GOBLIN] is caught stealing [WORTHLESS TRINKET] from [LOCAL TYRANT]
+3. [MAD PROPHET] declares [FALSE PROPHECY] at [TRASH ALTAR], starting [CULT]
+4. [DISGRACED TINKER]'s [JUNK INVENTION] accidentally destroys [HOME CAVE]
+5. [RUNT] must pass [INITIATION TEST] by dawn or face [UNSPEAKABLE FATE]
+6. [OUTSIDER] offers [TOO-GOOD DEAL] to [ENTIRE TRIBE], smelling of [DECEPTION]
+
+### 2. The Big Mistake
+1. [GREEDY BOSS] orders [ILL-ADVISED RAID] on [POWERFUL FOE]'s [SHINY THING]
+2. [CURIOUS SCOUT] pokes [FORBIDDEN OBJECT], unleashing [ANCIENT CURSE]
+3. [TWO RIVALS]' feud accidentally burns down [ENTIRE VILLAGE'S FOOD SUPPLY]
+4. [FAKE SHAMAN] sells [USELESS CHARM] that angers [ACTUAL SPIRIT]
+5. [MESSENGER] mishears [IMPORTANT WARNING], causing [CATASTROPHIC MISUNDERSTANDING]
+6. [LAZY GUARD] falls asleep, allowing [THIEF] to steal [CLAN'S MOST SACRED GROT]
+
+### 3. The Desperate Scheme
+1. [SURVIVORS] must ally with [SWORN ENEMIES] to survive [COMMON THREAT]
+2. [TINKER TRIBE] builds [RIDICULOUS CONTRAPTION] to solve [IMPOSSIBLE PROBLEM]
+3. [COWARD] volunteers for [SUICIDE MISSION] to prove they're [NOT WEAKLING]
+4. [OLD LEGEND] suggests [SACRED PLACE] holds [LAST HOPE], guarded by [TERROR]
+5. [TREACHEROUS DEAL] is struck with [DARK ENTITY] for [TEMPORARY POWER]
+6. [DISTRACTION CREW] must [CAUSE CHAOS] while [SNEAKY TEAM] grabs [MACGUFFIN]
+
+### 4. The Glorious Screw-Up
+1. [BATTLE MACHINE] malfunctions, destroying [BOTH ARMIES]' [PRIDE]
+2. [STOLEN ITEM] turns out to be [CURSED/ALIVE/TRACKED], betraying [THIEVES]
+3. [FALSE PROPHECY] comes true in [WORST POSSIBLE WAY] for [BELIEVERS]
+4. [NATURAL DISASTER] reveals [SECRET TUNNEL] to [EVEN WORSE PROBLEM]
+5. [TRAITOR] switches sides mid-[BIG MOMENT], dooming [ORIGINAL PLAN]
+6. [SACRIFICE PLAY] works... but costs [UNEXPECTED DEAR PRICE]
+
+### 5. The Scrap Victory
+1. [UNLIKELY HERO] uses [FLAW/STIGMA] to exploit [VILLAIN'S WEAKNESS]
+2. [DISPOSABLE MINION] becomes [KEY PLAYER] by accident during [CLIMAX]
+3. [TWO FOES] eliminate each other while [PROTAGONISTS] loot [REWARDS]
+4. [BACKUP PLAN] involving [GROSS BIOLOGY] saves [REMAINING TRIBE]
+5. [ANCIENT TRADITION] is reinterpreted creatively to justify [QUESTIONABLE WIN]
+6. [SURVIVORS] declare [PYRRHIC VICTORY] while fleeing [COLLAPSING STRONGHOLD]
+
+### 6. The New Chaos
+1. [TEMPORARY LEADER] must now deal with [UNINTENDED POWER]
+2. [CURSE/MAGIC] leaves [LASTING CHANGE] on [LANDSCAPE/TRIBE]
+3. [PREVIOUSLY WEAK] faction rises to dominance using [LEFTOVER WEAPON]
+4. [SACRED RULE] is forever changed after [HERETICAL ACT] succeeds
+5. [REWARD] turns out to be [NEW NIGHTMARE], setting up [NEXT ADVENTURE]
+6. [CHRONICLER] wildly misrecords [EVENTS], creating [FALSE LEGEND]

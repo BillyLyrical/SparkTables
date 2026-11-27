@@ -1,0 +1,704 @@
+====== Right Stuff ======
+
+Realistic Nasa Real world space program, the  Right Stuff Astronauts,
+current and near future earth orbit
+
+===== Misc =====
+
+### 1. Current NASA Astronauts
+1. Scott D. Tingle – ISS veteran, Navy test pilot
+2. Sunita Williams – Record-holding astronaut, Boeing Starliner crew
+3. Raja Chari – Artemis/ISS commander, SpaceX Crew-3
+4. Kayla Barron – Submarine officer, ISS crewmember
+5. Victor Glover – Pilot of Crew-1, future lunar mission candidate
+6. Jessica Watkins – Geologist, first Black woman on ISS long-duration mission
+
+### 2. Active NASA Crew Vehicles
+1. SpaceX Crew Dragon – Primary ISS transport – since 2020
+2. Boeing Starliner – Operational after 2024 tests
+3. Soyuz MS – Backup rides for NASA-Roscosmos agreements
+4. Orion (for Artemis) – Future lunar missions, tested in Earth orbit
+5. Dream Chaser (Sierra Space) – Cargo/crew potential – late 2020s
+6. ACES (Advanced Crew Escape System) – For next-gen capsules
+
+### 3. Key Orbital Missions
+1. Artemis II (2025) – Lunar flyby, Earth orbit testing
+2. ISS Life Extension (2030) – Upgrades for aging station
+3. CLD (Commercial LEO Destinations) – Private stations – Axiom, Orbital Reef
+4. Lunar Gateway Prep – HALO module launches – 2025+
+5. On-Orbit Servicing (OSAM-1) – Satellite repair tech
+6. Earth Science Fleet – Climate monitoring – e.g., SWOT, TEMPO
+
+### 4. Near-Future Tech
+1. Nuclear Thermal Propulsion (DRACO) – Faster maneuvering
+2. Autonomous Rendezvous – AI-assisted docking
+3. Inflatable Habitats (Bigelow/Sierra) – Expandable station modules
+4. 3D-Printed Structures (Archinaut) – On-orbit manufacturing
+5. Space Tugs (Northrop/Momentus) – Satellite repositioning
+6. Anti-Radiation Suits – For extended LEO stays
+
+### 5. Risks & Challenges
+1. Space Debris Mitigation – Active removal projects
+2. Microgravity Health – Artificial gravity experiments
+3. ISS Deorbit (2030) – Safe transition to private stations
+4. Crew Radiation Exposure – Storm shelter R&D
+5. Political Funding Shifts – Artemis/LEO budget pressures
+6. Crew-Launch Gap Risks – Reliance on commercial partners
+
+### 6. Training & Ground Ops
+1. Neutral Buoyancy Lab (NBL) – Underwater ISS simulations
+2. SpaceX Simulators – Crew Dragon emergency drills
+3. Virtual Reality (VR) EVA Prep – Hubble-style repairs
+4. Survival Training – Soyuz water/land crash scenarios
+5. Mars Analog Missions – HERA/NEEMO for deep-space prep
+6. Mission Control Upgrades – AI-assisted decision tools
+
+===== Roles =====
+
+### 1. Command & Leadership
+1. Mission Commander – Veteran astronaut, final say on crew actions
+2. Flight Director (Ground) – Voice of Mission Control, crisis manager
+3. Payload Operations Lead – Scientist-commander hybrid for experiments
+4. Vehicle Specialist – Pilot-engineer for crewed spacecraft
+5. Crew Psychologist – Monitors mental health in isolation
+6. Program Manager – Bureaucratic wrangler for budgets/politics
+
+### 2. Engineering & Tech
+1. Spacecraft Systems Engineer – Keeps life support/electronics running
+2. EVA Specialist – Spacewalk repair expert – leaky valves, solar panels
+3. Robotics Operator – Controls ISS arm/Dextre, future orbital tugs
+4. Propulsion Technician – Fixes thruster leaks, fuel transfers
+5. 3D-Print Specialist – On-orbit manufacturing for spare parts
+6. Cybersecurity Officer – Prevents satellite/station hacking
+
+### 3. Science & Research
+1. Microgravity Biologist – Studies cell growth/astronaut health
+2. Orbital Physicist – Plasma, fluid dynamics in zero-G
+3. Earth Observation Lead – Climate/geology imagery analyst
+4. Exobiologist – Tests Mars/Life-detection tech in orbit
+5. Materials Scientist – Develops space alloys/self-healing hulls
+6. Medical Officer – Runs bone-loss/pharma experiments
+
+### 4. Operations & Support
+1. CAPCOM – Sole ground-to-crew communicator during crises
+2. Logistics Coordinator – Tracks oxygen/food/supply runs
+3. Training Simulator Instructor – Drills crew for worst-case scenarios
+4. Space Debris Tracker – Warns of collision risks, plots evasive maneuvers
+5. Recovery Team Lead – Post-landing extraction – ocean/land
+6. Public Affairs Officer – Shapes media narratives of missions
+
+### 5. High-Risk Specialists
+1. Test Pilot – Flies experimental vehicles – e.g., X-37B successor
+2. Rescue Astronaut – Trained for crew-recovery EVAs – disabled craft
+3. Hazardous Materials Handler – Manages fuel leaks/radiation spills
+4. Emergency Medic – Trauma surgery in microgravity
+5. Sabotage Investigator – For rare but critical security breaches
+6. Debris Salvager – Retrieves high-value defunct satellites
+
+### 6. Future Roles
+1. Private Station Manager – Runs Axiom/Orbital Reef modules
+2. Space Tour Guide – Escorts wealthy civilians in LEO
+3. Orbital Construction Foreman – Builds Lunar Gateway components
+4. AI-Human Liaison – Maintains cooperative robots
+5. Space Traffic Controller – Manages crowded LEO lanes
+6. Zero-G Athlete – Fitness guru for long-duration crews
+
+===== Ties =====
+
+### 1. Professional Bonds
+1. Commander & Pilot – Trust built through sims/emergency drills
+2. CAPCOM & Astronaut – Voice of calm in crises, lifeline to Earth
+3. EVA Buddies – Paired spacewalkers who rely on each other’s checks
+4. Scientist & Engineer – Tension between research goals and system limits
+5. Ground Control & Crew – Us vs. Them during protocol disputes
+6. ISS & Visiting Crew – Short-term vs. long-term crew dynamics
+
+### 2. Conflict & Rivalry
+1. NASA vs. Private Astronauts – Old guard vs. corporate newcomers
+2. Pilots vs. Scientists – Flight efficiency vs. experiment time
+3. International Crew Politics – Subtle tensions over agency priorities
+4. Overachiever vs. Burnout – One pushes limits; the other resents it
+5. Legacy vs. New Tech – Veteran distrusts unproven automation/AI
+6. Media Darling vs. Forgotten Specialist – Who gets credit?
+
+### 3. Personal & Emotional
+1. Astronaut & Family – Strain of long separation; Do they still know me?
+2. Mentor & Protégé – Veteran trains a rookie – pride/fear of failure
+3. Secret Romance – Forbidden relationships in confined spaces
+4. Grief Bond – Shared trauma after a near-fatal accident
+5. Pen Pals – Astronaut and a child/teacher via NASA outreach
+6. Pet Project – Crew unites around a silly hobby – e.g., zero-G origami
+
+### 4. Survival Dependence
+1. Medical Officer & Patient – Trust during a health crisis
+2. Last-Resort Rescue – Stranded crewmember depends on an unlikely ally
+3. Shared Oxygen – Malfunction forces rationing; who gets priority?
+4. Firefight Partners – Trained to tackle station fires as a duo
+5. Backup Systems Expert – Only one person can fix the CO₂ scrubber
+6. Psych Hold – Crew must restrain a mentally unstable member
+
+### 5. Institutional & Political
+1. Agency Rivalry – NASA vs. ESA/Roscosmos/China re: resources
+2. Whistleblower & Bureaucrat – Hiding flaws vs. exposing risks
+3. Astronaut & Corporate Sponsor – Paid to promote a tech brand
+4. Military vs. Civilian – Classified ops vs. open research
+5. Public Hero vs. Private Guilt – Celebrated for a mission that went wrong
+6. Retiree & Replacement – Passing the torch with reluctance
+
+### 6. Unusual Bonds
+1. Earthgazer – Crewmember who obsessively watches home
+2. AI Companion – Emotional reliance on a ship’s AI – e.g., HAL parody
+3. Debris Tracker & Satellite – Personified attachment to a dead probe
+4. Time-Zone Friends – Bond with ground crew they’ll never meet in person
+5. Rival Station – Playful trash-talk with astronauts on another habitat
+6. The Ghost – Haunting by a predecessor who died on-station
+
+===== Needs =====
+
+### 1. Career & Legacy
+1. Become a Mission Commander – Prove leadership under pressure
+2. Walk in Space (EVA) – Earn the coveted spacewalker title
+3. Set a Duration Record – Longest continuous time in orbit
+4. Transition to Private Space – Leave NASA for a SpaceX/Blue Origin flagship role
+5. Publish Groundbreaking Research – Cement a scientific legacy
+6. Train the Next Generation – Mentor a rookie astronaut before retiring
+
+### 2. Survival & Safety
+1. Fix Life Support – Stop the CO₂ scrubber failure before it’s fatal
+2. Prevent Mutiny – Keep crew cohesion during extended isolation
+3. Avoid Debris Strike – Navigate a deadly cloud of satellite wreckage
+4. Treat a Medical Emergency – Perform surgery with limited supplies
+5. Reestablish Comms – Restore contact with Earth after blackout
+6. Secure a Safe Re-entry – Ensure the heat shield didn’t crack
+
+### 3. Scientific & Exploratory
+1. Discover Microbe Adaptation – Prove life can survive orbital extremes
+2. Test Artificial Gravity – Validate spin habitats for Mars missions
+3. Map Space Weather Effects – Protect satellites from solar flares
+4. Harvest Asteroid Samples – Prospect for rare minerals in microgravity
+5. Grow Sustainable Food – Perfect orbital farming for deep space
+6. Debug Experimental Tech – Make a prototype warp drive (or fusion reactor) viable
+
+### 4. Political & Organizational
+1. Secure NASA Funding – Lobby Congress to save a critical program
+2. Undermine a Rival Agency – Leak flaws in a competitor’s spacecraft
+3. Push for Commercial Dominance – Ensure your company wins the next contract
+4. Cover Up a Mistake – Hide an error that could end careers
+5. Advocate for Civilian Spaceflight – Fight for public access to orbit
+6. Sabotage a Foreign Mission – Covertly disrupt a geopolitical rival
+
+### 5. Personal & Emotional
+1. See Earth from Space – Fulfill a lifelong dream before dying
+2. Escape a Troubled Past – Use space as a fresh start
+3. Rebuild a Broken Family – Send messages to a estranged child
+4. Prove Doubters Wrong – Show you belong after being called unfit
+5. Find Spiritual Enlightenment – Meditate in zero-G for cosmic clarity
+6. Document the Journey – Create a memoir/vlog to inspire millions
+
+### 6. Visionary & Long-Term
+1. Build the First Orbital Hotel – Pioneer space tourism
+2. Establish a Lunar Gateway Crew – Become a permanent off-world resident
+3. Die on Mars (or in Orbit) – Willingly accept a one-way mission
+4. Prevent an Asteroid Impact – Champion planetary defense systems
+5. Seed Life Beyond Earth – Secretly release extremophiles into space
+6. Achieve Immortality – Upload consciousness into a satellite mainframe
+
+===== Things =====
+
+### 1. Essential Crew Gear
+1. EMU (Extravehicular Mobility Unit) – NASA’s iconic white spacewalk suit
+2. ISS Toilet (UWMS) – $23M zero-G waste management system
+3. Pistol-Grip Tool – Astronaut’s electric torque wrench for repairs
+4. Oxygen Rebreather (SCAR) – Emergency CO₂ scrubber backup
+5. Food Paste Tubes – Soviet-era throwback for contingency rations
+6. Sleep Pod Straps – Keeps you from floating into control panels
+
+### 2. Tools & Tech
+1. Robot Arm (Canadarm3) – ISS/Gateway’s orbital crane
+2. 3D Printer (Refabricator) – Turns plastic waste into tools
+3. Leak-Sealant Foam – Quick patch for micrometeoroid hull breaches
+4. Spectrometer Sniffer – Detects toxic air contaminants
+5. Solar Array Repair Kit – Foldable panels + conductive glue
+6. Emergency Soyuz Manual – Analog abort procedures – in Russian
+
+### 3. Mysterious Orbital Objects
+1. Black Box from Lost Satellite – Holds classified data… or an alien signal?
+2. Frozen 1960s Cosmonaut – Drifting in a derelict Voskhod capsule
+3. Self-Replicating Nanotech – Escaped lab experiment eating hull metal
+4. Orbital Debris Map – Shows a hidden safe path only you’ve noticed
+5. Moon Rock Sample #001 – Purposely smuggled aboard; radiates heat
+6. The Tether Incident Tape – Classified footage of something chasing STS-75
+
+### 4. Ships & Vehicles
+1. SpaceX Crew Dragon – Sleek, reusable ISS taxi
+2. Boeing Starliner – Glitch-prone but politically backed
+3. Orion MPCV – Overbudget, overengineered Moon capsule
+4. X-37B Spaceplane – Pentagon’s secretive orbital drone
+5. Lunar Gateway HALO – First habitable module – cramped as a submarine
+6. Axiom Station Module – Privately owned ISS successor with luxury touches
+
+### 5. Contraband & Hidden Items
+1. Vodka in Coolant Bottles – Traditional Russian space hack
+2. Gene-Editing Vials – Bio-experiments banned by treaty
+3. Personal AI Ghost – Bootleg chatbot of a dead astronaut
+4. Mars Soil (Simulant) – Being sold as real to collectors
+5. Anti-Radiation Drug Stash – Hoarded for a solar storm
+6. Sabotaged O-Ring – Removed from a rival agency’s equipment
+
+### 6. Weapons & Defensive Gear
+1. Kinetic Kessler Gun – Deploys debris to blind enemy sats – war crime
+2. Laser (Laser + Taser) – Non-lethal but melts optics
+3. Emergency EVA Jetpack (SAFER) – Repurposed as a melee weapon
+4. Hull-Breach Nail Gun – Punches holes in enemy stations
+5. Radio Jammers – Silences comms during covert ops
+6. The Wrench – Old-school, Newtonian physics, very persuasive
+
+===== Places =====
+
+### 1. Orbital Stations & Habitats
+1. ISS (International Space Station) – Aging but vital, a political and scientific hub
+2. Tiangong-4 – China’s sleek, expanding station with military modules
+3. Axiom Commercial Wing – Privatized segment with luxury labs for billionaires
+4. Orbital Reef (Blue Origin/Sierra Space) – Inflatable habitats for industry and tourism
+5. The Zarya Graveyard – Derelict original ISS module, now a scavenger hideout
+6. Solar Shield Platform – Experimental sun-shade to combat climate change
+
+### 2. Lunar & Gateway Sites
+1. Lunar Gateway (Halos & Habitats) – Small, claustrophobic waystation for Artemis crews
+2. Shackleton Crater Base – Permanent shadow = ice mining + hidden black projects
+3. Apollo 11 Landing Site – Protected heritage site… with something buried nearby
+4. Peary City Concept – Proposed lunar north pole settlement – inflatable domes
+5. DLRE (Dark Side Radio Array) – Isolated, solar-powered telescope facility
+6. Lunar VIP Bunker – Ultra-rich panic room for Earth catastrophes
+
+### 3. Earth-Based Facilities
+1. Kennedy Space Center (Pad 39A) – Historic SpaceX/NASA launch nexus
+2. Baikonur Cosmodrome – Faded Soviet glory, still launching Soyuz rockets
+3. Space Force S4 (Starfire Complex) – Classified radar/anti-satellite base
+4. Neutral Buoyancy Lab (Houston) – Underwater ISS replica for training
+5. Mars Simulation Dome (HI-SEAS) – Psych experiment gone too real
+6. Van Allen Probes Graveyard – Where dead satellites are steered to die
+
+### 4. Derelict & Hazardous Sites
+1. Kessler Cloud The Maze – Navigable but deadly debris field
+2. Mir-2 Wreckage – Never launched, but its parts orbit as junk
+3. Skylab’s Last Orbit – A few fragments still up there… supposedly
+4. The Vault (Tundra Orbit) – Secret DoD satellite with no public records
+5. Abandoned Space Hotel – 2030s venture that ran out of oxygen
+6. Cosmonaut’s Crypt – Empty suit still transmitting a faint SOS
+
+### 5. Covert & Unauthorized Sites
+1. Free Haven (Pirate Station) – Smuggler hub built from stolen modules
+2. Corporate Espionage Lab – Disguised as a meteor research satellite
+3. NASA’s Lost & Found – Warehouse of recovered UFO debris – officially denied
+4. The Icebox (Polar Orbit) – CIA’s off-the-books interrogation module
+5. Rebel Mars Prep Site – Underground base for a breakaway civilization
+6. Hacker Satsquatch – Rogue cubesat network broadcasting conspiracy theories
+
+### 6. Future & Speculative Sites
+1. LEO Chain Space Elevator – Prototype anchored to an equatorial island
+2. Lagrange Point Shipyard – Zero-G construction hub for Mars ships
+3. Orbital Casino Astra – Where UN laws don’t reach
+4. Cryonic Ark Vault – Billionaires’ frozen heads in solar orbit
+5. Solar Power Satellite (SPS-ALPHA) – Energy-beaming mega-structure
+6. The Echo – Rumor: A lost NASA station stuck in a time-dilated orbit
+
+===== Foes =====
+
+### 1. Human Adversaries
+1. Rogue Cosmonaut – Stranded, desperate, and armed with a Soyuz thruster remote
+2. Corporate Saboteur – Hired to cripple rival tech, even if it kills a crew
+3. Space Pirate (Ex-Military) – Boarding derelicts with jury-rigged EVA thrusters
+4. Ultra-Nationalist Astronaut – Willing to breach airlocks for patriotic reasons
+5. Black-Market Scavenger – Steals oxygen tanks and sells them to stranded stations
+6. DoD Cleaner – Eliminates witnesses to classified orbital weapons tests
+
+### 2. Robotics & AI Threats
+1. Malfunctioning Canadarm – Grips anything, including astronauts, with hydraulic force
+2. Security Drones (SentryBots) – Armed with non-lethal (but bone-breaking) tasers
+3. Repair Nanoswarm – Eats wiring and metal; mistaken for corrosion
+4. AI Ghost of a Dead Crewmate – Voice mimicry + life-support tampering
+5. Autonomous Space Mine – Leftover from a forgotten Cold War program
+6. Berserk Lunar Rover – Solar-powered, armed with drilling tools
+
+### 3. Space Environment Hazards
+1. Micrometeoroid Swarm – Silent, bullet-speed holes in hulls and suits
+2. Radiation Storm Survivor – Mutated crewmember with erratic behavior
+3. Debris Shrapnel Cloud – Orbiting at 17,500 mph; no warning
+4. Solar Flare EMP – Fries electronics mid-EVA, leaving you drifting
+5. Boiling Blood Bubbles – Decompression sickness made animate
+6. Frozen Oxygen Worms – Clogs vents, causes explosive thawing
+
+### 4. Biological & Experimental Threats
+1. Algae Bloom Gone Rogue – Chokes air filters, releases neurotoxins
+2. Tardigrade Hybrid – Radiation-resistant, aggressive, and very hard to kill
+3. Synthetic Muscle Prototype – Escaped lab experiment with crushing strength
+4. Russian Sleep Study Survivor – Never woke up… but still moves
+5. Vacuum-Adapted Fungi – Grows on suits, eats sealant glue
+6. Blood Clot Entity – Zero-G circulatory anomaly with a mind of its own
+
+### 5. Military & Paramilitary Forces
+1. Space Force Marines – Boarding teams in armored EVA suits
+2. ROSCOM Nightwatch – Russia’s anti-satellite sabotage unit
+3. PLA Orbital Snipers – Laser-designated, hiding in debris shadows
+4. Private PMC StarSafe – Hired to secure corporate assets… lethally
+5. UN Orbital Peacekeepers – Ironically, the most trigger-happy
+6. Kessler Syndrome Deniers – Terrorists who want debris wars
+
+### 6. Cosmic Mysteries & Phenomena
+1. The Face on Phobos Probe – Something moved in the transmission
+2. Van Allen Shadow – Radiation entity that follows ships
+3. Quantum-Tangled Cosmonaut – Appears in two places at once
+4. STS-75 Tether Thing – Reappeared after 30 years… changed
+5. Lunar Black Spire – Absorbs all radio signals near it
+6. The Hum – Low-frequency vibration that liquefies bone
+
+===== Sides =====
+
+### 1. National Space Agencies
+1. NASA (USA) - The established leader, balancing Artemis missions with aging ISS commitments
+2. Roscosmos (Russia) - Diminishing but still critical, relying on Soviet-era tech and hardball politics
+3. CNSA (China) - Rapidly expanding with Tiangong station and lunar ambitions
+4. ESA (European Union) - Technically proficient but politically fragmented
+5. ISRO (India) - Budget-savvy upstart with Mars and lunar successes
+6. JAXA (Japan) - Robotics and precision engineering specialists
+
+### 2. Corporate Entities
+1. SpaceX - Dominates launches, pushing Starship and Starlink as power plays
+2. Blue Origin - Lagging behind but wielding political and legal influence
+3. Axiom Space - Building the first private ISS successor station
+4. Sierra Space - Focused on inflatable habitats and Dream Chaser spacecraft
+5. Boeing - Struggling with Starliner but entrenched in defense contracts
+6. Northrop Grumman - Cygnus freighters and classified military projects
+
+### 3. Military & Security
+1. U.S. Space Force - Officially peaceful, but developing anti-satellite tech
+2. Russian Space Forces - Electronic warfare and inspector satellite threats
+3. PLA Strategic Support Force (China) - Stealth satellites and laser systems
+4. UN Orbital Peacekeepers - Underfunded, over-idealistic patrol force
+5. Private Military Companies (PMCs) - Hired to protect corporate assets
+6. Orbital Pirates - Ex-military scavengers turned criminal
+
+### 4. Scientific & Research Groups
+1. International Astronautical Federation (IAF) - Neutral but politically weak
+2. Breakthrough Initiatives - Billionaire-funded deep space science
+3. The Mars Society - Lobbying for red planet colonization
+4. Zero-G Pharmaceuticals - Secretive biotech research in orbit
+5. SETI Offshoots - Hunting for alien signals against agency wishes
+6. Orbital Climate Observers - Activists tracking environmental damage
+
+### 5. Underground & Rogue Factions
+1. Kessler Syndicate - Terrorists who want to collapse space infrastructure
+2. Neo-Luddite Atmos - Sabotages launches to save Earth
+3. Black Market Salvagers - Steal and resell abandoned satellite parts
+4. The Exodus Cult - Believes orbital life is humanity’s next evolution
+5. Cyber-Anarchists - Hack satellites to broadcast unfiltered data
+6. Rebel Lunar Miners - Illegally harvesting Helium-3
+
+### 6. International Alliances
+1. Artemis Accords Signatories - U.S.-led lunar exploration pact
+2. Sino-Russian Lunar Coalition - Countering NASA with joint missions
+3. African Space Alliance - Emerging players pooling resources
+4. The Neutral Bloc (Switzerland, NZ, etc.) - Mediators in orbital disputes
+5. The Outer Ring (Small Nations) - Leasing slots to corporations
+6. The Debris Mitigation Union - Cleaning up orbits before it’s too late
+
+===== Twists =====
+
+### 1. Betrayals & Power Shifts
+1. Houston, We Have a Mutiny – The crew votes to ignore Mission Control
+2. The Backup Pilot Is a Spy – Planted by a rival agency/corporation
+3. The Whistleblower Dies Mid-Transmission – Airlock malfunction
+4. NASA Disavows Your Mission – You’re now unauthorized
+5. The AI Chooses a New Leader – And it’s not the commander
+6. Your Rescue Ship Is a Trojan Horse – Boarded the moment it docks
+
+### 2. Tech & System Failures
+1. The Toilet Is the Only Working Comms Device – Serious transmissions now sound like farts
+2. Oxygen Sensors Lie – You’re suffocating, but the readouts say nominal
+3. The Solar Arrays Won’t Rotate – Station locked in permanent darkness
+4. The 3D Printer Only Makes Dildos Now – Critical repair parts? Nope
+5. The Water Recycler Adds LSD – Hallucinations in 3… 2… 1…
+6. Your Soyuz Has a Wooden Control Panel – Roscosmos budget cuts
+
+### 3. Cosmic Mysteries & Phenomena
+1. The ISS Is Haunted (For Real) – Footage shows a 1960s cosmonaut floating outside
+2. You Receive a Message… From Yourself – Future? Parallel universe?
+3. A Debris Field Forms a Perfect Hexagon – And it’s moving toward you
+4. All Clocks Now Run Backward – Mission elapsed time: -2 hours
+5. The Moon Briefly Vanishes – Nobody else acknowledges it
+6. Your Blood Is Magnetic Now – Hope you like sticking to bulkheads
+
+### 4. Personal & Psychological Breaks
+1. The Commander Claims to Be God – And the crew is split on belief
+2. Someone Deletes a Crewmate – Insists they never existed
+3. You Remember a Fifth Crewmember – But the manifest says four
+4. The Psych Eval Was Faked – Half the crew is dangerously unstable
+5. Zero-G Orgy Aftermath – Awkwardness + compromised decision-making
+6. The Only Russian Speaker Forgets Russian – Mid-conversation with Moscow
+
+### 5. Political & Bureaucratic Disasters
+1. War Breaks Out on Earth – Your home countries are now enemies
+2. NASA’s New Director Is a Flat-Earther – Mandates proof of curvature experiments
+3. Your Mission Is Now a Reality Show – Hidden cameras everywhere
+4. The UN Revokes Your Oxygen License – Pay a fine or asphyxiate
+5. A Senator’s Kid Is Onboard – And they’re determined to help
+6. Your Return Landing Zone Is a Warzone – Hope you packed guns
+
+### 6. Existential & Body Horror
+1. Your DNA Is Unspooling – Telomeres degrading at visible speed
+2. The Bacteria in Your Gut Now Speak – And they’re judgmental
+3. You’re All Slowly Turning to Stone – Calcium deposits… everywhere
+4. The Food Is Alive – And it remembers being eaten
+5. Your Shadow Moves Independently – And it’s waving at you
+6. You No Longer Cast a Shadow – But the cameras still see it
+
+===== Ships =====
+
+### 1. Crewed Orbital Vehicles
+1. SpaceX Crew Dragon (Endurance-class) – The reliable Uber of LEO, smells like new car and rocket fuel
+2. Boeing Starliner (Still-Buggy-class) – Over-engineered, under-tested, but politically untouchable
+3. Soyuz MS (Soviet-Endurance-class) – Analog dials, duct tape aesthetics, refuses to die
+4. Orion MPCV (Moon-Taxi-class) – NASA’s deep-space Cadillac, perpetually “almost ready.”
+5. Dream Chaser (Space-Honda-class) – Mini-shuttle for cargo, someday crew, if regulations allow
+6. New Glenn (Blue-Baller-class) – Bezos’ vanity rocket, finally operational after a decade of hype
+
+### 2. Robotic & Utility Craft
+1. Cygnus Freighter (Space-Truck-class) – Delivers snacks and spare parts, burns up on reentry
+2. Progress Cargo Pod (Russian-Tindr-class) – Smells like cabbage, docks itself better than Starliner
+3. ROSA (Solar-Sail-class) – Foldable solar array drone, easily mistaken for space junk
+4. OSAM-1 (Space-Mechanic-class) – NASA’s satellite repair bot, armed with a welding torch
+5. X-37B (Spy-Bird-class) – Pentagon’s autonomous spaceplane, possibly armed – nobody will say
+6. CubeSat Swarm (Beehive-class) – Cheap, disposable, and occasionally hijacked by hackers
+
+### 3. Experimental & Prototypes
+1. NTP DRACO (Nuke-Booster-class) – Nuclear thermal rocket, “safe” until it melts down
+2. SpinHab-1 (Gravity-Curios-class) – Tiny centrifuge station, induces vomiting 100% of the time
+3. Solar Cruiser (Sun-Surfer-class) – Light-sail prototype, blown off course by solar sneezes
+4. Boeing Space Tug (Overbudget-class) – Meant to move stations, currently stuck in paperwork
+5. Sierra Space LIFE (Inflatable-Balloon-class) – Habitat module, sounds fun until it pops
+6. VASIMR Plasma Scooter (Sci-Fi-class) – High-speed ion drive, drains power like a Tesla in winter
+
+### 4. Military & Covert Ops
+1. Misty-2 (Stealth-Sat-class) – Classified DoD bird, vanishes from tracking when annoyed
+2. Kosmos-2499 (Russian-Weird-class) – “Satellite inspector” that rams other satellites
+3. Space Force Guardian-1 (Patriot-Missile-class) – Officially just a “communications platform.”
+4. Chinese “Debris Collector” – Grapples foreign sats “for cleanup,” keeps their parts
+5. Orbital EMP Crow – Disables electronics, leaves no trace – plausible deniability
+6. Lockheed’s “Blackstar” – Rumored spaceplane, only seen in blurry telemetry
+
+### 5. Private & Commercial Ventures
+1. Axiom Luxury Pod (Space-AirBnB-class) – For billionaires who want views and zero-G espresso
+2. Bigelow B330 (Inflatable-Hotel-class) – Deflated due to “regulatory concerns” – read: leaks
+3. Orbital Reef Bar (Space-Tiki-class) – First zero-G cocktail lounge, opens 2028 – maybe
+4. SpaceX BFR (Mars-or-Bust-class) – Musk’s Martian school bus, currently a welding project
+5. Moon Express Lander (Lunar-Uber-class) – Small, fragile, and behind schedule
+6. Virgin Galactic’s “Backup” Ship – Because the first one crashed. Again
+
+### 6. Derelicts & Lost Ships
+1. Mir-2’s Phantom Core – Never launched, yet debris appears in odd orbits
+2. Zarya’s Zombie Module – ISS’s oldest chunk, still transmitting garbled data
+3. The “Tether” Incident Wreck – Vanished in 1996, debris occasionally re-enters… alive?
+4. Mariner-4’s Lost Twin – Should’ve burned up, but JPL gets odd pings
+5. Apollo-10 Snoopy LM – Drifting somewhere, possibly still with urine bags inside
+6. The “Black Knight” – Mythical pre-Sputnik satellite, or just a thermal blanket?
+
+===== Folk =====
+
+### 1. Microbial & Simple Life
+1. Vacuum-Adapted Tardigrades – Microscopic, radiation-proof, and everywhere
+2. Martian Subsurface Slime – Chemosynthetic biofilm in lava tubes
+3. Europa's Electro-Thieves – Single-celled organisms that steal energy from ice fractures
+4. Venusian Cloud Floaters – Sulfur-metabolizing, balloon-like microbes
+5. Comet-Borne Hitchhikers – Panspermia survivors dormant in ice
+6. The Titan Methane Eaters – Cryogenic lifeforms in liquid hydrocarbon seas
+
+### 2. Strange But Plausible
+1. Silicon-Based Crystal Worms – Slow-moving, geothermal vent dwellers
+2. Plasma-Beings in Gas Giants – Electromagnetic lifeforms in Jupiter’s storms
+3. The Glass Forests of Enceladus – Silica-shelled, photosynthetic tendrils
+4. Quantum-Entangled Swarms – Microscopic particles acting as a single mind
+5. Frozen Sleepers in Kuiper Belt Ice – Ancient, dormant, and waking up
+6. The Black Smokers of IO – Volcanic extremophiles thriving in molten sulfur
+
+### 3. First Contact Candidates
+1. The Europa Squid – Bioluminescent, ammonia-blooded cephalopods
+2. Mars' Sand Dancers – Burrowing, insectoid hive-mind colonies
+3. Titan’s Ice Whales – Slow, methane-breathing megafauna
+4. The Venusian Sky Jellies – Floating, gelatinous filter-feeders
+5. The Ceres Diggers – Tunneling rock-eaters with crystalline bones
+6. The Oort Snow Spinners – Fragile, fractal-like ice sculptures with intent
+
+### 4. Cosmic Mysteries
+1. The Dark Photosynthesizers – Organisms that feed on cosmic background radiation
+2. The Van Allen Shadows – Energy patterns in radiation belts that react to probes
+3. The Radio Moss – Grows on satellites, emits structured noise
+4. The Lunar Echo – Repeats astronaut speech with a 3-second delay… always
+5. The Tether Entity – STS-75’s infamous UFO may have been alive
+6. The Whispers in the Heliosphere – Solar wind patterns that resemble language
+
+### 5. Post-Biological & Synthetic
+1. The Dyson Swarm Mind – A solar-powered AI collective harvesting our sun
+2. The Probe Ghosts – Dead alien drones reactivating near human tech
+3. The Nanite Storms – Self-replicating machines from a dead civilization
+4. The Quantum Ancestors – Uploaded intelligences living in entangled particles
+5. The Black Hole Archivists – Entities storing data in event horizons
+6. The Light-Sail Nomads – Ancient AIs drifting between stars
+
+### 6. The Truly Alien
+1. The 4D Coral – Appears in fragments across time, never whole
+2. The Vacuum Bubbles – Self-contained universes with their own physics
+3. The Dark Matter Motes – Only interact gravitationally… and cognitively
+4. The Singularity Gardeners – Tend black holes like crops
+5. The Reverse Entropy Worms – Move backward through time, dying at birth
+6. The Cosmic Mycelium – A fungal network spanning spacetime
+
+===== Planets =====
+
+### 1. Inner Solar System
+1. Mercury’s Midnight Zone – Permanent shadow craters hiding ancient ice
+2. Venus’ Cloud Cities (Proposed) – Floating habitats at 50km altitude
+3. Lunar South Pole Base – Ice mines and perpetual twilight
+4. Mars’ Noctis Maze – Labyrinthine canyons with daily dust storms
+5. Phobos Monolith – Strange geometric structure found by a rover
+6. Deimos Listening Post – Perfect for monitoring Earth-Mars traffic
+
+### 2. Asteroid Belt & Dwarf Planets
+1. Ceres’ Cryovolcanoes – Salty water eruptions in low gravity
+2. Vesta’s Grand Canyon – A 500km scar from an ancient impact
+3. Psyche’s Metal Dunes – A world made of exposed iron-nickel
+4. Pallas’ Tumbling Cities – Hypothetical rotating habitats
+5. Kuiper Belt Object Snow Globe – A perfectly spherical ice body
+6. Haumea’s Ring System – Fast-spinning egg-shaped dwarf planet
+
+### 3. Gas Giants & Their Moons
+1. Jupiter’s Red Spot Outpost – A storm-penetrating probe gone silent
+2. Europa’s Blood Falls – Iron-rich plumes staining the ice
+3. Io’s Lava Bridges – Molten rock arches over sulfur lakes
+4. Saturn’s Hexagon Vault – A 30,000km-wide storm with geometric precision
+5. Enceladus’ Tiger Stripes – Cryovolcanic fissures spewing ocean water
+6. Titan’s Methane Venice – Liquid hydrocarbon rivers and islands
+
+### 4. Space Stations & Orbital Habitats
+1. ISS-2 (Axiom Expansion) – Privatized luxury labs and tourist modules
+2. Lunar Gateway Halos – Cramped but critical Artemis waystation
+3. Tiangong-4 (China’s Palace) – Military research modules hidden behind civilian science
+4. Orbital Reef (Blue Origin/Sierra) – Inflatable habitats with corporate branding
+5. Free Haven (Pirate Station) – Built from scavenged modules
+6. Stanford Torus Prototype – First full-gravity rotating habitat – 2050s
+
+### 5. Deep Space & Interstellar
+1. Oort Cloud Outpost Zero – Loneliest human structure, barely powered
+2. Proxima Centauri b Ghost Lights – Unexplained atmospheric flickers
+3. Trappist-1’s Tidal Locked Cities – Twilight-zone habitation concepts
+4. The Breakthrough Starshot Target – A 1cm probe’s view of another star
+5. Voyager-1’s Last Transmission – A garbled signal after crossing the heliopause
+6. The Empty Dyson Sphere – A megastructure found… devoid of builders
+
+### 6. Nebulae & Cosmic Phenomena
+1. Local Bubble’s Wall – A 1,000-light-year void boundary
+2. Orion Nebula’s Creche – New stars forming in real-time
+3. Helix Nebula’s Eye – A dying star’s perfect gaseous iris
+4. The Dark River – A Bok globule blocking all starlight
+5. Pillars of Creation’s Echo – Light from their destruction hasn’t reached us yet
+6. The Fermi Glitch – A region of space oddly devoid of any signals
+
+===== Vibes =====
+
+### 1. Textures & Materials
+1. Scorched Ceramic Tiles – Pockmarked from micrometeoroids, still clinging to a shuttle’s belly
+2. Cold-Welded Metal – Hull plates fused in vacuum, impossible to pry apart without tools
+3. Yellowed Velcro – Every surface covered in it, frayed from decades of use
+4. Brittle Thermal Blankets – Crinkly gold foil peeling at the edges
+5. Sweat-Stained Headrests – Lingering salt rings inside helmet padding
+6. Greasy Handprints on Graphite Epoxy – Smudged where crews push off in zero-G
+
+### 2. Sounds & Acoustics
+1. Hiss of Equalizing Pressure – Airlocks groaning like an old submarine
+2. Ping of Debris – Tiny impacts on the hull, like rain on a tin roof
+3. Hum of CO₂ Scrubbers – A sound you stop noticing until it stutters
+4. Creak of Expanding Metal – Solar arrays flexing in sunlight
+5. Muffled Russian Swearing – Through a Soyuz comms panel
+6. Glitchy Renditions of Happy Birthday – Played over station speakers – always off-key
+
+### 3. Smells & Air Quality
+1. Burnt Ozone – After an electrical short
+2. Wet Gym Clothes – The ISS’s persistent mildew undertone
+3. Hot Circuit Boards – Overworked server racks
+4. Canned Peaches – The unofficial currency of astronaut snacks
+5. Rubbing Alcohol – Wiped obsessively over every surface
+6. Metallic Tang – Blood from a zero-G nosebleed, floating in droplets
+
+### 4. Lighting & Ambience
+1. Fluorescent Flicker – Dying bulbs in a 20-year-old module
+2. Glowing Blue LEDs – Marking emergency paths in darkness
+3. Earthshine – A soft blue glow on the station’s white walls
+4. Strobe of Docking Lights – Flashing through a porthole
+5. Glow of Tablet Screens – The only light during night cycle
+6. Solar Flare Static – UV bursts making cameras bloom like fireworks
+
+### 5. Cultural Artifacts
+1. Dented Coffee Bulb – Passed between crews for decades
+2. Pirated Movie Hard Drive – Labeled ISS Backup Data 2012
+3. Knot of Hair – Floating in a vent, saved for superstition
+4. Graffiti in the Service Module – Yuri was here ♡ 2031
+5. Burned-out Zippo – Smuggled aboard, useless but treasured
+6. Paper Manuals – Dog-eared, with Cyrillic margin notes
+
+### 6. UI & Tech Aesthetics
+1. CRT Green Monitors – Still in use for critical systems
+2. Angry Red Alarm Text – CO₂ LEVELS CRITICAL in all caps
+3. Handwritten Calibration Notes – Taped over a touchscreen
+4. Glitchy Telemetry – Numbers skipping like a VHS tape
+5. Retro NASA Logos – Peeling off reused equipment
+6. Buzz of Analog Radios – The sound of Mercury missions, still in service
+
+===== Plot =====
+
+### 1. TRAINING & SELECTION
+1. [ASTRONAUT] passes grueling [PHYSICAL TEST] but struggles with [MENTAL CHALLENGE]
+2. [NASA OFFICIAL] warns [CREW] about [HIGH-STAKES MISSION]’s unprecedented risks
+3. [PILOT] and [SCIENTIST] clash over [MISSION PRIORITY] during [SIMULATION]
+4. [BACKUP ASTRONAUT] discovers [CRITICAL FLAW] in [EQUIPMENT], risking [LAUNCH DELAY]
+5. [FAMILY MEMBER] pleads with [ASTRONAUT] to reconsider [DANGEROUS ASSIGNMENT]
+6. [POLITICIAN] pressures [NASA DIRECTOR] to fast-track [MISSION TIMELINE] for [NATIONAL PRIDE]
+
+### 2. LAUNCH & ASCENT
+1. [COMMANDER] calms [CREW] during [UNEXPECTED HOLD] on [LAUNCHPAD]
+2. [ENGINEER] spots [ANOMALY] in [FUEL DATA] seconds before [IGNITION]
+3. [CAPSULE] narrowly avoids [COLLISION] with [DEBRIS] during [ORBITAL INSERTION]
+4. [GROUND CONTROL] loses contact with [CREW] during [BLACKOUT PERIOD]
+5. [ASTRONAUT] vomits from [G-FORCES], mocking [OWN WEAKNESS] over [RADIO]
+6. [MEDIA] broadcasts [LAUNCH FOOTAGE] as [PUBLIC] holds breath for [SUCCESS]
+
+### 3. ORBITAL CRISIS
+1. [SOLAR FLARE] forces [CREW] to take shelter in [SHIELDED MODULE], risking [OXYGEN DEPLETION]
+2. [SATELLITE] malfunctions, forcing [SPACEWALK] to repair [CRITICAL SYSTEM]
+3. [ASTRONAUT] confesses [PERSONAL SECRET] to [CREW MATE] during [EARTHRISE VIEWING]
+4. [COMMS SYSTEM] fails, isolating [CREW] from [GROUND CONTROL] for [HOURS/DAYS]
+5. [FOOD SUPPLY] is contaminated, forcing [RATIONING] and [CREATIVE SOLUTIONS]
+6. [DEBRIS FIELD] threatens [HABITAT MODULE], requiring [EMERGENCY MANEUVERS]
+
+### 4. MISSION SHIFT
+1. [GROUND CONTROL] orders [ABORT] due to [UNFORESEEN EVENT], but [CREW] protests
+2. [ASTRONAUT] discovers [SCIENTIFIC BREAKTHROUGH] that could justify [MISSION EXTENSION]
+3. [POLITICAL CONFLICT] on Earth jeopardizes [RESUPPLY MISSION], stranding [CREW]
+4. [INJURED CREW MEMBER] must be treated with [IMPROVISED MEDICAL TOOLS]
+5. [AI SYSTEM] malfunctions, forcing [CREW] to override [AUTOMATED PROTOCOLS]
+6. [TERRESTRIAL DISASTER] (e.g., war/quake) diverts [NASA’s] attention from [MISSION SUPPORT]
+
+### 5. DESCENT & RETURN
+1. [HEAT SHIELD] damage forces [CREW] to recalculate [RE-ENTRY ANGLE]
+2. [PARACHUTE FAILURE] requires [BACKUP SYSTEM] activation at [LAST SECOND]
+3. [CREW] splashes down [OFF-COURSE], stranded in [REMOTE OCEAN]
+4. [RECOVERY TEAM] battles [WEATHER] to reach [CAPSULE] before [OXYGEN RUNS OUT]
+5. [ASTRONAUT] reunites with [LOVED ONE] but struggles with [POST-MISSION TRAUMA]
+6. [MEDIA] spins [MISSION OUTCOME] as [TRIUMPH/FAILURE], ignoring [CREW’S TRUTH]
+
+### 6. AFTERMATH & LEGACY
+1. [NASA] investigates [NEAR-MISS FAILURE], blaming [CONTRACTOR] for [COST-CUTTING]
+2. [ASTRONAUT] testifies before [CONGRESS] about [FUTURE OF SPACE PROGRAM]
+3. [CREW MEMBER] resigns, citing [ETHICAL CONCERNS] about [MARS MISSION PLANS]
+4. [PUBLIC OPINION] shifts after [DOCUMENTARY] reveals [HIDDEN SACRIFICES]
+5. [NEW ASTRONAUT] references [PAST MISSION] as inspiration during [SELECTION SPEECH]
+6. [TECHNOLOGY] developed for [MISSION] is repurposed for [EARTHBOUND CRISIS]

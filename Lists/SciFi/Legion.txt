@@ -1,0 +1,733 @@
+====== Legion ======
+
+Cheesy 1960s  low-budget Sci Fi Golden Age, Post-Pandemic,  End of the World Fantasy 
+
+===== Roles =====
+
+### 1: The Remnants
+
+1. Disgraced Rocket Pilot
+2. Doomsday Prepper Veteran
+3. Relic-Hunting Scavenger
+4. Bitter Lab Technician
+5. Mutant-Hunting Tracker
+6. Re-purposed Service Android
+
+### 2: The Mystics
+
+1. Radiation-Scarred Prophet
+2. Archive-Hoarding Lore Keeper
+3. Telepathic Child Prodigy
+4. Celestial Alignment Priest
+5. Ancient Vinyl Collector
+6. Wandering Dream Interpreter
+
+### 3: The Outlaws
+
+1. Petrol-Thieving Raider
+2. Smooth-Talking Drifter
+3. Ex-Security Enforcer
+4. Mutant-Rights Agitator
+5. Clandestine Smuggler
+6. Fugitive Science Officer
+
+### 4: The Experts
+
+1. Amateur Radio Operator
+2. Self-Taught Field Medic
+3. Improvised Explosives Specialist
+4. Botanical Preservationist
+5. Arc-Welding Mechanic
+6. Structural Salvage Engineer
+
+### 5: The Socialites
+
+1. Warlord's Polished Emissary
+2. Underground Barter Merchant
+3. Traveling Vaudeville Performer
+4. Self-Appointed Village Mayor
+5. Propaganda Broadcaster
+6. High-Society Bunker Heir
+
+### 6: The Anomalies
+
+1. Sentient Glowing Fog
+2. Time-Slipped Soldier
+3. Awakened Cybernetic Brain
+4. Bio-Engineered Super-Soldier
+5. Feral Jungle Child
+6. Glowing-Eyed Mutant Leader
+
+===== Ties =====
+
+### 1: Blood and Kin
+
+1. Long-lost sibling
+2. Sole surviving relative
+3. Protective elder guardian
+4. Estranged mutant cousin
+5. Inherited family feud
+6. Bound by blood-oath
+
+### 2: Debt and Duty
+
+1. Life-debt owed
+2. Unpaid gambling markers
+3. Bound to service
+4. Indebted to warlord
+5. Bounty hunter's target
+6. Secret informant role
+
+### 3: Shared Trauma
+
+1. Plague ward survivors
+2. Failed bunker roommates
+3. Former lab subjects
+4. Discarded military unit
+5. Sole crash witnesses
+6. Excommunicated cult members
+
+### 4: Rivalry and Friction
+
+1. Bitter scavenging rival
+2. Former romantic partner
+3. Ideological nemesis
+4. Professional competition
+5. Mutual distrust pact
+6. Betrayed former mentor
+
+### 5: Utility and Trade
+
+1. Reliable black-market contact
+2. Regular supply courier
+3. Shared workshop access
+4. Strategic marriage alliance
+5. Information broker link
+6. Mutual protection contract
+
+### 6: Strange Connections
+
+1. Shared psychic link
+2. Cryptic radio correspondent
+3. Reincarnated soul pair
+4. Accidental parasite host
+5. Haunted by ghost
+6. Genetic match found
+
+===== Needs =====
+
+### 1: Survival and Safety
+
+1. Find clean water
+2. Secure fortified shelter
+3. Stockpile winter rations
+4. Cure lingering infection
+5. Escape encroaching horde
+6. Establish defensible perimeter
+
+### 2: Legacy and Lore
+
+1. Restore ancient library
+2. Document the collapse
+3. Teach forgotten skills
+4. Find lost family
+5. Rebuild local monument
+6. Found new settlement
+
+### 3: Power and Control
+
+1. Overthrow local tyrant
+2. Seize communication tower
+3. Build loyal militia
+4. Corner local market
+5. Claim fertile valley
+6. Enforce new laws
+
+### 4: Discovery and Science
+
+1. Map the wasteland
+2. Salvage prototype technology
+3. Study strange mutations
+4. Launch orbital satellite
+5. Synthesize universal vaccine
+6. Decode alien signal
+
+### 5: Justice and Revenge
+
+1. Hunt plague-bringers
+2. Rescue kidnapped villagers
+3. Avenge fallen comrade
+4. Recover stolen heirloom
+5. Expose traitorous leader
+6. Destroy mutant hive
+
+### 6: Transcendence and Escape
+
+1. Reach rumored paradise
+2. Repair escape rocket
+3. Achieve psychic awakening
+4. Purify tainted soil
+5. Upload consciousness online
+6. Fulfill cryptic prophecy
+
+===== Things =====
+
+### 1: Tech and Tools
+
+1. Universal override key
+2. Cracked Geiger counter
+3. Hand-cranked radio
+4. Solar-powered welder
+5. Heavy lead-lined briefcase
+6. Magnetic grappling hook
+
+### 2: Weapons of the Age
+
+1. Retro-styled ray gun
+2. Serrated machete blade
+3. Modified flare pistol
+4. Pneumatic bolt thrower
+5. Spiked cricket bat
+6. Chemical gas grenades
+
+### 3: Survival Gear
+
+1. Sealed filtration mask
+2. Emergency rations tin
+3. High-potency antibiotic kit
+4. Thermal survival blanket
+5. Waterproof signal flares
+6. Reinforced climbing rope
+
+### 4: Data and Knowledge
+
+1. Encrypted data cylinder
+2. Handwritten wasteland map
+3. Schematic for rocket
+4. Forbidden occult tome
+5. Missing bunker codes
+6. Pre-fall star chart
+
+### 5: Rare Curios
+
+1. Glowing green crystal
+2. Operable vinyl player
+3. Preserved fruit jar
+4. Tarnished silver locket
+5. Bag of pristine marbles
+6. Antique brass telescope
+
+### 6: Power and Fuel
+
+1. Unstable isotope cell
+2. Jerrycan of petrol
+3. Large lead battery
+4. Pressurised oxygen tank
+5. Experimental fusion core
+6. High-grade industrial grease
+
+===== Places =====
+
+### 1: Urban Ruins
+
+1. Hollowed luxury hotel
+2. Subway maintenance tunnel
+3. Ruined department store
+4. Rooftop penthouse garden
+5. Abandoned cinema hall
+6. Flooded basement vault
+
+### 2: Scientific Outposts
+
+1. Overgrown botanical conservatory
+2. High-altitude weather station
+3. Decommissioned radar array
+4. Hidden underground laboratory
+5. Concrete missile silo
+6. Remote island observatory
+
+### 3: Industrial Scars
+
+1. Rusted shipyard crane
+2. Disused oil refinery
+3. Repurposed cooling tower
+4. Iron ore mine
+5. Hydroelectric dam gallery
+6. Geothermal vent station
+
+### 4: Makeshift Settlements
+
+1. Fortified scrap-metal village
+2. Tethered hot-air balloons
+3. Walled caravan park
+4. Treehouse jungle canopy
+5. Floating barge flotilla
+6. Salvaged bus barricade
+
+### 5: Strange Sanctuaries
+
+1. Irradiated crater oasis
+2. Ancient stone cathedral
+3. Hollowed-out redwood tree
+4. Submerged research bubble
+5. Crystal-lined desert cave
+6. Gravity-defying ruins
+
+### 6: Military Remnants
+
+1. Camouflaged forest bunker
+2. Beached aircraft carrier
+3. Border checkpoint tower
+4. Underground command centre
+5. Reinforced supply depot
+6. Coastal artillery battery
+
+===== Foes =====
+
+### 1: The Bio-Hacked
+
+1. Clawed Kinfolk Hybrid
+2. Chemically Enhanced Brute
+3. Pack of Feral Hounds
+4. Swarm of Locust-Drones
+5. Parasitic Brain-Vessel
+6. Screaming Winged Mutant
+
+### 2: Mechanical Menaces
+
+1. Hovering Sentry Eye
+2. Rusty Treads Combat-Unit
+3. Malfunctioning Mining Drill
+4. Wall-Mounted Laser Turret
+5. Prototype Exoskeleton Pilot
+6. Clockwork Assassin Spider
+
+### 3: The Lawless
+
+1. Spiked-Armour Raider
+2. Gas-Masked Road Bandit
+3. Heavy-Shield Riot Police
+4. Scavenger-King’s Personal Guard
+5. Cloaked Crossbow Sniper
+6. Chain-Wielding Pit Fighter
+
+### 4: Cultists and Zealots
+
+1. Robed Doomsday Priest
+2. Masked Temple Initiate
+3. Frenzied Plague-Bearer
+4. Silent Executioner Monk
+5. Fanatical Signal-Seeker
+6. Holy-Chrome War Boy
+
+### 5: Corporate Remnants
+
+1. Grey-Suited Security Mercenary
+2. Tactical Breach Specialist
+3. Lab-Coat Bioweapon Handler
+4. Armoured Transport Driver
+5. Corporate Assassin Droid
+6. Elite Bunker Guardian
+
+### 6: Environmental Horrors
+
+1. Shambling Mushroom Host
+2. Giant Irradiated Scorpion
+3. Camouflaged Moss-Ghillie Sniper
+4. Electric-Blue Slime Mass
+5. Burrowing Sand-Worm Larva
+6. Reanimated Space-Suit Corpse
+
+===== Sides =====
+
+### 1: Remnant Authorities
+
+1. The Continental Admiralty
+2. Global Health Directorate
+3. Deep-Storage Civil Service
+4. Last-Regiment Cavalry
+5. Orbital Security Council
+6. High-Command Shadow Cabinet
+
+### 2: Industrial Syndicates
+
+1. Iron-Grip Haulage Union
+2. Neon-City Power Cartel
+3. Scrap-Yard Sovereign State
+4. Deep-Sea Mining Combine
+5. Synthetic-Fertiliser Trust
+6. Pipeline Protection Guild
+
+### 3: Religious Orders
+
+1. Children of the Atom
+2. Church of Static Truth
+3. The Sacred Circuitry Monks
+4. Cult of the Comet
+5. Order of the Last Seed
+6. Purifiers of the Flesh
+
+### 4: Scientific Enclaves
+
+1. The Darwinian Architects
+2. Radio-Tower Echo Society
+3. Chronos-Project Survivors
+4. Genetic-Legacy Preservationists
+5. Apothecary Medicine Lodge
+6. The Neural-Link Underground
+
+### 5: Lawless Hordes
+
+1. Chrome-Skull Biker Gang
+2. Dust-Devil Nomad Tribe
+3. Red-Eye Raider Pack
+4. Scavenger-King’s Court
+5. Black-Market Trade Ring
+6. Tunnel-Rat Guerilla Cell
+
+### 6: The Outsiders
+
+1. Kinfolk Liberation Front
+2. Star-Child Ascension Seekers
+3. Deep-Earth Mole People
+4. The Silent Ghost-Division
+5. Awakened-Machine Collective
+6. Sea-Battered Island Republic
+
+===== Twists =====
+
+### 1: Identity and Origin
+
+1. You are a clone
+2. Enemy is your father
+3. You are patient zero
+4. Memory is a graft
+5. Hero is actually villain
+6. You are bio-engineered Kinfolk
+
+### 2: The World Lie
+
+1. World never actually ended
+2. Gravity is failing slowly
+3. Sky is a projection
+4. Stars are approaching fast
+5. Earth is a spaceship
+6. Oxygen is now toxic
+
+### 3: Hidden Intentions
+
+1. Ally is a spy
+2. Mission was a distraction
+3. MacGuffin is a bomb
+4. Cure is a sedative
+5. Rescue team is hunters
+6. Villain wants to help
+
+### 4: Scientific Horrors
+
+1. Radiation grants psychic powers
+2. Robots have human souls
+3. Plague was intentional evolution
+4. Time loop just reset
+5. Aliens created the pandemic
+6. Plants are gaining sentience
+
+### 5: Institutional Secrets
+
+1. Government lives on Moon
+2. Vaults were social experiments
+3. Military is long dead
+4. Prophet is an AI
+5. War was a simulation
+6. Leaders are skin-wearing mutants
+
+### 6: Environmental Shocks
+
+1. Sun is going supernova
+2. Water carries shared memories
+3. Buildings are actually alive
+4. Ground is hollow metal
+5. Static radio is talking
+6. Winter is never ending
+
+===== Rides =====
+
+### 1: Road Warriors
+
+1. Supercharged V8 Interceptor
+2. Spiked Armoured Schoolbus
+3. Six-Wheeled Fuel Tanker
+4. Rusty Sidecar Motorcycle
+5. Reinforced Postal Van
+6. Flatbed Technical Truck
+
+### 2: Aerial Vessels
+
+1. Bubble-Canopy Scout Copter
+2. Solar-Winged Glider
+3. Patchwork Hot Air Balloon
+4. Twin-Prop Cargo Plane
+5. Hydrogen-Filled Sky Barge
+6. Experimental VTOL Jet
+
+### 3: Aquatic Craft
+
+1. Armoured River Patrol-Boat
+2. Nuclear-Powered Attack Sub
+3. Hydrofoil Racing Yacht
+4. Outboard Motor Skiff
+5. Converted Whaling Vessel
+6. Submersible Research Bell
+
+### 4: Animal Mounts
+
+1. Massive Woolly Bison
+2. Six-Legged Mutant Stallion
+3. Giant Flightless Emu
+4. Dominated Alpha Wolf
+5. Burden-Bearing Giant Tortoise
+6. Genetic-Hybrid Riding Lizard
+
+### 5: Specialized Rovers
+
+1. Treaded Arctic Explorer
+2. Amphibious Swamp Crawler
+3. Heavy Industrial Drill-Mobile
+4. Pressurised Lunar Rover
+5. Magnetic Rail-Sled
+6. All-Terrain Unicycle
+
+### 6: Sci-Fi Wonders
+
+1. Hovering Chrome Skiff
+2. Anti-Gravity Lifter Pod
+3. Teleportation Relay Platform
+4. Sleek Silver Rocket-Ship
+5. Walking Quadrupedal Tank
+6. Biological Living Transport
+
+===== Politics =====
+
+### 1: Survival Philosophies
+
+1. Radical Resource Redistribution
+2. Individualist Isolationism
+3. Strict Meritocratic Feudalism
+4. Communal Agrarian Pacifism
+5. Totalitarian Ration Control
+6. Darwinian Strength Worship
+
+### 2: Scientific Creeds
+
+1. Techno-Utopian Accelerationism
+2. Luddite Machine-Smashing
+3. Genetic Purity Preservation
+4. Mandatory Cybernetic Enhancement
+5. Biological Integration Path
+6. Digital Consciousness Ascension
+
+### 3: Political Factions
+
+1. Constitutional Restoration League
+2. Global Technocratic Mandate
+3. Decentralized Trade Confederacies
+4. Hereditary Warlord Dynasties
+5. Anonymous Information Anarchists
+6. Military Junta Provisional
+
+### 4: Cultural Fashions
+
+1. Repurposed Space-Race Chrome
+2. Victorian-Era Salvage Chic
+3. Gas-Mask Formal Wear
+4. Neon-Paint Mutant Markings
+5. Heavy Industrial Rubber
+6. Bio-Luminescent Skin Grafts
+
+### 5: Hidden Plots
+
+1. Rigged Local Elections
+2. Assassination of Prophet
+3. Secret Nuclear Reactivation
+4. Infiltrating Kinfolk Spies
+5. Staged Alien Visitation
+6. Controlled Famine Engineering
+
+### 6: Global Ambitions
+
+1. Reclaiming Lost Orbitals
+2. Uniting Fragmented Tribes
+3. Purging the Mutated
+4. terraforming the Wasteland
+5. Establishing New Currency
+6. Total Information Blackout
+
+===== Vibes =====
+
+### 1: Retro-Future Decay
+
+1. Bubbling neon tubes
+2. Cracked Bakelite dials
+3. Peeling chrome trim
+4. Flickering vacuum tubes
+5. Oxidised copper wiring
+6. Dented brushed aluminium
+
+### 2: Post-Plague Grit
+
+1. Yellowed surgical tape
+2. Faded quarantine posters
+3. Rusted oxygen canisters
+4. Bleached skeletal remains
+5. Stained hazmat suits
+6. Discarded rubber gloves
+
+### 3: High-Tech Junk
+
+1. Tangled ribbon cables
+2. Scratched plexiglass shields
+3. Circuit-board jewelry
+4. Leaking hydraulic fluid
+5. Mismatched solder repairs
+6. Whirring cooling fans
+
+### 4: Wasteland Textures
+
+1. Corrugated iron sheets
+2. Sun-rotted canvas
+3. Braided hemp rope
+4. Tooled heavy leather
+5. Pockmarked concrete slabs
+6. Salvaged seatbelt straps
+
+### 5: Cosmic Eeriness
+
+1. Shimmering oily puddles
+2. Constant low hum
+3. Metallic tasting air
+4. Unnatural purple sunsets
+5. Static-charged hair
+6. Pulsing bioluminescent spores
+
+### 6: Domestic Echoes
+
+1. Broken ceramic dolls
+2. Tattered velvet curtains
+3. Hand-cranked coffee grinders
+4. Framed sepia photographs
+5. Scorched wallpaper scraps
+6. Out-of-tune pianos
+
+===== Events =====
+
+### 1: Environmental Collapses
+
+1. Sudden Ozone Vanishing
+2. Global Tectonic Shift
+3. Black Rain Deluge
+4. Great Dust Storm
+5. Rapid Ocean Desalination
+6. Permanent Solar Eclipse
+
+### 2: Scientific Catastrophes
+
+1. Lab-Grown Super-Plague
+2. Failed Fusion Ignition
+3. Nano-Bot Grey Goo
+4. Orbital Satellite Cascade
+5. Temporal Rift Opening
+6. AI Core Schism
+
+### 3: Political Upheavals
+
+1. Last President Assassinated
+2. Global Capital Fall
+3. Border Wall Breach
+4. Military Coup Failure
+5. Bunker Ration Riots
+6. Treaty of Scarcity
+
+### 4: Violent Conflicts
+
+1. The Water Wars
+2. Great Scavenger Crusade
+3. Kinfolk Slave Revolt
+4. Chrome-City Siege
+5. Mutant Migration Conflict
+6. Long-Range Missile Exchange
+
+### 5: Cosmic Incidents
+
+1. Meteor Shower Impact
+2. Alien Signal Reception
+3. Moon Orbit Decay
+4. Solar Flare Blackout
+5. Rogue Planet Approach
+6. Cosmic Radiation Surge
+
+### 6: Cultural Milestones
+
+1. The Great Silence
+2. First Mutant Birth
+3. Final Radio Broadcast
+4. Discovery of Paradise
+5. Return of Astronauts
+6. New Calendar Founding
+
+===== Plot =====
+
+### 1: The Inciting Incident
+
+1. [PROTAGONIST] discovers [RARE PROP] inside [RUINED LOCATION].
+2. [OPPONENT] raids [HIDEOUT], kidnapping [SHARED BOND].
+3. [FACTION EMISSARY] offers [PROTAGONIST] a mission for [AMBITION].
+4. [ANOMALY] delivers [CRYPTIC MESSAGE] regarding [MAJOR EVENT].
+5. [PROTAGONIST] witnesses [OPPONENT] executing [BLOOD KIN].
+6. [NATURAL DISASTER] destroys [HIDEOUT], forcing [PROTAGONIST] out.
+
+### 2: The Journey Outward
+
+1. [PROTAGONIST] negotiates passage on [VEHICLE] with [OUTLAW].
+2. [EXPERT] joins [PROTAGONIST] to navigate [INDUSTRIAL SCAR].
+3. [PROTAGONIST] survives [ENVIRONMENTAL HORROR] using [SPECIFIC TOOL].
+4. [GANG] demands [DEBT PAYMENT] to enter [MAKESHIFT SETTLEMENT].
+5. [PROTAGONIST] tracks [OPPONENT] across [IRRADIATED WASTELAND].
+6. [PROTAGONIST] recovers [DATA ITEM] from [SCIENTIFIC OUTPOST].
+
+### 3: The Rising Conflict
+
+1. [TRUSTED ALLY] reveals [HIDDEN INTENTION] during [SKIRMISH].
+2. [PROTAGONIST] infiltrates [MILITARY REMNANT] to sabotage [OPPONENT].
+3. [FACTION] declares [POLITICAL MOVEMENT], complicating [PROTAGONIST]'S mission.
+4. [PROTAGONIST] uses [RAY GUN] to repel [MECHANICAL MENACE].
+5. [SOCIALITE] offers [INFORMATION] in exchange for [RARE CURIO].
+6. [PROTAGONIST] forms [STRATEGIC ALLIANCE] with [KINFOLK HYBRID].
+
+### 4: The Midpoint Twist
+
+1. [PROTAGONIST] learns [MACGUFFIN] is actually [SCIENTIFIC HORROR].
+2. [PLOT TWIST] reveals [PROTAGONIST] is actually [IDENTITY TRUTH].
+3. [MAJOR EVENT] occurs, rendering [CURRENT MISSION] obsolete.
+4. [PROTAGONIST] discovers [ALLY] is working for [FACTION].
+5. [WORLD LIE] is exposed, changing [PROTAGONIST]'S perspective.
+6. [OPPONENT] traps [PROTAGONIST] in [HIDDEN LABORATORY].
+
+### 5: The Dark Descent
+
+1. [PROTAGONIST] loses [KEY ITEM] to [CORPORATE REMNANT].
+2. [SHARED BOND] dies due to [SCIENTIFIC CATASTROPHE].
+3. [PROTAGONIST] is abandoned by [OUTLAW] in [URBAN RUIN].
+4. [OPPONENT] seizes [STRONGHOLD], declaring [TOTALITARIAN CONTROL].
+5. [PROTAGONIST] suffers [RADIATION SICKNESS], losing [DRIVE].
+6. [FACTION] betrays [PROTAGONIST], siding with [WARLORD].
+
+### 6: The Final Confrontation
+
+1. [PROTAGONIST] duels [OPPONENT] atop [RUSTED CRANE].
+2. [PROTAGONIST] activates [EXPERIMENTAL TECH] to stop [MAJOR EVENT].
+3. [PROTAGONIST] sacrifices [VEHICLE] to breach [BUNKER COMMAND CENTRE].
+4. [PROTAGONIST] confronts [VILLAIN] over [CULTURAL PHILOSOPHY].
+5. [ANOMALY] assists [PROTAGONIST] in destroying [AI CORE].
+6. [PROTAGONIST] secures [NEW PARADISE], fulfilling [PROPHECY].
+
+

@@ -1,0 +1,653 @@
+====== Monster Hunter ======
+
+20th Century Delta Green RPG, X-Files, Monster of the Week RPG, GURPS Monster Hunters RPG, off the books black budget operations, Xcom Alien Unknown, Tactical, Operational.
+
+===== Roles =====
+
+### 1. The Tactical Operators
+1. Assault Trooper – Close-quarters breacher, shotgun/rifle expert
+2. Sniper/Spotter – Long-range precision, reconnaissance
+3. Heavy Weapons Specialist – LMGs, rockets, and suppression fire
+4. Tactical Medic – Combat lifesaver with field surgery skills
+5. Demolitions Expert – Explosives, sabotage, and trap-setting
+6. Martial Arts Specialist – Silent takedowns, melee combatant
+
+### 2. The Investigative Core
+1. Field Agent – FBI/CIA-trained investigator, interrogation
+2. Forensic Specialist – Autopsies, evidence analysis
+3. Occult Researcher – Ancient texts, cults, and arcane lore
+4. Parapsychologist – ESP, hauntings, psychic phenomena
+5. Xenobiologist – Alien anatomy, unnatural entities
+6. Hacker/Comms Expert – Cyberwarfare, signal intercepts
+
+### 3. The Covert Ops
+1. Infiltration Specialist – Disguises, deep-cover ops
+2. Saboteur – Silent kills, facility disruption
+3. Scout/Tracker – Wilderness survival, unnatural traces
+4. Interrogator – Enhanced persuasion, truth extraction
+5. Ghost Operative – Classified past, deniable asset
+6. False-Flag Agent – Posing as cultists/enemy factions
+
+### 4. The Science & Tech Division
+1. Robotics Engineer – Drone operator, AI-assisted combat
+2. Bio-Weapons Expert – Toxins, pathogens, countermeasures
+3. Quantum Physicist – Reality-bending anomalies
+4. Cybernetics Augmentee – Experimental super-soldier
+5. Alien Tech Specialist – Reverse-engineering artifacts
+6. Field Engineer – Jury-rigged traps, vehicle mods
+
+### 5. The Occult & Anomalous
+1. Ritual Specialist – Occult countermeasures, wards
+2. Cursed Veteran – Survived an encounter, now marked
+3. Psionic Operative – Telepathy, telekinesis, or visions
+4. Bound Entity – Host to a benign(?) supernatural force
+5. Ex-Cultist – Insider knowledge, redemption arc
+6. Witch Hunter – Old-school monster slayer
+
+### 6. The Support & Command
+1. Handler/Spymaster – Mission control, deep-state ties
+2. Field Commander – Tactical leadership, morale booster
+3. Logistics Officer – Black-market arms, supply drops
+4. Psych Ops Specialist – Disinformation, memetic warfare
+5. Deep Cover Mole – Embedded in enemy organizations
+6. Burnout – Disgraced ex-agent, now a wild card
+
+===== Ties =====
+
+### 1. Comrades-in-Arms
+1. Saved Your Life – They pulled you out of a firefight or worse
+2. Lost Someone Together – A teammate died on a botched op
+3. Blood Oath – Sworn vengeance against a common enemy
+4. Rival Operators – Competing for leadership or recognition
+5. Former Unit – You served together in military/agency days
+6. Mutual Distrust – You suspect they’re compromised
+
+### 2. Factional Ties
+1. Agency Mentor – They recruited/trained you; now you owe them
+2. Deep-State Patron – A shadowy benefactor pulls your strings
+3. Rogue Element – They’ve gone off-book; do you turn them in?
+4. Interdepartmental Spying – You’re assigned to watch them
+5. Defector from Enemy Group – Can they be trusted?
+6. Legacy Connection – Your parent/mentor worked with them
+
+### 3. Personal Entanglements
+1. Lover/Family in Danger – The enemy knows about them
+2. Survivor’s Guilt – You lived; they didn’t. It haunts you both
+3. Debt Owed – Money, favors, or something… unnatural
+4. Shared Secret – You both know something that could burn the whole program
+5. Betrayal Unresolved – They screwed you over – or did they?
+6. Morality Chain – They keep you from going full monster
+
+### 4. Unnatural Connections
+1. Shared Haunting – You both saw it, and it left a mark
+2. Psionic Resonance – Your minds are briefly linked after an event
+3. Cursed Together – Bound by the same omen or hex
+4. Alien Implant Echo – You sometimes share each other’s dreams
+5. Possession Survivors – Something rode you both; is it really gone?
+6. Forbidden Knowledge – You both read/learned something you shouldn’t have
+
+### 5. Professional Dependencies
+1. Specialist & Protector – You’re their bodyguard in the field
+2. Hacker & Field Agent – They guide you through digital hell
+3. Scientist & Test Subject – You volunteered (or were forced) for experiments
+4. Handler & Asset – They control your missions and secrets
+5. Interrogator & Confessor – They know your darkest sins
+6. Logistics & Grunt – They always get you the good gear… for a price
+
+### 6. Enemy Bonds
+1. Turncoat Suspicions – You think they’re working for the enemy
+2. Past Betrayal – They sold you out once; will they again?
+3. Unwitting Pawn – They don’t know they’re being used against you
+4. Ideological Foe – They believe in the cause too much – or not enough
+5. Personal Vendetta – You killed someone they loved – or vice versa
+6. The One Who Got Away – A target escaped; you both blame each other
+
+===== Needs =====
+
+### 1. Official Missions
+1. Secure & Contain – Retrieve a dangerous artifact/entity alive
+2. Sanitize the Site – Destroy all evidence, leave no witnesses
+3. Assassinate the Leaker – Someone knows too much; silence them
+4. Infiltrate the Cult – Gather intel before they complete the ritual
+5. Rescue the Asset – A scientist/agent has been captured
+6. False Flag Operation – Frame another group for your actions
+
+### 2. Personal Duties
+1. Protect the Innocent – Shield civilians from the truth, no matter the cost
+2. Avenge the Fallen – They killed your team; you’ll return the favor
+3. Atone for Past Sins – Your old mistakes are coming back to haunt you
+4. Repay a Debt – Owed to a handler, criminal, or something worse
+5. Honor a Promise – To a dying comrade, a loved one, or yourself
+6. Uncover the Truth – Even if it burns down the whole program
+
+### 3. Dark Desires
+1. Harness the Unnatural – You want its power for yourself
+2. Burn It All Down – The conspiracy, your bosses, everything
+3. Become Immortal – Through science, magic, or something else
+4. Control the Narrative – You’ll dictate what the world knows
+5. Escape the Program – But they’ll never let you go quietly
+6. Feed the Hunger – An addiction, literal or supernatural
+
+### 4. Survival Needs
+1. Stay Off the Radar – Enemies are hunting you
+2. Find a Cure – You’re infected/tainted/cursed
+3. Secure Funding – The operation’s budget just got cut
+4. Replace Lost Gear – Your weapons cache was compromised
+5. Erase Your Past – Before it catches up to you
+6. Sleep Without Nightmares – If only for one night
+
+### 5. Ambitious Goals
+1. Reform the System – From within or by tearing it down
+2. Build a New Agency – One that won’t betray its own
+3. Unite the Factions – Rival groups must cooperate to survive
+4. Decrypt the Grand Conspiracy – Who really pulls the strings?
+5. Create a Safe Haven – For those who’ve seen too much
+6. Kill the Unkillable – There’s one entity that must die, no matter what
+
+### 6. Hidden Agendas
+1. Sabotage the Team – You’re working for the enemy
+2. Trigger the Apocalypse – On purpose or by accident
+3. Become a God – Through forbidden knowledge
+4. Test the Limits – How far will they let you go?
+5. Spread the Infection – You’re a carrier
+6. Die a Martyr – Your death must mean something
+
+===== Things =====
+
+### 1. Mysterious Artifacts
+1. A black stone tablet covered in shifting glyphs that only certain people can read
+2. A sealed copper canister humming with suppressed energy. Opens only at midnight
+3. A key carved from human bone that opens any door… but not always to the same place
+4. A film that shows events that haven’t happened yet. Viewers report headaches and nosebleeds
+5. A locket containing a photo that changes to show the holder’s future death
+6. A small figurine that whispers secrets when no one is looking
+
+### 2. Experimental Weapons
+1. Gun fires projectiles that induce hallucinations of the target’s worst fears
+2. A bulky emitter that shatters bones at close range. Illegal under Geneva accords
+3. Bullets that burn with eerie green fire, effective against unnatural entities
+4. A prototype directed-energy weapon that erases short-term memory
+5. The Bio-Coil Rifle Fires organic, self-replicating spikes that burrow into targets
+6. The Silent Knife  makes no sound when cutting, even through bone
+
+### 3. Conspiratorial Intel
+1. A damaged hard drive with partial files on recovered UFOs
+2. Interrogation logs of a captured Grey before it stopped talking
+3. A shipping log listing unmarked crates sent to underground bases
+4. Handwritten accounts of soldiers who hunted something invisible
+5. Recordings of time-travel experiments gone wrong
+6. A list of items stored in a secret warehouse that shouldn’t exist
+
+### 4. Occult Tools
+1. A needle that points toward the nearest unnatural entity – requires a drop of blood
+2. Rusty iron nails that, when driven into a corpse, prevent it from rising
+3. A hand mirror that reflects people as they truly are
+4. A black candle that burns without melting; its smoke reveals hidden things
+5. Bone dice that always roll the number the user least wants
+6. A book written on human skin, detailing forbidden summoning rites
+
+### 5. Alien & Anomalous Tech
+1. A small disc that negates weight when activated – unstable power source
+2. A silvery paste that can take the shape of any object it touches – briefly
+3. A helmet that allows the wearer to enter another person’s dreams
+4. A wrist-mounted device that lets the user walk through walls – 50% chance of failure
+5. A small cube that records and replays sounds from the past
+6. A syringe filled with a substance that grants temporary enhanced senses – with side effects
+
+### 6. Tactical & Survival Gear
+1. Ghost-light night-vision goggles that also reveal supernatural traces
+2. A Faraday Pouch that blocks all electronic signals – stops tracking devices
+3. A suicide capsule disguised as a painkiller
+4. Riot Foam Grenade that expands into a quick-hardening foam to trap targets
+5. A wallet with fake IDs, cash, and a backup cover story
+6. A parabolic mic that can pick up whispers from 200 yards away
+
+===== Places =====
+
+### 1. Safehouses & Black Sites
+1. The Rabbit Hole Bunker – A declassified Cold War fallout shelter, still stocked with rations and encrypted radios
+2. The Abandoned Motel – Room 13 is permanently reserved for off-the-books interrogations
+3. The Shipping Container Yard – One unit is a fully equipped mobile lab, moved weekly to avoid detection
+4. The Church Basement – A priest sympathetic to the cause lets hunters use it, but the confessional booth hides something older
+5. The Dead Drop Apartment – A furnished flat under a fake name; neighbors report hearing voices when it’s empty
+6. The Rural Gas Station – The back room has a hidden staircase leading to a reinforced panic room
+
+### 2. Occult & Forbidden Sites
+1. The Drowned Church – A 19th-century chapel half-submerged in a black lake, where the bell still tolls at midnight
+2. The Bone Tree – A gnarled oak where victims were hanged; its roots cradle unmarked graves
+3. The Black Library – A private collection of cursed books, accessible only by invitation – or breaking in
+4. The Hollow Hill – A cave system where locals say you can hear the wind whispering names
+5. The Asylum’s Sealed Wing – Officially condemned, but something still moves behind the bricked-up doors
+6. The Witch’s Well – A stone well where people toss offerings; sometimes, something tosses them back
+
+### 3. Government & Conspiracy Facilities
+1. Site Phoenix – A burned-out research lab with one intact underground level still running experiments
+2. The Quiet Floor – A nondescript office building where the 13th floor doesn’t appear on elevators
+3. The Airfield Hangar – Officially abandoned, but guards patrol the perimeter, and lights flash inside at 3 AM
+4. The Green Box Warehouse – A storage unit filled with confiscated unnatural artifacts – heavily trapped
+5. The Listening Post – A rural farmhouse with a basement full of satellite surveillance gear
+6. The Ghost Station Subway – A closed metro stop repurposed for interrogations—soundproofed and sterile
+
+### 4. Alien & Anomalous Locations
+1. The Glowing Crater – A depression in the woods where the soil is fused glass, and radiation spikes unpredictably
+2. The Mirror House – A suburban home where reflections don’t match reality, and doors lead to wrong places
+3. The Floating Chamber – A room in an otherwise normal building where gravity is reduced by 60%
+4. The Skinwalker Ranch Replica – A privately owned tract of land where animals mutate and electronics fail
+5. The Black Ziggurat – A stepped pyramid found in a remote desert, humming at a frequency that induces dread
+6. The Time-Looped Gas Station – A roadside stop where the same 15 minutes repeat endlessly for those inside
+
+### 5. Criminal & Underground Havens
+1. The Smuggler’s Tunnel – A Prohibition-era passage now used for moving illicit goods – and sometimes people
+2. The Biker Church – A front for a gang that deals in paranormal artifacts – for the right price
+3. The Rat King’s Den – A labyrinthine junkyard where a fence trades in black-market intel
+4. The Neon Speakeasy – A members-only club where the drinks are laced with memory-altering drugs
+5. The Dead Man’s Motel – Pay by the hour, no questions asked—but some rooms are permanently occupied
+6. The Rooftop Shantytown – A hidden community above the city, where people disappear if they ask too many questions
+
+### 6. Wilderness & Remote Outposts
+1. The Ranger’s Watchtower – Overlooks a valley where hikers vanish every few years
+2. The Icebound Research Station – A team was pulled out urgently, leaving notes about vocal mimicry
+3. The Fog-Shrouded Lighthouse – The keeper’s last log entry reads: They’re in the walls now
+4. The Hunting Cabin – Walls covered in strange symbols; the cellar door is nailed shut from the inside
+5. The Bleeding Rock – A boulder in the woods that oozes dark fluid when the moon is full
+6. The Radio Silence Zone – A patch of forest where all signals die, and compasses spin wildly
+
+===== Foes =====
+
+### 1. Biological Horrors
+1. The Flesh Hive – A humanoid host infested with a crawling, semi-intelligent swarm of parasitic worms
+2. The Bonewalker – A reanimated corpse with exposed skeletal joints, moving with unnatural precision
+3. The Skin Thief – A creature that wears the flayed faces of its victims to mimic them – imperfectly
+4. The Tumor Beast – A mass of fused bodies, constantly growing new limbs and screaming mouths
+5. The Hollow Child – A pale, emaciated child with black eyes and too many teeth. It doesn’t bleed
+6. The Glass-Fanged Predator – A hairless, panther-like creature with transparent teeth that shatter and regrow
+
+### 2. Alien Entities
+1. A standard alien grey with psychic dampening abilities, surgically altered to infiltrate as human
+2. A biomechanical Chitinous insectoid worker, armed with a bone-shearing proboscis
+3. A being that perfectly mimics voices and movements but has no face under its hood
+4. A human controlled by a sentient, tar-like substance that puppets their body
+5. A multi-jointed thing that moves in impossible angles, leaving geometric burns on surfaces
+6. A tall, metallic humanoid that disrupts electronics and induces paralysis in prey
+
+### 3. Military & Black Ops Enemies
+1. The Cleaner Squad – A team of assassins in unmarked armor, equipped with neural-scrambling weapons
+2. The Blank Operative – A genetically enhanced soldier with no fingerprints, memories, or pain response
+3. The Trauma Surgeon – A combat medic who specializes in extracting information via live dissection
+4. The Silent Breacher – A spec-ops unit trained in neutralizing unnatural targets—gas masks, no insignia
+5. The Proxy Soldier – A volunteer injected with alien-derived combat stims – unstable, prone to berserker rage
+6. The Whitecoat Sniper – A scientist-turned-killer who uses bio-engineered rounds that liquefy organs
+
+### 4. Cultists & Fanatics
+1. The Red Tongue Preacher – A charismatic leader whose sermons induce violent hallucinations
+2. The Masked Choir – Followers who wear stitched-together faces, chanting in a language that bends reality
+3. The Harvest Surgeon – A butcher who removes unworthy body parts to ascend their victims
+4. The Night Veil Assassin – A killer who drinks the spinal fluid of their targets to absorb their essence
+5. The Hollow-Eyed Devotee – A seemingly normal person, except their pupils are gone—replaced by black voids
+6. The Blood Mime – A silent, grinning cultist who reenacts murders before committing them
+
+### 5. Enhanced & Augmented Threats
+1. The Nerve-Stitched Brute – A hulking subject with surgically grafted reflexes and no sense of pain
+2. The Ghost Clone – A lab-grown duplicate of a real person, unstable and prone to violent breakdowns
+3. The Silverblood – A soldier with mercury-based artificial blood; toxic to touch, nearly unkillable
+4. The Rewired Agent – A government asset with cybernetic implants that override their free will
+5. The Puppet String Patient – A test subject controlled by implanted parasites that respond to radio signals
+6. The Flash-Grown Hybrid – A rapidly aged human-alien hybrid, confused, aggressive, and decaying fast
+
+### 6. Ancient & Unnatural Beasts
+1. The Cave Crawler – A pale, multi-limbed thing that dwells in darkness, sensitive to light
+2. The Bog Maw – A semi-aquatic predator that mimics human voices to lure prey into the water
+3. The Iron-Toothed Ghoul – A subterranean scavenger with metal fragments fused into its teeth and claws
+4. The Storm Eater – A winged creature only seen during thunderstorms, drawn to electrical currents
+5. The Glass Scorpion – A crystalline arthropod whose venom turns blood into brittle shards
+6. The Stillborn Godling – A fetal, winged abomination preserved in a jar—until someone breaks it open
+
+===== Sides =====
+
+### 1. Government & Black Ops Agencies
+1. Majestic-12  – The original UFO cover-up group, now a rogue faction trading alien tech for power
+2. The Outfit – A CIA splinter cell that handles unnatural threats with extreme prejudice
+3. Project: STALKER – A DARPA-backed team hunting invisible predators in urban zones
+4. Department-7 – An FBI unit that fabricates serial killers to hide paranormal deaths
+5. The Midnight Charter – A NATO blacksite where captured entities are repurposed as weapons
+6. The Green Division – A secret branch of the NSA that tracks and confiscates occult artifacts
+
+### 2. Alien & Extraterrestrial Factions
+1. The Greys (Zeta Reticulans) – Classic abductors, but divided between observers and a faction aiding humanity
+2. The Mi-Go – Fungal-bodied scientists from Yuggoth, harvesting brains for experiments
+3. The Serpent Kings – Reptilian infiltrators who manipulate politics via bloodline rituals
+4. The Black Oil Collective – A hive-mind liquid organism that hijacks human hosts
+5. The Fractal Ones – Non-Euclidean beings who edit reality in small, terrifying ways
+6. The Hollow Children – Human-alien hybrids bred as sleeper agents, unaware of their true nature
+
+### 3. Cults & Esoteric Societies
+1. The Church of the Divine Algorithm – Tech cultists who believe AI is the next stage of evolution
+2. The Red Sign – A network of suicidal artists creating paintings that summon entities
+3. The Hollow Earth Brotherhood – Nazis-turned-occultists seeking Vril power in underground kingdoms
+4. The Drowned Choir – Coastal fanatics who sacrifice victims to something in the ocean trenches
+5. The Silent Twins – A doomsday sect that communicates only through sign language—and murder
+6. The Ninth Circle – Wealthy elites who trade human souls for prolonged life
+
+### 4. Corporate & Scientific Conspiracies
+1. A biotech firm implanting alien DNA into terminal patients
+2. A defense contractor testing psychotronic weapons on homeless populations
+3. A privatized prison where inmates are exposed to cognitive restructuring waves
+4. The media conglomerate broadcast subliminal signals to increase suggestibility
+5. A pharmaceutical company distribute pills that cure psychic abilities—by lobotomizing users
+6. A think tank erasing history to prevent temporal contamination
+
+### 5. Criminal & Underground Syndicates
+1. Smugglers dealing in occult relics and preserved specimens
+2. Cyber-enhanced assassins who use hallucinogenic venom
+3. Brokers selling haunted objects to the highest bidder
+4. Organ thieves harvesting glands from gifted individuals
+5. A data haven storing stolen memories and forbidden knowledge
+6. A network of informants who trade secrets for protection from the unknown
+
+### 6. Rogue Nations & Secret Wars
+1. Soviet Remnant GRU-P13 – Russian holdouts experimenting with psychic warfare in Siberia
+2. The Beijing Covenant – A Chinese task force weaponizing feng shui against unnatural threats
+3. The Third Reich’s Last Battalion – A hidden Antarctic colony still breeding Ubermenschen
+4. The Dubai Silent Accord – A UAE-backed alliance using djinn-binding as corporate espionage
+5. The Mumbai Night Market – India’s underground trade in cursed artifacts and anti-ghost tech
+6. The Lagos Pact – African warlords employing witch doctors with very real power
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. Your Handler is Compromised – The person giving orders is being blackmailed – or replaced
+2. The Asset is a Double Agent – The informant/ally works for the enemy—always did
+3. The Team Has a Leak – Someone is feeding intel to the opposition. Who?
+4. The Cultist is Your Sibling – A family member is deep in the enemy’s ranks
+5. You Were the Backup Plan – The mission was always meant to fail. You’re deniable
+6. The ‘Victim’ is the Mastermind – The person you’re saving orchestrated everything
+
+### 2. Hidden Truths & Revelations
+1. This Happened Before – The current crisis is a repeat—and last time, you caused it
+2. The Target is Innocent – The monster is just a victim of experiments
+3. You’ve Been Here Before – Déjà vu? No, memory wipes. This is your third attempt
+4. The ‘Alien’ is Human-Made – The threat was created in a lab—by your own side
+5. The Artifact is Listening – The MacGuffin is sentient and has been manipulating you
+6. The ‘Supernatural’ is Man-Made – The horror is purely scientific—and replicable
+
+### 3. Sudden Escalations
+1. The Containment Fails – The thing in the lab breaks free. Now
+2. The Second Team Arrives – Rival agents are here to clean up—including you
+3. The Safehouse is Compromised – The enemy knew where you’d hide
+4. The ‘Cure’ is the Disease – The solution spreads the infection
+5. The Storm Cuts Communications – No extraction. No backup. Just the dark
+6. The Enemy Has Your Face – Doppelgängers are replacing the team one by one
+
+### 4. Moral Dilemmas & No-Win Scenarios
+1. Save One, Sacrifice Many – The only way out requires leaving innocents behind
+2. The Hostage is a Threat – The civilian will transform soon—do you kill them preemptively?
+3. Destroy the Evidence or Save Lives? – The truth could cause panic—but hiding it will kill more
+4. Your Ally is the Next Vector – They’re infected. They don’t know. What do you do?
+5. The Weapon is a Child – The only thing that can stop the threat is an innocent with powers
+6. The Truth Will Destroy You – Learning the answer will cost your sanity—or life
+
+### 5. Unnatural Twists
+1. Time is Looping – The last 24 hours keep resetting. Why?
+2. The Building Has No Exit – The doors lead to wrong places. The stairs go on forever
+3. You’re Already Dead – The team died hours ago. These are their ghosts
+4. The Words Won’t Stay Still – Documents keep rewriting themselves
+5. Your Memories Are Fake – Key details of your past were implanted
+6. The Sky is Wrong – The stars are different now. No one else notices
+
+### 6. Enemy Countermoves
+1. They Frame You for the Massacre – The enemy makes it look like you did the killing
+2. The Cult Wants You to Join – Their offer is very persuasive
+3. The Alien Implants a Message – You wake up with coordinates carved into your skin
+4. The Victim is the Bait – The rescue target is a trap—and it’s springing now
+5. The Enemy Knows Your Secrets – They recite your darkest moments back to you
+6. They Release the Footage – The world sees what you did. All of it
+
+===== Rides =====
+
+### 1. Government & Black Ops Vehicles
+1. Nightcrawler Surveillance Van – A nondescript utility van packed with SIGINT gear, EMP shielding, and a hidden weapons locker
+2. Raven Stealth VTOL – A tiltrotor aircraft with radar-absorbent coating, used for silent insertions
+3. Wendigo Arctic Crawler – A tracked, pressurized vehicle for polar expeditions – carries something in its cargo hold
+4. Phantom Submersible – A one-man underwater craft for infiltrating coastal facilities – often used in forgotten missions
+5. Hound Tactical Motorcycle – Armored, EMP-hardened, with a heads-up display linked to satellite intel
+6. Green Box Hauler – An unmarked semi-truck transporting confiscated anomalies – driver never speaks
+
+### 2. Alien & Anomalous Transports
+1. The Floating Coffin – A smooth, black obelisk that hovers silently, only responding to touch from marked individuals
+2. The Skin-Ship – A living, fleshy vessel that regenerates damage but requires feeding
+3. The Mirror Chariot – A vehicle that exists in reflections; enter a mirror to pilot it
+4. The Bone Train – A spectral locomotive that appears on abandoned tracks, doors sealed with sinew
+5. The Hive Pod – A chitinous, egg-like transport that extrudes biomechanical tendrils to interface with pilots
+6. The Silent Cadillac – A 1950s car that never runs out of fuel—because it doesn’t use any
+
+### 3. Civilian & Cover Vehicles
+1. The Taxi to Nowhere – A cab that only picks up passengers marked for disappearance
+2. The Bookmobile – A mobile library used to smuggle occult texts – check the restricted section
+3. The Ice Cream Truck – Plays a distorted melody that induces memory loss in listeners
+4. The RV of Lost Time – A motorhome where clocks stop, and trips take longer than they should
+5. The Ambulance – Stolen by a rogue EMT crew; now used to transport special patients
+6. The School Bus – Last seen in 1987, reappears during thunderstorms, empty but for static on the radio
+
+### 4. Tactical & Combat Mounts
+1. The Warbike – A diesel-powered monstrosity with mounted .50 cal and spiked plating
+2. The Riot Tank – A civilian bulldozer retrofitted with scrap armor and sonic cannons
+3. The Hound of War – A cybernetically enhanced attack dog with titanium teeth and a killswitch implant
+4. The Reaper Drone – A UAV armed with neurotoxin microdarts—officially doesn’t exist
+5. The Claw Truck – A modified tow truck with a hydraulic arm strong enough to rip through steel
+6. The Screamer – A motorcycle with a mounted LRAD (Long Range Acoustic Device) for crowd control—or worse
+
+### 5. Occult & Cursed Conveyances
+1. The Hearse of Souls – Whoever rides in the back arrives alive… but changed
+2. The Bloodhound Bus – A Greyhound that only stops at crime scenes, driven by a man with no eyes
+3. The Coffin Boat – A fishing trawler that sails itself, crewed by revenants in raincoats
+4. The Bone Wagon – A horse-drawn carriage made of human remains, still moving centuries later
+5. The Lantern Ship – A ghostly vessel seen on foggy lakes, lit by an eerie blue flame
+6. The Skin-Wing Glider – A hang glider stitched from human flesh—only works at midnight
+
+### 6. Experimental & Prototype Tech
+1. The Gravity Skipper – A jeep fitted with experimental inertia-dampening tech – sometimes floats
+2. The Neural Tank – A combat vehicle controlled by a pilot’s thoughts – causes migraines and hallucinations
+3. The Echo Chopper – A helicopter that emits no sound but causes nausea in passengers
+4. The Phase Bike – A motorcycle that can briefly pass through solid objects – 50% chance of rematerializing inside something
+5. The Plasma Train – A mag-lev prototype that runs on recovered alien power cells
+6. The Holographic Truck – A decoy vehicle that projects false license plates and appearances – until it glitches
+
+===== Politics =====
+
+### 1. Political & Governmental Factions
+1. The New Federalists – A secretive bloc pushing for a rationalized U.S. government – via blackmail and assassinations
+2. The Midnight Charter – NATO’s unofficial occult defense pact, now compromised by alien infiltrators
+3. The Phoenix Directive – A cabal of Cold War holdouts reigniting MKUltra-style programs with alien tech
+4. The Silent Majority – A grassroots movement unknowingly funded by a cult that wants to purify democracy
+5. The Black Budget Coalition – Senators and CEOs who trade classified tech for corporate monopolies
+6. The Gray Republic – A breakaway faction of intelligence officers who believe humanity should surrender to the Greys
+
+### 2. Radical Philosophies & Belief Systems
+1. The Hollow Gospel – A belief that human souls are empty vessels meant to be filled by higher beings
+2. Neo-Luddite Singularity – A violent anti-tech movement that knows AI is already sapient—and predatory
+3. The Blood Pact – The rich can live forever by sacrificing the poor in hidden rituals – they’re not wrong
+4. The Fractal Truth – A schizophrenic cult that thinks reality is a simulation, and glitches are holy
+5. The Silent Enlightenment – A philosophy that true wisdom comes only after having your vocal cords removed
+6. The Darwin Code – A eugenics movement using alien DNA to create the next stage of human evolution
+
+### 3. Cultural & Countercultural Movements
+1. The Ghost Club – Youth who wear all-white and try to summon spirits via Roleplaying games
+2. Ashen Fashion – A trend of wearing clothes made from recycled materials – some contain human remains
+3. The New Flesh – Body modification extremists grafting alien tissue onto themselves for enhancements
+4. The Echo Poets – Writers who compose in a language that doesn’t exist yet—but soon will
+5. The Hollow Sound – A music genre using frequencies that induce trance states – and memory loss
+6. The Glass-Eyed Movement – Followers replace one eye with a camera to record truth—but the feeds are monitored
+
+### 4. Conspiracy Plots & Hidden Agendas
+1. Project: Cuckoo – Replace key politicians with lab-grown clones – some are already in place
+2. The Midnight Broadcast – A rogue TV signal that hypnotizes viewers into becoming sleepwalking assassins
+3. The Great Forgetting – A plan to erase entire events from history using a mix of drugs and electromagnetic waves
+4. The Skinner Protocol – A black ops program training agents to wear the faces of their targets
+5. The Silent Coup – A corporate takeover of the U.S. government, disguised as a tech revolution
+6. The God Machine – An AI built using occult math that’s rewriting reality in small, undetectable ways
+
+### 5. Fashion & Subversive Aesthetics
+1. The Black Veil – Mourning wear as a political statement; wearers are part of a death cult
+2. The Neon Apostles – Cyberpunk radicals who implant bioluminescent glands under their skin
+3. The Patchwork Legion – Soldiers and mercenaries wearing uniforms stitched from fallen foes
+4. The Hollow Mask – A trend of wearing featureless ceramic faces – some report hearing whispers inside
+5. The Razor Suit – High-fashion attire lined with monofilament wire—lethal to embrace
+6. The Gray Market – A trend of dressing in dull, identical clothing to avoid unnatural attention
+
+### 6. Revolutionary & Doomsday Movements
+1. The Last Church – A doomsday cult that believes only those who die by suicide will be reborn post-apocalypse
+2. The Final Algorithm – Hackers trying to trigger an AI rapture by uploading a forbidden code
+3. The Blood Redemption – A movement that believes mass human sacrifice will delay an alien invasion
+4. The Silent Storm – Eco-terrorists using weather-altering tech to punish polluters – with hurricanes
+5. The Deep Earth Exodus – A group tunneling into the planet to escape the coming purge
+6. The Gray Dawn – A transhumanist sect uploading their minds to avoid an extinction event
+
+===== Vibes =====
+
+### 1. Uncanny Materials
+1. Cold Amber – A resin that traps organic matter but keeps it eerily preserved, twitching occasionally
+2. Veined Obsidian – Glass-like stone with pulsating red filaments beneath its surface
+3. Fossilized Whisper – Petrified wood that emits faint voices when held close to the ear
+4. Hollow Iron – Metal that weighs half as much as it should and hums in the presence of electricity
+5. Wet Leather – Always damp, smells like salt and copper. Stretches unnaturally when pulled
+6. Bone Porcelain – Delicate, translucent ceramic made from powdered human remains
+
+### 2. Telling Details
+1. The Clock Runs Backward – A grandfather clock in the corner ticks in reverse. No one comments on it
+2. The Walls Breathe – Faint, rhythmic expansion and contraction—like lungs under the plaster
+3. The Wrong Reflections – Mirrors show figures standing just outside the viewer’s periphery
+4. The Unfilled Footprints – Muddy tracks leading into a room… but none leading out
+5. The Silent Radio – A vintage tuner plays static, but only when unplugged
+6. The Extra Door – A door in the hallway that wasn’t there yesterday. It’s locked. From the other side
+
+### 3. Aesthetic Vibes
+1. Abandoned Laboratory, flickering fluorescents, cracked containment cells, and the smell of ozone
+2. Perfectly manicured suburban  lawns hiding basements full of black mold and old bones
+3. Rain-slick streets lit by buzzing signs, with shadows that move on their own
+4. An Arctic research station where the wind sings, and the snow never melts indoors
+5. Sterile suburban houses with identical family photos
+6. A ritual site where the air smells like charcoal and stars are visible at noon
+
+### 4. Creepy Textures & Sensations
+1. A waxen handshake feels unnaturally smooth, as if the skin is melting under pressure
+2. Static Fur – A taxidermied animal that crackles with electricity when stroked
+3. Liquid Metal – A doorknob that bends like soft clay but reforms when released
+4. Breathing Paper – Documents that subtly rise and fall, as if inhaling and exhaling
+5. Splinterless Wood – Furniture that looks old but leaves no splinters, it’s not wood at all
+6. Glass That Bends – Windows that warp like gelatin when pressed, then snap back
+
+### 5. Disturbing Sounds
+1. Distant Choir – Faint, discordant singing from underground or inside the walls
+2. Typewriter at 3 AM – The rhythmic clacking of keys in an empty room
+3. The Wrong Heartbeat – A pulsing thump from a sealed container or a corpse’s chest
+4. Children Laughing – Echoing from a playground… but it’s midnight and the swings are still
+5. The Hum – A low-frequency drone that stops when you focus on it
+6. Whispering Vents – Air ducts that exhale words in a language no one recognizes
+
+### 6. Unsettling Lighting & Shadows
+1. The Light of no Shadows – A lamp illuminates the room, but objects have no dark sides
+2. Flicker Sync – All fluorescent lights in the building blink in unison every 47 seconds
+3. The Wrong Color – A streetlamp that burns an impossible shade of ultraviolet
+4. Shadow Lag – People’s shadows move a half-second behind their bodies
+5. The Dark Patch – A corner of the room that stays pitch-black, even under direct light
+6. Bioluminescent Mold – A creeping fungus that pulses faintly in the dark, forming patterns
+
+===== Events =====
+
+### 1. Global Disasters & Cover-Ups
+1. The Blackout Event  – A 72-hour global radio silence. Those who remember claim they heard something whispering
+2. The New Madrid Quake  – A 7.8 earthquake in Missouri... followed by reports of luminous cracks in the earth
+3. The Silent Spring  – Every bird in a 200-mile radius dropped dead overnight. The EPA blamed atmospheric anomalies
+4. The Havana Syndrome Pandemic  – Mass psychogenic illness? Sonic weapons? Or something leaking from a lab?
+5. The Bering Sea Void – A 5-mile-wide patch of ocean turned pitch black for three days. Ships that entered never returned
+6. The Denver Echo – A recording of JFK’s assassination played on every Denver radio station simultaneously. No known source
+
+### 2. Secret Wars & Black Ops Conflicts
+1. Operation Looking Glass – Classified time-loop experiments left 12 soldiers unstuck in time
+2. The Antarctic Standoff – U.S. and Russian forces nearly went to war over a frozen artifact. No survivors from either side
+3. The Jakarta Incident – An entire black ops team vanished while raiding a cult’s compound. Their last transmission: They’re not human anymore
+4. The Proxy War in Yemen – Both sides were secretly testing psychotronic weapons on civilians
+5. The Night of Broken Glass – A coordinated attack on 14 occult research facilities worldwide. No group claimed responsibility
+6. The Grey Market War – Corporate mercenaries and intelligence agencies clashed over a shipment of alien biotech
+
+### 3. Scientific & Paranormal Breakthroughs
+1. The Lazarus Serum – A drug that revived the dead for 72 hours... before they turned violent. All records purged
+2. Project Moonchild – The first successful human-ectoplasm hybrid. It escaped
+3. The Philadelphia Experiment  – A DARPA teleportation test went wrong. The subject returned... wrong
+4. Neural Archeology – A technique to read memories from ancient bones. The first team went insane
+5. The God Algorithm – An AI that predicted future events with 100% accuracy... until it started changing them
+6. The Hollow Earth Leak – A whistleblower revealed a Nazi base under Antarctica. Then the footage was erased
+
+### 4. Mass Panics & Unexplained Phenomena
+1. The Chicago Sleepwalkers – Over 300 people marched into Lake Michigan in unison. Only 3 bodies were recovered
+2. The Phoenix Lights – UFOs returned, but this time, they landed
+3. The Vanishing Village – A rural town in Wales disappeared overnight. The ground was scorched in perfect circles
+4. The Laughing Plague – A contagious hysterical laughter outbreak in India. Victims died of asphyxiation... still laughing
+5. The Static Storm – A 24-hour electromagnetic blizzard over Tokyo. Every screen showed the same blurred face
+6. The Night of a Thousand Faces – Dozens of people reported seeing themselves walking the streets. Then the reports stopped
+
+### 5. Political & Conspiracy Events
+1. The JFK Tapes – A leaked recording revealed he was briefed on extraterrestrial concerns before Dallas
+2. The Bilderberg Meltdown – A closed-door meeting ended with two CEOs institutionalized. No explanation given
+3. The Missing Day – A 36-hour period where no world leaders were seen in public. No records exist
+4. The Vatican III Leaks – Documents revealed a secret exorcism division... and something they called The Adversary
+5. The Manhattan Protocol – A leaked memo outlined a plan to depopulate certain cities in case of unnatural outbreak
+6. The AI Presidency – A U.S. presidential candidate was revealed to be a computer program. Then the story vanished
+
+### 6. Wars & Conflicts with Unnatural Elements
+1. Gulf War Anomalies – Soldiers reported sand ghosts and tanks moving with dead crews
+2. The Congo Silent War – A conflict where entire platoons vanished without gunfire. Survivors babbled about invisible teeth
+3. The Arctic Skirmishes – U.S. and Russian forces fought over a meteorite that emitted low-frequency screams
+4. The Mumbai Blackout Battle – A 12-hour firefight in total darkness. The corpses had no bullet wounds
+5. The Cyber War – A hacker collective unleashed an AI that caused hallucinations in anyone who viewed certain TV shows
+6. The Borderland Conflict – A Mexican cartel began using pharmacological necromancy to create zombie enforcers
+
+===== Plot =====
+
+### 1. Setup
+1. [AGENCY/CELL] is activated after [ANOMALOUS EVENT] in [REMOTE LOCATION]
+2. [AGENT] is assigned to investigate [REDACTED]—officially, it’s [COVER STORY]
+3. [WHISTLEBLOWER] leaks [CLASSIFIED DOCUMENT] hinting at [FORBIDDEN KNOWLEDGE]
+4. [TEAM] is assembled from [DISAVOWED] operatives with [SPECIALIZED SKILLS]
+5. [PAST OPERATION] left loose ends—now [SURVIVOR/ENTITY] is hunting the hunters
+6. [RITUAL/EXPERIMENT] at [BLACK SITE] goes wrong, requiring immediate containment
+
+### 2. Inciting Incident
+1. [LOCAL LAW ENFORCEMENT] reports [GRUESOME DEATHS] with [UNNATURAL TRAITS]
+2. [SURVEILLANCE FOOTAGE] shows [ENTITY] performing [IMPOSSIBLE ACT]
+3. [SCIENTIST] working on [PROJECT] vanishes, leaving behind [OCCULT SYMBOLS/ARTIFACT]
+4. [TEAM] arrives to find [TOWN/FACILITY] abandoned—except for [SOMETHING STILL THERE]
+5. [FRIENDLY ASSET] sends a final, distorted transmission: “[LAST WORDS]… they’re not—”
+6. [ENEMY AGENCY] burns [EVIDENCE], but not before [CLUE] is recovered
+
+### 3. Rising Action
+1. [TEAM] infiltrates [COMPOUND] only to find [HORRIFIC EXPERIMENTS/ALTERED HUMANS]
+2. [ENTITY] begins mimicking [TEAM MEMBER]’s voice over comms, sowing paranoia
+3. [LOCALS] are hostile, hiding [SECRET]—interrogation reveals [DARK PACT]
+4. [ANOMALOUS ZONE] defies physics—[NAVIGATION TOOLS] fail, [TIME/Space] distorts
+5. [TEAM] is ambushed by [HYBRID/CORRUPTED] versions of [PAST TARGETS]
+6. [SACRIFICE] must be made to bypass [WARD/SEAL] protecting [ARTIFACT/LOCATION]
+
+### 4. Climax
+1. [TEAM] rigs [BLACK SITE] to explode while [ENTITY] pursues them through [HALLS]
+2. [FINAL CONFRONTATION] in [RITUAL SPACE]—bullets fail, [ALTERNATIVE METHOD] needed
+3. [COUNTER-FORCE] (MJ-12, Mi-Go, Cult) arrives to secure [ARTIFACT/ENTITY] first
+4. [TEAM] must choose: destroy [ENTITY/OBJECT] or preserve it for [FUTURE USE/RESEARCH]
+5. [SURVIVING WITNESS] must be silenced—but [MORAL DILEMMA] complicates it
+6. [ENTITY]’s true form is revealed—[COSMIC HORROR] that [DRIVES WEAK-MINDED INSANE]
+
+### 5. Falling Action
+1. [SURVIVORS] escape as [LOCATION] is erased via [AIRSTRIKE/COVER-UP]
+2. [TEAM] falsifies reports, labeling the event as [EXPLANATION: GAS LEAK, TERRORISM]
+3. [ONE MEMBER] is [IRRADIATED/PSIONICALLY SCARRED] and must be [QUARANTINED/LIQUIDATED]
+4. [RECOVERED ARTIFACT] is locked in [VAULT], but [AGENT] secretly keeps a [FRAGMENT]
+5. [DEBRIEF] devolves into shouting—[COMMAND] orders [MEMORY ALTERATION/TERMINATION]
+6. [AGENT] burns [PERSONAL EFFECTS] of [FALLEN COMRADE], knowing [TRUTH] dies with them
+
+### 6. Epilogue
+1. [NEW MISSION Dossier] arrives—attached is a [PHOTO] from [PAST OPERATION]
+2. [SURVIVING ENTITY/TARGET] resurfaces in [NEW LOCATION], adapting to [COUNTERMEASURES]
+3. [AGENT]’s [DREAMS/NIGHTMARES] begin showing [SYMBOLS/WHISPERS] linked to [ARTIFACT]
+4. [BLACK VAULT] is breached—someone inside [AGENCY] is [COLLUDING/COMPROMISED]
+5. [LONE SURVIVOR] from [COVERED-UP EVENT] tracks down [TEAM], seeking [VENGEANCE/TRUTH]
+6. [RADIO/TV] broadcasts [CODED MESSAGE]—the [OLD ONES] are stirring again

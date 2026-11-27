@@ -1,0 +1,653 @@
+====== Thrones ======
+
+George R. R. Martin's A Song of Ice and Fire fantasy series and Game of Thrones TV series
+
+===== Roles =====
+
+### 1. Nobility & Rulers
+1. King/Queen
+2. Prince/Princess
+3. Lord/Lady
+4. Heir/Scion
+5. Regent
+6. Disgraced Noble
+
+### 2. Warriors & Fighters
+1. Knight
+2. Sellsword (Mercenary)
+3. Dothraki Bloodrider
+4. Unsullied Warrior
+5. Northern Berserker
+6. Tourney Champion
+
+### 3. Rogues & Outcasts
+1. Faceless Assassin
+2. Thief/Street Urchin
+3. Smuggler
+4. Deserting Soldier
+5. Banished Exile
+6. Pirate/Raider
+
+### 4. Scholars & Advisors
+1. Maester
+2. Septon/Septas (Religious Scholar)
+3. Spymaster
+4. Court Philosopher
+5. Historian/Genealogist
+6. Alchemist
+
+### 5. Mystics & Outsiders
+1. Red Priest/Priestess
+2. Warg/Skinchanger
+3. Greenseer
+4. Shadowbinder
+5. Fire Mage
+6. Ice Necromancer
+
+### 6. Common Folk & Workers
+1. Blacksmith/Armorer
+2. Innkeeper/Tavern Wench
+3. Farmer/Peasant
+4. Fisherman/Sailor
+5. Miner/Stone Mason
+6. Healer/Midwife
+
+===== Ties =====
+
+### 1. Familial Bonds
+1. Disinherited Heir – Cast aside for a favored sibling
+2. Black Sheep – The dishonorable one in a noble house
+3. Bastard & Trueborn – Resentment or secret loyalty
+4. Arranged Marriage Partners – Duty vs. desire
+5. Parent & Favored Child – Open love, hidden strife
+6. Long-Lost Kin – A relative believed dead returns
+
+### 2. Loyalty & Service
+1. Sworn Sword & Lord – Devotion tested by moral conflict
+2. Mentor & Protégé – A bond that outlives its purpose
+3. Master & Former Slave – Freedom given, but chains remain
+4. Knight & Squire – Chivalry vs. harsh reality
+5. Spymaster & Informant – Trust laced with betrayal
+6. Hound & Master – A brutal but codependent bond
+
+### 3. Rivalries & Enmities
+1. Childhood Rivals – Once friends, now bitter foes
+2. Usurper & Rightful Heir – A throne divides them
+3. Former Allies Turned Enemies – Broken oaths fester
+4. Two Sides of a Feud – A generations-old blood grudge
+5. Ex-Lovers at War – Passion turned to vengeance
+6. Professional Competitors – Sellswords, maesters, or merchants clashing
+
+### 4. Love & Romance
+1. Star-Crossed Lovers – Houses (or vows) keep them apart
+2. Marriage of Convenience – Duty first, feelings later
+3. Secret Affair – A scandal waiting to explode
+4. Unrequited Love – Devotion met with indifference
+5. Love Rekindled – Old flames meet again
+6. Doomed Passion – A romance that can only end in tragedy
+
+### 5. Unlikely Alliances
+1. Enemy of My Enemy – Temporary truce with a foe
+2. Highborn & Lowborn – A noble and a commoner bound by fate
+3. Prisoner & Captor – Stockholm syndrome or mutual respect
+4. Faith & Heresy – A devout follower and an apostate working together
+5. Wildling & Southerner – Clashing cultures forced to cooperate
+6. Human & Supernatural – A pact with a dragon, White Walker, or shadowbinder
+
+### 6. Bonds of Fate & Prophecy
+1. The Prince(ss) That Was Promised – A savior and those who believe – or doubt
+2. Blood of the Dragon – A Targaryen and their legacy
+3. Pack Bonds – A Stark and their direwolf
+4. Oathbound – A Night’s Watchman and his vows
+5. Marked by Magic – A greenseer’s visions link them to another
+6. The Many-Faced God’s Debt – A life owed to the Faceless Men
+
+===== Needs =====
+
+### 1. Power & Dominion
+1. Claim the Iron Throne – By blood or conquest
+2. Restore a Fallen House – Rebuild ancestral glory
+3. Become Hand of the King – Rule from the shadows
+4. Control a City-State – Rule Pentos/Braavos/etc
+5. Unite the Wildlings – Become King-Beyond-the-Wall
+6. Command a Dragon – Ultimate power symbol
+
+### 2. Survival & Protection
+1. Avoid Execution – Escape royal decree
+2. Protect Heir – Ensure bloodline continuation
+3. End a Blood Feud – Stop generational violence
+4. Cure Greyscale – Save oneself or a loved one
+5. Survive Winter – Stockpile resources
+6. Escape Slavery – Gain freedom at any cost
+
+### 3. Vengeance & Justice
+1. Avenge a Murder – Kill the perpetrator
+2. Expose a Conspiracy – Reveal hidden truth
+3. Punish Oathbreakers – For broken vows
+4. Destroy a Noble House – Root and stem
+5. Repay a Blood Debt – Life for life
+6. Clear a Father’s Name – Restore honor
+
+### 4. Knowledge & Secrets
+1. Learn Blood Magic – Forbidden arts
+2. Decipher Prophecy – Understand the future
+3. Find Hidden Heir – Locate lost royalty
+4. Map the Shadow Lands – Chart unknown regions
+5. Master Warging – Perfect skinchanging
+6. Steal Valyrian Lore – From locked vaults
+
+### 5. Faith & Destiny
+1. Fulfill a Prophecy – Become Azor Ahai
+2. Convert the Realm – Spread new religion
+3. Build a Sept/Shrine – Leave spiritual legacy
+4. Die Heroically – Ensure songs are sung
+5. Kill a False God – End blasphemy
+6. Summon a Miracle – Through prayer or sacrifice
+
+### 6. Personal & Emotional
+1. Earn Father’s Pride – Prove worthiness
+2. Marry for Love – Defy political match
+3. Outshine a Sibling – In skills or renown
+4. Recover Lost Memory – Discover hidden past
+5. Create Masterpiece – Song, sword, or art
+6. See the World – Before dying
+
+===== Things =====
+
+### 1. Legendary Weapons
+1. Dragonbone Bow – Lightweight but deadly
+2. Valyrian Steel Dagger – Ancestral assassin’s tool
+3. Bronze Fury – Warhammer of a fallen giant
+4. Weirwood Spear – Cursed hunting weapon
+5. Horned Helmet – Ironborn raider’s trophy
+6. Rusted Crown – From a deposed king
+
+### 2. Tools of Power
+1. Glass Candle – Burning with blue visions
+2. Warlock’s Orb – Swirling with captured souls
+3. Maester’s Valyrian Link – Forbidden knowledge focus
+4. Blood Ink – For unbreakable contracts
+5. Dragonhorn – Bound with sacrifice runes
+6. Ice Mirror – Shows distant events
+
+### 3. Personal Artifacts
+1. Silk Glove – Stained with poison residue
+2. Broken Signet Ring – Proof of lost lineage
+3. Lock of Silver Hair – Targaryen keepsake
+4. Direwolf Tooth – Stark good luck charm
+5. Sellsword’s Contract – With hidden clauses
+6. Burned Love Letter – Partially legible
+
+### 4. Mysterious MacGuffins
+1. The Last Egg – Petrified dragon egg
+2. White Walker’s Blade – Frozen shard weapon
+3. Book of Lost Names – Contains erased histories
+4. Nightfort Key – Opens ancient passages
+5. Ghost Grass Seeds – Ominous prophecy item
+6. Bloodraven’s Eye – Preserved in sap
+
+### 5. Ships & Vehicles
+1. The Black Wind – Fast pirate sloop
+2. Frozen Longship – Trapped in ice for centuries
+3. Merchant’s Demise – Cursed cargo vessel
+4. Lion’s Pride – Lannister flagship
+5. The Pale Mare – Plague ship adrift
+6. Dragon Skiff – Shallow-draft scout boat
+
+### 6. Everyday Items with Secrets
+1. Innkeeper’s Ledger – Coded spy messages
+2. Bread Stamp – Hides poison compartment
+3. Scribe’s Quill – With memory-altering ink
+4. Milkglass Vial – Contains rare antidote
+5. Horse Brand – Conceals noble sigil
+6. Fisherman’s Net – Woven with silver thread
+
+===== Places =====
+
+### 1. Noble Strongholds
+1. Highgarden Clone – A rival rose-gilded castle
+2. Crumbling Watchtower – Abandoned border fort
+3. Exile’s Manse – Pretender’s makeshift court
+4. Overgrown Ruin – Former great house seat
+5. Island Redoubt – Unassailable maritime fortress
+6. Mountain Eyrie – Treacherous peak stronghold
+
+### 2. Urban Locations
+1. Silk Street Den – Elite brothel/spy hub
+2. Blacksmith’s Forge – Arms-making hotspot
+3. Beggar’s Warren – Maze of flea bottom alleys
+4. Drowned Temple – Waterlogged holy site
+5. Rat Pit – Underground fighting arena
+6. Alchemist’s Guildhall – Wildfire storage zone
+
+### 3. Wilderness Sites
+1. Cursed Grove – Weirwood massacre ground
+2. Frostfang Cave – Wildling hideout/grave
+3. Blighted Village – Abandoned plague town
+4. Hermit’s Hollow – Mystic’s remote dwelling
+5. Battlefield Graveyard – Haunted war memorial
+6. Saltpan Outpost – Lawless coastal settlement
+
+### 4. Supernatural Zones
+1. Frozen Altar – White Walker creation site
+2. Dragonbone Pit – Ancient beast graveyard
+3. Blood Spring – Red-tinged healing waters
+4. Shadow Lair – Asshai’i outpost
+5. Giant’s Tomb – Cyclopean burial mound
+6. Singing Stones – Hauntingly resonant rocks
+
+### 5. Criminal Hideouts
+1. Smuggler’s Cove – Hidden inlet base
+2. Bandit’s Grotto – Cave network HQ
+3. Fence’s Shop – Front for stolen goods
+4. Pirate Island – Unmapped refuge
+5. Tunnel Network – Secret city passages
+6. Burned Inn – Meeting place with escape routes
+
+### 6. Strategic Points
+1. Bridge Fort – River crossing controller
+2. Lighthouse – Signal tower/spy post
+3. Granary – Siege target/blackmail leverage
+4. Dry Dock – Warship construction site
+5. Pigeon Roost – Raven message hub
+6. Salt Mine – Precious resource depot
+
+===== Foes =====
+
+### 1. Human Warriors
+1. Lannister Redcloak – Well-equipped house guard
+2. Dothraki Bloodrider – Screaming horse archer
+3. Ironborn Reaver – Salt-encrusted axe murderer
+4. Braavosi Water Dancer – Precision duelist
+5. Mountain Clansman – Fur-clad ambusher
+6. Golden Company Sellsword – Disciplined exile knight
+
+### 2. Elite Forces
+1. Kingsguard Knight – White-cloaked protector
+2. Unsullied Spearman – Emotionless killing machine
+3. Night’s Watch Ranger – Frostbearded veteran
+4. Faceless Man – Shape-shifting assassin
+5. Faith Militant Fanatic – Sparrow with a flail
+6. Targaryen Loyalist – Dragon-banner zealot
+
+### 3. Monstrous Creatures
+1. Wight – Reanimated corpse with blue eyes
+2. Giant – 14-foot-tall horned warrior
+3. Shadowcat – Silent alpine predator
+4. Ice Spider – Horse-sized frost creature
+5. Kraken – Tentacled deep-sea terror
+6. Basilisk – Lizard-lion hybrid
+
+### 4. Beastly Threats
+1. Direwolf – Pony-sized wolf pack
+2. Aurochs – Enraged horned bull
+3. Dragon (Young) – Housecat-to-horse-sized firebreather
+4. Boar – Tusked forest menace
+5. Vulture – Plague-bearing scavenger
+6. Sand Snake – Dornish venomous serpent
+
+### 5. Cursed Beings
+1. Stone Man – Greyscale-infected ghoul
+2. Warg-Thrall – Animal controlled by skinchanger
+3. Fire Zombie – Beric-style undead
+4. Harpy’s Scion – Ghiscari blood-magic mutant
+5. Wolfmaid – Stark-blooded berserker
+6. Drowned One – Saltwater-preserved revenant
+
+### 6. Supernatural Minions
+1. White Walker Lieutenant – Ice-armored officer
+2. Weirwood Sentinel – Animated tree warrior
+3. Shadow Assassin – Melisandre’s dark spawn
+4. Raven Swarm – Collective warg-controlled birds
+5. Pale Mare Carrier – Plague patient zero
+6. Valyrian Steel Golem – Animated armor guardian
+
+===== Sides =====
+
+### 1. Westerosi Great Houses
+1. Stark Loyalists (Northmen who remember)
+2. Lannister Syndicate (Gold, power, and ruthlessness)
+3. Baratheon Remnants (Scattered storm lords)
+4. Tyrell Opportunists (Rose-scented schemers)
+5. Greyjoy Reavers (Ironborn raiding parties)
+6. Arryn Isolationists (Mountain-and-Vale purists)
+
+### 2. Essosi Power Blocs
+1. Braavosi Syndicate (Iron Bank/Faceless Men nexus)
+2. Volantene Tiger Party (Slave empire revivalists)
+3. Qartheen Warlock Cabal (Ancient magic practitioners)
+4. Dothraki Khalasar (Nomadic horde on the move)
+5. Lyseni Pleasure Lords (Spy-slaver aristocracy)
+6. Pentos Merchant Princes (Rich but Targaryen-wary)
+
+### 3. Religious Movements
+1. Faith Militant (Warrior’s Sons/Poor Fellows resurgence)
+2. Red Temple Network (Melisandre’s fiery converts)
+3. Old Gods Zealots (Weirwood fundamentalists)
+4. Drowned God Cult (Ironborn religious extremists)
+5. Many-Faced God Sect (Death-worshiping assassins)
+6. Storm God Revivalists (Anti-Drowned God rebels)
+
+### 4. Military Orders
+1. Night’s Watch Rangers (Last men at the Wall)
+2. Golden Company (Disciplined exile mercenaries)
+3. Second Sons (Turncoat sellswords)
+4. Stormcrows (Essosi elite cavalry)
+5. Kingsguard Remnant (Scattered “true” knights)
+6. Brotherhood Without Banners (Outlaw idealists)
+
+### 5. Rebel/Outlaw Groups
+1. Northern Clans (Mountain folk resisting rule)
+2. Kingswood Brotherhood (Robin Hood bandits)
+3. Dornish Vengeance Seekers (Elia’s avengers)
+4. Riverlands Resistance (Post-Red Wedding survivors)
+5. Dragonstone Loyalists (Secret Targaryen supporters)
+6. Wildling Warbands (Free Folk refusing to kneel)
+
+### 6. Supernatural Forces
+1. White Walker Legion (The true Long Night)
+2. Children’s Last Circle (Greenseer remnants)
+3. Stone Men Colonies (Greyscale-infected outcasts)
+4. Dragon Cultists (Targaryen fanatics)
+5. Warg Collective (Skinchanger underground)
+6. Ice Spider Pack (Mythical frost creatures)
+
+===== Twists =====
+
+### 1. Betrayals & Reveals
+1. Bastard Truth - Your parentage isn't what you believed
+2. Poisoned Feast - The celebratory meal was doctored
+3. Fake Death - That corpse wasn't who they claimed
+4. Secret Pact - Your ally made deals behind your back
+5. Swapped Letters - Critical messages were altered
+6. Doppelgänger - An imposter has taken someone's place
+
+### 2. Violence & Mayhem
+1. Duel Gone Wrong - A trial by combat takes an illegal turn
+2. Mob Justice - Smallfolk rise up unexpectedly
+3. Friendly Fire - Your attack hits the wrong target
+4. Prison Break - Dangerous captives escape en masse
+5. Besieged Mid-Feast - The castle falls during celebrations
+6. Blood Wedding - A marriage ends in massacre
+
+### 3. Supernatural Intrusions
+1. Dragon Sighted - The beasts return unexpectedly
+2. Warg Attack - Animals coordinate unnaturally
+3. Cursed Artifact - That heirloom brings misfortune
+4. Resurrection - A dead character returns...different
+5. Prophecy Fulfilled - In the worst possible way
+6. Wall Breach - The Night's Watch fails its duty
+
+### 4. Political Upheavals
+1. Illegitimate Ruler - The king/queen has no true claim
+2. Bankruptcy - The treasury is suddenly empty
+3. Religious Coup - The Faith takes violent control
+4. Succession Crisis - Multiple heirs appear simultaneously
+5. Foreign Invasion - Essosi forces land unexpectedly
+6. Great Council - The lords gather to choose new leadership
+
+### 5. Personal Crises
+1. Forbidden Love - Your passion violates sacred laws
+2. Oath Conflict - Two sacred vows demand opposite actions
+3. Addiction Revealed - A leader's weakness is exposed
+4. Fugitive Status - You're wrongly accused of regicide
+5. Identity Theft - Someone is living your life
+6. Madness Descends - Targaryen blood shows its curse
+
+### 6. Environmental Disasters
+1. Winter Comes Early - The Long Night begins prematurely
+2. Wildfire Cache - Hidden cinders ignite catastrophically
+3. Bridge Collapse - A strategic crossing fails
+4. Plague Ship - Pestilence arrives by vessel
+5. Famine Strikes - Crops fail across the realm
+6. Weirwood Awakens - The old gods become active
+
+===== Ships =====
+
+### 1. Noble Mounts
+1. Destrier Warhorse – Armored charger for knights
+2. Sand Steed – Swift Dornish desert runner
+3. Palfrey – Graceful riding horse for highborn ladies
+4. Garrón – Shaggy Northern mountain pony
+5. Silver-maned Mare – Prized show horse for tourneys
+6. Barded Stallion – Caparisoned in house colors
+
+### 2. Common Beasts of Burden
+1. Oxcart – Slow farmer’s transport
+2. Mule Train – Surefooted mountain carrier
+3. Donkey – Stubborn but reliable
+4. Pack Goat – Hardy cliff-climber
+5. Plow Horse – Muddy field worker
+6. Hay Wagon – Creaking rural transport
+
+### 3. Exotic & Foreign Mounts
+1. Dothraki Stallion – Fierce grass sea racer
+2. Zorse (Zebra-horse hybrid) – Volantene curiosity
+3. Elephant – Massive beast for noble parades
+4. Camel – Qartheen desert-walker
+5. Lizard-lion (Crocodile) – Crannogman swamp rider
+6. Ice Spider – Legendary Frostfang mount
+
+### 4. Warships & Raiders
+1. Ironborn Longship – Lean, swift reaver vessel
+2. Dromond – Mighty royal war galley
+3. Braavosi Titan’s Daughter – Massive armored flagship
+4. Pirate Cog – Disguised merchant-turned-raider
+5. Myrish Swanship – Elegant but deadly
+6. Lysene Pleasure Barge – Floating brothel/espionage den
+
+### 5. Merchant & Transport Vessels
+1. Trading Galleas – Wide-bellied cargo hauler
+2. River Punt – Shallow-draft ferry
+3. Fishing Skiff – Small coastal boat
+4. Wine Cutter – Fast smuggler’s craft
+5. Grain Barge – Slow river transport
+6. Ice Trader – Hardened northern transport
+
+### 6. Legendary & Magical Conveyances
+1. Dragonback – Ultimate Targaryen mount
+2. Pale Mare – Omen of disease and death
+3. Weirwood Chariot – Ancient Children’s vehicle
+4. Shadowcat-drawn Sled – Wildling ice runner
+5. Floating Castle – Magical fortress-ship
+6. Undead Steed – Night King’s frozen horse
+
+===== Folk =====
+
+### 1. Noble Houses & Highborn
+1. Great House Lords (Starks, Lannisters, etc.)
+2. Minor House Scions (Lesser but proud nobility)
+3. Landless Knights (Hedge knights roaming for honor)
+4. Exiled Nobility (Disgraced heirs across the Narrow Sea)
+5. Overlord Vassals (Powerful bannermen with private armies)
+6. Titled Priests (High Sparrow, Red Temple hierarchs)
+
+### 2. Smallfolk & Commoners
+1. Crofter Farmers (Tax-burdened and vulnerable)
+2. Guild Artisans (Masons, weavers, silversmiths)
+3. Riverland Fisherfolk (Hardy folk of the Trident)
+4. Mountain Clansmen (Tribal and fiercely independent)
+5. Urban Poor (Flea Bottom beggars and orphans)
+6. Village Elders (Keepers of oral history and tradition)
+
+### 3. Martial Orders
+1. Kingsguard (Elite royal protectors)
+2. Night’s Watch (Exiles guarding the Wall)
+3. Maesters (Scholar-servants bound to castles)
+4. Sellsword Companies (Golden Company, Second Sons)
+5. Faith Militant (Warrior monks and zealots)
+6. Household Guards (Loyal to a single family)
+
+### 4. Outcasts & Outlaws
+1. Brotherhood Without Banners (Outlaw knights)
+2. Wildling Raiders (Free Folk beyond the Wall)
+3. Dornish Reivers (Desert raiders and rebels)
+4. Pirate Lords (Salladhor Saan’s ilk)
+5. Black Market Guild (Thieves and smugglers)
+6. Cursed Bloodlines (Families shunned for dark histories)
+
+### 5. Foreign Peoples
+1. Dothraki Horselords (Sea of Grass nomads)
+2. Braavosi Water Dancers (Duelists and bankers)
+3. Lyseni Pleasure Guilds (Courtesans and spies)
+4. Qartheen Warlocks (Blue-lipped sorcerers)
+5. Ironborn Reavers (We Do Not Sow)
+6. Summer Islanders (Archers and shipwrights)
+
+### 6. Mystical & Non-Human
+1. Children of the Forest (Ancient greenseers)
+2. Giants (Mammoth-riding Free Folk allies)
+3. White Walkers (Ice demons of legend)
+4. Stone Men (Greyscale-afflicted outcasts)
+5. Shadowbinders (Asshai’i dark magicians)
+6. Dragonblooded (Valyrian-descended sorcerers)
+
+===== Magic =====
+
+### 1. Blood Magic
+1. King’s Blood Ritual – Power drawn from royal lineage
+2. Leech Curse – Slow death by infected blood
+3. Binding Oath – A vow sealed in blood that cannot be broken
+4. Resurrection Sacrifice – Life for life, death pays for life
+5. Hereditary Scrying – Seeing through a blood relative’s eyes
+6. Bloodfire Divination – Flames reveal truths when fed with blood
+
+### 2. Nature Magic
+1. Greendreams – Prophetic visions sent by the old gods
+2. Warging – Skinchanging into bonded animals
+3. Weirwood Communion – Speaking through the faces of the trees
+4. Storm Calling – Summoning winds and waves
+5. Earthbinding – Making roots and vines grasp and entangle
+6. Beast Tongue – Understanding and commanding animals
+
+### 3. Shadow & Illusion
+1. Glamour – Changing one’s face or form
+2. Shadowbinding – Crafting assassins from darkness
+3. Mirage – Creating false terrain or visions
+4. Memory Theft – Stealing or altering recollections
+5. Unlight – Extinguishing flames with a word
+6. Phantom Pain – Inflicting wounds that leave no mark
+
+### 4. Fire Magic
+1. Dragonbond – Mental connection with a dragon
+2. Flame Visions – Seeing futures in fire
+3. Pyrokinesis – Controlling existing fires
+4. Ignition – Sparking flames from nothing
+5. Ash Whispering – Communicating through burnt remains
+6. Ember Rebirth – Rising stronger from near-death by fire
+
+### 5. Ice Magic
+1. Winter’s Breath – Freezing flesh with a touch
+2. Frost Armor – Encasing oneself in unmelting ice
+3. Wight Raising – Animating the dead with blue eyes
+4. Blizzard Calling – Summoning unnatural storms
+5. Ice Mirror – Scrying through reflective surfaces
+6. Cold Preservation – Halting decay or aging
+
+### 6. Curses & Geasa
+1. Dragon’s Bargain – Power granted at terrible cost
+2. Family Curse – A doom passed through generations
+3. Name Geas – Forbidden to speak one’s true name
+4. Iron Price – Magical debt that must be paid in violence
+5. Night’s Vow – Oath that strengthens after dark
+6. Doom of Prophecy – A fate that cannot be escaped
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Weathered Castle Stone – Cracked, moss-covered, and steeped in history
+2. Bloodstained Leather – Worn by warriors, smelling of sweat and iron
+3. Tarnished Silver – Fancy but neglected, hinting at faded wealth
+4. Yellowed Parchment – Crumbling letters, old secrets, and forgotten lore
+5. Rusting Iron Chains – Slavery, captivity, or harsh justice
+6. Dragonglass (Obsidian) – Cold, sharp, and deadly against the supernatural
+
+### 2. Clothing & Adornments
+1. Threadbare Wool Cloak – Frayed edges, patched many times, smelling of smoke
+2. Embroidered Silk Doublet – Rich but restrictive, a noble’s vanity
+3. Salt-Stained Sailor’s Coat – Faded blue, smelling of the sea and fish
+4. Dothraki Horsehair Bells – Soft chimes marking a warrior’s movement
+5. Rusted Knight’s Gorget – Once proud, now dented and ill-fitting
+6. Red Priestess’s Ruby Choker – Hypnotic, glowing faintly in firelight
+
+### 3. Scents & Smells
+1. Roasted Meat & Mead – A great hall’s feast, dripping fat and spilled ale
+2. Damp Dungeon Mold – Cold, wet stone and the reek of despair
+3. Incense in a Sept – Cloying sweetness masking hypocrisy
+4. Iron & Blood – The battlefield’s metallic tang after slaughter
+5. Salt & Fish – A bustling port’s ever-present odor
+6. Burnt Flesh & Hair – The aftermath of dragonfire or execution
+
+### 4. Sounds & Noises
+1. Ravens Croaking – Omens of ill news arriving at dusk
+2. Swords Clashing in a Courtyard – Drills, duels, or betrayal
+3. Distant Wolf Howls – The North remembers
+4. Whispers in the Dark – Plots being woven in shadowed corners
+5. Horse Hooves on Cobblestones – A lord’s arrival or a messenger’s haste
+6. The Crackling of a Funeral Pyre – Death and ceremony intertwined
+
+### 5. Lighting & Atmosphere
+1. Flickering Torchlight – Casting long, shifting shadows in a crypt
+2. Pale Winter Sun – Weak and cold, offering little warmth
+3. Blood-Red Sunset Over the Narrow Sea – Ominous and beautiful
+4. The Blue Glow of a White Walker’s Eyes – Fear in the frozen dark
+5. Candlelit Conspiracies – A small council plotting in hushed tones
+6. The Harsh Light of a Forge – A blacksmith’s fire illuminating sweat and steel
+
+### 6. Small Telling Details
+1. A Broken Signet Ring – A house’s fall from power
+2. A Half-Burnt Letter – Secrets someone tried to destroy
+3. A Lone Wolf Direwolf Pup – The last of its pack
+4. A Rusted Iron Coin – Payment for the Many-Faced God
+5. A Faded Tapestry of Dragons – Glory long turned to dust
+6. A Bloodied Handprint on a Wall – A final, desperate act
+
+===== Plot =====
+
+### 1. The Game Begins
+1. [NOBLE HOUSE] receives [OMINOUS LETTER]—a [WARNING/THREAT] from [RIVAL HOUSE]
+2. [YOUNG HEIR] witnesses [SHADOWY DEED]—must choose [LOYALTY OR AMBITION]
+3. [EXILED SCION] is promised [ARMY/SUPPORT] in exchange for [MORALLY DARK ACT]
+4. [ROYAL TOURNEY] hides [SECRET ALLIANCES]—while [SPILLED BLOOD] ignites conflict
+5. [NIGHT’S WATCH RECRUIT] learns the [TRUE DANGER] beyond the [WALL]
+6. [MARRIAGE PACT] is brokered, but [SECRET LOVERS] threaten the [DEAL]
+
+### 2. Blood & Betrayal
+1. [BELOVED RULER] is [POISONED/SLAIN]—sparking [CHAOS IN THE REALM]
+2. [WAR DECLARED]—but the [FIRST BATTLE] is won by [TREACHERY, NOT STRENGTH]
+3. [TRUSTED ADVISOR] is revealed as [SPY/TRAITOR]—forcing [EXILE OR EXECUTION]
+4. [PROPHECY] surfaces about a [CHOSEN ONE]—but [THREE CLAIMANTS] emerge
+5. [SIEGE] begins—[DEFENDERS] must [EAT RATS] or [SURRENDER HONORABLY]
+6. [BASTARD CHILD] learns their [TRUE PARENTAGE]—and it changes [EVERYTHING]
+
+### 3. War & Ruin
+1. [GREAT BATTLE]—[DRAGONS/WILDFIRE] turn the tide, but [COST IS UNTHINKABLE]
+2. [CITY SACKED]—[INNOCENTS MASSACRED] as [CONQUEROR] shows [NO MERCY]
+3. [HOSTAGE EXCHANGE] goes wrong—[BELOVED CHARACTER] dies in [CRUEL TWIST]
+4. [USURPER KING] sits the [THRONE], but [REBELS] rally behind [EXILED HEIR]
+5. [FAMINE/DISEASE] spreads—while [LORDS] still fight over [A BROKEN KINGDOM]
+6. [BETRAYAL AT FEAST]—[POISONED WINE] leaves [GUESTS DYING IN AGONY]
+
+### 4. The Cold Winds Rise
+1. [DEAD THINGS] attack [NIGHT’S WATCH]—proving [LEGENDS ARE REAL]
+2. [MELTING ICE] reveals [ANCIENT ARTIFACT]—its [POWER CORRUPTS]
+3. [WITCH/QUEEN] births [MONSTROUS CHILD]—a [HARBINGER OF DOOM]
+4. [PROPHESIED HERO] is [NOT WHO THEY SEEM]—destiny is a [LIE]
+5. [OLD GODS WHISPER] through [WEIRWOOD TREES]—demanding [BLOOD SACRIFICE]
+6. [DRAGON] is lost—[STOLEN BY ENEMY] or [GONE MAD WITH POWER]
+
+### 5. The Long Night
+1. [GREAT WAR] begins—[LIVING VS. DEAD] in [APOCALYPTIC BATTLE]
+2. [LAST BASTION] holds—but [SUPPLIES RUN LOW] and [HOPE FADES]
+3. [HEROIC SACRIFICE]—[MAJOR CHARACTER] dies to [BUY TIME]
+4. [MAGIC SWORD] is forged—but [WIELDER] must [PAY WITH THEIR LIFE]
+5. [FINAL TRUCE] between [BITTER ENEMIES]—forced to [FIGHT TOGETHER OR DIE]
+6. [NIGHT KING’S WEAKNESS] revealed—but [ONLY ONE] can strike the [KILLING BLOW]
+
+### 6. A Dream of Spring
+1. [THRONE DESTROYED]—[NEW RULER] must [REBUILD A BROKEN REALM]
+2. [SURVIVORS] scatter—some seek [WEST OF THE SUNSET], others [DISAPPEAR NORTH]
+3. [CHILD OF PROPHECY] is [GONE/MISSING]—leaving [QUESTIONS UNANSWERED]
+4. [COUNCIL OF LORDS] elects [UNLIKELY RULER]—but [SCHEMES ALREADY BEGIN]
+5. [LAST DRAGON] flies away—will it [RETURN] or [FADE INTO MYTH]?
+6. [FINAL EPILOGUE]—[OLD MAN] tells tale of [WAR] to [CHILDREN WHO DON’T BELIEVE]

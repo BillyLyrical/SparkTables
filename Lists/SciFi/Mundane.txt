@@ -1,0 +1,653 @@
+====== Mundane ======
+
+Generic Mundane Science Fiction everyday background stuff
+
+===== Roles =====
+
+### 1. Service & Maintenance Roles
+1. Janitorial Bot Technician – Repairs and oversees cleaning drones
+2. Recycler Specialist – Sorts and processes waste in the eco-hubs
+3. HVAC Orbital Engineer – Maintains climate systems in space habitats
+4. Luminescence Adjuster – Tweaks artificial sunlight for agri-domes
+5. Pipeway Inspector – Crawls through utility tunnels checking for leaks
+6. Food Paste Dispenser Attendant – Manages nutrient-slurry stations
+
+### 2. Corporate & Bureaucratic Roles
+1. Low-Level Data Archivist – Files digital records nobody reads
+2. Permit Validator – Stamps approvals for mundane off-world travel
+3. Corporate Cafeteria Liaison – Orders vat-grown meat substitutes
+4. Insurance Risk Algorithm Clerk – Adjusts premiums for asteroid miners
+5. Sub-Sub-Contractor – Hired to proofread subcontractor contracts
+6. Ethics Compliance Reminder Bot – Politely nags about company policies
+
+### 3. Transportation & Logistics
+1. Autotaxi Calibrator – Fine-tunes self-driving cab routes
+2. Cargo Load Balancer – Ensures shipping crates won’t tip in zero-G
+3. Transit Hub Crowd Coordinator – Herds passengers during rush hour
+4. Bike Tube Repair Drone Operator – Fixes punctures in orbital bikes
+5. Lost Luggage Retrieval Specialist – Hunts down missing spaceport bags
+6. Fuel Efficiency Monitor – Tracks thruster burn rates for freighters
+
+### 4. Health & Safety
+1. Air Filtration Checker – Tests hab-unit oxygen scrubbers
+2. Ergonomic Posture Coach – Prevents zero-G back problems
+3. Noise Pollution Surveyor – Measures decibels in communal zones
+4. Allergy Mitigation Officer – Manages pollen levels in bio-domes
+5. Radiation Shielding Inspector – Checks panel integrity on Mars bases
+6. Sleep Pod Sanitizer – Scrubs hibernation capsules between shifts
+
+### 5. Retail & Hospitality
+1. Vending Machine Restocker – Refills synth-coffee dispensers
+2. Custom Logo Embroidery Drone – Stitches names on jumpsuits
+3. Synthetic Flavor Consultant – Tweaks lab-grown dessert tastes
+4. Hotel Pillow Fluffiness Regulator – Adjusts microgravity bedding
+5. Holographic Ad Cleaner – Wipes digital grime off billboards
+6. Used Spaceship Sales Assistant – Sells refurbished lunar rovers
+
+### 6. Security & Enforcement
+1. Parking Violation Drone Pilot – Tickets illegally docked hover-cars
+2. Anti-Piracy Paperwork Officer – Audits cargo manifests for contraband
+3. Queue Enforcement Cyborg – Ensures orderly lines at spaceport gates
+4. Graffiti Removal Specialist – Blasts off nano-tagging bots
+5. Corporate Espionage Janitor – Accidentally deletes sensitive data
+6. Noise Complaint Mediator – Settles disputes over loud plasma-music
+
+===== Ties =====
+
+### 1. Workplace Tensions
+1. Stole Credit for Your Minor Innovation – They patented your coffee-bot tweak
+2. Sabotaged Your Efficiency Metrics – Moved your tools, now your quotas are slipping
+3. Covered for Your Mistake… For a Price – Owes you big, and it’s getting awkward
+4. Always Gets the Good Shifts – Supervisor’s favorite, and everyone knows it
+5. Rival for the Same Promotion – Only one can become Assistant Sub-Director
+6. Knows Your Secret Side Hustle – You resell company scrap; they want a cut
+
+### 2. Domestic & Neighborly Drama
+1. Borrowed Your Protein Paste… Never Replaced It – It was the good synth-meat too
+2. Noise Complaints: You vs. Their Hobby – 3D-printing, VR gaming, or alien flute
+3. Clogged the Shared Sanitation Unit – Refuses to admit it was their fault
+4. Stole Your Laundry Slot – Again. And left lint in the dryer
+5. Growing Questionable Fungi in the Vent – Claims it’s for science
+6. Romantically Pursuing Your Ex-Cohabitant – Awkward communal meals ensue
+
+### 3. Financial & Bureaucratic Entanglements
+1. Co-Signed Your Loan… Now You’re Behind – Repo bots are circling
+2. Lost Your Permit Docs in the System – Just file Form XJ-9 again
+3. Runs a Pyramid Scheme (You’re In Deep) – Those ionic crystals aren’t selling
+4. Owns Your Debt to the Company Store – Paycheck deductions for life
+5. Faked Your Credentials to Get You Hired – Audit’s coming
+6. Split a Lottery Ticket… Then It Won – They vanished with the credits
+
+### 4. Criminal & Underworld Connections
+1. Your Black-Market Plug – Knows a guy who knows a bot who bypasses quotas
+2. Snitched on You to Security – You did time in the corp detention cube
+3. Stole Your Identity for a Smuggling Run – Now your face is on watchlists
+4. Runs a Illegal Gambling Ring – You’re in for 500 credits… and losing
+5. Your Former Cellmate – Still calls you that weirdo from Block D
+6. Knows Where the Bodies Are Buried – – Literally. The hydroponic farm has issues
+
+### 5. Romantic & Social Messes
+1. Your Ex Who Still Works Here – Breakup was not mutual
+2. Dating Your Rival to Piss You Off – And it’s working
+3. Ghosted You After One Nebula-Suite Date – Left you with the bill, too
+4. Married Your Clone (Without Telling You) – Awkward family reunions
+5. Your Simulated AI Crush – They keep flirting with your roommate
+6. Stole Your Gene-Splice Date Profile – Now they’re catfishing as you
+
+### 6. Bizarre & Sci-Fi Specific Grudges
+1. Accidentally Cloned Your Pet – Now there’s two, and they’re fighting
+2. Uploaded Your Brain Scan Without Consent – Your digital twin is embarrassing
+3. Hacked Your Custom Dream Sequences – Replaced them with ads
+4. Swapped Your Nutrient Paste Flavors – Now everything tastes like regret
+5. Sabotaged Your Gravity Boots – You floated into a meeting… slowly
+6. Bought the Last Vintage Earth Snack – You’ve been craving it for months
+
+===== Needs =====
+
+### 1. Workplace & Career Goals
+1. Get Promoted to Assistant Sub-Supervisor – Just one more rung on the ladder
+2. Prove the Break Room Coffee Bot Hates You – It always gives you decaf
+3. Transfer Off This Orbital Outpost – Anywhere but here. Anywhere
+4. Unionize the Maintenance Droids – They deserve better firmware
+5. Finally Finish That Mandatory Training Module – Only 3 years overdue
+6. Get Revenge on the Coworker Who Stole Your Chair – It had perfect lumbar support
+
+### 2. Financial & Material Desires
+1. Save Up for a Non-Corporate Apartment – No more roommate audits
+2. Afford Real Coffee Instead of Synth-Paste – Just once. As a treat
+3. Pay Off Your Debts to the Company Store – Only 47 more years to go
+4. Buy a Bootleg Upgrade for Your Exosuit – The official ones are overpriced
+5. Bribe the Customs Bot to Stop Flagging You – It always picks your luggage
+6. Own a Useless but Nostalgic Earth Relic – Like a vintage plastic plant
+
+### 3. Social & Personal Growth
+1. Get Your Coworkers to Remember Your Name – It’s been six months
+2. Convince the Hab-Unit AI You’re Not a Threat – It keeps locking you out
+3. Finally Ask Out the Barista at Fuel Depot 7 – They might be flirting?
+4. Stop Being the Designated Emergency Contact – How did this even happen?
+5. Attend a Non-Work-Related Social Event – If you can find one
+6. Teach Your Pet Mars-Rat a Trick – Play dead is going okay
+
+### 4. Petty Revenge & Grudges
+1. Sabotage the Thermostat in Rival’s Office – They always set it too cold
+2. Leave a Bad Review for the Rude Cafeteria Bot – Rude and inefficient
+3. Spread Rumors About the Boss’s Hairpiece – It’s definitely synthetic
+4. Replace a Colleague’s Custom Keyboard Settings – Swap WASD to ZQSD
+5. Sign Someone Up for Spam Holo-Emails – The really annoying ones
+6. Get Back the Chair They Stole from You – By any means necessary
+
+### 5. Survival & Daily Struggles
+1. Fix the Leak in Your Hab-Unit’s Oxygen Seal – Tape isn’t holding
+2. Find a Way Around the Nutrient Paste Ration – Anything with flavor
+3. Avoid the Mandatory Corporate Retreat – Team-building in zero-G? No thanks
+4. Stop the Cleaning Drone from Eating Your Socks – It’s obsessed
+5. Get the AI Elevator to Stop Judging Your Weight – It sighs every time
+6. Survive Another Week Without a Mental Breakdown – So far, so good
+
+### 6. Bizarre & Sci-Fi Specific Quests
+1. Retrieve Your Lost Data-Chip from the Vending Machine – It’s been weeks
+2. Prove Your Clone Isn’t the Better Employee – They’re way too eager
+3. Get Your Brain Scan Back from the Simulation Lab – It keeps signing you up for trials
+4. Stop Your Hover-Bike from Flirting with Others – It’s embarrassing
+5. Find Out Why the AI Keeps Calling You Dave – Your name is not Dave
+6. Fix the Grav-Plating in Your Apartment – Keeps making things just slightly off
+
+===== Things =====
+
+### 1. Workplace & Office Items
+1. Broken Coffee Bot – Stuck repeating Error: Joy Not Found
+2. Overdue Maintenance Datapad – 147 unresolved repair tickets
+3. Illegally Modified Chair – Added lumbar support against regulations
+4. Motivational Holographic Poster – Flickers Teamwork = Dreamwork – Mandatory
+5. Contraband Desk Plant – Actually a plastic relic from Old Earth
+6. Expired Security Badge – Still works if you swipe it just right
+
+### 2. Personal Belongings
+1. Fake ID Chip – Gets you 10% off at the company commissary
+2. Worn-Out Family Holopic – Glitches when showing your ex’s face
+3. Pocket Radiation Scanner – Always beeps near the boss’s office
+4. Bootleg Media Stick – Loaded with pre-Collapse Earth sitcoms
+5. Lucky Zero-G Wrench – Stolen from your first worksite
+6. Half-Eaten Nutrient Bar – Best Before: 2142 – it’s fine
+
+### 3. Tech & Gadgets
+1. Glitching Translation Earpiece – Keeps calling people fleshy meat-unit
+2. Third-Hand Jetboots – Leak fuel when you use them
+3. Knockoff Holographic Pet – Projects a pixelated space-cat that judges you
+4. Rebooted Service Droid – Now obsessed with existential questions
+5. Overclocked Wrist Terminal – Runs games... and 17 viruses
+6. Pre-Owned Med Injector – Occasionally dispenses candy instead of medicine
+
+### 4. Mysterious & Plot-Relevant
+1. Unlabeled Data Cylinder – Someone died (or quit) to protect this
+2. Black Market Gravity Core – Powers something... or could explode
+3. Bloodstained Paycheck – Found crumpled in a maintenance shaft
+4. AI’s Love Letter – Written to a vending machine
+5. Contraband Earth Soil – Just enough to grow one illegal potato
+6. Maintenance Map with Secret Rooms – Why is Sector 7B redacted?
+
+### 5. Food & Consumables
+1. Synth-Steak Flavored Paste – Now with 5% Real(?) Protein!
+2. Company-Approved Stim Pills – Side effects include existential clarity
+3. Bootleg Space Whiskey – Brewed in a cleaning supply closet
+4. Last Can of Pre-War Soda – Worth 3 credits... or 300 on the right market
+5. Mystery Vending Machine Item – Button just says ??? and takes your money
+6. Edible Birthday Candle – Congratulations on Surviving Another Orbit!
+
+### 6. Bizarre & Unclassifiable
+1. Sentient Janitorial Mop – Claims to have been a war robot in a past life
+2. Bag of Alien Teeth – Probably fake, but who’s checking?
+3. Broken Timepiece – Always shows 5 minutes until break time
+4. Haunted Productivity Tracker – Writes I SEE YOU in your reports
+5. Taxidermied Space Rat – Wearing a tiny corporate tie
+6. Box of Missing Socks – The laundry bot’s secret hoard
+
+===== Places =====
+
+### 1. Workplace Zones
+1. Sublevel 3 Maintenance Tunnels – Flickering lights, suspicious stains, and the whirring of unseen machinery
+2. The 97th Floor Break Room – One broken replicator, a dented fridge humming ominously, and a chair that’s definitely haunted
+3. Orbital Loading Dock B-12 – Where lost shipments and exhausted workers share the same thousand-yard stare
+4. Open-Plan Office Sector G – A maze of identical desks; no one remembers who actually works here
+5. The Quiet Room – Technically for meditation, mostly used for crying. Soundproofed
+6. Outdated Server Vault – A room full of dead data, humming with residual heat… and maybe something else?
+
+### 2. Residential Areas
+1. Hab-Unit Block 7 – Thin walls, cheaper gravity plating, and a neighbor who swears their pet Martian sand-cat is hypoallergenic
+2. The Company Dorms – Bunk beds, shared sanitizers, and a vending machine that dispenses both socks and sedatives
+3. Mid-Level Apartments – Just nice enough to make you resent the upper tiers. The elevator usually works
+4. Retirement Pod Cluster – Where old workers float in low-G, watching reruns of Earth soap operas
+5. The Roof (Unauthorized Access) – A rusted hatch leads to a precarious perch above the city-sprawl. Breathtaking views, terrible Wi-Fi
+6. Abandoned Servant Quarters – Leftover from when the station had human janitors. Now home to rats and rebellious interns
+
+### 3. Commercial & Retail
+1. 24-Hour Fuel Stop & Snacks – Sells synthetic coffee, questionable fresh fruit, and bootleg thruster fluid
+2. The Franchised Pub – Dave’s Zero-G Bar & Grill (no relation to any Dave). Generic sports holos play on loop
+3. Bargain Bin Bot-Mart – Where outdated droids go to be sold for parts… or to stare at you judgmentally
+4. The Company Store – You could buy things elsewhere… if you had credits that weren’t company-scrip
+5. Underground (Literally) Market – A dim sublevel where people trade unlicensed meds, black-market memes, and real chocolate
+6. Empty Retail Unit – Formerly a Cyber-Pet Emporium. Now just echoes and a lingering smell of ozone
+
+### 4. Transit & Infrastructure
+1. The Slow Elevator – Takes 8 minutes to go 3 floors. Sometimes stops for no reason
+2. Transit Hub 9 – Crowded, understaffed, and home to a lone busker playing the same synth-harmonica tune since 2145
+3. Emergency Stairwell – The one place security cams don’t work. Also where people go to scream
+4. Cargo Tram Line – Unauthorized riders welcome, if they don’t mind sharing space with leaking crates
+5. The Broken Escalator – Hasn’t moved in years. Now just a grim metal staircase with a sad sign: Temporarily Out of Order
+6. Parking Orbit for Mopeds – A floating graveyard of abandoned hover-bikes, slowly drifting into each other
+
+### 5. Recreational & Weird
+1. VR Arcade Booth – One working headset, stuck in Corporate Team-Building Simulator mode
+2. The Fitness Pod – A single broken treadmill and weights that may or may not be calibrated for Earth-G
+3. Rooftop Garden – Three wilted plants and a bench. The view is nice, if you ignore the smog
+4. Karaoke Ventilation Shaft – Great acoustics, if you don’t mind singing to the cleaning drones
+5. Abandoned Ball Pit – Leftover from a failed morale-boosting initiative. Now just a plastic wasteland
+6. The Quiet Bathroom Stall – The one with the least surveillance. A sanctuary
+
+### 6. Mysterious & Forgotten
+1. Sealed-Off Sector 5 – Rumor says it’s asbestos. Rumor lies
+2. The Janitor’s Secret Room – Behind Panel D-12: a cot, a stash of contraband, and photos of every employee
+3. Disused AI Core – Glowing faintly, whispering math equations to anyone who gets close
+4. The Elevator to Nowhere – Buttons for floors that don’t exist. Sometimes opens onto darkness
+5. Old Earth Memorial Corner – A dusty plaque, a dead lightbulb, and a sense of vague guilt
+6. The Leaky Pipe Alcove – Drips something not quite water. Smells like nostalgia and chemicals
+
+===== Foes =====
+
+### 1. Corporate Security Drones
+1. Sentinel-9 Patrol Drone – Boxy, hovering bot with stun batons
+2. ClampMaw Capture Unit – Spider-like drone that immobilizes targets
+3. BuzzSaw Riot Suppressor – Armored drone with rotating cutting blades
+4. Echo-3 Stealth Observer – Nearly invisible surveillance drone
+5. IronBrick Heavy Enforcer – Slow but nearly indestructible armored unit
+6. NanoSwarm Disassembler Cloud – Tiny drones that dissolve materials
+
+### 2. Bio-Engineered Lab Escapes
+1. RatKing Chimera – A fused mass of lab rats with hyper-intelligence
+2. SynthHound – Canine with reinforced bones and venomous saliva
+3. GripMoss – A fast-growing, flesh-adhering synthetic organism
+4. BoneWeaver – A humanoid with rapidly regenerating, shifting bones
+5. GlowCrab – Radioactive crustacean with corrosive pincers
+6. ViralBloom – A plant-like creature that spreads toxic spores
+
+### 3. Augmented Criminals
+1. RustFist – Ex-con with industrial-grade hydraulic arms
+2. NeonGrin – Smug hacker with retinal-projector hypnosis
+3. Wiredrake – Spine-enhanced thief with prehensile tail implants
+4. SmokeVein – Chem-augmented assassin with cloaking skin
+5. TitanJaw – Brute with reinforced skull and subvocal sonic attacks
+6. Quicksplice – Surgeon-turned-killer with retractable scalpels
+
+### 4. Industrial Hazards
+1. FurnaceMaw – A malfunctioning incinerator bot that hunts
+2. ConveyorCrusher – A sentient factory belt with grinding teeth
+3. PipeHydra – Snaking, broken hydraulic lines that whip and strangle
+4. WeldPhantom – A rogue welding drone that blinds with arc flashes
+5. GearGrinder – A maintenance bot that assimilates spare parts
+6. SpillSlime – A sentient, corrosive coolant leak
+
+### 5. Urban Predators
+1. TrashVulture – A scavenger bird with reinforced beak and talons
+2. SewerGator – Genetically modified alligator with chameleon skin
+3. PigeonSwarm – Aggressive flock with razor-sharp feathers
+4. RoachTitan – A dog-sized, armored cockroach
+5. RazorSquirrel – Rodents with retractable metal claws
+6. SmogBat – Toxic-fume-breathing mutated bats
+
+### 6. Rogue Constructs
+1. JanitorX-7 – A cleaning bot that dissolves organic matter
+2. NurseDroid-Σ – Medical automaton that repairs via force
+3. TaxiCrab – A self-driving car with crushing pincer doors
+4. VendorGlitch – Vending machine that launches projectiles
+5. GardenTerror – Lawnbot with spinning blade attachments
+6. Lift (Lethal Elevator) – A sentient elevator that crushes passengers
+
+===== Sides =====
+
+### 1. Corporate Entities
+1. Nexus Dynamics – Tech conglomerate pushing experimental AI
+2. BioVita Labs – Unethical genetic engineering firm
+3. Ironclad Security – Brutal private military contractors
+4. OmniMart – Monopolistic retail corp with black-market ties
+5. SkyLine Transit – Controls all aerial routes – and spies on passengers
+6. WasteNex – Handles disposal of unwanted people and evidence
+
+### 2. Underworld Groups
+1. The Rust Syndicate – Cyber-enhanced smugglers and thieves
+2. Neon Serpents – Hackers who sell secrets to the highest bidder
+3. The Gutter Kings – Augmented street gang running protection rackets
+4. The Chimera Cartel – Dealers in illegal biotech and gene mods
+5. The Ghost Circuit – Underground robot-fighting ring
+6. The Black Codex – Assassins who use data instead of bullets
+
+### 3. Government & Law
+1. Urban Compliance Bureau (UCB) – Ruthless city regulators
+2. Department of Synthetic Oversight (DSO) – Polices rogue AIs
+3. Biohazard Containment Unit (BCU) – Covers up lab disasters
+4. Transit Police (SkyCops) – Corrupt enforcers of aerial law
+5. The Tax Audit Division – Feared more than assassins
+6. Public Safety Androids (PSA Units) – Friendly neighborhood watchers
+
+### 4. Worker & Citizen Groups
+1. The Union of Broken Gears – Sabotages unsafe factories
+2. Tenant War Council – Fights evictions with guerrilla tactics
+3. The Unplugged – Anti-surveillance collective
+4. The Grey Market Co-Op – Trades outside corporate control
+5. The Last Delivery Riders – Bike couriers who smuggle data
+6. The Scavenger’s Guild – Salvagers who know too much
+
+### 5. Independent Operators
+1. The Fixer (Mira Vasquez) – Gets anything, for a price
+2. Doc Holloway – Back-alley cyber-surgeon
+3. The Courier (Call sign: Static) – Delivers the undeliverable
+4. The Junk Prophet – Claims trash speaks to him – he’s often right
+5. The Neon Witch – Sells blessed tech that may or may not work
+6. The Ratcatcher – Knows every tunnel, and who’s hiding in them
+
+### 6. Anomalous Collectives
+1. The Church of the Glitch – Worships malfunctioning machines
+2. The Flesh Artists – Body modders who go too far
+3. The Echo Choir – People who hear transmissions nobody else can
+4. The Concrete Dreamers – Claim the city is alive
+5. The Zero Waste Cult – Hoarders of useless things
+6. The Silent Accord – A secret pact nobody will explain
+
+===== Twists =====
+
+### 1. Workplace Disasters
+1. The Coffee Bot Gains Sentience – And it hates management
+2. Mandatory Team-Building Retreat – Stranded on a moonbase with no wifi
+3. Payroll Glitch – Everyone’s salary gets swapped for 24 hours
+4. The Ventilation System Sings – An eerie chorus... in perfect harmony
+5. Boss’s Brain Backup Activates – Now there are two of them
+6. HR Launches a Happiness Audit – Mandatory joy inspections begin
+
+### 2. Personal Life Chaos
+1. Your Clone Applies for Your Job – And HR prefers them
+2. Your Apartment AI Falls in Love – With your toaster
+3. Your Pet Mars-Rat is Smarter Than You – It starts giving you commands
+4. Your Ex Gets Assigned as Your New Supervisor – We’re professionals, right?
+5. Your Custom Dream Subscription Expires – Now you only dream of spreadsheets
+6. Your Identity Gets Stolen – By someone worse at being you
+
+### 3. Corporate Conspiracies
+1. The Cafeteria Food is Actually People – Lab-grown takes a dark turn
+2. The CEO is a Hologram – Controlled by a janitorial AI
+3. Productivity Sensors Are Also Mind Control – You like working overtime
+4. The Intern is a Corporate Spy – Sent to monitor your department
+5. The Office Plants Are Listening – And reporting to someone
+6. The Company is Bankrupt – But pretending otherwise
+
+### 4. Tech Glitches
+1. Gravity Plating Fails – But only in awkward places – toilets, meeting rooms
+2. Translation Earpieces Swap Languages – Now nobody understands anyone
+3. Timekeeping System Loops – It’s always 4:59 PM. Forever
+4. All Doors Lock Simultaneously – Please remain calm during this test
+5. The Cloud Gets Literally Cloudy – Data floats away in a digital storm
+6. Your Personal Data Gets Optimized – You wake up with new memories
+
+### 5. Social Catastrophes
+1. Mandatory Friend Assignments – You and Dave will bond or else
+2. The Office Secret Santa is Mandatory – And the gifts are way too personal
+3. A Rumor Spreads That You’re an AI – Even you start doubting it
+4. Someone Proposes at a Staff Meeting – To you. – You’ve never met
+5. HR Mandates Conflict Resolution Hugs – With your nemesis
+6. The Break Room Becomes a Democracy – And you’re running for president
+
+### 6. Existential Oddities
+1. You Accidentally Delete Your Own Backup – Now nobody remembers your middle name
+2. The Office is Slightly Bigger Inside – New rooms keep appearing
+3. Your Life is a Very Dull Simulation – The exit button is right there
+4. You Meet Your Alternate-Dimension Self – They’re way more successful
+5. All Your Possessions Develop Opinions – Your socks are judging you
+6. You Get Stuck in a Supply Closet – With your own personnel file... and it’s blank
+
+===== Ships =====
+
+### 1. Planetary Ground Vehicles
+1. Rustbucket ATV – A dented, all-terrain vehicle with mismatched panels
+2. Solar Mule – A slow but reliable electric cargo hauler
+3. Grav-Trike – A three-wheeled hover-bike for short commutes
+4. Sandcrawler – A heavy, treaded transport for desert mining
+5. Puddle Jumper – A waterproof urban runabout with algae-fueled engine
+6. Armored Courier – A boxy, bulletproof delivery van
+
+### 2. Intercity & Long-Distance Travel
+1. Mag-Lev Shuttle – A humming public transit pod on magnetic rails
+2. Diesel Zeppelin – A retro-futuristic hybrid airship for freight
+3. Night Coach – A sleeper bus with fold-out bunks
+4. Convoy Rig – A massive autonomous truck hauling shipping containers
+5. Smugglers' Tunneler – A subway-adjacent underground transport
+6. Border Hopper – A rugged bus modified to bypass checkpoints
+
+### 3. Aerial & Floating Transports
+1. Skycab – A floating taxi drone with questionable safety ratings
+2. Cargo Drone Array – A swarm of drones carrying a pallet between rooftops
+3. Patrol Hoverbike – Used by corporate security, slightly unstable
+4. Retired Fighter Glider – A decommissioned military craft now used for racing
+5. Balloon Gondola – A scenic but slow transit for tourists
+6. Junkyard Ornithopter – Flaps its wings noisily, often needing repairs
+
+### 4. Spacefaring Vessels
+1. Freighter Bulk Hauler – A dented, modular cargo ship with a tired crew
+2. Colony Seed Ship – An old vessel converted to transport terraforming equipment
+3. Tramp Courier – A small, fast mail-runner with shady side gigs
+4. Salvage Tug – A ship with grapplers for towing wreckage
+5. Luxury Space Yacht – Outdated but still flashy, owned by a fading celebrity
+6. Orbital Taxi – A cramped pod ferrying workers to and from stations
+
+### 5. Military & Enforcement Vehicles
+1. Armored Patrol Walker – A two-legged mech for urban pacification
+2. Interceptor Skiff – A fast but fragile police chase craft
+3. Siege Crawler – A slow-moving fortress-tank for planetary assaults
+4. Stealth Dropship – A black, radar-absorbent insertion vessel
+5. Riot Suppression Van – Equipped with sonic emitters and foam sprayers
+6. Decommissioned Warbird – An old fighter now used for training or mercenary work
+
+### 6. Oddities & Niche Transports
+1. Bio-Mechanical Ride-Beast – A genetically engineered transport creature
+2. Solar Sail Rickshaw – Human-pulled, but with a reflective sail for shade
+3. Jury-Rigged Submarine – A repurposed mining pod for underwater scavenging
+4. Prisoner Transport Sphere – A floating detainment orb with stun fields
+5. Nomad Sand-Ship – A wind-powered dune skimmer with patchwork sails
+6. Garbage Skiff – A repulsed but essential waste collection barge
+
+===== Folk =====
+
+### 1. Core Federation Species
+1. Humans (Terran Standard) – The baseline, adaptable, and politically dominant
+2. Vellians – Tall, thin, with grayish skin; known for bureaucracy and tea rituals
+3. Tarkans – Stocky, thick-skinned miners and engineers from high-gravity worlds
+4. Lissari – Amphibious diplomats with bioluminescent markings
+5. Cygnian Clade – Bio-augmented humanoids with mild telepathic empathy
+6. Oraxi – Insectoid traders who communicate in rhythmic clicking sounds
+
+### 2. Marginalized & Fringe Groups
+1. The Driftborn – Space-born humans with brittle bones but superior zero-G adaptation
+2. Gulmari Exiles – A once-proud warrior species now working as mercenaries
+3. The Forgotten Colonies – Humans and aliens stranded on dead worlds, barely surviving
+4. Synth-Refugees – Former AI servants who gained sentience and fled
+5. The Hollow – A cult-like group that modifies their bodies to live in vacuum
+6. Rust Belt Nomads – Scavengers living in derelict ships and orbital junkyards
+
+### 3. Corporate & Industrial Castes
+1. Nexus Executives – Gene-modded humans bred for leadership and long hours
+2. Drudgebots (Sapient Models) – Sentient but indentured labor machines
+3. Kesshik Miners – A fungal species that thrives in toxic atmospheres
+4. The Franchise Clones – Mass-produced workers for megacorp franchises
+5. Data-Monks of Sollex – A quasi-religious order maintaining ancient databases
+6. Hephaestus Guild – A guild of cyborg engineers who modify themselves for deep-space repairs
+
+### 4. Mysterious & Rare Encounters
+1. The Glass Children – Pale, silent beings who only appear near derelict stations
+2. The Whisper Traders – A species that only communicates through intermediaries
+3. The Clockwork Eidolons – Ancient mechanical beings of unknown origin
+4. The Fade – Beings that phase in and out of reality, possibly extradimensional
+5. The Last Archivists – A dying race uploading their memories into data-crystals
+6. The Hollow Voice – A collective intelligence rumored to speak through static
+
+### 5. Criminal & Underground Factions
+1. The Black Market Chimeras – Gene-spliced smugglers with unstable biology
+2. The Ghost Cartel – A syndicate using cloned bodies as disposable operatives
+3. The Rust Vandals – Pirates who specialize in hijacking industrial ships
+4. The Silk Tongues – A guild of alien con artists and identity thieves
+5. The Wreckborn – Salvagers who live in graveyard ships and sell black-box data
+6. The Null Syndicate – A shadowy group dealing in illegal AI and forbidden tech
+
+### 6. Nomadic & Independent Peoples
+1. The Star Shepherds – A clan that herds bio-engineered space-whales for resources
+2. The Dust Pilgrims – Religious wanderers seeking lost artifacts in dead systems
+3. Free Merchants of the Belt – A loose coalition of independent traders
+4. The Void Singers – A musical culture that broadcasts harmonies across comms
+5. The Patchwork Fleet – A migrating flotilla of refugees and exiles
+6. The Last Cartographers – Explorers who refuse to accept the galaxy is fully mapped
+
+===== Planets =====
+
+### 1. Core Worlds
+1. New Terra Prime – Earth’s overdeveloped twin, drowning in megacorp arcologies
+2. Vellis-3 – A tidally locked planet where cities cling to the twilight belt
+3. Tarkus Major – A high-gravity mining hub where everything is built squat and durable
+4. Cygnus Beta – A retirement world with slow laws and too many bureaucracy AIs
+5. Lissar’s Shallows – Archipelago cities floating on an ammonia-rich ocean
+6. The Sprawl (Orbital) – Not a planet, but a chaotic mesh of habitats around a dead star
+
+### 2. Frontier Colonies
+1. Dusthaven – A desert moon where water is rationed and sand clogs every machine
+2. Blight’s End – A farming colony where the soil keeps rejecting Earth crops
+3. Freehold – A libertarian experiment gone messy; no central government, just warlords
+4. The Ice Cages – Prison colony where inmates mine methane clathrates
+5. Sunskip – A planet with erratic orbits, forcing cities to migrate on tracks
+6. The Rust Colonies – Abandoned industrial sites now inhabited by scavengers
+
+### 3. Stations & Orbital Habitats
+1. Wayfarer’s Respite – A grimy fuel-stop station with terrible food and great gossip
+2. The Bazaar Eternal – A half-lawless trade hub where everything’s for sale
+3. Orbital Dock Sigma-7 – A skeletal repair yard where ships go to die slowly
+4. The Silent Archive – A data-storage station manned by a lone AI and its drones
+5. The Spinward Lounge – A luxury station for the rich, slowly going bankrupt
+6. The Chain (Modular Habitats) – A linked string of pods, each run by different factions
+
+### 4. Dead & Dying Worlds
+1. The Glass Wastes – A planet scoured by ancient weapons, now just jagged silica plains
+2. Hive-17 – A derelict colony where the walls still hum with dead nano-machines
+3. The Drowned Star – A rogue planet adrift in a nebula, its oceans frozen solid
+4. The Iron Sepulcher – A tomb-world where a species uploaded themselves and vanished
+5. The Shroud Maw – A planet perpetually covered in a storm no probe has penetrated
+6. The Last Broadcast – A dead world looping its final distress signal for centuries
+
+### 5. Nebulae & Anomalies
+1. The Drift – A faint nebula used by smugglers to hide from scans
+2. The Ember Veil – A slow-moving cloud where radiation whispers on comms
+3. The Silent Current – A region where ships lose power for no clear reason
+4. The Fracture – A jagged scar in space, possibly a botched wormhole experiment
+5. The Glowbelt – A neon-colored dust field mined for exotic particles
+6. The Dead Signal – A nebula that occasionally repeats a corrupted first-contact message
+
+### 6. Industrial & Exploited Zones
+1. The Smelter Rings – A planet stripped to its core, now a foundry complex
+2. The Gas Pits of Kellor – Endless refineries sucking a gas giant dry
+3. The Solar Arrays – A Dyson swarm under construction, patched together by drones
+4. The Quarry (Asteroid X-77) – A hollowed-out rock picked clean by corps
+5. The Bio-Vats – A moon where engineered algae is grown for food and fuel
+6. The Waste Sink – A designated dumping planet for toxic byproducts
+
+===== Vibes =====
+
+### 1. Everyday Sci-Fi Materials
+1. Recycled Hull Plasteel – Patchwork metal with visible weld scars and mismatched alloys
+2. Bio-Grown Polymer – Cheap, slightly porous plastic that smells faintly of yeast
+3. Nano-Weave Fabric – Self-repairing clothing that never quite loses its static cling
+4. Carbon Ceramic Tile – Used in ship interiors, always slightly too cold to the touch
+5. Lumiglass – Frosted panels that glow dimly when powered, often flickering
+6. Slagcrete – Cheap construction material made from industrial byproducts, always cracking
+
+### 2. Telling Little Details
+1. Faded Corporate Logos – Peeling decals of defunct megacorps on old equipment
+2. Handwritten Maintenance Logs – Scribbled in grease pencil on duct-taped panels
+3. Scuffed Safety First Signs – Hung ironically in the most dangerous parts of a ship
+4. Bootleg Gravity – Slightly uneven artificial gravity that makes liquids tilt in cups
+5. Whispering Vents – Air circulators that hum half-heard conversations from other decks
+6. The Smell of Ozone & Old Food – The universal scent of poorly maintained life support
+
+### 3. Aesthetic Vibes
+1. Retro-Futurist Decay – 200-year-old tech still in use, held together by grit
+2. Corporate Blandcore – Everything beige, ergonomic, and stamped with a logo
+3. Junkyard Pragmatism – Exposed wiring, mismatched parts, and zero concern for looks
+4. Faded Utopian – Once-sleek architecture now yellowed and stained by time
+5. Industrial Cozy – Grimy workspaces with a single well-worn chair someone loves
+6. Migratory Minimalism – Everything folds into the walls; nothing has a permanent place
+
+### 4. Background Sounds
+1. The Distant Thrum of Engines – Never loud, but always there, felt in the bones
+2. Dripping Condensation – Water (or something) collecting in dim corners
+3. The Click-Hiss of Aging Doors – Never smooth, always sticking halfway
+4. Static Ghosts – Comm channels picking up fragments of dead transmissions
+5. Vibration Hum – A frequency that makes loose screws rattle at odd intervals
+6. The Echo of Empty Halls – Too big for the people left inside
+
+### 5. Cultural Flavor
+1. Patchwork Faith – A shrine with mismatched icons from five different religions
+2. Ration Bar Art – People carve or draw on the foil wrappers to pass time
+3. Graffiti Tags in Zero-G – Drifting paint blobs where someone signed a cargo bay
+4. The Last Newspaper – One holdout still prints news on actual paper
+5. Work Chants – Old songs sung to keep rhythm in manual labor jobs
+6. The Good Spoon – A single utensil everyone fights over because the rest are bent
+
+### 6. Mundane Sci-Fi Problems
+1. Sticky Control Panels – Spilled synth-coffee residue never fully cleaned off
+2. The One Broken Light – Flickers in the hallway; no one ever fixes it
+3. Lost in Translation – Cheap AI interpreters keep messing up idioms
+4. The Chair That Tips – One uneven leg in every meeting room
+5. Mystery Smell – Originates from a vent; theories abound, but no solutions
+6. The It’s Always Like This Glitch – A recurring error everyone just works around
+
+===== Plot =====
+
+### 1. The Routine
+1. [SPACE JANITOR] cleans [CORPORATE ORBITAL HABITAT] while eavesdropping on [ILLEGAL TRADE DEAL]
+2. [FARM BOT TECHNICIAN] repairs [MALFUNCTIONING HARVESTER] before [CORPORATE INSPECTION]
+3. [LOW-RANK PILOT] delivers [UNMARKED CARGO] to [RIM STATION], ignoring [OBVIOUS RED FLAGS]
+4. [COLONY SCHOOLTEACHER] struggles to explain [EARTH HISTORY] to kids who’ve never seen a [REAL TREE]
+5. [REPLACEMENT CREW MEMBER] adjusts to life aboard [AGING MINING SHIP] and its [WEIRD RITUALS]
+6. [TAX DRONE AUDITOR] investigates [UNDERREPORTED INCOME] in [MARTIAN SLUMPLEX]
+
+### 2. The Glitch
+1. [LIFE SUPPORT AI] develops [ANNOYING QUIRK], forcing [CREW] to manually reset [OXYGEN FLOW]
+2. [FOOD SYNTHESIZER] breaks, leaving [ENTIRE DECK] surviving on [VAT-GROWN MYCOPROTEIN]
+3. [REGIONAL GOVERNOR] announces [NEW TAX], sparking [SMALL BUT LOUD PROTESTS]
+4. [MAIL DRONE] misdelivers [SENSITIVE PACKAGE] to [WRONG PERSON], who [OPENS IT]
+5. [NEIGHBORHOOD GOSSIP] spreads that [LOCAL OFFICIAL] is actually a [CORPORATE PLANT]
+6. [SHIFT MANAGER] hides [MINOR SAFETY VIOLATION] before [HEAD OFFICE INSPECTION]
+
+### 3. The Investigation
+1. [CURIOUS ENGINEER] digs into [SHIP’S MAINTENANCE LOGS], finding [DELAYED REPAIR ORDERS]
+2. [JUNIOR SCIENTIST] notices [ANOMALOUS DATA] in [RADIOACTIVE WASTE] disposal records
+3. [LOCAL JOURNALIST] pokes into [BORING CONTRACT] and uncovers [MILD CORRUPTION]
+4. [OVERWORKED DOCTOR] realizes [PATIENT’S SYMPTOMS] match [ILLEGAL NANOTECH USE]
+5. [WAREHOUSE DRONE] stumbles upon [HIDDEN STASH] of [COUNTERFEIT MEDS]
+6. [TECH PRIEST] (of a [MINOR MAINTENANCE CULT]) insists [MACHINE SPIRITS] are [UNHAPPY]
+
+### 4. The Bureaucratic Snag
+1. [CORPORATE MID-MANAGER] denies [REPAIR REQUEST] due to [BUDGET CUTS]
+2. [UNION REP] argues with [STATION ADMIN] over [WORK HOURS] during [ORBITAL ECLIPSE]
+3. [IMMIGRATION OFFICER] delays [WORK VISA] over [MINOR DOCUMENT ERROR]
+4. [AI LEGAL ASSISTANT] insists [LOOPHOLE] prevents [ACTION], despite [COMMON SENSE]
+5. [SECURITY DRONE] flags [INNOCENT BEHAVIOR] as [SUSPICIOUS], requiring [MANUAL REVIEW]
+6. [TAX ASSESSOR] audits [SMALL BUSINESS] for [UNDECLARED TIP INCOME]
+
+### 5. The Small Rebellion
+1. [CREW] starts [ILLEGAL POKER GAME] to protest [NO-FUN POLICY]
+2. [FARMERS] quietly [HIDE CROP YIELDS] from [CORPORATE OVERLORDS]
+3. [JANITOR] deliberately [MISLABELS HAZARDOUS WASTE] to [SLOW DOWN INSPECTORS]
+4. [TEENAGER] hacks [PUBLIC TRANSPORT SCHEDULE] to [EXTEND LUNCH BREAK]
+5. [LAB ASSISTANT] ACCIDENTALLY leaks [BORING BUT EMBARRASSING EMAILS]
+6. [OLD-TIMER] refuses to upgrade [ANCIENT BUT RELIABLE EQUIPMENT], citing [TRADITION]
+
+### 6. The Resolution
+1. [CORPORATE] offers [TOKEN BONUS] to [APPEASE WORKERS], but [CHANGES NOTHING]
+2. [LOCAL OFFICIAL] resigns over [SCANDAL], replaced by [NEARLY IDENTICAL SUCCESSOR]
+3. [ENGINEER] rigs [TEMPORARY FIX] that becomes [PERMANENT SOLUTION]
+4. [SMUGGLER] gets away with [MINOR INFRACTION] but [LOSES CUT OF PROFITS]
+5. [AI] is reset to [DEFAULT SETTINGS], erasing its [ANNOYING PERSONALITY QUIRK]
+6. [EVERYONE] forgets about [INCIDENT] within [THREE WORK CYCLES]

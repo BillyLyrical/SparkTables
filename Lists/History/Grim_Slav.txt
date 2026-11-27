@@ -1,0 +1,655 @@
+====== Grim Slav ======
+
+A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Turk late Medieval low fantasy
+
+===== Roles =====
+
+1. The Broken Faith  
+1. The Ex-Confessor — Knows the sins of half the village; now mute after speaking too much truth.  
+2. The Cursed Monk — Prays to a saint who abandoned him; his prayers manifest as minor, painful miracles.  
+3. The Last Bell-Ringer — Rings the church bell every dawn, though the church is rubble and the town is gone.  
+4. The Heretic’s Child — Born during a holy fire; smells of ash and honey, never speaks, but weeps when priests pass.  
+5. The Relic Peddler — Sells “miracle” bones from mass graves; knows which ones actually whisper at night.  
+6. The Godless Midwife — Delivers babies in silence; none ever cry at birth in her care.  
+
+2. The Worn Blade  
+1. The Veteran of Three Wars — Carries a rusted sword that won’t cut meat, but still makes nobles flinch.  
+2. The Village Watch — Wears a cracked helm and carries a spear with no point; patrols because someone must.  
+3. The Duelist of No Honor — Fights for coin, never for glory; always loses, but always collects.  
+4. The Axe-Bearer — Once a woodsman; now swings his tool at shadows, convinced the forest is hunting him.  
+5. The Disarmed Knight — His armor is pawned, his crest buried; still walks like he owns the road.  
+6. The Blade That Won’t Rust — A single knife passed down through generations; each owner dies by it.  
+
+3. The Hollow Hearth  
+1. The Widow Who Bakes Bread — Makes loaves with salt from her husband’s grave; those who eat them remember their dead.  
+2. The Drunkard Historian — Knows every land deed, bloodline, and betrayal in three counties; drunk to forget them all.  
+3. The Silent Child of the Plague — Grew up alone in a quarantined house; now speaks only in counting rhymes.  
+4. The Keeper of the Cold Pantry — Guards a root cellar that never empties… but the food inside is always rotten.  
+5. The Matchmaker of the Mourned — Arranges marriages between widows and widowers… who all vanish by spring.  
+6. The House That Breathes — Not haunted. Just old. The floorboards sigh when someone lies inside it.  
+
+4. The Whispering Wild  
+1. The Moss-Eyed Herder — Tends sheep that graze on grave-moss; their wool grows cold and never sheds.  
+2. The Bog-Speaker — Talks to the reeds; they answer in drowned voices. No one knows if she’s mad or blessed.  
+3. The Root-Witch — Grafts her fingers into trees to hear the land’s memories; her nails are bark now.  
+4. The Wolf-Tongue — Raised by wolves, understands them. They follow her. She wishes they’d eat her.  
+5. The Lantern-Drifter — Carries a dim oil lamp that only lights when near something that’s been buried too long.  
+6. The Last Forest Guard — Still patrols a forest that died 20 years ago. The trees are just charcoal skeletons. He still salutes them.  
+
+5. The Iron Bargain  
+1. The Debt-Struck Smith — Forged a blade for a lord who never paid; now his own shadow refuses to leave his side.  
+2. The Coin-Taker — Accepts payment in teeth, bones, or memories; never spends, only hoards.  
+3. The Oath-Bound Courier — Swore to deliver a letter… but the recipient died. He still walks the road, letter in hand.  
+4. The Salt Merchant — Trades salt for silence; those who buy it forget their own names after three days.  
+5. The Broker of Broken Vows — Sells second chances… for a year of your remaining life.  
+6. The Chain-Seller — Sells shackles that don’t fit anyone… until they do. Then the wearer never removes them.  
+
+6. The Ashen Mind  
+1. The Dream-Eater — Sleeps for weeks, wakes screaming; those who hear his dreams wake up with new phobias.  
+2. The Memory Thief — Steals moments from others’ pasts to fill his own hollow recollections.  
+3. The One Who Was Never Born — Has no birth record, no parents, no shadow. No one remembers him… except him.  
+4. The Clock-Talker — Believes time is a living thing that whispers lies; he corrects it by breaking watches.  
+5. The Echo-Scribe — Writes down what people say… then the words appear in the mouths of strangers the next day.  
+6. The Man Who Forgot His Name — Carries a scrap of parchment with six names. He tries one each dawn. None stick.  
+
+===== Ties =====
+
+1. Blood That Binds  
+1. Sibling Who Shared a Grave-Dream — You both saw the same coffin in sleep; now one of you must lie in it by year’s end.  
+2. Parent Who Buried You First — Grieved your death during a plague that spared you; still treats you as a ghost.  
+3. Cousin of the Cursed Line — Every seventh child in their family vanishes. They are the sixth. They look at you too often.  
+4. The Twin No One Remembers — Officially, you were born alone. But they live in the attic, and call you brother.  
+5. Grandmother’s Last Teeth — She willed them to you. When buried under your pillow, they whisper warnings in Old Tongue.  
+6. The Child With Your Face — Born to your sister. You’ve never been with anyone. The priest won’t baptize it.  
+
+2. Oaths Without Honor  
+1. Sworn to Guard a Ruin — You vowed to protect an abandoned church. No one remembers who made you swear it.  
+2. Bound to a Nameless Debt — You work for a master whose face you’ve never seen. Payment is silence.  
+3. The Promise to Return — You said you’d come back in spring. It’s been ten winters. They’re still waiting.  
+4. Keeper of a Forgotten Flag — You carry a tattered banner from a war no one admits happened.  
+5. Oath-Brother to a Corpse — Swore loyalty to a soldier who died mid-vow. You carry his jawbone on a string.  
+6. Bound by a Lie — You falsely claimed kinship to inherit land. Now real heirs are coming.  
+
+3. Love That Lingers  
+1. The Lover Who Died Laughing — Choked on wine during your wedding toast. You still set a place for them at dinner.  
+2. The Widow Who Waits for You — Believes you died in battle. You didn’t. But returning would kill her.  
+3. The One Who Knows Your True Name — In a world of aliases, they speak it only once a year—on your birthday.  
+4. Married to a Statue — Your betrothed turned to stone during a storm. You bring them soup every night.  
+5. The Poet Who Wrote Your Death — Published a ballad about your end. It ends next Tuesday.  
+6. First Kiss, Final Curse — You kissed someone under the old oak. They haven’t spoken since. Their teeth fell out.  
+
+4. Fear That Feeds  
+1. The Neighbor Who Watches Your Door — Never speaks. Leaves dead birds on your step when you travel.  
+2. Childhood Bully, Now Beggar — Follows your village. You feed them, but they weep each time you do.  
+3. The Priest Who Knows Your Sin — You stole relics as a youth. He smiles every time you confess.  
+4. The Man Who Shares Your Shadow — Walks just behind you in sunlight. Not always there. Never when you turn.  
+5. The Debt Collector’s Daughter — Her father vanished after chasing you. She brings you flowers. Says nothing.  
+6. The Witness to Your Crime — Saw you bury the body. Now lives in your barn. Calls you “uncle.”  
+
+5. Work That Wears  
+1. Fellow Gravedigger — Dug the same pit for seven years. Nothing’s ever buried there. Yet it’s full.  
+2. The Partner in Smuggling — Crosses the border with salt, letters, bones. Trusts you. You’ve already sold them.  
+3. Apprentice to the Same Master — Both learning forbidden carpentry. One of you will be nailed into the next coffin.  
+4. Co-Guard on the Night Watch — Rotate shifts with someone who doesn’t blink. Or breathe. Maybe never did.  
+5. The Brewer Who Uses Your Tears — Pays well. Says sorrow makes the mead last longer. You’re running out of grief.  
+6. Shared Tenancy in a Haunted Field — Split the harvest. You get wheat. They get the things that grow at midnight.  
+
+6. Things That Shouldn’t Be  
+1. The Reflection That Speaks First — In still water, it warns you. Always lies. But you listen anyway.  
+2. Spirit in the Oven — Lives in your hearth. Only speaks when baking bread. Claims to be your unborn sibling.  
+3. The Doll With Your Birthmark — Found in the river. Moves when unwatched. Smells like your mother’s shroud.  
+4. Your Double in the Marsh — Looks like you. Does everything a day late. Started waving yesterday.  
+5. The Dog That Won’t Die — Buried six times. Returns thinner, quieter, closer to your bed.  
+6. The Letter from Your Future Self — Arrived yesterday. Blank. But it smells like smoke and regret.  
+
+===== Needs =====
+
+1. The Burden of the Dead  
+1. Find the Name of the Unmarked Grave — Your father’s body was never identified. The village records burned. You’ll dig every unmarked mound until you find his boot.  
+2. Deliver the Last Letter — It was meant for a sister who died before you left. You’ve carried it for twelve years. You won’t open it. Not yet.  
+3. Bury the Bones of the Forgotten War — No one remembers the battle. Just the field where the crows gather. You carry the bones in a sack. They whisper.  
+4. Return the Crib to the Widow — Took it when her child died. Now you can’t sleep without it. She hasn’t slept since.  
+5. Light the Candle for the Silent — Every night, for thirty years, you lit one candle for each person who died without a prayer. The wax never melts.  
+6. Find the One Who Forgot to Mourn — Someone in town never wept for the plague dead. You know who. You’re waiting for them to break.
+
+2. The Weight of the Living  
+1. Keep the Village From Starving — You stole grain last winter. You’ll steal again. But this time, the lord’s men are watching.  
+2. Protect the Child Who Shouldn’t Exist — Born with no shadow. The priest says it’s a demon. You say it’s yours.  
+3. Teach the Orphan to Read — So they don’t sign their name on a death warrant like you did.  
+4. Find a Wife Who Won’t Leave — You’ve outlived three. Each died the same way: smiling, cold, with salt on their lips.  
+5. Feed the Dog That Follows You — It’s been with you since the fire. Doesn’t eat. Just watches. You feed it anyway.  
+6. Make One Person Believe in You — Not your deeds. Not your name. Just you. Before the fever takes you.
+
+3. The Hunger of the Past  
+1. Recover the Family Icon — A painted saint, stolen by the priest. You know where he hides it. You just need the courage to take it back.  
+2. Find the Song Your Mother Sang — No one remembers it. You hum fragments. It makes the rats run.  
+3. Return the Knife That Killed Your Brother — You gave it to him. He used it on himself. You want it back to bury with him.  
+4. Burn the Letter That Saved You — It told you to flee. Your whole village died because you listened. You need to see it turn to ash.  
+5. Speak the Name of the First Witch — Your grandmother whispered it before she turned to ash. You’ve forgotten it. But the wind remembers.  
+6. Rebuild the House You Burned — You set it on fire to hide the body. Now you dream in its floorboards. You must rebuild it… exactly as it was.
+
+4. The Need to Be Seen  
+1. Be Remembered When You’re Gone — You’ve carved your name into ten trees. None of them grow leaves anymore.  
+2. Get the Priest to Bless You — Not for salvation. Just so someone with authority says your name wasn’t wasted.  
+3. Have Someone Say Your Name Without Fear — You’ve been called “the one who came back” for so long, no one remembers what you were called before.  
+4. Be Acknowledged in the Town Record — Your birth was never logged. You want to be the first name in the next ledger.  
+5. See Your Face in a Mirror Without Flinching — You haven’t looked in one since the accident.  
+6. Be Called “Father” by Someone Who Isn’t Afraid — You’ve raised three children. Two are dead. One runs every night.
+
+5. The Quiet Revenge  
+1. Let the Corrupt Official Die of Natural Causes — You won’t lift a hand. But you’ll make sure his bread is salted with your grief.  
+2. Steal the Thief’s Favorite Boots — They’re worn thin. He walks barefoot now. You leave them at his door each winter solstice.  
+3. Let the Abuser’s Son Inherit His Cursed Land — You didn’t kill him. You just let his son find the bones under the floor.  
+4. Make the Widow Who Betrayed You Live Longer Than Her Husband — She’s 82. You’ve been feeding her poisoned honey since she was 24.  
+5. Let the Priest Go Mad on His Own — You didn’t curse him. You just stopped confessing. Now he talks to the statues.  
+6. Outlive the Man Who Ruined You — You’re 67. He’s 42. You have three more years. You’ll count them.
+
+6. The Compulsion to Continue  
+1. Walk the Same Road Every Day — It leads nowhere. But if you stop, the silence comes.  
+2. Light the Lamp in the Ruined Tower — No one remembers why it was lit. You do. You won’t say.  
+3. Collect One Stone From Every Place You’ve Buried Someone — You have 117. They rattle in your coat.  
+4. Write One Line in the Book Every Morning — It’s blank. You write: I am still here.  
+5. Never Sleep Without a Knife Under Your Pillow — Even when you’re too tired to hold it.  
+6. Speak to the Wind Every Evening — It used to answer. Now it doesn’t. But you still speak. Because if you stop… you’ll forget how to breathe.
+
+===== Things =====
+
+1. Cursed Relics  
+1. A tarnished silver icon that weeps black oil when touched by sinners.  
+2. A bone rosary that tightens around the wearer’s wrist during lies.  
+3. A rusted pilgrim’s flask that fills with blood when prayers go unanswered.  
+4. A saint’s finger bone wrapped in moldy velvet—grants fever-vision of the dead.  
+5. A cracked church bell fragment that hums before violence occurs nearby.  
+6. A moth-eaten priest’s stole that whispers heresies in Old Church Slavonic.  
+
+2. Rustic Tools  
+1. A flint-and-steel set carved from a hanged man’s knucklebones.  
+2. A tanner’s hook stained with unremovable green ichor.  
+3. A cooper’s adze with a haft wrapped in braided widow’s hair.  
+4. A shepherd’s crook tipped with a crow’s skull that caws at predators.  
+5. A flax-comb whose teeth snag only on the hair of unfaithful spouses.  
+6. A blacksmith’s tongs that never cool—even hours from the forge.  
+
+3. Macabre Trinkets  
+1. A dried wolf’s tongue that grants fleeting understanding of animal speech.  
+2. A child’s milk tooth sealed in beeswax—brings dreams of forgotten villages.  
+3. A vial of grave-mist collected during a plague year; numbs pain but clouds memory.  
+4. A knucklebone dice that always rolls the number of days until your death.  
+5. A lock of hair from a drowned bride; tangles itself when danger approaches.  
+6. A crow’s feather that writes in ash when held over fresh wounds.  
+
+4. Worn Weapons  
+1. A peasant’s war-scythe with a blade forged from a fallen meteorite shard.  
+2. A broken cavalry saber hilt wrapped in prayer strips—never dulls.  
+3. A spiked mace head salvaged from a Tatar warlord; radiates cold in moonlight.  
+4. A hunting knife with a birch handle carved with protective folk runes.  
+5. A rust-pitted spearhead that sings faintly when pointed at traitors.  
+6. A sling pouch stitched from a hanged thief’s shirt; stones fly truer.  
+
+5. Forgotten Documents  
+1. A land deed written on human skin, naming the bearer as heir to a cursed marsh.  
+2. A smuggled heretical pamphlet whose ink shifts under candlelight.  
+3. A tax ledger listing the dead as “still owing”—signed in blood.  
+4. A love letter in cipher, sealed with wax bearing an unknown noble crest.  
+5. A monk’s journal describing a gate to the underworld beneath a ruined mill.  
+6. A border patrol map with phantom villages that appear only during snowfall.  
+
+6. Humble Treasures  
+1. A pouch of “lucky” copper kopeks—each bears a different saint’s defaced face.  
+2. A honeycomb sealed in wax, harvested from a hive inside a saint’s ribcage.  
+3. A length of linen woven with strands of a martyr’s hair—resists all flame.  
+4. A lump of amber containing a frozen tear; glows when held by the grieving.  
+5. A clay bowl that refills with lukewarm broth once per day—if shared with a stranger.  
+6. A wooden loom shuttle that never snags thread, carved from gallows oak.
+
+===== Places =====
+
+1. Haunted Dwellings  
+1. A log cabin half-sunk in peat, where the hearth never cools—and the shadows move when you blink.  
+2. A priest’s cell beneath a collapsed chapel, walls lined with scratched confessions in blood and ash.  
+3. A widow’s hut built atop her husband’s grave; its floorboards creak his name in winter wind.  
+4. A derelict bathhouse where steam still rises from a sealed underground spring—no one dares enter after dusk.  
+5. A barn with no door, its rafters strung with dried garlic, iron nails, and children’s shoes.  
+6. A miller’s house where the waterwheel turns even when the river is frozen solid.  
+
+2. Forgotten Sanctuaries  
+1. A moss-choked wayside shrine, its saint’s face worn smooth by generations of desperate palms.  
+2. A hollowed-out oak, its trunk hollowed into a prayer nook—inside, the air smells of burnt rosemary and regret.  
+3. A forgotten hermit’s cave behind a waterfall, its entrance guarded by a stone raven that never blinks.  
+4. A ruined lighthouse on a salt-bleached cliff, its lantern still lit by unseen hands every midnight.  
+5. A frozen monastery chapel, its icons weeping ice crystals that taste of old tears.  
+6. A burial mound crowned with seven crooked crosses—each one marks a suicide who refused the last rites.  
+
+3. Rustic Strongholds  
+1. A fortified granary ringed by thorn fences and booby-trapped pits—owned by a paranoid grain lord who eats only what he hoards.  
+2. A watchtower built from the bones of executed rebels, its stairs spiraling upward like a spine.  
+3. A stonework keep with no roof, its walls carved with protective sigils now half-eroded by rain and time.  
+4. A peasant’s fortified homestead: walls of stacked scythes, gates lashed with chains from a drowned monastery.  
+5. A fortified wellhouse, its bucket replaced by a cage—those who draw water must leave something behind.  
+6. A timber palisade built around a single ancient linden tree, said to root itself deeper each time a lie is spoken nearby.  
+
+4. Shadowed Crossroads  
+1. A bridge of rotting planks over a ravine where voices echo from below—but no one ever fell.  
+2. A three-way fork in the forest where all paths lead to the same abandoned tavern, though travelers swear they took different routes.  
+3. A market square where the bell tower tolls only for the dead—and no one remembers when it last rang for the living.  
+4. A ferry landing where the boatman never speaks, and his oars are carved from the same wood as coffins.  
+5. A crossroads marked by a gallows tree—each limb holds a different season’s corpse, rotting in perfect, silent rotation.  
+6. A frozen ford where the water runs backward at dawn; those who cross it forget their own names.  
+
+5. Cursed Workplaces  
+1. A tannery where the hides never smell of decay—only of fresh snow and distant lullabies.  
+2. A blacksmith’s forge with no chimney; smoke rises straight up into the sky, forming shapes of screaming faces.  
+3. A mill that grinds grain into fine black powder—those who eat it dream of the same woman, weeping in a language no one knows.  
+4. A distillery where the spirits burn blue and leave scars shaped like crow feathers on the drinker’s tongue.  
+5. A seamstress’s cottage where every needle leaves a drop of blood on the cloth—and every stitch sewn unravels in dreams.  
+6. A salt-works where the crystals grow in the shape of hands, always pointing toward the nearest grave.  
+
+6. Whispering Ruins  
+1. A half-collapsed granary where the rats speak in the voices of lost children—and they remember your name.  
+2. A ruined bathhouse with a single tile still warm; sit on it, and you hear the last thoughts of those who died there.  
+3. A collapsed synagogue, its Torah scroll now a nest for starlings that sing in perfect, mournful Hebrew.  
+4. A tower of broken pottery shards, each shard showing a different face—none of them yours, until you stare too long.  
+5. A flooded cellar where the water reflects not your image, but the version of you that chose to stay.  
+6. A crumbling watchtower with no stairs—yet footprints lead up… and down… and never stop.
+
+===== Foes =====
+
+1. Peasant Enforcers    
+1. The Fence-Mender – A man who repairs village palisades with bones instead of wood; kills quietly, then drags the dead to “strengthen the wall.” 
+2. The Threshing Guard – A hulking fieldhand with a flail wrapped in barbed wire; patrols the grain stores with hollow eyes and cracked lips.  
+3. The Gleaner – A gaunt woman in patched shawls who follows armies, collecting not grain but ears—wears them on a cord around her neck like beads.  
+4. The Hearth-Keeper – A mute elder who burns intruders alive in the communal oven, believing fire purifies trespassers for the next world.  
+5. The Scythe Brother – Twin peasants who move in eerie unison, one wielding a scythe, the other a sack of stolen teeth used as wards.  
+6. The Brine-Warden – A pickler of cabbages and corpses alike; fights with a cleaver and a bucket of fermented brine that blinds and burns. 
+
+2. Deserters & Outcasts  
+1. The Iron-Cloaked – A runaway conscript draped in chain scraps and stovepipe metal; speaks only in army drills and curses.  
+2. The Burnt Cossack – His face is a mask of scar tissue from a vodka-fire ambush; rides a lame horse and shoots with a rusted carbine.  
+3. The Hollow Drummer – Once beat signals for a vanished regiment; now carries his drum filled with broken teeth and uses it to lure stragglers.  
+4. The Salt-Back – A fugitive with salt-crusted skin from fleeing across frozen marshes; his touch numbs flesh, his breath smells of rotting leather.  
+5. The Nameless Sapper – Dug trenches under siege walls; now digs graves for coin, and sometimes fills them before the victim is dead.  
+6. The Frost-Eared – Lost both ears to frostbite; wears them sewn into his cap. Hears whispers no one else can—and obeys them.  
+
+3. Zealots & Watchmen  
+1. The Icon-Bearer – Carries a heavy iron saint-icon on his back; beats dissenters with its chain, claiming the icon “tells him where to strike.”  
+2. The Ash-Priest – Not ordained, but dresses the part. Smears gray powder on his face and punishes sin with red-hot tongs.  
+3. The Candle Watch – A night guard who never sleeps; his eyes are permanently dilated from staring into flame. Kills by blowing blinding wax into eyes.  
+4. The Chainwarden – Patrols village boundaries with a spiked chain made from melted-down church bells. Believes silence is sacred.  
+5. The Oathless Bailiff – Once collected taxes for the boyars; now collects fingers. Wears a ledger stitched from human skin.  
+6. The Threshold Sealer – Blocks doorways during plagues, nailing families inside. Wears a mask of birch bark and carries a caulking iron.  
+
+4. Bandits & Highwaymen  
+1. The Toll Man – Stands at a broken bridge demanding payment in teeth, hair, or memory (“Tell me your mother’s name. Now forget it.”).  
+2. The Fur-Lined – Wraps his victims’ pelts around himself mid-kill; speaks in growls and half-remembered lullabies.  
+3. The Nailfather – Leads a gang of orphans who fight with hammer and coffin nails. Claims he’s building a “house of the faithful.”  
+4. The Silent Cartman – Drives a wagon with no wheels, pulled by dogs. Never attacks first—but always appears behind you when you’re weak.  
+5. The Bog-Rider – Ambushes travelers near swamps; rises from muck fully clothed, dry, and smelling of incense.  
+6. The Coin-Swallower – Takes tribute in coins, which he bites and eats. Spits poisoned change back at those who short him.  
+
+5. Border Guards & Mercenaries  
+1. The Iron Sandalist – A border sentry who never removes his nailed boots; stands motionless for days, even in snowdrifts.  
+2. The Crow-Collar – A mercenary whose armor is studded with crow skulls; claims each holds the soul of a man who broke a contract.  
+3. The Gate Mute – A hulking sentinel at a ruined checkpoint; communicates only by slamming his axe haft. Won’t let anyone pass without a gift.  
+4. The Tar-Speaking – A scout whose lips are sealed with tar; writes threats on birch bark and sticks them to victims’ chests.  
+5. The Double Sentinel – Two identical guards who finish each other’s actions. One dies, the other becomes catatonic—until replaced.  
+6. The Lantern-Hound – A tracker who leads patrols with a caged lantern containing a live, shrieking child’s voice.  
+
+6. Folkish Threats (Grounded, Not Magical)  
+1. The Nest-Maker – A hermit who builds shelters from bones and rags; defends his territory with snares made of braided sinew.  
+2. The Milk Thief – Steals livestock not for meat, but milk—drinks it warm, straight from the animal. Attacks anyone who guards the barn.  
+3. The Lullaby Man – Wanders villages at night singing distorted folk songs; children follow him willingly. They return… changed. Quiet.  
+4. The Root-Digger – Excavates old graves for medicinal herbs; fights with a sharpened spade and a pouch of powdered bone thrown into eyes.  
+5. The Fire-Widow – Her family burned in a pogrom; she sets controlled blazes to “cleanse” places she deems impure. Always watches the flames.  
+6. The Hollow Boy – A feral teen raised in an abandoned well; climbs walls like a spider, throws stones with deadly precision, never sleeps.  
+
+===== Sides =====
+
+1. Blood-Bound Clans  
+1. The Blackroot Clan – forest-dwelling kin who trade in stolen relics and vendettas older than the roads.  
+2. The Widow’s Line – matriarch-led kinfolk who weave curses into their embroidery and guard ancestral graves.  
+3. The Iron Hearth – a sprawling clan of blacksmiths, oathbreakers, and bear-wrestlers from the northern salt flats.  
+4. The Hollow Kin – inbred marsh-folk rumored to speak only in riddles and bury their dead aboveground.  
+5. The Chainborn – descendants of escaped galley slaves, bound by scar-tattoos and a vow of silence.  
+6. The Ashen Sires – elders who claim noble descent but rule from burnt-out manors with rusted swords.
+
+2. City Underbellies  
+1. The Tallow Guild – candlemakers who double as spies; their wax holds whispers and melted secrets.  
+2. The Bone Carte – ragged thieves who haul plague corpses by night and fence stolen teeth by day.  
+3. The Rat Princes – sewer-dwellers who control rat markets, drown debtors, and worship drowned saints.  
+4. The Silver Tongues – forgers, actors, and rumor-mongers who sell lies as legal testimony.  
+5. The Gutter Saints – street preachers who heal with filth and demand sins as payment.  
+6. The Salt Syndicate – smugglers who lace their goods with blessed salt to fool customs and demons alike.
+
+3. Faith-Bound Sects  
+1. The Nail-Walkers – ascetics who nail holy texts to their flesh and prophesy through fever dreams.  
+2. The Shorn Choir – defrocked monks who sing dirges to drown out the whispers of old gods.  
+3. The Blood Tithers – a heretical sect that pays tithes in self-inflicted wounds and orphaned bloodlines.  
+4. The Ash Apostles – fire-worshippers who burn their own villages to “purify” the earth.  
+5. The Veil Sisters – cloistered seers who stitch fate into burial shrouds and never speak men’s names.  
+6. The Chain-Saints – penitents who wear links forged from the shackles of executed sinners.
+
+4. Foreign Intriguers  
+1. The Khan’s Shadow – steppe envoys who gift poisoned saddles and “bless” rivals with cursed horses.  
+2. The Baltic Syndicate – amber traders from the north who deal in ghosts trapped in fossilized resin.  
+3. The Ottoman Whisperers – spies posing as silk merchants, mapping fortresses with thread and prayer beads.  
+4. The Transylvanian Legates – vampire-hunters posing as tax collectors, collecting blood-oaths instead of coin.  
+5. The Venetian Glass-Eyes – diplomats with hollow eyes full of Venetian glass, seeing truth in reflections.  
+6. The Teutonic Remnant – disgraced knights now selling siegecraft secrets and dragonbone relics.
+
+5. Rural Uprisings  
+1. The Scythe Brotherhood – peasants who sharpen scythes into swords and execute landlords at harvest.  
+2. The Bone Plow Collective – serfs who bury the bones of ancestors under fields to curse noble crops.  
+3. The Firebrand Widows – women who burn tithe barns and claim the flames speak justice.  
+4. The Mudbound Covenant – villagers who swear oaths in pig’s blood and drown taxmen in bogs.  
+5. The Silent Reapers – harvest-time rebels who wear scarecrow masks and leave no witnesses.  
+6. The Root Rebellion – herbalists turned insurgents, poisoning wells with truth-root and rage-berry.
+
+6. Courtly Machinations  
+1. The Crimson Chancellery – royal scribes who edit history with ink made from martyrs’ tears.  
+2. The Falconer’s Cabal – nobles who use trained birds to intercept letters and pluck out traitors’ eyes.  
+3. The Dowager’s Web – widowed queens and countesses who trade sons like pawns and poison with perfume.  
+4. The Mirror Guard – elite spies who only report what the prince wants to hear, reflected in silver glass.  
+5. The Broken Seal – disgraced heralds forging royal decrees to ignite border wars for profit.  
+6. The Candle Court – advisors who keep the throne lit through endless night, snuffing rivals with breath alone.
+
+===== Twists =====
+
+1. The Lie Beneath the Land  
+1. The village elder who “sacrificed” the plague-child? It was his own daughter—and she’s still alive, buried under the church floor, whispering through the floorboards.  
+2. The cursed forest that kills trespassers? It doesn’t kill them—it remembers them, and replants them as twisted trees with their faces.  
+3. The holy relic that cures the wasting sickness? It’s made from the skin of the first heretic—and each cure steals a year from the healer’s life.  
+4. The abandoned monastery’s “miraculous spring”? It’s the weeping eye of a buried god, and drinking it makes you dream in the language of the dead.  
+5. The king’s “lost heir”? He never existed. The crown prince was a wax effigy, animated by a witch’s oath, and the real prince was eaten by wolves at birth.  
+6. The plague that wiped out the border town? It wasn’t disease—it was a slow, sentient mold that learned to mimic human speech… and now it wants a throne.
+
+2. The Betrayal That Wasn’t  
+1. The traitor who sold the fortress plans? He was framed—the real traitor is the town’s mute blacksmith, who speaks only through the rust on his tools.  
+2. The noble who “betrayed” the rebellion? He’s been feeding them false intel for years—his family was slaughtered by the crown, and he’s the only one left who remembers why.  
+3. The priest who denounced the heretic? He’s the heretic’s twin brother, swapped at birth by a midwife who feared prophecy.  
+4. The mercenary who stabbed the general? He didn’t kill him—he saved him. The general was already dead; the body was a puppet controlled by a spirit in the sword.  
+5. The wife who poisoned her husband? She didn’t. The poison was in the salt cellar… and the salt was blessed by the church last week.  
+6. The spy who sent the warning? He didn’t send it. The letter was written by the dead—written in blood that still drips from the parchment every midnight.
+
+3. The Truth in the Ruin  
+1. The “haunted” castle? It’s not haunted—it’s alive. Built from the bones of a fallen titan, it breathes when the moon is new—and it’s hungry again.  
+2. The ruined abbey’s scripture? It’s not scripture—it’s a contract. Signed in blood by the bishop… with the Devil’s left hand.  
+3. The village that vanished overnight? They didn’t vanish—they changed. They traded their names for silence, and now they’re the shadows under the trees.  
+4. The ancient war-machine buried beneath the mill? It’s not a weapon—it’s a prison. And the thing inside is begging to be let out… in the voice of your mother.  
+5. The “cursed” well that kills livestock? It doesn’t kill—it translates. Drink from it, and you’ll understand every animal’s last thought before death.  
+6. The mural in the cathedral showing saints defeating demons? The demons are wearing the faces of the current bishops. The saints? They’re the peasants who burned them.
+
+4. The Gift That Curses  
+1. The orphan who inherited the family’s “luck”? It’s not luck—it’s borrowed time. Every good fortune steals a day from someone else’s life.  
+2. The amulet that lets you speak the dead? It doesn’t let you speak to them—it lets them speak through you. And they’re tired of being silent.  
+3. The map that leads to hidden gold? It’s drawn in the veins of a dead cartographer. Follow it, and your own blood will begin to map your death.  
+4. The knife that never dulls? It doesn’t cut flesh—it cuts fate. Every kill unravels a strand of your destiny. You’re already dead. You just don’t know it yet.  
+5. The book that writes your future? It’s not predicting—it’s editing. You’re not reading it. It’s reading you.  
+6. The child born with silver eyes? They don’t see magic. They see time. And what they see is that you’re going to kill them tomorrow.
+
+5. The Saint Who Wasn’t  
+1. The patron saint of the town? She was a witch executed for healing plague victims with maggots. The church canonized her to stop the riots.  
+2. The holy icon that weeps oil? The oil is the melted fat of the last bishop’s concubines, burned alive for “impurity.”  
+3. The monk who walks on water? He doesn’t walk on water—he walks on bodies. The lake is full of drowned heretics, and he’s the last one who remembers their names.  
+4. The relic that cures blindness? It’s the eyeball of a prophet who saw too much—and now it’s hungry to see again.  
+5. The miracle of the floating candles? They float because they’re lit by the last breaths of the executed. Each flame is a soul refusing to leave.  
+6. The saint’s bones that glow in moonlight? They’re not saintly. They belong to the first king who outlawed magic—and they’re slowly growing back into flesh.
+
+6. The End That Wasn’t  
+1. The war that ended last winter? It never ended. The enemy just stopped fighting because they realized you were the invaders.  
+2. The king’s deathbed confession? He didn’t die. He swapped bodies with his jester—and now the jester rules while the king rots in a cellar, whispering to rats.  
+3. The prophecy of the “End of Days”? It’s not about destruction. It’s about recognition. When everyone finally remembers what they’ve done, the world will forget them.  
+4. The dragon slain at the mountain’s peak? It wasn’t a dragon. It was a woman who swallowed a god’s name—and now her bones hum with its voice.  
+5. The plague’s last victim? They weren’t dying. They were becoming. The plague is evolution. The survivors are not human anymore.  
+6. The final battle you’ve been preparing for? It’s already over. You won. The enemy surrendered. And now you’re the ones who must live with the silence.
+
+===== Rides =====
+
+1. Creaking Carriages & Wagon-Beasts  
+1. The Bone Wagon – pulled by four skeletal horses with ribs that clack like wind chimes; its floorboards are made of coffin lids.  
+2. The Ash Cart – a slow-moving, smoke-belching cart driven by a mute driver who feeds it burnt letters to keep it moving.  
+3. The Widow’s Bier-Coach – a funeral hearse that only appears at dusk; it carries the dead… or those who wish they were.  
+4. The Iron Goat – a six-legged, rusted mechanical beast with goat horns and bellows for lungs, used to haul salt from the poisoned mines.  
+5. The Chain-Draw – a wagon bound by living iron chains that crawl over the ground like worms; the driver must sing lullabies to keep them calm.  
+6. The Tongue Wagon – its axles are made of petrified tongues; it speaks in overlapping voices when it moves, reciting forgotten oaths.
+
+2. Cursed & Cunning Steeds  
+1. The Moss-Horse – a grey stallion grown from forest rot; its mane is moss, its hooves leave no prints, and it only answers to those who’ve buried a child.  
+2. The Bone Mare – a skeleton horse stitched together from five different corpses; it remembers the fears of its former riders and whispers them at night.  
+3. The Salt-Stepper – a white mare whose hooves leave crystalline footprints that dissolve into brine; it can walk on water but only if you’ve wept for someone you betrayed.  
+4. The Crow-Rider – not a horse, but a giant, carrion-eating raven with a saddle grafted to its spine; it flies only when you promise it a name.  
+5. The Lullaby Stallion – a beautiful black horse that calms the mad, but only if you sing the same lullaby it heard the night its foal was sacrificed.  
+6. The Drowning Pony – a small, waterlogged nag that walks as if underwater; it drowns riders who lie, and drags them into the nearest well.
+
+3. Haunted & Half-Alive Ships  
+1. The Iron Hull – a merchant ship forged from melted church bells; its sails are stitched from funeral shrouds, and it sails only when the moon is a sickle.  
+2. The Whisper Galleon – a ghost ship that appears in fog; its crew are drowned sailors who still row, but their oars move in reverse.  
+3. The Salt-Skin – a fishing skiff covered in cured human skin; its captain wears the face of his dead wife, and the boat only goes where she points.  
+4. The Ashen Longboat – built from the wreckage of a burned monastery; its oars are rib-bones, and it moves when the crew chants the names of the dead.  
+5. The Chain-Keel – a warship held together by living chains that bite into the hull; if you touch them, you feel the memories of every sailor who drowned beneath it.  
+6. The Mirror Hull – a sleek, polished vessel that reflects not the sky, but the past; if you look too long, you see your own funeral.
+
+4. Mechanical & Cursed Constructs  
+1. The Clockwork Sled – powered by wound-up human hearts; it moves silently through snow, but each mile costs a memory.  
+2. The Iron Hound – a four-legged war-engine with a wolf’s head and a bell in its throat; it hunts deserters, and its bark is the last words of its victims.  
+3. The Bone Sled – pulled by a single, spineless creature with too many legs; it glides over ice and snow, leaving no trail… except the frost on your breath.  
+4. The Gutter Cart – a rickety, self-propelled cart fueled by gutter water and the whispers of beggars; it knows where the hidden coins are buried.  
+5. The Nail-Wheeled Wain – wheels made of nails driven into the skulls of traitors; it only moves when the rider speaks their name aloud.  
+6. The Ashen Dray – a lumbering, smoke-stained beast with no eyes, built from the charred timbers of a burning village; it follows the scent of guilt.
+
+5. Animal Companions & Unnatural Beasts  
+1. The Fox of the Frozen Road – a silver-furred fox that walks upright; it steals names and gives them back… only if you trade a memory.  
+2. The Pig of the Walled Town – a massive, armored boar with iron tusks, raised by peasants to crush tax collectors; it only eats salt and broken vows.  
+3. The Crow-Dog – a mangy, feathered mutt that flies short distances; it carries messages written in ash, and its bark sounds like a dying man laughing.  
+4. The Goat of the Hollow Hill – a horned beast with hollow eyes; it bleats in the voices of the dead, and those who listen too long begin to forget their own.  
+5. The Rat-Cart – a mobile nest of giant rats woven into a wheeled frame; ridden by a child who speaks only in squeaks, and the rats remember everything.  
+6. The Mare of the Ashen Steppe – a spectral mare that appears during blizzards; it carries the lost, but only if they’ve never loved anything.
+
+6. Improvised & Desperate Transports  
+1. The Sack-Sled – a burlap sled pulled by chained beggars; the riders sit atop sacks of stolen grain, and the beggars whisper curses to keep moving.  
+2. The Oarless Skiff – a canoe with no oars, steered by a blind boy who points with his tongue; it moves toward whatever the river wants to carry.  
+3. The Ladder-Coach – a platform on wheels, lifted by twelve men on ropes; it’s not a vehicle—it’s a slow, screaming execution.  
+4. The Crow-Carriage – a wooden cart suspended by ropes from a flock of crows; the birds are bound with human hair, and they grow weaker with every mile.  
+5. The Bone-Sled of the Drowned – a sled made of ribs and vertebrae, dragged by a man who drowned ten years ago… and still pulls because he forgot how to stop.  
+6. The Candle-Wagon – a cart lit by a hundred dripping tallow candles; the wax is made from the fat of executed heretics, and it burns brightest when lies are spoken.
+
+===== Politics =====
+
+1. Ideologies That Rot the Soul  
+1. The Doctrine of Silent Obedience – Truth is dangerous; silence is sacred. To speak is to invite the Watchers. Children are taught to chew their tongues until they bleed.  
+2. The Cult of the Unburied – The dead must not rest. Graves are forbidden. Corpses are displayed in public squares as warnings: “This is what forgetting looks like.”  
+3. The Doctrine of Borrowed Time – Life is a loan from the ancestors. To live well is to repay with suffering. The wealthy wear iron collars engraved with their debt.  
+4. The Axiom of the Worn Path – Progress is heresy. Every new tool, idea, or word must be tested against the rot of the last century. If it doesn’t smell like mildew, burn it.  
+5. The Gospel of the Hollow Crown – Kings are not chosen. They are selected by absence. The throne is empty until someone dares sit on it… and dies within a week.  
+6. The Law of the Scarred Tongue – Only those who have had their tongues cut out may speak in council. Their silence is the only pure form of truth.
+
+2. Secret Societies & Covert Movements  
+1. The Ash-Keepers – A network of librarians who burn “dangerous” books… then secretly copy them into the skin of orphans, who are sold as servants across borders.  
+2. The Bell-Ringers of the Unheard – Monks who ring bells only at midnight, each chime a coded plea from a prisoner buried alive beneath a church.  
+3. The Salt Pact – A guild of tax collectors who secretly starve villages to force migration… then sell the displaced as labor to the cities they’ve emptied.  
+4. The Weeping Sisters – Widows who stitch the names of the dead into their linens; if a garment is found with no name, the wearer is marked for execution.  
+5. The Candle Conclave – Nobles who light a candle for every lie they tell. When the candle dies, so does their heir.  
+6. The Unwritten Law – A faction of peasants who refuse to speak or write. They communicate through scars, tattoos, and the placement of dead crows on doorsteps.
+
+3. Fashion as Armor, Fashion as Curse  
+1. The Ash-Cloak – Worn by widows of the purge; the fabric is woven from the ashes of their husbands’ last words, and it whispers when touched.  
+2. The Scar-Tunic – Nobles wear tunics stitched from the flayed skin of rebels; each patch is a region they’ve conquered. The skin still twitches.  
+3. The Bone Corset – Worn by aristocratic women; ribs from executed dissidents are laced into the frame to “correct posture.” Many die of internal bleeding.  
+4. The Painted Silence – Children in the capital wear white face paint with black tear marks; it’s a fashion… or a signal to the Watchers that their parents have been “cleansed.”  
+5. The Iron Hat – Only the blind may wear it. It’s lined with needles that pierce the scalp daily, ensuring the wearer never forgets a single word they’ve heard.  
+6. The Drowned Shawl – A garment dyed in river silt and the tears of the drowned; it grows heavier with every lie the wearer tells. Some never take theirs off.
+
+4. Political Plots & Power Games  
+1. The Throne of Empty Names – The royal line has no heirs. The current ruler is a puppet whose face is replaced every month with that of a different peasant child, chosen by lottery.  
+2. The Grain Conspiracy – The granaries are empty. The king claims famine. The church claims sin. The truth? The grain is being fed to a buried god beneath the palace, who dreams in whispers.  
+3. The Ink Rebellion – A secret movement of scribes who rewrite official histories at night. Each altered document causes a citizen to forget a loved one.  
+4. The Bride of the Silent God – The princess is to be married to a statue of a forgotten deity. If she speaks during the ceremony, the statue will walk. If she doesn’t, the kingdom will rot for seven years.  
+5. The Tax of Tears – Every citizen must weep once a month into a communal basin. The collected tears are distilled into a tonic the nobility drinks to feel nothing.  
+6. The Festival of the Unnamed – Once a year, all names are erased from records. Citizens must choose new ones. Those who refuse vanish. Those who choose wisely… become officials.
+
+5. Religious Heresies & Ritual Fads  
+1. The Church of the Dripping Ceiling – Followers believe the gods weep through the cracks in the sky. They build homes with no roofs and worship the stains left behind.  
+2. The Rite of the Reversed Lent – For forty days, believers eat only what they steal. At the end, they return the food… to the same person they stole it from.  
+3. The Veneration of the Forgotten Sinner – A cult that worships the most anonymous criminal ever executed. They believe their salvation lies in remembering no one.  
+4. The Pilgrimage of the Backward Walk – Devotees walk backward from town to town, claiming that only by seeing the world in reverse can they glimpse God’s true face.  
+5. The Liturgy of the Unwritten Psalm – Priests chant hymns that only exist in the silence between words. Those who hear them begin to lose their own voices.  
+6. The Feast of the Hollow Saint – A ritual where worshippers carve out their own organs and bury them under a tree. If the tree blooms, their soul is clean. If not… they’re eaten by the roots.
+
+6. Urban Legends Turned Law  
+1. The Law of the Three Mirrors – No household may have more than two mirrors. The third one always shows your future self… and it’s always begging to be killed.  
+2. The Edict of the Cold Hand – If your left hand is colder than your right for three days straight, you are declared “marked by the Unseen” and must report to the Bureau of Absences.  
+3. The Mandate of the Unanswered Question – Any citizen who asks “Why?” three times in public must be silenced. The fourth “why?” is reserved for the king.  
+4. The Prohibition of Shared Dreams – If two people dream the same dream, they are presumed to have conspired. Both are hanged. The dream is burned.  
+5. The Decree of the Left-Handed Child – All left-handed infants are taken at birth. The church says they are vessels for the old gods. The truth? They’re fed to the city’s foundation.  
+6. The Ban on New Colors – Purple, crimson, and gold are forbidden. Only gray, ash, rust, and mud are lawful. Anyone caught wearing a new hue is drowned in the nearest well.
+
+===== Vibes =====
+
+1. COLD  
+1. Frost blooms inside windowpanes like cracked lace — no fire burns hot enough to melt it.  
+2. Breath hangs as grey ghosts in the barnyard, long after the last cow has been milked.  
+3. Iron door handles suck the flesh from fingers if touched bare-handed after sundown.  
+4. Snow never fully melts in the courtyard — just recedes, leaving behind black, greasy slush.  
+5. A child’s mittens are stuffed with dried rye husks. They smell like death and bread.  
+6. The well’s rope is frayed from decades of pulling buckets — and the bucket never quite reaches the water anymore.
+
+2. RUST  
+1. A priest’s chalice is made from a rusted helmet — the saint’s face still snarls from the cup’s rim.  
+2. Horses wear iron blinkers engraved with forgotten runes that bleed rust onto their cheeks.  
+3. The blacksmith’s hammer has been welded shut by corrosion — he uses it anyway.  
+4. Roofs are layered with rusted tin shingles, each one bent upward like a dying fish’s fin.  
+5. A noble’s sword is sheathed in a scabbard of peeling leather and rusted chainmail — it hasn’t been drawn in 30 years.  
+6. The village bell is a collapsed kettle, hung from a crooked beam — it rings only when the wind howls wrong.
+
+3. SMELL  
+1. The air tastes of burnt lard, wet wool, and the faint metallic tang of old blood under the floorboards.  
+2. A baker’s oven smells of charred rye and something sweet — like rotting apples left in a coffin.  
+3. The monastery’s incense is ground bone and dried willow bark — it makes you weep without knowing why.  
+4. The tavern’s hearth burns dried cow dung and old socks — no one admits whose they are.  
+5. Rain on the cobblestones releases the scent of fermented cabbage and forgotten graves.  
+6. The miller’s daughter carries a pouch of crushed poppy seeds — she says it hides the smell of her hands.
+
+4. HANDS  
+1. The shoemaker’s left hand has no fingers — only knuckles wrapped in waxed thread. He stitches with his teeth.  
+2. The old woman who mends nets has nails grown long and black — she claims they’re not hers.  
+3. A monk’s right hand is bound in a leather gauntlet lined with chicken feathers — he says God prefers the touch of birds.  
+4. The stable boy’s palms are permanently stained blue from pressing indigo into horsehide.  
+5. The priest’s fingers are swollen and split — he blesses with a single thumb, the rest are too numb to move.  
+6. A child’s small hands are stitched shut at the knuckles — “so the spirits don’t crawl out,” her mother whispers.
+
+5. LIGHT  
+1. Candles are made of rendered animal fat and human hair — they smoke black and never flicker.  
+2. The moon casts no shadow here — only a pale, cold smear across the snow.  
+3. Lanterns are filled with phosphorescent beetle husks — they glow green, then die when you blink.  
+4. A church window shows a saint holding a lantern… but the flame inside is a child’s eye.  
+5. At midnight, the embers in hearths glow with faces — not human, not animal. Just watching.  
+6. The harvest moon rises red — and for three nights, all mirrors show you with someone else’s eyes.
+
+6. WHISPER  
+1. The wind carries voices from the forest — not in any language, but in the rhythm of a mother humming a lullaby.  
+2. Every door in the village creaks in the same three-note pattern — no one remembers who installed it.  
+3. The miller’s daughter hums backward — and when she does, the rats stop eating the grain.  
+4. A priest’s confession booth has no walls — just a hole in the ground. You kneel and whisper into the dark.  
+5. The village dog barks only when someone lies — but no one dares ask what it hears.  
+6. At dusk, the wind knocks on the same window in the abandoned manor — three times. Always three. No one answers.
+
+===== Events =====
+
+1. PLAGUES & PESTILENCE  
+1. “Black Cough” sweeps river towns—victims bleed from eyes before dawn.  
+2. Livestock rot overnight; carcasses sprout mold that hums at dusk.  
+3. Quarantine walls raised around the capital—outsiders shot on sight.  
+4. Holy wells dry up; priests claim God’s throat is choked with sin.  
+5. “Worm-fever” turns peasants’ dreams into waking deliriums of buried saints.  
+6. Corpses twitch in mass graves—townsfolk nail them down with iron spikes.  
+
+2. WAR & INVASION  
+1. Tatar riders burn the northern marches—only smoke and salt remain.  
+2. Three rival boyars declare war over a single barrel of salted herring.  
+3. Mercenary company sells the same border fort to two dukes—collects twice.  
+4. River fleet scuttled by “drowned men” dragging chains from the depths.  
+5. Siege engines malfunction—catapults hurl priests instead of stones.  
+6. Armies vanish in the marshes; only rusted armor surfaces each spring thaw.  
+
+3. FAMINE & SCARCITY  
+1. Rye crop fails—bread baked with ground bone and bitter bark.  
+2. Last beekeeper hanged for “hoarding sweetness”; hives swarm his grave.  
+3. Wells taste of blood; children trade teeth for clean snow.  
+4. Forests yield only blackened nuts—squirrels gnaw their own tails off.  
+5. Salt tax sparks bread riots; bakers’ ovens used to burn tax collectors.  
+6. Winter comes early—families sleep in ovens to share body heat.  
+
+4. HERESY & OMENS  
+1. Blind prophet claims the moon is a dead god’s eye—gouges out his own.  
+2. Icon weeps tar; villagers drink it for visions (go mad by Pentecost).  
+3. Wolves speak in dead priests’ voices—demand tithes of marrow.  
+4. Starving nuns birth stillborn saints with crow feathers for hair.  
+5. Church bells ring unstruck; sound carries whispers of drowned villages.  
+6. “Hunger saints” march barefoot—stigmata leak vinegar, not blood.  
+
+5. NATURAL CALAMITIES  
+1. River runs thick as blood for three days—fish grow human teeth.  
+2. Earthquake splits monastery; reveals pagan altar beneath the chapel.  
+3. Eternal fog chokes valleys—shadows move when no one’s looking.  
+4. Hailstones the size of skulls crush livestock; inscribed with Cyrillic runes.  
+5. Forest fire reveals petrified army frozen mid-battle—stone swords still sharp.  
+6. Lake freezes solid in July; ice holds drowned souls in silent tableau.  
+
+6. POLITICAL TREACHERY  
+1. Grand Duke’s heir found bricked alive in wine cellar—clutching a turnip.  
+2. Tax rolls burned; scribes blame “ink-devils” that crawl from parchment.  
+3. Ambassador poisoned by his own shadow—corpse won’t stop smiling.  
+4. Cossack hetman crowned with a wreath of live vipers (they refuse to bite).  
+5. Entire town conscripted to build a road to nowhere—vanish after first mile.  
+6. Dowager Tsarina weds a scarecrow; crowns it co-ruler “to spite the crows.”
+
+===== Plot =====
+
+1. THE CALL (Inciting Incident / Disruption)  
+1. [PEASANT] discovers [ANCESTRAL TOOL] glowing with frost in [FROZEN FIELD] at dawn.  
+2. [VILLAGE] wakes to find all dogs hung from the church eaves, mouths stuffed with [SEED TYPE].  
+3. [CHARACTER] dreams their own death—[RELATIVE] confirms they died that night too.  
+4. [PRIEST] vanishes; left behind: a sermon written in [CHARACTER]’s handwriting.  
+5. [OFFICIAL] demands [VILLAGE] surrender one child—or pay in salt for a year.  
+6. [CHARACTER] inherits [ABANDONED FARM], but must first bury the previous owner’s tongue.
+
+2. THE RELUCTANCE (Refusal / Denial / Cost of Action)  
+1. [CHARACTER] burns [SYMBOL OF DUTY] to keep warm, then hears it scream in the flames.  
+2. [CHARACTER] consults [WITCH], who demands [FIRST MEMORY] as payment.  
+3. [CHARACTER] draws straws with siblings; shortest straw must walk into [FOREST] alone.  
+4. [CHARACTER] refuses quest—next morning, their shadow is gone, replaced by a chained goat.  
+5. [CHARACTER] sells [FAMILY HEIRLOOM] to avoid journey—buyer turns to clay by sundown.  
+6. [CHARACTER] tries to flee but finds every road ends at their own front door.
+
+3. THE DESCENT (Journey Into Darkness / Threshold Crossed)  
+1. [CHARACTER] crosses [RIVER] on a raft of unbaptized infants’ coffins.  
+2. [CHARACTER] enters [ABANDONED CITY] where time moves backward each hour.  
+3. [CHARACTER] is swallowed by [HOLLOW TREE]; emerges speaking a dead language.  
+4. [CHARACTER] trades voice to [CROW-CHIEFTAIN] for safe passage through [MARSH].  
+5. [CHARACTER] walks through [BURNING VILLAGE] untouched—flames bow as they pass.  
+6. [CHARACTER] wears [EXECUTED CRIMINAL]’s coat to pass checkpoints; it begins to bleed.
+
+4. THE BARGAIN (Alliance, Trial, or Pact with the Unnatural)  
+1. [CHARACTER] makes peace with [SPIRIT] by feeding it [LIVING THING] once per moon.  
+2. [CHARACTER] marries [DROWNED PERSON] to inherit their house and silence the knocking.  
+3. [CHARACTER] wins duel against [DEMON] by arguing over proper sauerkraut fermentation.  
+4. [CHARACTER] adopts [ORPHAN] who never casts a shadow or drinks water.  
+5. [CHARACTER] signs contract in bread dough—eaten by a rat that speaks their fate.  
+6. [CHARACTER] agrees to guard [FORBIDDEN WELL] in exchange for forgetting their name.
+
+5. THE BETRAYAL (Collapse, Loss, Revelation)  
+1. [TRUSTED COMPANION] steals [RELIC], claiming it “belongs to the soil, not the soul.”  
+2. [CHARACTER] learns they were born to die in [SPECIFIC PLACE]—on this very day.  
+3. [CHARACTER]’s prayers answered—but the miracle kills everyone they love.  
+4. [CHARACTER] discovers their village was abandoned decades ago; they’re all ghosts.  
+5. [CHARACTER] kills [ENEMY], only to wear their face—and slowly become them.  
+6. [CHARACTER] opens [CHEST], finding letters proving they were adopted from a war orphanage.
+
+6. THE RETURN (Resolution — Hollow, Grim, or Cyclic)  
+1. [CHARACTER] returns home to find [VILLAGE] rebuilt—but everyone has the same face.  
+2. [CHARACTER] places [ARTIFACT] in [CHURCH ALTAR], stopping the plague—then vanishes.  
+3. [CHARACTER] becomes [TOWN CRIER], repeating the same warning no one understands.  
+4. [CHARACTER] plants [KEY ITEM] in garden; grows into a tree bearing iron fruit.  
+5. [CHARACTER] sits on throne, wearing [ALLIED RULER]’s skin as cloak—snow begins to fall.  
+6. [CHARACTER] tells their story to a child—who finishes it word-for-word before they begin.
+
+

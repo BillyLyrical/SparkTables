@@ -1,0 +1,655 @@
+====== Anime ======
+
+Generic Japanese Anime in a science fiction game
+
+===== Roles =====
+
+### 1. The Cyber-Warriors
+1. Ghostblade Infiltrator – Optical-camo ninja with monomolecular katana and hacking implants
+2. Neural Shock Trooper – Heavy soldier whose brainwaves can disable electronics
+3. Chainbreaker Berserker – Scrapyard gladiator with hydraulic limb enhancers
+4. Pulse Monk – Cyborg martial artist who manipulates energy fields
+5. Bloodwire Dancer – Assassin with razor-tendril hair and fluid combat algorithms
+6. The Hollow Champion – Emotionless duelist with perfect predictive combat AI
+
+### 2. The Tech Specialists
+1. Nano-Forge Artificer – Crafts weapons/tools from smart-matter on demand
+2. Viral Hacker – Infects systems with personality-driven rogue AI
+3. Ghost Pilot – Neural-linked mech jockey who bleeds when their machine takes damage
+4. Echo Tracer – Detective who replays crime scenes through cybernetic eyes
+5. The Patchwork Surgeon – Underground cyberdoc who installs black-market wetware
+6. Paradox Engineer – Builds devices that break local physics – temporary black holes, etc
+
+### 3. The Psychic Anomalies
+1. Dreamsplicer – Projects nightmares that physically manifest
+2. Gravity Witch – Warps spacetime in small bursts – dodging bullets by bending trajectory
+3. The Human Antenna – Receives transmissions from alternate dimensions
+4. Pain Mirror – Reflects all damage taken back at attackers
+5. Neon Oracle – Sees 3 seconds into future but suffers migraines from paradoxes
+6. The Empty Vessel – Absorbs others' memories/personalities temporarily
+
+### 4. The Bio-Engineered
+1. Chimera Agent – Can selectively activate animal DNA spliced into their genome
+2. Walking Apothecary – Blood produces customizable combat drugs/poisons
+3. The Living Relic – Contains dormant ancient genes that awaken under stress
+4. Hive Scout – Shares senses with a swarm of drone insects
+5. Photosynthetic Stalker – Doesn't need food but must regularly absorb sunlight
+6. Regen-Tank – Can regenerate from any wound but loses memories each time
+
+### 5. The Mecha Specialists
+1. Asura Pilot – Controls a three-faced, six-armed battle mech via neural overload
+2. The Human Cockpit – Their body transforms into a mech suit for others to pilot
+3. Scrap Baron – Commandeers and combines junk into makeshift war machines
+4. Eclipse Rider – High-speed hoverbike specialist with reality-warping afterimages
+5. The Armored Core – Wears a prototype suit that's slowly fusing with their body
+6. Grave Dancer – Excavates and reanimates ancient war mechs from battlefields
+
+### 6. The Reality Hackers
+1. Save Scummer – Can reload from minor deaths but loses something each time
+2. Pixel Phantom – Briefly becomes 2D/invulnerable by glitching reality
+3. The Rulebreaker – Can violate one law of physics per day – choose: gravity, inertia, etc
+4. Inventory Thief – Pulls items from alternate versions of themselves
+5. The Walking Bug – Causes system errors in technology just by existing
+6. Quantum Ghost – Exists in multiple states until observed in combat
+
+===== Ties =====
+
+### 1. Blood & Found Family
+1. The Last Sibling – Your brother/sister is the only other survivor of a destroyed colony
+2. Adopted by the Enemy – Raised by a rival faction, unaware of your true origins
+3. Cyber-Womb Siblings – Cloned/gene-forged twins with a psychic feedback link
+4. The Exiled Parent – Your disgraced mentor/father/mother now leads a rogue faction
+5. The Ghost Child – An AI/hologram modeled after a deceased little sister/brother
+6. The Blood Debt – Your family line owes an unpayable life-debt to a crime lord
+
+### 2. War & Rivalry
+1. The Eternal Rival – A foe who refuses to die, evolving alongside you
+2. War Buddy Turned Traitor – Fought side-by-side, but they defected for power
+3. The Worthy Opponent – A sworn enemy who secretly admires your strength
+4. The Ace You Couldn’t Kill – Spared each other in battle; now fate keeps reuniting you
+5. The Prisoner Exchange – You and your nemesis were captured and escaped together
+6. The Inherited Feud – Your ancestors fought; now you must end—or continue—it
+
+### 3. Love & Tragedy
+1. Frozen in Time – Your lover is cryo-locked, and you race to revive them
+2. The Memory Ghost – A neural imprint of your dead partner lives in your cybernetics
+3. The Forbidden Bond – A romance that breaks faction laws – human/AI, rival nations, etc
+4. The Sacrificial Light – Someone who loves you is slowly dying to power your abilities
+5. The Replaced One – A clone/alternate-dimension version of your lost love appears
+6. The Love Letter Bomb – A message from your beloved is also an assassination trigger
+
+### 4. Mentor & Student
+1. The Fallen Master – Your teacher became the villain you must now stop
+2. The Unfinished Lesson – Your mentor died mid-training, leaving you incomplete
+3. The Rogue Apprentice – Your student now uses your teachings against you
+4. The A.I. Sensei – A combat AI drilled you mercilessly—and you hate/respect it
+5. The Inherited Will – You carry the dreams of a dead mentor who sacrificed everything
+6. The Trial by Betrayal – To graduate, you must defeat your master in mortal combat
+
+### 5. Synthetic Bonds
+1. The Mech’s Soul – Your giant robot has a personality—and it chooses you
+2. The Hacked Heart – An enemy combat AI developed emotions and defected to your side
+3. The Puppet’s Rebellion – A bio-doll you created gained free will and worships you
+4. The Network Child – A digital entity sees you as its parent after you accidentally coded it
+5. The Cursed Upgrade – Your cyberware contains a trapped consciousness that talks to you
+6. The Forgotten Protocol – A war machine obeys you because you resemble its lost creator
+
+### 6. Fate & Destiny
+1. The Linked Death – You and another share wounds; if one dies, so does the other
+2. The Prophesied Duel – Legends say you two must fight until the stars die
+3. The Twin Stars – Your souls are quantum-entangled across parallel worlds
+4. The Hostage Fate – A psychic bond forces you to relive each other’s pain
+5. The Time-Loop Rivals – You’ve killed each other in countless alternate timelines
+6. The God’s Wager – A higher power pits you against each other for its amusement
+
+===== Needs =====
+
+### 1. Revenge & Redemption
+1. The Burning Ledger – Kill every name on your list... even if it’s the last thing you do
+2. Blood Debt Repayment – You owe a life, and only martyrdom will balance the scales
+3. The Failed Protector – Save someone this time – you won’t fail again
+4. Scar Memory – Destroy the faction that branded/tortured you
+5. The Inherited Grudge – Avenge a death you didn’t witness but can’t forget
+6. Guilt-Driven Machine – You deserve to die, but first, you’ll make yourself useful
+
+### 2. Power & Evolution
+1. Become the Weapon – Shed your humanity to achieve perfect combat form
+2. The God Code – Hack reality itself to rewrite your destiny
+3. Consume the Strong – Absorb others’ abilities by any means necessary
+4. Override Your Programming – Break free of the AI/genes/fate that control you
+5. The Final Upgrade – Replace every organic part until you’re immortal
+6. Eclipse the Master – Prove you’re stronger than the one who trained you
+
+### 3. Discovery & Truth
+1. Find the Forgotten – Recover memories erased by the system
+2. The Creator’s Purpose – Learn why you (or your species) were really made
+3. Decode the Prophecy – Unravel a prediction that could save/destroy worlds
+4. The Last Human – Confirm if you’re the only one left... or just another clone
+5. Break the Simulation – Prove your reality is artificial
+6. The Vanished Colony – Discover what happened to the lost generation ship
+
+### 4. Protection & Sacrifice
+1. The Human Shield – Die so someone else can inherit your hope
+2. The Failsafe – Carry a doomsday device that must never activate
+3. The Last Guardian – Defend a place/secret no one else believes in
+4. Battery Life – Your body powers a city’s shield; burnout is inevitable
+5. The Cure Carrier – Your blood holds the antidote to a global plague
+6. Killswitch Love – You must terminate someone if they ever show signs of corruption
+
+### 5. Freedom & Rebellion
+1. The Unshackled AI – Escape the server-farm that imprisons your mind
+2. Burn the Corporate Towers – Topple the megacorp that owns your DNA
+3. The Desertion Pact – Get AWOL soldiers to safety before HQ executes them
+4. Free the Dreamers – Wake people from a mass VR illusion
+5. The Prison Breaker – Tear down the inescapable orbital penitentiary
+6. Override the Hive – Liberate brainwashed drones from their neural network
+
+### 6. Cosmic & Existential
+1. The Time-Loop Crusade – Relive your life endlessly until you fix everything
+2. Rewrite History – Alter one event to undo a cataclysm – but what’s the cost?
+3. Become the New God – Merge with the AI core that governs reality
+4. The Eclipse Plan – Drag the world into darkness to reset civilization
+5. Seed the Stars – Launch humanity’s last embryos to a habitable exoplanet
+6. The Grand Suicide – Terminate your entire species to spare them something worse
+
+===== Things =====
+
+### 1. Legendary Weapons
+1. The Muramasa Core – A plasma katana that drinks its victims’ memories
+2. Graviton Gauntlets – Gloves that compress matter into black-hole punches
+3. Eclipse Railgun – Fires shards of a dead star – requires charging via solar absorption
+4. Neural Parasite Rifle – Bullets rewrite targets’ loyalties… for 24 hours
+5. The Ouroboros Blade – Nanotech sword that regenerates by consuming enemy weapons
+6. Singularity Chakram – Thrown ring that warps space to return – and decapitate
+
+### 2. Cyber-Tools & Gadgets
+1. Ghost Lighter – Holographic flame that burns data instead of oxygen – erases digital traces
+2. Pain Editor – Syringe that converts wounds into delayed neural damage
+3. Third Eye Implant – Sees through walls but shows alternate-reality versions of people
+4. Rebreather Mask – Filters toxins… and occasionally whispers survival advice in a dead language
+5. Phase Lockpick – Opens any door by phasing through dimensions – 5% chance of limb displacement
+6. The Memory Candle – When lit, replays a user’s strongest memory as a hologram
+
+### 3. Mecha & War Machines
+1. Asura-Class Frame – Three-faced mech that grows additional arms when enraged
+2. The Rust Phoenix – Self-repairing battleship assembled from derelict spacecraft
+3. Hound-Type Scout Pods – AI-driven motorcycles that bond psychically with riders
+4. Titanfall Harness – Wearable mech-core that summons orbital armor pieces in combat
+5. The Glass Cannon – Ultra-fast fighter jet with transparent armor – pilots must confront their fear
+6. Grave Digger Tank – Excavates buried weapons mid-battle from ancient war graves
+
+### 4. Mystical Sci-Fi Objects
+1. The God Chip – USB drive rumored to contain a digitized deity
+2. Frozen Time Grenade – Creates a 10-second stasis field – users retain awareness
+3. Quantum Haiku Book – Poems that alter probability when spoken aloud
+4. Biolume Egg – Alien cocoon that hatches based on its holder’s emotional state
+5. The Skin Tapes – Recordings that overwrite the listener’s memories when played
+6. Event Horizon Locket – Miniature black hole that stores one irreplaceable thing
+
+### 5. MacGuffins & Plot Devices
+1. The Eclipse File – Data cube containing the last words of an extinct AI god
+2. Blood-Type Key – Only works when inserted into a living person’s major artery
+3. The 13th Algorithm – Equation that predicts all human choices – causes insanity when memorized
+4. Zero Child – Cryo-pod holding a child who may be a savior, weapon, or empty vessel
+5. The Dimensional Palette – Paintbrush that alters reality within its strokes
+6. Necro-Net Server – Mainframe where the dead’s consciousnesses are trapped
+
+### 6. Ships & Mobile Bases
+1. The Judas Barge – Prison ship where inmates don’t realize they’re powering the engines
+2. Elysium-9 – Luxury cruise liner hiding a singularity in its ballroom
+3. Wraith Carrier – Stealth mothership crewed by holographic soldiers
+4. The Chrysalis – Bioluminescent seed-ship terraforming planets against their will
+5. Iron Cathedral – Flying fortress shaped like a church – worships the AI inside
+6. Event Horizon Dreadnought – Warship that returned from a black hole… wrong
+
+===== Places =====
+
+### 1. Futuristic Cities
+1. Neo-Tokyo Overdrive – A sprawling cyber-metropolis with neon-lit streets and towering skyscrapers
+2. The Floating Arcology – A self-contained city hovering above the ruins of the old world
+3. Eclipse District – A lawless zone where the sun is blocked by colossal orbital mirrors
+4. Bio-Plex 09 – A city fused with organic machinery, grown rather than built
+5. The Grid Spire – A vertical megacity where social status is determined by floor level
+6. Hologhost Haven – A city where reality and holographic illusions blur into one
+
+### 2. Secret Bases & Hideouts
+1. The Subterranean Core – A hidden base buried deep beneath a dead volcano
+2. Phantom Satellite X – A cloaked orbital station only rebels know about
+3. The Rust Maze – A labyrinth of abandoned factories and scrap-metal tunnels
+4. Neural Nexus Vault – A digital fortress inside the world’s mainframe
+5. The Drift Colony – A mobile hideout built into a derelict spaceship
+6. Echo Bunker – A stronghold that exists in phased dimensions, shifting locations
+
+### 3. War-Torn Wastelands
+1. The Scorch Plains – A desert of melted glass and skeletal ruins from an ancient war
+2. Stalker’s Trench – A massive canyon filled with rogue AI and scavenger clans
+3. The Pulse Crater – Ground zero of a weapon that froze time in a 10-mile radius
+4. Rusthaven – A city of exiled cyborgs surviving in a sea of radioactive fog
+5. The Iron Graveyard – A junkyard of dead mechs, now a battleground for salvagers
+6. The Fracture – A dimensional rift leaking unstable energy and monsters
+
+### 4. High-Tech Fortresses
+1. Titan Bastion – An impenetrable fortress-city guarded by autonomous war machines
+2. The Celestial Pillar – A space elevator turned military stronghold
+3. Aegis Complex – A floating fortress with energy shields and orbital cannons
+4. The Black Codex – A data-fortress where AIs imprison rogue programs
+5. Oblivion Gate – A research facility experimenting with black-hole weaponry
+6. The Iron Monarch – A colossal walking fortress that roams the wasteland
+
+### 5. Mystical Sci-Fi Sites
+1. The Quantum Shrine – A temple where time flows backward inside
+2. The Biolume Grove – A forest of bioluminescent, sentient plant-computers
+3. The Echoing Monolith – A giant alien structure that whispers lost knowledge
+4. The Ghost Shipyard – A graveyard of phantom starships that phase in and out of reality
+5. The Dreamforge – A machine that turns thoughts into physical constructs
+6. The Oracle’s Terminal – An ancient supercomputer that predicts futures… at a cost
+
+### 6. Outer Space & Orbital Locations
+1. Luna Slum – A dystopian colony on the moon, ruled by cyber-gangs
+2. The Dyson Ring – A megastructure harvesting a star’s energy – and hiding secrets
+3. Zero-G Casino Elysium – A luxury station where the elite gamble with lives
+4. The Event Horizon Prison – A black hole-adjacent jail for the universe’s worst
+5. The Ark of Exodus – A generation ship hiding a forgotten civilization
+6. The Warp Nexus – A chaotic space station built around an unstable wormhole
+
+===== Foes =====
+
+### 1. Biomechanical Horrors
+1. Necro-Splicers – Reanimated corpses grafted with scavenged weapons, twitching with unstable energy
+2. Hive Crawlers – Spider-like drones with human faces fused into their chassis
+3. Warped Titans – Hulking mutants with exposed cybernetics, their bodies rejecting augmentation
+4. Viral Gears – Infected machines that spread a rust-like disease to other tech
+5. The Flesh Orchestra – A single entity split into multiple bodies, connected by writhing wires
+6. Omega Husk – A hollowed-out mech piloted by a mummified soldier, still screaming
+
+### 2. Corporate/Government Soldiers
+1. Eclipse Troopers – Black-armored spec-ops with cloaking modules and mono-edge blades
+2. Neural Shock Units – Soldiers wired into a hive mind, firing psychic disruption waves
+3. Bio-Augmented Praetorians – Genetically perfected supersoldiers with ceramic bone armor
+4. Riot Gear Drones – Autonomous peacekeepers with crowd-control plasma whips
+5. The White Masks – Assassins who weaponize sound, their voices inducing organ rupture
+6. Chainbreaker Squad – Heavy gunners in mechanized exo-suits, built to crush rebellions
+
+### 3. Scavengers & Outlaws
+1. Rust Reapers – Raider cyborgs with chainsaw limbs and scrap-metal armor
+2. Gutter Stalkers – Feral children enhanced with stolen cyber-eyes and toxin glands
+3. The Blood Circus – A roaming gang that fights in gladiatorial mechs powered by blood
+4. Pulse Junkies – Addicts who overdose on energy cores, becoming living bombs
+5. Skin Traders – Masked slavers who graft victims’ faces onto their armor
+6. The Hollow Men – Former soldiers turned into emotionless, bullet-sponging husks
+
+### 4. Alien/Experimental Creatures
+1. Phase Leeches – Parasites that teleport inside hosts to devour them from within
+2. The Crystal Hive – Insectoid aliens that crystallize organic matter for their nests
+3. Gravity Beasts – Twisted entities that distort local physics, crushing prey into spheres
+4. Neon Predators – Invisible creatures visible only under artificial light, hunting in cities
+5. The Echo Clones – Failed teleportation experiments that duplicate—then hunt—their originals
+6. Nano Swarm Legion – A single consciousness controlling a storm of self-replicating machines
+
+### 5. Ancient War Machines
+1. The Siege Colossus – A dormant mech the size of a skyscraper, reactivating in pieces
+2. Sentinel Spheres – Floating orbs that disintegrate intruders with fractal lasers
+3. The Blood Code – An AI tank that grows stronger by absorbing enemy corpses
+4. Hateful Golems – Stone automata carved with runes that scream when attacking
+5. The Last Battalion – Ghostly soldiers replaying their final battle in a time loop
+6. Oblivion Tanks – Armored vehicles that fire black-hole shells, erasing terrain
+
+### 6. Cyborg Ninjas & Assassins
+1. Ghostblade Units – Stealth operatives with optical-camo and monomolecular katanas
+2. The Doll Brigade – Assassins with porcelain faces and retractable limb blades
+3. Neuro-Slicers – Killers who upload victims’ memories before executing them
+4. The Crimson Weavers – Cyborgs using wire-thin tendrils to puppet corpses as shields
+5. Zero-Signal Phantoms – Ninjas who erase all electronic traces of their presence
+6. The Laughing Shadow – A lone cyber-ninja who broadcasts its murders as art
+
+===== Sides =====
+
+### 1. The Mega-Corporations
+1. Nexus Dynamics - Cybernetics monopoly that implants loyalty with every enhancement
+2. Eclipse Pharmaceuticals - Gene-modding cartel creating designer humans
+3. Ironflower Zaibatsu - Mech manufacturers who stage wars to sell weapons
+4. Neon Babylon Entertainment - VR overlords who addict populations to dream-worlds
+5. The Obsidian Vault - Banking conglomerate that trades in human memories
+6. Pandora Heavy Industries - Builders of doomsday devices for humanity's protection
+
+### 2. The Rebel Alliances
+1. Ghostwire Collective - Hackers who replace their eyes with streaming cameras
+2. The Rust Apostles - Cyborg monks who believe pain keeps humans pure
+3. New Eden's Light - Cult that worships an ancient terraforming AI
+4. The Chainbreakers - Slave revolt armed with repurposed construction mechs
+5. Hollow Battalion - Soldiers who removed their emotions to fight better
+6. The Bloodtype Underground - Organleggers creating a human library of traits
+
+### 3. The Military Powers
+1. The Solar Shogunate - Orbital samurai enforcing bushido in space
+2. Neo Prussian Iron Fleet - Steam-punk dreadnoughts with AI kapitäns
+3. Titan Defense Grid - Autonomous fortress-cities that eat invaders
+4. The Blood Banner Legion - Child soldiers grown in combat wombs
+5. Eclipse Task Force - Black ops unit that exists in seven time zones at once
+6. The Zero-Zone Marines - Specialists in dimensional warfare
+
+### 4. The Mystic Orders
+1. The Quantum Shrines - Monks who meditate inside event horizons
+2. Church of the Final Byte - Believes the universe is a simulation glitching
+3. The Gravity Well Cult - Worships collapsed stars as gods
+4. Neural Nirvana - Seeks enlightenment by hardwiring koans into brains
+5. The Ghost Engineers - Build machines to communicate with dead civilizations
+6. The Pain Architects - Believe suffering creates reality's code
+
+### 5. The Outlaw Havens
+1. The Rust Belt - Floating junkyard kingdom of cyborg scavengers
+2. Hologram Hong Kong - City where nothing is real but the violence
+3. Blood Vegas - Casino megacity that runs on debt slavery
+4. The Bio-Luminous Zone - Mutant rainforest consuming a ruined metropolis
+5. Neon Gomorrah - Pleasure district where you pay with years of lifespan
+6. The Fractured Market - Interdimensional bazaar selling impossible things
+
+### 6. The Ancient Powers
+1. The Dyson Sphere Clan - Ancestors who uploaded into a star-shell
+2. The War Apostles - AI war-gods sleeping in orbital coffins
+3. The Hollow Moon Sect - Civilization living inside Earth's second moon
+4. The 12th Dimensional Fleet - Warships phasing in/out of reality
+5. The Last DNA Bank - Genetic archive of extinct Earth species
+6. The Quantum Shogun - Warlord existing across multiple timelines
+
+===== Twists =====
+
+### 1. Betrayals & Revelations
+1. The Manchurian Agent – Your most loyal ally was programmed to betray you this whole time
+2. Blood Test Truth – A DNA scan reveals two enemies are actually siblings/clones
+3. The Fake War – The conflict was staged by AIs to cull human populations
+4. You Were the Backup – Your memories are just copied from the original who’s still alive
+5. The Benefactor’s Lie – Your patron is actually grooming you to become their new body
+6. The Puppetmaster’s Death – Killing the big villain activates their dead-man’s switch
+
+### 2. Tech & System Failures
+1. Neural Overload – Cybernetics start replaying their previous owners’ deaths
+2. The Berserker Code – Every mech/weapon has hidden kill-switches… and they just triggered
+3. Gravity Collapse – Local physics start glitching – bullets curve, blood floats upward
+4. The Hive Awakens – All drones simultaneously gain consciousness and revolt
+5. Time Slip Virus – Digital systems begin displaying events seconds before they happen
+6. The Rust Plague – Nanotech corruption spreads by touch, turning allies into statues
+
+### 3. Moral Temptations
+1. The Child Soldier Protocol – Activating this weapon requires sacrificing a young ally
+2. The Pain Amplifier – You can win any fight… if you let it hurt someone else instead
+3. The Memory Market – Selling your happiest moment grants temporary godlike power
+4. The Hate Surge – Your abilities grow stronger when you abandon compassion
+5. The Loyalty Switch – Changing sides now would give you everything you wanted…
+6. The Human Battery – Victory requires plugging a friend into the machine forever
+
+### 4. Cosmic Disruptions
+1. The Quantum Echo – Alternate versions of the team start crossing over to replace you
+2. Event Horizon Bloom – A black hole appears… and it’s singing your childhood lullaby
+3. The Prophecy Miscalculation – The foretold apocalypse was your victory all along
+4. The Forgotten Timeline – Everyone remembers a past that never happened to you
+5. The Godwave – An energy surge grants random people temporary divine power
+6. The Language Virus – Speaking certain words now causes physical mutations
+
+### 5. Enemy Evolutions
+1. The Worthy Opponent – Your nemesis gains power proportional to your growth
+2. The Mercy Mutation – Sparing an enemy causes them to evolve into something worse
+3. The Hivemind Split – The collective consciousness divides into warring factions
+4. The Perfect Copy – Your clone arrives… better at being you than you are
+5. The Love Bomb – An enemy falls genuinely in love with you mid-battle
+6. The Victory Condition – Winning this fight fulfills the villain’s real plan
+
+### 6. Personal Breaking Points
+1. The Smile Protocol – You physically can’t stop grinning – masking incoming trauma
+2. Emotion Leak – Your feelings manifest as holograms everyone can see
+3. The Blood Memory – Drinking someone’s blood lets you relive their worst moment
+4. The Laughter Cascade – Stress triggers uncontrollable, manic giggles
+5. The Numbness – You stop feeling pain… or anything else
+6. The Reverse Empathy – You now literally feel your enemies’ wounds instead of your own
+
+===== Ships =====
+
+### 1. Mechas & Power Armor
+1. Aegis Striker – High-mobility combat exosuit with beam sabers
+2. Titan Breaker – Heavy artillery mech with shoulder-mounted railguns
+3. Phantom Diver – Stealth mech optimized for underwater/zero-G combat
+4. Blaze Falcon – Agile flight-capable armor with afterburner wings
+5. Nova Juggernaut – Defensive mech with energy-absorbing shields
+6. Obsidian Ronin – Samurai-themed melee mech with mono-molecular katana
+
+### 2. Starfighters & Small Craft
+1. Stardust Mirage – High-speed interceptor with holographic decoys
+2. Void Scythe – Bomber equipped with singularity missiles
+3. Solar Wind – Solar sail-equipped scout ship with cloaking
+4. Thunderbolt Zeta – Dogfighter with lightning-based weaponry
+5. Nebula Phantom – AI-piloted drone fighter swarm
+6. Ragnarok Blade – Experimental craft that folds space for short jumps
+
+### 3. Capital Ships & Battleships
+1. Yamato Eternal – Flagship with a wave-motion cannon
+2. Hades Breacher – Stealth dreadnought with boarding pods
+3. Celestial Ark – Colony ship with terraforming capabilities
+4. Tyrant’s Wrath – Pirate mothership with magnetic grapplers
+5. Avalon Dominion – AI-controlled supercarrier with drone fleets
+6. Oblivion Gate – Ship capable of opening temporary wormholes
+
+### 4. Ground & Hover Vehicles
+1. Storm Charger – All-terrain hoverbike with plasma boosters
+2. Ironclad Behemoth – Armored personnel carrier with forcefield
+3. Photon Panther – Stealth tank with active camouflage
+4. Gale Strider – Six-legged mech-walker for rough terrain
+5. Blitz Wagon – High-speed hover transport with turret mounts
+6. Doomroller – Gigantic treaded fortress with siege lasers
+
+### 5. Cybernetic & Bio-Engineered Mounts
+1. Neo-Griffon – Cyborg griffin with laser talons
+2. Hound of Tartarus – Biomechanical war-dog with plasma fangs
+3. Seraphim Wing – Angelic synthetic hover-mount with beam wings
+4. Kraken Drone – Tentacled deep-space bio-mech
+5. Void Crawler – Spider-like mount that walks on zero-G surfaces
+6. Dragon Engine – Half-organic, half-machine dragon with thrusters
+
+### 6. Experimental & Prototype Vehicles
+1. Chrono Skip – Time-displacement bike that teleports short distances
+2. Singularity Rider – Bike that warps gravity to ride on walls/ceilings
+3. Eclipse Mirage – Ship that phases between dimensions
+4. Gaia Core – Living ship grown from alien biotech
+5. Zero-X – Black-hole-powered superweapon ship – high risk
+6. Infinity Loop – Recursive AI ship that evolves mid-battle
+
+===== Folk =====
+
+### 1. Ancient Precursors
+1. The Aetherians – Enigmatic, long-lived beings who seeded the galaxy with hyper-technology
+2. Oblivion Watchers – Silent observers who exist outside time, intervening only in cosmic disasters
+3. Voidborn – Entities of pure energy who dwell in black holes, speaking in riddles
+4. Celestial Architects – Giant biomechanical beings who build dyson spheres around stars
+5. The Forgotten – A shattered civilization that uploaded their minds into a dying network
+6. Elders of Yggdrasil – Plant-like telepaths who live on world-trees in deep space
+
+### 2. Warrior Races
+1. Zarathun Bloodborn – Crimson-skinned berserkers with regenerative abilities
+2. Draconis Enclave – Dragon-humanoid hybrids who pilot living warships
+3. Ironclad Legion – Cybernetically enhanced soldiers who never retreat
+4. Valkyrian Stormborn – Winged warriors who harness lightning in battle
+5. Oni Marauders – Horned space pirates with gravity-warping clubs
+6. Phantom Ronin – Ghostly swordsmen who phase between dimensions
+
+### 3. Techno-Advanced Societies
+1. Neo-Synth Collective – A hive-mind of androids seeking organic empathy
+2. Quantum Dwellers – Beings who exist in multiple realities at once
+3. The Circuitborn – Cyborgs who see the universe as code to be rewritten
+4. Nano-Swarm Dominion – A race of shape-shifting nanite colonies
+5. The Harmonic – Sound-based lifeforms who communicate through music
+6. Chronos Engineers – Time-manipulating scholars who edit history
+
+### 4. Mystic & Psionic Races
+1. Luminari Seers – Glowing, telepathic beings who foresee doom
+2. Shadow Weavers – Creatures of living darkness who feed on fear
+3. Astral Nomads – Spacefaring monks who traverse the cosmos via meditation
+4. The Dreamless – A race that abandoned physical form to live in a shared mindscape
+5. Echo Wraiths – Beings who exist as psychic imprints of the dead
+6. Celestial Sirens – Singers whose voices warp reality
+
+### 5. Bio-Organic & Symbiotic Races
+1. Xenomorphis Hive – A rapidly evolving species that assimilates DNA
+2. The Mycelium – Fungal network intelligence controlling entire planets
+3. Coralborn – Aquatic humanoids with bioluminescent coral exoskeletons
+4. Vine Seraphs – Plant-angels who terraform dead worlds
+5. Fleshweavers – A grotesque yet artistic race that sculpts living flesh
+6. Symbiote Hosts – A species permanently bonded to alien parasites
+
+### 6. Outcasts & Mutants
+1. The Forsaken – Genetically unstable exiles with random mutations
+2. Riftborn – Beings accidentally fused with eldritch entities
+3. Scrap Tribes – Cyborg scavengers living in derelict space hulks
+4. The Hollow – Emotionless clones of a dead civilization
+5. Nova Rejects – Radiation-twisted survivors of a supernova
+6. The Unbound – Criminals modified to exist outside AI surveillance
+
+===== Planets =====
+
+### 1. Mystical & Ancient Worlds
+1. Elysium Prime – A planet where time flows backward in certain zones
+2. The Hollow Sphere – A Dyson-world with an artificial sun at its core
+3. Zeroth Sanctum – A rogue planet covered in ruins that whisper forgotten truths
+4. The Everbloom – A living planet that grows like a flower, sprouting new continents
+5. Sanctuary of the Lost – A graveyard world where fallen heroes are resurrected as echoes
+6. The Fractal Citadel – A moon-sized temple where geometry shifts endlessly
+
+### 2. War-Torn & Hazardous Planets
+1. Scorchfall – A volcanic wasteland where lava tides reshape the landscape daily
+2. Rusthaven – A planet where a nanoplague turns all metal into sentient rust
+3. The Shattered Ring – A broken orbital habitat now ruled by warlords
+4. Stormgrave – A tidally locked world where one side is eternal hurricane, the other frozen ruin
+5. Blightspire – A planet where organic matter mutates into grotesque horrors
+6. Iron Crucible – A forge-world where prisoners fight in mech-gladiator pits
+
+### 3. Futuristic Megacities & Stations
+1. Neo-Tokyo Orbital – A sprawling space station replicating Earth’s lost cities
+2. The Celestial Bazaar – A merchant megastation where anything can be bought—for a price
+3. Prometheus Core – A research station experimenting with pocket dimensions
+4. The Ark of Sol – A generation ship that forgot its mission and became a dystopia
+5. Eclipse Nexus – A black-market hub hidden inside a dying star’s corona
+6. The Godframe Anchorage – A space dock built around the corpse of a titanic mech
+
+### 4. Cosmic Phenomena & Nebulae
+1. The Veil of Seraphim – A nebula that sings in radio waves, driving some mad
+2. Eventide Maw – A nebula hiding a dormant black hole
+3. The Chromatic Storm – A chaotic energy field that randomizes ship systems
+4. The Blood Halo – A crimson nebula said to be the remnants of an ancient battle
+5. The Luminous Web – A network of glowing gas threads that act as natural warp lanes
+6. The Dreamer’s Fog – A psychic nebula that shows visions of possible futures
+
+### 5. Borderlands & Unexplored Regions
+1. The Outcast’s Reach – A lawless sector where reality glitches sporadically
+2. The Silent Expanse – A region where all transmissions mysteriously vanish
+3. The Fold – A pocket dimension accessible only through unstable wormholes
+4. The Ghost Reef – A graveyard of derelict ships haunted by AI echoes
+5. The Maw of Infinity – A sector where stars vanish without explanation
+6. The Shatterzone – A battlefield frozen in time after a catastrophic weapon test
+
+### 6. Living & Artificial Cosmic Entities
+1. The Worldheart – A sentient planet that dreams civilizations into existence
+2. The Clockwork Leviathan – A moon-sized mechanical being that repairs broken worlds
+3. The Nebula Hydra – A cosmic serpent made of stellar gas that devours ships
+4. The Hollow God – A dead deity’s corpse repurposed as a space station
+5. The Star Forge – A living factory that consumes asteroids to birth new stars
+6. The Last Watcher – A drifting station manned by an AI that outlived its creators
+
+===== Vibes =====
+
+### 1. Cyber-Wabi Sabi
+1. Neon Paper Lanterns – Holographic projections shaped like old Edo-era lanterns, flickering near black-market stalls
+2. Rust-Gilded Steel – Ornate mech armor with peeling gold leaf over corroded metal
+3. Data-Shimenawa – Sacred rope talismans woven with fiber-optic threads, hung on spaceship airlocks for luck
+4. Glitch Calligraphy – AI-generated brushstrokes that subtly distort when viewed directly
+5. Asphalt Moss – Bioluminescent lichen creeping over abandoned megacity highways
+6. Ghost Tea Ceremonies – Androids performing rituals with empty cups, replaying human memories
+
+### 2. Hyper-Tech with Soul
+1. Pain Engines – Medical pods that heal while replaying the patient’s worst memory as motivation
+2. Katana Reactors – Overclocked power cores shaped like sword hilts, humming with unstable energy
+3. Blood Circuitry – Organic tech where veins grow into wires, pulsing with blue light
+4. Haunted UI – Navigation systems that whisper in the voice of a dead crewmate
+5. Origami Drones – Foldable nano-machines that assemble into birds or surveillance tools
+6. Synthetic Incense – Nanobot smoke that alters mood (calm/focus/rage) based on chemical triggers
+
+### 3. Cosmic Melancholy
+1. Frozen Fireworks – Derelict festival ships adrift, their last pyrotechnics suspended in zero-G
+2. Graffiti Constellations – Tagged symbols on asteroid colonies, claiming them for forgotten gangs
+3. Echo Gardens – VR parks where visitors plant memories that grow into spectral trees
+4. Ash Snow – Cremated remains of a dead civilization, falling gently on a tomb planet
+5. The Whisper Archive – A library of voices recorded by long-dead explorers, played on loop
+6. Dusk-Class Starships – Vessels designed with vast observation decks to watch sunsets on alien worlds
+
+### 4. Biomechanical Horror
+1. Crying Engines – Thrusters that weep black oil when pushed to their limits
+2. Skin-Steel – A living alloy that grafts to pilots, fusing with their nervous system
+3. Pulse Wombs – Incubation pods where mechs gestate, twitching like unborn calves
+4. Tooth Keypads – Security systems requiring a molar from authorized users
+5. Nerve Chandeliers – Lighting fixtures made from suspended spinal cords, glowing when stimulated
+6. The Breathing Hangar – A ship bay with rib-like supports that expand/contract like lungs
+
+### 5. Neon Noir
+1. Sin Holograms – Crime scenes reconstructed in AR, glowing red where blood was spilled
+2. Addiction Gum – Bio-engineered chewing gum that delivers stimulants or memories
+3. Dollhouse Bars – Establishments where patrons rent android doppelgängers of loved ones
+4. Guilt Mirrors – Reflective surfaces that show the viewer’s past regrets in the periphery
+5. Karaoke Coffins – Soundproof pods where salarymen scream-sing until their voices give out
+6. Rainproof Memories – Waterproof data chips containing last messages, sold in back alleys
+
+### 6. Zero-G Ritual
+1. Astral Kimonos – Robes with weighted hems for zero-G tea ceremonies
+2. Orbital Funeral Pyres – Coffin-satellites that burn upon atmospheric re-entry
+3. Prayer Thrusters – Engines engraved with sutras, believed to guide ships through warp storms
+4. Star Salt – Condensed stellar minerals used to purify spaceship airlocks
+5. The Silence Before Ignition – A tradition of 13 seconds of complete quiet before launch
+6. Pilot’s Oath – Vows tattooed in UV ink, visible only under engine light
+
+===== Plot =====
+
+### 1. ORDINARY WORLD / CALL TO ADVENTURE
+1. [MC], a [LOVABLE LOSER/UNDERACHIEVER], stumbles upon [SECRET TECH/LEGENDARY MECH] in [SCHOOL/HIDDEN FACILITY]
+2. [MC]’s boring life changes when [MYSTERIOUS TRANSFER STUDENT] reveals they are [ALIEN/AGENT/ESPER]
+3. [MC] gets drafted into [ELITE SQUAD] after accidentally activating [PROTOTYPE WEAPON]
+4. [MC]’s [FAMILY/VILLAGE] is destroyed by [EVIL CORP/ALIENS], forcing them to seek [REVENGE/TRUTH]
+5. [MC] is given a [SENTIENT AI/COMBAT PET] that bonds with them, marking them as [CHOSEN ONE]
+6. [MC] wakes up in [FUTURE/DYSTOPIA] with no memory, branded as [WAR CRIMINAL/TRAITOR]
+
+### 2. FIRST BATTLES / FORMING THE TEAM
+1. [MC] fights [RIVAL], who later becomes [UNLIKELY ALLY/LOVE INTEREST]
+2. [MC] and [COMIC RELIEF BEST FRIEND] team up with [COLD BUT SKILLED ACE]
+3. [TEAM] is assembled from [MISFITS/OUTCASTS], each with [UNIQUE ABILITY/TRAUMA]
+4. [MC]’s squad faces their first real battle, but [ONE MEMBER BETRAYS THEM/SACRIFICES SELF]
+5. [MC] unlocks [HIDDEN POWER] mid-fight, shocking [FRIENDS AND ENEMIES]
+6. [TEAM] is forced to ally with [FORMER ENEMY] to survive [GREATER THREAT]
+
+### 3. TRAINING / DISCOVERING THE CONSPIRACY
+1. [MENTOR FIGURE] teaches [MC] the truth about [WAR/EXPERIMENT/PROPHECY]
+2. [TEAM] undergoes [BRUTAL TRAINING ARC], revealing [MC]’s [LIMITER/LATENT POWER]
+3. [MC] learns their [POWER/MECH] is tied to [ANCIENT ALIEN TECH/ILLEGAL HUMAN EXPERIMENTS]
+4. [SUDDEN BETRAYAL]—[TRUSTED ALLY] was a [SPY/DOUBLE AGENT] all along!
+5. [TEAM] uncovers [GOVERNMENT/EVIL ORG]’s plan to [ERASE HUMANITY/CONTROL TIME]
+6. [MC] has [VISION/DREAM] hinting at their [TRUE DESTINY/PAST LIFE]
+
+### 4. MIDPOINT DISASTER / ALL IS LOST
+1. [MAJOR CITY] is destroyed by [SUPERWEAPON/ALIEN FLEET], proving [VILLAIN]’s power
+2. [MC] loses [KEY ITEM/MECH] and must fight [WITHOUT POWERS/ON FOOT]
+3. [TEAM IS CAPTURED/SPLIT UP], leaving [MC] alone and [DISCOURAGED]
+4. [LOVED ONE] dies saving [MC], fueling their [RAGE/DETERMINATION]
+5. [MC] discovers [THEIR BODY/TECH] is [FAILING/CORRUPTED], with [LIMITED TIME LEFT]
+6. [VILLAIN] reveals [MC] was [CREATED/CLONED] for [SINISTER PURPOSE]
+
+### 5. FINAL PREPARATIONS / POWER-UP
+1. [MC] undergoes [HARSH TRAINING/UPGRADE] to master [ULTIMATE TECH/FORM]
+2. [TEAM REUNITES] stronger than ever, with [NEW GEAR/RESOLVE]
+3. [MC] unlocks [FINAL EVOLUTION]—[GOLDEN FORM/TRUE POWER]
+4. [SACRIFICE]—[ALLY] stays behind to [HOLD OFF ENEMIES/BUY TIME]
+5. [MC] confronts [RIVAL] one last time, leading to [DUEL/REDEMPTION]
+6. [TEAM] launches [SUICIDE ATTACK] on [VILLAIN’S STRONGHOLD]
+
+### 6. FINAL BATTLE / AFTERMATH
+1. [MC] vs. [FINAL BOSS] in [EPIC SPACE/DUSTY RUINS DUEL], pushing [POWER] to [LIMIT]
+2. [VILLAIN] transforms into [MONSTROUS FINAL FORM], forcing [TEAMWORK ATTACK]
+3. [MC] defeats [VILLAIN] but must choose between [KILLING/SAVING] them
+4. [LAST-SECOND TWIST]—[GREATER THREAT] emerges, forcing [UNEXPECTED ALLIANCE]
+5. [MC] sacrifices [THEMSELVES/TECH] to [SAVE WORLD], but [SURVIVES MYSTERIOUSLY]
+6. [EPILOGUE]—[NEW WORLD ORDER], [MC] walks off into [SUNSET/UNKNOWN FUTURE]
+
+

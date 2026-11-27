@@ -1,0 +1,657 @@
+====== Furious ======
+
+A Roleplaying Game about Action movies like the Fast & Furious series, Need for Speed, Born to Race, Transporter 3, Gone in Sixty Seconds, Black Dog, The Driver etc
+Perfect—thank you for the clarification!
+
+=== ROLES ===
+
+1. Street Legends  
+1. Street Racer  
+2. Drift King  
+3. Wheelman  
+4. Burnout Specialist  
+5. Rally Ghost  
+6. Desert Phantom  
+
+2. Garage Crew  
+1. Pit Mechanic  
+2. Tuner  
+3. Garage Rat  
+4. Wrench Wizard  
+5. Oil Stain  
+6. Floor Sweeper  
+
+3. Outsiders  
+1. Ex-Cop  
+2. Loan Shark  
+3. Repo Man  
+4. Border Runner  
+5. Smuggler  
+6. Trucker  
+
+4. Shadows  
+1. Fence  
+2. Informant  
+3. Hacker  
+4. Fixer  
+5. Scout  
+6. Ghost Driver  
+
+5. Enforcers  
+1. Muscle  
+2. Enforcer  
+3. Track Judge  
+4. Tow Jockey  
+5. Garage Foreman  
+6. Security  
+
+6. Wild Cards  
+1. Rookie  
+2. Retired Legend  
+3. Stunt Driver  
+4. Wheelwoman  
+5. Garage Heir  
+6. Crash Survivor  
+
+=== TIES ===
+
+1. Blood & Kin  
+1. Blood Brother  
+2. Childhood Friend  
+3. Sibling Rival  
+4. Family Feud  
+5. Adopted Crew  
+6. Lost Parent  
+
+2. Rivalries  
+1. Racing Nemesis  
+2. Garage Rival  
+3. Track Grudge  
+4. Desert Duelist  
+5. Border Competitor  
+6. Tuned Hatred  
+
+3. Debts  
+1. Owed Favor  
+2. Life Debt  
+3. Garage Tab  
+4. Loan Balance  
+5. Stolen Ride  
+6. Fuel IOU  
+
+4. Trust Bonds  
+1. Mentor–Protégé  
+2. Crew Loyalty  
+3. Shared Secret  
+4. Witnessed Crime  
+5. Safehouse Keeper  
+6. Last Honest Ally  
+
+5. Betrayals  
+1. Double Agent  
+2. Fake Ally  
+3. Stolen Blueprint  
+4. Framed Partner  
+5. Leaked Route  
+6. Sabotaged Ride  
+
+6. Romance  
+1. Ex-Lover  
+2. Garage Crush  
+3. Rival’s Sister  
+4. One-Night Stand  
+5. Fake Marriage  
+6. Love Triangle  
+
+=== NEEDS ===
+
+1. Survival  
+1. Outrun Cops  
+2. Pay Off Debt  
+3. Escape Country  
+4. Hide Evidence  
+5. Lose Tail  
+6. Survive Night  
+
+2. Redemption  
+1. Clear Name  
+2. Avenge Crash  
+3. Rescue Family  
+4. Rebuild Garage  
+5. Regain Title  
+6. Break Record  
+
+3. Glory  
+1. Win Big Race  
+2. Beat Legend  
+3. Own Supercar  
+4. Go Viral  
+5. Earn Sponsorship  
+6. Retire Clean  
+
+4. Loyalty  
+1. Protect Crew  
+2. Save Mentor  
+3. Deliver Package  
+4. Guard Secret  
+5. Stand Ground  
+6. Never Snitch  
+
+5. Revenge  
+1. Burn Garage  
+2. Wreck Ride  
+3. Frame Foe  
+4. Steal Glory  
+5. Sabotage Race  
+6. Crash Reunion  
+
+6. Discovery  
+1. Find Sibling  
+2. Recover Black Box  
+3. Unlock Blueprint  
+4. Trace VIN  
+5. Locate Safehouse  
+6. Uncover Conspiracy  
+
+=== THINGS ===
+
+1. Car Mods  
+1. Nitro Canister  
+2. Roll Cage  
+3. Hidden Compartment  
+4. Fake Plates  
+5. Tuned ECU  
+6. Drift Tires  
+
+2. Tools  
+1. OBD Dongle  
+2. Lockpick Set  
+3. Floor Jack  
+4. Wrench Set  
+5. Fuel Siphon  
+6. VIN Stamp  
+
+3. Tech  
+1. Burner Phone  
+2. GPS Tracker  
+3. Police Scanner  
+4. Dash Cam  
+5. Garage Camera  
+6. Hacker Dongle  
+
+4. Keepsakes  
+1. Racing Gloves  
+2. Lucky Helmet  
+3. Garage Key  
+4. Childhood Photo  
+5. Race Ticket  
+6. Wreck Shard  
+
+5. Documents  
+1. Car Title  
+2. Garage Deed  
+3. Fake Passport  
+4. Police Dossier  
+5. Loan Contract  
+6. VIN Plate  
+
+6. Weapons  
+1. Tire Iron  
+2. Crowbar  
+3. Pepper Spray  
+4. Flare Gun  
+5. Zip Ties  
+6. Garage Blade  
+
+=== PLACES ===
+
+1. Urban Hideouts  
+1. Midnight Garage  
+2. Rooftop Track  
+3. Abandoned Mall  
+4. Overpass Hideout  
+5. Gas Station  
+6. Drive-In Theater  
+
+2. Wild Terrain  
+1. Desert Wreck  
+2. Mountain Pass  
+3. Cliffside Lookout  
+4. Flooded Tunnel  
+5. Cactus Stand  
+6. Dust Bowl  
+
+3. Transit Hubs  
+1. Border Checkpoint  
+2. Harbor Dock  
+3. Train Yard  
+4. Airport Hangar  
+5. Highway Rest Stop  
+6. Cargo Terminal  
+
+4. Law Zones  
+1. Police Impound  
+2. Customs Booth  
+3. SWAT Barracks  
+4. Prison Yard  
+5. Evidence Locker  
+6. Interrogation Room  
+
+5. Vice Dens  
+1. Strip Club  
+2. Casino Garage  
+3. Loan Office  
+4. Back-Alley Bar  
+5. Pawn Shop  
+6. Illegal Track  
+
+6. Ruins  
+1. Junkyard  
+2. Burnt Garage  
+3. Collapsed Tunnel  
+4. Flooded Basement  
+5. Abandoned Lot  
+6. Derelict Rig  
+
+=== FOES ===
+
+1. Corrupt Law  
+1. Corrupt Detective  
+2. SWAT Sniper  
+3. K9 Unit  
+4. Highway Patrol  
+5. Drone Pilot  
+6. Impound Officer  
+
+2. Rival Racers  
+1. Racing Nemesis  
+2. Garage Bully  
+3. Tuned Thug  
+4. Drift Saboteur  
+5. Rally Sniper  
+6. Track Enforcer  
+
+3. Criminal Gangs  
+1. Loan Enforcer  
+2. Repo Crew  
+3. Smuggler Gang  
+4. Trucker Mafia  
+5. Fence Thugs  
+6. Garage Snatchers  
+
+4. Professionals  
+1. Private Security  
+2. Bounty Hunter  
+3. Corporate Spy  
+4. Insurance Investigator  
+5. Forensic Tech  
+6. Private Eye  
+
+5. Militias  
+1. Border Militia  
+2. Desert Raiders  
+3. Harbor Mercs  
+4. Tunnel Gunners  
+5. Bridge Watch  
+6. Highway Militia  
+
+6. Infiltrators  
+1. Fake Ally  
+2. Infiltrator  
+3. Double Agent  
+4. Framing Partner  
+5. Leaker  
+6. Saboteur  
+
+=== SIDES ===
+
+1. Crews & Families  
+1. Midnight Family  
+2. Desert Kings  
+3. Harbor Wolves  
+4. Tunnel Rats  
+5. Garage Mafia  
+6. Rally Brotherhood  
+
+2. Law & Order  
+1. Task Force  
+2. Customs Unit  
+3. Border Patrol  
+4. Highway Cops  
+5. Impound Cartel  
+6. Undercover Ring  
+
+3. Underground Syndicates  
+1. Smuggler’s Guild  
+2. Loan Sharks  
+3. Repo Syndicate  
+4. Trucker Cartel  
+5. Fence Network  
+6. Black Market  
+
+4. Corporations  
+1. Tuner Conglomerate  
+2. Fuel Monopoly  
+3. Security Firm  
+4. Garage Franchise  
+5. Racing League  
+6. Insurance Ring  
+
+5. Subcultures  
+1. Street Racers  
+2. Drift Collective  
+3. Burnout Crew  
+4. Stunt Syndicate  
+5. Ghost Drivers  
+6. Rooftop Racers  
+
+6. Codes & Ideals  
+1. No-Snitch Code  
+2. Garage Sovereignty  
+3. Track Purists  
+4. Desert Law  
+5. Highway Honor  
+6. Rally Integrity  
+
+=== TWISTS ===
+
+1. Identity Secrets  
+1. Ally is Cop  
+2. Foe is Sibling  
+3. Ride is Stolen  
+4. Name is Fake  
+5. Past is Framed  
+6. Badge is Borrowed  
+
+2. Tech Betrayals  
+1. GPS is Bugged  
+2. Car is Tracked  
+3. Phone is Tapped  
+4. VIN is Cloned  
+5. Fuel is Traced  
+6. ECU is Hacked  
+
+3. Mission Lies  
+1. Race is Rigged  
+2. Debt is Fake  
+3. Package is Bomb  
+4. Route is Trap  
+5. Title is Forged  
+6. Record is Erased  
+
+4. Broken Trust  
+1. Crew is Sold  
+2. Mentor is Foe  
+3. Garage is Bugged  
+4. Safehouse is Watched  
+5. Betrayal is Planned  
+6. Secret is Leaked  
+
+5. Environmental Traps  
+1. Bridge is Mined  
+2. Tunnel is Flooded  
+3. Desert is Patrolled  
+4. Harbor is Locked  
+5. Track is Guarded  
+6. Garage is Burned  
+
+6. Faked Realities  
+1. Crash was Planned  
+2. Injury was Staged  
+3. Death was Faked  
+4. Retirement is Trap  
+5. Victory is Setup  
+6. Escape is Illusion  
+
+=== RIDES ===
+
+1. Street Machines  
+1. Tuned Supra  
+2. Muscle Charger  
+3. Drift Silvia  
+4. Midnight Coupe  
+5. Junkyard Beater  
+6. Rooftop Hatchback  
+
+2. Off-Road Beasts  
+1. Dune Buggy  
+2. Desert Jeep  
+3. Mountain ATV  
+4. Mud Truck  
+5. Sandrail  
+6. Rock Crawler  
+
+3. Track Weapons  
+1. Rally Lancer  
+2. Time Attack Miata  
+3. Drift Nissan  
+4. GT3 Racer  
+5. Dragster  
+6. Autocross Civic  
+
+4. Workhorses  
+1. Diesel Rig  
+2. Flatbed Tow  
+3. Cargo Van  
+4. Garage Delivery  
+5. Impound Truck  
+6. Tuner Support  
+
+5. Law & Chase  
+1. Police Interceptor  
+2. SWAT Van  
+3. Border Jeep  
+4. Highway Cruiser  
+5. Unmarked Sedan  
+6. Drone Bike  
+
+6. Exotics  
+1. Supercar  
+2. Classic Muscle  
+3. Electric Hypercar  
+4. Vintage Roadster  
+5. Custom Lambo  
+6. Stolen Exotic  
+
+=== POLITICS ===
+
+1. Street Codes  
+1. No-Snitch Rule  
+2. Garage Sovereignty  
+3. Track Fair Play  
+4. Desert Neutrality  
+5. Highway Honor  
+6. Rally Brotherhood  
+
+2. Power Structures  
+1. Crew Loyalty  
+2. Territory Control  
+3. Garage Ownership  
+4. Route Monopoly  
+5. Fuel Control  
+6. Border Authority  
+
+3. Institutional Corruption  
+1. Cops on Payroll  
+2. Races Fixed  
+3. Titles Forged  
+4. Loans Enforced  
+5. Evidence Sold  
+6. Records Erased  
+
+4. Resistance Movements  
+1. Street Justice  
+2. Anti-Corporate  
+3. Anti-Police  
+4. Garage Uprising  
+5. Racer Strike  
+6. Smuggler Revolt  
+
+5. Trends & Scenes  
+1. Drift Revival  
+2. EV Underground  
+3. Burnout Comeback  
+4. Classic Restoration  
+5. Tuner Minimalism  
+6. Stealth Modding  
+
+6. Alliances & Truces  
+1. Crew Truces  
+2. Garage Pacts  
+3. Border Non-Aggression  
+4. Track Neutrality  
+5. Harbor Accords  
+6. Desert Ceasefire  
+
+=== VIBES ===
+
+1. Sound  
+1. Tire Screech  
+2. Engine Roar  
+3. Radio Static  
+4. Wrench Clatter  
+5. Police Sirens  
+6. Exhaust Pop  
+
+2. Smell  
+1. Gasoline Fumes  
+2. Burnt Rubber  
+3. Oil Stain  
+4. Desert Dust  
+5. Rain on Asphalt  
+6. Leather Interior  
+
+3. Light  
+1. Neon Garage  
+2. Headlight Glare  
+3. Flare Glow  
+4. Dashboard Glow  
+5. Police Spotlight  
+6. Midnight Streetlamp  
+
+4. Texture  
+1. Chrome Reflection  
+2. Rusted Bolt  
+3. Leather Seat  
+4. Gravel Road  
+5. Wet Concrete  
+6. Sandblasted Paint  
+
+5. Weather  
+1. Desert Heat  
+2. Midnight Rain  
+3. Harbor Fog  
+4. Mountain Snow  
+5. Highway Wind  
+6. Tunnel Drips  
+
+6. Details  
+1. Oil-Stained Floor  
+2. VIN Tag  
+3. Racing Sticker  
+4. Cracked Windshield  
+5. Tire Tracks  
+6. Garage Graffiti  
+
+=== EVENTS ===
+
+1. Races  
+1. Midnight Grand Prix  
+2. Desert Death Race  
+3. Rooftop Time Trial  
+4. Illegal Rally  
+5. Drift Duel  
+6. Border Run  
+
+2. Disasters  
+1. Garage Fire  
+2. Tunnel Collapse  
+3. Highway Pileup  
+4. Bridge Collapse  
+5. Fuel Explosion  
+6. Impound Raid  
+
+3. Conflicts  
+1. Crew War  
+2. Border Skirmish  
+3. Garage Takeover  
+4. Track Shutdown  
+5. Smuggler Strike  
+6. Loan Shark War  
+
+4. Law Crackdowns  
+1. Citywide Lockdown  
+2. Corruption Scandal  
+3. SWAT Raid  
+4. Impound Auction  
+5. License Revocation  
+6. Warrant Sweep  
+
+5. Natural Disasters  
+1. Sandstorm  
+2. Flooded Streets  
+3. Blackout  
+4. Blizzard  
+5. Wildfire  
+6. Earthquake  
+
+6. Societal Shifts  
+1. Racing Ban  
+2. EV Mandate  
+3. Garage Closures  
+4. Fuel Shortage  
+5. Curfew Imposed  
+6. Mass Layoffs  
+
+=== PLOT ===
+
+1. Setup  
+1. [HERO] learns [MISSION] from [ALLY] at [PLACE].  
+2. [HERO] owes [DEBT] to [FOE] by [TIME].  
+3. [HERO]’s [THING] is stolen by [FOE] in [PLACE].  
+4. [HERO] is framed for [CRIME] by [ALLY].  
+5. [HERO] must protect [PERSON] from [SIDE].  
+6. [HERO] discovers [SECRET] in [THING].  
+
+2. Complication  
+1. [HERO]’s [RIDE] is sabotaged by [FOE].  
+2. [ALLY] betrays [HERO] for [THING].  
+3. [HERO] is ambushed at [PLACE] by [SIDE].  
+4. [MISSION] requires [THING] held by [FOE].  
+5. [HERO]’s [TIE] is kidnapped by [SIDE].  
+6. [HERO] is double-crossed by [ALLY], losing [KEY ITEM].  
+
+3. Turning Point  
+1. [HERO] uncovers [TWIST] about [ALLY].  
+2. [HERO] must choose: [MISSION] or [TIE].  
+3. [HERO]’s [RIDE] is destroyed in [PLACE].  
+4. [HERO] allies with [RIVAL] against [SIDE].  
+5. [HERO] learns [FOE] is [RELATION] to [PERSON].  
+6. [HERO] loses [THING] but gains [SECRET].  
+
+4. Crisis  
+1. [HERO] is captured by [FOE] at [PLACE].  
+2. [ALLY] sacrifices self to save [HERO].  
+3. [HERO]’s [TIE] is killed by [SIDE].  
+4. [MISSION] is revealed as [TWIST].  
+5. [HERO] must race [RIVAL] for [THING].  
+6. [HERO]’s [SIDE] turns against them.  
+
+5. Climax  
+1. [HERO] races [FOE] through [PLACE] for [THING].  
+2. [HERO] crashes [RIDE] to stop [FOE].  
+3. [HERO] confronts [ALLY] in [PLACE] over [TWIST].  
+4. [HERO] uses [THING] to expose [FOE].  
+5. [HERO] sacrifices [RIDE] to save [TIE].  
+6. [HERO] outsmarts [SIDE] using [SECRET].  
+
+6. Aftermath  
+1. [HERO] pays [DEBT] but loses [TIE].  
+2. [HERO] rebuilds [PLACE] with [ALLY].  
+3. [HERO] retires with [THING] in [PLACE].  
+4. [HERO] becomes legend after [EVENT].  
+5. [HERO]’s [RIDE] is memorialized in [PLACE].  
+6. [HERO] passes [MISSION] to [ROOKIE].  
+
+
+

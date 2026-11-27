@@ -1,0 +1,49 @@
+====== Urban Places ======
+
+### 1. Streets & Transit
+1. Neon-Soaked Alleyway
+2. Crowded Subway Platform
+3. Rain-Slicked Main Boulevard
+4. Dead-End Backstreet
+5. Rooftop Overlook
+6. Underground Pedestrian Tunnel
+
+### 2. Commerce & Trade
+1. 24-Hour Convenience Store
+2. Flea Market Stall Cluster
+3. Abandoned Strip Mall
+4. High-End Boutique
+5. Pawn Shop with Flickering Sign
+6. Street Food Cart Gathering
+
+### 3. Civic Spaces
+1. City Hall Plaza
+2. Public Library Reading Room
+3. Overgrown Community Garden
+4. Courthouse Steps
+5. Busy Police Precinct Lobby
+6. Post-War Memorial Square
+
+### 4. Nightlife & Entertainment
+1. Dive Bar with Sticky Floors
+2. Underground Jazz Club
+3. Arcade with Broken Machines
+4. Rooftop Lounge
+5. Karaoke Booth Corridor
+6. Illegal Gambling Den
+
+### 5. Urban Decay & Secrets
+1. Derelict Factory Floor
+2. Graffiti-Covered Sewer Entrance
+3. Condemned Tenement Building
+4. Vacant Lot with Rusted Fence
+5. Rooftop Water Tower Hideout
+6. Abandoned Subway Station
+
+### 6. Daily Life Crossroads
+1. Laundromat at 3AM
+2. Parking Garage Stairwell
+3. Hospital Waiting Room
+4. All-Night Diner Booth
+5. Rooftop HVAC Labyrinth
+6. Bus Depot Restroom

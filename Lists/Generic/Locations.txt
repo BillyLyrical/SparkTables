@@ -1,0 +1,49 @@
+====== Locations ======
+
+### 1. Home Spaces
+1. Living Room
+2. Kitchen
+3. Bedroom
+4. Bathroom
+5. Backyard/Garden
+6. Garage
+
+### 2. School/Educational
+1. Classroom
+2. Library
+3. Cafeteria
+4. Gymnasium
+5. Principal’s Office
+6. Schoolyard
+
+### 3. Work/Office
+1. Conference Room
+2. Break Room
+3. Cubicle/Desk
+4. Boss’s Office
+5. Copy Room
+6. Elevator
+
+### 4. Public Places
+1. Park
+2. Shopping Mall
+3. Bus Stop
+4. Train Station
+5. Post Office
+6. Street Corner
+
+### 5. Leisure/Entertainment
+1. Movie Theater
+2. Coffee Shop
+3. Restaurant
+4. Gym
+5. Swimming Pool
+6. Bowling Alley
+
+### 6. Transit/In-Between
+1. Highway/Road
+2. Airport Terminal
+3. Subway/Metro
+4. Parking Lot
+5. Gas Station
+6. Rest Area

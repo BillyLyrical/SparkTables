@@ -1,0 +1,654 @@
+====== Aussie Underbelly ======
+
+A Roleplaying Game about Australian underbelly and crime movies and tv and books.  Underbelly (TV series), Chopper, Mr Inbetween, Animal Kingdom (2010), Blue Heelers, Two Hands (1999), Wolf Creek, The Boys (1998), Romper Stomper, Little Fish, Bad Boy Bubby, Gettin' Square, Kiss or Kill, Samson and Delilah, The Cars That Ate Paris, The Hard Word, Death in Brunswick, Idiot Box, Snowtown, Cedar Boys, Killing Them Softly, Red Hill,  Snowtown, Macbeth (2006),  Razor Eaters, Janus, Wentworth, Blue Murder, Catching Milat, Phoenix, Scout (2021), Australian Crime Stories, Leadbelly: Inside Australia's Underworld, Razor by Larry Writer, My Life Is Murder by Alexa Moore, NCIS: Sydney, Mystery Road, Jack Irish, Deep Water, Rush, City Homicide, Hyde & Seek, Australian Families of Crime, Australian Druglords, Tough Nuts: Australia's Hardest Criminals, Bikie Wars: Brothers in Arms, Fat Tony & Co, Informer 3838...
+
+===== Roles =====
+
+### 1. The Street
+1. Hired muscle
+2. Street-level dealer
+3. Getaway driver
+4. Amateur stick-up kid
+5. Look-out
+6. Debt collector
+
+### 2. The Law
+1. Burned-out detective
+2. Beat-cop
+3. Forensic specialist
+4. Undercover operator
+5. Taskforce lead
+6. Integrity commission investigator
+
+### 3. The Professional
+1. Clean-skin lawyer
+2. Discreet surgeon
+3. Money launderer
+4. Safe-cracker
+5. Professional hitman
+6. Surveillance expert
+
+### 4. The Fringe
+1. Desperate informant
+2. Junkie witness
+3. Tabloid journalist
+4. Ex-con gardener
+5. Nightclub fixer
+6. Bar owner
+
+### 5. The Syndicate
+1. Family patriarch
+2. Enforcer captain
+3. Smuggling coordinator
+4. Bookmaker
+5. Corrupt politician
+6. Outlaw club president
+
+### 6. The Regional
+1. Livestock rustler
+2. Bush mechanic
+3. Small-town sergeant
+4. Rogue roo-shooter
+5. Highway drifter
+6. Rural kingpin
+
+===== Ties =====
+
+### 1. Blood Ties
+1. Estranged sibling
+2. Protective parent
+3. Family black sheep
+4. Only cousin
+5. Adopted kin
+6. Rival heir
+
+### 2. The Job
+1. Cell-mate bond
+2. Former partner
+3. Reliability witness
+4. Shared alibi
+5. Debt-bound apprentice
+6. Disgraced mentor
+
+### 3. Conflict
+1. Unpaid debt
+2. Bitter ex-spouse
+3. Snitch suspicion
+4. Turf rival
+5. Blood feud
+6. Revenge seeker
+
+### 4. Support
+1. Childhood friend
+2. Trusted solicitor
+3. Quiet safe-house
+4. Reliable source
+5. Secret lover
+6. Local priest
+
+### 5. The Law
+1. Handler-informant
+2. Shakedown victim
+3. Corrupt payoff
+4. Hostile witness
+5. Investigating officer
+6. Bail bondsman
+
+### 6. The Past
+1. War veteran bond
+2. Schoolyard bully
+3. Old flame
+4. Forgotten victim
+5. Legacy burden
+6. Accidental accomplice
+
+===== Needs =====
+
+### 1. Greed
+1. Pay off debt
+2. Big score dream
+3. Buy back status
+4. Fund the habit
+5. Secure the retirement
+6. Control the market
+
+### 2. Survival
+1. Clear my name
+2. Stay out inside
+3. Protect the family
+4. Find a hideout
+5. Erase the past
+6. Dodge the hit
+
+### 3. Revenge
+1. Settle old scores
+2. Hunt the snitch
+3. Take their turf
+4. Avenge a mate
+5. Ruin their reputation
+6. Eye for eye
+
+### 4. Respect
+1. Climb the ladder
+2. Earn the patch
+3. Prove them wrong
+4. Rule the block
+5. Build a legacy
+6. Command the room
+
+### 5. Justice
+1. Close the case
+2. Protect the weak
+3. Clean up streets
+4. Expose the truth
+5. Break the cycle
+6. Serve the warrant
+
+### 6. Escape
+1. One last job
+2. Leave the life
+3. Reach the border
+4. Start again fresh
+5. Disappear completely
+6. Witness protection hope
+
+===== Things =====
+
+### 1. The Heat
+1. Sawed-off shotgun
+2. Rusty snub-nose
+3. Stolen service pistol
+4. Sharpened screwdriver
+5. Heavy tire iron
+6. Cricket bat
+
+### 2. The Score
+1. Sports bag cash
+2. Uncut gems
+3. Marked bills
+4. Stolen laptops
+5. Designer watches
+6. Rare coins
+
+### 3. Gear
+1. Police scanner
+2. Disposable burners
+3. Bolt cutters
+4. Balaclava mask
+5. Signal jammer
+6. Zip ties
+
+### 4. Evidence
+1. Bloody shirt
+2. CCTV backup
+3. Ledger of names
+4. Spent casings
+5. Hidden recorder
+6. Encrypted phone
+
+### 5. Vice
+1. Brick of heroin
+2. Bag of ice
+3. Stolen prescription pads
+4. Counterfeit notes
+5. Racing tips
+6. Illicit tobacco
+
+### 6. Relics
+1. War medal
+2. Pawned wedding ring
+3. Prison tattoo kit
+4. Old polaroids
+5. Dead man's keys
+6. Signed confession
+
+===== Places =====
+
+### 1. Urban Grit
+1. Derelict housing commission
+2. Concrete carpark basement
+3. Industrial laundry front
+4. Locked storage unit
+5. Rooftop pigeon coop
+6. Condemned terrace house
+
+### 2. Commercial Fronts
+1. All-night souvlaki shop
+2. Suburban massage parlour
+3. Dusty wrecking yard
+4. Suburban TAB local
+5. Shipping container stacks
+6. Back-alley gym
+
+### 3. High Life
+1. Gold Coast penthouse
+2. Harbour-view apartment
+3. Private casino suite
+4. Gated estate villa
+5. Modernist glass box
+6. Rented luxury yacht
+
+### 4. The Bush
+1. Remote shearer's quarters
+2. Abandoned mining shaft
+3. Hidden forest clearing
+4. Riverside caravan park
+5. Deserted roadside motel
+6. Rusty corrugated shack
+
+### 5. Institutional
+1. Maximum security wing
+2. Public hospital ward
+3. Halfway house room
+4. Police interview suite
+5. Courtroom holding cell
+6. Juvenile detention block
+
+### 6. Working Class
+1. RSL club lounge
+2. Overcrowded fibro cottage
+3. Public park rotunda
+4. Greyhound racing track
+5. Working-man's pub
+6. Train station platform
+
+===== Foes =====
+
+### 1. The Underworld
+1. Meth-head enforcer
+2. Rival gang soldier
+3. Biker patch-member
+4. Debt-collecting thug
+5. Nervous getaway driver
+6. Desperate stick-up man
+
+### 2. The Establishment
+1. Tactical police officer
+2. Plain-clothes detective
+3. Private security guard
+4. Prison riot squad
+5. Integrity commission lawyer
+6. Border force agent
+
+### 3. The Street
+1. Homeless street watcher
+2. Youth gang member
+3. Suburban vigilante
+4. Angry nightclub bouncer
+5. Unpaid street dealer
+6. Shifty pawn shop-clerk
+
+### 4. The Professionals
+1. Corporate cleaner
+2. Hired interstate hitman
+3. Ex-military bodyguard
+4. Forensic accountant
+5. Surveillance team member
+6. Fixer's silent driver
+
+### 5. The Regional
+1. Drunk bush mechanic
+2. Armed livestock thief
+3. Small-town corrupt sergeant
+4. Rogue kangaroo shooter
+5. Hostile opal miner
+6. Territorial truck driver
+
+### 6. The Domestic
+1. Angry ex-partner
+2. Nosy suburban neighbour
+3. Grieving victim's brother
+4. Bitter former associate
+5. Suspicious landlord
+6. Disgraced family member
+
+===== Sides =====
+
+### 1. The Clubs
+1. Outlaw motorcycle chapter
+2. Suburban street gang
+3. Disgraced sporting club
+4. White supremacist cell
+5. Vigilante neighborhood watch
+6. Rogue military unit
+
+### 2. The Syndicates
+1. Italian crime family
+2. Asian triad branch
+3. Eastern European crew
+4. Middle Eastern firm
+5. Interstate drug cartel
+6. Pacific Islander brotherhood
+
+### 3. The State
+1. Major crime squad
+2. State police hierarchy
+3. Federal intelligence agency
+4. Local council cabal
+5. Port authority workers
+6. Prison guard union
+
+### 4. The Professionals
+1. Corrupt legal firm
+2. Shadowy developers group
+3. High-stakes gambling ring
+4. Disorganized robbery crew
+5. Private security firm
+6. Tabloid media outlet
+
+### 5. The Regional
+1. Rural stock thieves
+2. Isolated mining commune
+3. Coastal smuggling ring
+4. Back-country militia
+5. Small-town ruling family
+6. Travelling carnival troupe
+
+### 6. The Fringe
+1. Homeless squat network
+2. Doomsday prepper sect
+3. Student activist group
+4. Underground boxing circuit
+5. Religious cult followers
+6. Displaced refugee community
+
+===== Twists =====
+
+### 1. Betrayal
+1. Partner is snitching
+2. Lover is undercover
+3. Family sells out
+4. Boss orders hit
+5. Mentor framed you
+6. Best mate lied
+
+### 2. The Law
+1. Evidence was planted
+2. Judge is bought
+3. Witness disappears suddenly
+4. Case is dropped
+5. Surveillance was constant
+6. Police are fighting
+
+### 3. Identity
+1. Victim is related
+2. Target is innocent
+3. Killer is child
+4. Stranger is brother
+5. Alias is blown
+6. Enemy is benefactor
+
+### 4. The Score
+1. Money is counterfeit
+2. Bag contains bomb
+3. Drugs are flour
+4. Loot is tracked
+5. Vault is empty
+6. Treasure is cursed
+
+### 5. Revelations
+1. Dead man lives
+2. Debt was paid
+3. Job was distraction
+4. Target is dying
+5. Secret is public
+6. Crime was recorded
+
+### 6. External Force
+1. Rival strikes first
+2. Natural disaster hits
+3. Bystander kills target
+4. Mistaken identity occurs
+5. Vehicle breaks down
+6. Third party watches
+
+===== Rides =====
+
+### 1. The Workhorses
+1. White trade ute
+2. Beat-up panel van
+3. Rusty flatbed truck
+4. Delivery moped
+5. Reliable family sedan
+6. Tow truck
+
+### 2. High Speed
+1. Stolen sports coupe
+2. Japanese drift car
+3. Liter-class superbike
+4. European luxury SUV
+5. Turbocharged hatchback
+6. Muscle car classic
+
+### 3. The Heavy
+1. Armoured cash transport
+2. Prime mover rig
+3. Intercity coach bus
+4. Repossessed garbage truck
+5. Livestock carrier
+6. Ex-military Land Rover
+
+### 4. Marine
+1. Rusty fishing trawler
+2. Sleek speedboat
+3. Luxury motor yacht
+4. Inflatable zodiac
+5. Jet ski
+6. Houseboat hideout
+
+### 5. Low Profile
+1. Commuter train carriage
+2. Faded silver Corolla
+3. Unmarked police sedan
+4. Generic rental car
+5. Battered taxi cab
+6. Mountain bike
+
+### 6. Regional & Rugged
+1. Lifted 4x4 wagon
+2. Dusty farm bike
+3. Bush bash sedan
+4. Single-prop cessna
+5. Quad bike
+6. Stock horse
+
+===== Politics =====
+
+### 1. Hard Politics
+1. Union strike action
+2. Local council graft
+3. Port privatisation scheme
+4. Border security crackdown
+5. Land rights dispute
+6. Police powers expansion
+
+### 2. Street Philosophy
+1. Mateship over law
+2. Blood is everything
+3. Silence is survival
+4. Take what's yours
+5. No tall poppies
+6. Trust no one
+
+### 3. Fashions & Looks
+1. Designer tracksuit sets
+2. Prison-style heavy tattoos
+3. Mullet and moustache
+4. Sharp corporate suit
+5. Hi-vis work gear
+6. Biker leather patches
+
+### 4. Criminal Plots
+1. The inside job
+2. Revenge hit cycle
+3. Cross-border smuggling run
+4. Hostile takeover bid
+5. The long con
+6. Witness silencing campaign
+
+### 5. Social Movements
+1. Anti-gentrification protest
+2. Victim advocacy group
+3. Nationalist fringe rally
+4. Prison reform march
+5. Drug decriminalisation push
+6. Youth justice campaign
+
+### 6. Power Dynamics
+1. The old guard
+2. Hungry young lions
+3. Political puppet master
+4. The silent partner
+5. Disgraced hero's fall
+6. Kingmaker in shadows
+
+===== Vibes =====
+
+### 1. Visual Cues
+1. Flickering fluorescent light
+2. Peeling sun-bleached paint
+3. Overflowing glass ashtray
+4. Grainy security footage
+5. Barbed wire fences
+6. Stained concrete floors
+
+### 2. Auditory Details
+1. Distant siren wail
+2. Constant cicada drone
+3. Rattling window frame
+4. Squealing fan belt
+5. Muffled pub shouting
+6. Heavy boots crunching
+
+### 3. Tactile Textures
+1. Sticky bar counter
+2. Rough corrugated iron
+3. Greasy engine parts
+4. Dust-choked air
+5. Cold steel bars
+6. Humid coastal salt
+
+### 4. Olfactory Notes
+1. Stale beer smell
+2. Burnt rubber scent
+3. Cheap cigarette smoke
+4. Brackish mangrove mud
+5. Hot diesel fumes
+6. Deep fryer oil
+
+### 5. Urban Decay
+1. Tagged brick walls
+2. Broken bottle shards
+3. Discarded betting slips
+4. Rusted shopping trolley
+5. Faded "Wanted" poster
+6. Weeds through asphalt
+
+### 6. Small Luxuries
+1. Cold tinnie sweat
+2. Gold sovereign ring
+3. Thick wool rug
+4. Polished timber bar
+5. Crisp hundred-note
+6. New leather scent
+
+===== Events =====
+
+### 1. Natural Disasters
+1. Uncontrollable bushfire front
+2. Record-breaking flash flood
+3. Severe cyclone warning
+4. Prolonged regional drought
+5. Coastal erosion collapse
+6. Freak dust storm
+
+### 2. Civil Unrest
+1. Port city riots
+2. Massive union strike
+3. Anti-corruption protest march
+4. Racial tension flashpoint
+5. Public housing blockade
+6. Airport security shutdown
+
+### 3. Crime Waves
+1. Brazen daylight heist
+2. Serial killer manhunt
+3. Gangland war escalation
+4. Massive drug bust
+5. Prison riot breakout
+6. Cyber-attack blackouts
+
+### 4. Political Shockwaves
+1. Premier resigns suddenly
+2. Royal Commission launched
+3. Scandalous leaked recordings
+4. Border closure enacted
+5. Infrastructure project collapse
+6. Sudden election call
+
+### 5. Economic Fallout
+1. Local factory closure
+2. Property market crash
+3. Major bank collapse
+4. Port strike shortage
+5. Cost-of-living crisis
+6. Mining town ghost-out
+
+### 6. Public Health
+1. Contaminated water supply
+2. Illegal dump fire
+3. Toxic spill evacuation
+4. Suburban needle spike
+5. Localised fever outbreak
+6. Heatwave mortality spike
+
+===== Plot =====
+
+### 1. The Setup (The Hook)
+1. [PROTAGONIST] owes [DEBT] to [FACTION].
+2. [LOW-LEVEL-CRIMINAL] discovers [SCORE] at [LOCATION].
+3. [PROFESSIONAL] is recruited by [FIXER] for [JOB].
+4. [LAW-ENFORCEMENT] receives [TIP-OFF] regarding [CRIMINAL-ACTIVITY].
+5. [OUTSIDER] arrives in [TOWN] seeking [REVENGE].
+6. [FACTION-LEADER] declares [WAR] against [RIVAL-GANG].
+
+### 2. The Plan (The Escalation)
+1. [PROTAGONIST] assembles [CREW] to target [MACGUFFIN].
+2. [CHARACTER] stakes out [HIDEOUT] using [SURVEILLANCE-GEAR].
+3. [RIVAL-FACTION] threatens [LOVED-ONE] to ensure [COOPERATION].
+4. [DIRTY-COP] provides [INSIDE-INFO] for [BRIBES].
+5. [PROTAGONIST] acquires [WEAPON/TOOL] from [BLACK-MARKET-CONTACT].
+6. [FACTION] holds [MEETING] to discuss [TERRITORY-DISPUTE].
+
+### 3. The Job (The Execution)
+1. [CREW] infiltrates [LOCATION] during [MAJOR-EVENT].
+2. [HEIST] goes south when [SECURITY-MEASURE] is triggered.
+3. [PROTAGONIST] executes [HIT] on [TARGET] at [PUBLIC-PLACE].
+4. [POLICE-FORCE] raids [HIDEOUT] searching for [EVIDENCE].
+5. [CHARACTER] attempts [SMUGGLING-RUN] across [BORDER/STATE-LINE].
+6. [CON-ARTIST] manipulates [VICTIM] into signing over [ASSET].
+
+### 4. The Twist (The Complication)
+1. [TRUSTED-ALLY] betrays [PROTAGONIST] for [BETTER-OFFER].
+2. [SCORE] turns out to be [FAKE/TRACKED].
+3. [SECRET-INFORMANT] reveals [TRUE-IDENTITY] to [UNDERWORLD-BOSS].
+4. [EXTERNAL-FORCE] interrupts [CRIME] at [CRITICAL-MOMENT].
+5. [CHARACTER] discovers [TARGET] is actually [INNOCENT/RELATIVE].
+6. [EVIDENCE] of [PAST-CRIME] surfaces, threatening [REPUTATION].
+
+### 5. The Fallout (The Chaos)
+1. [FACTION] launches [RETALIATION] against [PROTAGONIST'S-HOME].
+2. [CHARACTER] flees [LOCATION] in [VEHICLE] with [POLICE] in pursuit.
+3. [GANG-WAR] erupts in [STREETS], causing [CIVIL-UNREST].
+4. [PROTAGONIST] is forced to hide in [REMOTE-LOCATION].
+5. [WITNESS] is silenced by [ENFORCER] before [TRIAL].
+6. [LOVED-ONE] is caught in [CROSSFIRE] during [SHOOTOUT].
+
+### 6. The End (The Resolution)
+1. [PROTAGONIST] sacrifices [FREEDOM] to save [LOVED-ONE].
+2. [CHARACTER] disappears with [SCORE] to [START-AGAIN].
+3. [LAW-ENFORCEMENT] finally arrests [KINGPIN] using [PLANTED-EVIDENCE].
+4. [RIVAL-LEADERS] reach [BLOODY-STALEMATE] over [TERRITORY].
+5. [CHARACTER] dies in [VIOLENT-CONFRONTATION] at [STORY-LOCATION].
+6. [PROTAGONIST] settles [DEBT] but loses [MORAL-COMPASS].
+

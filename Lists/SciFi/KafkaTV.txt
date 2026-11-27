@@ -1,0 +1,806 @@
+====== KafkaTV ======
+
+if Franz Kafka wrote a cheesy  80's Primetime TV science fiction series, ripping off the Star Wars, Alien, Megaforce Outland, Battle Beyond the Stars, Spacehunter: Adventures in the Forbidden Zone, Battlestar Galactica and Starship Troopers tropes and movies.  
+
+=== ROLES ===
+
+1. Paperwork Warriors  
+1. Compliance Officer  
+2. Form 7B Specialist  
+3. Red Tape Enforcer  
+4. Audit Drone Pilot  
+5. Permit Expediter  
+6. Filing Cabinet Sentinel  
+
+2. Space Operatics  
+1. Rogue Captain  
+2. Alien Princess  
+3. Musclebound Merc  
+4. Robot Sidekick  
+5. Psychic Teen  
+6. Disgraced General  
+
+3. Office Weirdos  
+1. Coffee Machine Prophet  
+2. Fax Ghost  
+3. Mime Linguist  
+4. Breakroom Philosopher  
+5. Vending Machine Oracle  
+6. Elevator Shaman  
+
+4. Men in Black Suits  
+1. Galactic Inspector  
+2. Protocol Assassin  
+3. Morale Enforcement  
+4. Dress Code Sniper  
+5. Loyalty Auditor  
+6. HR Terminator  
+
+5. Misfits & Mutants  
+1. Telekinetic Intern  
+2. Sentient Spreadsheet  
+3. Mutant Janitor  
+4. Clone Receptionist  
+5. Dreaming Security Bot  
+6. Filing Error Entity  
+
+6. Tragic Icons  
+1. Fallen Hero  
+2. Cursed Navigator  
+3. Guilty Scientist  
+4. Exiled Poet  
+5. Amnesiac Pilot  
+6. Doomed Diplomat  
+
+=== TIES ===
+
+1. Bureaucratic Bonds  
+1. Shared Desk  
+2. Joint Audit  
+3. Co-Signed Form  
+4. Lunch Break Pact  
+5. Vacation Swap  
+6. Parking Spot Rivalry  
+
+2. Cosmic Kinship  
+1. Star-Crossed Lovers  
+2. Clone Siblings  
+3. Alien Foster Parent  
+4. Robot Godparent  
+5. Shared Dream Link  
+6. Nebula Soulmates  
+
+3. Office Betrayals  
+1. Stolen Promotion  
+2. Leaked Memo  
+3. Sabotaged Printer  
+4. Fake Sick Day  
+5. Coffee Theft  
+6. Credit Stealer  
+
+4. Secret Alliances  
+1. Breakroom Resistance  
+2. Fax Line Network  
+3. Supply Closet Pact  
+4. Elevator Conspiracy  
+5. Lunch Cart Spies  
+6. Printer Jam Signal  
+
+5. Existential Links  
+1. Shared Delusion  
+2. Mirror Identity  
+3. Nameless Recognition  
+4. Form Without Purpose  
+5. Unfiled Memory  
+6. Lost Case Number  
+
+6. Tragic Loyalties  
+1. Last Honest Clerk  
+2. Faithful Android  
+3. Doomed Best Friend  
+4. Ghost Co-Worker  
+5. Forgotten Partner  
+6. Unrequited Supervisor  
+
+=== NEEDS ===
+
+1. Compliance  
+1. File Form 7B  
+2. Pass Audit  
+3. Renew Security Clearance  
+4. Submit Expense Report  
+5. Attain Desk Level 3  
+6. Complete Mandatory Fun  
+
+2. Escape  
+1. Flee Department 13  
+2. Delete Personnel File  
+3. Cross Sector Border  
+4. Erase Identity Code  
+5. Lose Tracking Chip  
+6. Burn the Mainframe  
+
+3. Truth  
+1. Find Original Form  
+2. Decode Red Stamp  
+3. Locate Missing File  
+4. Reveal True Name  
+5. Expose False Directive  
+6. Access Basement Archives  
+
+4. Redemption  
+1. Undo Paperwork Error  
+2. Restore Deleted Friend  
+3. Reclaim Stolen Rank  
+4. Apologize to Robot  
+5. Pay Moral Debt  
+6. Fix Cosmic Invoice  
+
+5. Power  
+1. Control Copy Room  
+2. Rewrite Galactic Code  
+3. Seize Stapler Throne  
+4. Command Paper Shredder  
+5. Hack Payroll System  
+6. Own the Water Cooler  
+
+6. Meaning  
+1. Understand Directive X  
+2. Find Purpose Clause  
+3. Locate Lost Memo  
+4. Witness Real Sky  
+5. Touch Unfiled Object  
+6. Speak Without Script  
+
+=== THINGS ===
+
+1. Office Artifacts  
+1. Red Stapler  
+2. Carbon Paper  
+3. Outbox Tray  
+4. Desk Nameplate  
+5. Pencil Sharpener  
+6. In/Out Sign  
+
+2. Sci-Fi Props  
+1. Laser Badge  
+2. Hologram Tie  
+3. Mood Ring Scanner  
+4. Synth-Guitar Blaster  
+5. Neon Shoulder Pad  
+6. Glowing Clipboard  
+
+3. Forbidden Tech  
+1. Unapproved Printer  
+2. Sentient Fax  
+3. Dream Recorder  
+4. Emotion Eraser  
+5. Memory Hole Key  
+6. Reality Stapler  
+
+4. Personal Effects  
+1. Family Photo (Blurry)  
+2. Lunchbox Sticker  
+3. Wristwatch (Stopped)  
+4. Coffee Mug (Cracked)  
+5. Name Tag (Peeling)  
+6. Spare Uniform  
+
+5. Bureaucratic Weapons  
+1. Paper Cut Razor  
+2. Staple Grenade  
+3. Toner Bomb  
+4. Clipboard Shield  
+5. Rubber Stamp Pistol  
+6. Folder Shuriken  
+
+6. Cosmic Relics  
+1. Void Paperweight  
+2. Star Chart Notepad  
+3. Nebula Coffee Stain  
+4. Black Hole Post-It  
+5. Galaxy Paperclip  
+6. Infinite Inbox  
+
+=== PLACES ===
+
+1. Office Hells  
+1. Cubicle Maze  
+2. Breakroom Limbo  
+3. Copy Room Void  
+4. Elevator Between Floors  
+5. Server Closet  
+6. HR Interrogation Booth  
+
+2. Cosmic Zones  
+1. Neon Wasteland  
+2. Plastic Jungle  
+3. Chrome Desert  
+4. Foggy Spaceport  
+5. Glitter Asteroid  
+6. Disco Nebula  
+
+3. Authority Sites  
+1. Central Directive Tower  
+2. Compliance Citadel  
+3. Audit Fortress  
+4. Permit Palace  
+5. Morale Ministry  
+6. Dress Code Dome  
+
+4. Hidden Spaces  
+1. Basement Archives  
+2. Unused Conference Room  
+3. Janitor’s Closet  
+4. Vending Machine Tunnel  
+5. Forgotten Loading Dock  
+6. Ceiling Panel World  
+
+5. Ruins  
+1. Abandoned Set  
+2. Prop Warehouse  
+3. Crumbling Backdrop  
+4. Fake Rock Pile  
+5. Burnt-Out Holodeck  
+6. Derelict Soundstage  
+
+6. Limbo Realms  
+1. Waiting Room Eternity  
+2. On Hold Void  
+3. Transfer Call Hell  
+4. Voicemail Purgatory  
+5. Hold Music Dimension  
+6. “Your Call Is Important” Loop  
+
+=== FOES ===
+
+1. Bureaucratic Horrors  
+1. Middle Manager  
+2. Compliance Drone  
+3. Paperwork Golem  
+4. Fax Demon  
+5. TPS Report Specter  
+6. Dress Code Wraith  
+
+2. Cosmic Bads  
+1. Evil Overlord (Tired)  
+2. Mutant Accountant  
+3. Robot Enforcer  
+4. Psychic Auditor  
+5. Clone Supervisor  
+6. Alien HR Rep  
+
+3. Office Terrors  
+1. Karen from Accounting  
+2. Breakroom Gossip  
+3. Passive-Aggressive Memo  
+4. Mandatory Team Builder  
+5. Performance Review Ghost  
+6. Coffee Thief  
+
+4. System Agents  
+1. Loyalty Inspector  
+2. Morale Drone  
+3. Uniform Enforcer  
+4. Punctuality Sniper  
+5. Desk Alignment Monitor  
+6. Break Timer  
+
+5. Forgotten Things  
+1. Lost Intern  
+2. Unread Memo  
+3. Unanswered Email  
+4. Unfiled Trauma  
+5. Deleted Character  
+6. Unused Prop Monster  
+
+6. The System Itself  
+1. Endless Queue  
+2. Circular Directive  
+3. Missing Form  
+4. Contradictory Order  
+5. Unreachable Extension  
+6. Infinite Hold  
+
+=== SIDES ===
+
+1. Galactic Bureaucracy  
+1. Central Compliance  
+2. Department 13  
+3. Permit & Licensing  
+4. Morale Enforcement  
+5. Dress Code Division  
+6. Audit & Punishment  
+
+2. Rebel Factions  
+1. Breakroom Resistance  
+2. Fax Line Freedom  
+3. Lunch Cart Uprising  
+4. Copy Room Collective  
+5. Off-the-Clock Rebels  
+6. Unapproved Creativity Guild  
+
+3. Cosmic Powers  
+1. Empire of Paper  
+2. Consortium of Forms  
+3. Syndicate of Stamps  
+4. League of Name Tags  
+5. Union of Desk Chairs  
+6. Order of the Stapler  
+
+4. Forgotten Groups  
+1. Deleted Characters  
+2. Unused Extras  
+3. Prop Department Ghosts  
+4. Background Actor Guild  
+5. Cut Scene Survivors  
+6. Bloopers Brotherhood  
+
+5. Ideological Blocs  
+1. Mandatory Fun Party  
+2. Efficiency Purists  
+3. Neon Traditionalists  
+4. Synthwave Loyalists  
+5. Shoulder Pad Supremacists  
+6. Glitter Is Truth  
+
+6. Existential Movements  
+1. Seekers of Form 0  
+2. Believers in Real Sky  
+3. Touchers of Paper  
+4. Speakers Without Script  
+5. Unfiled Collective  
+6. Nameless Fellowship  
+
+=== TWISTS ===
+
+1. Identity Crises  
+1. Hero is Clerk  
+2. Foe is Future Self  
+3. Ally is Deleted File  
+4. Robot is Hero  
+5. Name is Assigned  
+6. Rank is Illusion  
+
+2. Bureaucratic Horrors  
+1. Galaxy Runs on Forms  
+2. War is Budget Cuts  
+3. Peace Requires Approval  
+4. Love Needs Permit  
+5. Death is Unfiled  
+6. Birth is Pending  
+
+3. Cosmic Absurdities  
+1. Stars are Desk Lamps  
+2. Space is Cubicle  
+3. Aliens are HR  
+4. Black Hole is Inbox  
+5. Time is Break Schedule  
+6. Reality is Draft Copy  
+
+4. System Betrayals  
+1. Rebellion is Approved  
+2. Escape is Procedure  
+3. Truth is Classified  
+4. Heroism is Overtime  
+5. Friendship is Unprofessional  
+6. Hope is Unsanctioned  
+
+5. Forgotten Truths  
+1. Original Script Lost  
+2. Actors Don’t Know  
+3. Set Is Whole World  
+4. Audience Is Watching  
+5. Show Never Ended  
+6. Finale Was Canceled  
+
+6. Existential Shifts  
+1. Directive X Is Blank  
+2. Form 0 Doesn’t Exist  
+3. Real Sky Is Myth  
+4. Touching Is Forbidden  
+5. Speaking Is Unauthorized  
+6. You Were Never Hired  
+
+=== RIDES ===
+
+1. Corporate Transports  
+1. Compliance Cruiser  
+2. Audit Skiff  
+3. Permit Patrol  
+4. Morale Hovercar  
+5. Dress Code Speeder  
+6. Desk Drone  
+
+2. Hero Vehicles  
+1. Rogue Starfighter  
+2. Princess’s Escape Pod  
+3. Mercenary Hoverbike  
+4. Robot’s Junk Rig  
+5. Psychic Teen’s Skateboard  
+6. General’s War Barge  
+
+3. Office Mobiles  
+1. Coffee Cart  
+2. Supply Trolley  
+3. Mail Robot  
+4. Janitor’s Mop Cycle  
+5. Breakroom Shuttle  
+6. Elevator Pod  
+
+4. Cosmic Cruisers  
+1. Neon Corvette  
+2. Chrome Duster  
+3. Glitter Freighter  
+4. Plastic Dune Buggy  
+5. Synthwave Speeder  
+6. Shoulder Pad Yacht  
+
+5. Forgotten Rides  
+1. Prop Car (Wheels Fall Off)  
+2. Unused Mech Suit  
+3. Bloopers Buggy  
+4. Deleted Scene Speeder  
+5. Background Transport  
+6. Fake Explosion Rig  
+
+6. Absurd Mounts  
+1. Sentient Filing Cabinet  
+2. Paper Airplane (Giant)  
+3. Stapler Steed  
+4. Coffee Stain Skiff  
+5. Fax Machine Beast  
+6. Void Desk Chair  
+
+=== POLITICS ===
+
+1. Bureaucratic Power  
+1. Form Supremacy  
+2. Red Tape Purity  
+3. Desk Hierarchy  
+4. Uniform Mandates  
+5. Break Schedule Law  
+6. TPS Report Theocracy  
+
+2. Corporate Ideals  
+1. Mandatory Fun  
+2. Efficiency Over Life  
+3. Neon is Truth  
+4. Shoulder Pads = Power  
+5. Glitter = Loyalty  
+6. Synth Guitar Justice  
+
+3. Resistance Doctrines  
+1. Unauthorized Creativity  
+2. Off-the-Clock Freedom  
+3. Real Sky Belief  
+4. Paper Over Screen  
+5. Speaking Without Script  
+6. Touching Is Human  
+
+4. Cosmic Agendas  
+1. Galaxy Filing Project  
+2. Universal Compliance  
+3. Star System Audits  
+4. Nebula Permitting  
+5. Black Hole Archiving  
+6. Infinite Inbox Doctrine  
+
+5. Forgotten Causes  
+1. Restore Deleted Scenes  
+2. Rehire Background Actors  
+3. Fix Prop Continuity  
+4. Un-Cancel the Show  
+5. Find Original Ending  
+6. Remember the Bloopers  
+
+6. Existential Movements  
+1. Seek Form 0  
+2. Witness Real Sky  
+3. Touch Unfiled Object  
+4. Speak Namelessly  
+5. Live Off Script  
+6. Die Unapproved  
+
+=== VIBES ===
+
+1. Sound  
+1. Hold Music  
+2. Printer Whir  
+3. Synth Guitar Solo  
+4. Fax Screech  
+5. Elevator Ding  
+6. Coffee Machine Gurgle  
+
+2. Light  
+1. Fluorescent Hum  
+2. Neon Glow  
+3. Desk Lamp Halo  
+4. Glitter Flash  
+5. CRT Screen Flicker  
+6. Emergency Exit Sign  
+
+3. Smell  
+1. Toner Fumes  
+2. Burnt Coffee  
+3. New Plastic  
+4. Old Paper  
+5. Synthetic Leather  
+6. Ozone Zap  
+
+4. Texture  
+1. Sticky Keys  
+2. Cracked Vinyl  
+3. Fuzzy Shoulder Pads  
+4. Cold Chrome  
+5. Warped Plastic  
+6. Dusty Paper  
+
+5. Weather  
+1. Static Storm  
+2. Neon Rain  
+3. Paper Blizzard  
+4. Glitter Fog  
+5. Fax Signal Interference  
+6. Hold Music Drizzle  
+
+6. Details  
+1. Peeling Nametag  
+2. Bent Staple  
+3. Coffee Ring Stain  
+4. Flickering Bulb  
+5. Missing Keyboard Key  
+6. “Out to Lunch” Sign  
+
+=== EVENTS ===
+
+1. Bureaucratic Disasters  
+1. Form 7B Recall  
+2. Audit Apocalypse  
+3. Dress Code Revolt  
+4. Breakroom Lockdown  
+5. TPS Report Shortage  
+6. Morale Collapse  
+
+2. Cosmic Crises  
+1. Neon Star Dies  
+2. Plastic Jungle Burns  
+3. Chrome Desert Quakes  
+4. Glitter Nebula Implodes  
+5. Synth Guitar Silence  
+6. Shoulder Pads Melt  
+
+3. System Failures  
+1. Mainframe Glitch  
+2. Elevator Stuck Forever  
+3. Fax Line Bleeds  
+4. Coffee Machine Revolts  
+5. Copy Room Eats Clerk  
+6. Inbox Overflows Reality  
+
+4. Forgotten Awakenings  
+1. Deleted Character Returns  
+2. Unused Prop Attacks  
+3. Bloopers Come Alive  
+4. Background Actors Rebel  
+5. Cut Scene Restored  
+6. Original Script Found  
+
+5. Existential Shifts  
+1. Real Sky Appears  
+2. Form 0 Revealed (Blank)  
+3. Touching Legalized  
+4. Speaking Unscripted Allowed  
+5. Namelessness Spreads  
+6. Show Cancellation Reversed  
+
+6. Tragic Climaxes  
+1. Hero Files Final Form  
+2. Robot Gains Soul, Denied  
+3. Princess Chooses Duty  
+4. Mercenary Dies Offscreen  
+5. General’s Last Report  
+6. Psychic Teen’s Silence  
+
+=== SPACESHIPS ===
+
+1. Corporate Fleet  
+1. Compliance Cruiser  
+2. Audit Skiff  
+3. Permit Patrol  
+4. Morale Freighter  
+5. Dress Code Corvette  
+6. TPS Report Yacht  
+
+2. Heroic Vessels  
+1. Rogue Starhopper  
+2. Princess’s Escape Pod  
+3. Mercenary War Barge  
+4. Robot’s Junk Rig  
+5. Psychic Teen’s Dreamship  
+6. General’s Last Hope  
+
+3. Forgotten Models  
+1. Prop Department Cruiser  
+2. Unused B-Plot Ship  
+3. Background Transport  
+4. Canceled Show Flagship  
+5. Bloopers Barge  
+6. Off-Brand X-Wing  
+
+4. Office In Space  
+1. Flying Cubicle  
+2. Breakroom Orbiter  
+3. Fax Satellite  
+4. Coffee Cart Cruiser  
+5. Elevator Shuttle  
+6. Filing Cabinet Frigate  
+
+5. Cosmic Kitsch  
+1. Neon Corvette  
+2. Glitter Freighter  
+3. Shoulder Pad Destroyer  
+4. Synthwave Corvette  
+5. Chrome Duster  
+6. Plastic Jungle Skiff  
+
+6. Bureaucratic Nightmares  
+1. Endless Queue Vessel  
+2. Circular Directive Ship  
+3. Missing Form Barge  
+4. Hold Music Cruiser  
+5. Infinite Inbox Dreadnought  
+6. Unreachable Extension Pod  
+
+=== PLANETS ===
+
+1. Administrative Worlds  
+1. Form 7B Prime  
+2. Audit-9  
+3. Permitopia  
+4. Morale-4  
+5. Dress Code Delta  
+6. TPS Terra  
+
+2. 80s Sci-Fi Sets  
+1. Neon Wasteworld  
+2. Plastic Jungle Planet  
+3. Chrome Desert  
+4. Glitter Asteroid Belt  
+5. Synthwave Moon  
+6. Shoulder Pad Mesa  
+
+3. Forgotten Locations  
+1. Deleted Scene World  
+2. Unused Backdrop Planet  
+3. Bloopers Asteroid  
+4. Background Actor Colony  
+5. Prop Warehouse Moon  
+6. Canceled Show Earth  
+
+4. Office Analogues  
+1. Cubicle Continuum  
+2. Breakroom Nebula  
+3. Copy Room Expanse  
+4. Server Closet Moon  
+5. Elevator Shaft World  
+6. Vending Machine Ring  
+
+5. Cosmic Absurdities  
+1. Real Sky Mirage  
+2. Touch Forbidden Zone  
+3. Nameless Expanse  
+4. Unscripted Wastes  
+5. Infinite Hold Dimension  
+6. Draft Copy Planet  
+
+6. Bureaucratic Hells  
+1. Pending Approval World  
+2. Contradictory Directive  
+3. Lost File Orbit  
+4. Circular Logic Sphere  
+5. Unreachable Department  
+6. Mandatory Fun Prison  
+
+=== ALIENS ===
+
+1. Corporate Entities  
+1. Compliance Drone  
+2. Audit Specter  
+3. Permit Golem  
+4. Morale Wraith  
+5. Dress Code Phantom  
+6. TPS Report Sprite  
+
+2. 80s Tropes  
+1. Evil Overlord (Tired)  
+2. Mutant Accountant  
+3. Robot Sidekick  
+4. Psychic Teen  
+5. Alien Princess  
+6. Clone Supervisor  
+
+3. Office Lifeforms  
+1. Coffee Machine Prophet  
+2. Fax Demon  
+3. Mime Linguist  
+4. Breakroom Poltergeist  
+5. Vending Machine Oracle  
+6. Elevator Shaman  
+
+4. Forgotten Beings  
+1. Deleted Character  
+2. Unused Extra  
+3. Prop Monster  
+4. Background Actor Ghost  
+5. Bloopers Entity  
+6. Cut Scene Spirit  
+
+5. Cosmic Absurdities  
+1. Form Without Purpose  
+2. Nameless Recognition  
+3. Unfiled Memory  
+4. Lost Case Number  
+5. Void Paperweight  
+6. Infinite Inbox Spirit  
+
+6. Existential Horrors  
+1. Directive X Entity  
+2. Real Sky Witness  
+3. Touch Forbidden One  
+4. Unscripted Speaker  
+5. Nameless Fellowship  
+6. Draft Copy Ghost  
+
+=== PLOT ===
+
+1. Setup  
+1. [HERO] receives [MISSION] via [MEMO] from [BOSS].  
+2. [HERO]’s [THING] is flagged for [AUDIT] at [PLACE].  
+3. [HERO] witnesses [EVENT] that violates [DIRECTIVE].  
+4. [ALLY] gives [HERO] unapproved [THING] before vanishing.  
+5. [HERO] is assigned to [QUEST] by [DEPARTMENT].  
+6. [HERO] finds [SECRET] hidden in [FILING CABINET].  
+
+2. Complication  
+1. [HERO]’s [RIDE] fails emissions test by [FOE].  
+2. [ALLY] is revealed as [AUDITOR] from [SIDE].  
+3. [HERO] is written up for [INFRACTION] at [PLACE].  
+4. [MISSION] requires [THING] locked in [BASEMENT].  
+5. [HERO]’s [TIE] is reassigned to [RIVAL DEPARTMENT].  
+6. [HERO]’s Form 7B is lost in [INBOX VOID].  
+
+3. Turning Point  
+1. [HERO] uncovers [TWIST]: [GALAXY] is [OFFICE].  
+2. [HERO] must choose: file [FORM] or save [TIE].  
+3. [RIDE] is impounded for [DRESS CODE VIOLATION].  
+4. [HERO] allies with [MUTANT JANITOR] against [BOSS].  
+5. [HERO] learns [FOE] is [FUTURE SELF] from [FORM].  
+6. [HERO]’s [THING] reveals [DIRECTIVE X] is blank.  
+
+4. Crisis  
+1. [HERO] is sent to [HR INTERROGATION] by [SIDE].  
+2. [ALLY] sacrifices self to jam [FAX MACHINE].  
+3. [TIE] is deleted from [PERSONNEL FILE].  
+4. [MISSION] is a trap to file [FORM 0].  
+5. [HERO]’s desk is reassigned to [RIVAL].  
+6. [HERO]’s name is [REDACTED] from all records.  
+
+5. Climax  
+1. [HERO] races [FOE] through [CUBICLE MAZE] for [THING].  
+2. [HERO] crashes [RIDE] into [MAINFRAME] to stop [AUDIT].  
+3. [HERO] confronts [BOSS] in [BREAKROOM LIMBO].  
+4. [HERO] uses [RED STAPLER] to seal [VOID].  
+5. [HERO] sacrifices [RIDE] to restore [TIE]’s file.  
+6. [HERO] broadcasts truth via [FAX LINE], defying [SYSTEM].  
+
+6. Aftermath  
+1. [HERO] is promoted to [DESK LEVEL 0].  
+2. [GALAXY] pretends nothing happened.  
+3. [HERO]’s [THING] is filed under [UNKNOWN].  
+4. [HERO] becomes legend in [BREAKROOM].  
+5. [RIDE] rusts in [PARKING VOID] as monument.  
+6. [HERO]’s [TIE] is reassigned—cycle continues.  
+
+
+

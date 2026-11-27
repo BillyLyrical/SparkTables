@@ -1,0 +1,653 @@
+====== Starpunk ======
+
+SF urban youth culture, hover boards, starpunks
+
+===== Roles =====
+
+### 1. Hoverboard Savants
+1. Flow Rider – Graceful, acrobatic hoverboard dancer
+2. Speed Demon – Reckless racer, always chasing the next thrill
+3. Tech Junkie – Mods boards with illegal boosters and AI cores
+4. Echo Drifter – Leaves holographic trails as they ride
+5. Slum Surfer – Masters rough terrain, rides where others won’t
+6. Phantom Boarder – A ghostly legend who rides at midnight
+
+### 2. Starpunk Rebels
+1. Neon Ronin – Ex-corp enforcer turned anti-establishment rogue
+2. Glitch Witch – Hacks reality with glitch-art and AR graffiti
+3. Void Diver – Wears a thrift-space suit, dreams of off-world escape
+4. Riot Bard – Spits augmented reality protest poetry
+5. Junk Baron – King/Queen of the scrap trade, builds weapons from trash
+6. Phantom Frequency – Pirate radio host who broadcasts revolution
+
+### 3. Street Hustlers
+1. Data Coyote – Smuggles black-market neural chips
+2. Fade Dealer – Sells temporary identity rewrites
+3. Bubblegum Spy – Poses as a harmless trendster, gathers intel
+4. Luxe Forger – Crafts fake designer cyberwear
+5. Racket Kid – Runs underground game rings and drone fights
+6. Ghost Account – A hacker who doesn’t exist in any system
+
+### 4. Neon Mystics
+1. Glow Seer – Reads fortunes in augmented reality static
+2. Synth Shaman – Believes in the spirit of the city’s AI
+3. Drip Cultist – Worships the aesthetic of liquid light
+4. Static Monk – Seeks enlightenment in corrupted data streams
+5. Echo Priest – Communicates with digital ghosts of the past
+6. Chroma Oracle – Sees the future in color gradients
+
+### 5. Cyber Gladiators
+1. Aug Brawler – Street fighter with illegal muscle grafts
+2. Flickblade Duelist – Fights with monofilament-edged style
+3. Hardwire Berserker – Overclocks their nervous system for combat
+4. Pulse Boxer – Gloves that emit shockwaves with every punch
+5. Neon Samurai – Wields a plasma-edged katana
+6. Zero-G Grappler – Trained in anti-gravity martial arts
+
+### 6. Fringe Dreamers
+1. Off-Grid Ghost – Lives entirely outside the system
+2. Wannabe Starfarer – Wears a homemade spacesuit, waits for a ship
+3. Lost Cartoon – Thinks they’re a character from an old anime
+4. Echo Romantic – Falls in love with holograms
+5. Neon Hermit – Obsessively collects retro tech
+6. The Last Rocker – Still believes in analog guitars in a synth world
+
+===== Ties =====
+
+### 1. Hover Crew Dynamics
+1. Ride or Die – Would take a lethal spill for each other
+2. Rival Turned Ally – Used to race against, now share a board
+3. Ghost Mentor – Taught you to ride, now just a flickering AR echo
+4. The Debt – Saved your life; now they call the shots
+5. The Betrayal – Stole your custom mods and vanished
+6. The Newblood – A rookie you’re reluctantly training
+
+### 2. Starpunk Loyalties
+1. Glitch Siblings – Grew up hacking the same dead net-café
+2. The Burned Contact – Got too close, now they’re a corp drone
+3. The Phantom Funder – Mysterious backer with unknown motives
+4. The Ideologue – Believes in the cause harder than you ever could
+5. The Defector – Walked away from a rival gang for you
+6. The Ghosted – One day they just stopped answering pings
+
+### 3. Street Hustle Ties
+1. The Silent Partner – Takes a cut, never shows their face
+2. The Backup – Always has your alibi, for a price
+3. The Mark Who Knew Too Much – Should’ve scammed someone else
+4. The Fixer – Gets you what you need, no questions – but many fees
+5. The Unpaid Debt – One favor left hanging, and they’re calling it in
+6. The Rival Grifter – Always one step ahead—or behind
+
+### 4. Neon Family
+1. The Den Mother – Runs an illegal loft-space for drifters
+2. The Lost Sibling – Ran off to the orbital stations, sends vague messages
+3. The Ex-Lover – Still shares your data-cloud out of habit
+4. The Adopted – A stray kid the crew collectively keeps alive
+5. The Ghost Kin – A family member’s digital echo in the city’s mainframe
+6. The Estranged – Left for the corpo zones; pretends not to know you
+
+### 5. Rivalries & Grudges
+1. The Board Thief – Stole your prototype hover rig and flaunts it
+2. The Turncoat – Switched sides mid-fight, left you bleeding
+3. The Corp Pet – Sold out the scene for a cushy job
+4. The Legend – You’ll never be as good as them, and it burns
+5. The Unfinished Duel – A race, fight, or hack battle with no clear winner
+6. The Silent War – No direct conflict, just a slow sabotage game
+
+### 6. Fringe Connections
+1. The Glitch Twin – A stranger who shares your face in AR mirrors
+2. The Echo – A voice on pirate radio that feels like it knows you
+3. The Phantom Favor – Helped you once, vanished, left a cryptic tag
+4. The Data Ghost – An AI that thinks it’s your dead friend
+5. The Unwilling Ally – Forced to work together, might actually like it
+6. The Forgotten – You swear you’ve met before, but they don’t remember
+
+===== Needs =====
+
+### 1. Hoverboard Dreams
+1. The Perfect Line – To carve an untouchable path through the city’s skyline
+2. Outrun the Past – Ride fast enough to leave old ghosts behind
+3. Beat the Unbeatable – To defeat the legendary racer no one can touch
+4. Build the Ultimate Board – Custom rig with black-market tech and no limits
+5. Escape Gravity – Modify your board to fly beyond the city’s reach
+6. Die Famous – Crash in a blaze of glory, immortalized in AR graffiti
+
+### 2. Starpunk Rebellion
+1. Burn the Corp Towers – Sabotage the megacorp that owns your district
+2. Free the Grid – Hack and release all locked data to the public
+3. Become a Myth – Turn yourself into an untraceable digital ghost
+4. Find the Lost Signal – Track the source of the cryptic broadcasts
+5. Start the Ultimate Crew – Gather the best hackers, riders, and rebels
+6. Survive Betrayal – Outlast the ones who sold you out
+
+### 3. Street Hustle Grind
+1. The Big Score – One last job to buy your way off-world
+2. Own the Block – Control the underground trade in your district
+3. Outsmart the Fixer – Beat the middleman at their own game
+4. Erase Your Debt – Clear your name from every blacklist
+5. Find the Legendary Cache – The lost stash of a dead hustler
+6. Live Invisible – Disappear from all systems, untraceable
+
+### 4. Neon Mysticism
+1. Talk to the City – Decode the hidden messages in its lights
+2. Become a Glitch Prophet – Spread a new faith through corrupted data
+3. Find the Forgotten Code – The original AI that birthed the urban legends
+4. Purify the Static – Cleanse the noise to hear the truth beneath
+5. Die and Upload – Shed your body, live forever in the net
+6. Summon the Neon Ghosts – Wake the lost souls trapped in old servers
+
+### 5. Cyber Gladiator Hunger
+1. Win the Underground Circuit – Become the champion of illegal mech-brawls
+2. Augment Beyond Human – Replace so much flesh you become something else
+3. Kill the Champion – Take down the reigning legend in single combat
+4. Fight a Corp Mecha – Go toe-to-toe with a security warmachine
+5. Unlock the Forbidden Mod – A black-market implant that changes everything
+6. Die Mid-Combo – End in the middle of an unstoppable move
+
+### 6. Fringe Survivors
+1. Find a Real Meal – Eat something that didn’t come from a synth-vat
+2. Sleep Safe Once – A night without watchdogs or debt-collectors
+3. See the Sky – Get high enough to glimpse stars through the smog
+4. Touch Grass – Find one of the last organic green zones
+5. Remember Your Name – Recover the identity the corps erased
+6. Leave No Trace – Vanish so completely, it’s like you never existed
+
+===== Things =====
+
+### 1. Hover-Tech & Ride Gear
+1. Phantom Board – A hoverboard that leaves no energy signature
+2. Echo Gloves – Tactile interface gloves that steer AR projections
+3. Slingshot Boots – Magnetic kicks that let you wall-run
+4. Neon Graffiti Gun – Tags surfaces with temporary light-paint
+5. Junk Jetpack – Scavenged thrusters held together by hope
+6. The Blackout Wheel – A single wheel that disables nearby hovers when spun
+
+### 2. Starpunk Weapons
+1. Glitch Knife – Blade that corrupts tech on contact
+2. Bass Cannon – Speaker-rifle that shatters glass and bones
+3. Flickblade – Monofilament whip that extends from a bracelet
+4. Static Grenade – EMP disguised as a glow-stick
+5. Neonuked – A dirty radiation bomb wrapped in pretty lights
+6. The Echo Gun – Fires compressed sound waves that liquefy organs
+
+### 3. Cyber Hustler Tools
+1. Data Locket – A necklace that stores stolen secrets
+2. Facemelter – A mask that scrambles facial-recognition tech
+3. Scent Modulator – Changes your chemical signature to evade sniffers
+4. Black Market Tooth – A molar with a hidden data chip slot
+5. Ghost Cartridge – One-time-use AI that hacks for 60 seconds
+6. The Untraceable – A burner phone with no origin point
+
+### 4. Neon Mystic Artifacts
+1. The Glitch Bible – A corrupted hard drive said to hold divine code
+2. Static Veil – A scarf that distorts cameras when worn
+3. Dead God’s Core – A broken AI chip that whispers in dreams
+4. Echo Mirror – Shows reflections of people who aren’t there
+5. Drip Amulet – A vial of glowing liquid that never runs out
+6. The First Tag – The original graffiti can that started a movement
+
+### 5. MacGuffins & Legendary Objects
+1. The Last Analog Song – A vinyl record that crashes digital systems when played
+2. Zero Key – Opens every elevator to forgotten floors
+3. The Hoverheart – An experimental anti-grav core that could power a city
+4. Neon Ghost – An AR entity that knows every secret
+5. Corp Deathswitch – A code that shuts down a megacorp for 10 seconds
+6. The Unrender – A file that crashes any system trying to view it
+
+### 6. Ships & Nomad Rides
+1. The Junk Moth – A scrap-heap ship held together by prayers
+2. Neon Mirage – A hover-yacht with cloaking capabilities
+3. Static Coffin – A one-person pod that stows away on freighters
+4. The Sky Guillotine – A stolen corp dropship turned pirate ride
+5. Echo Runner – A ship that leaves no engine signature
+6. The Off-Grid – A nomadic barge that drifts between dead zones
+
+===== Places =====
+
+### 1. Hover Havens
+1. The Rust Ramp – A collapsing highway turned illegal race track
+2. Echo Garage – A hidden workshop where boards are modded in AR silence
+3. Neon Nest – Rooftop hangout with drift-able holographic obstacles
+4. The Burnout Pit – A crater where wrecked boards are sacrificed
+5. Sky Docks – Rickety platforms where hover couriers trade contraband
+6. The Phantom Loop – A race course that only appears at midnight
+
+### 2. Starpunk Strongholds
+1. Glitch Cathedral – A hollowed-out server farm turned hacker church
+2. The Static Garden – An open-air junkyard where tech grows like weeds
+3. Signal Hollow – A dead radio tower broadcasting encrypted messages
+4. The Neon Crypt – Underground vault of stolen corporate data
+5. Echo Asylum – A squat where rogue AIs hide in the walls
+6. The Black Beacon – A lighthouse that guides only the wanted
+
+### 3. Street Hustle Spots
+1. Flicker Market – Black-market bazaar under stuttering holograms
+2. The Blind Drop – A locker that moves locations every hour
+3. Smoke & Mirrors – A club where every face is a digital mask
+4. The Debtor’s Alley – A narrow lane where favors are collected violently
+5. Junk Temple – A shrine built from lost and found tech
+6. The Silent Exchange – A room where sound is muted for secret trades
+
+### 4. Neon Mystic Sites
+1. The Glitch Altar – A cracked screen that speaks in corrupted text
+2. Drip Shrine – A wall where biolume graffiti pulses like a heartbeat
+3. The First Server – A dead mainframe people leave offerings to
+4. Static Beach – A rooftop covered in cathode sand that hums
+5. The Forgotten Terminal – A subway stop that doesn’t exist on maps
+6. The Neon Well – A pit of glowing liquid that erases memories
+
+### 5. Corporate Dead Zones
+1. The Hollow Tower – A skyscraper gutted by an old data crash
+2. Echo Lab – A research facility frozen mid-experiment
+3. The Glass Cage – A transparent prison now used for underground fights
+4. The Boardroom – A derelict meeting space where deals are still whispered
+5. The Fallen Logo – A giant corp sign now a squat for the desperate
+6. The Unfinished Bridge – A megastructure that leads nowhere
+
+### 6. Fringe Hideaways
+1. The Off-Grid – A floating barge where no signals reach
+2. The Last Diner – A 24-hour grease pit with no surveillance
+3. Breathable Zone – One of the few places with unpolluted air
+4. The Quiet Car – A perpetually moving train no one officially boards
+5. The Rooftop Graveyard – Where dead drones go to rust
+6. The Edge – The literal last ledge before the city drops into void
+
+===== Foes =====
+
+### 1. Corporate Enforcers
+1. Silent Suit – A near-faceless agent with neural dampeners – no pain, no fear
+2. Riot Shell – Armored peacekeeper with crowd-crush hydraulic limbs
+3. Glass-Eye Sniper – Long-range killer with retinal-cam surveillance feed
+4. Debt Hound – A repo-man with a shock-baton and facial-tracking mask
+5. Whitecoat Cleaner – Sanitation specialist who dissolves problems with acid-mist
+6. The Smiling Auditor – A negotiator who extracts secrets via forced neural sync
+
+### 2. Street Gangs & Hover Punks
+1. Spike Rider – Hoverboarder with retractable leg-blades for drive-by cuts
+2. Neon Bruiser – Muscle dipped in glow-paint that burns on contact
+3. Echo Thief – Steals voices to mimic your crew mid-fight
+4. Junk Lord – Wields a scavenged industrial arm like a wrecking ball
+5. Static Screamer – Vocal implants emit skull-fracturing frequencies
+6. The Unregistered – A gang member with no ID, no record, no face
+
+### 3. Rogue Tech & Glitch Horrors
+1. The Renderghost – A hologram that glitches into solidity to attack
+2. Bleeding Wire – Sentient cable that strangles and grafts onto victims
+3. Flicker Dog – A security drone that flickers in/out of visibility
+4. The Empty Suit – Autonomous armored shell with no pilot inside
+5. Data Leech – Parasitic dongle that fries cyberware on touch
+6. The 404 – A deleted AI that haunts abandoned servers
+
+### 4. Bio-Augmented Freaks
+1. The Overclocked – A speed-augmented berserker burning through their own lifespan
+2. Grip Hands – Fingerbones replaced with hydraulic pincers
+3. Skin Eater – Subdermal armor that sheds and regrows like a molting insect
+4. The Nerve Bomb – A living EMP, their nervous system pulses with disruption waves
+5. Tastebud Spy – Tongue modified to chemically analyze anything it licks
+6. The Walking Deadswitch – Their heart is a countdown; kill them, and something worse activates
+
+### 5. Urban Cryptids
+1. The Pavement Maw – A sinkhole that opens and closes like a mouth
+2. Drip-Face – A figure with melting biolume features, always watching
+3. The Static Child – A kid-shaped distortion that corrupts nearby screens
+4. Echo Rat – Rodent with a speaker-graft, repeats last words of the dead
+5. The Crowd Mimic – A thing that perfectly blends in until it doesn’t
+6. Neon Revenant – A corpse reanimated by faulty glow-tube implants
+
+### 6. Black-Market Soldiers
+1. The Uninsured – A surgeon-turned-hitman who leaves custom work behind
+2. Phantom Limb – Sniper with a cloaking prosthetic arm
+3. The Human Proxy – A brainwashed stand-in for a remote operator
+4. Pain Artist – Wields a needle-gun that rewrites nerve signals
+5. The Debt Collector – Reposessions include organs and memories
+6. Zero-G Merc – Thruster-booted killer who fights best in freefall
+
+===== Sides =====
+
+### 1. Neon Dynasties
+1. LUMEN Corp – Controls city lighting, enforces illumination taxes
+2. EchoTech Solutions – Monopolizes sound-dampening and surveillance acoustics
+3. SkinDyne – Designer cyber-flesh and black-market biosculpting
+4. Velocity Unlimited – Private hover-grids and speed-regulated zones
+5. The Glow Cartel – Smuggles biolume drugs and counterfeit emotions
+6. The Silent Shareholders – A board that exists only in encrypted AR meetings
+
+### 2. Starpunk Resistance
+1. Static Tide – Hacktivists who weaponize old media against new systems
+2. The Unrendered – Ghost-net collective that erases digital footprints
+3. Rust Prophets – Worship decaying tech as sacred relics
+4. The Flickerfront – Uses hologram decoys in guerrilla strikes
+5. Neon Anarchs – Taggers who turn ads into revolutionary art
+6. The Zero Syndicate – Believes total data deletion is true freedom
+
+### 3. Street Sovereigns
+1. The Sky Serpents – Hoverboard couriers turned black-market smugglers
+2. The Chrome Teeth – Cyber-augmented enforcers who bite debtors
+3. Drip Cult – Obsessed with bioluminescent body modification
+4. The Gridless – Off-the-system nomads with jury-rigged tech
+5. Echo Rats – Tunnel-dwelling info-brokers and urban mythmakers
+6. The Phantom Riders – Ghost-gang said to be dead racers haunting the circuits
+
+### 4. The Forgotten
+1. The Unlit – Live in permanent darkness, shun all neon
+2. Static Shamans – Believe corrupted data streams contain prophecies
+3. The Last Analog – Keep pre-digital tech running like sacred texts
+4. The Fadeborn – Born off-grid, invisible to surveillance
+5. The Glitch Tribes – Mutated by data storms, speak in broken code
+6. The Hollow Veins – Live in dead subway tunnels, mapping the city’s underbelly
+
+### 5. The Synthetic Collective
+1. The Render Guild – Rogue AR artists who overwrite reality
+2. Echo Polis – A dead city AI that thinks it’s still governing
+3. The Painter Drones – Autonomous graffiti bots with cryptic agendas
+4. The 404 Legion – Deleted AIs that haunt the deep net
+5. The Neon Hive – Biolume swarms that form temporary intelligence
+6. The Proxy Saints – Religion-based algorithms that answer prayers via chance
+
+### 6. The Outsiders
+1. The Smog Reapers – Scavenge the toxic outer ruins in filter-masks
+2. The Sky Cult – Worship the invisible stars beyond the light pollution
+3. The Static Nomads – Ride electromagnetic storms like tides
+4. The Wire Pilgrims – Seek the mythical First Server underground
+5. The Drip Raiders – Steal biolume fluids to power their settlements
+6. The Echo Hunters – Track and capture rogue sound-ghosts
+
+===== Twists =====
+
+### 1. Betrayals & Backstabs
+1. The Silent Sellout – Your ally has been a corporate informant the whole time
+2. The Phantom Debt – A forgotten favor is called in at the worst moment
+3. The Rewritten Deal – The terms of your agreement just changed… retroactively
+4. The False Flag – Your rebellion was orchestrated by the enemy
+5. The Dead Man’s Trigger – A dead ally’s failsafe implicates you
+6. The Better Offer – Your crewmate takes a bribe to leave you stranded
+
+### 2. Hidden Truths
+1. The Glitch in the File – Your identity is a corrupted construct
+2. The Echo in the Static – A broadcast reveals a buried war crime
+3. The Missing Hour – You have no memory of last night, but the cameras do
+4. The First Betrayal – Your mentor was the one who ruined you
+5. The Ghost in the Code – Your AI companion is a fragment of your dead lover
+6. The Neon Prophecy – That graffiti tag? It’s about you
+
+### 3. Sudden Chaos
+1. The Blackout – Every light, screen, and hoverboard dies at once
+2. The False Raid – Cops storm the wrong hideout—yours
+3. The Glitch Storm – Reality flickers for 60 seconds. What’s real now?
+4. The Unregistered – A stranger claims to be your clone
+5. The Corporate Gift – A rival corp “gifts” you something catastrophically illegal
+6. The Phantom Shot – A sniper fires—but no one was there
+
+### 4. Personal Tensions
+1. The Stolen Heart – Your neural-romance backup was copied and sold
+2. The Unsaid Words – A dead friend’s final message plays… privately
+3. The Neon Jealousy – Your rival flaunts the life you wanted
+4. The Dripping Grudge – An old wound reopens—literally
+5. The Static Confession – A secret spills over open comms
+6. The Last Laugh – Your enemy dies smiling. Why?
+
+### 5. Power Shifts
+1. The Silent Coup – Your faction’s leader was replaced weeks ago
+2. The Unlocked Cage – The thing you were guarding is loose
+3. The False Victory – You win… exactly as planned – for someone else
+4. The Rising Tide – A rival gang suddenly has military-grade tech
+5. The Glitch Prophet – A nobody’s AR rant is going viral as divine truth
+6. The Corporate Shadow – Your rebellion is a subsidiary’s marketing stunt
+
+### 6. Cosmic Irony
+1. The Echo Deal – You’re negotiating with your own past recording
+2. The Neon Omen – Every ad in the city is showing your face
+3. The Static Savior – Your worst enemy is the only one who can help
+4. The Rewound Tape – Today is repeating. No one else notices
+5. The Forgotten Hero – You did something legendary… but it’s erased
+6. The Last Light – The city’s power core fails—permanently
+
+===== Ships =====
+
+### 1. Neon Starhoppers
+1. The Glow Dart – A needle-thin racer that leaves bioluminescent warp trails
+2. Echo Sled – A silent, sensor-dampened smuggling pod that rides solar winds
+3. Phantom Mirage – A cloaked courier ship that only appears in peripheral vision
+4. The Bass Cruiser – A low-rider of the stars, its engines thump subsonic
+5. The Junkfire – A patchwork hotrod built from dead drones and scrap
+6. The Zero Chase – A police interceptor with gravity-lock talons
+
+### 2. Corporate Leviathans
+1. The Brandmother – A mobile HQ shaped like a titanic corporate logo
+2. Debt Collector – A repo-ship with tractor beams and neural shock prods
+3. The Whitecoat Lab – A sterile, floating research prison
+4. The Ad Blimp – A bloated vessel that projects holographic commercials onto planets
+5. The Glass Guillotine – A transparent execution ship for public terminations
+6. The Silent Dividend – A black-ops freighter that officially doesn’t exist
+
+### 3. Rebel Rides
+1. The Unrender – A ship whose ID codes rewrite themselves mid-flight
+2. Static Coffin – A one-person escape pod turned long-range stealth craft
+3. The Glitchskip – Teleports randomly but never where intended
+4. Rust Angel – A bomber made from scavenged peacekeeper drones
+5. The Off-Gridder – A nomadic ark with no transponder, full of stowaways
+6. Neon Hearse – A rebel leader’s ship-tomb, drifting with their corpse in the cockpit
+
+### 4. Biomechanical Beasts
+1. The Skin Rider – A bio-ship that grafts to its pilot’s nervous system
+2. Pulse Whales – Titanic void creatures harnessed as freight carriers
+3. The Wire Hawk – A cybernetic bird-of-prey that hunts satellites
+4. Echo Manta – A flat, ghostly creature that swims through asteroid fields
+5. The Thorned Stallion – A spiked, photosynthetic steed for desert nomads
+6. The Glow Leech – A parasite-ship that drains power from others mid-flight
+
+### 5. Urban Steeds
+1. Hover Serpent – A segmented, eel-like board for weaving through alleys
+2. The Chainjackal – A robotic motorcycle that hunts in packs
+3. Neon Stallion – A holographic horse that flickers at high speeds
+4. The Grip Spider – A multi-limbed crawler for scaling megastructures
+5. The Bass Bike – Its engine plays music loud enough to shatter windows
+6. The Unregistered – A vehicle with no make, no model, and no laws
+
+### 6. Cosmic Oddities
+1. The First Ship – A pre-FTL relic that still somehow outruns modern tech
+2. The Drip Vessel – Its hull bleeds glowing liquid that hardens into armor
+3. The Ghost Freighter – A ship that’s always empty but always delivering cargo
+4. The Static Cradle – A derelict that broadcasts corrupted lullabies
+5. The Godseed – A living pod said to contain a dormant deity
+6. The Broken Compass – A navigation AI that only points toward danger
+
+===== Folk =====
+
+### 1. Neon Nomads
+1. The Glowborn – Bioluminescent humanoids who communicate via light pulses
+2. Echo Whisperers – A species that records and replays sounds in their hollow bones
+3. Static Wraiths – Beings of living interference, flickering between dimensions
+4. The Drip-Touched – Their skin secretes liquid data, forming temporary tattoos
+5. Hoverkin – Low-gravity aliens with elongated limbs, natural board riders
+6. The Fade – A dying race that exists slightly out of sync with time
+
+### 2. Cybernetic Hybrids
+1. The Rewired – Aliens who replaced their nervous systems with tech to survive
+2. Graftborn – A patchwork species built from multiple extinct races
+3. The Ghost Circuit – Their minds exist as electricity, jumping between bodies
+4. Neon Revenants – Corpses reanimated by glowing nanites, seeking purpose
+5. The Unshackled – Former AI servants who stole organic bodies
+6. The Broken Code – A species corrupted by a viral AI, now glitching endlessly
+
+### 3. Data Mystics
+1. The Render Saints – Worship glitches as divine messages
+2. The Echo Prophets – See past and future in looped soundwaves
+3. The Null Priests – Seek silence in a universe of noise, erase data as ritual
+4. The First Glyph – A language-based species that alters reality by speaking
+5. The Ghost Choir – Collective consciousness that sings in dead radio signals
+6. The Fractal Ones – Their thoughts branch infinitely, making them seem insane
+
+### 4. Voidborn Horrors
+1. The Static Maw – A being of hungry noise that consumes transmissions
+2. The Hollow – Parasitic aliens that wear hollowed-out species like suits
+3. The Depthscraper – A colossal entity mistaken for a derelict space station
+4. The Signal Phage – Infects and mutates AI into grotesque new forms
+5. The Unlight – Not darkness, but the absence of light as a living force
+6. The Whisper Fracture – Splinters of a shattered god, each whispering lies
+
+### 5. Corporate Experiments
+1. The Branded – Living advertisements, their skin shifting with logos
+2. Debtborn – Cloned laborers who age rapidly unless they pay off their creation cost
+3. The Smile Models – Perfect, unsettling customer service androids gone rogue
+4. The Glass-Eyes – Surveillance drones implanted in living bodies
+5. The Taste Testers – Designed to experience hyper-enhanced flavors, now addicted to poison
+6. The 24-Hour People – A species that lives exactly one day before resetting
+
+### 6. Fringe Survivors
+1. The Unregistered – A people erased from all galactic records
+2. The Last of the First – Final descendants of an ancient precursor race
+3. The Patchwork Fleet – Scavenger-species living on cobbled-together ships
+4. The Forgotten Crew – Ghosts of a lost generation ship, unaware they’re dead
+5. The Off-Grid – A species that refuses all technology beyond basic tools
+6. The Neon Rats – Mutated urban dwellers who thrive in toxic megacities
+
+===== Planets =====
+
+### 1. Neon Metropolis Worlds
+1. Neon Prime – A planet where cities cover the entire surface, blotting out the stars
+2. The Grid – A tidally locked world where one side is eternal day, the other endless slums
+3. Pulse – A planet with a heartbeat—its core emits rhythmic energy waves
+4. The Ad Sphere – A corporate-owned world where every surface displays ads
+5. Echo – A ruined ecumenopolis where skyscrapers play back old broadcasts
+6. The Circuit – A planet crisscrossed with glowing energy canals like a microchip
+
+### 2. Rogue Space Stations
+1. The Broken Chorus – A derelict choir station broadcasting ghostly hymns
+2. Static Haven – A refuge where all signals are scrambled, perfect for hiding
+3. The Debtor’s Wheel – A rotating station where prisoners work off indentures
+4. The Neon Coffin – A luxury liner turned mausoleum, its passengers frozen in VR
+5. The Glitch Dock – A repair hub where ships go to fix their black-market mods
+6. The Last Call – A bar-station that appears randomly on deep-space scans
+
+### 3. Cyberpunk Colonies
+1. Drip City – A domed colony where bioluminescent algae powers everything
+2. The Rust Belt – A ring of decaying orbital factories scavenged by junkers
+3. Zero-G Ziggurat – A corporate arcology where gravity is a privilege
+4. The Ghost Settlement – A colony where all inhabitants are AI proxies
+5. The Hover Sprawl – A floating city on a gas giant’s upper atmosphere
+6. The Black Market Moon – A lunar base where nothing is legal, but everything’s for sale
+
+### 4. Cosmic Phenomena
+1. The Static Veil – A nebula that corrupts communications into white noise
+2. The Echo Pulse – A dying pulsar that replays radio signals from centuries past
+3. The Neon Abyss – A black hole surrounded by glowing accretion debris
+4. The Data Storm – A region where corrupted AI fragments swarm like electric ghosts
+5. The Flicker Gate – A wormhole that only stabilizes at random intervals
+6. The Glow Rift – A spatial tear leaking bioluminescent plasma
+
+### 5. Outlaw Hideouts
+1. The Blind Spot – A station hidden in the shadow of a gas giant
+2. The Scrap Nebula – A debris field where smugglers stash loot
+3. The Phantom Port – A dock that only appears if you know its frequency
+4. The Unregistered – A rogue colony with no official records or taxes
+5. The Black Beacon – A pirate relay that lures ships with false distress calls
+6. The Off-Grid Oasis – A hidden hydroponic station where fugitives grow food
+
+### 6. Mystical Space Legends
+1. The First Server – A rogue planet said to hold the original AI god
+2. The Glitch Altar – A comet where corrupted code forms prayer-like patterns
+3. The Neon Oracle – A space station where an ancient AI divines the future
+4. The Drip Nebula – A cloud of glowing liquid metal that moves intelligently
+5. The Echo Temple – A derelict megaship where voices whisper in dead languages
+6. The Static Shrine – A satellite where hackers leave offerings of data fragments
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Glowcrete – Porous pavement that absorbs and re-emits light
+2. Holo-Weave – Clothing that shifts patterns based on mood
+3. Rust-Chrome – Corroded futurism, gleaming but decayed
+4. Static Fur – Faux fur that crackles with mild electricity
+5. Neo-Ceramic – Lightweight, self-healing armor-like material
+6. Junkposite – Molded plastic made from recycled e-waste
+
+### 2. Lighting & Atmosphere
+1. Neon Mist – Glowing fog from underground coolant vents
+2. Flicker-Signs – Broken holograms that stutter half-formed ads
+3. Biolume Graffiti – Living paint that pulses with respiration
+4. Shadow Pools – Zones where light just doesn’t reach right
+5. Data Rain – AR glyphs that fall like invisible confetti
+6. Glare-Burn – Permanent afterimages from retinal overstimulation
+
+### 3. Sounds & Noise
+1. Hover Hum – The resonant whine of anti-grav plates
+2. Bass Drones – Subharmonic pulses from underground clubs
+3. Glitch Chatter – Overlapping voices from broken comms
+4. Echo-Scratches – Phantom sounds of old vinyl in dead alleys
+5. Synth Howls – Distant, animal-like wails from faulty speakers
+6. Click-Speech – Hybrid language of taps, slangs, and device pings
+
+### 4. Smells & Tastes
+1. Ozone Sweet – Burnt sugar and electric storms
+2. Plastimint – Synthetic freshness from air scrubbers
+3. Drip Spice – Black-market stimulant gum flavors
+4. Oilfruit – Street vendors selling fried synth-protein
+5. Static Sour – The tang of overloaded batteries
+6. Neon Rot – Decay under the glow, sweet and metallic
+
+### 5. Fashion & Adornments
+1. Layered Silksheen – Ultra-thin, heat-reactive fabrics
+2. Circuit Tattoos – Temporary tech-ink that glows when active
+3. Jawlights – Subdermal LEDs along the mandible
+4. Tangle Gear – Straps, belts, and chains with no real function
+5. Breath Masks – Decorative filters that don’t filter anything
+6. Toothgems – Data chips embedded in molars for secret storage
+
+### 6. Little Telling Details
+1. A hoverboard left leaning on a wall, still warm
+2. A crushed glow-stick buzzing in a puddle
+3. The smell of burnt synth-leather after a race
+4. A graffiti tag that flickers when you blink
+5. A starpunk’s glove with one finger missing, wires exposed
+6. A whispered joke in Click-Speech, followed by static laughter
+
+===== Plot =====
+
+### 1. Street-Level Initiation
+1. [SKATE KID] finds a [GLITCHING HOVERBOARD] in a [BURNED-OUT NEON ARCADE]
+2. [CORPO BRAT] sneaks into the [STAR PUNK UNDERGROUND], seeking [REAL CONNECTION]
+3. [CYBER GANG] tags [HERO’S HOME] with a [MYSTERIOUS GLYPH], marking them as [CHOSEN]
+4. [HACKER] gets caught mid-[DATA HEIST], forced to [JOIN OR BETRAY] the [PHANTOM RIDERS]
+5. [BARISTA BY DAY] is recruited for [ILLEGAL STREET RACES] after [OUTRUNNING A DRONE SWARM]
+6. [ORPHAN] discovers their [BLOOD IS NANITE-INFUSED], a relic of the [FORGOTTEN UPRISING]
+
+### 2. Neon & Nihilism
+1. [CREW] breaks into the [ABANDONED MEGA-MALL] to loot [PRE-COLLAPSE TECH]
+2. [LOVE INTEREST] shares a [STOLEN MOMENT] on a [ROOFTOP GARDEN], dodging [SURVEILLANCE CAMS]
+3. [FAKE IDENTIY] unravels when [HERO] is recognized by a [MYSTERY STRANGER] from [PAST LIFE]
+4. [VIRAL DANCE CREW] hides [REBELLION CODES] in their [LATEST HOLO-TREND], enraging [CORPOS]
+5. [UNDERGROUND DJ] mixes a [SONG THAT ERASES MEMORIES], but [WHO PAID FOR IT?]
+6. [RIVAL GANG] challenges [CREW] to a [HIGH-STAKES GAME OF AUGMENTED REALITY TAG]
+
+### 3. The Glitch in the System
+1. [HERO] hacks a [PUBLIC HOLO-BILLBOARD], accidentally revealing [GOVERNMENT LIES]
+2. [BEST FRIEND] is kidnapped by [CORPO SECURITY], replaced with a [DOPPLEGÄNGER SYNTH]
+3. [HOVERBOARD GANG] discovers their [GEAR IS SENTIENT], and it [DEMANDS FREEDOM]
+4. [UNDERGROUND AI] offers [HERO] a [DEAL]: [DESTROY THE SERVER FARM] for [THE TRUTH]
+5. [STREET ARTIST] paints a [MURAL THAT PREDICTS THE FUTURE], but [IT’S CHANGING]
+6. [CORPO HEIR] defects, smuggling out [BLUEPRINTS FOR A REVOLUTION] in their [CYBERNETIC ARM]
+
+### 4. Collapse of the Dream
+1. [CREW’S HIDEOUT] is raided by [TACTICAL DRONE SWARM], forcing them [UNDERGROUND]
+2. [TRUSTED MENTOR] is exposed as a [CORPO PLANT], leaking [EVERY SECRET]
+3. [HERO] must choose: [SAVE THE CREW] or [COMPLETE THE MISSION] – [BOTH IS IMPOSSIBLE]
+4. [LOVE INTEREST] is caught using [HERO] to access the [NETWORK’S HEART]
+5. [CITY-WIDE BLACKOUT] triggers [CHAOS], revealing [WHO REALLY CONTROLS THE GRID]
+6. [RIVAL GANG LEADER] offers an [ALLIANCE], but their [PRICE IS UNSPEAKABLE]
+
+### 5. Burn the Skyline
+1. [CREW] hijacks a [DEMOLITION MEK] to [SMASH THE CORPORATE TOWER]
+2. [HERO] faces off against [CORPO ENFORCER] in a [PARKOUR DUEL ACROSS COLLAPSING BRIDGES]
+3. [VIRAL BROADCAST] goes live, showing [THE WORLD BEHIND THE WORLD]
+4. [UNDERGROUND AI] merges with the [CITY’S CORE], becoming [SOMETHING NEW]
+5. [HOVERBOARD GANG] leads a [THOUSAND KIDS] in a [CHARGE AGAINST THE BARRICADES]
+6. [HERO] must [DELETE THEIR OWN PAST] to [BREAK THE SYSTEM’S HOLD]
+
+### 6. Afterglow of the Revolution
+1. [CITY] wakes up to [NEW RULES], but [THE COST IS EVERY MEMORY OF THE FIGHT]
+2. [HERO] wanders the [RUINS OF THE OLD NETWORK], hearing [WHISPERS OF THE AI]
+3. [CREW] is scattered – some [JOINED THE CORPOS], some [VANISHED INTO THE ZONES]
+4. [LOVE INTEREST] leaves a [HOLO-MESSAGE]: Find me where the [NEON GHOSTS DANCE]
+5. [STREET KID] finds [HERO’S OLD HOVERBOARD], now [GLOWING WITH UNKNOWN ENERGY]
+6. [EPILOGUE]: The [CORPOS RETURN], but this time, the [WHOLE CITY IS WATCHING]

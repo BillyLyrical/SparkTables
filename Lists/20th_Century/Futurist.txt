@@ -1,0 +1,654 @@
+====== Futurist ======
+
+A Roleplaying Game about Italian Futurist Manifesto, German Nazis, Bauhaus Brutalism, Dieselpunk, Indiana Jones, 1930s Pulp adventure, International Bolshevism, Fascist Fashion, The International Jewish Conspiracy, Nazi Occultism, Mafia Corruption, Mad Scientists, Zepplins, Expeditions to Tibet, the hangover of the depression/hyper-inflation/Weimar-Republic, Aviation Adventurers, Two Fisted Heros, Radicalism, Revolution and Reaction. Technocracy, Eugenics, Cinema, International Bankers.
+
+===== Roles =====
+
+### 1: The Front Line
+1. Trench-Hardened Stormtrooper
+2. Two-Fisted Prize Fighter
+3. Black-Shirted Street Brawler
+4. Disgraced Great War Officer
+5. Partisan Resistance Leader
+6. Mercenary Desert Scout
+
+### 2: The Aviators and Drivers
+1. Barnstorming Zeppelin Pilot
+2. Grease-Stained Tank Mechanic
+3. High-Altitude Test Pilot
+4. International Rally Driver
+5. Smuggler Cargo Captain
+6. Experimental Rocket Engineer
+
+### 3: The Intelligentsia
+1. Radical Futurist Poet
+2. Bauhaus Urban Architect
+3. Renegade Cinema Director
+4. Discredited Geneticist
+5. Obsessed Tibet Expeditionist
+6. Esoteric Occult Scholar
+
+### 4: The Underworld
+1. Bootlegging Mafia Enforcer
+2. Sophisticated Jewel Thief
+3. Weimar Nightclub Singer
+4. Corrupt Municipal Inspector
+5. International Art Forger
+6. Street-Wise News Urchin
+
+### 5: The Political Machine
+1. Agitprop Street Orator
+2. Secret Police Inquisitor
+3. Industrial Technocrat
+4. Bolshevist Labour Organiser
+5. High-Society Diplomatic Spy
+6. Stateless Passport Forger
+
+### 6: The High Finance
+1. Predatory International Banker
+2. Steel Mill Magnate
+3. Dispossessed Aristocrat
+4. Tabloid Press Baron
+5. Shadowy Syndicate Accountant
+6. Commodities Speculator
+
+===== Ties =====
+
+### 1: Blood and Duty
+1. Estranged Revolutionary Sibling
+2. Disgraced Family Patriarch
+3. Hidden Illegitimate Heir
+4. Bound by Blood-Oath
+5. Revenge for Slain Kin
+6. Inherited Ancestral Debt
+
+### 2: The Fog of War
+1. Saved Life in Trenches
+2. Shared Prisoner-of-War Cell
+3. Deserted Together Under Fire
+4. Former Enemy Turned Ally
+5. Betrayed by Same Officer
+6. Secret Unit Survivor
+
+### 3: Political and Ideological
+1. Fellow Party Cell Member
+2. Radicalised University Mentor
+3. Bitter Ideological Rival
+4. Undercover Informant Contact
+5. Secret Society Initiate
+6. Escaped Political Purge
+
+### 4: Criminal and Corrupt
+1. Owe Mafia Life-Debt
+2. Business Partner in Crime
+3. Shared Forbidden Secret
+4. Blackmailed by Local Boss
+5. Smuggling Route Contact
+6. Bribe-Taking Protection Officer
+
+### 5: Romantic and Social
+1. Tragic Lost Love
+2. High-Society Marriage Alliance
+3. Rivalry for Same Suitor
+4. Nightclub Liaison Contact
+5. Childhood Street-Gang Friend
+6. Jealous Professional Protege
+
+### 6: Esoteric and Technical
+1. Mad Scientist's Assistant
+2. Shared Occult Vision
+3. Rival Expedition Leader
+4. Patent Theft Victim
+5. Fellow Bauhaus Student
+6. Benefactor of Radical Research
+
+===== Needs =====
+
+### 1: For the Motherland
+1. Restore National Glory
+2. Purge Foreign Influence
+3. Secure Vital Resources
+4. Enforce Border Integrity
+5. Crush Internal Dissent
+6. Reclaim Lost Territory
+
+### 2: Scientific and Futurist
+1. Achieve Technical Perfection
+2. Reach the Stratosphere
+3. Map Forbidden Lands
+4. Perfect the Human Form
+5. Unlock Ancient Energies
+6. Automate Modern Life
+
+### 3: The Great Game
+1. Infiltrate Enemy Ranks
+2. Expose International Conspiracies
+3. Assassinate Radical Leaders
+4. Steal Military Blueprints
+5. Influence Local Elections
+6. Destabilise Rival Markets
+
+### 4: Greed and Survival
+1. Clear Crippling Debts
+2. Corner Global Markets
+3. Hunt Lost Treasure
+4. Escape the Law
+5. Establish Criminal Empire
+6. Feed the Hungry
+
+### 5: Ideology and Faith
+1. Spark Global Revolution
+2. Found Utopian Colony
+3. Locate Occult Relics
+4. Preserve Cultural Purity
+5. Martyrdom for Cause
+6. Convert the Unbelievers
+
+### 6: Personal Vengeance
+1. Topple Corrupt Officials
+2. Hunt Family Killers
+3. Sabotage Rival Lab
+4. Clear Tarnished Name
+5. Reclaim Stolen Inheritance
+6. Humiliate Arrogant Peers
+
+===== Things =====
+
+### 1: Tools of the Trade
+1. Custom Luger P08
+2. Portable Shortwave Radio
+3. Trench-Pattern Brass Knuckles
+4. High-Magnification Zeiss Binoculars
+5. Heavy Leather Aviator-Jacket
+6. Encrypted Signal Ledger
+
+### 2: Scientific Oddities
+1. Glowing Prototype Battery
+2. Vacuum-Sealed Genetic Sample
+3. Experimental Nerve Gas
+4. Portable Tesla Coil
+5. Microfilmed Blueprints
+6. Clockwork Computation Engine
+
+### 3: Occult and Ancient
+1. Blood-Stained Tibetan Thangka
+2. Forged Spear of Destiny
+3. Cursed Wehrmacht Relic
+4. Ancient Sumerian Cylinder-Seal
+5. Runic Iron Compass
+6. Fossilised Extraterrestrial Fragment
+
+### 4: The Paper Trail
+1. Forged Nansen Passport
+2. Swiss Bank Ledger
+3. Compromising Boudoir Photos
+4. Black-Market Ration Cards
+5. Coded Embassy Telegram
+6. Underground Manifesto Stencil
+
+### 5: High-Value Loot
+1. Briefcase of Hyper-Inflated Marks
+2. Stolen Bauhaus Masterpiece
+3. Blood Diamond Satchel
+4. Uncut Opium Bricks
+5. Industrial Gold Bullion
+6. Rare Silk-Route Tapestry
+
+### 6: Diesel and Steel
+1. Armoured Limousine Keys
+2. Magnetic Limpet Mine
+3. Folded Paratrooper Carbine
+4. High-Pressure Blowtorch
+5. Heavy-Duty Gas Mask
+6. Chrome-Plated Rocket-Fin
+
+===== Places =====
+
+### 1: Urban Brutalism
+1. Concrete Bauhaus Apartment
+2. Underground Subway Terminal
+3. Disused Clock Tower
+4. Defunct Printing Press
+5. Rooftop Water Tank
+6. Abandoned Power Station
+
+### 2: Underworld Dens
+1. Smoke-Filled Jazz Cellar
+2. Back-Alley Dock Warehouse
+3. Illegal Gambling Den
+4. Seedy Waterfront Hotel
+5. Secret Distillery Basement
+6. Chinatown Opium Parlour
+
+### 3: High Society
+1. Grand Opera Box
+2. Wood-Paneled Boardroom
+3. Luxury Zeppelin Cabin
+4. Isolated Alpine Manor
+5. Armoured Diplomatic Limousine
+6. Exclusive Lakeside Villa
+
+### 4: Military and State
+1. Camouflaged Border Outpost
+2. Subterranean Research Bunker
+3. Reinforced Concrete Flak-Tower
+4. Remote Desert Airfield
+5. Naval Destroyer Berth
+6. High-Security Prison Cell
+
+### 5: The Radical Fringe
+1. Hidden Jungle Temple
+2. High-Altitude Tibetan Monastery
+3. Secret Party Headquarters
+4. Mobile Propaganda Train
+5. Remote Island Laboratory
+6. Occult Ritual Chamber
+
+### 6: Economic Decay
+1. Shanty-Town Tent City
+2. Derelict Industrial Foundry
+3. Overcrowded Tenement Block
+4. Rusting Ship Graveyard
+5. Abandoned Coal Mine
+6. Flooded Quarry Works
+
+===== Foes =====
+
+### 1: State Enforcers
+1. Jackbooted Secret Police
+2. Steel-Helmeted Border Guard
+3. Mounted Riot Constabulary
+4. Grey-Clad Infantry Squad
+5. Gas-Masked Storm Detachment
+6. Motorcycle Sidecar Patrol
+
+### 2: The Radical Guard
+1. Armed Factory Picket
+2. Red-Scarfed Street Agitator
+3. Anarchist Bomb-Thrower
+4. Paramilitary Youth Brigade
+5. Fanatical Party Martyr
+6. Masked Executioner Squad
+
+### 3: Criminal Muscle
+1. Tommy-Gun Mob Hitman
+2. Knuckle-Dusting Dock Thug
+3. Scars-Faced Underworld Enforcer
+4. Hired Knife-Wielding Assassin
+5. Corrupt Gendarme Patrol
+6. Street-Gang Lookout Crow
+
+### 4: Scientific Horrors
+1. Lobotomised Sentry Drone
+2. Chemical-Burned Lab Assistant
+3. Galvanised Reanimated Corpse
+4. Pheromone-Crazed Test Subject
+5. Armoured Diving-Suit Guard
+6. Augmented Cyborg Prototype
+
+### 5: Expeditionary Threats
+1. Tribal Jungle Headhunter
+2. Savage Himalayan Yeti-Cultist
+3. Desert Nomad Raider
+4. Guarded Temple Sentinel
+5. Poison-Dart Guerrilla Fighter
+6. High-Altitude Sniper Team
+
+### 6: The Elite
+1. Monocled Aristocratic Duelist
+2. Black-Suited Syndicate Bodyguard
+3. Occult-Scarred High Priest
+4. Decorated Ace Pilot
+5. Cybernetic Technocrat Guard
+6. Silent Femme Fatale
+
+===== Sides =====
+
+### 1: The New Order
+1. Iron-Fisted Nationalist Party
+2. Pan-European Technocratic Union
+3. Sovereign Aristocratic League
+4. Colonial Administration Board
+5. New Roman Empire
+6. Central Intelligence Bureau
+
+### 2: The Red Tide
+1. International Worker's Soviet
+2. Black-Flag Anarchist Commune
+3. Underground Printing Syndicate
+4. Peoples Revolutionary Front
+5. Steel-Worker Strike Committee
+6. Radical Agrarian League
+
+### 3: The Hidden Hand
+1. High-Finance Banking Cartel
+2. Invisible Merchant Guild
+3. Continental Masonic Lodge
+4. Shadowy Industrial Trust
+5. Swiss Neutrality Syndicate
+6. Global Logistics Monopoly
+
+### 4: The Occult Fringe
+1. Vril-Energy Research Society
+2. Order of Thule
+3. Himalayan Mystic Brotherhood
+4. Ancient Bloodline Coven
+5. Esoteric Archaeology Foundation
+6. Cosmic Futurist Cult
+
+### 5: The Criminal Underground
+1. Five-Family Sicilian Commission
+2. Balkan Smuggling Ring
+3. Waterfront Dockers Union
+4. Opium-Route Triad
+5. Nightclub Entertainment Syndicate
+6. Black-Market Currency Ring
+
+### 6: The Scientific Vanguard
+1. Bauhaus Design Collective
+2. Genetic Purity Institute
+3. Experimental Aviation Wing
+4. Global Communications Network
+5. Atomic Research Group
+6. Cybernetic Development Board
+
+===== Twists =====
+
+### 1: Identity and Betrayal
+1. Ally is Undercover Informant
+2. Target is Long-Lost Relative
+3. Patron is Enemy Leader
+4. Hero is Sleeper Agent
+5. Victim Orchestrated Own Kidnapping
+6. Bodyguard is High-Level Assassin
+
+### 2: Scientific Revelations
+1. Blueprint is a Hoax
+2. Machine Requires Human Sacrifice
+3. Cure is Actually Virus
+4. Technology is Ancient Alien
+5. Invention Sentient and Hostile
+6. Experiment Already Succeeded Secretly
+
+### 3: Political Reversals
+1. Revolution Funded by Bankers
+2. Peace Treaty is Distraction
+3. Both Sides Work Together
+4. Puppet Master is Teenager
+5. National Hero is Fraud
+6. Invasion Already Began Quietly
+
+### 4: Occult Horrors
+1. Relic is Living Organism
+2. Ritual Requires Player's Blood
+3. Ghost is Future Self
+4. Prophecy is Self-Fulfilling Trap
+5. God is Parasitic Entity
+6. Map Leads to Hell
+
+### 5: Economic Collapse
+1. Treasure is Worthless Paper
+2. Bank Closed This Morning
+3. Paycheck is Counterfeit Bills
+4. Debt Sold to Mob
+5. Company Liquidated for Scrap
+6. Market Crashed During Mission
+
+### 6: Cinematic Shifts
+1. Entire Mission is Filmed
+2. Villain is Tragic Hero
+3. Location is Elaborate Stage
+4. Death Was Elaborate Faked
+5. MacGuffin was Inside You
+6. World Ends in Minutes
+
+===== Rides =====
+
+### 1: The High Skies
+1. Armoured Zeppelin Warship
+2. Hydrogen-Lift Observation Balloon
+3. Twin-Prop Cargo Plane
+4. Open-Cockpit Biplane Scout
+5. Experimental Rocket-Sled
+6. Luxury Transatlantic Airliner
+
+### 2: Road and Track
+1. Six-Wheeled Heavy Limousine
+2. Sidecar-Mounted Military Motorcycle
+3. Steam-Powered Freight Train
+4. Armoured Personnel Half-Track
+5. Supercharged Grand Prix Racer
+6. Clattering Urban Electric Tram
+
+### 3: The Deep Blue
+1. Long-Range Diesel U-Boat
+2. Iron-Clad River Gunboat
+3. Hydroplane Racing Skiff
+4. Rusting Tramp Steamer
+5. Deep-Sea Diving Bell
+6. Aristocratic Mahogany Motor-Launch
+
+### 4: Land Ironclads
+1. Riveted Multi-Turret Tank
+2. Mobile Radio Command-Bus
+3. Tracked Arctic Snow-Crawler
+4. Heavy Industrial Steam-Tractor
+5. Armoured Bullion Transport
+6. Amphibious Assault Jeep
+
+### 5: Beasts of Burden
+1. High-Altitude Tibetan Yak
+2. Desert-Crosser Bactrian Camel
+3. Heavy Prussian Draught-Horse
+4. Trained Royal Elephant
+5. Sled-Dog Husky Team
+6. Thoroughbred Racing Stallion
+
+### 6: The Cutting Edge
+1. Gyrocopter Personal Flyer
+2. Monowheel Motor-Stabiliser
+3. Submersible One-Man Crawler
+4. Magnetic Levitation Prototype
+5. Pressurised Stratospheric Gondola
+6. Clockwork-Driven Siege Engine
+
+===== Politics =====
+
+### 1: The Modernist Aesthetic
+1. Sharp Hugo Boss Tailoring
+2. Monolithic Brutalist Concrete
+3. Streamlined Aerodynamic Curves
+4. Primary-Colour Bauhaus Geometry
+5. Metallic Futurist Body-Armour
+6. Industrial Machine-Age Chic
+
+### 2: Radical Ideologies
+1. Militant Atheist Bolshevism
+2. Blood-and-Soil Nationalism
+3. Scientific Technocratic Rule
+4. Totalitarian State Worship
+5. Anarcho-Syndicalist Strike Logic
+6. Pan-Germanic Racial Mysticism
+
+### 3: High-Society Decadence
+1. Weimar Cabaret Nihilism
+2. Opium-Fuelled Orientalism
+3. Art-Deco Gilded Excess
+4. Masked Aristocratic Orgies
+5. Colonial Trophy Hunting
+6. Pseudo-Scientific Eugenics Salons
+
+### 4: The Reactionary Impulse
+1. Clerical Fascist Revival
+2. Monarchist Restoration Plot
+3. Anti-Modernist Luddite Sabotage
+4. Strict Traditionalist Morality
+5. Feudal Agrarian Romanticism
+6. Xenophobic Isolationist Policy
+
+### 5: Global Conspiracies
+1. International Banking Hegemony
+2. Secret Zionist Protocols
+3. Underground Masonic Influence
+4. Shadowy Comintern Infiltration
+5. Vril-Powered Supermen Cult
+6. Jesuit Deep-State Schemes
+
+### 6: Cultural Phenomena
+1. Mass-Media Radio Propaganda
+2. Heroic Cinema Idealism
+3. High-Speed Aviation Fever
+4. Occultist Spiritualist Seances
+5. Hyper-Inflationary Panic Spending
+6. Urban Proletarian Unrest
+
+===== Vibes =====
+
+### 1: The Modernist Aesthetic
+1. Sharp Hugo Boss Tailoring
+2. Monolithic Brutalist Concrete
+3. Streamlined Aerodynamic Curves
+4. Primary-Colour Bauhaus Geometry
+5. Metallic Futurist Body-Armour
+6. Industrial Machine-Age Chic
+
+### 2: Radical Ideologies
+1. Militant Atheist Bolshevism
+2. Blood-and-Soil Nationalism
+3. Scientific Technocratic Rule
+4. Totalitarian State Worship
+5. Anarcho-Syndicalist Strike Logic
+6. Pan-Germanic Racial Mysticism
+
+### 3: High-Society Decadence
+1. Weimar Cabaret Nihilism
+2. Opium-Fuelled Orientalism
+3. Art-Deco Gilded Excess
+4. Masked Aristocratic Orgies
+5. Colonial Trophy Hunting
+6. Pseudo-Scientific Eugenics Salons
+
+### 4: The Reactionary Impulse
+1. Clerical Fascist Revival
+2. Monarchist Restoration Plot
+3. Anti-Modernist Luddite Sabotage
+4. Strict Traditionalist Morality
+5. Feudal Agrarian Romanticism
+6. Xenophobic Isolationist Policy
+
+### 5: Global Conspiracies
+1. International Banking Hegemony
+2. Secret Zionist Protocols
+3. Underground Masonic Influence
+4. Shadowy Comintern Infiltration
+5. Vril-Powered Supermen Cult
+6. Jesuit Deep-State Schemes
+
+### 6: Cultural Phenomena
+1. Mass-Media Radio Propaganda
+2. Heroic Cinema Idealism
+3. High-Speed Aviation Fever
+4. Occultist Spiritualist Seances
+5. Hyper-Inflationary Panic Spending
+6. Urban Proletarian Unrest
+
+===== Events =====
+
+### 1: Outbreak of Hostilities
+1. Border Skirmish Escalates
+2. Unannounced Aerial Bombardment
+3. General Mobilisation Ordered
+4. Naval Blockade Declared
+5. Assassination of Crown Prince
+6. Formal Declaration of War
+
+### 2: Civil Unrest
+1. General Strike Paralyses City
+2. Bread Riots in Capital
+3. Failed Military Coup
+4. Burning of Parliament House
+5. Martial Law Declared
+6. Mass Prison Breakout
+
+### 3: Scientific and Technical
+1. First Manned Moon-Shot
+2. Splitting of the Atom
+3. Successful Human Cloning
+4. Trans-Atlantic Radio Link
+5. Prototype Robot Goes Rogue
+6. Discovery of Vril Source
+
+### 4: Economic Catastrophe
+1. Stock Market Black Tuesday
+2. Currency Value Zeroes Out
+3. National Bank Foreclosure
+4. Dust Bowl Crop Failure
+5. Industrial Output Halts
+6. Gold Reserve Stolen
+
+### 5: Natural and Unnatural Disasters
+1. Great Earthquake Levels City
+2. Toxic Chemical Leak
+3. Unexplained Zeppelin Explosion
+4. Glacial Melt Floods Valley
+5. Global Influenza Pandemic
+6. Meteor Impact in Siberia
+
+### 6: The Occult and Esoteric
+1. Lost City Discovered
+2. Solar Eclipse Ritual
+3. Mass Disappearance in Tibet
+4. Ancient Tomb Unsealed
+5. Ghost Signals on Radio
+6. Stars Align for Invocation
+
+===== Plot =====
+
+### 1: The Inciting Incident
+1. [AGENT] receives [CODED TELEGRAM] regarding [MACGUFFIN] at [HIDEOUT].
+2. [HERO] witnesses [FOE] execute [CONTACT] in [LOCATION].
+3. [FACTION] offers [REWARD] to [AGENT] for [MISSION] in [REMOTE LAND].
+4. [REVOLUTIONARY] is handed [FORGED PASSPORT] by [SPY] to escape [STATE ENFORCERS].
+5. [SCHOLAR] discovers [MAP] hidden inside [BAUHAUS MASTERPIECE] during [AUCTION].
+6. [PILOT] is forced to crash-land [VEHICLE] near [SECRET BASE] due to [SABOTAGE].
+
+### 2: The Rising Action
+1. [AGENT] must infiltrate [LOCATION] to steal [PROPS] from [FOE].
+2. [HERO] forms [TIE] with [CONTACT] to navigate [DANGEROUS TERRITORY].
+3. [FACTION] demands [AGENT] prove loyalty by performing [CRIMINAL ACT].
+4. [AGENT] narrowly avoids [STATE ENFORCERS] during [CHASE] involving [VEHICLE].
+5. [SCHOLAR] decodes [ANCIENT RELIC] only to trigger [NATURAL DISASTER].
+6. [HERO] wins [KEY INFORMATION] from [UNDERWORLD BOSS] during [NIGHTCLUB ENCOUNTER].
+
+### 3: The Midpoint Shift
+1. [AGENT] discovers [MACGUFFIN] is actually [SCIENTIFIC HORROR] created by [FACTION].
+2. [TRUSTED ALLY] reveals they are [SLEEPER AGENT] working for [INTERNATIONAL BANKERS].
+3. [MISSION] is compromised when [MAJOR EVENT] causes [ECONOMIC COLLAPSE] in [LOCATION].
+4. [HERO] is captured by [FOE] and taken to [STRONGHOLD] for [INTERROGATION].
+5. [AGENT] realises [MISSION] was a distraction for [GLOBAL CONSPIRACY].
+6. [RELIC] grants [HERO] a [OCCULT VISION] of [WORLD-ENDING DISASTER].
+
+### 4: The Complication
+1. [HERO] must escape [STRONGHOLD] before [FOE] completes [OCCULT RITUAL].
+2. [AGENT] is forced to choose between [PERSONAL DRIVE] and [FACTION DUTY].
+3. [FOE] deploys [SCIENTIFIC MINIONS] to recover [STOLEN PROPS] from [AGENT].
+4. [LOCATION] is placed under [MARTIAL LAW], trapping [HERO] inside [URBAN BRUTALISM].
+5. [AGENT] finds [KEY ITEM] is a fake planted by [RIVAL EXPEDITION].
+6. [CONTACT] is blackmailed by [STATE ENFORCERS] into betraying [HERO] at [HIDEOUT].
+
+### 5: The Climax
+1. [HERO] confronts [FOE] atop [VEHICLE] during [AERIAL BATTLE].
+2. [AGENT] sabotages [SCIENTIFIC WONDER] to prevent [TOTALITARIAN PLOT].
+3. [REVOLUTIONARY] leads [RADICAL GUARD] in a final assault on [STRONGHOLD].
+4. [SCHOLAR] uses [OCCULT PROPS] to banish [ESOTERIC THREAT] at [ANCIENT SITE].
+5. [AGENT] duels [ELITE FOE] amidst the ruins of [LOCATION] during [MAJOR DISASTER].
+6. [HERO] sacrifices [KEY ITEM] to stop [GLOBAL CONSPIRACY] from succeeding.
+
+### 6: The Resolution
+1. [AGENT] disappears into [LOCATION], leaving [MACGUFFIN] in [TRUSTED HANDS].
+2. [HERO] watches [FACTION] crumble as [MAJOR EVENT] resets [GLOBAL POWER].
+3. [REVOLUTIONARY] stands amidst [DEBRIS], pondering the cost of [IDEOLOGICAL VICTORY].
+4. [SCHOLAR] returns to [BAUHAUS APARTMENT] to burn [FORBIDDEN RESEARCH].
+5. [PILOT] flies [VEHICLE] into [SUNSET], seeking [REMOTE LAND] to hide.
+6. [AGENT] is promoted by [FACTION], becoming the new [ELITE FOE] for [FUTURE AGENTS].
+

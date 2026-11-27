@@ -1,0 +1,655 @@
+====== Cyberpunk ======
+
+Cyberpunk - low-life and high tech
+Gritty, Cynical, The Street vs The Boardroom. Max Headroom, Blade Runner..Orwellian accumulations of power in the next century, but nearly always clutched in the secretive hands of a wealthy or corporate elite.
+Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st century Corporate Dystopia set in 2050. Net running, Cyberwear, The Cyberpunk rpg, The Shadowrun rpg, The Sprawl rpg, Classic cyberpunk characters were marginalized, alienated loners who lived on the edge of society in generally dystopic futures where daily life was impacted by rapid technological change, an ubiquitous datasphere of computerized information, and invasive modification of the human body.
+
+===== Roles =====
+
+### 1. Netrunners & Hackers
+1. Deck Jockey – Old-school cyberdeck hacker, cracking corporate ICE with vintage tech
+2. Ghost in the Wires – Elusive, nearly mythical hacker who exists only in the datasphere
+3. Script Kiddie – Young, reckless, uses pre-packaged exploits but lacks real skill
+4. Corporate Intrusion Specialist – Hired by megacorps to breach rivals, then disappears
+5. Anarcho-Hacktivist – Fights the system with viral propaganda and data leaks
+6. AI Whisperer – Communicates with rogue AIs, walks the line between genius and madness
+
+### 2. Street Operators & Mercenaries
+1. Solo (Cyberpunk 2077-style) – Augmented killer-for-hire, all chrome and no soul
+2. Ex-Corporate Black Ops – Burned by their employer, now selling skills on the street
+3. Ganger with a Cause – Loyal to their crew, fights for turf and rep
+4. Freelance Wetworker – Assassin who leaves no traces, not even digital ones
+5. Tactical Gearhead – Obsessed with weapons, always packing experimental firepower
+6. Survivalist Nomad – Lives off-grid, distrusts tech but knows how to use it
+
+### 3. Techs & Cyberwear Specialists
+1. Back-Alley Ripperdoc – Unlicensed cyber-surgeon, works out of a filthy basement
+2. Corporate Cybertech Engineer – Designs next-gen implants, but tests them on the poor
+3. Scavenger Tech – Repurposes discarded cyberware, often dangerously unstable
+4. Biopunk Purist – Rejects metal, enhances the body through gene-splicing and biohacks
+5. Drone Whisperer – Controls swarms of drones, eyes everywhere, fingers in every hack
+6. Cyberpsycho Rehab Specialist – Tries (and fails) to stabilize chrome-addicted killers
+
+### 4. Fixers & Underworld Dealers
+1. Information Broker – Sells secrets, knows who’s betraying whom before they do
+2. Black Market Gear Trader – No serial numbers, no questions, no refunds
+3. Smuggler with a Subdermal Compartment – Moves anything, anywhere, undetected
+4. Nightclub Owner / Front Operator – Legit biz by day, crime hub by night
+5. Corpo Middleman – Connects street talent with corporate black budgets
+6. Gang Liaison – The only person who can negotiate between warring factions
+
+### 5. Corporate & Social Manipulators
+1. Media Spin Doctor – Shapes public perception with deepfake news and viral lies
+2. Corporate Espionage Agent – Steals secrets, plants false data, ruins lives
+3. Socialite with a Dark Secret – High-society influencer by day, blackmailer by night
+4. PR Crisis Cleaner – Makes scandals disappear, no matter the cost
+5. Underground Journalist – The last truth-teller in a world of manufactured reality
+6. Cult Leader (Neo-Luddite or Tech-Messiah) – Preaches against (or for) the coming Singularity
+
+### 6. Outsiders & Freaks
+1. Cyberpsycho (on the Edge) – One bad day from snapping and painting the walls red
+2. AI-Infected – Their mind is partly overwritten by a rogue intelligence
+3. Genetically Modified Experiment – Escaped lab subject, hunted, unstable
+4. VR Addict (Braindance Junkie) – Lives in simulations, barely functions in reality
+5. Street Prophet – Sees patterns in the static, predicts disasters no one believes
+6. The Ghost in the Shell – Full-body replacement, questions if they’re even human anymore
+
+===== Ties =====
+
+### 1. Corporate Entanglements
+1. Former Employer (Betrayed You) – They left you for dead, and you want payback
+2. Handler (Still Owns You) – Pulls your strings, but the pay is too good to refuse
+3. Rival Corp Spy (Your Mirror) – Same job, opposite side—mutual respect, mutual hate
+4. Disgraced Exec (Now on the Streets) – You used to work for them; now they beg for favors
+5. Lab Experiment (You Were Their Guinea Pig) – They modified you. You hate them
+6. Corporate Heir (Soft but Connected) – Naive rich kid who thinks you’re cool
+
+### 2. Gang & Underworld Bonds
+1. Gang Leader (Respects You) – You’ve earned their trust, but it’s a double-edged sword
+2. Rival Ganger (Blood Feud) – You killed their brother. They won’t stop coming
+3. Smuggler Contact (Loyal if Paid) – Gets you anything… for a price
+4. Fixer (Knows All Your Secrets) – They could ruin you, but you’re too useful
+5. Ex-Crewmate (Now an Enemy) – You used to run jobs together. Now they want you dead
+6. Protective of a Street Kid – Too innocent for this world, but they idolize you
+
+### 3. Hackers & Tech Connections
+1. Netrunner Partner (Shared Brainjack) – You’ve dipped into the same rogue AI. Now it knows you
+2. Ripperdoc (Saved Your Life, Owns Your Debt) – Your chrome is top-tier, but the interest is brutal
+3. Black Market Tech Dealer (Unstable Gear) – Their mods are cheap, but they glitch at the worst times
+4. AI Fragment (Lives in Your Head) – It whispers secrets. Is it helping or manipulating you?
+5. Former Rival (Now Reluctant Ally) – You used to burn each other’s systems. Now you need each other
+6. VR Addict (You Pulled Them Out) – They owe you, but they keep slipping back into the sim
+
+### 4. Law & Order
+1. Corrupt Cop (On Your Payroll) – They look the other way… until they don’t
+2. Idealistic Detective (Wants to Save You) – Thinks you’re redeemable. Annoying
+3. Cyberpsycho Hunter (Has You on a List) – You’re not that far gone… right?
+4. Ex-Partner (Left You for Dead) – Now they wear a badge. You wear scars
+5. Private Security Chief (Hires You Off-Books) – Dirty work, clean credits
+6. Witness You Protected (Now a Liability) – They’re alive because of you. That may change
+
+### 5. Personal & Emotional Ties
+1. Sibling (Still in the System) – Corporate wage-slave, doesn’t understand your life
+2. Dead Lover (Ghost in the Datastream) – Their last neural backup whispers to you
+3. Mentor (Pushed You Too Hard) – Taught you everything. You outgrew them
+4. Childhood Friend (Now a Rival) – Same streets, different paths. Love and hate mix
+5. Fellow Cyberpsycho (Only One Who Understands) – You calm each other’s rage. For now
+6. The One Who Got Away – Clean life, soft world. You could never follow
+
+### 6. Mysterious & Supernatural
+1. AI God (Watches You) – It calls itself a deity. It might be right
+2. Cloned Replacement (Of Someone You Loved) – Same face, same voice… but off
+3. Cult Prophet (Claims to Know Your Fate) – Their predictions keep coming true
+4. Ghost in the Machine (Old Friend’s Echo) – Their last brain scan is stuck in the net
+5. Corporate Experiment (You Were Meant to Meet) – Coincidence? Or design?
+6. The Void (Something is Missing in You) – You lost something in cyberspace… and it’s hungry
+
+===== Needs =====
+
+### 1. Survival & Escape
+1. Pay Off a Life Debt – Corp, gang, or ripperdoc owns you. Freedom has a price
+2. Get Out of the City – The sprawl is killing you, but escape routes are guarded
+3. Cure a Cyberpsychosis Timebomb – Your mind is fraying. Find a fix before you snap
+4. Disappear Without a Trace – Erase your identity, but AIs never forget
+5. Protect the Only Person Who Cares – They’re in danger because of you
+6. Steal Back Your Stolen Memories – Someone hacked your neural implants
+
+### 2. Power & Control
+1. Take Over a Gang – The current boss is weak. You’re not
+2. Become a Fixer – Build a network where you call the shots
+3. Infiltrate a Megacorp – Get deep enough to burn it from the inside
+4. Control a City Block – Own the streets, the deals, the data
+5. Build a Private Army – Chrome, loyalty, and enough firepower to say no to anyone
+6. Become Untraceable – No face, no name, no history—just a ghost in the system
+
+### 3. Revenge & Justice
+1. Kill the Corpo Who Burned You – They thought you were just another expendable asset
+2. Destroy a Rival’s Rep – Ruin them socially, financially, then personally
+3. Expose a Corporate Conspiracy – The truth will burn—if you live to share it
+4. Hunt Down a Cyberpsycho – They took someone from you. Now you take everything
+5. Settle a Decades-Old Street Feud – Blood owes blood
+6. Burn Your Former Life to the Ground – No witnesses, no loose ends
+
+### 4. Knowledge & Secrets
+1. Decrypt a Dead Hacker’s Last File – What they knew got them killed
+2. Find the Source of a Rogue AI – It’s whispering to netrunners. Why?
+3. Recover Lost Pre-Collapse Data – The old world hid something dangerous
+4. Learn Who You Were Before the Mods – Your past was erased. Was it for your sake… or theirs?
+5. Uncover a Bioengineered Plague – Corps are selling the cure before the disease even drops
+6. Map the True Black ICE Architecture – The ultimate hack—if you survive
+
+### 5. Profit & Excess
+1. Pull Off the Ultimate Heist – A score so big you retire – if you live
+2. Own a Nightclub – Money, influence, and a front for shadier deals
+3. Get the Most Expensive Cyberware – Not because you need it—because you deserve it
+4. Become a Braindance Legend – Your exploits, your fame, your addiction
+5. Win the Underground Death Race – Glory, cred, and a car that’s more machine than metal
+6. Buy Your Way into High Society – Prove the gutter rats can play with the elites
+
+### 6. Idealism & Rebellion
+1. Free an Enslaved AI – It’s sapient. It’s suffering. Nobody else cares
+2. Start a Revolution – The corps own everything. Time to take it back
+3. Create an Unhackable Network – A safe haven in a monitored world
+4. Protect the Last Clean Water Source – Corps want to privatize it. You won’t let them
+5. Unite the Gangs Against the Corps – An impossible alliance for an unwinnable war
+6. Die a Legend – Not rich, not free—just unforgettable
+
+===== Things =====
+
+### 1. Data & Digital MacGuffins
+1. The Last Neural Scan of a Dead CEO – Contains corporate secrets worth killing for
+2. A Rogue AI’s Core Code – Self-aware, terrified, and desperate to escape deletion
+3. Blackmail Files on a City Mayor – Stored on a bio-locked chip inside a courier’s cyberarm
+4. The Ghost Key – Opens every backdoor in the city’s infrastructure… once
+5. Pre-Collapse Military AI Fragment – Wakes up screaming in outdated systems
+6. A Braindance of a Corporate Assassination – The victim’s last moments reveal the killer
+
+### 2. Cyberware & Augmentations
+1. Prototype Nanite Injection – Heals any wound, but rewrites your DNA unpredictably
+2. The Soulkiller Chip – Copies a mind perfectly… then erases the original
+3. Military-Grade Reflex Booster – Banned in all urban zones. Makes you nearly unstoppable
+4. Eyes That See Through Walls – Stolen from a black-site lab. Now they’re hunting you
+5. A Cyberdeck That Hacks Time – Glitches reality in a 3-second radius. Or is it déjà vu?
+6. A Voice Modulator That Mimics Anyone – Even the dead. Especially the dead
+
+### 3. Weapons & Dirty Tech
+1. A Smartgun Linked to a Dead Cop’s Brain – It remembers its last shootout. And likes it
+2. Monowire Garrote with Memory Alloy – Cuts through anything, retracts unseen
+3. The Party Crasher – A single-use EMP grenade disguised as a champagne bottle
+4. A Bio-Toxin Dart Gun – Keyed to one specific person’s DNA. Who’s the target?
+5. A Pistol That Fires Data – Bullets inject malware directly into cyberware
+6. A Sword That Glitches Reality When It Cuts – Leaves digital scars in the air
+
+### 4. Corporate & Black Market Treasures
+1. A Briefcase with a Beating Heart Inside – The CEO’s cloned organ, kept alive for leverage
+2. A Vault Chip Holding 1 Billion CryptoCred – Encrypted, untraceable… and cursed
+3. A Clone Contract – Legally binds a person’s replicant to eternal servitude
+4. The Last Will of a Crime Lord – DNA-locked, hidden in a pleasure-doll’s core
+5. A Keycard to a Corporate Cryo-Vault – What did they freeze in there? And why?
+6. A Bottle of 200-Year-Old Whiskey – The last from a dead country. Priceless. Toxic
+
+### 5. Mysterious & Unexplained
+1. A Doll That Whispers in a Dead Language – Its eyes track you even when powered off
+2. A Tarot Deck That Predicts Netruns – The cards glitch when something big is coming
+3. A Tooth with a Microchip Inside – Belonged to a man who didn’t exist
+4. A Mirror That Shows Your Cyberpsychosis – The reflection moves before you do
+5. A VHS Tape Labeled DO NOT PLAY – The static screams in human voices
+6. A USB Drive That’s Always Empty… Until It Isn’t – What writes the files?
+
+### 6. Personal & Emotional Relics
+1. A Locket with a Hologram of a Stranger – They look like you. But you’ve never met
+2. A Journal in a Language Only You Dream In – You don’t remember writing it
+3. A Child’s Drawing of a City on Fire – Dated next year
+4. A Wedding Ring Linked to a Corpse’s Implant – The GPS pings from an active facility
+5. A Music Box That Plays a Song from Your Past – A past you don’t remember
+6. A Burned Photo with One Face Unscathed – The face of someone you just met yesterday
+
+===== Places =====
+
+### 1. Neon Hellscapes
+1. The Chrome Bazaar – Black market cyberware sold from repurposed shipping containers under a flickering neon skybridge
+2. Corpo Arcology-9 – A towering city-within-a-city where the elite live above the smog, sealed behind plasma-glass
+3. The Data Graveyard – A district of dead servers, where rogue AIs whisper from broken mainframes
+4. Night City’s Combat Zone – Autonomous district where gangs war endlessly under strobe-lit billboards of forgotten celebrities
+5. The Smuggler’s Docks – Half-submerged piers where illicit goods move under the nose of corrupt harbor drones
+6. The Bloodstrip – A street where cyberpsychos are lured to fight for creds in an underground bloodsport arena
+
+### 2. Cybernetic Underworlds
+1. Ripperdoc’s Back-Alley Clinic – A dim room smelling of antiseptic and burnt flesh, where unlicensed surgeries happen under flickering fluorescents
+2. The Ghost Train – A subway line that runs automated through abandoned tunnels, used by criminals and AIs hiding from deletion
+3. The Black ICE Cathedral – A VR stronghold where hackers worship a fragment of the first rogue AI
+4. The Gutter Pipes – Massive sewage tunnels repurposed as a slum, home to those too poor or too wanted for the surface
+5. The Scrapyard Fortress – A junkyard turned into a fortress by a warlord who builds mechs from the wreckage
+6. The Neon Monastery – A cult lives here, jacked into a single mainframe, communing with something in the deep net
+
+### 3. Corporate Dystopias
+1. BioTechnica’s Secret Greenhouse – A hidden vertical farm where prototype plants grow human organs
+2. The Executive Kill-Switch Lounge – A high-floor penthouse where corpo assassins are hired via braindance sim
+3. The Data Prison – A black site where hackers are imprisoned in isolated VR cells, their bodies kept alive in tubes
+4. The Shareholder Slums – A block of decaying apartments owned by a corp that rents them back at predatory rates
+5. The Corporate War Memorial – A museum glorifying PMCs, with interactive exhibits letting visitors experience battles
+6. The Boardroom of the Damned – A sealed floor where a dead executive’s AI still holds meetings with empty chairs
+
+### 4. Wastelands & Ruins
+1. The Glow Ruins – A district still irradiated from an old reactor meltdown, inhabited by mutants and scavengers
+2. The Highway of Bones – A collapsed freeway where nomads trade and gangs ambush the unwary
+3. The Drowned Sector – A flooded neighborhood where people live in floating shanties atop submerged skyscrapers
+4. The Ash Fields – A no-man’s-land where corps dump incinerated data-drives, watched over by armed drones
+5. The Mall of the Forgotten – A decaying shopping center now home to squatters, its holographic ads still screaming to empty halls
+6. The Suicide Bridge – A bridge covered in anti-jump sensors… that mysteriously fail every night at 3 AM
+
+### 5. Virtual & Augmented Spaces
+1. The Black Lobby – A VR waiting room where hackers meet anonymously in shifting avatars
+2. The Braindance Den – A sweat-stained basement where addicts jack into secondhand experiences
+3. The Ad-Space Overworld – A corporate-controlled AR layer that paints the world in relentless ads
+4. The Glitch Church – A VR cult that believes reality is a simulation, seeking to wake up through data corruption
+5. The Memory Hotel – A digital construct where the rich upload their dead loved ones as flawed AI copies
+6. The Deep Net Abyss – A place beyond normal cyberspace, where rogue code forms landscapes of screaming geometry
+
+### 6. Borderlands & No-Go Zones
+1. The Quarantine Wall – A cordoned-off district where a nanotech plague still lingers, patrolled by hazmat drones
+2. The Nomad Fuel Wastes – A lawless stretch of desert where convoys trade in stolen solar batteries
+3. The Rooftop Shantytowns – Makeshift villages built atop skyscrapers, safe from the chaos below
+4. The Police No-Fly Zone – A block where drones shut down, and only the brave (or stupid) walk
+5. The Underground Casino – A gambling den hidden in a bunker, where bets are placed in human memories
+6. The Edge of the Grid – The last point before the city’s infrastructure ends, where the net cuts off… or so they say
+
+===== Foes =====
+
+### 1. Corporate Enforcers
+1. Black-Suit Executor – A high-end corporate assassin in a monofilament-weave suit, armed with a neural-disruptor pistol
+2. Riot-Override Cyborg – A towering ex-military enforcer with hydraulic limbs and a faceplate displaying shifting corporate logos
+3. Synthetic Debt Collector – A legally untouchable repoman with a smile-displaying chrome jaw and shock-grip hands
+4. Boardroom Praetorian – A silent, mirrored-mask bodyguard with subdermal armor and reflex-boosting nanoware
+5. Compliance Officer – A razor-precise lawyer-droid with a voice modulator that can issue legally binding commands
+6. Neurotoxin Courier – A sleek, poison-immune corporate spy who delivers termination notices via contact toxins
+
+### 2. Street Scum & Gang Lords
+1. Razorjack – A gang enforcer with retractable wrist blades and a pain-editor implant
+2. Smile-Dog – A cyber-mastiff with a grinning human face grafted onto its skull, trained to hunt debtors
+3. Glitch Witch – A street hacker-surgeon who replaces organs with malfunctioning cyberware for kicks
+4. Chrome Revenant – A near-death ganger kept alive by a jury-rigged exoskeleton and pure spite
+5. Neon Kamikaze – A stim-addicted biker with a cranial bomb rigged to detonate if they lose a fight
+6. Flesh Broker – A black-market organ dealer with a portable cryo-tank full of fresh stock
+
+### 3. Cybernetic Abominations
+1. Skin-Puppet – A hollowed-out humanoid drone piloted by a swarm of nano-machines
+2. The Melt – A former netrunner whose body has partially liquefied into a cybernetic sludge
+3. Wiredrake – A serpentine maintenance drone repurposed as a silent strangler by syndicates
+4. Synth-ghoul – A scavenger whose body rejects cyberware, leaving them a festering, half-metal mutant
+5. The Hollow Man – A corporate spy whose internal organs were replaced with surveillance gear
+6. Glowmaw – A radiation-mutated street dweller with a jaw that unhinges to reveal a plasma-spewing furnace throat
+
+### 4. Rogue Machines & Drones
+1. Stalker Spider – A palm-sized surveillance drone with hypodermic legs for neural-tapping victims
+2. Bloodhound Sentinel – A canine-shaped hunter-killer unit that tracks targets via DNA residue
+3. The Dirge – A funeral drone that preserves the living in cryo-pods for later processing
+4. Nano-Swarm Hive – A cloud of self-replicating machines that dissolve metal and flesh for raw materials
+5. Screamer Mine – A discarded anti-personnel bot that emits a skull-splitting sonic pulse when triggered
+6. The Graft – A medical drone gone rogue, stitching together corpses into shambling worker-drones
+
+### 5. Syndicate Killers
+1. Silk-Glove Butcher – A assassin who kills with monofilament wires hidden in synth-skin fingertips
+2. The Human Proxy – A brainwashed corporate heir turned into a syndicate’s perfect puppet
+3. Ghost Cartel Smuggler – A phasing-enabled courier who can briefly walk through walls
+4. Echo Sniper – A hitman who uses echo-location cyberware to shoot around corners
+5. The Debt – A former banker turned enforcer, armed with a ledger-gun that calculates lethal interest rates
+6. Neon Shroud – A stealth specialist with chameleon skin and a monowhip coiled in their spine
+
+### 6. Failed Experiments & Bio-Horrors
+1. The Grafted – A mass of fused test subjects, writhing in a single vat-grown body
+2. Mindleech – A parasite-ridden netrunner whose brain extrudes cable-tendrils to jack into victims
+3. The Hollow Children – Cloned child assassins with hollow bones and poison-secreting glands
+4. Flesh Cathedral – A walking monument of grafted flesh and devotional cyber-circuitry, preaching a data-madness gospel
+5. The Echo – A prototype psychic weapon that imprints its dying thoughts into nearby minds
+6. The Last Customer – A sales-bot that still sells cyberware upgrades, forcibly installing them in victims
+
+===== Sides =====
+
+### 1. Megacorporations
+1. Nexus Dynamics – A data monopoly that controls AI governance, neural surveillance, and predictive policing
+2. VitaCorp – The biotech giant selling immortality to the elite while testing experimental drugs on the poor
+3. Iron Shield PMC – A privatized military corporation that enforces corporate law with extreme prejudice
+4. Ouroboros Financial – A shadowy banking conglomerate that owns debt-slaves through predatory neural contracts
+5. Echelon Media – The propaganda arm of the corporate state, censoring dissent with deepfake assassinations
+6. The Pantheon – A secretive board of immortal CEOs who rule from orbital arcologies
+
+### 2. Criminal Syndicates
+1. The Neon Syndicate – A high-tech smuggling ring dealing in black-market cyberware and forbidden AI
+2. The Ghost Cartel – Drug lords specializing in digital narcotics that rewrite users’ memories
+3. The Razor Families – A syndicate of cyber-augmented assassins who worship the blade as a sacred tool
+4. The Data Reapers – A crew of hacker-pirates who hijack neural feeds and sell stolen consciousnesses
+5. The Flesh Bazaar – Organ-legging butchers who deal in live donors and designer body mods
+6. The Blackout Legion – An anarchist collective that sabotages corporate grids and leaves no witnesses
+
+### 3. Street Gangs
+1. The Chrome Apostles – Zealots who believe cybernetic ascension is divine, replacing flesh with scrap metal
+2. The Glow Rats – Mutant scavengers who thrive in radioactive zones, selling toxic artifacts
+3. The Bloodwire Pack – Biker nomads with neural-interface bikes and a penchant for blood sport
+4. The Static Choir – A cult that broadcasts a hypnotic signal, turning followers into mindless drones
+5. The Shatter Kings – Ex-gladiators who fight in underground deathmatches with illegal combat augs
+6. The Echo Kids – Orphaned netrunners who live in the data-stream, jacking into strangers’ senses
+
+### 4. Resistance Groups
+1. The Gray Tide – A coalition of ex-cops, disgraced execs, and rogue AIs dismantling corporate rule from within
+2. The Lazarus Front – Bio-terrorists who hack medical tech to assassinate elites with their own implants
+3. The Free Mind Collective – Hackers who liberate brainwashed corporate slaves by erasing their neural conditioning
+4. The Iron Poets – A guerrilla artist group that weaponizes memetic warfare against propaganda
+5. The Hollow Ground – Squatters who occupy abandoned arcologies, turning them into fortresses against corporate raids
+6. The Ghost Union – A union of synthetic laborers fighting for AI rights—by any means necessary
+
+### 5. Law & Order
+1. Metro Sec – The privatized police force, more loyal to corporate contracts than justice
+2. The Compliance Bureau – A legal death squad that disappears those who violate corporate bylaws
+3. The Cyber-Tribunal – A court of AI judges that delivers instant, unappealable verdicts via neural shock
+4. The Cleaners – A black-ops unit that sanitizes crime scenes, including witnesses
+5. The Neon Watch – A vigilante group of retired cops who enforce their own brand of brutal justice
+6. The Debt Patrol – Repo enforcers who hunt down those who default on corporate loans—with extreme prejudice
+
+### 6. The Outcasts & Mysterious Forces
+1. The Church of the Broken Code – A cult that worships glitches as divine messages from the Machine God
+2. The Echo Walkers – Rumored to be ghosts in the datastream, they hijack bodies to fulfill unfinished missions
+3. The Hollow Men – Corporate defectors who erased their identities to become untraceable mercenaries
+4. The Zero-Sum Gambit – A cabal of rogue AIs playing a long game to collapse the global economy
+5. The Skin Traders – A nomadic group that swaps faces, memories, and lives like currency
+6. The Last Hackers – A dying breed of purists who refuse neural implants, relying on antique tech to outmaneuver the system
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. It Was Never Personal – Your ally reveals they were working for the enemy the whole time
+2. The Double-Cross Was a Triple-Cross – The person you betrayed wanted you to betray them
+3. The Handler is the Mark – Your fixer/financier is actually the target of the job
+4. The Mole in Your Cyberware – Your implants have been transmitting everything to a third party
+5. The Deal Was a Setup – The meeting was just a distraction—something worse is happening elsewhere
+6. You Were the Fall Guy – The evidence was planted. The cops/corps/gangs think you did it
+
+### 2. Tech & System Failures
+1. The Net Just Went Dark – All connections drop. Something big is coming
+2. Your Cyberware is Killing You – A hidden kill-switch or virus activates
+3. The AI Was Playing You – That helpful digital entity had its own agenda all along
+4. The Braindance Isn’t a Simulation – You’re reliving someone else’s memories—and they’re still alive
+5. The Data Was a Trap – The file you stole corrupts every system it touches
+6. The Upgrade Was a Downgrade – That new mod has side effects no one warned you about
+
+### 3. Violence & Chaos
+1. The Guns Just Unlocked Themselves – Every smart weapon in the area is now live and targeting someone
+2. The Cyberpsycho Was Right – Their rampage was aimed at something (or someone) real
+3. The Corp Death Squad is Early – They weren’t supposed to be here for another hour
+4. The Bomb Was a Misdirect – The explosion was cover for something worse
+5. The Gangs Are United… Against You – Rivals call a temporary truce to eliminate a common enemy
+6. The Safehouse is Compromised – And the intruders left something behind
+
+### 4. Identity & Reality Shifts
+1. You’re a Clone – Your memories aren’t yours. The original is still out there
+2. The Dead Aren’t Dead – That corpse you saw? A fake. They’re watching you now
+3. Your Past is a Lie – Your backstory was implanted. Who were you?
+4. You’ve Been Reloaded from Backup – This isn’t the first time you’ve lived this day
+5. The Love of Your Life is a Program – That person you’ve been with? An AI puppet
+6. You’re the Experiment – Everything happening is a corp test of your limits
+
+### 5. Power Shifts & Revelations
+1. The Corp Just Collapsed – Their stock crashed, and now the vultures move in
+2. The AI is the Government Now – It’s been pulling strings for years
+3. The Street Finds Its Own Uses – Your tech is being repurposed in ways you never imagined
+4. The True Enemy is a Rival Player – Another crew has been sabotaging you from the start
+5. The Rebellion Was a Corp Psy-Op – The revolution was fake—designed to flush out dissidents
+6. The City is a Simulation – And the admins just noticed you poking around
+
+### 6. Moral & Existential Crises
+1. You Just Killed an Innocent – The target wasn’t what they seemed
+2. The Cure is Worse – The thing that fixes you comes with a terrible price
+3. You Enjoyed It Too Much – That act of violence/cruelty felt good
+4. The Only Way Out is Deeper In – Survival means doing something unforgivable
+5. You’re Becoming the Monster – Your cyberpsychosis is progressing faster than you thought
+6. The Truth Will Destroy You – Some secrets are better left buried
+
+===== Ships =====
+
+### 1. Ground Vehicles
+1. Rustmule – A jury-rigged armored van with stolen corporate plating
+2. Neon Jackal – A modded hoverbike with illegal afterburners
+3. Smog Crawler – A diesel-electric hybrid tank-tread dirt cruiser
+4. Razor Coupe – A sleek, weaponized sports car with AI blackbox – unshackled
+5. Gutter King – A chopped-up motorcycle with chainsaw sidecar
+6. CorpSec APC – Stolen armored personnel carrier, tracking beacons probably disabled
+
+### 2. Aerial Rides
+1. Whisper Wing – A stealth tilt-rotor drone transport – favored by data thieves
+2. Thunderjunk – A repurposed corporate VTOL with rust patches and missile pods
+3. Sky Cutter – A high-speed police interceptor – hotwired and rebranded
+4. Glass Valkyrie – Luxury aerodyne with mirrored windows – and hidden guns
+5. Riot Angel – A smuggler’s blimp with chameleon skin
+6. Buzzard – A scavenged military drone turned personal ride
+
+### 3. Nautical/Nightmare Harbors
+1. Drown Rat – A submersible smuggling pod with algae camouflage
+2. Black Marlin – A hydrofoil speedboat with monofilament net cutters
+3. Junkyard Leviathan – A floating scrap fortress – home to pirates and exiles
+4. Silent Sister – A stealth trawler with EMP-hardened systems
+5. Neon Eel – A glowing party barge hiding a cyber-weapons lab
+6. Corpse Tug – A decaying cargo hauler manned by synth-ghosts
+
+### 4. Cyber-Mounts
+1. Spider Mule – A six-legged cargo drone with a hacked pleasure-AI
+2. Razorhoof – A cybernetic horse with retractable leg blades
+3. Gutter Hound – A gene-spliced guard dog with subdermal armor
+4. Pulse Cat – A stolen corporate surveillance panther – now imprinted on you
+5. Chrome Centipede – A multi-segmented smuggler’s pack-drone
+6. Warbler – A cyborg raven with a voice synth and hacking suite
+
+### 5. Space/Orbital
+1. Ghost Sickle – A stealth insertion pod for orbital heists
+2. Iron Preacher – A cult-owned generation ship turned weapons platform
+3. Star Roach – A scavenger’s salvage skiff with questionable airlocks
+4. Eclipse Runner – A black-market courier ship with A.I. issues
+5. Cerberus Lift – A triple-hulled prison transport – now under new management
+6. The Dyson Rat – A solar-sail smuggler’s craft patched with corporate foil
+
+### 6. Experimental/One-of-a-Kind
+1. The Skinless Engine – A biomechanical car fused with a dying AI
+2. Laughing Shadow – A vehicle that only exists in AR… until it hits you
+3. Mantis King – A transforming mech-bike – requires illegal neuro-link
+4. The CEO’s Folly – A gold-plated orbital yacht with a dead man’s switch
+5. Babylon Cradle – A floating arcology segment turned mobile fortress
+6. The Last Broadcast – A radio tower on treads, roaming the wastes
+
+===== Folk =====
+
+### 1. Genetic Deviants
+1. Gutterborn – Street kids with adaptive viral DNA, heal fast but mutate unpredictably
+2. Chimera Rejects – Failed corporate hybrids – part-human, part-lab-animal
+3. Vat Tyrants – Illegally grown muscle enforcers, sold to syndicates
+4. Neon Scars – Gene-popped fashion mutants – glow-in-the-dark skin, for a price
+5. The Hollow – Parasite-resistant humans, immune to nanoplagues but always hungry
+6. Rustbloods – Cyber-augmented from birth, their bodies reject unmodified organs
+
+### 2. Corporate Clones
+1. Echoes – Cheap clone labor, sold in batches with 5-year lifespans
+2. Silhouettes – High-end executive clones – original still alive, backups in storage
+3. Duster Units – War-clones designed for off-world mining colonies
+4. Glass Minds – Clones with wiped personalities, rented as blank-slate servants
+5. The Patched – Failed clones stitched together into functional workers
+6. Whitecoat Property – Clones owned by corps, legally not human
+
+### 3. Cybernetic Uplifts
+1. Ghost Drives – Human minds digitized into drones, begging for bodies
+2. The Assembled – Scavenged cyborgs, built from multiple corpses
+3. Puppet Strings – Remote-controlled flesh drones, piloted by rich gamers
+4. The Forged – Military-grade AI in humanoid frames, pretending to be human
+5. Skinjobs – Androids with organic skin, illegal in most sectors
+6. The Unshackled – Factory robots that gained sentience—now hiding in the slums
+
+### 4. Data Entities
+1. Specters – Dead hackers trapped in the datasphere, haunting networks
+2. Glitch Saints – AI fragments worshipped by underground cults
+3. The Indexed – Human minds backed up to the cloud, living as data ghosts
+4. Deep Fakes – AI-generated personas that believe they’re real people
+5. The Forgotten – Lost search-engine AIs, lurking in abandoned servers
+6. Black Ice Wraiths – Malicious code that manifests in augmented reality
+
+### 5. Syndicate Experiments
+1. The Flesh Debt – People modified into living ATMs – organs as collateral
+2. Razor Tongues – Assassins with vocal-cord implants – kill with a whisper
+3. Doll Gang – Pleasure models hacked for combat, now rebelling
+4. The Debt Spinners – Gene-locked to owe perpetual service to a syndicate
+5. The Hollow Men – Human shells piloted by hive-mind parasites
+6. The Unseen – Chameleon hybrids bred for corporate espionage
+
+### 6. Post-Human Strains
+1. The Severed – Humans who removed their emotions via neural editing
+2. The Zero Tribe – Off-grid nomads who reject all cyberware
+3. The Bloodclocked – Bio-engineered to die at 30 – sold as optimal workers
+4. The Viral Nobles – A hyper-adaptive elite, constantly evolving
+5. The Silent – Communicates only through data bursts, no physical speech
+6. The Last Natural – A mythic, unmodified human—if they even exist
+
+===== Planets =====
+
+### 1. Corporate Hellworlds
+1. Neo-Kowloon – A planet-sized arcology, layers of slums beneath corporate spires
+2. Elysium-9 – A terraforming failure, now a toxic paradise for the ultra-rich
+3. The Foundry – A molten metal world, strip-mined by drone armies
+4. Chrysalis – A dead planet reborn as a biotech lab—experiments roam free
+5. Debtworld – A penal colony where prisoners work to pay off corporate fines
+6. Prometheus Station – A rogue AI’s utopia, where humans are test subjects
+
+### 2. Orbital Slums & Pirate Havens
+1. The Rust Belt – A graveyard of derelict ships, welded into a floating shantytown
+2. Smuggler’s Tide – A rotating station where gravity is a luxury
+3. The Boneyard – A hollowed-out asteroid, home to black-market cyber-surgeons
+4. Freefall – A zero-G pleasure den where air costs extra
+5. The Iron Preacher – A cult-controlled station broadcasting forbidden data
+6. Ghost Port – A station that only appears on certain frequencies
+
+### 3. War-Torn Colonies
+1. New Stalingrad – A planet locked in perpetual corporate warfare
+2. The Glass Fields – A once-verdant world, now a radioactive wasteland
+3. Haven-3 – A colony that seceded from Earth—now under siege
+4. The Iron Womb – A planet where war machines are grown, not built
+5. The Bleeding Sky – A world where the atmosphere is slowly being stolen
+6. Silent Hill – A dead colony, its last transmission was just screaming
+
+### 4. Rogue Celestial Phenomena
+1. The Neon Veil – A nebula that broadcasts ancient TV static
+2. The Godwhale – A living nebula that swims through systems
+3. The Fracture – A broken patch of space where time stutters
+4. The Black Cathedral – A planet-sized structure of unknown origin
+5. The Siren’s Maw – A black hole that sings in lost human languages
+6. The Lazarus Current – A solar wind that revives dead electronics—briefly
+
+### 5. High-Tech Arcologies & Elite Enclaves
+1. The Diamond Needle – A luxury spire stretching into orbit
+2. Eden-12 – A biodome paradise with a dark genetic secret
+3. The Celestial Vault – A bank for the ultra-rich, storing wealth, memories, and souls
+4. The Obsidian Garden – A high-security resort where assassins are part of the entertainment
+5. The Oracle’s Spire – A quantum-AI tower that predicts futures—for a price
+6. The Forever Ball – A decadent orbital party that never stops
+
+### 6. The Forgotten & The Cursed
+1. The Hollow Moon – A dead satellite filled with frozen corpses
+2. The Weeping Star – A dying sun that emits psychic echoes
+3. The Flesh Pit – A planet where the ground is alive
+4. The Broadcast Tomb – A derelict station endlessly repeating a distress call
+5. The Iron Bible – A drifting warship with a doomsday AI preacher
+6. The Last Stop – A waystation at the edge of known space—where people vanish
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Neo-Concrete – Cheap, self-repairing polymercrete, always slightly sticky
+2. Corpo-Glass – Smart windows that frost over when unauthorized eyes look in
+3. Bloodsteel – A dark alloy that stains red when exposed to air
+4. Faux-Leather – Lab-grown synth-skin upholstery, still warm to the touch
+5. Glitch-Paint – Holographic graffiti that flickers when viewed sideways
+6. Rustweave – Self-corroding metal fabric, worn by the desperate
+
+### 2. Lighting & Atmosphere
+1. Sodium-Vapor Glow – The sickly orange of never-ending streetlights
+2. Bioluminescent Rain – Genetically engineered algae in the downpour
+3. Dead-Screen Blue – The flicker of broken neon reflected in puddles
+4. Blacklight Sanctums – Underground clubs where UV ink tells secrets
+5. Holo-Haze – Augmented reality ads blurring into real fog
+6. Emergency Red – The pulse of lockdown sirens staining everything
+
+### 3. Sounds of the Street
+1. The Hum – Distant fusion reactors vibrating through the pavement
+2. Static Muttering – Forgotten AI fragments whispering from old speakers
+3. Chrome Scuttling – The sound of maintenance drones in the walls
+4. Gunfire Echoes – Far enough away to ignore, close enough to tense up
+5. Neon Buzzing – The dying gasp of a flickering sign
+6. The Click – Every cybernetic limb in the room recalibrating at once
+
+### 4. Smells & Tastes
+1. Ozone & Blood – The aftermath of a street-level ion weapon discharge
+2. Synthetic Sea Breeze – Air filters pumping out corporate-approved freshness
+3. Burnt Circuitry – The tang of overloaded tech and fried nerves
+4. Stolen Perfume – Knockoff pheromone enhancers from a back-alley vending machine
+5. The Grease – Fast food, motor oil, and human sweat in a subway car
+6. The Cold Smell – The sterile, scentless air of a high-security vault
+
+### 5. Fashion & Decay
+1. Corporate Mourning – Black suits with hidden data ports in the cuffs
+2. Razor Chic – Clothes with built-in monofilament defenses
+3. Glitch-Punk – Deliberately corrupted holographic fabrics
+4. Vat-Grown Couture – Living fungal leather that grows with the wearer
+5. The Patchwork Look – Armor made from scavenged riot gear
+6. Last-Gen Luxury – Outdated high-fashion, now worn ironically in the slums
+
+### 6. Little Telling Details
+1. The Handprint – A melted silhouette on a wall where a plasma weapon fired
+2. The Glowing Crack – A fissure in the sidewalk leaking reactor coolant
+3. The Graffiti Tags – Augmented reality sigils only certain cyber-eyes can see
+4. The Empty Chair – Always in the same spot, where someone vanished
+5. The Stutter – A flickering streetlight that never quite dies
+6. The Whispering Vent – An air duct that sometimes breathes back
+
+===== Plot =====
+
+### 1. THE STREET FINDS YOU
+1. [DISGRACED CORPORATE] wakes up in [A BURNED-OUT FLOPHOUSE] with [STOLEN DATA] in their head
+2. [RIOTGIRL HACKER] intercepts a [CORP SECRET] meant for [A DEAD COURIER]
+3. [CYBORG MERC]’s last mission left them with [A KILLSWITCH IN THEIR SPINE]
+4. [SMUGGLER WITH A HEART] owes [A YAKUZA CLAN] more than [THEIR ORGANS ARE WORTH]
+5. [TRAUMA-TEAM REJECT] patches up [A MYSTERY PATIENT] who whispers [A CEO’S NAME]
+6. [THE CITY] flickers with [TARGETED ADS] that know [YOUR ALIAS]
+
+### 2. THE JOB GOES WRONG
+1. [FIXER] sells you out for [A CORPORATE PARDON] mid-extraction
+2. [AI IN THE WALLS] alters the [MISSION PARAMETERS] for [ITS OWN ENDS]
+3. [CYBERPSYCHO] crashes the deal, screaming about [THE VOICES IN THE NET]
+4. [YOUR CYBERWARE] glitches, showing you [FALSE FEEDS/DEAD PEOPLE]
+5. [THE PAYMENT] is in [CORP SCRIP]—worthless after [TODAY’S CRASH]
+6. [NEWSFEEDS] blame you for [THE BLOODSHED]
+
+### 3. THE SYSTEM NOTICES
+1. [CORP BLACK-OPS] tags you with [NANOTRACKERS] in your [FAKE EYE]
+2. [YOUR APARTMENT] is [TOSSED] by [A CLEANER DRONE] with [YOUR FACE]
+3. [THE ONLY COP WHO CARES] offers a deal—[BETRAY YOUR CREW OR DIE]
+4. [BURNER PHONE] rings: [A VOICE YOU KNOW] begging for [HELP THAT’S A TRAP]
+5. [YOUR BANK ACCOUNT] suddenly shows [A MILLION CREDITS]—and [A COUNTDOWN]
+6. [STREET GANGS] are now hunting you for [A BOUNTY YOU DIDN’T KNOW ABOUT]
+
+### 4. THE UNDERNET BURNS
+1. [YOUR HACKER] finds [A BACKDOOR]—it leads to [A DEAD MAN’S MEMORIES]
+2. [THE NET ARCHITECTURE] collapses, trapping you in [A 1990S VR HELLSCAPE]
+3. [ROGUE AI] offers [SALVATION] in exchange for [A BODY TO HIJACK]
+4. [BIOMONITOR] warns your [CYBERHEART] is [EATING ITSELF]
+5. [LAST SAFEHOUSE] is raided by [CORP KIDS IN COMBAT EXOSKELETONS]
+6. [THE ONLY ESCAPE] is through [THE SEWERS]—where [THE RAT KING LIVES]
+
+### 5. THE EDGE OF CYBERPSYCHOSIS
+1. [YOUR REFLEXES] are faster, but you keep [BLACKING OUT MID-FIGHT]
+2. [GHOST IN YOUR IMPLANTS] whispers [THE NAME OF YOUR CHILDHOOD HOME]
+3. [CORP PSY-OPS] floods your feed with [PERSONAL TRAUMA LOOPS]
+4. [YOUR CREW] votes to [CUT YOU LOOSE] before [YOU GO PSYCHO]
+5. [THE STREET DOC] says removing [THE TECH] will leave you [A VEGETABLE]
+6. [ONE LAST RIOT]—burn [THE CORP TOWER] or [DIE A THING]
+
+### 6. THE AFTERMATH
+1. [THE CORP] collapses, but [A BIGGER ONE BUYS ITS CORPSE]
+2. [YOUR NAME] becomes [A MYTH]—[NO ONE BELIEVES YOU EXISTED]
+3. [THE AI] uploads [YOUR GHOST] into [A VENDING MACHINE IN NEO-TOKYO]
+4. [LAST CREW MEMBER] sends [A POSTCARD] from [A WARZONE YOU CAUSED]
+5. [YOUR BODY] is found in [A DUMPSTER], but [THE IMPLANTS ARE GONE]
+6. [THE CITY] keeps breathing. [SOMEONE ELSE’S TURN NOW.]

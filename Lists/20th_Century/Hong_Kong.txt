@@ -1,0 +1,654 @@
+====== Hong Kong ======
+
+A Roleplaying Game about 1970s, 80s and 90s, Hong Kong Action/gangster/police/crime movies, Hard Boiled (1992), Police Story (1985), Grand Theft Auto Hong Kong, 
+
+===== Roles =====
+
+1: The Force
+1. Beat Cop - Underpaid
+2. Tactical Unit - Armed
+3. SDU Sniper - Professional
+4. Rookie Detective - Naive
+5. Corrupt Captain - Greed
+6. Forensics Expert - Cold
+
+2: The Triads
+1. Street Thug - Violent
+2. Red Pole - Enforcer
+3. Paper Fan - Advisor
+4. Dragon Head - Boss
+5. Smuggler - Fast Boats
+6. Debt Collector - Brutal
+
+3: The Streets
+1. Getaway Driver - Skilled
+2. Professional Thief - Silent
+3. Street Hawker - Informant
+4. Nightclub Hostess - Connected
+5. Underground Medic - Unlicensed
+6. Homeless Drifter - Invisible
+
+4: The Specialized
+1. Hired Assassin - Precise
+2. Safe Cracker - Patient
+3. Arms Dealer - Shady
+4. Arsonist - Pyromaniac
+5. Bodyguard - Loyal
+6. Surveillance Tech - Quiet
+
+5: The Civilians
+1. Investigative Journalist - Reckless
+2. Disgraced Lawyer - Cynical
+3. Shopkeeper - Debt-Ridden
+4. Socialite - Bored
+5. Ex-Convict - Trying
+6. Martial Arts Instructor
+
+6: The Fringe
+1. Undercover Officer - Conflicted
+2. Double Agent - Traitor
+3. Rogue Cop - Violent
+4. Reformed Hitman - Guilt
+5. Gambler - Desperate
+6. Mercenary - Foreigner
+
+===== Ties =====
+
+1: Professional Ties
+1. Partner - Trusting
+2. Long-term Informant
+3. Rival - Professional
+4. Superior - Demanding
+5. Former Protege
+6. Deep-cover Handler
+
+2: Criminal Bonds
+1. Blood Brothers - Oath
+2. Cellmate - Indebted
+3. Gang Lieutenant - Loyal
+4. Supplier - Strictly Business
+5. Extortion Target - Fearful
+6. Fixer - No Questions
+
+3: Personal History
+1. Childhood Friend - Estranged
+2. Ex-Spouse - Bitter
+3. Orphanage Sibling
+4. Secret Lover
+5. Aging Parent - Dependent
+6. Estranged Child
+
+4: Conflict and Debt
+1. Blood Feud - Vendetta
+2. Gambling Debtor - Hounded
+3. Blackmailer - Controlling
+4. Unpaid Life-Debt
+5. Mistaken Identity - Target
+6. Witness - Terrified
+
+5: Neighbourhood Links
+1. Landlord - Impatient
+2. Local Shopkeeper - Friendly
+3. Tea House Regular
+4. Mahjong Partner
+5. Street Doctor - Owed
+6. Temple Priest - Confidant
+
+6: Complicated Allegiances
+1. Undercover Contact - Risky
+2. Former Partner - Corrupt
+3. Informant - Playing Sides
+4. Hostage - Sympathetic
+5. Double-Crosser - Hidden
+6. Witness Protection - Escort
+
+===== Needs =====
+
+1: Duty and Honour
+1. Clear Personal Name
+2. Protect The Partner
+3. Uphold The Code
+4. Serve The Force
+5. Avenge Fallen Comrade
+6. Fulfil Deathbed Promise
+
+2: Greed and Gain
+1. The Big Score
+2. Pay Off Debt
+3. Retire In Luxury
+4. Control The Territory
+5. Extort Local Business
+6. Steal The Shipment
+
+3: Justice and Law
+1. Bust The Kingpin
+2. Expose Police Corruption
+3. Protect The Witness
+4. Recover Stolen Goods
+5. Clean Up Streets
+6. Find Missing Person
+
+4: Personal Survival
+1. Escape The City
+2. Hide The Evidence
+3. Find New Identity
+4. Kill The Assassin
+5. Survive The Night
+6. End The Hunt
+
+5: Power and Status
+1. Rise Within Triad
+2. Oust The Boss
+3. Earn Hard Respect
+4. Silence The Competition
+5. Recruit New Soldiers
+6. Build Criminal Empire
+
+6: Redemption and Peace
+1. Leave The Life
+2. Make Final Amends
+3. Protect Innocent Family
+4. Find Spiritual Solace
+5. Save Dying Friend
+6. Stop The Violence
+
+===== Things =====
+
+1: Hardware
+1. Service Pistol - Reliable
+2. Pump Action Shotgun
+3. Dual Handguns - Chrome
+4. Folding Meat Cleaver
+5. Heavy Submachine Gun
+6. Brass Knuckles - Bloodied
+
+2: Tools of the Trade
+1. Police Scanner - Static
+2. High-speed Modem
+3. Lockpicking Kit - Professional
+4. Surveillance Bug - Hidden
+5. Forged Passport - Convincing
+6. Heavy Bolt Cutters
+
+3: The MacGuffins
+1. Encrypted Silver Disk
+2. Ledger of Payments
+3. Bag of Diamonds
+4. Incriminating Video Tape
+5. Heroin Shipment - Bricks
+6. Rare Jade Figurine
+
+4: Street Essentials
+1. Burner Phone - Prepaid
+2. Zippo Lighter - Engraved
+3. Thick Cash Envelope
+4. Pack of Cigarettes
+5. Bloody Handkerchief
+6. Motorbike Helmet - Tinted
+
+5: Heavy Gear
+1. Kevlar Vest - Hidden
+2. Molotov Cocktail - Ready
+3. Briefcase Bomb - Timer
+4. Sniper Rifle - Case
+5. Electric Stun Baton
+6. Riot Shield - Scuffed
+
+6: Personal Artifacts
+1. Family Photo - Faded
+2. Police Badge - Tarnished
+3. Triad Medallion - Gold
+4. Lucky Mahjong Tile
+5. Letter of Resignation
+6. Blood-stained Notebook
+
+===== Places =====
+
+1: The Law
+1. Precinct - Fluorescent Lights
+2. Impound Yard - Rusting
+3. High-Security Hospital Wing
+4. Evidence Locker - Cramped
+5. Interrogation Room - Cold
+6. Roof-top Helipad - Windy
+
+2: Criminal Dens
+1. Mahjong Parlour - Smoky
+2. Underground Casino - Gilded
+3. Cargo Container - Secluded
+4. Windowless Meat Locker
+5. Luxury Penthouse - Sterile
+6. Back-alley Massage Parlour
+
+3: Industrial Decay
+1. Abandoned Textile Mill
+2. Shipyard - Heavy Cranes
+3. Derelict Tenement - Squalid
+4. Auto-wrecker's Yard - Dogs
+5. Flooded Basement - Dark
+6. Construction Site - Rebar
+
+4: Public Spaces
+1. High-speed Expressway
+2. Crowded Wet Market
+3. Multi-storey Car Park
+4. Neon-lit Nightclub - Loud
+5. Dim Sum Restaurant
+6. Busy Ferry Terminal
+
+5: The Fringe
+1. Hillside Shanty Town
+2. Rural Walled Village
+3. Container Ship - Docked
+4. Under-bridge Homeless Camp
+5. Junk Boat - Drifting
+6. Rooftop Pigeon Shack
+
+6: Spiritual and Solemn
+1. Incense-filled Temple - Quiet
+2. Hillside Cemetery - Terraced
+3. Catholic Cathedral - Echoing
+4. Colonial Social Club
+5. Private Garden - Walled
+6. Desolate Beach - Junk
+
+===== Foes =====
+
+1: Beat Cops
+1. Patrol Officers - Paunchy
+2. Rookie Pair - Nervous
+3. Riot Squad - Shielded
+4. K-9 Unit - Barking
+5. Traffic Cop - Whistle
+6. Plainclothes Detective - Tired
+
+2: Triad Soldiers
+1. Machete Thugs - Masked
+2. Suit-and-Tie Enforcers - Cold
+3. Debt Collection Crew
+4. Tattooed Brawlers - Drunk
+5. Lookout Boys - Radio
+6. Ritual Executioner - Silent
+
+3: The Specialists
+1. Professional Hitman - Suit
+2. Counter-Terrorist Team - Black
+3. Combat Diver - Wet
+4. Marksman - High Ground
+5. Demolitions Expert - Brash
+6. Martial Arts Disciple
+
+4: Street Elements
+1. Rival Gang Initiates
+2. Hired Dockworkers - Crowbars
+3. Mercenary Biker Gang
+4. Desperate Junkies - Shivs
+5. Corrupt Bodyguards - Bulky
+6. Underground Fight Clubbers
+
+5: Heavy Hitters
+1. Chain-smoking Gunmen
+2. Dual-wielding Killers - Slick
+3. Grenadier - Heavy Vest
+4. Chainsaw Madman - Laughing
+5. M60 Gunner - Braced
+6. Silent Knife Specialist
+
+6: Support and Security
+1. Night-watchmen - Flashlights
+2. Armoured Van Guards
+3. Corporate Security - Earpiece
+4. Barking Guard Dogs
+5. Tech-thief - Jamming
+6. Smuggler Captain - Armed
+
+===== Sides =====
+
+1: The Triad Clans
+1. Sun Yee On - Traditional
+2. 14K - Violent Fragmented
+3. Wo Shing Wo - Elderly
+4. Big Circle Gang - Military
+5. Shui Fong - Financial
+6. Luen Group - Youthful
+
+2: Law Enforcement
+1. Narcotics Bureau - Dirty
+2. Organized Crime Bureau - Elite
+3. Internal Investigations - Hated
+4. Special Duties Unit - Paramilitary
+5. Marine Police - Isolated
+6. ICAC - Untouchable
+
+3: Foreign Interests
+1. Russian Bratva - Brash
+2. Japanese Yakuza - Disciplined
+3. British Intelligence - Shadowy
+4. American CIA - Meddling
+5. Mainland Chinese Public Security
+6. Vietnamese Mercenaries - Desperate
+
+4: The Corporate Web
+1. Jardine-Style Trading House
+2. Shipping Conglomerate - Corrupt
+3. Real Estate Cartel
+4. Private Security Firm
+5. Tabloid Media Empire
+6. Tech Startup - Money-Laundering
+
+5: Neighbourhood Power
+1. Hawker's Union - Militant
+2. Trawler Fleet - Clan-Based
+3. Walled City Elders
+4. Underground Labour Syndicate
+5. Church Charity - Front
+6. Temple Management Committee
+
+6: The Shadows
+1. Rogue Intelligence Cell
+2. Secret Police Society
+3. Black Market Surgeons
+4. Gun-Running Consortium
+5. Counterfeit Ring - Precise
+6. Professional Fixer Network
+
+===== Twists =====
+
+1: Identity Shifts
+1. Partner Is Undercover
+2. Target Is Related
+3. Foe Is Father
+4. Witness Is Killer
+5. Victim Never Existed
+6. Leader Is Imposter
+
+2: Betrayal and Greed
+1. Pay-off Is Counterfeit
+2. Fixer Sold Location
+3. Boss Wants Death
+4. Lover Calls Police
+5. Safe Is Empty
+6. Informant Plays Both
+
+3: External Interference
+1. Rival Gang Attacks
+2. Cleaners Arrive Early
+3. Building Under Siege
+4. Third Party Intervenes
+5. Natural Disaster Strikes
+6. Unrelated Police Raid
+
+4: Hidden Agendas
+1. Evidence Is Fake
+2. Mission Was Distraction
+3. Killers Are Cops
+4. Drugs Are Flour
+5. Weapon Is Bugged
+6. Body Is Missing
+
+5: Situational Irony
+1. Gun Jams Now
+2. Car Won't Start
+3. Target Saves You
+4. Hostage Has Gun
+5. Timer Is Fast
+6. Key Doesn't Fit
+
+6: The Long Game
+1. Heist Was Setup
+2. Arrest Was Planned
+3. Death Was Faked
+4. Records Were Scrubbed
+5. Mentor Is Mastermind
+6. War Was Orchestrated
+
+===== Rides =====
+
+1: Street Level
+1. Beaten Delivery Van
+2. Rusty 125cc Scooter
+3. Stolen Hatchback - Modified
+4. Red Toyota Taxi
+5. Heavy Freight Lorry
+6. Armoured Security Truck
+
+2: Luxury and Status
+1. Black Executive Saloon
+2. Vintage British Roadster
+3. Italian Supercar - Low
+4. Chauffeur-driven Limousine
+5. German Luxury SUV
+6. Chrome Sports Bike
+
+3: Watercraft
+1. Wooden Junk Boat
+2. High-speed Smuggling Skiff
+3. Rusting Coastal Trawler
+4. Luxury Motor Yacht
+5. Star Ferry - Crowded
+6. Industrial Cargo Ship
+
+4: The Chase
+1. Turbocharged Street Racer
+2. Police Interceptor - White
+3. Courier Bicycle - Fast
+4. Off-road Dirt Bike
+5. Stripped-out Getaway Car
+6. Classic Muscle Car
+
+5: Public Transport
+1. Double-decker Bus
+2. Narrow Green Minibus
+3. Steel Subway Train
+4. Peak Tram - Steep
+5. Airport Express Train
+6. Cable Car - Swaying
+
+6: Heavy and Air
+1. Police Helicopter - Searchlight
+2. Private Medical Chopper
+3. News Crew Van
+4. Forklift - Industrial
+5. Fire Engine - Sirens
+6. Bulldozer - Construction Site
+
+===== Politics =====
+
+1: Political Currents
+1. Handover Anxiety - 1997
+2. Colonial Bureaucracy - Cold
+3. Pro-Democracy Student Rallies
+4. Anti-Corruption Purge - ICAC
+5. Mainland Integration - Fear
+6. Labour Strike - Violent
+
+2: Street Philosophies
+1. Fatalism - Bad Luck
+2. Hyper-Capitalism - Get Rich
+3. Ancestor Worship - Duty
+4. Nihilism - No Future
+5. Social Darwinism - Strongest
+6. Superstitious Taoism - Feng-Shui
+
+3: Subcultures and Fashion
+1. Heroic Bloodshed - Trenchcoats
+2. Neon-Punk - Dyed Hair
+3. Corporate Suit - Power
+4. Street Athleisure - Tracksuits
+5. Traditional Silk - Qipao
+6. Biker Leather - Studded
+
+4: Grand Plots
+1. The Great Betrayal
+2. Hostile Corporate Takeover
+3. Controlled Neighborhood Arson
+4. Political Assassination - Coverup
+5. Massive Currency Devaluation
+6. Systematic Police Purge
+
+5: Social Movements
+1. Squatter Village Resistance
+2. Anti-British Riot - Nationalist
+3. Migrant Worker Rights
+4. Underground Press - Radical
+5. Environmental Protest - Harbor
+6. Religious Revival - Cultist
+
+6: Criminal Codes
+1. Honour Among Thieves
+2. Strict Triad Ritualism
+3. "Mercenary" Logic - Profit
+4. Vigilante Justice - Rogue
+5. Omertà - Deadly Silence
+6. Brotherly Sacrifice - Martyr
+===== Vibes =====
+
+1: Sensory Overload
+1. Neon Light - Flickering
+2. Humid Air - Heavy
+3. Sizzling Wok - Grease
+4. Thumping Techno - Muffled
+5. Smell of Incense
+6. Rotting Garbage - Sweet
+
+2: Urban Textures
+1. Corrugated Iron - Rusted
+2. Cracked Ceramic Tiles
+3. Peeling Movie Posters
+4. Damp Concrete - Mossy
+5. Scaffolding Bamboo - Creaking
+6. Shattered Glass - Diamonds
+
+3: Visual Motifs
+1. Potted Orange Trees
+2. Spinning Ceiling Fan
+3. Red Plastic Stools
+4. Caged Songbirds - Singing
+5. Golden Dragon Statue
+6. Flickering Black-White TV
+
+4: Weather and Light
+1. Sudden Monsoon Downpour
+2. Low Hanging Fog
+3. Blinding Solar Glare
+4. Shadowy Back-Alley Grime
+5. High-Contrast Sodium Streetlamps
+6. Stifling Noon Heat
+
+5: The Human Element
+1. Blood-Stained White Shirt
+2. Constant Cigarette Smoke
+3. Sweat-Drenched Foreheads
+4. Gold Tooth - Glinting
+5. Manicured Long Fingernails
+6. Scarred Knuckles - Raw
+
+6: Cinematic Cues
+1. Slow-Motion Debris - Floating
+2. Exploding Fruit Crate
+3. Flying White Pigeons
+4. Spent Shell Casings
+5. Rain-Slicked Tarmac - Glossy
+6. Broken Neon Sign
+
+===== Events =====
+
+1: Civil Unrest
+1. General Strike - Chaos
+2. Student Protest - Teargas
+3. Anti-Colonial Riot - Fire
+4. Housing Market Collapse
+5. Massive Power Outage
+6. Border Crossing Blockade
+
+2: Natural Disasters
+1. Typhoon Signal 10
+2. Hillside Landslide - Buried
+3. Flash Flood - Subway
+4. Record Heatwave - Death
+5. Seasonal Flu Outbreak
+6. Coastal Tsunami Warning
+
+3: Man-Made Catastrophe
+1. High-Rise Construction Collapse
+2. Chemical Leak - Harbour
+3. Ferry Collision - Sinking
+4. Squatter Village Fire
+5. Warehouse Explosion - Shrapnel
+6. Airplane Emergency Landing
+
+4: Criminal Milestones
+1. Brazen Jewellery Heist
+2. Triad Summit Raid
+3. Public Execution - Video
+4. Police Chief Assassinated
+5. Prison Break - Armed
+6. Massive Drug Bust
+
+5: Political Shifts
+1. Handover Treaty Signed
+2. Governor Resigns - Scandal
+3. Martial Law Declared
+4. New Currency Issued
+5. Espionage Ring Exposed
+6. Election Results Contested
+
+6: Global Fallout
+1. Proxy War Spills
+2. Stock Market Crash
+3. Refugee Crisis Arrival
+4. Foreign Fleet Docking
+5. International Trade Sanctions
+6. Global Pandemic Lockdown
+
+===== Plot =====
+
+1: The Set-Up (Inciting Incidents)
+1. [PROTAGONIST] accepts a job from [FACTION] to recover [MACGUFFIN].
+2. [FOE] brutally murders [BOND] during a routine [LOCATION] meeting.
+3. [PROTAGONIST] is assigned to go undercover within [FACTION] to find [FOE].
+4. [BOND] begs [PROTAGONIST] for protection after stealing [MACGUFFIN] from [FACTION].
+5. [PROTAGONIST] witnesses [FOE] committing a crime at [LOCATION].
+6. [FACTION] offers [PROTAGONIST] a chance to clear a debt by eliminating [FOE].
+
+2: The Investigation (Gathering Intel)
+1. [PROTAGONIST] interrogates [FOE] at [LOCATION] to find the whereabouts of [BOND].
+2. [PROTAGONIST] uses [MACGUFFIN] to track the movements of [FACTION].
+3. [BOND] provides [PROTAGONIST] with a secret ledger hidden at [LOCATION].
+4. [PROTAGONIST] stakes out [LOCATION] and observes [FOE] meeting with [BOND].
+5. [PROTAGONIST] recovers [MACGUFFIN] from a locker at [LOCATION], revealing [TWIST].
+6. [PROTAGONIST] infiltrates [LOCATION] disguised as a member of [FACTION].
+
+3: The Complication (Rising Tension)
+1. [PROTAGONIST] is cornered at [LOCATION] by a squad of [FOE].
+2. [TWIST] reveals that [BOND] has been working for [FACTION] all along.
+3. [PROTAGONIST] must choose between saving [BOND] or securing [MACGUFFIN].
+4. [FOE] kidnaps [BOND] to force [PROTAGONIST] into delivering [MACGUFFIN].
+5. [FACTION] declares a bounty on [PROTAGONIST], making [LOCATION] unsafe.
+6. [PROTAGONIST] is framed for a murder at [LOCATION] by [FOE].
+
+4: The Turning Point (Mid-Point Shift)
+1. [PROTAGONIST] survives an assassination attempt at [LOCATION] by [FOE].
+2. [TWIST] proves that the original mission for [FACTION] was a total setup.
+3. [PROTAGONIST] forms an uneasy alliance with [BOND] to take down [FOE].
+4. [MACGUFFIN] is destroyed or stolen at [LOCATION], changing the stakes.
+5. [PROTAGONIST] discovers that [FACTION] and [FACTION] are secretly working together.
+6. [PROTAGONIST] abandons their duty to [FACTION] to pursue a personal vendetta against [FOE].
+
+5: The Escalation (The Point of No Return)
+1. [PROTAGONIST] leads a desperate raid on [LOCATION] to rescue [BOND].
+2. [FOE] executes [BOND] in front of [PROTAGONIST] at [LOCATION].
+3. [PROTAGONIST] uses [MACGUFFIN] to lure [FACTION] into a deadly trap at [LOCATION].
+4. [FACTION] burns down [LOCATION], leaving [PROTAGONIST] with nothing to lose.
+5. [PROTAGONIST] is forced to kill [BOND] due to [TWIST].
+6. [PROTAGONIST] arms themselves with [MACGUFFIN] for a final stand against [FOE].
+
+6: The Climax (Hard Boiled Finale)
+1. [PROTAGONIST] and [FOE] engage in a high-speed chase involving [VEHICLE].
+2. [PROTAGONIST] fights through waves of [FOE] to reach the top of [LOCATION].
+3. A massive [EVENT] destroys [LOCATION] while [PROTAGONIST] duels [FOE].
+4. [PROTAGONIST] sacrifices their life to ensure [BOND] escapes with [MACGUFFIN].
+5. [PROTAGONIST] executes [FOE] at [LOCATION], but is immediately surrounded by [FACTION].
+6. [PROTAGONIST] and [BOND] walk away from the wreckage of [LOCATION] as [EVENT] unfolds.
+
+

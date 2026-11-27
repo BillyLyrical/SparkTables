@@ -1,0 +1,653 @@
+====== Commedia ======
+
+The Real "Commedia dell'arte", Italian comic theatre,  popular throughout Europe between the 16th and 18th centuries. Be true to the art and to Flaminio Scala's scenarios.
+
+===== Roles =====
+
+### 1. The Lovers - Innamorati
+1. Isabella – The beautiful, poetic, and vain female lover
+2. Flavio – The handsome, eloquent, and equally vain male lover
+3. Ottavio – A more melancholic or philosophical lover
+4. Silvia – A spirited, sometimes capricious female lover
+5. Leandro – A passionate but fickle young man
+6. Vittoria – A coquettish or cunning female lover
+
+### 2. The Masters - Vecchi
+1. Pantalone – A greedy, lecherous Venetian merchant
+2. Il Dottore – A pompous, pseudo-intellectual Bolognese lawyer
+3. Il Capitano – A braggart soldier, cowardly but full of tall tales
+4. Brighella (older variant) – A cunning, manipulative servant-master
+5. Geronimo – A fussy, conservative old man – less common but classic
+6. Cassandro – A paranoid, miserly old man – from Scala’s scenarios
+
+### 3. The Servants/Fools - Zanni
+1. Arlecchino – The acrobatic, hungry, and mischievous servant
+2. Brighella – A sly, opportunistic servant – can be smart or cruel
+3. Pulcinella – A hunchbacked, lazy, and witty Neapolitan rogue
+4. Colombina – A clever, flirtatious maidservant – often Arlecchino’s love
+5. Scapino – A trickster who thrives on chaos and schemes
+6. Mezzettino – A charming, talkative servant – known for his stripes
+
+### 4. The Comic Foils
+1. Tartaglia – A stuttering, myopic bureaucrat or lawyer
+2. Coviello – A sly, masked Neapolitan trickster – similar to Brighella
+3. Fritellino – A smaller, more agile Zanni variant
+4. Burattino – A naive, childlike servant – often victim of pranks
+5. Trappolino – A simpleton who bumbles into solutions
+6. Zanni (Generic) – The baseline foolish servant, adaptable to any scenario
+
+### 5. The Female Power Roles
+1. Smeraldina – A bold, outspoken maidservant – like Colombina but fiercer
+2. Franceschina – A rustic, bawdy female servant
+3. Rosaura – A noblewoman with agency – sometimes a Lover variant
+4. Ruffiana – An old bawd or matchmaker – often a meddler
+5. Pasquella – A gossipy, superstitious townswoman
+6. Nespola – A grumpy, sharp-tongued maid
+
+### 6. The Outsiders & Special Roles
+1. Pedrolino – A melancholic, white-faced servant – precursor to Pierrot
+2. Scaramuccia – A roguish, sword-fighting braggart
+3. Il Magnifico – A parody of nobility – sometimes = Pantalone
+4. Corallina – A fiery, independent maidservant
+5. Flamminia – A Lover with a more dramatic or tragic edge
+6. Messer Nicia – A foolish, cuckolded scholar – from Scala’s The Deceived
+
+===== Ties =====
+
+### 1. Romantic Entanglements
+1. Star-Crossed Lovers – Kept apart by family or class (e.g., Isabella & Flavio, but Pantalone forbids it)
+2. Unrequited Obsession – A fool (Pedrolino) loves a Lover (Silvia), who scorns him
+3. Forced Betrothal – Pantalone tries to wed his daughter (Rosaura) to Dottore’s idiot son
+4. Secret Affairs – Colombina and Arlecchino meet behind their masters’ backs
+5. Fake Courtship – A servant impersonates nobility to seduce – then chaos ensues
+6. Love Triangle – Two Lovers (Ottavio/Leandro) duel over one – Vittoria
+
+### 2. Master-Servant Bonds
+1. Reluctant Loyalty – Zanni obeys Pantalone but constantly undermines him
+2. Parasitic Symbiosis – Brighella helps Il Capitano while robbing him blind
+3. False Friendship – Dottore pretends to mentor Arlecchino – to exploit him
+4. Servant vs. Servant – Colombina sabotages Pulcinella to win Arlecchino’s favor
+5. Tyrant & Rebel – A cruel master (Cassandro) vs. a vengeful servant – Scapino
+6. Shared Secret – Servants team up to hide a blunder (e.g., broken vase)
+
+### 3. Family Ties
+1. Greedy Inheritance – Pantalone fakes death to test his heirs’ loyalty
+2. Disowned Heir – A Lover (Flavio) rebels against his father’s (Pantalone) plans
+3. Overbearing Parent – Dottore forces his daughter to marry for status
+4. Sibling Rivalry – Two Zanni (Arlecchino & Brighella) compete for favor
+5. Fake Kinship – A servant poses as a long-lost relative for free room/board
+6. Dysfunctional Dynasty – The Vecchi (Pantalone/Dottore) scheme over a will
+
+### 4. Social Hierarchies
+1. Class Clash – A Lover (Ottavio) scorns Zanni (Trappolino) as beneath him
+2. Upstart vs. Elite – Il Capitano claims nobility, but everyone knows he’s a fraud
+3. The Pretender – A servant (Mezzettino) acts aristocratic – until exposed
+4. Power Inversion – Zanni tricks Vecchi into serving him for a day
+5. Town vs. Outsider – Villagers mock Tartaglia’s stutter or Pulcinella’s accent
+6. False Patronage – Dottore sponsors an artist – who’s really a scammer
+
+### 5. Alliances & Betrayals
+1. Temporary Truce – Rival Vecchi (Pantalone/Dottore) team up against servants
+2. The Double-Cross – Brighella promises to help Arlecchino, then betrays him
+3. Mutual Blackmail – Colombina knows Pantalone’s secret, he knows hers
+4. Frenemies – Il Capitano and Scaramuccia brag but fear each other
+5. The Fall Guy – Zanni (Burattino) is framed for a crime he didn’t commit
+6. Revenge Pact – Lovers and servants unite to humiliate Pantalone
+
+### 6. Absurd Dependencies
+1. Financial Puppetry – Pantalone controls Dottore’s debts – and thus his choices
+2. Love Potion Farce – A character (Dottore) sells a fake elixir, causing chaos
+3. The Eternal Debt – Zanni owes money to everyone – but repays in pranks
+4. Shared Delusion – The cast believes a donkey is a nobleman
+5. The Prophecy – A fake fortune (from Ruffiana) dictates everyone’s actions
+6. The Unbreakable Oath – Characters swear on a trivial thing (e.g., a meat pie)
+
+===== Needs =====
+
+### 1. Love & Lust
+1. Win the Lover’s Heart – A suitor (Flavio) vows to serenade Isabella into submission
+2. Escape Arranged Marriage – Rosaura plots to flee her betrothal to Dottore’s buffoon son
+3. Seduce for Revenge – Colombina tricks Pantalone into humiliation for mistreating her
+4. Prove Fidelity – A Lover (Ottavio) tests their beloved (Silvia) with an elaborate ruse
+5. Marry for Money – Pantalone woos a young widow – who’s actually a servant in disguise
+6. Cure Unrequited Love – Pedrolino seeks a “magic potion” (from a quack) to forget Silvia
+
+### 2. Wealth & Status
+1. Inherit a Fortune – Pantalone fakes his death to see which heir mourns – or celebrates
+2. Climb the Social Ladder – Il Capitano forges noble papers to impress the Vecchi
+3. Avoid Creditors – Dottore disguises himself as a foreign merchant to dodge debts
+4. Strike a Dubious Deal – Brighella sells “authentic” relics to the highest bidder
+5. Steal the Treasure – Arlecchino and Pulcinella plot to rob Pantalone’s strongbox
+6. Win a Gambling Debt – Zanni bets his freedom – and loses spectacularly
+
+### 3. Power & Control
+1. Rule the Household – A servant (Scapino) manipulates the Vecchi into obeying him
+2. Humiliate a Rival – Dottore spreads fake gossip about Pantalone’s baldness
+3. Usurp the Master – Brighella conspires to replace Pantalone as head of the house
+4. Enforce Order – A strict Vecchio (Cassandro) bans laughter – chaos ensues
+5. Gain Military Glory – Il Capitano invents battles where he “single-handedly won.”
+6. Control the Narrative – Colombina forges letters to manipulate the Lovers’ romance
+
+### 4. Freedom & Escape
+1. Flee Servitude – Arlecchino disguises himself as a nobleman to escape work
+2. Break a Curse – Tartaglia believes he’s hexed and begs charlatans for help
+3. Avoid the Law – Pulcinella hides in a laundry basket to evade the constable
+4. Run from a Duel – Il Capitano challenges a foe, then tries to weasel out
+5. Leave the Country – A Lover (Leandro) plans to elope but keeps missing the boat
+6. Find a New Patron – A starving artist (played by Zanni) flatters every Vecchio in town
+
+### 5. Revenge & Justice
+1. Punish a Cheater – Smeraldina exposes her unfaithful lover with a public sham
+2. Avenge an Insult – Pulcinella vows to glue Pantalone’s beard to his chair
+3. Right a Wrong – A servant (Burattino) seeks justice for being framed
+4. Settle a Grudge – Two Vecchi (Pantalone/Dottore) duel via proxy – their servants
+5. Expose a Fraud – Colombina reveals Il Capitano’s “heroics” as tall tales
+6. Destroy Reputation – A spurned Lover (Vittoria) forges a scandalous pamphlet
+
+### 6. Absurd & Whimsical
+1. Become Invisible – Zanni buys a “magic cloak” – it’s just a sack with holes
+2. Invent a Useless Machine – Dottore’s “automatic macaroni fork” fails spectacularly
+3. Find the Perfect Meal – Arlecchino quests for a mythical giant meatball
+4. Speak Elegantly – Tartaglia practices not stuttering – with disastrous results
+5. Live Forever – Pantalone drinks a youth potion – it’s just vinegar
+6. Teach the Donkey Latin – Dottore’s latest “scholarly endeavor.”
+
+===== Things =====
+
+### 1. Weapons of Farce
+1. Wooden Sword – Il Capitano’s “trusty blade” – it snaps in half during his first swing
+2. Sack of Flour – Used to “assassinate” a rival – ends up coating everyone
+3. Bladder-on-a-Stick – Slapstick’s literal namesake, for cartoonish beatings
+4. Rusty Dagger – Pulcinella brandishes it dramatically – it’s actually a cheese knife
+5. Love Letter (Intercepted) – Stolen by a servant, read aloud to humiliate the sender
+6. Fake Poison Vial – Used to fake a suicide – everyone panics over water
+
+### 2. Tools of Deception
+1. False Nose/Mustache – Terrible disguise worn by Arlecchino to impersonate nobility
+2. Magic “Invisibility” Cloak – Just a burlap sack with eyeholes
+3. Forged Will – Brighella alters Pantalone’s testament to name himself heir
+4. Two-Faced Portrait – Flips between a beauty and a hag to trick a suitor
+5. Doppelgänger Mask – Used to frame someone – poor Burattino is blamed
+6. “Ancient” Prophecy Scroll – Scribbled by Dottore to manipulate the household
+
+### 3. Objects of Desire
+1. Bag of Gold Coins – Stolen, lost, or fake – Pantalone gnaws one to test it
+2. The Lover’s Portrait – Silvia cherishes it; Arlecchino draws a mustache on it
+3. Key to the Strongbox – Hidden in Zanni’s pants – cue frantic searching
+4. Elusive Meat Pie – Arlecchino’s obsession, always snatched away
+5. Diamond Necklace – Actually glass, but sparks a duel anyway
+6. The “Unbreakable” Vase – Shatters the moment someone boasts about it
+
+### 4. Absurd Contraptions
+1. Automatic Spaghetti Fork – Dottore’s invention – launches food at the ceiling
+2. Love Potion #9 – Just wine with food coloring – but everyone acts lovesick
+3. Fake Beard on a String – Used to impersonate Pantalone – it keeps falling off
+4. Telescope for Spying – Collapses inward, poking the user’s eye
+5. Portable Guillotine – For “executing” flies – a prank by Scapino
+6. Mechanical Nightingale – Won’t stop squawking during a serenade
+
+### 5. Symbols of Status
+1. Feathered Hat – Il Capitano’s prized possession – stolen by a monkey
+2. Seal of Nobility – Pressed into wax to forge documents – melts in the sun
+3. Long Scroll of Titles – Dottore unfurls it to impress – it’s just grocery lists
+4. Ceremonial Key to the City – Awarded to Il Capitano – it opens nothing
+5. Silk Handkerchief – Flaunted by a Lover, used to clean a shoe by mistake
+6. Broken Pocket Watch – Pantalone checks it constantly; it’s always wrong
+
+### 6. MacGuffins of Mayhem
+1. The Missing Will – Tossed in the fireplace, fished out half-burned
+2. Stolen Love Letter – Reveals a secret if decoded – no one can read the handwriting
+3. The Cursed Ring – “Whoever wears it will die!” – It’s just stuck on a finger
+4. Map to Hidden Treasure – Leads to the outhouse – Brighella’s prank
+5. Baby Swaddle – Holds a cat, not an heir – Pantalone’s “grandchild”
+6. The “Dead” Parrot – It’s sleeping – cue Monty Python antics
+
+===== Places =====
+
+### 1. Urban Havens
+1. Pantalone’s Counting House – Where gold is hoarded… and stolen
+2. The Venetian Tavern – Drunken boasts lead to brawls and mistaken identities
+3. Dottore’s Library – Piled with fake books – filled with cheese
+4. Il Capitano’s Lodgings – A rented room he claims is a “fortress of war.”
+5. The Brothel (Disguised) – Where nobles go “incognito” – everyone knows
+6. The Marketplace – Pickpockets, flower sellers, and gossip swirl
+
+### 2. Domestic Mayhem
+1. The Courtyard Fountain – Lovers meet here; servants eavesdrop here
+2. Pantalone’s Balcony – For serenades… and chamber pot accidents
+3. The Kitchen – Arlecchino’s kingdom – food vanishes mysteriously
+4. The Master’s Bedroom – Where secrets hide… under the mattress
+5. The Servants’ Quarters – Cramped, filthy, and full of schemes
+6. The Wine Cellar – Where Zanni “guard” the casks – by drinking them
+
+### 3. Rural Escapes
+1. The Rustic Inn – Run by a sly innkeeper – Brighella in disguise
+2. The Moonlit Vineyard – Lovers rendezvous, Zanni set traps
+3. The Haunted Mill – “Ghosts” are just Pulcinella stealing flour
+4. The Shepherd’s Hut – A hideout for fugitives – and amorous trysts
+5. The Gypsy Camp – Where fortunes are told – all lies
+6. The Abandoned Monastery – Perfect for secret meetings… or fake hauntings
+
+### 4. Power Centers
+1. The Magistrate’s Court – Bribes change hands; truth is optional
+2. The Guildhall – Pantalone and Dottore bicker over fake honors
+3. The Harbor Dock – Ships bring strangers… and trouble
+4. The Nobleman’s Villa – Borrowed for a party – trashed by Zanni
+5. The Army Barracks – Il Capitano’s “regiment” – three drunk recruits
+6. The University – Where Dottore “lectures” – on nonsense
+
+### 5. Transitory Spaces
+1. The Crossroads – Where destinies collide – and Zanni get lost
+2. The Ferryboat – A floating stage for theft and flirtation
+3. The Forest Path – Bandits lurk – or so Il Capitano claims
+4. The City Gates – Guarded by a fool – who naps
+5. The Carnival Streets – Masks make mischief easy
+6. The Horse Stable – Where lovers hide… and step in manure
+
+### 6. Absurd Hideouts
+1. The Outhouse – A last refuge – until someone needs it
+2. The Puppet Theater – Scapino hides inside a marionette
+3. The Giant Pie – Baked to smuggle a fugitive – it’s too hot
+4. The Haystack – Perfect for ambushes… and itching
+5. The Empty Barrel – Rolled away – with Zanni inside
+6. The “Haunted” Tower – Actually just full of pigeons
+
+===== Foes =====
+
+### 1. Human Adversaries
+1. The Constable – A corrupt, bumbling officer who trips over his own sword
+2. The Bandit Chief – Wears an eyepatch, claims to be terrifying – actually squeamish
+3. The Rival Lover – A foppish noble who challenges Flavio to inept duels
+4. The Hag Witch – Sells fake curses from a chicken-foot hut
+5. The Loan Shark – Hounds Dottore for unpaid debts – with comically large ledger
+6. The Executioner – His axe is rusty; he’d rather nap
+
+### 2. Military Buffoons
+1. Il Capitano’s Elite Guard – Three drunkards in mismatched armor
+2. The Conscripted Peasant – Wields a rake, thinks it’s a pike
+3. The Overzealous Archer – Shoots feathers instead of arrows
+4. The Deserting Mercenary – Hides in a barrel, complains about pay
+5. The Cannon Crew – Loads the cannon with turnips by mistake
+6. The Spy – Disguised as a bush – everyone notices
+
+### 3. Monstrous Oddities
+1. The Carnival Ogre – A man on stilts, terrorizing the village
+2. The Plague Doctor – His mask terrifies, but he’s just a quack selling garlic
+3. The Animated Suit of Armor – Pulcinella inside, pretending to haunt
+4. The River Monster – Actually a donkey in a fishing net
+5. The Demon (Puppet) – Flown on strings to extort confession money
+6. The Giant Rat – A dog in a costume, bribed with sausages
+
+### 4. Servant Saboteurs
+1. The Jealous Maid – Poisons meals – with laxatives
+2. The Traitorous Valet – Sells Pantalone’s secrets for cheese
+3. The Lazy Porter – Guards the door by sleeping across the threshold
+4. The Pickpocket Urchin – Steals wigs instead of wallets
+5. The False Messenger – Delivers nonsense letters to cause chaos
+6. The Kitchen Spy – Eavesdrops… while eating all the evidence
+
+### 5. Authority Farces
+1. The Pedantic Judge – Argues about grammar during trials
+2. The Incompetent Hangman – Ties slipknots that untie themselves
+3. The Tax Collector – Demands payment in kisses from housewives
+4. The Royal Inspector – A Zanni in a fake beard, auditing Pantalone
+5. The Border Guard – Can’t read passports, waves everyone through
+6. The Town Crier – Mispronounces every decree
+
+### 6. Absurd Creatures
+1. The Love-Sick Bear – A tame circus escapee chasing Colombina
+2. The Possessed Goose – Cursed to honk prophecies – Brighella’s ventriloquism
+3. The Mechanical Knight – A wind-up toy that sputters and falls over
+4. The Fire-Breathing Mule – Eats chili peppers, sneezes flames
+5. The Animated Broom – A servant’s prank to scare Dottore
+6. The Dragon (Puppet Show) – Two kids under a sheet, demanding tribute
+
+===== Sides =====
+
+### 1. City-States & Powers
+1. Venetian Merchants – Led by Pantalone; obsessed with gold and tariffs
+2. Bolognese Scholars – Followers of Dottore; pedants who debate nonsense
+3. Neapolitan Rogues – Pulcinella’s people; chaotic, superstitious, loud
+4. Florentine Artists – Pretentious poets who annoy everyone
+5. Roman Churchmen – Corrupt priests selling fake relics
+6. Milanese Soldiers – Il Capitano’s “army” – three guys and a donkey
+
+### 2. Guilds & Societies
+1. The Servants’ Union – Zanni who plot against masters – but can’t organize
+2. The Lovers’ League – Romantic fools who sigh in unison
+3. The Liars’ Guild – Brighella runs it; membership requires three tall tales
+4. The Physicians’ College – “Doctors” who cure ailments with leeches and wine
+5. The Actors’ Brotherhood – Performers who steal each other’s roles
+6. The Beggars’ Consortium – Professional victims who fake injuries
+
+### 3. Foreign Foes
+1. The Spanish Invaders – All talk, no action – like Il Capitano
+2. The Turkish Traders – Exotic scapegoats blamed for missing goods
+3. The French Fops – Mocked for their wigs and perfumes
+4. The German Mercenaries – Hired muscle who don’t understand local jokes
+5. The Swiss Guards – Neutral… until someone offers cheese
+6. The Gypsy Caravans – Mistrusted but essential for scams
+
+### 4. Rural Factions
+1. The Vineyard Peasants – Simple folk who outwit city slickers
+2. The Mountain Bandits – Terrifying legends, actually just hungry herders
+3. The Fishing Village Elders – Superstitious, hate outsiders
+4. The Shepherd Tribes – Claim to own every grazing spot
+5. The Millers’ Alliance – Control the flour, thus the pasta
+6. The Witch Coven – Old women who sell love potions – just herbal tea
+
+### 5. Noble Houses
+1. House of the Golden Purse – Pantalone’s “dynasty” – new money
+2. House of the Empty Title – Dottore’s “ancestors” – all made up
+3. House of the Cuckold – A cuckolded count seeks revenge
+4. House of the Forgotten – A once-great family now living in a ruin
+5. House of the Young Heiress – Her suitors duel over a fake inheritance
+6. House of the Mad Baron – Throws feasts for imaginary guests
+
+### 6. Absurd Alliances
+1. The Anti-Love League – Old Vecchi who ban romance – but fail
+2. The Drunkards’ Pact – Tavern regulars who “solve” town problems
+3. The Masked Conspirators – Plot in public, but forget their own plan
+4. The Brotherhood of the Itch – United by a shared flea infestation
+5. The Night Watch – Sleepwalkers who “patrol.”
+6. The Society of the Eternal Supper – A dinner party that never ends
+
+===== Twists =====
+
+### 1. Romantic Revelations
+1. The Lover’s Low Birth – The noble suitor (Flavio) is revealed to be a servant’s son
+2. Secret Siblings – Rival lovers (Isabella & Ottavio) discover they’re long-lost twins
+3. Fake Death, Real Drama – A lover “dies” to test loyalty… but everyone cheers
+4. Gender Swap Exposed – A female servant (Colombina) disguised as a man is unmasked mid-duel
+5. The Wrong Bride – Pantalone marries his own disguised servant by mistake
+6. Love Potion Backfire – A potion makes the target fall for the wrong person – Pantalone loves his donkey
+
+### 2. Identity Chaos
+1. The Master in Disguise – Pantalone dresses as a servant to spy… and gets put to work
+2. The Prince as Pauper – A noble hides as a Zanni, but no one believes his “true” identity
+3. The Twin Switch – A twin (unknown to all) takes their sibling’s place—badly
+4. Dead Man Walking – A “murdered” character returns, forcing the killer to improvise
+5. The Accidental Hero – A coward (Il Capitano) is praised for a victory he didn’t earn
+6. The Puppet Ruler – A figurehead is revealed to be a literal puppet
+
+### 3. Fortune’s Fickleness
+1. The Will is Gone – Pantalone’s inheritance document is eaten by a goat
+2. Fake Treasure – A chest of gold turns out to be painted rocks
+3. The Debt Paid in Nonsense – Dottore settles a loan with “ancient wisdom” – scribbles
+4. The Lottery Farce – A winning ticket is lost, found, and burned in a single scene
+5. The Cursed Gift – A dowry is revealed to be stolen… from the recipient’s family
+6. The Swindler Swindled – Brighella’s con backfires when his mark out-cons him
+
+### 4. Power Reversals
+1. Servant for a Day – The Vecchi lose a bet and must serve their Zanni
+2. The Captor Captured – Bandits imprison Il Capitano… who joins their gang
+3. The Judge Judged – A corrupt official is tried by his own laws – interpreted badly
+4. The Army of One – Il Capitano’s “reinforcements” are just him in different hats
+5. The Banished Ruler Returns – A deposed leader comes back… as a street performer
+6. The Overturned Oath – A sacred vow is nullified because someone crossed their fingers
+
+### 5. Absurd Revelations
+1. The Donkey’s Opinion – A “wise oracle” is just a braying donkey – with a translator
+2. The Ghost is a Goat – A haunting is revealed to be livestock on the roof
+3. The Prophecy Misread – A dire prediction was actually a soup recipe
+4. The Living Statue – A “marble” figure is just Pulcinella covered in flour
+5. The Lost City… Next Door – An expedition discovers their own town, renamed
+6. The Moon is Cheese – Dottore “proves” it, then tries to eat a telescope
+
+### 6. Meta-Theatrical Twists
+1. The Script is Found – Characters discover their lines written on scraps… and rebel
+2. The Audience Joins In – A spectator is pulled onstage to resolve the plot
+3. The Play Within a Play – A performance collapses when actors argue over roles
+4. The Missing Actor – A key role is “filled” by a broom with a hat
+5. The Fourth Wall Break – A character complains about the playwright’s bad jokes
+6. The Happy Ending… Not – The curtain falls mid-catastrophe, declared “good enough.”
+
+===== Rides =====
+
+### 1. Noble Steeds (Mostly Disappointing)
+1. Il Capitano's Warhorse - A swaybacked mule that faints at loud noises
+2. Pantalone's Golden Carriage - Gilded but pulled by two asthmatic goats
+3. The Lovers' Romantic Chariot - Actually a farmer's cart full of turnips
+4. Dottore's Sedan Chair - Carried by students who keep accidentally dropping it
+5. The Herald's Palfrey - Goes backwards when you say charge
+6. The Tournament Destrier - Actually a donkey in papier-mâché armor
+
+### 2. Servant's Shameful Rides
+1. Arlecchino's Barrel Cart - Rolls downhill uncontrollably – with him inside
+2. Brighella's Market Donkey - Trained to accidentally kick nobles
+3. Colombina's Chicken Chariot - Pulled by oversized roosters – on strings
+4. Pulcinella's Fishing Boat - Full of holes but it's supposed to look like that!
+5. The Messenger's Broken Bicycle - 17th century proto-bike missing a wheel
+6. Zanni's Wheelbarrow Escape - Always tips over at dramatic moments
+
+### 3. Aquatic Absurdities
+1. The Venetian Gondola of Doom - Leaks, tips, and the gondolier can't swim
+2. Pirate Ship Mala Femmina - Crewed by ex-servants pretending to be tough
+3. The Floating Tavern - Where naval battles turn into drinking contests
+4. Dottore's Submarine - A barrel with a periscope – sinks immediately
+5. The Fisherman's Galley - Just a door with oars nailed to it
+6. The Ghost Galleon - Actually just a fog-covered rowboat with lanterns
+
+### 4. Military Machines (That Fail)
+1. The Siege Tower - Collapses if you lean on it
+2. Il Capitano's Chariot of War - Decorated with painted-on victories – pulled by cats
+3. The Trojan Donkey - Zanni hiding inside keep giving themselves away
+4. The Cannon - Fires Pantalone's laundry instead of cannonballs
+5. The Mobile Bridge - Builders forgot it can't float
+6. The Spy Balloon - A pig bladder that only goes 3 feet up
+
+### 5. Rural Rides & Rustic Wrecks
+1. The Farmer's Frightened Ox - Runs from its own shadow
+2. The Witch's Broomstick - Just a normal broom she hops on
+3. The Miller's Waterwheel - Used as escape vehicle – doesn't move
+4. The Shepherd's Ram Chariot - Two angry rams in harnesses
+5. The Vineyard Slide - Crates on a hillside – not steerable
+6. The Hay Wagon of Love - Where lovers meet – and get covered in hay fever
+
+### 6. Absurd & Impossible Vehicles
+1. The Invisible Horse - Mime act that fools everyone
+2. The Mechanical Steed - Wind-up toy that runs in circles
+3. The Flying Machine - Jumping off a roof with umbrellas
+4. The Reverse Carriage - Horses face backwards by mistake
+5. The Dog-Powered Cart - Twelve pugs in tiny harnesses
+6. The Barrel Ride - Thrown down stairs as transport
+
+===== Folk =====
+
+### 1. The Upper Crust (Mostly Ridiculous)
+1. Venetian Merchants – Wealthy but morally bankrupt; gold-lined pockets
+2. Bolognese Scholars – Pretentious academics who debate nothing
+3. Florentine Nobles – Bankrupt aristocrats clinging to old titles
+4. Milanese Military Elite – Polished armor, zero battles
+5. Roman Clergy – Devout but corrupt; sell fake relics
+6. Neapolitan Royals – Extravagant courtiers who nap through crises
+
+### 2. The Middle Strains (Scheming & Strained)
+1. Guild Masters – Control trade secrets – like how to water down wine
+2. Doctors & Lawyers – Dottore’s cousins; Latin jargon covers incompetence
+3. Artists & Poets – Starving but convinced they’re geniuses
+4. Officials & Clerks – Bureaucrats who lose paperwork for bribes
+5. Ship Captains – Claim to have sailed the world – never left the harbor
+6. Innkeepers – Know everyone’s secrets and sell them
+
+### 3. The Lower Orders (Overworked & Underpaid)
+1. Servants (Zanni) – Clever, exhausted, and fed up
+2. Peasant Farmers – Harvest turnips and sarcasm in equal measure
+3. Street Vendors – Sell fresh fish that’s been dead for weeks
+4. Laundry Women – Gossip brokers with soapy fists
+5. Blacksmiths – Hammer things loudly, solve problems quietly
+6. Actors – Lower than dirt but indispensable for festivals
+
+### 4. The Outcast & Outlandish
+1. Gypsies – Mistrusted travelers who tell fortunes – for coin
+2. Executioners – Social pariahs who drink alone
+3. Lepers – Ring bells to warn of their approach – or pranksters
+4. Heretics – Whisper radical ideas – like tax the rich
+5. Deserters – Hide in barns and complain about war
+6. Gravediggers – Joke about death because it’s job security
+
+### 5. Foreign Fodder (For Mockery)
+1. Spanish Dons – All haughty pride and no money
+2. French Fops – Obsessed with fashion and their own reflections
+3. German Mercenaries – Loud, drunk, and confused by local customs
+4. Turkish Traders – Exoticized as sly and dangerous – mostly sell rugs
+5. Swiss Guards – Neutral in all conflicts except cheese disputes
+6. Dutch Sailors – Always lost, blame the tides
+
+### 6. The Unclassifiable (Absurd but Essential)
+1. Court Fools – Paid to be wise by acting stupid
+2. Alchemists – Turn lead into despair – and debt
+3. Hermits – Holy men who just hate people
+4. Bandits – Failed farmers with a flair for drama
+5. Mad Prophets – Scream about doom – usually the weather
+6. Ghosts – Usually drunkards in sheets
+
+===== Magic =====
+
+### 1. Love & Lust Magic
+1. The Inflatable Heart Charm - Makes target fall in love...with themselves – narcissism ensues
+2. Pantalone's Virility Potion - Just red wine – but placebo effect is strong
+3. The Cuckold's Curse - Causes all children to look like the neighbor
+4. Colombina's Lipstick of Truth - Makes kisses force honest confessions
+5. The Love Letter Geas - Compels reader to answer in rhyming couplets
+6. The Reverse Attraction Philter - Makes everyone flee from the drinker
+
+### 2. Curses & Misfortunes
+1. The Itching Powder Hex - Victim scratches through all clothing
+2. Dottore's Stutter Spell - Learned incantation backfires horribly
+3. The Endless Sneeze - Triggered by mentioning money
+4. Arlecchino's Pants of Holding - Everything put in disappears...forever
+5. The Beard Growth Curse - Facial hair grows 1 inch per lie told
+6. The Laughing Fit Jinx - Victim giggles during funerals/executions
+
+### 3. Household Magic
+1. The Self-Stirring Pot - Aggressively splashes everyone nearby
+2. Brighella's Bottomless Purse - Only produces counterfeit coins
+3. The Ever-Dirty Laundry - Washes itself...in mud
+4. Pulcinella's Talking Door - Insults guests with bad poetry
+5. The Never-Full Glass - Wine disappears before reaching lips
+6. The Haunted Chamberpot - Screams when used
+
+### 4. Battle & Bluster Magic
+1. Il Capitano's Invincibility - Just face paint – but impressive from afar
+2. The Sword of Cowardice - Bends when facing real danger
+3. The Invisible Shield - User forgets where they put it
+4. The Retreat Whistle - Summons a tavern instead of reinforcements
+5. The Fear Banner - Depicts user's actual phobias
+6. The Bottomless Quiver - Only shoots overcooked spaghetti
+
+### 5. Trickster Artifacts
+1. The Truth-Telling Hat - Louder the lie, bigger the hat grows
+2. The Endless Scroll Contract - Adds clauses while you sleep
+3. The Judge's Balance - Always tips for whoever paid more
+4. The Miracle Paintbrush - Brings paintings to life...poorly
+5. The Cursed Dice - Always roll what you secretly wanted
+6. The Midas Touch Glove - Everything turns to cheap brass
+
+### 6. Divine(ly Silly) Blessings
+1. The Saint's Indigestion - Burps smell like incense
+2. The Holy Hiccup - Each hiccup sounds like church bells
+3. The Pilgrim's Fast - Can only eat food stolen from others
+4. The Martyr's Itch - Can't scratch while being watched
+5. The Confessor's Ears - Hear sins as song lyrics
+6. The Miracle of the Fish - All fish in town sing off-key
+
+===== Vibes =====
+
+### 1. Textures & Materials
+1. Frayed Velvet – Once-opulent doublets now moth-eaten at the cuffs
+2. Tarnished Gold Leaf – Peeling from picture frames, revealing cheap wood beneath
+3. Wax-Stained Letters – Seals broken by impatient, wine-sloppy fingers
+4. Sweat-Drenched Linen – Servants’ shirts stiff with salt after a day’s labor
+5. Cracked Leather Masks – Left too near a fire, warped into grotesque new expressions
+6. Soggy Papier-Mâché – Festival decorations melting in the rain
+
+### 2. Lighting & Atmosphere
+1. Candlelit Conspiracies – Faces half-lit, shadows pooling in eye sockets
+2. Tavern Haze – Pipe smoke and grease hanging in a visible cloud
+3. Moonlit Farce – Silvery beams illuminating clandestine kisses and pratfalls
+4. Garish Carnival Torches – Flickering too bright, staining everything orange
+5. Dawn’s Reluctant Light – Revealing the debris of last night’s chaos
+6. Tinted Lanterns – Red for brothels, blue for apothecaries, all cracked
+
+### 3. Sounds & Acoustics
+1. Slapstick Echo – The thwack of a bladder-on-a-stick bouncing off walls
+2. Offstage Lute – Played badly by a lovesick suitor, missing every third note
+3. Market Cacophony – Fishwives’ shrieks, donkey brays, and clattering pans
+4. Whispered Aside – A servant’s mutter that somehow carries to the rafters
+5. Distant Church Bells – Always ringing slightly out of sync
+6. Theatrical Thunder – A sheet of metal shaken with comically poor timing
+
+### 4. Smells & Tastes
+1. Overperfumed Nobles – Rosewater battling stale sweat
+2. Garlic-Breath Guards – Reeking of last night’s stew
+3. Ink & Vinegar – The scholar’s desk, where wine substitutes for blotting fluid
+4. Burnt Sugar – Street vendors’ candied almonds scorched to bitterness
+5. Moldy Curtains – The theater’s permanent musk
+6. Fake Poison – Almond extract passed off as cyanide
+
+### 5. Costume & Body Details
+1. Pantalone’s Stained Ruff – Yellowed at the neck from years of nervous chewing
+2. Arlecchino’s Patchwork – Each scrap stolen from a different noble’s wardrobe
+3. Colombina’s Chipped Nails – Painted with berry juice, flaking from dishwater
+4. Il Capitano’s Fake Scar – Smeared on with boot polish each morning
+5. Dottore’s Ink-Stained Lips – From licking his quill to “sharpen” his wit
+6. Pulcinella’s Hunch – Exaggerated by a pillow strapped under his shirt
+
+### 6. Stage & Setting Flourishes
+1. Trompe-l’Oeil Balcony – Painted crooked, so lovers lean at impossible angles
+2. Fake Blood – Wine-dark stains that miraculously vanish by the next scene
+3. Rickety Trapdoors – That squeak loudly before any surprise entrance
+4. Fading Frescoes – Angels with chipped wings judging the chaos below
+5. Prop Food – Wooden hams gnawed on by desperate actors
+6. The “Marble” Pillar – Hollow, and someone’s hiding inside
+
+===== Plot =====
+
+### 1. Exposition (Chaos Introduced)
+1. [ZANNI] discovers [MASTER]’s secret [SINFUL DEED] while cleaning [LOCATION]
+2. [LOVER] declares undying passion for [WRONG PERSON] at [PUBLIC EVENT]
+3. [VECCHIO] boasts about [RIDICULOUS CLAIM] to impress [TARGET]
+4. [OUTSIDER] arrives in town, mistaken for [IMPORTANT PERSON]
+5. [SERVANT] finds [MACGUFFIN], immediately loses it to [RIVAL]
+6. [FALSE RUMOR] spreads through [LOCATION], causing [MISUNDERSTANDING]
+
+### 2. Rising Action (Plans & Plots)
+1. [SCHEMER] convinces [DUPE] to help steal [VALUABLE] from [TARGET]
+2. [LOVER] writes fake letter from [RIVAL] to sabotage [RELATIONSHIP]
+3. [MASTER] hires [INCOMPETENT] to guard [ITEM], ensuring its loss
+4. [SERVANT] swaps [OBJECT] with [FAKE], chaos ensues at [EVENT]
+5. [CHARACTER] disguises as [ROLE] to infiltrate [LOCATION], fails miserably
+6. [GROUP] vows revenge on [OFFENDER] during [DRUNKEN OATH]
+
+### 3. Climax (Everything Collides)
+1. [DISGUISED CHARACTER] is unmasked by [ACCIDENT] at [WRONG MOMENT]
+2. [TWO RIVALS] duel with [ABSURD WEAPONS], interrupted by [THIRD PARTY]
+3. [SECRET] is revealed via [SLIP OF TONGUE], destroying [REPUTATION]
+4. [FALSE IDENTITY] exposed when [TELLTALE DETAIL] is noticed by [OBSERVER]
+5. [LOVERS] are caught mid-elopement by [AUTHORITY FIGURE]
+6. [ENTIRE CAST] trapped in [LOCATION] during [DISASTER], truths spill
+
+### 4. Falling Action (Reckonings)
+1. [LIAR] forced to confess truth via [HUMILIATING PUBLIC TEST]
+2. [MASTER] learns [HARSH LESSON] after losing [VALUABLE]
+3. [COWARD] must face [FEAR] to save [INNOCENT]
+4. [SCHEMER]’s own trap backfires, ensnaring [THEMSELF/UNINTENDED VICTIM]
+5. [ARRANGED MARRIAGE] canceled when [GROOM/BRIDE] is revealed as [SHOCKING TRUTH]
+6. [CHARACTER] repents for [SIN] by performing [PUBLIC PENANCE]
+
+### 5. Resolution (Ties Loosely Bound)
+1. [FEUDING PARTIES] reconcile over shared [ABSURD EXPERIENCE]
+2. [LOVERS] wed in [HASTY CEREMONY] while [COMIC DISTRACTION] occurs
+3. [EXILED CHARACTER] returns disguised as [NEW IDENTITY], welcomed unknowingly
+4. [FORTUNE] is divided equally… then immediately stolen by [THIEF]
+5. [SERVANT] rewarded with [USELESS GIFT], pretends gratitude
+6. [ENTIRE TOWN] agrees never to speak of [EVENTS] again – they will
+
+### 6. Epilogue (Next Farce Brewing)
+1. [NEW SCHEMER] is seen whispering to [PATSIE] about [NEXT PLOT]
+2. [RECOVERED MACGUFFIN] already being stolen again by [UNSEEN THIEF]
+3. [TRAVELER] arrives, bearing news of [NEW TROUBLE]
+4. [OLD FOOL] repeats same mistake, ignoring [MORAL OF STORY]
+5. [BROKEN PROMISE] resurfaces, undoing all happy endings
+6. [SERVANTS] toast to chaos as [LOCATION] burns (again) in background

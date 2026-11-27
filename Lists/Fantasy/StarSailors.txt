@@ -1,0 +1,654 @@
+====== StarSailors ======
+
+Generic Anonymised Spelljammer, Fantasy Astral travel
+TSR's Spelljammer, With copyrighted material smartly renamed.
+
+===== Roles =====
+
+### 1. Martial Specialists
+1. Swordmaster
+2. Boarding Marine
+3. Grenadier
+4. Tactician
+5. Duelist
+6. Beast Handler
+
+### 2. Arcane Practitioners
+1. Starweaver
+2. Runescribe
+3. Alchemist
+4. Illusionist
+5. Gravity Mage
+6. Etherbinder
+
+### 3. Divine Champions
+1. Void Paladin
+2. Dawn Herald
+3. Oathwarden
+4. Doomseer
+5. Mercy-Bringer
+6. Storm Prophet
+
+### 4. Skilled Experts
+1. Astral Cartographer
+2. Signal Interpreter
+3. Artificer
+4. Saboteur
+5. Salvage Scout
+6. Quartermaster
+
+### 5. Primal Forces
+1. Voidwalker
+2. Crystal Shaper
+3. Solar Druid
+4. Meteor Ranger
+5. Tidecaller
+6. Comet Striker
+
+### 6. Mystic Hybrids
+1. Golem-Pilot
+2. Phase Corsair
+3. Mindjumper
+4. Glyph Knight
+5. Starfused
+6. Echo Dancer
+
+===== Ties =====
+
+### 1. Crew Bonds
+1. Former Rival Crewmates
+2. Rescued from a Derelict Ship
+3. Mutineers Who Spared Each Other
+4. Survived a Cosmic Storm Together
+5. Mentor and Apprentice
+6. Sworn Oath of Mutual Protection
+
+### 2. Mystical Bonds
+1. Linked by a Prophetic Dream
+2. Cursed with the Same Affliction
+3. Bound by a Shared Pact Entity
+4. Soul Fragments of the Same Ancient Being
+5. Destined to Fight in the Same Celestial War
+6. Channels of Twin Deities
+
+### 3. Conflict Bonds
+1. Former Prisoner and Jailer
+2. Competing Heirs to a Lost Kingdom
+3. Duelists Who Refused the Killing Blow
+4. Traitor and the One They Betrayed
+5. Opposing Officers in a Forgotten Battle
+6. Rival Treasure Hunters
+
+### 4. Survival Bonds
+1. Sole Survivors of a Void Plague
+2. Escaped Slave Laborers
+3. Stranded on a Broken Moon
+4. Shared Possession by a Star-Entity
+5. Fought Over the Last Air Supply
+6. United Against a Common Hunter
+
+### 5. Found Family
+1. Adopted from a War-Torn World
+2. Raised by the Same Mystic Order
+3. Inherited a Fallen Captain’s Legacy
+4. Childhood Friends in a Nomadic Fleet
+5. Sworn Siblings in a Dying Culture
+6. Bound by a Lost Parent’s Dying Wish
+
+### 6. Fate Bonds
+1. Reincarnated Lovers Across Lifetimes
+2. Two Halves of a Broken Omen
+3. Destined to Kill or Save Each Other
+4. Marked by the Same Cosmic Event
+5. Bound to Oppose the Same Enemy
+6. Echoes of Each Other in Parallel Realms
+
+===== Needs =====
+
+### 1. Power & Dominance
+1. Claim an abandoned dreadnought and build a fleet
+2. Unlock the forbidden knowledge of a dead god
+3. Overthrow a tyrannical astral warlord
+4. Master a lost form of reality-warping magic
+5. Become the unchallenged ruler of a drifting ruin-city
+6. Bind a celestial leviathan as a weapon
+
+### 2. Discovery & Knowledge
+1. Chart the ever-shifting Void Labyrinth
+2. Recover the last surviving memory-crystal of a lost civilization
+3. Decipher the star-maps of an extinct navigator cult
+4. Prove the existence of the mythical First Spire
+5. Uncover why entire constellations vanish without trace
+6. Learn the true origin of the Astral Currents
+
+### 3. Survival & Necessity
+1. Find a cure for a soul-wasting void plague
+2. Secure enough aether-fuel to escape a dying system
+3. Steal back your crew’s stolen life-essence from a vampiric entity
+4. Escape a collapsing pocket dimension before it dissolves
+5. Rebuild a shattered homeworld’s atmosphere
+6. Outrun a bounty placed by an immortal foe
+
+### 4. Revenge & Justice
+1. Hunt down the mutineers who left you adrift
+2. Expose the corruption poisoning the Astral Senate
+3. Destroy the mercenary fleet that glassed your colony
+4. Bring a war criminal before a dead civilization’s last judge
+5. Tear down the false prophet dooming entire systems
+6. Make the traitor who sold your people suffer
+
+### 5. Faith & Destiny
+1. Fulfill an ancient covenant with a dying star-god
+2. Gather the scattered relics to awaken a slumbering ark
+3. Prove yourself worthy of joining the Celestial Choir
+4. Die in the ordained place to avert a cosmic calamity
+5. Convert or destroy the heretics of the Fractured Creed
+6. Become the living vessel of a promised messiah
+
+### 6. Freedom & Rebellion
+1. Free a captive stellar titan to shatter its chains
+2. Sabotage the empire’s aether-tax that starves the outer worlds
+3. Disable the celestial machinery that dictates mortal fate
+4. Lead a slave revolt aboard a prison-hulk
+5. Escape the eternal cycle of a cursed afterlife
+6. Break the monopoly of the Guild of Absolute Navigation
+
+===== Things =====
+
+### 1. Legendary Weapons & Armaments
+1. The Shatterspine Halberd – A gravity-warping polearm that fractures reality with each swing
+2. Voidglass Pistol – A sidearm that fires crystallized silence, freezing sound and magic in its path
+3. Starforged Plate – Armor hammered from a dying star’s core, ablaze with residual heat
+4. The Husk Harvester – A scythe that drains the souls of those it kills, storing them as flickering embers
+5. Tidebreaker Axe – A weapon that manipulates localized time, slowing or hastening strikes unpredictably
+6. Oblivion’s Maw – A cannon that fires black-hole projectiles, but risks collapsing if overused
+
+### 2. Mystical Artifacts & MacGuffins
+1. The Astral Compass – Points not to north, but to the user’s deepest desire – or doom
+2. The Godseed – A dormant embryo of a deity, pulsing with divine potential
+3. The Echo Crown – Allows the wearer to hear the final thoughts of the dead
+4. The Fracture Mirror – A portal to parallel realities, but each use weakens dimensional barriers
+5. The Breath of Creation – A vial of primordial gas that can spawn or unmake matter
+6. The Silent Bell – When rung, it erases all memory of its sound from living minds
+
+### 3. Essential Tools & Oddities
+1. Aether Gauntlets – Allow the wearer to manipulate weightless objects in zero gravity
+2. Ghostlight Lantern – Illuminates only things that are no longer there
+3. Pocketwatch of Stolen Moments – Stores fragments of time for later use – or theft
+4. Liquid Fireflies – Bioluminescent vials used for signaling or sabotage
+5. The Surgeon’s Thread – A self-stitching suture that can reattach limbs—or graft foreign ones
+6. Soulfarer’s Hook – A grappling line that can tether to intangible spirits
+
+### 4. Ships & Vessels
+1. The Husk of Ourova – A derelict world-ship, its hollowed-out interior now a lawless port
+2. Dawn’s Teeth – A predator-class raider with solar sails that burn like a comet’s tail
+3. The Wailing Rift – A frigate whose hull is fused with the screams of its dead crew
+4. The Clockwork Leviathan – A mechanized dreadnought powered by stolen dreams
+5. Silent Accord – A stealth vessel wrapped in perpetual night, undetectable to most sensors
+6. The Last Promise – A generation ship carrying the last survivors of a dead star
+
+### 5. Cursed & Haunted Objects
+1. The Drowning Locket – Slowly fills with water from a drowned world
+2. The Hungry Map – Charts a path to treasure, but consumes the user’s memories as fuel
+3. The Bone Flute – Summons the dead, but each note ages the player
+4. The Skin Book – Its pages regenerate, but only when inscribed in blood
+5. The Hollow Mask – Grants perfect disguise, but erodes the wearer’s true face
+6. The Weighted Coin – Always lands on the side that dooms its flipper
+
+### 6. Cosmic Phenomena & Environmental Wonders
+1. The Bleeding Nebula – A gas cloud that weeps liquid starlight
+2. The Godscar – A rift in space where a deity was slain, still oozing divine ichor
+3. The Frozen Storm – A hurricane of lightning frozen in time
+4. The Black Hourglass – A floating monument where time runs backward inside
+5. The Sky Graveyard – A field of wrecked ships, all impossibly identical
+6. The Whisper Gate – A portal that only opens when no one is looking
+
+===== Places =====
+
+### 1. Floating Sanctuaries & Mobile Bases
+1. The Evermarket – A bazaar built on the back of a gargantuan, slow-moving void-turtle
+2. The Chain Monastery – A series of interconnected asteroid-cells where monks meditate in zero gravity
+3. The Ghost Galleon – A derelict ship that randomly appears in different systems, offering refuge – or traps
+4. The Celestial Orrery – A moving observatory that tracks cosmic events and sells prophecies
+5. The Iron Hearth – A mobile tavern-ship where mercenaries and exiles swap secrets
+6. The Wandering Crypt – A burial vessel that drifts between stars, hiding both treasures and undead
+
+### 2. Planetary & Moonbound Strongholds
+1. The Glass Spire – A crystalline fortress on a molten moon, reflecting enemy attacks
+2. The Bone Wastes – A desert of fossilized titans, hiding buried war machines
+3. The Stormkeep – A floating citadel anchored to a perpetual hurricane
+4. The Hollow Throne – A palace carved into a hollow planet’s interior, lit by captive stars
+5. The Silent Archive – A library on an airless moon, preserving forbidden knowledge
+6. The Maw’s Edge – A fortress built on the rim of a black hole, where time distorts
+
+### 3. Clandestine Hideouts & Criminal Havens
+1. The Rustweb – A junkyard station where scavengers and pirates trade in anonymity
+2. The Mirage Port – A hidden dock that only appears under certain starlight
+3. The Rat King’s Court – A labyrinthine asteroid ruled by a crime lord who never shows his face
+4. The Phantom Dock – A drydock for stolen ships, cloaked inside a nebula
+5. The Black Ledger – A gambling den where debts are paid in memories
+6. The Shattermaw – A pirate cove hidden inside the fractured skull of a dead god-beast
+
+### 4. Ancient Ruins & Forgotten Sites
+1. The Engine of Fallen Gods – A shattered megastructure that once moved planets
+2. The Drowned Cathedral – A temple submerged in a floating sea inside a comet
+3. The Pillars of Unmaking – Standing stones that erase the identity of those who touch them
+4. The Clockwork Tomb – A mausoleum where the dead are rewound like broken machines
+5. The Skygrave – A cemetery where coffins orbit a dead star
+6. The First Forge – A workshop said to have crafted the earliest starships
+
+### 5. Cosmic Phenomena as Locations
+1. The Fracture – A region where space is shattered like glass, creating deadly reflections
+2. The Blood Nebula – A crimson cloud where wounds never heal
+3. The Singing Void – An empty sector where lost souls manifest as harmonic echoes
+4. The God’s Ribcage – A colossal fossilized skeleton spanning an entire system
+5. The Stormwall – A permanent barrier of lightning separating known space from the unknown
+6. The Mirror Belt – A ring of asteroids that show alternate versions of those who approach
+
+### 6. Faction Strongholds & Political Centers
+1. The Obsidian Parliament – A council chamber where delegates float in zero-G silence
+2. The Aetherium – A floating palace where the elite breathe refined stardust
+3. The Iron Accord – A neutral treaty-station where warring factions meet under truce
+4. The Bastion of the Exiled – A fortress for deposed rulers plotting their return
+5. The Celestial Vault – A bank storing not just wealth, but stolen time
+6. The Final Redoubt – The last fortified system before uncharted oblivion
+
+===== Foes =====
+
+### 1. Voidborn Horrors
+1. Husk Reapers – Emaciated, gravity-defying predators that harvest organs for unknown purposes
+2. Starrot Crawlers – Parasitic crustaceans that infest ships, growing in irradiated zones
+3. Eclipse Worms – Serpentine beasts that swim through shadows, draining light and heat
+4. The Fractured – Humanoids whose bodies are shatter like broken glass, yet still move
+5. Nebula Ghasts – Ethereal predators that mimic voices of the dead to lure prey
+6. Iron Maw Colossus – A living siege engine with a furnace for a stomach
+
+### 2. Augmented Soldiers & War Constructs
+1. Aether-Jackers – Soldiers with starlight pumped into their veins, granting speed but burning them out
+2. Piston Revenants – Undead warriors rebuilt with steam-driven limbs
+3. The Gilded Phalanx – Elite mercenaries encased in gold-plated armor that regenerates
+4. Husk Troopers – Hollowed-out soldiers puppeteered by swarm intelligence
+5. Riftborn Marauders – Raiders wearing unstable dimensional shards as armor
+6. The Clockwork Hive – A swarm of insectoid drones piloted by a single hive-mind core
+
+### 3. Pirates & Outlaw Warbands
+1. The Ghost Tide – Boarders who phase through walls using stolen spectral tech
+2. The Crimson Draft – Mutineers who paint their armor with the blood of captains they’ve killed
+3. The Void Bargainers – Pirates who offer victims a fair chance in rigged duels
+4. The Shatterfleet – A nomadic armada of scavengers who cripple ships for parts
+5. The Iron Promise – A slave-taking guild that brands captives with molten sigils
+6. The Dusk Raiders – Stealth specialists who strike during eclipses
+
+### 4. Cultists & Zealot Forces
+1. The Bleeding Choir – Warriors who sing hymns that make wounds open on their enemies
+2. The Oculus Sect – Blind monks with star-map tattoos that let them see gravity
+3. The Husk Apostles – Cultists who replace their organs with relics
+4. The Fractal Creed – Zealots who believe reality is an illusion, making them immune to pain
+5. The Eclipse Conclave – Assassins who wield darkness as solid blades
+6. The Godshapers – Heretics who carve flesh into living idols
+
+### 5. Ancient Automata & Forgotten War Machines
+1. The Sundial Legion – Bronze soldiers that accelerate time around their weapons
+2. The Last Edict – A single towering judge-construct that enforces dead laws
+3. The Glass Sentinels – Crystal warriors that refract spells back at casters
+4. The Hollow Titans – Gigantic suits of armor with nothing inside but dust and echoes
+5. The Final Theorem – A floating geometric shape that solves organic life by dismantling it
+6. The Dread Algorithm – A rogue war-intelligence that converts ships into more of itself
+
+### 6. Elite Minions & Specialty Troops
+1. Gravity Anchors – Heavily armored troops who can increase local gravity
+2. The Huskborn – Creations grown from cloned flesh, loyal but soulless
+3. Rift Stalkers – Assassins who teleport via controlled spatial tears
+4. The Silver Jawed – Berserkers with hydraulic jaws that crush through metal
+5. The Duskbound – Soldiers who trade their shadows for enhanced abilities
+6. The Echo Guard – Warriors whose afterimages can fight independently
+
+===== Sides =====
+
+### 1. Imperial Powers
+1. The Celestial Mandate – A theocratic empire that believes it alone can interpret cosmic law
+2. The Iron Compact – A militarized meritocracy where rank is bought with battlefield deeds
+3. The Aetherium Dominion – Oligarchs who control the flow of reality-bending fuel
+4. The Ghastlight Throne – A necrocracy ruled by undying monarchs in stasis-pods
+5. The Obsidian Parliament – A shadowy senate that assassinates dissenters with perfect legality
+6. The Gilded Compact – A trade consortium that treats wars as financial transactions
+
+### 2. Rebel & Outlaw Alliances
+1. The Shatterborn – Exiles who weaponize dead gods’ remains against their oppressors
+2. The Void Pact – A coalition of pirates, heretics, and escaped experiments
+3. The Unbound – Former slaves who surgically remove their loyalty-conditioning
+4. The Fractured Choir – A rebel sect that communicates through shared hallucinations
+5. The Ghost Tide – A nomadic fleet that exists only in rumor until it strikes
+6. The Last Accord – A suicidal alliance burning itself out in one final crusade
+
+### 3. Mercantile & Neutral Powers
+1. The Silver Veil – A smuggler network that moves forbidden relics like contraband
+2. The Living Contract – A sentient treaty that enforces its own terms through possessed scribes
+3. The Black Bourse – A stock exchange dealing in weapons, souls, and strategic disasters
+4. The Hollow Market – A traveling bazaar where memories are currency
+5. The Merchant’s Doom – A fleet that sells weapons to both sides, then buys the wreckage
+6. The Ghost Cartel – A syndicate that only hires the already-dead
+
+### 4. Cults & Esoteric Orders
+1. The Godshapers – Sculptors of flesh who remake devotees into living idols
+2. The Oculus Heresy – Blind star-gazers who follow the true constellations
+3. The Bleeding Choir – A choir whose harmonies open wounds in reality
+4. The Fractal Creed – Mathematicians who worship the collapse of all dimensions
+5. The Husk Apostles – A death-cult that replaces organs with sacred machinery
+6. The Dusk Covenant – A secret society that believes the universe has already ended
+
+### 5. Remnant & Fallen Nations
+1. The Echo Dynasty – A civilization that persists only as recorded personalities
+2. The Last Spire – The final city of a species that forgot its own extinction
+3. The Hollow Throne – A monarchy ruling over a kingdom of ghosts and ruins
+4. The Sundered – A people split across parallel realities, hunting their own reflections
+5. The Glassborn – Crystal-encased survivors of a world that turned to transparent dust
+6. The Final Edict – A legal code that outlived its enforcers by becoming sentient
+
+### 6. Cosmic Forces & Beyond
+1. The Architects – Beings who rearrange star systems like puzzle pieces
+2. The Hollow Choir – A chorus of unborn gods singing existence into being
+3. The Endless Procession – An infinite march of armored figures crossing the void
+4. The Shattered Pantheon – Dead deities whose dreams still influence the living
+5. The Gravity Saints – Ascended beings who manipulate orbits like prayer beads
+6. The Last Silence – An entity that consumes sound, history, and eventually worlds
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The Mole Awakens – A dormant brainwashed agent activates, revealing themselves as someone unexpected
+2. The Poisoned Favor – A gift or reward given to the crew is actually a targeted weapon
+3. The False Flag – An attack blamed on one faction was actually staged by their enemies
+4. The Turncoat’s Gambit – A trusted ally reveals they’ve been working for the opposition all along—but wants to defect now
+5. The Hostage Paradox – A captive is actually a willing participant in their own kidnapping
+6. The Bought Oath – A sacred promise was secretly sold to another bidder
+
+### 2. Cosmic Weirdness & Reality Frays
+1. The Echo Event – Every action taken in the last 24 hours repeats itself simultaneously
+2. The Gravity Lie – Local gravity now follows emotional weight, not mass
+3. The Name Plague – Anyone who speaks a certain name (person, place, or thing) forgets it forever
+4. The Fractured Timeline – The crew briefly overlaps with alternate versions of themselves
+5. The Silent Hour – All sound ceases except for whispers from an unknown source
+6. The Mirror Curse – Reflections develop independent wills
+
+### 3. Sudden Violence & Escalation
+1. The Uninvited Guest – A stowaway is discovered—holding a live explosive/dark secret
+2. The Honor Duel – A faction leader demands single combat, but the rules keep changing
+3. The Booby-Trapped Gift – A peace offering is rigged to trigger a hidden disaster
+4. The Mutiny Spark – A junior crew member openly challenges authority—and others join
+5. The False Surrender – An enemy concedes defeat, but it’s a trap
+6. The Accidental War – A miscommunication provokes two factions into open conflict
+
+### 4. Hidden Truths Revealed
+1. The Dead Switch – A failsafe activates, revealing the ship/station is sentient
+2. The Bloodline Secret – A crew member is secretly related to a major enemy
+3. The Fake Prophecy – A guiding vision was fabricated to manipulate events
+4. The Hollow Victory – The mission’s success causes a worse unintended consequence
+5. The Ghost Cargo – The ship’s cargo hold contains something alive and unlisted
+6. The Rewritten Past – Key memories of the crew were artificially implanted
+
+### 5. Desperation & Moral Crises
+1. The Trolley Problem – Save one faction/ally by dooming another—no neutral option
+2. The Poisoned Well – The only source of fuel/medicine is also a slow-acting toxin
+3. The Lesser Evil – Working with a hated enemy is the only way to stop a greater threat
+4. The Sacrifice Play – A crew member must die to achieve the goal—volunteers?
+5. The Black Market Cure – The solution to a crisis is illegal/unspeakable
+6. The Broken Oath – Keeping a promise will doom innocents; breaking it damns the crew
+
+### 6. Bizarre Opportunities
+1. The Auction of Fate – A mysterious seller offers a MacGuffin—but bids are paid in memories
+2. The Time-Loop Bargain – Relive the last hour to fix a mistake, but something else changes
+3. The God’s Gamble – A cosmic entity offers a boon… if you win its impossible game
+4. The Door That Wasn’t There – A new passage appears, leading somewhere that shouldn’t exist
+5. The Clone Dilemma – A perfect duplicate of a crew member appears, claiming they’re the original
+6. The Free Lunch – A seemingly generous offer hides a cosmic price tag
+
+===== Ships =====
+
+### 1. Living Ships & Bio-Vessels
+1. The Leviathan Drifter – A hollowed-out spacewhale retrofitted with coral-grown weaponry
+2. The Mycelium Hive – A fungal network ship that regenerates damage but slowly consumes its crew
+3. The Bloodthorn Frigate – A vessel with thorny tendrils that impale enemy hulls to drain their fluids
+4. The Chrysalis Barge – A dormant cocoon-ship that can metamorphose into different configurations
+5. The Coral Corsair – A fast-attack ship grown from bioluminescent reef, crewed by amphibious raiders
+6. The Voidroot Tree – A massive, slow-moving organic station with branches that pierce dimensional barriers
+
+### 2. Ancient & Precursor Vessels
+1. The Sundial Colossus – A moon-sized ship that warps time near its hull
+2. The Obelisk Carrier – A silent black slab that launches smaller obelisks like missiles
+3. The Harmonic Ark – A vessel that moves by singing reality into alignment
+4. The Last Edict – A judicial warship that enforces forgotten laws with unstoppable drones
+5. The Fractal Spire – A recursive ship that appears larger inside than out
+6. The Dyson Moth – A solar sail craft that feeds on starlight and leaves dead stars in its wake
+
+### 3. Pirate & Outlaw Rides
+1. The Rust Coffin – A jury-rigged destroyer held together by desperation and spare parts
+2. The Ghost Sloop – A ship that flickers in and out of visibility, perfect for ambushes
+3. The Smuggler’s Maw – A vessel with hidden compartments that distort spatial physics
+4. The Dice Runner – A gambling den ship where bets are paid in ship parts mid-battle
+5. The Knifehand – A ramming vessel with a blade-like prow that splits ships in two
+6. The Black Ledger – A pirate accountant’s ship armed with debt-torpedoes – pay up or explode
+
+### 4. Elite Military Craft
+1. The Aegis Interceptor – A fighter that projects temporary force fields for allied ships
+2. The Eclipse Dreadnought – A stealth capital ship that eats light and radio waves
+3. The Gauss Wasp – A tiny, drone-deploying ship that magnetically latches onto enemy hulls
+4. The Titan’s Fist – A boarding craft with a giant hydraulic ram for punching through bulkheads
+5. The Storm Herald – A weather-control ship that weaponizes solar winds and ionic storms
+6. The Oathkeeper – A vessel powered by the binding vows of its crew – break them and it stalls
+
+### 5. Mystical & Arcane Conveyances
+1. The Astral Chariot – A ship pulled by harnessed god-fragments in the shape of beasts
+2. The Runeclipper – A swift courier ship that sails on etched spells instead of solar winds
+3. The Coffin Barge – A necromantic vessel fueled by the souls of its entombed passengers
+4. The Dream Galleon – A ship that exists in dreams and can phase into reality temporarily
+5. The Oracle’s Lens – A crystal sphere ship that navigates by viewing possible futures
+6. The Blood Compass – A red-veined organic ship that always points to the crew’s worst enemy
+
+### 6. Bizarre & Unique Mounts
+1. The Void Skate – A living, flat predator tamed to carry riders across solar winds
+2. The Gearhawk – A mechanical bird large enough to ride, powered by winding its tail
+3. The Comet Drake – A small, fiery dragon-kin that can survive in hard vacuum
+4. The Ether Squid – A translucent, tentacled creature that propels itself by psychic pulses
+5. The Gravity Mule – A six-legged, armored beast that walks on hulls or asteroids effortlessly
+6. The Sundial Scarab – A clockwork insect-mount that can rewind its injuries – but not its rider’s
+
+===== Folk =====
+
+### 1. Ethereal & Energy Beings
+1. The Starlight Choir – Sentient constellations that communicate through harmonic resonance
+2. The Hollow Veil – Beings of living void who wear stolen matter as skin
+3. The Fractal Wisps – Fragmented consciousnesses that exist in multiple places at once
+4. The Emberborn – Radiant entities forged in dying stars, slowly cooling into solid forms
+5. The Echo Folk – Reflections given life, bound to mirrors and polished surfaces
+6. The Gravity Mimes – Silent entities that manipulate inertia through gesture alone
+
+### 2. Bio-Mechanical Hybrids
+1. The Gearforged – Organic cores encased in ever-evolving clockwork bodies
+2. The Flesh Algorithm – A hive-mind of biomechanical drones, each a cell in a larger intelligence
+3. The Rust Prophets – Cyborgs who believe entropy is divine and seek to accelerate it
+4. The Glass-Eyed – Humanoids with crystalline nervous systems, trading memories as currency
+5. The Wireborn – Beings grown like plants from conductive metal vines
+6. The Pulse Legion – Soldiers with heart cores that power their weapons—stop the heart, disarm the foe
+
+### 3. Nomadic & Void-Adapted Peoples
+1. The Driftborn – A clan who’ve lived in zero-G so long their bones are hollow
+2. The Nebula Reapers – Scavengers who harvest gas giants for exotic fuels
+3. The Chainbreakers – Former slaves who ritually remove their own tracking implants
+4. The Solar Pilgrims – Nomads who follow migratory patterns of energy beings
+5. The Dust Speakers – A people who communicate through manipulated particulate clouds
+6. The Hollow Fleet – A society that lives entirely aboard a single, generation-spanning wreck
+
+### 4. Cursed or Transformed Races
+1. The Shatterfolk – Humanoids with mirrored skin, each shard holding a different memory
+2. The Husk Walkers – Bodies animated by alien spores, original minds long gone
+3. The Silent Ones – A race that lost its voice to a god’s curse, now speaks through tattoos
+4. The Bloodclock – A people aging backward from death to birth, remembering the future
+5. The Eclipse Kin – Beings who exist only in total darkness, fading in light
+6. The Weightless – A tribe cursed to never touch ground, always floating slightly above it
+
+### 5. Hive-Minds & Collective Intelligences
+1. The Many-as-One – A swarm of insectoid drones forming a single mind
+2. The Dreaming Chorus – Telepathic coral polyps that build cities from shared hallucinations
+3. The Fractal Gestalt – A splintered AI that absorbs organic minds to repair itself
+4. The Whisper Chain – A slave race linked by a psychic bond forced upon them
+5. The Hive of Mirrors – Clones who share senses but develop unique personalities
+6. The Symphony – A musical collective where each member is a single note in a greater song
+
+### 6. Primordial & Eldritch Races
+1. The First Builders – Architects of forgotten megastructures, now dormant
+2. The Dusk Mothers – Entities who birth black holes as part of their life cycle
+3. The Bone Heralds – Skeletal messengers who deliver prophecies in dead languages
+4. The Godscars – Wounds in reality that gained sentience
+5. The Hollow Kings – Titanic beings who rule empty thrones in dead empires
+6. The Last Silence – A species that eradicated its own sound to escape a predator
+
+===== Magic/Planets? =====
+
+### 1. Binding Oaths & Curses
+1. Oath of the Starbound – Compels target to fulfill a sworn promise or suffer celestial burns
+2. Chain of the Void – Ethereal shackles restrict movement unless a task is completed
+3. Brand of the Lost – A glowing sigil inflicts pain if the bearer strays from their quest
+4. Whisper of the Dead – A ghostly voice torments the target until they obey
+5. Doom of the Drift – Victim is cursed to slowly petrify unless they retrieve a lost relic
+6. Blood Pact – Both caster and target are bound; if either breaks the deal, both suffer
+
+### 2. Celestial Commands
+1. Sky-Scribe’s Edict – Words written in the air compel obedience for a lunar cycle
+2. Harbinger’s Call – Forces a target to deliver a message across the astral sea
+3. Comet’s Charge – Target must charge into battle at the next sunrise or be struck by bad luck
+4. Moon-Tied Geas – The target must act under the light of a specific moon phase
+5. Stellar Decree – A star’s light shines on the target, marking them as bound to a cosmic task
+6. Astral Mandate – A council of spectral judges dictates the target’s duty
+
+### 3. Arcane Compulsions
+1. Spellshackle – Prevents the target from casting magic until they complete a task
+2. Rune of Obedience – A glowing rune sears flesh if commands are ignored
+3. Mage’s Bargain – The target must repay a debt in spellcraft or lose their magic
+4. Glyph of Servitude – Forces the target to serve the caster for a set time
+5. Echo Geas – The target hears the command repeated endlessly until fulfilled
+6. Arcane Brand – Prevents rest until the geas is fulfilled
+
+### 4. Divine Decrees
+1. Chalice of Penance – The target must drink from a sacred cup or be plagued by visions
+2. Altar’s Demand – A deity requires a sacrifice or the target loses divine favor
+3. Cleric’s Burden – Forces the target to undertake a pilgrimage
+4. Hymn of Duty – The target must sing prayers daily or suffer weakness
+5. Sanctified Oath – Breaking the oath summons a vengeful spirit
+6. Martyr’s Pact – The target must suffer harm to protect another or face divine wrath
+
+### 5. Eldritch Bargains
+1. Abyssal Pact – A fiend enforces the geas, twisting the task toward evil
+2. Whispers from Beyond – An alien entity dictates strange, incomprehensible tasks
+3. Feywhim Geas – A capricious spirit demands absurd or poetic tasks
+4. Shadow Vow – Breaking the oath causes the target’s shadow to rebel
+5. Lich’s Price – An undying being demands a service in exchange for knowledge
+6. Cosmic Debt – The stars themselves demand repayment in bizarre ways
+
+### 6. Astral Enforcements
+1. Sailor’s Doom – The target must crew a phantom ship until released
+2. Gravity Bond – The target is anchored to a specific location or object
+3. Nebula’s Will – Forces the target to seek a treasure lost in the astral void
+4. Phantom Crew – The target is haunted by spectral sailors demanding aid
+5. Drift-Herald’s Call – Compels the target to navigate to a forgotten realm
+6. Void-Touched Oath – Failure causes the target to fade into the astral mist
+
+===== Vibes =====
+
+### 1. Materials & Craftsmanship
+1. Starforged Steel – Metal imbued with cosmic energy, faintly glowing under starlight
+2. Driftwood from the Astral Sea – Lightweight, unnaturally buoyant, and carved with celestial runes
+3. Voidglass – Black, semi-transparent material that hums when touched
+4. Eldersilk – Woven from the threads of astral spiders, shimmering like nebulas
+5. Comet-Iron – Meteoric ore that never rusts, often used in ship hulls
+6. Whisperbone – Ethereal remains of long-dead spacefaring creatures, used in talismans
+
+### 2. Aesthetic & Architecture
+1. Gravity-Defying Spires – Towers that twist unnaturally, following unseen cosmic currents
+2. Orrery Domes – Buildings capped with rotating celestial models tracking distant stars
+3. Mooring Chains of the Void – Massive, floating chains that tether ships in midair
+4. Fading Frescoes – Murals depicting forgotten gods, slowly dissolving into stardust
+5. Hull-Gardens – Ships with living wood decks, growing luminous flora
+6. Shifting Portals – Doorways that change destinations based on lunar phases
+
+### 3. Little Telling Details
+1. Faint Star-Song – A barely audible chime in the air near ancient relics
+2. Breath of the Void – A cold exhale from unlit corridors, even in warm climates
+3. Flickering Shadows – Figures that move just outside vision, mimicking lost travelers
+4. Dust of Dead Worlds – Fine, iridescent powder found in abandoned vessels
+5. Echoing Footsteps – The sound of unseen crewmates walking beside you
+6. Tattoos That Shift – Sailors’ ink that changes with the tides of the astral winds
+
+### 4. Clothing & Adornments
+1. Nebula Cloaks – Fabric woven to mimic the swirling colors of deep space
+2. Gravity Bands – Wrist-worn ornaments that adjust weight in low-atmosphere zones
+3. Pilot’s Eyepatch – A lens that reveals hidden astral currents
+4. Belt of Constellations – A sash that glows when near navigational ley-lines
+5. Voidwalker Boots – Footwear that leaves faint star-traces in low light
+6. Sigil Rings – Worn by oathbound travelers, pulsing when near their geas
+
+### 5. Sounds & Atmospheres
+1. The Drift-Hymn – A haunting melody sung by the wind between worlds
+2. Crackling Static – The sound of unseen energies near rift zones
+3. Distant Horn of the Lost Fleet – A ghostly echo from a vanished armada
+4. Whispers in the Rigging – Voices murmuring just beyond comprehension
+5. The Hum of the Core – A deep, resonant pulse from a ship’s arcane engine
+6. Chime of the Void Bell – Rings when crossing into uncharted realms
+
+### 6. Mundane Yet Strange
+1. Everburning Lanterns – Fueled by captured starlight, never extinguished
+2. Self-Writing Logbooks – Quills that move on their own, recording journeys
+3. Taste of the Aether – A metallic tang in the air after teleportation
+4. Weightless Dice – Used in gambling dens, tumbling slowly in low-gravity zones
+5. Preserved Voidfruit – Edible, but always cold to the touch
+6. The Captain’s Empty Chair – Reserved for a long-lost commander, never removed
+
+===== Plot =====
+
+### 1. The Void Beckons
+1. [RUSTY STARSHIP] docks at [PORTAL TOWN], seeking [CREW] for [PERILOUS VOYAGE]
+2. [STAR-MAP SELLER] offers [ANCIENT CHART] to [LOST ASTROLITH], but it’s [CURSED/STOLEN]
+3. [CADET CREW] mistakes [COMET] for [HARBINGER], accidentally waking [DORMANT VOID ENTITY]
+4. [PIRATE SKIFF] ambushes [PLAYERS’ SHIP] near [ASTEROID FIELD], demanding [TRIBUTE OR CARGO]
+5. [MYSTERIOUS STOWAWAY] hides in [HOLD], carrying [SIGIL OF FORBIDDEN SPHERE]
+6. [FIRST JUMP] through [ETHER CURRENT] goes awry—ship arrives in [UNCHARTED SYSTEM]
+
+### 2. The Astral Sea Unfolds
+1. [DERELICT GALLEON] floats in [DEAD SPACE], its [CREW PETRIFIED] mid-panic
+2. [LIVING PLANET] communicates via [DREAMS], begging for [HELP AGAINST PARASITE HIVE]
+3. [MERCHANT CONVOY] offers [PASSAGE] to [CITY OF CRYSTAL SPIRES], but hides [SLAVE CARGO]
+4. [WARLOCK ASTROLITH] demands [BLOOD SACRIFICE] to navigate [MAELSTROM OF LOST SOULS]
+5. [GRAVITY STORM] tears ship toward [Shattered Moon], where [PRISON OF THE STARCHILD] cracks open
+6. [FACTION WAR] erupts—[SILVER ARMADA] blockades [PIRATE NEBULA], press-ganging [NEUTRAL SHIPS]
+
+### 3. The Dark Between Stars
+1. [CREW MATE] mutates after [TOUCHING BLACK COMET], becoming [VOID-TAINTED ABOMINATION]
+2. [GHOST FLEET] emerges from [NEBULAR VEIL], crewed by [THOSE YOU ONCE KNEW]
+3. [CELESTIAL BEING] offers [POWER BEYOND MORTALS]—if you [SACRIFICE YOUR SHIP’S HEART]
+4. [DOPPELGANGER PARASITES] replace [KEY CREW], sabotaging [LIFE-SUPPORT SYSTEMS]
+5. [ANCIENT DRAGON] slumbers in [ASTEROID HOARD], willing to [TRADE KNOWLEDGE] for [STAR-METAL]
+6. [AI CORE] awakens, declaring [ORIGINAL CREW MUST DIE] to fulfill [FORGOTTEN PROTOCOL]
+
+### 4. The Fires of Rebellion
+1. [REBEL ARMADA] recruits [PLAYERS] to strike [TYRANT STARFORTRESS]—but their leader is [SECRETLY A DEMON]
+2. [PLANAR GATE] collapses mid-transit, stranding ship in [REALM OF FROZEN TIME]
+3. [CREW VOTES] whether to [SAVE COLONY] from [PLAGUE ASTEROID] or [FLEE BEFORE QUARANTINE]
+4. [FORSAKEN PROPHET] reveals [SHIP’S DESTINY]—it’s the [KEY TO UNLOCKING COSMIC DOOM]
+5. [MUTINY] splits crew—half follow [FANATICAL FIRST MATE] to [DIVE INTO BLACK HOLE]
+6. [WARLORD’S DREADNOUGHT] offers [PARDON] if you [BETRAY ALLIED FLEET]
+
+### 5. The Edge of Oblivion
+1. [STAR GOD’S CORPSE] drifts into system, radiating [MADNESS—CREW MUST BLIND THEMSELVES OR GO INSANE]
+2. [LAST JUMP ENGINE] fails—ship is pulled toward [SINGULARITY], unless [SOMEONE STAYS BEHIND TO MANUAL OVERRIDE]
+3. [VOID CULT] completes [RITUAL], merging [MATERIAL PLANE] with [HOWLING DARKNESS]
+4. [LIVING SHIP] demands [CREW MERGE WITH IT] to survive [COSMIC STORM]
+5. [FINAL BATTLE] at [WORLD-FORGE]—destroying it will [COLLAPSE REALITY] or [RESET THE UNIVERSE]
+6. [YOUR SHIP] is the only vessel left to [CARRY LAST SEEDS OF LIFE] to [NEW COSMOS]
+
+### 6. Beyond the Astral
+1. [CREW FOUNDS COLONY] on [LONELY PLANET], but [STAR MAPS SHOW SOMETHING COMING]
+2. [SHIP BECOMES LEGEND]—centuries later, [NEW CADETS] find its [DISTRESS BEACON]
+3. [SOULS OF THE LOST] now haunt [ASTERID BELT], singing [WARNING/REVENGE ANTHEM]
+4. [ONE PLAYER] awakens in [MEDICAL POD], realizing the [VOYAGE WAS SIMULATION]
+5. [GODS OF CHAOS] claim your [DEEDS], offering [REBIRTH AS THEIR CHAMPION]
+6. [LAST LOG ENTRY] plays: If anyone finds this… don’t follow the [BRIGHTEST STAR]

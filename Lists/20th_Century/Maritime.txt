@@ -1,0 +1,655 @@
+====== Maritime ======
+
+Small time Merchant Marine, Tramp Steamers, old run down diesel merchant shipping, 20th century low status sailors, at sea and in port.
+
+===== Roles =====
+
+### 1. The Crew
+1. Grizzled Captain – A tired, cynical veteran of the sea, barely keeping the ship afloat
+2. Drunken Engineer – Keeps the ancient diesel engines running through sheer stubbornness
+3. Lazy Bosun – Oversees deckwork but mostly leans on the rail smoking
+4. World-Weary Cook – Serves questionable stew and cheaper coffee
+5. Young Deckhand – Naïve, eager, and constantly exploited
+6. Ex-Con Stoker – Silent, scarred, and always shoveling coal or oil
+
+### 2. The Outsiders
+1. Fugitive Stowaway – Hiding from the law or worse
+2. Broken Merchant Officer – Disgraced and demoted to tramp steamers
+3. Mysterious Passenger – Paying too much (or too little) for passage
+4. Smuggler Crewman – Always has a side deal going
+5. Aging Wharf Rat – Joined the crew because they had nowhere else to go
+6. Foreign Exile – A sailor from a lost homeland, never speaking of it
+
+### 3. The Dockside Denizens
+1. Shady Ship Chandler – Sells faulty gear at inflated prices
+2. Dockyard Thief – Preys on unattended cargo
+3. Bargirl with a Past – Knows everyone’s secrets
+4. Corrupt Harbor Official – Takes bribes to look the other way
+5. Scrap Dealer – Buys lost ship parts no questions asked
+6. Drunken Longshoreman – Always looking for a fight or a drink
+
+### 4. The Desperate
+1. Washed-Up Gambler – Lost everything but their ticket aboard
+2. Sickly Sailor – Coughing, feverish, but still working
+3. Stranded Foreigner – No papers, no money, no way home
+4. Addicted Wiper – Mechanic’s assistant hooked on painkillers
+5. Deserted Navy Man – AWOL and hiding in the merchant fleet
+6. Broke Pensioner – An old mariner forced back to sea
+
+### 5. The Trouble-Makers
+1. Mutinous Mate – Always plotting against the captain
+2. Violent Drunk – Starts fights over nothing
+3. Pyromaniac Fireman – Loves the engine room a little too much
+4. Thieving Steward – Pocketing crew wages or cargo
+5. Spy or Informant – Reporting to authorities or rival ships
+6. Cursed Sailor – Superstitious crew blame them for every mishap
+
+### 6. The Shadows
+1. Ex-Pirate – Trying to go straight – or not
+2. Voodoo Sailor – Carries charms and whispers to the sea
+3. Ghost of a Lost Sailor – Haunts the lower decks
+4. Spy for a Foreign Power – Gathering intel on shipments
+5. Assassin in Transit – Killing time (or someone) before the next port
+6. Cultist of the Deep – Worships things that lurk beneath the waves
+
+===== Ties =====
+
+### 1. Crew Bonds
+1. Old Shipmates – Sailed together for years, for better or worse
+2. Debt Owed – One owes money (or a favor) to the other
+3. Mentor & Protege – A veteran teaching a greenhorn the ropes
+4. Former Rivals – Competed for rank or favor, still simmering
+5. Blood Brothers – Sworn loyalty after surviving a storm/mutiny
+6. Mutual Blackmail – Each knows a secret that could ruin the other
+
+### 2. Family Ties
+1. Estranged Sibling – Working the same ship but barely speaking
+2. Deadbeat Parent – A sailor who abandoned a family in port
+3. Illegitimate Child – A dockworker or bargirl who’s secretly their kid
+4. Cousins in Crime – Running smuggling ops together
+5. Widow’s Grudge – Blames a crewman for their spouse’s death at sea
+6. Adopted Ship-Family – No real kin, just crew who act like it
+
+### 3. Port Connections
+1. Fence & Thief – A sailor who steals, a dealer who sells
+2. Old Flame – A lover in every port – or one who won’t let go
+3. Harbor Master’s Pet – Gets favors for tipping off inspections
+4. Childhood Friend – Now a dockworker, tug captain, or wharf rat
+5. Blackmailing Informant – Knows too much and squeezes for cash
+6. War Buddy – Fought together, now one’s ashore, one’s at sea
+
+### 4. Rivalries & Feuds
+1. Former Partners – A business deal gone sour
+2. Cheated at Cards – Still demands repayment – with interest
+3. Love Triangle – Two crewmen after the same person in port
+4. Stolen Rank – One believes the other stole their promotion
+5. Accidental Death – Blamed for a crewman’s drowning or injury
+6. Union vs. Scab – One crossed a picket line, the other won’t forget
+
+### 5. Criminal Ties
+1. Smuggling Partners – Moving contraband, trusting each other – mostly
+2. Prison Cellmates – Did time together, now stuck on the same ship
+3. Gang Affiliation – Both answer to the same dockside syndicate
+4. Hijack Conspirators – Plotting to steal cargo or the ship itself
+5. Informant & Target – One’s feeding info to cops, the other doesn’t know
+6. Human Trafficking – One smuggles people, the other looks the other way
+
+### 6. Strange & Supernatural
+1. Crew of a Ghost Ship – All died together in a past wreck, now bound
+2. Cursed Together – Both touched by something from the deep
+3. Oath to the Sea – Sworn to a deity or eldritch force
+4. Shared Nightmare – Dream the same sinking ship every night
+5. Possessed by the Same Spirit – A drowned sailor speaks through them
+6. Reincarnated Enemies – Past lives as pirates who killed each other
+
+===== Needs =====
+
+### 1. Survival & Necessity
+1. Pay Off a Debt – Loan sharks, gambling losses, or a vengeful ex
+2. Escape the Law – Wanted in multiple ports, always moving
+3. Find the Next Meal – No shore leave money, stealing or begging
+4. Avoid Impressment – Dodging navy recruiters or pirate press gangs
+5. Stay Warm & Dry – Just trying to get a decent bunk or coat
+6. Treat an Illness – Need medicine before the fever takes them
+
+### 2. Duty & Obligation
+1. Protect the Ship – Last line of defense against mutiny or thieves
+2. Deliver the Cargo (No Questions) – Even if it’s clearly illegal
+3. Fulfill a Dying Promise – A dead captain’s last orders
+4. Repay a Life Debt – Someone saved them; now they owe
+5. Keep the Crew Alive – The only competent one holding things together
+6. Honor the Union Code – Even if it means losing pay
+
+### 3. Personal Desires
+1. Own a Boat Someday – Even a leaky scow would be freedom
+2. Get Drunk & Forget – The sea is misery; rum is solace
+3. Find a Lost Love – Chasing a lover who sailed to another port
+4. Learn to Read/Write – Tired of being cheated on manifests
+5. Earn Respect – No longer be the ship’s punching bag
+6. Retire Ashore – If they can just survive a few more years…
+
+### 4. Revenge & Grudges
+1. Settle a Blood Feud – A crewman killed their brother
+2. Burn a Traitor’s Ship – Mutiny left scars; now it’s payback
+3. Find the Backstabbing Mate – Stole their pay and vanished
+4. Destroy the Captain’s Rep – For blacklisting them in every port
+5. Kill the Smuggler Who Cheated Them – The cargo was fake
+6. Hunt the Pirate Who Ruined Them – Took their ship, now they take theirs
+
+### 5. Criminal & Shady Goals
+1. Hijack This Very Ship – Just waiting for the right moment
+2. Smuggle a Forbidden Item – Drugs, guns, or something… stranger
+3. Sell Out the Crew – Bribed by a rival company or syndicate
+4. Fake Their Own Death – To escape debts or enemies
+5. Start a Dockyard Gang – Recruit thugs to control a port
+6. Become a Pirate King – Start small, dream big
+
+### 6. Strange & Supernatural
+1. Answer the Sea’s Call – It whispers to them in dreams
+2. Break a Curse – Marked by a drowned witch’s hex
+3. Feed the Deep Ones – Sacrifices keep the ship afloat
+4. Find a Ghost Ship – Obsessed with a phantom vessel’s legend
+5. Steal a Mermaid’s Heart – For immortality… or love
+6. Die at Sea – Because the land has nothing left for them
+
+===== Things =====
+
+### 1. Tools of the Trade
+1. Rusted Monkey Wrench – The engineer’s only working tool
+2. Grease-Stained Manifest – Illegible, outdated, and probably wrong
+3. Battered Signal Lamp – Flickers ominously during night watches
+4. Spliced Rope & Duct Tape – Holds the ship together, barely
+5. Leaking Hydraulic Jack – Used to lift things that shouldn’t be lifted
+6. Bent Crowbar – For prying, fighting, and prying again
+
+### 2. Personal Effects
+1. Waterlogged Diary – Last owner drowned; entries stop mid-sentence
+2. Folding Lockpick Knife – For repairs and personal business
+3. Stolen Wedding Ring – Taken from a corpse or a drunken mistake
+4. Faded Tattoo Stencil – To mark new crew as proper sailors
+5. Broken Compass – Always points to something… not north
+6. Snuffbox Full of Unknown Pills – Helps with the shakes
+
+### 3. Contraband & Smuggled Goods
+1. Crate of Counterfeit Whiskey – Burns more than it intoxicates
+2. Stolen Ship’s Papers – For a vessel that disappeared years ago
+3. Preserved Shark Fins – Illegal, valuable, and stinking
+4. Unmarked Firearms – No serials, no history, no questions
+5. Cocaine in Engine Grease Tins – Only the cook knows which is which
+6. Live Exotic Animal – Smuggled for a rich buyer, now loose onboard
+
+### 4. Weapons & Improvised Arms
+1. Lead-Filled Marlinspike – A deckhand’s blackjack
+2. Molotov Cocktails (Diesel & Rag) – For emergencies
+3. Harpoon Gun (Unlicensed) – Used for fishing… and other things
+4. Brass Knuckles w/Rust Spikes – Port jewelry
+5. Distilled Engine Alcohol Spray + Lighter – Poor man’s flamethrower
+6. Sharpened Steel Cable – Silent, brutal, and leaves no fingerprints
+
+### 5. Mysterious & Cursed
+1. Blackened Spyglass – Shows ships that aren’t there
+2. Salted Mermaid Scale – Said to ward off storms – or attract them
+3. Crewman’s Severed Finger (Preserved) – Still twitches sometimes
+4. Bible with Bullet Holes – Stops .38 rounds, allegedly
+5. Music Box That Plays a Sinking Ship’s Final Song – Bad luck to wind it
+6. Glass Jar of Drowning Air – Bubbles move on their own
+
+### 6. Ship’s Oddities
+1. The Lucky Bullet Hole – Left in the bridge from an old mutiny
+2. Bloodstained Poker Table – Fold-out, used for high-stakes games
+3. Crew’s Collective Tattoo Needle – Never sterilized, always shared
+4. Engine Room’s Cursed Bolt – Removing it makes the ship shudder
+5. Captain’s Secret Liquor Stash – Hidden inside a fake pipe valve
+6. Dented Foghorn – Only works at 3 AM, for no reason
+
+===== Places =====
+
+### 1. Dockside Dens
+1. The Rusty Anchor – A bar that’s more brothel than pub, run by an ex-merchant marine
+2. Rat’s Nest Boarding House – Bunks rented by the hour, no questions asked
+3. Abandoned Customs Shed – Squatted by smugglers and fugitives
+4. Fisherman’s Net Loft – A hidden room above drying nets, used for contraband
+5. The Chain Locker – A secret gambling den inside a disused dry dock
+6. The Leaning Crane – A half-sunken wreck used as a meeting spot for thieves
+
+### 2. Shipboard Secrets
+1. False Bulkhead Compartment – Smuggling hideaway behind the engine room
+2. The Bilge Cache – A watertight locker for stolen goods
+3. Captain’s Private Locker – Behind a fake wall panel, holds secrets and gold
+4. Crow’s Nest Smuggler Perch – A lookout post with a hidden compartment
+5. The Ghost Cabin – A sealed room where a crewman died; some say he’s still there
+6. Coal Bunker Vault – A hollowed-out space in the fuel storage
+
+### 3. Offshore Havens
+1. The Broken Lighthouse – A beacon for pirates, not ships
+2. Scuttler’s Cove – A bay where wrecked ships are stripped for parts
+3. The Floating Brothel – A repurposed barge where everything’s for sale
+4. Oil Rig Squat – A derelict drilling platform turned criminal hideout
+5. The Graveyard of Hulks – A maze of half-sunken ships, perfect for ambushes
+6. The Raft City – A drifting slum built on lashed-together debris
+
+### 4. Urban Underworld
+1. The Boiler Room Speakeasy – Hidden beneath a working factory
+2. The Barge Prison – A floating jail where inmates run the show
+3. The Sailor’s Mission (Front for Crime) – A charity that fences stolen goods
+4. The Ropewalk Slums – A district where every alley leads to trouble
+5. The Drowned Cathedral – A flooded church basement used for black masses
+6. The Tunnels Beneath the Wharf – Smugglers’ routes under the city
+
+### 5. Remote & Forgotten
+1. The Lighthouse Keeper’s Last Stand – A tower where a madman holds out
+2. The Bunker on the Breakwater – A wartime relic now home to fugitives
+3. The Fisherman’s Shack on the Jetty – A front for a smuggling operation
+4. The Abandoned Submarine Pens – Now a den for pirates and cultists
+5. The Salt Marsh Hermit’s Hut – A recluse who knows too much
+6. The Radio Relay Shack – A lonely outpost where signals get intercepted
+
+### 6. Supernatural & Cursed
+1. The Ship in the Bottle Tavern – A bar where lost sailors gather… permanently
+2. The Tide-Cursed Grotto – Fills with water at high tide, drowning intruders
+3. The Phantom Dry Dock – Only appears in fog, disappears at dawn
+4. The Black Mast – A wrecked ship where shadows move on their own
+5. The Drowned Man’s Cabin – A room that’s always wet, no matter what
+6. The Whistling Buoy – A marker that sings with the voices of the lost
+
+===== Foes =====
+
+### 1. Rival Crews & Sailors
+1. Scab Ship's Crew - Hated for crossing picket lines during strikes
+2. Drunken Deck Gang - Violent stevedores looking to start fights in port
+3. Pensioned-Out Bosun - Bitter ex-sailor sabotaging working ships
+4. Fuel Pirate Crew - Hijacks bunker barges and sells stolen diesel
+5. Union Enforcers - Brutal muscle keeping sailors in line
+6. Desperate Stowaways - Will kill to avoid being discovered/thrown overboard
+
+### 2. Port Authority & Law
+1. Harbor Master's Thugs - Extorts safety inspection fees from ships
+2. Customs Gunboat Crew - Shoots first when chasing smugglers
+3. Dock Police Informants - Rats out crews for reward money
+4. Immigration Officers - Takes bribes or deports sailors arbitrarily
+5. Coal Company Guards - Protects fuel depots with shotguns and dogs
+6. Merchant Marine Investigators - Undercover agents infiltrating crews
+
+### 3. Criminals & Smugglers
+1. Container Ship Gang - Uses legitimate cargo as smuggling cover
+2. Barge Hijackers - Specializes in stealing unattended vessels
+3. Dockyard Arsonists - Burns ships for insurance scams
+4. Engine Part Thieves - Strips ships in anchorages
+5. Human Traffickers - Moves people in ballast tanks
+6. Bunker Fuel Bandits - Siphons diesel from docked ships
+
+### 4. Paramilitary & Mercenaries
+1. Corporate Security Marines - Hired to protect valuable shipments
+2. Pirate Hunters - Legalized mercenaries with questionable methods
+3. Coastal Patrol Militia - Unofficial volunteers with old weapons
+4. Drug Cartel Sub Crews - Operates narco-subs and fast boats
+5. Privateer Company - Government-sanctioned commerce raiders
+6. Anti-Piracy Contractors - Ex-military protecting ships for hire
+
+### 5. Labor & Union Forces
+1. Strike Breakergangs - Hired thugs attacking picket lines
+2. Radical Dockworkers - Sabotages non-union ships
+3. Crew Mutineers - Armed takeover of their own vessel
+4. Scab Labor Recruiters - Kidnaps homeless for forced ship labor
+5. Union Assassins - Makes examples of traitors
+6. Strike Fund Enforcers - Collects donations at gunpoint
+
+### 6. Survival Threats
+1. Bunker Rats - Starving hijackers targeting food shipments
+2. Water Thieves - Steals/cuts freshwater lines in dry ports
+3. Anchor Draggers - Sabotages ships to cause groundings
+4. Lifeboat Bandits - Steals emergency gear to resell
+5. Rogue Salvagers - Sinks ships deliberately to claim wrecks
+6. Plague Ship Refugees - Diseased sailors trying to force passage
+
+===== Sides =====
+
+### 1. Port Gangs
+1. The Cable Rats – Controls mooring lines, charges safety fees
+2. Bunker Lords – Monopolizes fuel supplies in key harbors
+3. Chainhouse Crew – Runs the ship chandleries (and sabotages rivals)
+4. The Bilge Boys – Specializes in stripping anchored ships at night
+5. Harbor Saints – Charity front moving drugs in relief supplies
+6. The Tallymen – Dock census gang that loses cargo for a cut
+
+### 2. Shipping Dynasties
+1. The Miroviches – Eastern European tramp steamer oligarchs
+2. Lau & Sons Shipping – Ruthless Hong Kong-based operators
+3. The Oysterfeld Clan – Owns a rotting fleet of Great Lakes freighters
+4. Banãt & Daughters – Black Sea cartel using wedding ships for smuggling
+5. The Coffin Fleet – A family that only buys ships from wrecks
+6. Los Viejos del Muelle – Cuban exiles running Florida-Caribbean routes
+
+### 3. Maritime Conspiracies
+1. The Third Engineer’s Guild – Secret society controlling ship mechanics
+2. The Black Manifest – Underground network falsifying cargo papers
+3. Sons of the Radio Silence – Believes certain frequencies summon storms
+4. The Barge Cult – Worships a sunken dredger as a god
+5. The 23 Knot Pact – Captains who’ve agreed to never exceed that speed
+6. The Chain Locker Club – Murderous mutineers who still meet annually
+
+### 4. Labor Factions
+1. Brotherhood of the Rusted Hook – Violent shipbreaker’s union
+2. The Free Stokers – Radical engine room collectives
+3. Drowned Men’s Benefit Society – Insurance for disappeared sailors
+4. Scab Fleet – Non-union ships with armed security
+5. The Galley Reds – Communist cooks organizing shipboard revolts
+6. The Silent Deckhands – Mute laborers with unknown loyalties
+
+### 5. Coastal Nations
+1. The Bunkering Republic – Micronation on an abandoned oil platform
+2. Free Port of Nueva Tortuga – Pirate-controlled tax-free harbor
+3. The Wrecking Coast – Government profits from deliberate ship groundings
+4. The Ditchwater Territories – Network of polluted canal slums
+5. The Radioactive Atolls – Former nuclear test zone now a smuggling hub
+6. The Rogue Lighthouse State – A single keeper who extorts ships
+
+### 6. Criminal Empires
+1. The Container Kings – Moves illegal cargo in legitimate shipping
+2. The Ballast Mafia – Specializes in hidden compartment smuggling
+3. The Bilge Cartel – Controls all unauthorized ship repairs in a region
+4. The Lifeboat Syndicate – Sells fake safety certifications
+5. The Grey Funnel Line – Private navy serving drug lords
+6. The 12-Hour Pirates – Only operates during legal search windows
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. The First Mate Owns the Ship – The captain is just a hired face
+2. Union Rep is a Company Spy – The strike leader works for the shipowners
+3. Deckhand is a Stowaway’s Child – Seeking revenge for a parent left behind
+4. Engineer Sabotaged Their Own Ship – Insurance fraud… or something darker
+5. The Cook Poisoned Half the Crew – To cover up a smuggling operation
+6. Dead Crewman is Alive & Hunting – Faked their death to settle scores
+
+### 2. Cargo & Smuggling Reveals
+1. The Scrap Metal is Weapons Grade – Meant for a revolution no one knew about
+2. Livestock Contain Human Smuggles – And one just broke free
+3. Bunker Fuel is Diluted with Water – The ship will stall mid-ocean
+4. Manifest Lists a Ship That Doesn’t Exist – So where’s the real cargo?
+5. The Medical Supplies are Contagious – And the ice is melting
+6. Empty Containers Have Bloodstains – From a crime no one reported
+
+### 3. Authority & Law Surprises
+1. Harbor Master is the Crime Boss – Every bribe goes to him
+2. Coast Guard Ship is Pirate-Run – Stolen last year, never recovered
+3. Rescue Crew are Hijackers – They caused the emergency
+4. The Port Doctor is a Fugitive – And someone just recognized them
+5. Customs Officer is the Smuggler – Framing the crew for their own operation
+6. The Navy Patrol is a Mercenary Group – Extorting ships under false flags
+
+### 4. Ship & Sea Mysteries
+1. This Voyage Happened Before – Same crew, same route, no memories
+2. The Engine Shouldn’t Be Running – It was condemned years ago
+3. The Hull is Patched with Human Bones – And they’re still… fresh
+4. The Radio Only Picks Up One Station – A distress call from this ship
+5. The Lifeboats Are All Missing – But no one remembers using them
+6. The Compass Points to a Sunken Ship – Every time, no matter what
+
+### 5. Violence & Crime Turns
+1. The Mutiny Was Staged – To cover up a murder
+2. The Pirate Attack is a Diversion – The real theft happened in port
+3. The Arsonist is a Crewman – Hiding evidence in the fire
+4. The Hostage is the Mastermind – Playing both sides
+5. The Accidental Death Wasn’t – And the killer is still aboard
+6. The Gunfight is Over Nothing – A misunderstanding with no survivors
+
+### 6. Supernatural & Uncanny
+1. The Fog is Alive – And it remembers the ship’s sins
+2. The Rats Are Talking – In a dead sailor’s voice
+3. The Crew is Slowly Rusting – Metal skin, bleeding oil
+4. The Ship is Sailing Backwards – Time is unraveling
+5. The Cargo Hold is Bigger Inside – And something’s moving in the dark
+6. The Sea is Gone – Just… empty. Where did it go?
+
+===== Rides =====
+
+### 1. Tramp Steamers
+1. SS Rustbucket - Leaks more than it sails, held together by paint
+2. MV Black Lung - Coal-fired relic with a permanent smoke trail
+3. TB Two-Stroke  - Diesel tub that stalls in heavy swells
+4. FV Old Lady  - Converted fishing trawler with illegal modifications
+5. HC Grease Monkey  - Engine room is 50% duct tape and prayers
+6. MS Broken Promise  - Abandoned mid-voyage, now a floating slum
+
+### 2. Workhorses of the Docks
+1. Barge Mudlark - Hauls scrap and bodies, whichever floats
+2. Tug Piss & Vinegar  - Tiny, angry, and dangerously overpowered
+3. Crane Barge Big Arm  - Accidentally sinks rival ships sometimes
+4. Dredger Bottom Feeder  - Digs up more than just silt
+5. Pilot Boat Wharf Rat  - Smuggles contraband during harbor runs
+6. Icebreaker Old Grinder  - Not legal for ice anymore, but still tries
+
+### 3. Coastal Crawlers
+1. Amphibious Truck Duckling  - Leaks in both modes
+2. Hoverbarge Swamp Thing  - Glides over marshes on foul air
+3. Landship Dune Crawler  - Sail-powered desert freighter
+4. River Tram Mudskipper  - Goes where boats shouldn’t
+5. Ice Train Salty Dog  - Rusted rails on frozen harbors
+6. Dockside Cyclotruck Spider  - Hauls cargo up sheer quays
+
+### 4. Last-Resort Rides
+1. Lifeboat Hope  - Stolen and repurposed, still has bloodstains
+2. Raft Driftwood  - Lashed-together debris and desperation
+3. Submarine Blindworm  - WW2 surplus with broken depth gauge
+4. Rowboat Silent Partner  - Oars wrapped in rags for night raids
+5. Horse-Drawn Barge Grandpa  - Where canals never modernized
+6. Inflatable Zodiac Ghost  - Black, silent, and always punctured
+
+### 5. Criminal & Unregistered
+1. Smuggler’s Sub Tin Can  - Only surfaces at midnight
+2. Pirate Skiff Bonefish  - Armor made from scrap metal
+3. Narco-Torpedo Bubble  - Underwater drug cargo pod
+4. Ghost Tanker Nimble Jack  - No papers, no flag, no questions
+5. Q-Ship Mercy  - Hidden guns behind false hull plates
+6. Junkyard Trawler Scrap King  - Floating chop shop
+
+### 6. Dying Behemoths
+1. Battleship Old Iron  - Museum ship turned squatter colony
+2. Container Ship Hollow  - Officially empty but always low in the water
+3. LNG Tanker Sleeping Giant  - One spark from annihilation
+4. Cruise Liner Paradise  - Rotting playground for the desperate
+5. Cable Layer Deep Talker  - Hauls more than just fiber optics
+6. Nuclear Hulks The Graveyard  - Glowing gently at anchor
+
+===== Politics =====
+
+### 1. Political Factions
+1. The Fuel Oligarchs – Control bunker supplies, charge ruinous prices
+2. Dockworker Soviets – Radical labor councils ruling ruined harbors
+3. The Derelict Admiralty – Self-appointed navy of scavenged warships
+4. The Lighthouse Republic – Isolated keepers who manipulate ship traffic
+5. The Black Tides – Eco-terrorists sinking ships to cleanse the oceans
+6. The Free Anchorage Movement – Pirates posing as libertarian heroes
+
+### 2. Crew Philosophies
+1. Rustbound – The ship is all we have; we die with it
+2. Rat Theology – Only the vicious survive; mercy drowns you
+3. The Gospel of Leaks – Pain is just the sea claiming us slowly
+4. Diesel Mysticism – The engine’s hum is God’s voice
+5. Ballast Marxism – The lowest decks must rise and sink the officers
+6. Horizon Fever – Anywhere but here, even if it kills us
+
+### 3. Fashion & Status
+1. Tarcoat Chic – Patchwork jackets sealed with ship caulk
+2. Bunker Jewelry – Fuel valves and piston rings worn as necklaces
+3. Rope Belt Hierarchy – Knots denote rank in dockyard gangs
+4. Rustbeard Cult – Engineers who never wash grease off their faces
+5. Hull-Tattoo Cartography – Ship blueprints inked on backs
+6. Ghost Sailor White – Dyed uniforms honoring drowned crewmates
+
+### 4. Grassroots Movements
+1. The Bilge Church – Worships ship rats as avatars of survival
+2. Coal Strike Navy – Sabotages non-union vessels with molotovs
+3. The Last Lifeboat Pact – Swears to sink any ship that abandons crew
+4. Anchor Babies – Orphans raised on chain locker folklore
+5. The Engine Cult – Believes a perfect machine will end all suffering
+6. Radio Free Hull – Pirate broadcasts from a drifting wreck
+
+### 5. Criminal Enterprises
+1. The Salvage Syndicate – Sinks ships deliberately to claim the wrecks
+2. Paper Pirates – Forges ship registries to legally steal vessels
+3. The Bait Brigade – Lures ships onto reefs with false signals
+4. Coffin Insurance – Sells fake policies, then kills the insured
+5. The Bunker Cartel – Dilutes fuel with seawater, blames bad luck
+6. Chain Gang Privateers – Impressed crews forced into piracy
+
+### 6. Grand Plots
+1. The Great Scuttle – A fleet sunk to block a vital strait
+2. Mutiny Broadcast – Hijacked radio airs officers’ crimes globally
+3. The Phantom Freighter – A ghost ship delivering real weapons
+4. Coal Blood Revolution – Engine crews seize ships at gunpoint
+5. The Final Tide – A cult trying to permanently flood all ports
+6. The Engine That Eats – A machine that consumes other ships
+
+===== Vibes =====
+
+### 1. Textures & Materials
+1. Peeling Lead Paint – Flaking in jagged, toxic ribbons
+2. Bunker Tar – Sticky, reeking of sulfur and burnt oil
+3. Rusted Grate Metal – Corroded into lace-like fragility
+4. Salt-Rotten Wood – Soft as sponge, riddled with wormholes
+5. Grease-Caked Gaskets – Crumbling when touched
+6. Patched Canvas – Stained with blood, oil, and old storms
+
+### 2. Sounds
+1. Diesel Cough – An engine that refuses to die
+2. Hull Groans – Metal protesting the sea’s embrace
+3. Radio Static Hymns – Distant voices swallowed by interference
+4. Ratchet Chains – Dragging on decks in the dead of night
+5. Bilge Water Slosh – A constant, nausea-inducing rhythm
+6. Whistle Codes – Crew signaling what they dare not say aloud
+
+### 3. Smells
+1. Burning Lubricant – Overheated bearings and bad decisions
+2. Rotten Bait – Festering in forgotten buckets
+3. Moldy Bread – The ship’s pantry is a biohazard
+4. Rust & Salt – The perfume of decay
+5. Stale Bilge – Decades of stagnant water and regret
+6. Sweat-Soaked Wool – Never dries, never stops stinking
+
+### 4. Lighting
+1. Flickering Halogens – Buzzing, dying, casting jagged shadows
+2. Oil Lantern Sway – Uneasy light in crew quarters
+3. Emergency Glow – Fading red EXIT signs
+4. Pinhole Stars – Rust holes letting in needle-thin light
+5. Dying Flashlights – Crew fights over fresh batteries
+6. Moonlit Oil Slicks – Rainbows on black water at midnight
+
+### 5. Small Details
+1. Fingerprints in Grease – On every ladder rung and valve wheel
+2. Knife Notches – On bunks, tallying days or deaths
+3. Fake Ship Names – Painted over old ones in a hurry
+4. Cigarette Burns – On charts, marking bad decisions
+5. Blood in the Scuppers – Washed away, but never fully
+6. Mismatched Bolts – Every repair made with whatever fit
+
+### 6. Clothing & Gear
+1. Tar-Stained Gloves – Fingers worn through
+2. Borrowed Uniforms – From dead men, ill-fitting
+3. Knotted Rope Belts – Holding up pants and grudges
+4. Welding Goggles – Repurposed as sunglasses
+5. Hollowed-Out Tools – Hiding contraband or personal treasures
+6. Fused Zippers – Salt-crusted, never opening again
+
+===== Events =====
+
+### 1. Economic Disasters
+1. The Bunker Fuel Crisis – Prices triple overnight; ships scuttle or turn pirate
+2. The Great Grain Wreck – A spoiled bulk cargo dooms three ports to famine
+3. The Insurance Collapse – No more payouts; accidents become murders
+4. The Union Purge – Shipping firms blacklist organized labor; dock wars erupt
+5. The Ghost Fleet Auction – A derelict armada sold for scrap… but some still sail
+6. The Copper Theft Epidemic – Every ship’s wiring is stripped in port
+
+### 2. Maritime Disasters
+1. The Iron Promise Oil Spill – A tanker guts itself on a reef, choking a coast
+2. The Chain Reaction Collision – Fog causes 12 ships to ram each other
+3. The Radio Silence Event – Every vessel in Sector 7 vanishes overnight
+4. The Engine Plague – Diesel fuel contaminated; ships stall mid-ocean
+5. The False Lighthouse – A sabotaged beacon lures ships onto rocks
+6. The Bilge Fire Pandemic – Spontaneous combustion in holds spreads port-to-port
+
+### 3. Political Upheavals
+1. The Harbor Coup – Dockworkers overthrow a port government
+2. The Flag Purge – New laws revoke registries; stateless ships flee
+3. The Canal Blockade – A vital strait closed by sunken barges
+4. The Admiralty’s Last Stand – A navy shells its own mutinying fleet
+5. The Ration Riots – Port cities burn over food shortages
+6. The Paper Pirate Amnesty – Privateers pardoned if they turn on their bosses
+
+### 4. Wars & Conflicts
+1. The Bunker War – Fuel depots become battlegrounds
+2. The Lifeboat Mutinies – Crews rebel mid-voyage, abandoning officers
+3. The Scrap Fleet Armada – A junkyard navy besieges a rich port
+4. The Dredger’s Revolt – Mud crews weaponize silt, choking harbors
+5. The Radio War – False distress calls lure ships into ambushes
+6. The Lighthouse War – Competing beams cause mass shipwrecks
+
+### 5. Environmental Disasters
+1. The Black Tide – A toxic algae bloom kills fish and sailors
+2. The Eternal Fog – A 200-mile mist bank never lifts
+3. The Salt Plague – Corrosion accelerates; ships crumble in weeks
+4. The Great Silt-Up – A delta chokes; ports become landlocked
+5. The Rogue Icebergs – Warming seas send frozen killers south
+6. The Whirlpool Event – A new maelstrom sinks ships daily
+
+### 6. Supernatural & Uncanny
+1. The Speaking Storm – A hurricane broadcasts voices in dead sailors’ tones
+2. The Oil That Bleeds – A rig strikes a vein of liquid that screams
+3. The Drowned Fleet – Shipwrecks return, crewed by corpses
+4. The Compass Plague – Needles point only to disaster
+5. The Cargo Cult Armada – Islanders build a fleet from debris… and it sails
+6. The Tide That Didn’t – The sea retreats… and doesn’t come back
+
+===== Plot =====
+
+### 1. The Rusty Hook
+1. [CAPTAIN] discovers [STOWAWAY] hiding in [CARGO HOLD] with [SMUGGLED GOODS]
+2. [CREW] learns [SHIP] is pledged as [COLLATERAL] to [CRIME SYNDICATE]
+3. [HARBOR MASTER] blackmails [FIRST MATE] over [MURDERED SAILOR]
+4. [FUEL BROKER] demands [ILLEGAL FAVOR] in exchange for [BUNKER OIL]
+5. [RADIO] picks up [DISTRESS CALL] from [SHIP THAT SHOULDN'T EXIST]
+6. [UNION ENFORCER] sabotages [ENGINE] unless [CREW] joins [STRIKE]
+
+### 2. Rising Swells
+1. [TRUSTED DECKHAND] reveals they're [UNDERCOVER AGENT] for [HARBOR POLICE]
+2. [STORM] damages [RUDDER], forcing stop at [PIRATE-RUN PORT]
+3. [COOK] poisons [OFFICERS] to cover up [CARGO SWAP]
+4. [SHIP'S CAT] leads crew to [HIDDEN COMPARTMENT] containing [DEAD BODY]
+5. [FALSE LIGHTHOUSE] lures ship toward [REEF] where [SALVAGERS] wait
+6. [CREWMAN] contracts [MYSTERIOUS ILLNESS] that spreads via [SHIP'S WATER]
+
+### 3. Mutiny Point
+1. [CAPTAIN] orders [ABANDONING CREW] to save [VALUABLE CARGO]
+2. [MUTINEERS] lock [OFFICERS] in [CHAIN LOCKER] during [STORM]
+3. [NAVY PATROL] demands [SURRENDER OF STOWAWAY] or [SHIP IMPOUND]
+4. [ENGINEER] must choose between [FIXING LEAK] or [SAVING SMUGGLED DRUGS]
+5. [RADIO OPERATOR] intercepts [ORDER] to [SCUTTLE SHIP] by [OWNERS]
+6. [CREW] votes to [JOIN PIRATES] or [FACE STARVATION]
+
+### 4. Black Tide
+1. [HOSTILE SHIP] rams [PLAYER VESSEL] during [CARGO TRANSFER]
+2. [TRAITOR] activates [HIDDEN BOMB] in [ENGINE ROOM]
+3. [COAST GUARD] boards during [ILLEGAL FISHING], finds [STOLEN WEAPONS]
+4. [GHOST SHIP] drifts into [PLAYER'S PATH] with [IDENTICAL CREW]
+5. [FUEL FIRE] traps [CREW] between [BURNING DECK] and [SHARKS]
+6. [MAD STOKER] releases [BOILER PRESSURE] to sink [SHIP]
+
+### 5. Ebb Current
+1. [SOLE SURVIVOR] washes ashore with [SHIP'S LOG] proving [INSURANCE FRAUD]
+2. [SMUGGLED GOOD] turns out to be [BIOLOGICAL WEAPON] infecting [PORT]
+3. [RESCUED CHILD] is heir to [SHIPPING DYNASTY] worth [BOUNTY]
+4. [SHIP'S DOG] leads salvagers to [SUNKEN WRECK] containing [GOLD]
+5. [MUTINEERS] take over [SHIP] but discover [CARGO IS CURSED]
+6. [CAPTAIN'S CORPSE] floats upright, pointing toward [TREASURE COVE]
+
+### 6. Barnacle Truths
+1. [SHIP'S NAME] was originally [PIRATE VESSEL] that [CURSED CREW]
+2. [HARBOR MASTER] admits they [SANK OWN FLEET] for [INSURANCE MONEY]
+3. [STOWAWAY] reveals they're [OWNER'S CHILD] fleeing [ARRANGED MARRIAGE]
+4. [CREWMAN'S TATTOO] matches [SUNKEN TEMPLE MAP] in [FORBIDDEN WATERS]
+5. [RADIO] finally decodes [MESSAGE] proving [WAR HAS STARTED]
+6. [LAST BOTTLE OF RUM] contains [COORDINATES] to [MYTHICAL SAFE HARBOR]
+
+

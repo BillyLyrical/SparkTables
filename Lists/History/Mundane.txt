@@ -1,0 +1,653 @@
+====== Mundane ======
+
+Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background stuff
+
+===== Roles =====
+
+### 1. Common Folk
+1. Peasant Farmer
+2. Shepherd
+3. Blacksmith
+4. Miller
+5. Tanner
+6. Midwife/Wise Woman
+
+### 2. Warriors & Protectors
+1. Village Watchman
+2. Mercenary Spearman
+3. Tribal Hunter
+4. Levy Archer
+5. Household Guard
+6. Road Warden
+
+### 3. Clergy & Scholars
+1. Parish Priest
+2. Monk Scribe
+3. Hedge Priest (Itinerant Preacher)
+4. Monastery Herbalist
+5. Relic Keeper
+6. Exorcist (Feared & Respected)
+
+### 4. Outcasts & Rogues
+1. Beggar-Thief
+2. Poacher
+3. Grave Robber
+4. Deserted Soldier
+5. Hedge Witch
+6. Outlaw (Wolf’s Head)
+
+### 5. Nobles & Leaders
+1. Petty Lord
+2. Village Headman
+3. Knight’s Squire
+4. Manor Reeve (Steward)
+5. Minor Noble’s Huntsman
+6. Warlord’s Herald
+
+### 6. Craftsmen & Traders
+1. Itinerant Peddler
+2. Potter
+3. Cooper (Barrel-Maker)
+4. Chandler (Candle-Maker)
+5. Wool Merchant
+6. Charcoal Burner
+
+===== Ties =====
+
+### 1. Family & Blood
+1. Feuding Cousins (Land Dispute)
+2. Protective Older Sibling
+3. Disowned Bastard Child
+4. Arranged Marriage Partner
+5. Aging Parent (Ailing, Needs Care)
+6. Distant Noble Relative (Claims & Obligations)
+
+### 2. Loyalty & Service
+1. Oathsworn Retainer (To a Lord)
+2. Debt-Bound Serf (To a Landholder)
+3. Former Master (Of an Apprentice)
+4. Mercenary Captain (And Their Warband)
+5. Village Priest (And Their Flock)
+6. Hunting Companion (Trusted Friend)
+
+### 3. Rivalry & Conflict
+1. Jealous Craftsmember (Same Trade)
+2. Suspicious Neighbor (Land Boundaries)
+3. Rival Suitor (For a Lover’s Favor)
+4. Competing Peddler (Trade Routes)
+5. Feuding Families (Generational Grudge)
+6. Disgraced Former Ally (Betrayal)
+
+### 4. Faith & Community
+1. Pilgrim Met on the Road
+2. Monastery’s Alms-Receiver (Dependent)
+3. Godparent (To a Child)
+4. Local Saint’s Devotee (Shared Veneration)
+5. Village Gossip (Knows Everyone’s Secrets)
+6. Oath-Brother/Sister (Sworn in Ritual)
+
+### 5. Trade & Obligation
+1. Grain Debt (Owed to the Miller)
+2. Blacksmith’s Favors (Repaid in Labor)
+3. Tax Collector (Feared & Hated)
+4. Herbalist’s Patient (Owed a Cure)
+5. Fisherman’s Bargain (Shared Catch)
+6. Charcoal Seller (Winter Fuel Supply)
+
+### 6. Shadows & Secrets
+1. Blackmailer (Knows a Dark Past)
+2. Secret Lover (Forbidden Affair)
+3. Crime Accomplice (Shared Guilt)
+4. Witch’s Bargain (Hidden Pact)
+5. Informant (To the Local Lord)
+6. Deserter (Hiding Together)
+
+===== Needs =====
+
+### 1. Survival & Necessity
+1. Enough food for winter
+2. Shelter from raiders/outlaws
+3. Pay off a crushing debt
+4. Escape serfdom/bondage
+5. Find medicine for a sick loved one
+6. Avoid conscription into a lord’s war
+
+### 2. Wealth & Status
+1. Earn enough to buy land/freedom
+2. Gain favor with a local lord
+3. Secure a profitable marriage
+4. Rise from peasant to freeholder
+5. Inherit a contested family holding
+6. Become a guild-recognized craftsman
+
+### 3. Revenge & Justice
+1. Settle a blood feud
+2. Punish a thief/cheat
+3. Avenge a murdered kin
+4. Expose a corrupt official
+5. Reclaim stolen property
+6. Clear a falsely tarnished name
+
+### 4. Faith & Tradition
+1. Fulfill a pilgrimage vow
+2. Build a shrine to a local saint
+3. Protect ancient village rites
+4. Convert a rival clan/neighbor
+5. Bury the dead properly (cursed ground)
+6. Atone for a past sin
+
+### 5. Power & Influence
+1. Become the village headman
+2. Oust a cruel tax collector
+3. Gain control of a trade route
+4. Win a place in the lord’s council
+5. Form a militia against bandits
+6. Secure a charter for a new market
+
+### 6. Secrets & Forbidden Desires
+1. Hide a pagan past from the Church
+2. Cover up an accidental killing
+3. Protect a family’s hidden shame
+4. Learn a banned craft (witchcraft, forgery)
+5. Flee an arranged marriage
+6. Smuggle a relic for profit
+
+===== Things =====
+
+### 1. Tools of Labor & Craft
+1. Rusted sickle (harvests grain, and sometimes men)
+2. Wooden mallet & chisel (coffin-maker’s tools)
+3. Hand-quern (grind grain, or hide secrets in the flour)
+4. Tallow candle (cheap, smoky, marks the hours of toil)
+5. Wool-carding comb (for spinning yarn, or scratching out lice)
+6. Broken ploughshare (bad omen for the next harvest)
+
+### 2. Weapons of War & Defense
+1. Notched seax (everyman’s blade, tool and weapon)
+2. Ash-wood spear (peasant levy’s only pride)
+3. Bent hunting bow (for deer—or poaching)
+4. Wooden shield (painted with fading clan marks)
+5. Blacksmith’s hammer (for nails—or skulls)
+6. Sling with river-stones (shepherd’s weapon, outlaw’s tool)
+
+### 3. Objects of Faith & Superstition
+1. Wooden reliquary (holds a saint’s finger bone—maybe)
+2. Wax prayer tablet (scratched with desperate pleas)
+3. Iron-bound witch’s broom (blessed or cursed?)
+4. Bloodstained martyr’s cloak (heirloom of a doomed house)
+5. Stone altar-god (half-buried, still whispered to)
+6. Knotted witch-cord (each knot a spell, or a lie)
+
+### 4. Trade & Travel Goods
+1. Salt sack (worth more than a man’s life in winter)
+2. Cracked ale-jug (last tavern’s stolen treasure)
+3. Lead merchant’s weights (some honest, some false)
+4. Mule’s pack-saddle (holds dreams, or just turnips)
+5. Wool bale (stained with blood from bandits)
+6. Charcoal sack (black hands, blacker debts)
+
+### 5. MacGuffins & Plot Devices
+1. The miller’s unpaid debt ledger (names the desperate)
+2. A stolen church bell (silence hangs heavy)
+3. The last harvest seed (plant or eat it?)
+4. A drowned man’s wedding ring (who does it belong to now?)
+5. The headman’s stolen seal (law is just wax without it)
+6. A stranger’s blood-oath (written on bark, binding as iron)
+
+### 6. Ships & Rivercraft
+1. Leaky river-raft (ferryman charges souls, not coin)
+2. Fisherman’s coracle (patched with desperation)
+3. Wool-barge (slow, fat, and rich with temptation)
+4. War-chief’s longship (dragon-prow rotted off)
+5. Forgotten ferry (no one remembers who owns it now)
+6. Salt-trader’s scow (rides low with greed)
+
+===== Places =====
+
+### 1. Villages & Hamlets
+1. Thornby – A starving hamlet, its fields salted by raiders
+2. Blackmarsh – Built on stilts, where folk whisper of drowned gods
+3. Wattleford – A river-crossing with a broken bridge and toll-takers
+4. Harrow’s End – Last stop before the haunted forest; no one stays past dark
+5. Bleakmotte – A crumbling village ruled by a mad thane
+6. Pinehall – Its mead-hall stands empty, its lord long vanished
+
+### 2. Strongholds & Defenses
+1. The Old Watch – A rotting Roman tower, now home to bandits
+2. Hearthfort – A petty lord’s hall, its walls sagging with age
+3. Stonebreak – A half-finished castle, abandoned mid-siege
+4. Fenwick Stockade – A palisade sinking into the swamp
+5. The Bloody Mound – A hillfort where no birds sing
+6. Ironhook Keep – A coastal watchtower, its beacon long cold
+
+### 3. Hideouts & Outlaw Dens
+1. The Weeping Hollow – A cave where thieves divide their spoils
+2. Gallow’s Copse – A hanged man’s grove, now a poacher’s refuge
+3. The Broken Mill – Its wheel creaks at night with no water to turn it
+4. Saltpeter’s Hole – A smuggler’s den beneath a graveyard
+5. The Rat Warren – Sewers beneath a ruined abbey
+6. Witch’s Hovel – A leaning shack where the desperate beg curses
+
+### 4. Sacred & Cursed Sites
+1. The White Oak – A tree where folk leave offerings… or bodies
+2. Black Cairn – A barrow that hums when the wind blows north
+3. Saint Othric’s Well – Its waters heal—or drive men mad
+4. The Ashen Circle – Stones where no shadows fall at noon
+5. The Drowning Pool – A bog that swallows sinners whole
+6. The Forgotten Chapel – Its altar is stained with old blood
+
+### 5. Trade & Travel Hubs
+1. Mudwater Crossing – A ford where merchants vanish
+2. The Rotten Market – A once-great fair, now home to cutpurses
+3. The Salt Road – A highway patrolled by wolves and worse
+4. The Limping Horse Inn – Bedbugs and bad wine, but no questions asked
+5. Fisher’s Dock – A rotting pier where fish-guts hide crimes
+6. The Charcoal Burners’ Glade – Smoke hangs eternal here
+
+### 6. Wilderness & Ruins
+1. The Ghost Fens – Mist hides the bones of lost armies
+2. The Shattered Abbey – Its bells still ring in storms
+3. Wolf’s Run – A valley where no game dares graze
+4. The Old King’s Road – Paved with bones beneath the mud
+5. Crow’s Heap – A midden where outcasts scavenge
+6. The Bitter Spring – Its water tastes of iron and regret
+
+===== Foes =====
+
+### 1. Raiders & Outlaws
+1. Marsh-Bandit – Covered in reeds, strikes from the fog
+2. Wolf’s Head – Branded outlaw, fights like a cornered beast
+3. Rust-Spear – A mercenary whose loyalty rots with his gear
+4. Hearthburner – Arsonist who leaves villages in ashes
+5. The Gallowsman – Escaped noose, now strangles victims with rope
+6. Blacktooth – Raider chieftain with filed teeth and a taste for terror
+
+### 2. Beasts & Cursed Creatures
+1. The White Stag – Uncanny beast that leads hunters to their doom
+2. Grave Gnawer – Feral dog that digs up corpses
+3. Hag-Bear – Twisted by witchcraft, its fur writhes with lice
+4. The Ditch Wolf – Starving, cunning, and unnaturally silent
+5. Bog Ogre – Hulking brute that drags victims into the mire
+6. Church Bat – Giant, blind, and nesting in the rafters of ruins
+
+### 3. Soldiers & Warbands
+1. Levy Spearman – Conscripted farmer, shaking but deadly in a mob
+2. Huscarl – Lord’s bodyguard, clad in battered but reliable mail
+3. Pike-Thane – Veteran who fights in a wall of rusted iron
+4. Arrow-Fed – Archer who eats only what his bow provides
+5. The Broken Shield – Disgraced warrior seeking redemption in blood
+6. Mercenary Captain – Sells loyalty, but always keeps a dagger handy
+
+### 4. Monstrous Folk
+1. Moss-Beard – Wild hermit, half-mad from eating cursed fungi
+2. The Skin-Thief – Outlaw who wears his victims’ faces
+3. Hollow-Eyes – Starving cannibal with too-wide pupils
+4. The Bloody Tinker – Traveling smith who forges weapons from grave iron
+5. Bone Priest – Worships with a reliquary of stolen fingers
+6. The Laughing Man – Bandit who giggles while cutting throats
+
+### 5. Cursed & Unnatural
+1. The Drowned – Bloated corpse that walks the riverbanks at night
+2. Hangman’s Shadow – Thing that follows the executioner unseen
+3. The Last Legionary – A Roman ghost in shattered lorica
+4. Ash Child – Burned in a village fire, now stalks the living
+5. The Black Hound – Omen of death, seen before plague strikes
+6. The Weeping Rider – Headless horseman who sobs for his lost face
+
+### 6. Minions & Servile Foes
+1. Thrall-Soldier – Enslaved fighter with a collar of iron spikes
+2. Midden Ghoul – Scavenger who eats the dead – and the nearly dead
+3. The Lord’s Hounds – Brutal enforcers with permission to maim
+4. Chain-Gang Rebel – Escaped prisoner dragging his irons
+5. The Bishop’s Bludgeon – Temple thug who “converts” with a club
+6. Pit-Dog – Fighting beast trained on human meat
+
+===== Sides =====
+
+### 1. Crumbling Kingdoms
+1. The Rotting Crown – A dying royal line, its vassals squabbling over scraps
+2. The Blackmarch League – Frontier lords who rule through fear and fortresses
+3. The Salt Throne – Coastal warlords who tax the fisherfolk into starvation
+4. The Ashen Pact – Petty kings united only against a common invader
+5. The Hollow Realm – A kingdom where the law is just a faded parchment
+6. The Bloody Banner – A usurper’s army, leaving burned fields in its wake
+
+### 2. Outlaw Bands & Rebel Clans
+1. The Thorn Brotherhood – Bandits who leave a single rose on their victims
+2. The Grey Foxes – Smugglers who know every ford and forest path
+3. The Hanged Men – Desperate rebels with ropes still around their necks
+4. The Wolf-Spears – Tribal outcasts who hunt the king’s deer—and his taxmen
+5. The Broken Wheel – Peasant revolt led by a disgraced knight
+6. The Ghost Faction – A whisper-network of spies and saboteurs
+
+### 3. Religious Powers
+1. The White Friars – Mendicant monks who wield influence through alms and threats
+2. The Order of the Iron Cross – Warrior-priests who burn pagans and heretics alike
+3. The Silent Sisters – A convent that trades in secrets and poisons
+4. The Old Faith – Druidic holdouts clinging to groves and standing stones
+5. The Bloody Abbey – A monastery built on a battlefield, its monks obsessed with martyrdom
+6. The Pilgrim’s Brotherhood – Wanderers who guard sacred roads—for a price
+
+### 4. Foreign Invaders & Mercenary Companies
+1. The Sea Wolves – Raiders who’ve traded ships for land and titles
+2. The Bronze Horde – Eastern horsemen who fight for whoever pays in grain
+3. The Company of the Rat – Sellswords who specialize in siege and starvation
+4. The Pale Legion – Conscripts from a plague-ridden land, seeking new homes
+5. The Blackcloaks – Elite foreign guards, loyal only to gold
+6. The Wandering Axes – A mercenary band that’s more tribe than army
+
+### 5. Local Powers & Guilds
+1. The Wool Guild – Controls trade, and thus the fate of villages
+2. The Charcoal Burners’ Union – Secretive, vital, and brutally pragmatic
+3. The Miller’s Cartel – Grinds more than grain—enemies disappear near their mills
+4. The River Lords – Boat captains who rule the waterways like kings
+5. The Smiths’ Covenant – Armorers who decide which wars are fought
+6. The Night Watch – Not guards—a protection racket with badges
+
+### 6. Secret Societies & Cults
+1. The Bone Circle – Graverobbers who sell relics and corpses
+2. The Lantern Men – Heretics who worship a forbidden saint
+3. The Dagger’s Kiss – Assassins who leave a copper coin on the dead
+4. The Hollow Oak – Pagans who meet in the oldest forest grove
+5. The Ashen Veil – A cult that believes fire purifies all sins
+6. The Whisper Court – Nobles who plot in shadows, wearing masks at their meetings
+
+===== Twists =====
+
+### 1. Betrayal & Broken Trust
+1. The Oathbreaker’s Gambit – A sworn ally reveals they’ve been bought
+2. Kinslayer’s Secret – A murder was committed by family, not strangers
+3. The False Gift – Offered aid is poisoned, cursed, or stolen
+4. The Turncloak’s Smile – The most loyal servant was the spy all along
+5. Blood Debt Called – An old favor demands a horrific payment
+6. The Judas Kiss – A farewell embrace hides a dagger
+
+### 2. Nature’s Cruelty
+1. Frost Without Mercy – An early winter dooms the harvest
+2. The Black River – The waterway runs thick with blood or plague
+3. Wolf Winter – Starving packs descend on villages
+4. The Crows Circle – Birds gather before the death—why?
+5. Blighted Seed – Next year’s crops sprout twisted and foul
+6. The Silent Hunt – Game vanishes; something scared it all away
+
+### 3. Violence Unbound
+1. The Blood Feud Ignites – A generations-old conflict erupts anew
+2. The Butcher’s Work – A massacre with no clear enemy to blame
+3. The Broken Truce – Peace talks end with a severed hand on the table
+4. The Wild Hunt Rides – Not spirits—just desperate men in masks
+5. The Pit Fights Back – Gladiators revolt, armed with stolen weapons
+6. The Night of Knives – A coordinated coup in the dark
+
+### 4. Secrets Unearthed
+1. The Bones Speak – A dug-up corpse has fresh wounds
+2. The Hidden Lineage – A bastard is the true heir
+3. The Forgotten Pact – An ancestor’s deal still binds the living
+4. The Saint’s Lie – A revered relic is a fake – or something worse
+5. The Burned Letter – Someone salvaged it—and now they know
+6. The Cursed Birthright – The family’s wealth was never theirs to take
+
+### 5. Power Shifts
+1. The Lord’s Madness – The ruler starts hearing “divine” commands
+2. The Peasant King – A revolt crowns a fool or a prophet
+3. The Empty Throne – The heir dies mysteriously the night before coronation
+4. The Bishop’s Gambit – The Church claims secular rule by decree
+5. The Mercenary’s Price – Soldiers demand land, not gold
+6. The Silent Coup – The steward has been ruling for years already
+
+### 6. Supernatural Intrusion
+1. The Second Shadow – Someone’s shadow moves on its own
+2. The Unaging Child – A village elder remembers them 50 years ago… unchanged
+3. The Blood Moon Vow – An oath sworn under it must be kept
+4. The Hanged Man’s Whisper – Gallows corpses murmur secrets
+5. The Door That Wasn’t – A wall now has an entrance no one remembers
+6. The Weeping Icon – A statue’s painted eyes drip real tears
+
+===== Ships =====
+
+### 1. Ships & Rivercraft
+1. The Mud-Queen – A flat-bottomed barge, half-sunk but still hauling turnips
+2. The Widow’s Wail – Fishing skiff with black sails, said to carry ghosts upstream
+3. The Oathbreaker – A merchant cog with a patched hull and a mutinous crew
+4. The Hog’s Ferry – A raft lashed to barrels, piloted by a one-eyed swineherd
+5. The Salt-Dog – Coastal trader that smells of brine and blood
+6. The Drowned Man’s Folly – A war canoe salvaged from a bog, still dripping
+
+### 2. Carts & Wagons
+1. The Thief’s Cart – Disguised as a tinker’s wagon, hides stolen goods in false panels
+2. The Plague Wain – Hauls corpses; drivers wear vinegar-soaked rags
+3. The Miller’s Folly – A broken-down grain wagon, now a roadside tavern
+4. The Ox-Doom – Overladen with iron ore, wheels groaning under the weight
+5. The Bride’s Lament – Wedding cart repurposed to carry a coffin
+6. The Charcoal Roller – Its blackened wheels leave stains that never wash out
+
+### 3. Riding Beasts & Pack Animals
+1. The Bailiff’s Mule – Kicks anyone who doesn’t bribe it with apples
+2. The War-Goat – Scarred, horned, and trained to charge at the sound of steel
+3. The Priest’s Donkey – Blind in one eye, knows the way home even in a blizzard
+4. The Skinner’s Horse – Hide patchworked from stolen steeds
+5. The Bog-Pony – Stunted, foul-tempered, and immune to marsh fever
+6. The Chain-Hound – Not a mount, but a mastiff trained to drag prisoners by its leash
+
+### 4. Noble & Military Mounts
+1. The Thane’s Last Horse – Lame, but too proud to be put down
+2. The Banner-Mare – Carries the warlord’s standard; arrows always miss her
+3. The Rust-Steed – An aging warhorse, its barding flecked with old blood
+4. The Pilgrim’s Mule – Bears relics in its saddlebags—and a curse
+5. The Huntsman’s Grey – Trained to track men, not deer
+6. The Spurless Rider – A knight’s destrier gone feral, now haunting the moors
+
+### 5. Unusual & Ominous Conveyances
+1. The Gallows-Cart – Mobile execution platform, its hinges well-oiled
+2. The Witch’s Sled – Drawn by two black hounds, leaves no tracks in snow
+3. The Bone Wagon – Hauls relics for the Church… and sometimes fresh bones
+4. The Night Coach – No driver, just a toll paid in silence
+5. The Leper’s Barrow – Hand-pulled cart with a warning bell
+6. The Omen-Ox – White bovine with blood-red eyes; where it stops, death follows
+
+### 6. Vehicles of War & Desperation
+1. The Siege-Tortoise – A collapsing battering ram on wheels
+2. The Fire-Cart – Filled with burning pitch, pushed toward gates
+3. The Arrow-Wagon – Mobile archer’s nest, its wicker walls peppered with old shafts
+4. The Chain-Trample – Spiked logs dragged to break cavalry charges
+5. The Crow’s Perch – Watchtower on wheels, manned by a condemned scout
+6. The Black Hearse – Used for nobles in peace, for plague victims in war
+
+===== Folk =====
+
+### 1. The Iron Folk
+1. Hillborn – Pale, broad-shouldered highlanders who paint their faces with woad and iron filings
+2. Marsh-Clans – Gaunt folk who live in reed-huts, eat eels, and never speak above a whisper
+3. Barrow-Keepers – Descendants of grave-tenders, their skin sallow from generations underground
+4. The Hearthbloods – Ruddy-faced valley folk who claim descent from a long-dead fire god
+5. Stonebacks – Mountain folk with hunched shoulders from quarry-work, known for their endurance
+6. The Sootskins – Charcoal burners whose skin is permanently stained black-grey
+
+### 2. The Southern Bloodlines
+1. Sun-marked – Olive-skinned traders with intricate tattooed contracts on their arms
+2. The Veilborn – Desert-dwellers who cover their faces, even in the north’s cold
+3. The Coin-Tongued – Swarthy merchants who spit on their hands before shaking
+4. The Chainfolk – Once enslaved, now mercenaries, they wear their scars with pride
+5. The Saltborn – Coastal raiders with bleached hair and a taste for sour wine
+6. The Parchment Men – Scholar-blooded, their fingers permanently stained with ink
+
+### 3. The Eastern Kin
+1. Steppe-Wolves – Horse-lords who drink mare’s milk and file their teeth to points
+2. The Birchfolk – Pale-eyed forest dwellers who carve faces into living trees
+3. The Axe-Brides – Women who fight alongside men, their braids woven with bronze rings
+4. The Frostbeards – Old men who never cut their beards, said to hold winter’s wisdom
+5. The Hollow-Chests – Starvelings from a cursed land, their ribs visible through scarred skin
+6. The Bloody-Handed – Butcher-clan exiles, their palms permanently stained red
+
+### 4. The Outcast Bloods
+1. The Branded – Criminals marked by hot irons, now a people of their own
+2. The Ash-Mouths – Cannibal survivors of a famine, their teeth blackened by charred bones
+3. The Godless – Orphans of a slaughtered tribe, they worship nothing and fear no omens
+4. The Rat-Eaters – Sewer-dwellers with yellow eyes and a taste for plague meat
+5. The Half-Hanged – Survivors of the noose, their necks forever crooked
+6. The Moon’s Bastards – Born under the same ill-omened eclipse, shunned for bad luck
+
+### 5. The Northern Tribes
+1. The Ice-Heart – Blue-lipped hunters who sleep in snowdrifts
+2. The Longshore Dead – Fisherfolk who drown and are revived, over and over
+3. The Whalebone Kings – Chieftains who wear armor carved from sea monsters
+4. The Frostbite Maidens – Unmarried women who duel with ice-picks for the right to inherit
+5. The Blackbloods – Their veins show dark through pale skin, said to be cursed
+6. The Silent – A tribe that cut out their own tongues to spite a tyrant
+
+### 6. The Forgotten Ones
+1. The Hollow-Eyed – Descendants of a massacred people, their children born with old faces
+2. The Bone-Worshippers – Keepers of catacombs who grind ancestor bones into their bread
+3. The Last Legion – A bloodline clinging to dead empire’s laws, speaking a dead empire’s tongue
+4. The Ditchborn – Raised in battlefield trenches, they know only war
+5. The Weeping Folk – Their tears are saltier than most; some say they’re not human at all
+6. The No-Name People – Their true name was erased; now they answer to anything
+
+===== Magic =====
+
+### 1. Hedge Witchery & Folk Charms
+1. The Shepherd’s Binding – Knots in wool halt bleeding… but rot the flesh if left too long
+2. Milk-Stealing Curse – A hag’s glare dries a cow’s udder until repaid with blood
+3. The Black Salt Blessing – Scattered at the doorstep, it bars evil—but stains the soul
+4. Dolly-Pricking – Stab a poppet, and a man feels the wound as a dull ache
+5. The Hearth’s Memory – Whisper a name into the fire; if it flares, they’ll die by winter
+6. Turnskin Trick – Rub a wolf’s pelt on your face to smell its thoughts – and it yours
+
+### 2. Blood Oaths & Curses
+1. The Chain-Geas – Sworn on a rusted link; break it, and your joints stiffen to iron
+2. The Last Word Curse – Die with a name on your lips, and the accused hears it forever
+3. Kinslayer’s Mark – Murder a relative, and your shadow lacks a head
+4. The Debt of Breath – Owe a man your life? He can take your breath with a glance
+5. The Hundred-Step Doom – Victim walks exactly 100 paces before collapsing dead
+6. The Stone Promise – Swallow a pebble; if you lie, it grows spikes
+
+### 3. Holy & Unholy Rites
+1. The Drowning Baptism – Hold a man underwater; if he lives, he’s blessed
+2. The Martyr’s Finger – Point a saint’s bone at a wound, and it scars instantly
+3. The Bread of Sin – Eat a priest’s moldy loaf to confess all secrets uncontrollably
+4. The Bell’s Toll – Ring a church bell at midnight, and someone nearby dies by dawn
+5. The Ash Cross – Draw it on a door; demons can’t enter, but neither can the living
+6. The Blood Psalm – Write scripture in your own blood; it burns heretics who touch it
+
+### 4. Omens & Divinations
+1. The Crow’s Answer – Ask a question, then count its wingbeats for yes or no
+2. River-Scrying – Read the future in drowned men’s faces beneath the water
+3. The Knife-Dream – Sleep with a blade under your pillow to see who will betray you
+4. The Hanged Man’s Twitch – A corpse’s jerking foot points to the murderer
+5. The Egg Oracle – Crack a raven’s egg; if the yolk’s black, death is near
+6. The Threshold Smoke – Blow ash across a doorway; whose face forms in the cloud?
+
+### 5. Dark Bargains
+1. The Name Trade – Give a witch your true name for a favor… but she owns it now
+2. The Years’ Tithe – Heal any wound, but lose a month of life per inch of flesh
+3. The Hollow Gift – Speak any language—but forget your mother tongue by sunrise
+4. The Crow’s Eyes – See in the dark, but daylight burns like vinegar
+5. The Bloodhound’s Nose – Track anyone by scent… but only smell rot thereafter
+6. The Unpaid Price – A spell works once for free—the second casting kills you
+
+### 6. The Old Powers
+1. Standing Stone Sleep – Lie in a stone circle’s center to dream of ancient wars
+2. The Barrow’s Breath – Blow dust from an opened grave to summon a ghost’s voice
+3. The Ford’s Choice – Throw a weapon into a river crossing; it’ll return bloodied someday
+4. The Grief-Stone – Hold it to weep all your tears at once, then feel nothing for a year
+5. The Bone Flute’s Song – Play it to calm beasts… or wake something under the hills
+6. The Last Fire – A village’s final ember, kept alive; if it dies, so does the town’s luck
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Bog Oak – Blackened wood pulled from the swamp, carved into grim amulets
+2. Blood-Rust – Iron that stains red no matter how much you scrub it
+3. Lichen Wool – Rough-spun cloth dyed grey-green with crushed moss
+4. Grave Clay – Sticky, pale earth that clings like skeletal fingers
+5. Horn-Linen – Yellowed parchment made from boiled animal skin
+6. Weeping Wax – Candles that melt too fast, as if mourning their own demise
+
+### 2. Sounds & Silences
+1. The Snapping Twig – Always heard, never seen
+2. The Hearth’s Sigh – A dying fire’s last gasp before the cold creeps in
+3. The Chanting Well – Echoes below sound like monks, but no one’s down there
+4. The Mute Raven – It watches with black eyes, but never caws
+5. The Loom’s Song – A rhythmic creak that lulls children to sleep – or madness
+6. The Bone Flute’s Whistle – Played at dusk to ward off spirits – or invite them
+
+### 3. Smells & Stenches
+1. Mold-Meal – Bread that’s more fungus than flour
+2. The Tannery’s Curse – A stink so thick it clings to your hair for days
+3. Iron Rain – The metallic tang of a storm rolling in from battlefields
+4. The Grease-Stew – A pot of boiled fat and desperation
+5. Sickly Sweet Rot – Honey left too long in a dead man’s satchel
+6. The Priest’s Incense – Cloying myrrh masking the scent of decay
+
+### 4. Colors & Stains
+1. Plague-Blue – A sickly hue found in frostbitten fingers and dusk skies
+2. Bile-Yellow – The color of ill omens and old bruises
+3. Parchment-White – Not pure, but the greyed tone of something leeched of life
+4. Rust-Red – The shade of old blood and older sins
+5. Murk-Green – The tint of stagnant water and envy
+6. Ash-Black – Not true black, but the grimy leftover of something burned
+
+### 5. Small Telling Details
+1. The Never-Dull Knife – Stays sharp no matter what, but always feels hungry
+2. The Child’s Shoe – Found in the rafters of every abandoned house
+3. The Knot-Tally – Rope marked to count the dead in a plague year
+4. The Saint’s Fingernail – Kept in a locket, still growing
+5. The Hanged Man’s Coin – Placed on his tongue, now missing – who took it?
+6. The Unfinished Letter – Quill snapped mid-word, ink pooling like blood
+
+### 6. Aesthetic Vibes
+1. Crumbling Sanctity – Churches with moss-choked altars and cracked saints
+2. Hunger-Sharpened – Faces gaunt as knife blades, eyes too bright
+3. Fogbound Melancholy – Mornings where the world feels half-erased
+4. Gutter Grandeur – A beggar’s cloak lined with tarnished gold thread
+5. Rustic Brutality – Beauty found in axe strokes and butcher’s precision
+6. The Weight of Years – Every object feels handled, worn down by desperate fingers
+
+===== Plot =====
+
+### 1. The Harsh Reality
+1. [PEASANT] toils in [FIELDS] under the shadow of [OVERLORD’S NEW TAX]
+2. [WANDERING PRIEST] brings news of [PLAGUE/WAR] from a neighboring [VILLAGE]
+3. [OLD WIDOW] is accused of [WITCHCRAFT] after [COW’S MILK TURNS SOUR]
+4. [FATHER] teaches [CHILD] to [HUNT/TRAP], warning of [WOLVES/BANDITS]
+5. [BLACKSMITH] repairs a [BROKEN PLOUGH], cursing the [POOR HARVEST]
+6. [TRAVELING MERCHANT] trades [SALT/IRON] for [LAST HEN], leaving [VILLAGE] poorer
+
+### 2. The Rising Shadow
+1. [LOCAL LORD] demands [FAMILY’S LAST SON] for [LEVY/WARBAND]
+2. [STRANGE LIGHTS] appear in the [OLD FOREST], scaring [SHEPHERDS]
+3. [BEGGAR] whispers of [CANNIBALS/RAIDERS] seen near the [ABANDONED MILL]
+4. [DROUGHT/FLOOD] ruins [CROPS], forcing [VILLAGE] to [EAT SEED GRAIN]
+5. [MURDER] occurs—[VICTIM] found with [SIGIL CARVED IN CHEST]
+6. [MONASTERY] closes its gates, hoarding [GRAIN/RELICS] from the [NEEDY]
+
+### 3. The Struggle to Survive
+1. [HERO] barters with [OUTLAWS] for [FOOD], risking [CAPTURE/BETRAYAL]
+2. [CHILD] falls ill—[HERB-WIFE] says only [RARE ROOT] from [MARSH] can save them
+3. [WOLF PACK] stalks the [VILLAGE], killing [LIVESTOCK/BOY]
+4. [HERO] is caught [STEALING BREAD], sentenced to [STOCKS/WHIPPING]
+5. [NEIGHBOR] accuses [HERO] of [THEFT], turning [TOWN] against them
+6. [FALSE MIRACLE-WORKER] scams [VILLAGE] out of [LAST COIN]
+
+### 4. The Descent into Darkness
+1. [HERO] watches [HOME BURN] as [RAIDERS/LORD’S MEN] take everything
+2. [STARVATION] sets in—[VILLAGE] debates [EATING THE DEAD]
+3. [PLAGUE] spreads—[PRIEST] flees, leaving [DYING UNBURIED]
+4. [HERO] is betrayed by [FRIEND], sold into [SLAVERY/INDENTURE]
+5. [WINTER] comes early—[HERO] must [ABANDON ELDER] to save [CHILD]
+6. [MADMAN] claims to hear [FAE WHISPERS], leading [FOOLISH YOUTH] to doom
+
+### 5. The Flicker of Hope
+1. [HERO] finds [HIDDEN ROOT CELLAR], saving [FAMILY] from starvation
+2. [DESERTED SOLDIER] teaches [HERO] to [FIGHT/TRAP], offering [ALLYSHIP]
+3. [KIND STRANGER] shares [LAST LOAF], revealing [SECRET PATH] to safety
+4. [HERO] stands up to [TYRANT], inspiring [VILLAGE] to [REBEL/SABOTAGE]
+5. [BROKEN BELL] rings on its own—[OLD LEGEND] says it warns of [SAVIOR’S COMING]
+6. [RAVEN] leads [HERO] to [ABANDONED HERMIT’S HUT] with [SURVIVAL TOOLS]
+
+### 6. The Bitter Dawn
+1. [HERO] becomes [VILLAGE ELDER], enforcing [FAIR SHARING] of [SCANT RESOURCES]
+2. [LORD] is [KILLED/DEPOSED], but [NEW RULER] is just as [CRUEL/INCOMPETENT]
+3. [HERO] leaves [RUINED HOME], seeking [RUMORED SAFE HAVEN] beyond [MOUNTAINS]
+4. [CHURCH] returns, offering [FOOD] in exchange for [LOYALTY/CONVERSION]
+5. [HERO] carves [NAMES OF THE DEAD] into [OAK TREE], the only [MEMORIAL]
+6. [SPRING] comes—[SURVIVORS] plant [SEEDS], knowing [HARDSHIP WILL RETURN]

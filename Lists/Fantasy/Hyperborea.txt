@@ -1,0 +1,704 @@
+====== Hyperborea ======
+
+Hyperborea stories by Robert E. Howard and Clark Ashton Smith, includes the Conan stories.
+Barbarians of Lemuria RPG
+
+===== Roles =====
+
+### 1. The Savage Warrior
+1. Barbarian Berserker
+2. Pit Fighter
+3. Tribal Champion
+4. Exiled Gladiator
+5. Black Corsair
+6. Frost Giant Slayer
+
+### 2. The Cunning Rogue
+1. Thief of Shadizar
+2. Pirate of the Vilayet
+3. Assassin of Zamora
+4. Smuggler of Zingara
+5. Tomb Raider
+6. Spy of Hyperborea
+
+### 3. The Mystic Sorcerer
+1. Warlock of the Black Ring
+2. Witch-Queen’s Apprentice
+3. Blood-Sorcerer of Acheron
+4. Demon-Binder
+5. Necromancer of Stygia
+6. Star-Gazing Seer
+
+### 4. The Noble Savage
+1. Atlantean Wanderer
+2. Pictish War-Chief
+3. Aesir Raider
+4. Vanir Scout
+5. Lemurian Exile
+6. Amazon Huntress
+
+### 5. The Fallen Aristocrat
+1. Disgraced Noble
+2. Decadent Sorcerer-King
+3. Outlaw Prince
+4. Warlord in Exile
+5. Mad Poet of Uzuldaroum
+6. Heretic Priest
+
+### 6. The Outlandish Outsider
+1. Serpent-Man Hybrid
+2. Ghostly Wanderer
+3. Cursed Immortal
+4. Beast-Tamer of the South
+5. Alien Time-Lost Sage
+6. Mutant of the Crimson Wastes
+
+===== Ties =====
+
+### 1. Blood Ties
+1. Sworn Kin (Oath-Brother/Sister)
+2. Avenging a Slain Family
+3. Disinherited Sibling Rivalry
+4. Secret Royal Bloodline
+5. Blood-Oath to a Chieftain
+6. Cursed Ancestral Legacy
+
+### 2. Bonds of Steel
+1. Former Gladiator Pit-Mates
+2. Mercenary Warband Survivors
+3. Rival Duelists (Respect/Hatred)
+4. Saved Each Other in Battle
+5. Shared a Prison Cell
+6. Competing for the Same Warlord’s Favor
+
+### 3. Shadows & Secrets
+1. Knows Your Hidden Crime
+2. Blackmailer and Victim
+3. Partner in a Failed Heist
+4. Former Cult Initiates
+5. Spy and Unwitting Pawn
+6. Witness to Your Darkest Hour
+
+### 4. Love & Ruin
+1. Lovers Torn by Betrayal
+2. Forbidden Romance (Noble/Savage)
+3. Widow(er) of Your Blade’s Mistake
+4. Courtesan Who Knows Too Much
+5. Promised to Another’s Clan
+6. Haunted by a Ghostly Lover
+
+### 5. Mystic Bonds
+1. Bound by a Demon’s Pact
+2. Shared a Forbidden Ritual
+3. Cursed by the Same Artifact
+4. Oracle Who Foretold Your Doom
+5. Rival Sorcerer’s Apprentices
+6. Reincarnated Enemy from a Past Life
+
+### 6. Fate’s Tangled Web
+1. Prophesied to Kill Each Other
+2. Same Shipwreck Survivors
+3. Stole the Same Treasure (Unwittingly)
+4. Framed by the Same Conspiracy
+5. Sold into Slavery Together
+6. Destined to Rule or Ruin a Kingdom
+
+===== Needs =====
+
+### 1. Blood & Vengeance
+1. Hunt the Murderer of Your Clan
+2. Destroy the Warlord Who Enslaved You
+3. Wipe Out a Rival Mercenary Company
+4. Avenge a Fallen Lover’s Betrayal
+5. Kill the Sorcerer Who Cursed Your Bloodline
+6. Slay the Beast That Destroyed Your Village
+
+### 2. Power & Dominion
+1. Claim a Fallen Kingdom’s Throne
+2. Raise an Army of Outcasts and Conquer
+3. Become the Greatest Pit Fighter in the Land
+4. Overthrow a Corrupt Noble House
+5. Rule a Pirate Haven as the New Corsair King/Queen
+6. Bind a Demon to Your Will and Command Fear
+
+### 3. Wealth & Ruin
+1. Plunder the Lost Vaults of a Doomed City
+2. Steal a Sorcerer-King’s Jewelled Heart
+3. Recover Your Stolen Inheritance from a Traitor
+4. Sell a Forbidden Relic to the Highest Bidder
+5. Find the Hoard of a Slumbering Dragon
+6. Destroy a Rival’s Trade Empire
+
+### 4. Secrets & Forbidden Knowledge
+1. Unearth the Black Tome of a Forgotten God
+2. Learn the True Name of a Demon Prince
+3. Discover the Fate of a Vanished Civilization
+4. Decipher the Prophecy of Your Own Doom
+5. Master the Blood Magic of the Serpent-Priests
+6. Unlock the Secrets of Immortality
+
+### 5. Redemption & Escape
+1. Free Yourself from a Dark Oath
+2. Purge the Curse That Haunts Your Blood
+3. Escape the Ghost of a Past Sin
+4. Prove Your Worth to a Disgraced House
+5. Find a Cure for Your Doomed Lover
+6. Flee the Servitude of an Elder Thing
+
+### 6. Glory & Legend
+1. Carve Your Name into the Hall of Heroes
+2. Slay a Beast No Warrior Has Ever Conquered
+3. Outdrink the Dwarven King in a Contest of Ale
+4. Seduce and Ruin a Noble Dynasty
+5. Survive the Arena and Become a Living Myth
+6. Die in a Blaze of Infamy
+
+===== Things =====
+
+### 1. Cursed Weapons
+1. The Black Fang – A serrated dagger that thirsts for its wielder’s blood
+2. The Bonecrusher Axe – Hewn from a giant’s femur, it whispers war-chants
+3. The Serpent’s Kiss – A whip that leaves venomous welts
+4. The Obsidian Guillotine Sword – Shatters on the 13th kill… but why?
+5. The Hollow Blade – A sword with a channel for poison – or something worse
+6. The Screaming Arrow – Fletched with human hair, it shrieks in flight
+
+### 2. Sorcerous Artifacts
+1. The Witch-Queen’s Mirror – Shows the viewer’s death – but never the same way twice
+2. The Brain Jar – A preserved, telepathic organ that offers forbidden knowledge
+3. The Blood Compass – Points to the nearest source of violent death
+4. The Clockwork Scarab – Unlocks any door… and may summon something
+5. The Flesh Tome – A book bound in human skin, its text shifts when unwatched
+6. The Black Lotus Censer – Smoke induces prophetic nightmares – or madness
+
+### 3. Tools & Adventuring Gear
+1. The Grappling Hook of the Ape-King – Bronze claws that never slip
+2. The Ever-Burning Torch – Fueled by a trapped fire elemental
+3. The Serpent-Rope – A living vine that obeys – but slowly grows thorns
+4. The Thief’s Shadow-Cloak – Renders the wearer invisible in darkness – but whispers
+5. The Bone Lockpicks – Carved from a hanged thief’s fingers
+6. The Skull Lantern – A hollowed head with eerie green flame
+
+### 4. MacGuffins of Doom
+1. The Heart of the Gorilla God – A pulsating gem that grants strength – and bestial rage
+2. The Crown of the Black Pharaoh – Wearing it invites a dead king’s soul
+3. The Last Hyperborean Ice-Shard – Melts in sunlight, but freezes souls
+4. The Serpent’s Egg – A petrified orb that hatches… something
+5. The Blood of Yig – A vial of god-venom that grants visions – or transforms
+6. The Map of the Dreaming City – Leads to a place that shouldn’t exist
+
+### 5. Ships & Vehicles
+1. The Crimson Corsair – A galley with sails of stitched human skin
+2. The Icebreaker Leviathan – A reinforced longship with a ram of frozen mammoth tusks
+3. The Sand-Skiff – A wind-powered dune runner with serrated blades
+4. The Black Gondola of Stygia – Silent, manned by hooded oarsmen who never speak
+5. The Sky-Canoe of the Cloud People – A hollowed meteorite that defies gravity
+6. The Serpent-Prow Warship – Its figurehead comes alive in battle
+
+### 6. Grim Props & Oddities
+1. The Executioner’s Hood – Stained with the tears of the innocent
+2. The Bone Dice – Rolled by gambling ghosts
+3. The Jar of Screams – A sealed vessel holding a trapped soul’s wails
+4. The Mummified Hand – Points to treasure… or its own missing body
+5. The Clockwork Songbird – Sings a melody that drives listeners to nostalgia – or suicide
+6. The Black Mask of the Faceless Cult – Wearers forget their own faces
+
+===== Places =====
+
+### 1. Forsaken Ruins
+1. The Black Ziggurat – A stepped pyramid where shadows whisper
+2. Drowned Citadel of Yuth – Half-sunken, choked with kelp and barnacles
+3. The Obsidian Catacombs – Glassy tunnels where echoes never fade
+4. Pillars of the Serpent-Kings – Toppled monoliths carved with blasphemies
+5. The Blood Circus – Crumbling arena where ghosts reenact gladiatorial horrors
+6. The Shattered Obelisk – A cursed needle of stone, humming with forgotten power
+
+### 2. Wilderness Strongholds
+1. The Gorilla King’s Tree-Fort – A massive banyan strung with bone totems
+2. Cliffside Aerie of the Harpy Queen – Nests of human bones and stolen gold
+3. The Ice Reaver’s Glacier Keep – Frozen halls lit by blue witch-fires
+4. Pictish Death-Cave – Walls painted with visions of slaughter
+5. The Howling Rift – A canyon where winds scream like the damned
+6. The Petrified Forest Watchtower – Gargoyle-infested, overlooking a wasteland
+
+### 3. Urban Shadows
+1. The Thieves’ Scriptorium – A dilapidated library of stolen secrets
+2. The Silk-Slave Market – Opulent tents hiding chains beneath
+3. The Poisoner’s Garden – A walled villa where blooms drip venom
+4. The Rat-King’s Sewer Palace – A throne of debris and chewed bones
+5. The Black Lotus Den – Opium haze and dagger deals in back rooms
+6. The Brass Serpent Brothel – A front for cultic rites
+
+### 4. Sorcerous Lairs
+1. The Witch-Queen’s Mirror Tower – Reflections show only lies
+2. The Brain Cylinder Vault – Floating jars hold living, plotting minds
+3. The Flesh-Atelier – A laboratory of stitched abominations
+4. The Clockwork Basilica – Gears grind eternally, powering unknown rites
+5. The Well of Voices – A pit where whispers rise from the underworld
+6. The Coven’s Blood Orchard – Trees bear fruit filled with screaming faces
+
+### 5. Underworld Depths
+1. The Subterranean Sunken City – A cavern where a dead metropolis glows with fungus-light
+2. The Molten Colossus Forge – A lava-lit hall where slaves hammer cursed blades
+3. The Bone Catacombs – Skulls form archways; something stirs beneath
+4. The Shoggoth’s Birth-Cavern – Walls pulse with half-formed horrors
+5. The Dripping Ziggurat – A stepped temple slick with black ooze
+6. The Chain-Bridge Abyss – A chasm spanned by rusted links, swaying over darkness
+
+### 6. Mercenary & Warband Holds
+1. The Kozaki Road-Fort – A caravanserai of stolen banners and spilled mead
+2. The Iron Legion Barracks – A drill yard echoing with grim chants
+3. The Corsair’s Dry Dock – Hidden cove of beached warships and shark-priests
+4. The Pit of the Arena-Beasts – A sunken kennel for gladiatorial monsters
+5. The Nomad’s Skull-Mound – A mobile camp marked by trophy-poles
+6. The Vanir Longhouse – Smoke-blackened, strewn with mead-horns and axes
+
+===== Foes =====
+
+### 1. Savage Humanoids
+1. Pictish Cannibal – Blue-painted tribesman with stone axe
+2. Lemurian Pirate – Scimitar-wielding raider in silks
+3. Hyperborean Ice Reaver – Fur-clad berserker with frost-rimed blade
+4. Stygian Slave-Soldier – Bronze-masked enforcer with whip & khopesh
+5. Vendhyan Thuggee – Silk-robed strangler with noose-daggers
+6. Zamorian Thief-Acrobat – Black-masked rogue with hooked daggers
+
+### 2. Ancient Undead
+1. Mummy of the Black Pharaoh – Ashen wraith with cursed crook
+2. Dust Ghoul – Emaciated, sand-choked corpse-eater
+3. Tomb Guardian – Animated statue with obsidian spear
+4. Vrykolakas (Bloodless Dead) – Pale, hollow-eyed noble with needle-teeth
+5. Skeletal Legionnaire – Rusted armor, notched sword, and hollow laugh
+6. Drowned One – Bloated, seaweed-draped revenant
+
+### 3. Beastmen & Hybrids
+1. Serpent-Man Cultist – Scaled sorcerer with hypnotic gaze
+2. Gorilla King’s Ape-Soldier – Bronze-helmed brute with stone maul
+3. Horned Gnophkeh – Shaggy, cyclopean ice-beast with tusks
+4. Fish-Deep One Hybrid – Webbed claws and bulging eyes
+5. Minotaur of the Labyrinth – Axe-wielding, chain-draped man-bull
+6. Harpy Swarm – Clawed, shrieking winged horrors
+
+### 4. Dark Sorcery’s Creations
+1. Homunculus Assassin – Tiny, stitched flesh-spy with poison needles
+2. Shoggoth Spawn – Quivering, many-eyed protoplasmic mass
+3. Crimson Simulacrum – Wax-faced clone with burning hands
+4. Obsidian Golem – Glowing runes, molten core
+5. Brain Cylinder – Floating, tentacled mind-drinker
+6. Shadow Puppeteer – Living darkness that wears corpses
+
+### 5. Wilderness Terrors
+1. Giant Bloodbat – Winged, proboscis-mouthed hunter
+2. Cave Worm – Blind, segmented, acid-drooling burrower
+3. Junglephant – Tusked, vine-entangled megabeast
+4. Ice Viper – Frost-venomous serpent with crystalline fangs
+5. Basilisk Hatchling – Petrifying glare – not yet fully grown
+6. Living Tar Pit – Inky, grasping pseudopod monster
+
+### 6. Mercenaries & Warbands
+1. Kozaki Nomad – Mounted archer with wolf-pelt cloak
+2. Amazon Outrider – Jaguar-skin clad javelin-hurler
+3. Nemedian Black Guard – Spiked plate armor, flail & hatred
+4. Kull’s Atlantean Exile – Bronze axe, leopard-hide, and scars
+5. Zembabwean Spear-Dancer – Feathered, hallucinogen-fueled warrior
+6. Vanir Reaver – Twin axes, braided beard, and bloodlust
+
+===== Sides =====
+
+### 1. The Dying Empires
+1. The Black Ziggurat Hegemony - Sorcerer-priests ruling from obsidian pyramids
+2. The Ashen Remnant - Last survivors of a volcanic apocalypse
+3. The Drowned Thalassocracy - Amphibious nobles in flooded palaces
+4. The Hollow Crown Alliance - Puppet-kings controlled by a cabal of liches
+5. The Gilded Carrion Lords - Wealthy cannibals preserving their perfect society
+6. The Clockwork Autarchy - Steam-and-brass tyrants replacing flesh with gear
+
+### 2. The Rising Powers
+1. The Bloodsand Confederacy - Nomad warlords uniting under one banner
+2. The New Lemurian Ascendancy - Claimants to a drowned civilization's legacy
+3. The Obsidian Pact - Former slaves turned ruthless mercenary company
+4. The Moonborn Heresy - Lycanthrope cult infiltrating city-states
+5. The Chainbreaker Horde - Gladiator-army carving out their own kingdom
+6. The Emerald Serpent Cult - Religious revolutionaries with venomous doctrines
+
+### 3. The Savage Tribes
+1. The Bone-Eater Picts - Blue-tattooed cannibals of the northern wastes
+2. The Howling Dune Nomads - Sand-maddened berserkers who ride giant scorpions
+3. The Mossback Swamp Clans - Frog-worshipping raiders on armored turtles
+4. The Thunderhorn Aurochsmen - Minotaur-riding plains barbarians
+5. The Glacier-Painted Tribes - Ice-witches and their mammoth cavalry
+6. The Shatterskull Orcs - Cave-dwelling remnants of an engineered warrior race
+
+### 4. The Arcane Orders
+1. The Black Ring Cabal - Necromancers trading in soul-currency
+2. The Crimson Sigil - Blood mages maintaining an ancient compact
+3. The Order of the Lidless Eye - Psionic monks seeing all timelines
+4. The Burning Tongue - Fire-oracles addicted to prophetic smoke
+5. The Hollow Veil - Illusionists who've forgotten reality
+6. The Clockwork Conclave - Alchemists replacing organs with brass
+
+### 5. The Criminal Underworld
+1. The Gutterborn Syndicate - Mutant crime lords of the sewers
+2. The Sanguine Coin - Assassins who only accept blood payments
+3. The Obsidian Mask Cartel - Smugglers of forbidden artifacts
+4. The Chain of Whispers - Information brokers trading in blackmail
+5. The Ghost Fleet - Phantom pirates raiding coastal villages
+6. The Flesh Peddlers - Surgeons and slavers dealing in living art
+
+### 6. The Outsider Forces
+1. The Serpentfolk Remnant - Shapeshifting inheritors of the world
+2. The Void Prophet's Flock - Starving cult awaiting cosmic devourers
+3. The Clockwork Hive - Mechanical insects building a thinking city
+4. The Pale Tide - Fungal-infected spreading a silent plague
+5. The Dream-Eater Tribes - Nomads who steal memories
+6. The Glass Desert Exiles - Living crystal entities seeking vengeance
+
+===== Twists =====
+
+### 1. Blood Betrayals
+1. The Lover’s Dagger – Your closest ally was hired to kill you
+2. Poisoned Victory – The treasure you won is cursed/blessed by a rival god
+3. The Wrong Corpse – You assassinated the wrong target—now the real enemy knows
+4. Oathbreaker’s Shadow – A blood oath you forgot resurfaces with lethal consequences
+5. The Turncoat God – Your patron deity demands a sacrifice you can’t make
+6. The Usurper’s Smile – Your trusted lieutenant is plotting your downfall
+
+### 2. Cosmic Cruelties
+1. The Stars Are Wrong – A forgotten god wakes, warping reality around you
+2. Doppelgänger Plague – Copies of your allies (or you) appear—some hostile
+3. The Hungry Mirror – Reflections start acting on their own
+4. Time-Slip – You relive the same brutal hour until you change fate
+5. The Name Thief – Someone steals your true name to control you
+6. Flesh-Writ Prophecy – Your skin reveals a doom you must fulfill or defy
+
+### 3. Savage Revelations
+1. The Beast Within – A party member’s lycanthropy emerges at the worst moment
+2. Cannibal Feast – The food at the banquet is human flesh
+3. The Chieftain’s Secret – The tribal leader you serve is an impostor
+4. The Ancestor’s Shame – Your lineage ties you to a hated enemy
+5. The Forgotten Massacre – You did slaughter that village—but don’t remember
+6. The Blood Debt – A foe spares your life, demanding an unthinkable favor
+
+### 4. Sorcerous Catastrophes
+1. The Backfiring Spell – Your magic works… but not how you intended
+2. The Living Curse – A hex gains sentience and stalks you
+3. The Demon’s Price – Your summoned entity demands immediate payment
+4. The Necromancer’s Gift – Dead allies rise—but not on your side
+5. The Runaway Golem – Your creation goes rogue, interpreting orders literally
+6. The Vanishing Path – Every spell you cast erases a memory
+
+### 5. Greed & Ruin
+1. The Fake Treasure – The hoard is a mimic colony/elaborate trap
+2. The Last Coin – Spending your final gold piece triggers a curse
+3. The Slave’s Revenge – A bound captive turns the tables at the worst moment
+4. The Guild’s Cut – A thieves’ faction claims you owe them everything
+5. The Map’s Lie – The dungeon you sought never existed—but something worse does
+6. The Bargain’s Fine Print – Your devil’s deal had hidden clauses
+
+### 6. War & Chaos
+1. The False Flag – Your faction is framed for an atrocity
+2. The Mercenary Code – Your hired blades switch sides mid-battle
+3. The Siege’s Secret – The fortress you’re attacking/defending is already doomed
+4. The War God’s Whim – Battlefield deaths resurrect as undead mid-fight
+5. The Child King – A ruler’s heir is a puppet—for something else
+6. The Duel’s Witness – Killing your foe damns you in the eyes of a hidden power
+
+===== Ships =====
+
+### 1. Ships of the Crimson Seas
+1. Black Galley of the Corsair Kings – Oars manned by chained skeletons
+2. Serpent-Prowed Reaver – Carved to spit venom at enemy crews
+3. Floating Ziggurat – A temple-barge hauling cursed idols
+4. Storm-Dancer – A schooner with sails made from giant bat wings
+5. The Drowned Man’s Cutter – Haunted by the crew it betrayed
+6. Jade Submersible – A diving bell of lost Lemuria, now crewed by madmen
+
+### 2. Chariots & War-Wagons
+1. Scythe-Chariot of the Death Lords – Blades whirl like a harvest
+2. Obsidian Howdah – A war-elephant’s carriage lined with skulls
+3. Bone-Runner – A chariot pulled by skeletal stallions
+4. Sand-Skiff – Glides on dunes via sorcerous wind
+5. Thunder Wain – A siege wagon with a ram that bellows like a bull
+6. The Plague Cart – Piled with corpses, spreading pestilence
+
+### 3. Beasts of Burden & War
+1. Giant Hyena – Laughs as it chews through armor
+2. Saber-Toothed Aurochs – Bred for the blood-sport arenas
+3. Wingless Roc – A flightless terror-bird trained for battle
+4. Mossback Tortoise – A mobile siege tower on a reptilian tank
+5. Blood-Maddened Elk – Antlers drip with poison
+6. Basilisk-Drake – Smaller cousins of their stone-gazing kin
+
+### 4. Arcane & Cursed Conveyances
+1. The Ghost Sled – Pulled by the spirits of slain huskies
+2. Coffin-Barge – Ferries the undead across the River of Screams
+3. The Crawling Hut – A witch’s home on giant chicken legs
+4. Bone-Train – A skeletal centipede that tunnels through ruins
+5. The Screaming Chariot – Wheels made from trapped souls
+6. Living Airship – A bloated, gas-filled leviathan carcass
+
+### 5. Exotic & Alien Mounts
+1. Giant Scorpion – Loyal only to those who feed it venom
+2. Crystal-Horned Rhino – Its charge shatters stone
+3. Frost-Wyrm – A wingless, serpentine dragon of the glaciers
+4. Jungle Strider – A towering, flightless avian for swamp traversals
+5. Lava Crab – Walks unharmed through rivers of molten rock
+6. The Clockwork Steed – Never tires, but hungers for oil and blood
+
+### 6. Forgotten & Doomed Vessels
+1. The Sunken City’s Last Barge – Still drifts, crewed by drowned shades
+2. The Derelict of Yith – A ship from beyond time, filled with alien geometries
+3. The Funeral Pyre Longship – Always burning, never consumed
+4. The Bone-Flyer – A glider made from dragon ribs and sinew
+5. The Black Iron Locomotive – Hauls slaves through the underworld
+6. The Last Leviathan – A dying sea-beast turned into a living vessel
+
+===== Folk =====
+
+### 1. The High & Mighty
+1. Sorcerer-Kings – Decadent rulers who trade souls for power
+2. Thalassocrats – Pirate lords who command fleets of black-sailed ships
+3. Highborn Exiles – Disgraced nobles scheming to reclaim their thrones
+4. Priest-Kings – Holy tyrants who speak with the tongues of dead gods
+5. Warlord Dynasties – Hereditary conquerors drowning in blood-wine
+6. Merchant Princes – Oligarchs who deal in flesh and forbidden relics
+
+### 2. The Low & Cunning
+1. Gutter-Scions – Street gangs with secret noble blood
+2. Chain-Breakers – Escaped slaves turned assassins
+3. Bone-Pickers – Graverobbers who sell corpses to necromancers
+4. Smoke-Eyes – Addicts of dream-poison who see the future
+5. Coin-Lickers – Tax collectors with a taste for torture
+6. Rat-Kings – Begar lords ruling underground warrens
+
+### 3. The Savage & Untamed
+1. Pictish Warbands – Blue-painted cannibals who worship the storm
+2. Frostborn Reavers – Ice tribes riding mammoths into battle
+3. Jungle-Shriekers – Feral humans with serpents for hair
+4. Dune Stalkers – Nomads who drink venom to commune with scorpion-gods
+5. Mire-Oath Tribes – Swamp dwellers who marry their daughters to crocodiles
+6. Ashen Nomads – Wanderers who follow the trails of extinct volcanoes
+
+### 4. The Strange & Accursed
+1. Serpent-Blooded – Hybrids who shed their skin yearly
+2. Ghoul-Kin – Underground cannibals with too many teeth
+3. Moon-Cursed – Lycanthropes who worship a silver abyss
+4. The Hollow – Soulless husks animated by parasitic worms
+5. Echo People – Those who remember past lives too vividly
+6. The Glass-Eyed – Blind seers with crystal orbs for eyes
+
+### 5. The Enslaved & Broken
+1. Pit-Fodder – Gladiators bred for slaughter
+2. Chained Oracles – Prophets kept in cages for their visions
+3. Bone-Miners – Delvers sent to excavate cursed ruins
+4. Harem-Shadows – Beautiful prisoners trained to kill
+5. Galley-Ghasts – Rowers who have forgotten the sun
+6. Temple-Beasts – Mutilated holy sacrifices turned into guardians
+
+### 6. The Forgotten & Doomed
+1. Last of Atlantis – Drowned kingdom’s survivors, slowly going mad
+2. The Godless – Heretics exiled to the wastes
+3. Ash-Worshipers – Cultists who burn themselves to see the future
+4. The Silent – A people whose tongues were cut out by an empire
+5. The Clockwork Dead – Undead rebuilt with bronze gears
+6. Starvelings – Cannibal tribes waiting for the world to end
+
+===== Magic =====
+
+### 1. Blood Sorcery
+1. Crimson Puppetry – Control a corpse by filling its veins with your blood
+2. Scar-Scribe – Carve runes into flesh to grant power – or curses
+3. Heart’s Bargain – Temporarily trade your vitality for another’s strength
+4. The Thirsting Blade – A weapon drinks blood to grow sharper
+5. Bloodhound’s Kiss – Lick a wound to track its maker across continents
+6. Crown of Hemomancy – Dominates those who bleed in your presence
+
+### 2. Curses & Blights
+1. Withering Gaze – One eye rots while the other sees truth
+2. The Laughing Plague – Victims die grinning, their laughter infectious
+3. Chain of Suffering – Your pain becomes another’s, and vice versa
+4. Famine’s Touch – Food turns to ash in the target’s mouth
+5. Moon-Curse – Hair grows into serpents under moonlight
+6. Geas of the Unforgotten Dead – A ghost whispers your sins to all you meet
+
+### 3. Elemental Fury
+1. Breath of the Volcano – Exhale embers that ignite bone
+2. Frostbite Hex – Touch turns flesh to brittle ice
+3. Stormcaller’s Oath – Lightning strikes whenever you break a promise
+4. Sandskin – Your body scatters like desert wind, then reforms
+5. Drown in Air – Target suffocates, lungs filling with nothing
+6. Black Earth Grasp – The ground swallows foes like quicksand of tar
+
+### 4. Shadow & Deception
+1. Knife of No Light – A blade that exists only in the victim’s shadow
+2. Mirror Walk – Step through reflections, but something follows
+3. Lie-Eater’s Brand – A mark burns when the bearer speaks falsehoods
+4. Cloak of Forgotten Faces – Assume the visage of the dead
+5. Silence the Witness – Steal a target’s voice, leaving them mute forever
+6. Dusk Shroud – Become a living shadow, but fear the dawn
+
+### 5. Necromantic Rites
+1. Bone Orchestra – Animate skeletons that play a dirge of doom
+2. Last Breath Bottled – Capture a dying gasp to interrogate the dead
+3. Grave-Stealer’s Gift – Wear another’s face as your own
+4. Feast of Worms – Corpses rise, but their flesh crawls with maggots
+5. Echo of the Noose – Hangman’s victims whisper secrets to you
+6. Black Banquet – Eat a ghost’s memories to learn its past
+
+### 6. Cosmic & Forbidden
+1. The Howling Gate – Open a door to the void—something always enters
+2. Star-Eater’s Kiss – Your touch unravels flesh like comet trails
+3. Geas of the Old Ones – Speak an entity’s name, and it notices you
+4. Fracture Time – Relive the last six seconds—but so do your enemies
+5. Skin of the Void – Your body becomes a living portal to madness
+6. The Last Syllable – Utter a word that unmakes a single thing forever
+
+===== Vibes =====
+
+### 1. Weapons & Armor
+1. Blackened iron with pitted runes of forgotten wars
+2. Serpent-skin grip on a crimson-dyed scabbard
+3. Fanged helmet taken from a vanquished frost giant
+4. Jagged obsidian dagger that whispers in the dark
+5. Bronze cuirass etched with drowning cities
+6. Whip of braided human hair, each strand a sworn enemy
+
+### 2. Clothing & Adornments
+1. Tattered silk from a dead empire, stitched with golden thread
+2. Scarred flesh painted with ochre war-sigils
+3. Cloak of black feathers from a carrion bird god
+4. Bone jewelry carved from a rival’s skull
+5. Belt of embalmed fingers—trophies of vengeance
+6. Mask of lacquered bark, hiding a face melted by sorcery
+
+### 3. Architecture & Ruins
+1. Domed tombs where the air hums with trapped screams
+2. Spiral staircases leading into starless abysses
+3. Frescoes of dying kings peeling like cursed parchment
+4. Pillars of fused bone holding up a crumbling palace
+5. Bridges of petrified giants, their faces locked in agony
+6. Altars where the blood never dries
+
+### 4. Natural World
+1. Trees with bark like scaly hide, oozing sweet, poisonous sap
+2. Rivers that flow uphill under a cracked moon
+3. Dunes of black glass, shifting to reveal ancient teeth
+4. Canyons where the wind sounds like a forgotten language
+5. Glaciers entombing the frozen dead of a lost war
+6. Jungles where the vines coil like sleeping serpents
+
+### 5. Arcane & Occult
+1. Candles made of human tallow, burning with green flame
+2. A book bound in tattooed skin, its words writhing
+3. Crystal orb filled with swimming, lidless eyes
+4. Bells of meteoric iron that ring only for the dead
+5. Mirrors that show the soul’s true shape
+6. Ash-stained fingers from turning forbidden pages
+
+### 6. Creatures & Beasts
+1. Wolves with six eyes, howling in perfect harmony
+2. Giant bats that nest in the ribs of fallen colossi
+3. Serpents that speak in the voice of your first love
+4. Carrion birds that only feast on liars
+5. Apes with human hands, throwing carved stones as dice
+6. Hounds of shadow that lick blood but leave no wound
+
+===== Plot =====
+
+### 1. The Call to Savage Adventure
+1. [BARBARIAN] is cast out of [HOMELAND] after [BLOODY FEUD/PROPHECY]
+2. [WARLORD] hires [BARBARIAN] for a suicidal raid on [ACCURSED TEMPLE]
+3. [SORCERER-KING]’s emissaries demand [BARBARIAN]’s head for a past insult
+4. [LOVER/COMPANION] is kidnapped by [PIRATES/CULTISTS], leaving a trail of carnage
+5. [DRUNKEN PROPHECY] in a tavern foretells [BARBARIAN]’s role in [COSMIC DOOM]
+6. [ANCIENT RELIC] falls into [BARBARIAN]’s hands, marking them for death by [SECRET ORDER]
+
+### 2. Blood, Steel, and Dark Omens
+1. [BARBARIAN] duels [CHAMPION] in a [GLADIATOR PIT/PALACE], winning but earning a curse
+2. [WITCH/QUEEN] seduces [BARBARIAN], seeking to use them as a [SACRIFICIAL PAWN]
+3. [TREACHEROUS ALLY] leads [BARBARIAN] into a trap, stealing [MAP/ARTIFACT]
+4. [CURSED CITY]’s walls bleed as [BARBARIAN] enters, pursued by [SHADOW BEASTS]
+5. [DYING MAGE] begs [BARBARIAN] to destroy [GRIMOIRE] before [GREAT OLD ONE] awakens
+6. [BARBARIAN] is branded a heretic and hunted by [FANATICAL KNIGHTS]
+
+### 3. The Depths of Decadence
+1. [BARBARIAN] infiltrates [OPULENT DEN OF SIN], only to find [HOST IS A MONSTER]
+2. [BLACK LOTUS] addicts reveal a plot to summon [DARK GOD] during [FESTIVAL OF MADNESS]
+3. [NOBLE] offers [BARBARIAN] gold to assassinate [RIVAL], but the target is [INNOCENT]
+4. [UNDERWORLD KINGPIN] captures [BARBARIAN], forcing them to fight in [MUTATION PITS]
+5. [BARBARIAN]’s sword shatters against [DEMONIC ENTITY], forcing them to wield [CURSED BLADE]
+6. [ANCIENT TOMB] collapses, trapping [BARBARIAN] with [GHOULS/SPIRITS]
+
+### 4. The Shadow of the Old Ones
+1. [BARBARIAN] learns the [SORCERER] they seek is already dead—possessed by [ELDRITCH HORROR]
+2. [LOST CITY]’s streets shift, revealing it as a [LIVING MAZE] hungering for souls
+3. [ALLY] is mutated into [ABOMINATION] after touching [FORBIDDEN IDOL]
+4. [BARBARIAN] is tempted by [VOICE IN THE DARK] offering [POWER] in exchange for [SACRIFICE]
+5. [CULT] performs a ritual to merge [BARBARIAN]’s flesh with [DIVINE ESSENCE]
+6. [MOON BEASTS] descend, demanding [BARBARIAN] serve as their [HUNTING HOUND]
+
+### 5. The Crimson Hour
+1. [BARBARIAN] rallies [MERCENARIES/SLAVES] for a last stand at [DOOMED FORTRESS]
+2. [SORCERER] completes the ritual, turning [INNOCENTS] into [FLESH PUPPETS]
+3. [BARBARIAN] beheads [MONSTROUS TYRANT], but their blood births [SWARM OF DAEMONS]
+4. [VOLCANO/ABYSS] erupts, forcing [BARBARIAN] to flee through [COLLAPSING RUINS]
+5. [GODS] themselves take notice, cursing [BARBARIAN] with [ETERNAL HUNGER/FURY]
+6. [FINAL DUEL] atop [ZIGGURAT] as the stars align, deciding the fate of [KINGDOM]
+
+### 6. A Throne of Skulls
+1. [BARBARIAN] slays [GREAT EVIL], but the [ARTIFACT/CITY] crumbles into the sea
+2. [VICTORY] is hollow—[LOVE INTEREST] dies whispering “[YOU WERE TOO LATE].”
+3. [BARBARIAN] refuses [THRONE], vanishing into the wilderness as [LEGEND/OMEN]
+4. [NEW KING] betrays [BARBARIAN], sending assassins to claim their head
+5. [BARBARIAN] sails into the unknown, chasing rumors of [EVEN GREATER DOOM]
+6. [EPILOGUE]: Centuries later, [BARBARIAN]’s name is whispered as both [HERO] and [DEMON]
+
+===== Moments =====
+
+### 1. The Whisper of the Wild
+1. [LONE WOLF] pauses atop a [CRUMBLING WATCHTOWER], hearing a ghostly [SONG OF LOST KINDS]
+2. [ANCIENT TREE], half-dead, blooms with [GLOWING FLOWERS] for a single night
+3. [CHILD] picks up a [SWORD] too heavy for them—and for a breath, it feels weightless
+4. [EXHAUSTED SCOUT] stumbles upon a [GLADE] where time stands still, and the air smells of [LONG-GONE SPRING]
+5. [STRAY DOG] with [OLD BATTLE SCARS] licks the blood from a dying warrior’s hand
+6. [FIRST SNOW] falls on [BLOODIED BATTLEFIELD], muffling the cries of the wounded
+
+### 2. The Weight of Memory
+1. [DYING KNIGHT] sees not the [BATTLEFIELD], but the [FACE OF THEIR FIRST LOVE]
+2. [OLD SOLDIER] hums a [LULLABY FROM A DEAD KINGDOM] while sharpening their blade
+3. [RUINED FRESCO] in a [FORGOTTEN SHRINE] still glows faintly, depicting [LOST GODS SMILING]
+4. [SILENT LIBRARY]—ashes of burnt books swirl like snow, revealing one [UNTOUCHED PAGE]
+5. [BLIND BEGGAR] recognizes [HERO] by their footsteps, whispering “[YOU WALK LIKE YOUR FATHER].”
+6. [BROKEN MIRROR] reflects not the viewer, but a [MOMENT OF THEIR CHILDHOOD]
+
+### 3. The Breath of the Divine
+1. [SUNLIGHT] breaks through [ETERNAL STORM], illuminating a single [CRUCIFIX/IDOL]
+2. [HERETIC], moments from execution, is kissed on the brow by a [MYSTICAL BUTTERFLY]
+3. [LAST PRIEST] of a [DEAD GOD] whispers a prayer—and for a heartbeat, the temple [GLOWS GOLD]
+4. [WARRIOR] drops their weapon mid-battle, stunned by the [SIGHT OF A STARLIT HERD] of [MYTHICAL BEASTS]
+5. [SORCERER]’s dying spell doesn’t destroy—it grows a [GARDEN OF CRYSTAL ROSES]
+6. [FEASTING HALL] falls silent as a [BARD’S SONG] makes even the [HARDEST KILLER] weep
+
+### 4. The Shadow of Wonder
+1. [GHOST SHIP] drifts into harbor, crewed by [PHANTOMS SINGING A SEA SHANTY]
+2. [GRAVEYARD]’s statues weep [SILVER TEARS] under a full moon
+3. [WOUNDED BEAST] drags itself to a [HERMIT’S DOOR], and the hermit tends to it, humming
+4. [CHARRED LETTER] in a [DESTROYED HOUSE] survives the flames—the ink reads “[I LOVED YOU].”
+5. [BLOODSTAINED SWORD], plunged into the earth, sprouts [WHITE IVY] by dawn
+6. [ORPHAN] offers their only [CRUST OF BREAD] to a [STARVING SOLDIER]
+
+### 5. The Edge of Eternity
+1. [DYING DRAGON] exhales not fire, but a [CLOUD OF LIVING SPARKS] that dance until dawn
+2. [CLOCKTOWER] strikes [THIRTEEN], and for a moment, the [CITY] looks as it did [100 YEARS AGO]
+3. [WANDERER] finds a [SPRING] where the water tastes like [HOMELAND’S WINE]—but they’ll never find it again
+4. [EXECUTIONER] lowers their axe, struck by the [CONDEMNED’S SMILE]
+5. [CHILD] builds a [TOWER OF BONES AND STONES], and the wind howls through it like a [LOST LANGUAGE]
+6. [LAST PAGE] of a [BURNED BOOK] floats into the sky, becoming a [LIVING MEMORY]
+
+### 6. The Fading Light
+1. [OLD HERO], now forgotten, dies alone—but a [STRANGER] kneels to close their eyes
+2. [SOLDIER] removes their helmet to feel the [LAST SUNBEAM] before the eclipse
+3. [RUINED BRIDGE] collapses, but the [FLOWERS] growing on it bloom mid-fall
+4. [SILENT MONK] places a single [WHITE STONE] on a [MASS GRAVE], completing a pattern no one will see
+5. [BROKEN BELL] tolls once on its own as [WAR ENDS]
+6. [EPILOGUE]: Years later, a [SAILOR] swears they saw [GHOSTLY FIGURES] dancing where the [CITY] once stood

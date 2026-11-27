@@ -1,0 +1,653 @@
+====== Miners ======
+
+The Miners, Wild Catters, Dwarves etc that live and work underground
+
+===== Roles =====
+
+### 1. Core Miners & Excavators
+1. Deepcore Miner – Specializes in extracting rare ores from dangerous depths
+2. Tunnel Runner – Agile scouts who navigate unmapped caverns
+3. Blast Driller – Experts in controlled demolitions for clearing rock
+4. Gemcutter – Craftspeople who refine raw crystals into treasures
+5. Ore Hauler – Strong laborers who transport heavy loads to the surface
+6. Cave Surveyor – Mappers who chart safe (and profitable) routes
+
+### 2. Engineers & Tinkerers
+1. Geargrinder – Maintains and repairs mining machinery
+2. Steam-Piston Mechanic – Powers elevators and drills with steam tech
+3. Blackpowder Alchemist – Creates explosives and volatile fuels
+4. Deepforge Smith – Crafts unbreakable tools in underground forges
+5. Pipejack – Installs and maintains ventilation and water systems
+6. Clockwork Artificer – Builds automatons for hazardous tasks
+
+### 3. Combat & Defense
+1. Pit Guard – Elite warriors who protect mining settlements
+2. Moleborn Berserker – Tunnel fighters with enhanced darkvision
+3. Crossbow Sentry – Snipers who pick off cave predators
+4. Runic Warden – Uses ancient glyphs to reinforce tunnels
+5. Fungal Stalker – Stealthy hunters who use bioluminescent spores
+6. Quakecaller – Harnesses seismic energy as a weapon
+
+### 4. Mystics & Occultists
+1. Crystal Seer – Divines fortunes through gemstone scrying
+2. Deep Shaman – Communicates with subterranean spirits
+3. Vein Druid – Manipulates roots and fungi to aid miners
+4. Echo Whisperer – Interprets sounds from the earth’s depths
+5. Obsidian Necromancer – Binds lost miners as spectral laborers
+6. Saltblood Alchemist – Brews potions from underground minerals
+
+### 5. Rogues & Outcasts
+1. Cave Thief – Steals from rival mining operations
+2. Fungus Brewer – Makes illicit moonshine from mushrooms
+3. Lost Delver – A survivor who knows too many secrets
+4. Blackmarket Trader – Deals in forbidden underground relics
+5. Ghost Miner – A spectral figure haunting abandoned shafts
+6. Mutant Prospector – Twisted by strange minerals, now half-monster
+
+### 6. Leaders & Specialists
+1. Mine Baron – Ruthless overseer of a digging empire
+2. Guild Foreman – Organizes work crews and settles disputes
+3. Deep Diplomat – Negotiates with underground civilizations
+4. Lorekeeper – Memorizes the history of lost tunnels
+5. Beacon Priest – Tends the eternal flame that guides miners home
+6. The Last Cartographer – Sole survivor of a doomed expedition
+
+===== Ties =====
+
+### 1. Family & Clan Bonds
+1. Blood-Oath Siblings – Sworn to protect each other after surviving a cave-in
+2. Foster Stonekin – Orphaned young and raised by a rival mining clan
+3. Dynastic Grudge – Your family has feuded with another line for generations over a rich vein
+4. Matriarch’s Favorite – The elder’s chosen heir, resented by others
+5. Exiled Kin – A disgraced relative now works in a rival mine
+6. Shared Tomb – You and another are the last survivors of a buried colony
+
+### 2. Work & Guild Ties
+1. Crew of the Lost Drill – Only your team knows the truth behind the disaster
+2. Union Firebrand – You radicalized others during a labor uprising
+3. Mentor & Apprentice – Taught them everything… except your secret technique
+4. Wage Rivals – Competing to extract the most ore for bonuses
+5. Sabotage Suspects – Accused of collapsing a tunnel; one of you is guilty
+6. The Double-Shift Pair – Always cover for each other’s exhaustion
+
+### 3. Survival & Tragedy
+1. Air-Pocket Pact – Saved each other from suffocation; now inseparable
+2. The Buried Promise – Swore to recover a body… but haven’t yet
+3. Ration Thieves – Stole food to survive; someone starved because of you
+4. Last Light – Huddled together as lamps died, whispering final words
+5. Cave Fever – Nursed each other through delirium; memories are hazy
+6. The Debt – They took a bullet (or pickaxe) for you. Unpaid
+
+### 4. Love & Loyalty
+1. Star-Crossed Diggers – From rival mines; meet secretly at fissures
+2. Widow’s Vow – Married their spouse’s ghost in a deep cavern ritual
+3. The Beard Oath – Dwarven bond-friends who braid each other’s beards
+4. Fool’s Gold – Fell for a con artist who sold you a worthless claim
+5. The Second Shift – Sneak away together when the foreman isn’t looking
+6. Letters to the Surface – Romantic pen pals who’ve never met in daylight
+
+### 5. Rivalries & Feuds
+1. Claim-Jumper’s Mark – Stole their strike; they want blood or repayment
+2. Tool Thief – Blame each other for missing gear… but who’s guilty?
+3. The Betrayed Surveyor – You falsified a map that got them lost
+4. Last Barrel – Fought over the final drink after a dry month
+5. The Promotion – Competed for foreman; the loser sabotages the winner
+6. The Cursed Pick – Both believe it’s yours after a cave-in separated owners
+
+### 6. Mystical & Strange
+1. Echo Bound – Your voices mimic each other’s in certain tunnels
+2. Fungus-Twin – Inhaled spores; now dream the same dreams
+3. The Third Shadow – A doppelganger follows you both underground
+4. Vein Whisperer – The mountain speaks through one of you… but which?
+5. Salt-Blood Pact – Mixed blood in a brine pool; now feel each other’s pain
+6. The Door – Found a gate neither of you can reopen—or forget
+
+===== Needs =====
+
+### 1. Wealth & Greed
+1. Strike It Rich – Find the mother lode and retire to the surface in luxury
+2. Debt-Breaker – Dig enough to pay off a crushing loan or blood debt
+3. The Baron’s Cut – Skim ore from shipments to build your own fortune
+4. Gem of Legends – Hunt for a fabled crystal said to grant wishes
+5. Claim-Jumper’s Revenge – Steal back a stolen vein from a rival operation
+6. The Last Nugget – Find the final piece of a legendary golden seam
+
+### 2. Power & Control
+1. Foreman’s Chair – Rise to leadership, no matter who you have to bury
+2. Unionize the Depths – Organize laborers to overthrow corrupt owners
+3. Monopoly of Darkness – Control the only route to a critical resource
+4. Blackmail the Overseer – Dig up dirt to manipulate those above you
+5. The Deep Law – Establish your own code in lawless tunnels
+6. Dynasty’s Foundation – Secure a mine to pass down for generations
+
+### 3. Survival & Necessity
+1. Air and Water – Secure a steady supply before the current one runs out
+2. Escape the Collapse – Find a way out before the tunnels give way
+3. Cure the Rotlung – Find medicine for the fungal plague infecting your crew
+4. The Last Charge – Keep the lanterns lit long enough to finish the job
+5. Rations Hoard – Stockpile food before the next supply delay
+6. Silence the Whispers – Stop the voices from the walls before they spread
+
+### 4. Discovery & Knowledge
+1. Map the Abyss – Chart the unmapped depths, no matter the cost
+2. The Buried City – Prove the ancient underground civilization exists
+3. Vein Prophecy – Decipher the ore patterns that predict disasters
+4. The Hollow Earth – Find proof the world is caverns all the way down
+5. Fossil God – Unearth the bones of a deity buried in the stone
+6. The First Pick – Recover the legendary tool that never dulls
+
+### 5. Revenge & Justice
+1. Collapse the Boss’s Mine – Make them suffer for the lives they’ve spent
+2. The Traitor’s Mark – Hunt down the one who sold out your crew
+3. Salt the Earth – Ruin the claim of those who wronged you
+4. Grave-Robber’s Due – Retrieve what was stolen from buried kin
+5. The False Surveyor – Expose the liar who doomed miners with bad maps
+6. Blood for Black Lung – Make the company pay for safety neglect
+
+### 6. Mystical & Cosmic
+1. The Living Metal – Wake the sentient ore before the others mine it to death
+2. Echo Priest – Fulfill the ritual to commune with the mountain’s spirit
+3. The Below Star – Reach the glowing core rumored to grant immortality
+4. Baptism in Brine – Submerge in the sacred pool to become something more
+5. Silence the Drums – Stop the pounding from the deep before it wakes them
+6. The Last Light – Keep the eternal flame burning, or the dark wins
+
+===== Things =====
+
+### 1. Essential Mining Tools
+1. The Never-Dull Pick – A legendary pickaxe that sharpens itself
+2. Brass Surveyor’s Compass – Always points to the richest vein… or danger
+3. Blackpowder Blasting Rods – Explosive charges that leave eerie echoes
+4. Deepcore Lantern – Fueled by glowing cave lichen, never burns out
+5. Hydraulic Ram-Drill – A pressurized relic from a lost civilization
+6. Mole-Gauges – Clockwork devices that predict cave-ins
+
+### 2. Weapons of the Underdark
+1. Rivetgun – Fires red-hot metal spikes, used for combat and construction
+2. Fangworm Whip – A barbed, bioluminescent serpent used as a lash
+3. Seismic Maul – A hammer that triggers localized tremors on impact
+4. Saltglass Dagger – Shatters inside wounds, leaving deadly crystals
+5. Bore-Spear – A drill-tipped lance for piercing armored beasts
+6. The Last Canary – A mechanical bird that screams before gas leaks
+
+### 3. Mystical & Cursed Objects
+1. The Lodestone Heart – A pulsating rock that draws miners to their doom
+2. Whispering Helm – A rusted helmet that murmurs secrets of the deep
+3. The Buried Bell – Ringing it summons something… or wakes it
+4. Fungal Tome – A living book of mushroom-leather with shifting text
+5. The Third Eye Gem – Embed it in flesh to see through solid rock
+6. The Dwarven Death-Mask – Wear it to speak with the mountain’s dead
+
+### 4. Vehicles & Transport
+1. The Iron Mole – A steam-powered tunneling machine gone sentient
+2. Ore Barge – A massive, slow-moving cart on underground river rails
+3. Chainlift Gondola – A rickety platform ascending bottomless shafts
+4. Cave Skiff – A lightweight vessel for navigating subterranean lakes
+5. The Ghost Train – A phantom locomotive that haunts abandoned rails
+6. Bonewheel Cart – Made from fossilized remains, rolls silently
+
+### 5. MacGuffins & Plot Devices
+1. The Last Vein – A legendary ore deposit that promises untold riches
+2. The Core Key – Unlocks the deepest vault, where the earth’s fire sleeps
+3. The Miner’s Bargain – A contract signed in blood, granting luck at a cost
+4. The Echo Crystal – Repeats the last words of the dead when held
+5. The Salt Crown – Worn by the ancient Kings of the Deeps
+6. The Hollow Idol – A god’s effigy with a map carved inside
+
+### 6. Oddities & Survival Gear
+1. Fungusbrew Canteen – Ferments drinkable liquid from cave mold
+2. Rock-Eater’s Teeth – Chew through stone, but hunger follows
+3. The Infinite Rope – A knotted cord that never seems to end
+4. Bioluminescent Ink – Used to mark tunnels, glows in total darkness
+5. Bone-Dust Charm – Protects against cave phantoms – or so they say
+6. The Last Match – The only firestarter left in the abyss
+
+===== Places =====
+
+### 1. Mining Operations & Industrial Sites
+1. The Blackvein Excavation – A sprawling, cursed mine where the walls bleed ore
+2. The Salt-Scarred Shaft – An abandoned drill site now home to desperate outcasts
+3. The Guild’s Last Claim – A heavily fortified dig, protected by mercenaries
+4. The Pneumatic Refinery – A steam-powered ore processor suspended over a chasm
+5. The Hollow Drill – A colossal, broken machine now used as a slum
+6. The Debtor’s Pit – A mine where laborers work off impossible contracts
+
+### 2. Hidden Strongholds & Safe Havens
+1. The Ember Vault – A fire-lit bunker where rebels plot against the mine barons
+2. The Fungal Haven – A glowing mushroom grove hiding fugitives
+3. The Chainfort – A fortress built into a massive hanging cavern
+4. The Dripstone Citadel – A natural fortress of stalactites and bridges
+5. The Silent Archive – A library carved into a salt crystal deposit
+6. The Rat King’s Warren – A smuggler’s den ruled by a masked crime lord
+
+### 3. Mystical & Forbidden Sites
+1. The Echoing Cathedral – A cavern where whispers become real
+2. The Obsidian Gate – A portal sealed with molten rock and ancient runes
+3. The Bone Orchard – A cave where skeletons grow like plants
+4. The Shrine of the Buried God – A temple to something best left sleeping
+5. The Luminous Abyss – A pit filled with floating, glowing stones
+6. The Well of Lost Voices – A shaft where the drowned still speak
+
+### 4. Hazardous & Unstable Zones
+1. The Tremor Tunnels – Shifting passages where cave-ins are constant
+2. The Gasback Labyrinth – A maze filled with explosive pockets of vapor
+3. The Swallow Hole – A collapsing cavern that slowly swallows everything
+4. The Rust Wastes – A cavern of oxidized metal and toxic rain
+5. The Hungry Dark – A tunnel where light sources inexplicably fail
+6. The Quicksand Crypt – A graveyard where the ground pulls you under
+
+### 5. Lost Civilizations & Ruins
+1. The Dwarven Sky-Tomb – A burial vault built upside-down on a cavern ceiling
+2. The Molten City – Ruins preserved in cooled lava flows
+3. The Clockwork Catacombs – A maze of gears and dead artificers
+4. The Salt King’s Palace – A crystalline fortress slowly dissolving
+5. The Colony of Echoes – A ghost town where past lives replay endlessly
+6. The Deep Market – A bazaar frozen in time, stalls full of cursed goods
+
+### 6. Transit & Crossroads
+1. The Chainway – A vertical highway of dangling bridges and elevators
+2. The Black River Dock – A smuggler’s port on an underground river
+3. The Crosscut Junction – A meeting point for rival mining crews
+4. The Whisper Pass – A tunnel where wind carries secrets for miles
+5. The Lift Graveyard – A pit of broken elevators, now a scavenger’s paradise
+6. The Last Station – A phantom train stop that only appears at midnight
+
+===== Foes =====
+
+### 1. Savage Cave Beasts
+1. Rockjaw Mawler – A blind, armored predator that crushes prey in its hydraulic bite
+2. Fungalback Boar – A tusked brute with a symbiotic mushroom growth that spews spores
+3. Tunnel Serpent – A limbless, burrowing horror with a mouth like a rotating drill
+4. Glowscuttle – A chitinous, six-legged scavenger that swarms in bioluminescent waves
+5. Bonegrub – A worm that digests skeletons and wears them as armor
+6. Vein Weasel – A razor-fanged mustelid that drinks blood from mine injuries
+
+### 2. Mutated Miners & Workers
+1. Blacklung Stalker – Miners turned feral by toxic gas, now lurking in vents
+2. The Pickhand Ghoul – A corpse still swinging its tool, animated by cursed ore
+3. Saltblood Brute – A hulking laborer mutated by brine pools into a shambling terror
+4. Rust-Eater – A scavenger whose flesh corrodes metal on contact
+5. The Canary-Eyed – Delirious miners who see through dead birds sewn into their sockets
+6. Hollow-Dweller – A worker who vanished in a collapse, now returned… empty inside
+
+### 3. Military & Enforcer Units
+1. Company Ironbacks – Armored enforcers with pneumatic rivet guns
+2. The Gas-Masked Arbiters – Ruthless lawmen who execute rulebreakers on-site
+3. Deepbore Sappers – Elite demolitionists who collapse tunnels on targets
+4. Chain Gang Sentries – Prisoners-turned-guards, linked by spiked collars
+5. The Baron’s Whisperers – Assassins who mimic voices to lure victims
+6. Oreblood Reapers – Mercenaries who inject molten metal for temporary invulnerability
+
+### 4. Subterranean Humanoids
+1. Moleborn Dregs – Pallid, clawed cannibals who dig through soft rock
+2. The Gilded Dwarves – A mad cult that plates their skin in gold
+3. Silt Stalkers – Mud-covered raiders who erupt from underground pools
+4. The Buried Choir – Blind hymn-singers who weaponize sonic vibrations
+5. Ash-Kin – A clan that lives in volcanic tubes, immune to scalding heat
+6. The Ratchet Men – Cyborg tinkers who replace limbs with mining tools
+
+### 5. Eldritch & Construct Foes
+1. The Living Seam – A sentient vein of ore that puppets corpses to protect itself
+2. Granite Golem – A hulking statue animated by trapped miner spirits
+3. The Clockwork Leech – A gear-filled parasite that latches onto machinery… or flesh
+4. The Echo Wight – A being made of solidified sound from cave reverberations
+5. The Brineborn – A humanoid shaped from salt slurry, crumbling and reforming
+6. The Third Shadow – A creature that only appears when three light sources overlap
+
+### 6. Swarms & Environmental Hazards
+1. Cave-Borer Wasps – Insects that drill into rock—and skulls—to nest
+2. The Black Soot – A crawling, ashen mold that suffocates the unwary
+3. Rust Mites – Tiny parasites that reduce gear to dust in minutes
+4. Falling Teeth – Stalactites that detach like calcite fangs
+5. The Hungry Lichen – A carpet of vegetation that digests living flesh
+6. The Drip – A corrosive mineral rain that melts unprotected skin
+
+===== Sides =====
+
+### 1. Underground Nations
+1. The Deepstone Dominion – A rigid, traditional dwarven kingdom ruled by mineral-rights law
+2. The Free Diggers’ Union – A loose coalition of independent miners and prospectors
+3. The Blackvein Syndicate – A shadowy network controlling gemstone smuggling
+4. The Molten Accord – A volcanic forge-nation allied with fire elementals
+5. The Saltborn Enclave – Isolated cave-dwellers who trade in rare salts and alchemical reagents
+6. The Hollow Republic – A democracy of exiles and reformers, despised by deeper kingdoms
+
+### 2. Mining Guilds & Labor Factions
+1. The Pick & Lantern Guild – Elite surveyors and safety inspectors
+2. The Tunnellers’ Brotherhood – Brutish diggers who follow no law but their own
+3. The Gemcutters’ Cartel – Artisans who hoard cutting techniques and pricing secrets
+4. The Orebloods – Radical miners who ritually infuse themselves with metal
+5. The Canary Coalition – A rebel group advocating for safer working conditions
+6. The Deep Delvers – Mystics who believe mining is a form of communion with the earth
+
+### 3. Clans & Bloodlines
+1. Clan Ironroot – Stalwart defenders of ancestral mines
+2. The Silverveins – Merchant-nobles who control trade routes to the surface
+3. The Blackankh Prospectors – Cursed lineage said to find wealth… at a price
+4. The Emberhearths – Smiths who forge weapons for surface wars
+5. The Stoneborn – Purists who shun all surface influence
+6. The Gilded Maw – Ruthless clan that acquires others’ claims
+
+### 4. Religious & Ideological Sects
+1. The Church of the Unseen Vein – Worshippers of a hidden god of wealth
+2. The Forge-Priests – Fanatics who believe metal must be liberated from stone
+3. The Echo Cult – Listeners to the whispers of caverns, predicting collapses
+4. The Weighted Scale – Mercantile zealots who equate profit with virtue
+5. The Hollow Creed – Anarchists who seek to collapse all hierarchies
+6. The Deepkeepers – Guardians of forbidden tunnels and what lies beyond them
+
+### 5. Criminal Underworld
+1. The Soot Daggers – Assassins who specialize in tunnel ambushes
+2. The Ghost Ore Gang – Thieves who erase their tracks with cave-ins
+3. The Mercy Pits – Slavers who recruit workers from defeated factions
+4. The False Lode – Swindlers who sell maps to played-out mines
+5. The Black Drip – Brewers of illicit fungal alcohols and poisons
+6. The Underking’s Eyes – Spies who trade secrets for survival
+
+### 6. Surface Allies & Enemies
+1. The Overland Charter Company – Surface industrialists exploiting dwarven labor
+2. The Sunshield Pact – Surface knights who guard against subterranean horrors
+3. The Ashen Traders – Human merchants dealing in dwarven goods
+4. The Rootless – Exiled dwarves who adapt to surface life – distrusted by both sides
+5. The Deepgreen Druids – Surface ecologists opposing mining expansion
+6. The Pale Survey – A human guild mapping dwarven territories… for conquest
+
+===== Twists =====
+
+### 1. Sudden Disasters
+1. The Cave-In Heard Across the Realm – A critical tunnel collapses, trapping a faction’s leadership
+2. The Black Drip Mutiny – A fungal brew turns workers into frenzied berserkers
+3. The False Lode Revealed – A rich vein is exposed as worthless, sparking riots
+4. The Ghost Ore Curse – Stolen goods carry a spectral plague
+5. The Molten Breach – A lava fissure opens, forcing desperate evacuations
+6. The Echo Cult’s Omen – A prophecy demands someone’s sacrifice… or else
+
+### 2. Betrayals & Shifting Loyalties
+1. The Canary Coalition’s Ultimatum – Laborers demand concessions… or they’ll flood the mines
+2. The Gilded Maw’s Hostile Takeover – A clan seizes rivals’ claims by forged deeds
+3. The Sunshield Pact’s False Flag – Surface knights frame dwarves for an attack
+4. The Underking’s Eyes Switch Sides – Spies defect, leaving factions exposed
+5. The Weighted Scale’s Ruthless Audit – A faction’s wealth is declared ill-gotten
+6. The Deepkeepers Abandon Their Post – Something worse is coming up the tunnels
+
+### 3. Mysteries & Dark Discoveries
+1. The Unseen Vein Opens – A new mineral radiates eerie energy
+2. The Stoneborn Find a Door – An ancient, locked gate hums with power
+3. The Blackankh Prospectors Strike… Something – Their latest dig wakes a buried horror
+4. The Hollow Creed’s Secret Patron – An outsider is funding their anarchy
+5. The Saltborn’s Alchemy Goes Wrong – A transmutation experiment warps living flesh
+6. The Forge-Priests’ God Answers – Their molten idol speaks
+
+### 4. Outside Forces Intervene
+1. The Overland Charter Cuts Supplies – Surface trade halts, starving the underground
+2. The Deepgreen Druids Sabotage Pumps – Flooding begins
+3. The Pale Survey’s Map Leaks – Now everyone knows where the riches really are
+4. A Surface Army Digs Down – Conquest or rescue?
+5. The Rootless Return – Exiles come back with surface weapons and grudges
+6. The Ashen Traders Demand Debt Payment – In blood, if necessary
+
+### 5. Power Struggles
+1. The Pick & Lantern Guild Splinters – Safety inspectors vs. production quotas
+2. The Orebloods’ Ritual Backfires – Leaders turn to living statues
+3. The Deepstone Dominion’s Heir Vanishes – Was it kidnapping or treason?
+4. The Tunnellers’ Brotherhood Claims Kingship – Who needs crowns when you control the depths?
+5. The Silverveins’ Monopoly Crumbles – A rival undercuts their trade
+6. The Emberhearths’ Weapons Malfunction – Was it sabotage or bad craftsmanship?
+
+### 6. Supernatural & Madness
+1. The Soot Daggers See Ghosts – Are they targets or hallucinations?
+2. The Blackvein Syndicate’s Gems Whisper – And their owners listen
+3. The Mercy Pits’ Slaves Revolt – Led by something… not former slaves
+4. The Free Diggers’ Union Digs Too Deep – Something digs back
+5. The Hollow Republic’s Leader is a Doppelganger – Who put them there?
+6. The Deep Delvers’ Ritual Works – The earth itself hungers
+
+===== Ships =====
+
+### 1. Mining & Excavation Machines
+1. The Iron Mole – A steam-powered tunneling drill that chews through rock, leaving smooth-walled passages
+2. The Thunder Ram – A massive piston-driven battering ram used to collapse unstable tunnels or break into vaults
+3. The Crystal Spider – A mechanical walker with gemstone lenses that detect ore veins
+4. The Slag Dredge – A floating barge that sifts through underground rivers for precious metals
+5. The Black Powder Tram – A minecart rigged with explosives for rapid terrain adjustment
+6. The Deepbore Spire – A towering drill rig that bores vertical shafts in days
+
+### 2. War Machines of the Underworld
+1. The Forge Tank – A molten-metal-spitting siege engine on treads
+2. The Razor Mill – A spinning, bladed chariot that grinds through enemy ranks
+3. The Ember Crawler – A shielded, fire-spewing automaton that clears tunnels of foes
+4. The Gilded Coffin – A heavily armored personnel carrier, rumored to be cursed
+5. The Echo Howitzer – A sonic cannon that collapses tunnels or shatters eardrums
+6. The Chain Tunneler – A serpentine war machine that burrows beneath enemy lines
+
+### 3. Mounts & Beasts of Burden
+1. Stonehoof Rams – Giant, sure-footed goats with mineralized horns
+2. Gloom Striders – Blind, six-legged lizards that navigate by heat sense
+3. The Burrow Worms – Semi-tamed giant worms that chew emergency escape tunnels
+4. Cave Drakes – Flightless, scaly pack predators trained as war mounts
+5. The Ironback Tortoise – A domesticated, armor-plated beast that carries entire mining camps
+6. The Whisper Bats – Riding-sized bats trained for silent scouting missions
+
+### 4. Transport & Logistics
+1. The Blackvein Express – A luxury armored train for gemstone magnates – and targets
+2. The Chain Ferry – A pulley-driven platform crossing underground chasms
+3. The Fungal Dirigible – A gasbag filled with buoyant spores, floating through caverns
+4. The Slickrail Sled – A greased track system for rapid descents into the deep
+5. The Bloodwheel Cart – A bone-and-iron wagon powered by a chained, rotating troll
+6. The Shadow Barge – A silent, smuggler’s boat that glides on subterranean lakes
+
+### 5. Experimental & Esoteric Devices
+1. The Resonant Hammer – A machine that vibrates stone into dust, but risks earthquakes
+2. The Fathom Compass – A needle that points to the deepest, most unstable tunnels
+3. The Golem Tender – A mobile workshop that repairs and reanimates stone constructs
+4. The Ghostlight Lantern – A lantern that reveals hidden tunnels… and their former occupants
+5. The Bloodforged Chassis – A living-metal exoskeleton fueled by the wearer’s vitality
+6. The Dwarven Depth Diver – A pressurized suit for exploring flooded mines or abysses
+
+### 6. Surface-to-Depths Hybrids
+1. The Skybreaker Elevator – A colossal lift connecting mountaintops to the underworld
+2. The Ashen Crawler – A surface-to-cave hybrid wagon with retractable drills
+3. The Rootless Rover – A mobile, armored home for exiled dwarven nomads
+4. The Sunken Galleon – A repurposed ship dragged underground, now a tavern or fortress
+5. The Pale Borecycle – A steam-cycle adapted for tunnel racing
+6. The Deepgate Portal – A volatile, experimental teleportation arch – 50% chance to arrive intact
+
+===== Folk =====
+
+### 1. Traditional Underground Dwarves
+1. Deepstone Dwarves – Stout, traditionalist miners who trace lineage to the First Delve
+2. Blackvein Dwarves – Obsessed with gemstones, their eyes glitter with refractive flecks
+3. Emberhearth Dwarves – Volcanic forgemasters with heat-resistant skin and fiery tempers
+4. Saltborn Dwarves – Pale, wiry folk who harvest rare minerals from brine caves
+5. Hollow Dwarves – Exiles who live in abandoned tunnels, scavenging and hoarding secrets
+6. Stoneborn Dwarves – Purists who refuse to surface, their skin hardening like rock over time
+
+### 2. Subterranean Human Variants
+1. Tunnelborn Humans – Raised underground, they see in near-total darkness but fear open skies
+2. Sootbloods – Black-lunged miners infused with coal dust, granting them unnatural endurance
+3. The Rootless – Surface-born humans who adapted to cave life, now shunned by both worlds
+4. Deepgreen Stalkers – Druidic humans who tend bioluminescent fungal forests
+5. Ashen Traders – Surface merchants who spend so much time below they’ve grown gaunt and light-fearing
+6. The Mercy Pits’ Thralls – Indentured laborers, their bodies warped by years of heavy loads
+
+### 3. Unusual Underground Peoples
+1. Troggs – Hulking, degenerate kin to trolls, used as muscle by mining syndicates
+2. Whisper Elves – Pale, sound-sensitive cave-dwellers who navigate by echolocation
+3. The Gilded – A people who ritually plate their skin in gold, believing it wards off the dark
+4. The Hollow Creed – Fanatics who surgically remove their own bones to ascend beyond flesh
+5. The Oreblooded – A cult that drinks molten metal, their veins glowing like magma
+6. The Echo Folk – Ghostly-pale beings who repeat the last words spoken near them
+
+### 4. Half-Breeds & Hybrids
+1. Dwarf-Gnomes – Tinkerers obsessed with mining gadgets and clockwork
+2. Deep Orcs – Green-skinned brutes adapted to cave warfare, their tusks filed to points
+3. Stone Goblins – Scavengers with rock-like skin, hoarding shiny objects in hidden warrens
+4. Tunnel Halflings – Agile, small-framed folk who serve as messengers and thieves
+5. Dwarven Tieflings – Infernal-blooded miners with an affinity for lava and cursed gems
+6. The Burrow-Kin – A mix of dwarf and badger-like beastfolk, expert diggers
+
+### 5. Mysterious Deep-Dwellers
+1. The Faceless Ones – Pale, noseless beings who live in the lightless depths
+2. The Blackankh Prospectors – A cursed lineage that finds wealth but never lives to spend it
+3. The Fathom Speakers – Blind oracles who commune with underground rivers
+4. The Living Fossils – Petrified-looking beings who claim to be ancient civilizations reborn
+5. The Deepglass Folk – Transparent-skinned humanoids who melt and reform like crystal
+6. The Underking’s Children – Rumored descendants of a lost subterranean empire
+
+### 6. Surface Allies & Invaders
+1. The Sunshield Knights – Surface warriors who delve to cleanse the underworld of horrors
+2. The Overland Charter – Ruthless surface industrialists exploiting dwarven labor
+3. Deepgreen Druids – Surface nature priests who oppose mining on sacred lands
+4. The Pale Survey – A human guild mapping (and claiming) dwarven territory
+5. The Rootless Dwarves – Surface-adapted dwarves, taller and paler, distrusted by their kin
+6. The Ashenbloods – Humans who’ve married into dwarven clans, creating a new caste
+
+===== Magic =====
+
+### 1. Mining & Earth Magic
+1. Veinspeak – Whisper to the stone, and it reveals hidden ore deposits… or lies
+2. The Unbreaking Pick – A tool enchanted to never dull, but each swing drains the user’s stamina
+3. Blackpowder Gesture – Snap your fingers to detonate any unstable mineral within sight
+4. Tunnelweaver’s Hands – Mold soft rock like clay for 1 hour, but risk cave-ins later
+5. The Deep Call – Summon a Burrow Worm… but it’s always hungry
+6. Oreblood Transfusion – Turn your blood to liquid metal for strength; permanent damage possible
+
+### 2. Curses & Geases of the Deep
+1. The Blackankh Geas – You will find the motherlode, but never spend a coin of it
+2. Saltrot – A wasting curse that turns flesh to crumbling brine crystals
+3. The Mercy Pit Oath – Swear to serve a master until your debt is paid… but the tally is rigged
+4. The Gilded Curse – Skin slowly turns to gold; beautiful, then immobilizing
+5. The Hollow Vow – Break a promise, and your voice vanishes for a year and a day
+6. The Echo Binding – Your last spoken words repeat in the tunnels forever
+
+### 3. Forge & Fire Magic
+1. Emberbreath – Exhale a jet of molten slag – usable once before teeth melt
+2. The Living Anvil – A forge that whispers advice… and demands blood quenches
+3. Ghoststeel Temper – Fold a dead miner’s ashes into metal for a sentient weapon
+4. The Unseen Smith – Invisible hands repair gear overnight… for a hidden price
+5. Coalheart – Your chest burns like a furnace; stay near fuel or freeze from within
+6. The Volcanic Pact – Lava obeys you, but your skin cracks with each command
+
+### 4. Tunnelmancer’s Arts
+1. The False Lode – Make worthless rock gleam like precious ore for 24 hours
+2. Shadowbore – Dig a tunnel through solid darkness; collapses at dawn
+3. The Canary’s Warning – A tiny spectral bird dies in your place from poison gas
+4. Echolocation Pulse – See through stone via sound, but draw attention from deeper things
+5. The Whisper Pass – Speak a name to bypass locks… if the door remembers them
+6. The Fathom Compass – Points to your heart’s desire… by the most dangerous route
+
+### 5. Gemstone Sorcery
+1. Blood Diamond – Stores life force; shatters if overdrawn
+2. The Blackvein Hex – Crush a gem to inflict its worth in pain – 1gp = 1 minute of agony
+3. The Gleam Trap – A sparkling gem lures thieves… then seals their eyes with crystal
+4. The Lodestone Kiss – Magnetize a foe; metal objects fly at them violently
+5. The False Inheritance – A will-o’-wisp gem leads to treasure – actually a monster’s den
+6. The Deepglass Mirror – Shows your reflection as you’d appear if born underground
+
+### 6. Divine & Profane Rites
+1. The Unseen Vein’s Tithe – Offer gold to the earth; next strike unearths double… or nothing
+2. The Forge-Priest’s Trial – Walk barefoot on molten slag; pass unscathed to gain a blessing
+3. The Weighted Scale Judgement – Your sins are weighed against your wealth; imbalance is fatal
+4. The Stoneborn Baptism – Submerge in liquid stone; emerge hardened… or entombed
+5. The Hollow Creed’s Last Word – Die shouting a curse; it lingers as a tunnel-haunting wail
+6. The Deepkeeper’s Invocation – Speak true names to seal tunnels… but naming wrong things wakes them
+
+===== Vibes =====
+
+### 1. The Look & Feel of the Deep
+1. Fungus-Lit Halls – Blue-green bioluminescent mushrooms cast shifting shadows on rough-hewn walls
+2. Echoing Silence – The deeper you go, the more sound feels thick, like walking through wet cloth
+3. Ceiling Teeth – Stalactites hang like fangs, some carved with warnings or clan markers
+4. The Weight of Stone – A constant pressure in the air, a sense that the earth could shift at any moment
+5. Scars of Industry – Abandoned pickaxes rust where they were dropped, veins half-mined in haste
+6. The Wrong Geometry – Tunnels twist just a few degrees off, making maps unreliable
+
+### 2. Materials & Craftsmanship
+1. Blackvein Obsidian – Glassy volcanic rock shot through with gold, used for ritual blades
+2. Salt-Rimed Iron – Metal that never rusts but flakes like frost, cold to the touch
+3. Hollowbone – Lightweight mineralized remains of deep creatures, carved into tools
+4. Gutter Brass – Salvaged from ancient machinery, always slightly greasy
+5. Embercloth – Woven from heat-resistant fibers, glowing faintly when near magma
+6. Whisperstone – Porous rock that muffles sound—used in prisons and secret meeting rooms
+
+### 3. Sounds & Smells of the Underground
+1. The Distant Drip – Water hitting stone, always just out of rhythm
+2. Blackpowder Aftermath – The acrid tang of spent explosives lingers for days
+3. The Deep Hum – A subsonic vibration felt in the teeth, source unknown
+4. Fungal Rot & Forge Smoke – The competing stenches of decay and industry
+5. The Chorus of Picks – A rhythmic cacophony of mining, never in unison
+6. The Lament of the Wind – Drafts through narrow tunnels sound like distant singing
+
+### 4. Little Telling Details
+1. The Canary’s Skull – Tiny bird bones hang from strings, a grim good-luck charm
+2. Blood-Rust – Old stains on rock where a miner fell and wasn’t retrieved
+3. The Last Lantern – A single, perpetually burning light in an abandoned shaft
+4. Graffiti of the Doomed – Turn back scratched in a language no one speaks anymore
+5. The Foreman’s Ledger – Names checked off in coal-dust, some with too many checkmarks
+6. The Unfinished Bridge – A half-built span over a chasm, work abandoned mid-construction
+
+### 5. Aesthetic & Fashion
+1. Goggles Stained with Soot – Lenses permanently tinted from years in the dark
+2. Beards Braided with Wire – A sign of veteran miners who’ve survived cave-ins
+3. Patchwork Leathers – Armor stitched from fungal hide and salvaged surface cloth
+4. The Blackvein Glint – Gemstones embedded under the skin, marking guild loyalty
+5. Molten Jewelry – Rings and amulets cast from slag, still warm
+6. The Hollow Mask – A ceramic faceplate worn by those who’ve sworn silent oaths
+
+### 6. Unsettling Oddities
+1. The Wrong Reflections – Mirrors in the deep sometimes show figures standing behind you
+2. The Clock That Runs Backward – Found in an abandoned dig, still ticking
+3. The Endless Stair – A spiral descent that should lead somewhere… but doesn’t
+4. The Singing Statue – A carved figure that hums when no one is looking
+5. The Second Shadow – Torchlight casts two shadows for some miners
+6. The Door Without a Keyhole – Smooth metal, warm to the touch, found at tunnel’s end
+
+===== Plot =====
+
+### 1. The Descent
+1. [CREW] signs on with a [COMPANY/CLAN] to mine the legendary [VEIN/DEPOSIT]
+2. [OLD PROSPECTOR] warns of “[THE LAST TEAM] that went down—never came back.”
+3. [TUNNEL] collapses, forcing the crew to take the [UNCHARTED SHAFT]
+4. [GEAR MALFUNCTIONS]—[LIGHTS/LIFTLINES] fail, leaving them in near-darkness
+5. [STRANGE MARKINGS] are found carved into the walls, older than [KNOWN CIVILIZATION]
+6. [FIRST CASUALTY]—someone falls into a [HIDDEN CREVASSE], their screams fading into silence
+
+### 2. The Dark Reveals Its Secrets
+1. [CREW] discovers an [ABANDONED SETTLEMENT] deep underground—recently abandoned
+2. [TOOL/RELIC] is found, still warm, as if just dropped by [INVISIBLE HANDS]
+3. [SOMETHING WHISPERS] in the tunnels, mimicking [LOVED ONES’ VOICES]
+4. [MINER] goes missing—their [LANTERN] is found still lit, but no sign of them
+5. [NATURAL CAVE] opens into a [VAST CHAMBER], filled with [GLOWING CRYSTALS/BONES]
+6. [CREW] realizes they’re not alone—something is [FOLLOWING/DIGGING TOWARD THEM]
+
+### 3. The Madness Sets In
+1. [FOOD/WATER] starts tasting like [ASH/BLOOD], but no one else admits it
+2. [CREWMATE] insists they’ve been down here [LONGER THAN POSSIBLE]
+3. [SHADOWS] move on their own, forming shapes of [FACELESS FIGURES]
+4. [TUNNELS SHIFT] overnight—the map no longer matches the [ACTUAL PATH]
+5. [FIGHT BREAKS OUT] over [LAST LIGHT/RATIONS], leaving [BLOODSTAINS] on the walls
+6. [ONE CREWMATE] starts digging at the walls, muttering “[ALMOST FREE].”
+
+### 4. The Heart of the Depths
+1. [CREW] stumbles into a [LOST CITY/VAULT], built by [FORGOTTEN RACE]
+2. [PRIZE] is found—[GOLD/ORE/ARTIFACT]—but touching it causes [HORRIFIC VISION]
+3. [ANCIENT MACHINERY] hums to life, revealing a [DOOR/VEIN] that shouldn’t exist
+4. [SACRIFICE] is demanded—the walls [BLEED/WRITHE] until one of them [OFFERS THEMSELVES]
+5. [CREWMATE] is changed—their eyes now [GLOWING/BLACK], their voice [ECHOING]
+6. [THE DIGGER] is revealed—a [BEING/ENTITY] that has been [MINING FLESH INSTEAD OF STONE]
+
+### 5. The Desperate Climb
+1. [TUNNELS COLLAPSE] behind them—the only way is [DEEPER/UP]
+2. [LAST CHARGES] are set to blast open an [EXIT], but the [FUSE IS DAMAGED]
+3. [SURVIVORS] are separated—some [FALL/LAG BEHIND], screaming for help
+4. [CREATURE] pursues, its [DRILL-LIMBS/ROCK-TEETH] scraping against stone
+5. [FINAL STAND]—one stays behind to [HOLD THE DOOR/BUY TIME], knowing they won’t make it
+6. [SUNLIGHT]—the remaining few burst into the open air, but [SOMETHING FOLLOWED THEM OUT]
+
+### 6. The Aftermath
+1. [SURVIVORS] are [QUESTIONED/DISBELIEVED]—no proof of what happened below
+2. [COMPANY] seals the [SHAFT/MINE], calling it a “[TRAGIC ACCIDENT].”
+3. [ONE SURVIVOR] returns at night, drawn back to the [ENTRANCE], hearing [WHISPERS]
+4. [NEW CREW] is hired within weeks—[FRESH BLOOD] needed for [NEW DIG].”
+5. [DRILLING RESUMES] elsewhere—reports of [STRANGE SOUNDS] in other mines
+6. [EPILOGUE]: A [CHILD] picks up a [ROCK]—it’s warm, and pulsing

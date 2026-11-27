@@ -1,0 +1,653 @@
+====== Girl Genius ======
+
+The Girl Genius web comic
+
+===== Roles =====
+
+### 1. Mad Scientists & Inventors
+1. The Spark – Brilliant, erratic, and dangerously inventive
+2. The Rationalist – A rare sane scientist trying to impose order on chaos
+3. The Monster Maker – Specializes in grotesque creations and biological horrors
+4. The Gadgeteer – Master of mechanical wonders and deadly toys
+5. The Doomed Visionary – Pursues a grand invention that will kill them
+6. The Plagiarist – Steals others' work and claims it as their own
+
+### 2. Warriors & Combatants
+1. The Jägerkin – Hulking, monstrous, and fiercely loyal – with a weird sense of humor
+2. The Duelist – A refined, deadly fighter with a code of honor – or so they claim
+3. The Wasteland Scavenger – Brutal survivor armed with cobbled-together weapons
+4. The Clockwork Soldier – A mechanical warrior, possibly sentient
+5. The Disgraced Officer – Once noble, now a mercenary or rebel
+6. The Carnival Bruiser – A showy, theatrical fighter with hidden depths
+
+### 3. Nobles & Schemers
+1. The Heterodyne Heir – A claimant to the infamous legacy – real or fake
+2. The Exiled Prince/ss – Running from (or toward) a throne
+3. The Spymaster – Knows all secrets and sells them to the highest bidder
+4. The Mad Count/ess – Rules a domain with bizarre, arbitrary laws
+5. The Fallen Aristocrat – Once wealthy, now desperate to regain status
+6. The Puppet Ruler – A figurehead controlled by unseen forces
+
+### 4. Rogues & Outcasts
+1. The Smuggler – Deals in forbidden tech and black-market secrets
+2. The Doppelgänger – A spy or assassin who mimics others
+3. The Failed Experiment – A mutated, unstable fugitive
+4. The Revolutionary – Wants to burn the system down – maybe literally
+5. The Gentleman Thief – Steals for thrill, not profit
+6. The Cursed Performer – A singer/dancer with a deadly secret
+
+### 5. Mystics & Oddities
+1. The Spark-Witch – Claims to blend science and sorcery – is it real or a trick?
+2. The Muse of Discord – Inspires madness and genius in others
+3. The Time-Lost Wanderer – Stuck out of their era, possibly from the future/past
+4. The Living Construct – A sentient automaton questioning its purpose
+5. The Ghost in the Machine – A consciousness haunting a device or building
+6. The Oracle of Ruin – Sees disasters before they happen – and may cause them
+
+### 6. Servants & Sidekicks
+1. The Loyal Minion – Devoted to a master – possibly against their better judgment
+2. The Sarcastic Valet – Keeps their employer alive while mocking them
+3. The Test Subject – Willing (or unwilling) guinea pig for experiments
+4. The Repair Clank – A small, handy construct that fixes things – and sasses back
+5. The Escape Artist – Always finds a way out of trouble – and into more
+6. The Unassuming Assassin – Looks harmless… until they strike
+
+===== Ties =====
+
+### 1. Familial Ties
+1. Heir to a Dark Legacy – Bound by a name that carries weight – and danger
+2. Sibling Rivalry – Competing for recognition, power, or a parent’s favor
+3. Adopted by a Mad Scientist – Raised in chaos; do they embrace or reject it?
+4. The Black Sheep – Disgraced or exiled, but still connected
+5. Artificial Kin – A construct or creation treated as family – by someone
+6. The Hidden Parent – A mysterious (or infamous) figure from their past
+
+### 2. Loyalties & Servitude
+1. Sworn to a Noble House – Bound by oath, even if they regret it
+2. Indentured to a Spark – Forced to serve a genius – and survive their experiments
+3. Bodyguard to a Fool – Protects someone who doesn’t appreciate the danger
+4. The Last Retainer – Sole survivor of a fallen household, clinging to duty
+5. Owed a Life Debt – Will repay it… even if it costs them everything
+6. Conditional Loyalty – Helps only as long as their own goals align
+
+### 3. Rivalries & Feuds
+1. Professional Nemesis – A rival inventor, warrior, or schemer
+2. Former Lab Partners – Now bitter enemies after the incident
+3. Stolen Glory – One claims credit for the other’s achievements
+4. Ideological Enemies – Clash over science, politics, or morality
+5. The Unfinished Duel – A fight postponed but never forgotten
+6. Mutual Destruction Pact – If one falls, they’ll drag the other down too
+
+### 4. Romantic & Complicated Attachments
+1. Forbidden Love – Across class, faction, or species lines
+2. Ex-Lovers Turned Foes – Passion burned too hot, now it’s ashes
+3. One-Sided Obsession – Stalker, fan, or hopeless romantic
+4. Marriage of Convenience – Political, financial, or survival-based
+5. The Ghost of a Lover – Lost, but still haunting their heart – or literally
+6. Mutual Manipulation – Both using affection as a weapon
+
+### 5. Mentor & Protégé Bonds
+1. The Mentor Who Dabbled Too Far – Now missing, dead, or monstrous
+2. The Ungrateful Student – Surpassed their teacher and resents them for it
+3. The Replacement – Filling the shoes of a predecessor – willingly or not
+4. The Failed Experiment – Mentor sees them as a disappointment
+5. The Mentor’s Secret – Knows a truth the student isn’t ready for
+6. The Backstabbing Apprentice – Learned everything… then betrayed them
+
+### 6. Strange & Supernatural Bonds
+1. Linked by Madness – Share visions, nightmares, or a Spark fugue
+2. Cursed Together – A shared doom neither can escape
+3. Hive-Mind Fragment – Once part of a collective, now struggling with individuality
+4. Bound to a Construct – A machine, creature, or abomination whispers to them
+5. The Doppelgänger’s Original – One is real, one is a copy… or are they both?
+6. Soul-Sharing Pact – Two minds in one body – willing or not
+
+===== Needs =====
+
+### 1. Power & Dominance
+1. Claim the Heterodyne Legacy – Prove you’re the true heir – or forge the proof
+2. Overthrow a Tyrant – Replace them… preferably with yourself
+3. Build an Empire – Conquer through science, steel, or subterfuge
+4. Control the Spark – Unlock the secrets of madness-as-genius
+5. Become Immortal – Through machinery, alchemy, or worse
+6. Rule the Wastelands – Where only the strong survive
+
+### 2. Knowledge & Discovery
+1. Unearth Lost Tech – Find the real weapons of the ancients
+2. Decipher the Castle’s Whispers – What does it really want?
+3. Map the Uncharted – The world is bigger than Europa… and stranger
+4. Capture a Living Spark – Study it, replicate it, harness it
+5. Prove a Theory – Even if it destroys a city in the process
+6. Learn Forbidden Sciences – The ones even other Sparks fear
+
+### 3. Revenge & Vendettas
+1. Avenge a Fallen House – Blood for blood, ruin for ruin
+2. Destroy a Rival’s Work – Erase their legacy, brick by brick
+3. Hunt the Betrayer – They left you to die – or worse
+4. Punish the Heretic – They twisted science into blasphemy
+5. Settle a Grudge – A slight, an insult, a stolen kiss… now it’s war
+6. Burn the System Down – The aristocracy, the Guild, everything
+
+### 4. Survival & Escape
+1. Flee a Failed Experiment – It’s loose, it’s hungry, it knows your scent
+2. Outrun the Past – Your old name has killers on your trail
+3. Escape Indenture – Break the contract – and the master’s kneecaps
+4. Survive the Wasteland – Find water, food, and avoid the things in the dark
+5. Cure the Affliction – The clockwork in your chest is winding down
+6. Resist the Hive – They want you back in the collective
+
+### 5. Protection & Loyalty
+1. Guard the Last Heir – Even if they’re a spoiled brat
+2. Save a Doomed Town – The Baron’s army is coming at dawn
+3. Preserve the Master’s Work – They’re dead, but their designs must live on
+4. Raise a Construct-Child – It’s learning. It’s growing. It might be dangerous
+5. Defend the Secret – If the truth gets out, thousands die
+6. Serve the Muse – She sings, you kill
+
+### 6. Obsessions & Madness
+1. Perfect the Death Ray – Just one more test…
+2. Find the Perfect Specimen – For parts
+3. Recreate a Lost Love – Flesh, gears, or ghostly echoes
+4. Build the Greatest Theater – All the world’s a stage… especially the bloody parts
+5. Wrestle a Jäger – And win
+6. Become the Monster – Embrace what they fear
+
+===== Things =====
+
+### 1. Weapons of Unstable Destruction
+1. The Doom Harmonic Resonator – A violin that shatters minds – and castles
+2. Jäger-General’s Vorpal Claws – Retractable, self-sharpening, and hungry
+3. The Baron’s Seventh Death Ray – Lost prototype, hidden in a ruin
+4. Soul-Siphon Gauntlet – Drains life to power itself – or its wearer
+5. The Clockwork Guillotine – A portable, self-assembling execution device
+6. The Laughing Gas Bomb – Victims die grinning – if they die at all
+
+### 2. Tools of Mad Science
+1. The Spark’s Last Screwdriver – Adjusts reality just a little
+2. Heterodyne Blueprints – Instructions for something terrible – or glorious
+3. The Pain Amplifier – Makes wounds more interesting
+4. The Memory Extractor – Steals thoughts – but leaves gaps
+5. Self-Repairing Lab Coat – Pockets are bigger on the inside
+6. The Infinite Coffee Engine – Brews the perfect cup… with side effects
+
+### 3. Mysterious MacGuffins
+1. The Other’s Music Box – Plays a tune that bends time
+2. The Castle’s Missing Key – Opens doors that shouldn’t exist
+3. The Last Spark’s Heart – A crystal engine of pure genius
+4. The Time-Lost Locket – Shows the wearer’s possible deaths
+5. The Ghost in the Jar – Whispers secrets – and lies
+6. The Unwritten Heterodyne Play – Whoever performs it changes history
+
+### 4. Treasures of Dubious Value
+1. The Madboy’s Gold Teeth – Currency in some circles
+2. A Jar of Saint Ungulant’s Pickles – Allegedly miraculous – or just vile
+3. The Last Wine of Balan’s Gap – Bottled before the town vanished
+4. The Mechanical Canary – Sings only for the doomed
+5. The Prince’s Glass Eye – Sees through illusions – sometimes
+6. A Ticket to the Grand Tour – One-way trip to somewhere else
+
+### 5. Constructs & Creations
+1. The Miniature Death Clank – Fits in a suitcase, obeys only one voice
+2. The Clockwork Horse – Faster than flesh, but where does it go at night?
+3. The Self-Replicating Toy Soldier – An army in a box – if you wind it up
+4. The Muse’s Mask – Wear it, and it sings through you
+5. The Jägerkin’s First Tooth – A keepsake… or a bargaining chip
+6. The Doctor’s Last Patient – A living experiment, sealed in a pod
+
+### 6. Cursed & Dangerous Oddities
+1. The Lovers’ Twin Daggers – Stab one, the other bleeds
+2. The Never-Ending Candle – Burns without wax… or oxygen
+3. The Mirror of Elsewhere – Shows you other versions of yourself
+4. The Hungry Hologram – A projected face that learns
+5. The Blood Typewriter – Writes stories that come true – badly
+6. The Carnival’s Last Ticket – Admits one to a show that never ends
+
+===== Places =====
+
+### 1. Fortresses of Power
+1. Heterodyne Castle – A sentient, trap-filled monstrosity with opinions
+2. The Baron’s Floating Citadel – A sky-bound symbol of tyranny
+3. The Jägerkin’s Roost – A crumbling tower where monsters drink and brawl
+4. The Obsidian Keep – Impenetrable… except for that one secret passage
+5. The Clockwork Bastion – A fortress that reconfigures itself at night
+6. The Wasteland Watchtower – Last outpost before the mutant wastes
+
+### 2. Labs & Workshops
+1. The Spark’s Underground Sanctum – Hidden beneath a very ordinary shop
+2. The Abandoned Hospital – Still full of failed experiments
+3. The Lightning Cathedral – A temple to electricity and hubris
+4. The Mobile Lab-Carriage – A clanking, steaming monstrosity on wheels
+5. The Sunken Research Station – Half-drowned, full of things in tanks
+6. The High-Altitude Laboratory – Where the air is thin… and so is sanity
+
+### 3. Hideouts & Safehouses
+1. The Sewer Opera House – A clandestine theater for disgraced nobles
+2. The Carnival’s Backstage – A maze of wagons holding dark secrets
+3. The Smuggler’s Clocktower – Perfect for hiding contraband – or bodies
+4. The Ghost Train Station – A platform to nowhere, but trains still stop
+5. The Rooftop Greenhouse – A spy’s paradise, hidden under glass
+6. The Jäger Safehouse – Smells terrible, but the beer is almost drinkable
+
+### 4. Public Spaces with Secrets
+1. The Café of Broken Dreams – Where spies and exiles swap stories
+2. The Grand Library of Beetleburg – Some books bite back
+3. The Opera of the Damned – Every performance ends in real tragedy
+4. The Black Market Bazaar – If you can’t find it here, it’s too illegal
+5. The Museum of Forgotten Disasters – Closed after the incident
+6. The Sewer Ballroom – Where the disgraced aristocracy still waltzes
+
+### 5. Ruins & Forgotten Places
+1. The Shattered Time Lab – Where some experiments are still running
+2. The Sunken Heterodyne Outpost – Half-buried, full of old weapons
+3. The Glass Wastes – A desert of fused sand and something beneath
+4. The Hollow Cathedral – A ruin where the walls whisper
+5. The Drowned City – Streets visible under crystal-clear, unnaturally still water
+6. The Bone Mill – Grinds more than just grain
+
+### 6. Moving & Unstable Locations
+1. The Train to Nowhere – A rolling fortress of exiles and fugitives
+2. The Carnival of Shadows – Never sets up in the same place twice
+3. The Walking Inn – A building on mechanical legs – bartender included
+4. The Submersible Tavern – For those who really want to disappear
+5. The Floating Prison Barge – Where the Baron sends problems
+6. The Dimensionally Unstable Manor – Rooms shift when you’re not looking
+
+===== Foes =====
+
+### 1. Military Forces
+1. Wulfenbach Elite Stormtroopers - Armored shock troops with integrated weaponry
+2. Mimmoth Guard Sappers - Tunnel-fighting experts with incendiary gadgets
+3. Airship Marines - Grappling-hook equipped boarding parties
+4. Mechanical Cavalry - Steam-powered armored riders with lance-cannons
+5. Grenadier Corps - Specialists in exotic chemical payloads
+6. Signal Corps Saboteurs - Communication experts who turn networks into weapons
+
+### 2. Spark-Made Threats
+1. Clank Legionnaires - Mass-produced soldier automatons – just smart enough to be dangerous
+2. Sewer Hunters - Half-mechanical beasts released to clean the undercity
+3. Furnace Men - Coal-powered brutes who burn hotter as they take damage
+4. Glass Assassins - Transparent killers that refract light unnaturally
+5. Pneumatic Pugilists - Steam-driven boxing champions with piston arms
+6. The Harvesters - Mobile medical units that collect spare parts
+
+### 3. Criminal Elements
+1. Smoke Rat Gangers - Sewer-dwelling thieves with gasmask aesthetics
+2. Copperhead Contrabandists - Black marketeers with electrified weapons
+3. The Resurrection Men - Grave robbers who specialize in Spark cadavers
+4. Honeycomb Gang - Hive-based extortionists using engineered bees
+5. Tunnel Tigers - Subterranean slave traders with drill vehicles
+6. The Gilded Knives - High society assassins with concealed blades
+
+### 4. Mercenary Companies
+1. Vespiary Stingers - Wasp-themed light infantry with venom weapons
+2. The Iron Contractors - Heavy armor specialists who always get paid
+3. Doctor Vapnoff's Volunteers - Chemically-enhanced berserkers
+4. The Clockwork Corsairs - Airship pirates with mechanical limbs
+5. Mordew's Marvels - Freakshow-turned-soldiers with unique modifications
+6. The Blue Butchers - Former battlefield surgeons turned combatants
+
+### 5. Unnatural Creatures
+1. Jägerkin Rookies - Young Jägers not yet worthy of full markings
+2. Rat-Things - Lab-escapee hybrids with human cunning
+3. Bog Mummies - Preserved corpses animated by strange gases
+4. The Wire People - Living puppets made from conductive filaments
+5. Furnace Crabs - Scuttling, overheating mechanical parasites
+6. Lamprey Bats - Flying bloodsuckers with drill-tongues
+
+### 6. Specialists & Oddities
+1. The Baron's Tax Collectors - Heavily armed accountants with audit authority
+2. Sanitation Enforcement - Hazard-suited cleaners with flamethrowers
+3. The Perfect Secretary - Unnervingly efficient humanoid clank
+4. Examination Proctors - Scholarly torturers with precision instruments
+5. The Loyal 33rd - Brainwashed orphans turned elite killers
+6. The Spark's Former Assistant - Now equipped with all their rejected designs
+
+===== Sides =====
+
+### 1. Noble Houses & Aristocratic Factions
+1. House Heterodyne – The infamous (and possibly extinct) family of mad geniuses
+2. The Storm King’s Remnants – Descendants of the fallen ruler, scheming to reclaim power
+3. The Valois Bloodline – Aristocrats obsessed with blood purity and eugenics
+4. The Corbetite Collectors – A noble house that hoards forbidden knowledge
+5. The Glassblowers’ Guild – A secretive high-society cabal with literal glass weapons
+6. The Silver Fangs – A knightly order turned aristocratic assassins
+
+### 2. Criminal Underworld
+1. The Smoke Rats – Sewer-dwelling thieves and tunnel fighters
+2. The Honeycomb Cartel – Gangsters who use engineered bees as weapons
+3. The Resurrection Men – Grave robbers who sell corpses to Sparks
+4. The Gilded Knives – High-society assassins with a taste for theatrics
+5. The Copperhead Syndicate – Black-market arms dealers specializing in illegal tech
+6. The Black Ribbon Society – A cult of ex-assassins trying (and failing) to go legit
+
+### 3. Secret Societies & Conspiracies
+1. The Knights of Jove – A shadowy order manipulating events behind the scenes
+2. The Muse’s Disciples – Followers of a mysterious figure who inspires madness
+3. The Lamplighters – A cult that believes fire reveals hidden truths
+4. The Silent Academy – Scholars who steal voices to power their machines
+5. The Geisterdamen’s Pact – A coven of women who bargain with extradimensional beings
+6. The Clockwork Covenant – A sect that believes true divinity lies in perfect machinery
+
+### 4. Military & Governmental Powers
+1. The Wulfenbach Empire – Baron Klaus’s iron-fisted regime of enforced stability
+2. The Mechanicsburg Irregulars – A rogue militia loyal only to the Heterodyne legacy
+3. The Republic of Paris – A revolutionary state constantly at odds with the Empire
+4. The Sturmhalten Guard – Elite soldiers with experimental enhancements
+5. The Balan’s Gap Free Company – Mercenaries who specialize in wasteland warfare
+6. The Airship Admiralty – A semi-independent fleet of sky pirates turned enforcers
+
+### 5. Scientific & Academic Factions
+1. The Transylvania Polygnostic University – A school where the experiments fight back
+2. The Spark Collegium – A secretive order trying to control the Spark phenomenon
+3. The Brotherhood of the Vital Spark – Scientists who believe electricity holds the key to immortality
+4. The Doom Bell Scholars – Researchers obsessed with predicting (and causing) disasters
+5. The New Vapnoffians – A rogue medical faction experimenting with forced evolution
+6. The Tesla Rangers – A group of rogue inventors wielding banned energy weapons
+
+### 6. Foreign & Outsider Groups
+1. The Polar Lords – Rulers of the frozen wastes, with mysterious technology
+2. The Silk Road Automata – Sentient constructs from the East, trading in secrets
+3. The Deep Dwellers – Subterranean humans with petrified skin and strange customs
+4. The Sky Nomads – A floating city of airship nomads with no allegiance
+5. The Coral Kingdom – An underwater empire with bioengineered warriors
+6. The Clockwork Crusaders – A religious order from the South, seeking to purify Europa
+
+===== Twists =====
+
+### 1. Identity Revelations
+1. The Pauper is Actually Royalty – That scruffy minion has Heterodyne blood
+2. Your Ally is a Construct – And they didn’t know until now
+3. The Villain is Your Future Self – Time travel or clone shenanigans
+4. The Mentor is the True Enemy – Their experiments were the cause all along
+5. The Hero is a Brainwashed Weapon – Their memories are implants
+6. The Jäger is Nobler Than You Thought – They’ve been playing dumb for centuries
+
+### 2. Shifting Alliances
+1. The Baron is Right (This Time) – His brutal solution is the only way
+2. The Rebellion is Funded by the Enemy – The revolution was a distraction
+3. Your Enemy Saves You – And now owes you an awkward explanation
+4. The Spark’s Rival Joins You – Temporarily. Probably
+5. The Monster is the Only Sane One – Everyone else is compromised
+6. The Loyal Minion Betrays You – For what they think is your own good
+
+### 3. Scientific Horrors
+1. The Cure is Worse Than the Disease – The price is unthinkable
+2. The Doomsday Device is Sentient – And it wants to be used
+3. The Town is the Experiment – All citizens are unwitting test subjects
+4. The Hero is the Carrier – They’re spreading the plague unknowingly
+5. The Machine is Alive – And it’s been pretending to be broken
+6. The Rescue is a Trap – The distress signal was bait
+
+### 4. Political Intrigue
+1. The Coronation is a Sacrifice – The crown kills whoever wears it
+2. The Peace Treaty is a Weapon – Signing it activates a hidden doom
+3. The Elections are Rigged – Literally—the voting machines are alive
+4. The Assassin is the True Ruler – The figurehead was a puppet
+5. The Wedding is an Invasion – The groom/bride is a sleeper agent
+6. The Prisoners are in Charge – The warden obeys them
+
+### 5. Supernatural Twists
+1. The Ghost is the Real Protagonist – The living are just pawns
+2. The Curse is a Blessing – What seemed like doom is salvation
+3. The Prophecy was Misread – The key word was a homophone
+4. The Artifact is a Prison – And you just broke the seal
+5. The Muse is a Parasite – Inspiration comes at a terrible cost
+6. The God is a Spark – And they’re losing control
+
+### 6. Existential Revelations
+1. The World is a Simulation – And the Baron knows
+2. The War Already Happened – You’re fighting the aftermath
+3. You’re All Dead – This is the afterlife
+4. The Timeline is a Loop – The finale is the beginning
+5. The Spark is Contagious – And you just caught it
+6. The Castle is You – Your mind was uploaded centuries ago
+
+===== Rides =====
+
+### 1. Land Crawlers & Ground Transports
+1. Heterodyne Land Frigate - A treaded fortress with retractable siege weapons
+2. Coalbelcher Steam-Charger - Overclocked mechanical horse that requires constant fueling
+3. The Baron's Iron Processional - A self-assembling road train of armored carriages
+4. Rat-Tank - Sewer crawler made from salvaged parts and actual rats
+5. Clockwork Palanquin - Luxury transport with 32 synchronized leg mechanisms
+6. Jägerkin Stomper-Boots - Spring-loaded jumping rigs – terrible for landings
+
+### 2. Aerial Menaces & Sky Ships
+1. Wulfenbach Dreadnought - Floating battleship with Tesla-coil artillery
+2. Storm King's Personal Ornithopter - Winged craft that only works for royal blood
+3. Smuggler's Cloud Sloop - Camouflaged to look like weather phenomena
+4. Battle Kite - Gigantic aerial platform powered by lightning and prayers
+5. The Impossible Dirigible - Exists in three places at once – poorly
+6. A Spark's strange aerial vehicle
+
+### 3. Aquatic & Submersible Craft  
+1. Baron's Leviathan-Class Submarine - Crewed by press-ganged sailors and lobsters  
+2. Heterodyne River Clank - Walks along riverbeds while passengers stay dry above  
+3. The Fathom Bride - Ghost ship that surfaces during lightning storms  
+4. Coral Crawler - Living submarine grown from enhanced crustaceans  
+5. Silt Skimmer - Hovers inches above water through poorly understood principles  
+6. Doctor Vapnoff's Bathysphere - Constantly leaks, but always stays afloat  
+
+### 4. Mounts & Living Transports
+1. Mechanical Spider-Mare - Eight-legged steed that spins emergency silk bridges
+2. Jägerkin Shoulder-Ride - Not technically a mount, but they'll carry you anyway
+3. Giant Clockwork Beetle - Wind-up transport that gets faster as it winds down
+4. The Baron's War Storks - Genetically enhanced to carry full cavalry
+5. Pneumatic Ostrich - Bounces at terrifying speeds on piston legs
+6. Fog Toad - Amphibious mount that excretes smoke screen
+
+### 5. Experimental & Unstable Transports
+1. Dimensional Sled - Leaves copies of itself behind at every turn
+2. The Wrong Train - Goes precisely where you don't want to be
+3. Falling Tower Escape Pod - The building IS the vehicle
+4. Perpetual Motion Carriage - Works perfectly until someone observes it
+5. Skeleton Chariot - Pulled by the skeletons of whatever you last ate
+6. The 11:15 to Mimmoth - Always arrives yesterday
+
+### 6. Public & Civilian Transports
+1. Beetleburg Omnibus - Hauled by something that used to be an ox
+2. The Great Touring Machine - Breaks down at every scenic viewpoint
+3. Corpse-Gondola - Funeral transport that occasionally picks up living passengers
+4. Library Crawler - Mobile reading room with lethal defensive systems
+5. The Baron's Tax Collection Wagon - More armored than most tanks
+6. Circus Cannon - For when you absolutely must arrive via projectile
+
+===== Politics =====
+
+### 1. Philosophical & Scientific Movements
+1. The Vitalists – Believe electricity can reanimate the dead – ethically
+2. The Determinists – Claim all Sparks are predestined to go mad
+3. The New Humanists – Advocate for purging all biological enhancements
+4. The Controlled Burn Society – Argue Sparks should be periodically culled
+5. The Lamarckian Legion – Practice inheritance of acquired traits – violently
+6. The Perpetual Motionists – A cult obsessed with breaking thermodynamics
+
+### 2. Fashion & Cultural Trends
+1. Gearwork Corsetry – Dresses with visible clockwork enhancements
+2. Tesla-Coil Hair – Electrified hairstyles that crackle with energy
+3. Mourning Gas Masks – Worn to commemorate the dead of failed experiments
+4. Jägerkin Chic – Fake fangs and green body paint among rebellious youth
+5. The New Black – A color that absorbs 112% of light – somehow
+6. Sentimental Jewelry – Lockets containing miniature death rays
+
+### 3. Revolutionary & Subversive Plots
+1. The Grand Illumination – Plan to blackout all Europa simultaneously
+2. The Spark Liberation Front – Free captive Sparks… to disastrous results
+3. The Doom Bell Conspiracy – A cult trying to ring the legendary bell
+4. The Resurrection Gambit – Secretly cloning historical figures
+5. The Perfect Language Movement – Creating a tongue that prevents lies
+6. The Heterodyne Pretender Plot – Multiple claimants vying for legitimacy
+
+### 4. Economic & Industrial Schemes
+1. The Coal Monopoly – Controlling all fuel to manipulate Spark research
+2. The Lightning Cartel – Tesla coil operators forming a power syndicate
+3. The Blood-for-Oil Initiative – Literal transfusion-based economy
+4. The Self-Replicating Coin Scam – Currency that breeds inflation
+5. The Slave Clank Rebellion – Mechanical workers demanding rights
+6. The Great Europan Railway – Connecting cities – and secret weapons
+
+### 5. Social & Cultural Movements
+1. The Anti-Corset Brigade – Fighting both fashion and actual restraints
+2. The Muse’s Disciples – Followers of an enigmatic artistic figure
+3. The Silence – A vow against speaking – with explosive consequences
+4. The Spark Temperance Union – Trying to moderate genius through tea
+5. The Lamplighter’s Guild – Controls all illumination – and information
+6. The New Etiquette – Rules for surviving Spark dinner parties
+
+### 6. Political Factions & Power Struggles
+1. The Restorationists – Seek to return the Storm King’s lineage to power
+2. The Spark Supremacy Movement – Believe only Sparks should govern
+3. The Pax Transylvania – Supporters of Baron Wulfenbach’s enforced peace
+4. The Mechanicsburg Free State – Fight for city independence under Heterodyne rule
+5. The Anti-Clank League – Fear mechanical men will replace human workers
+6. The Jägerkin Autonomy Front – Demand recognition as a sovereign nation
+
+===== Vibes =====
+
+### 1. Sounds & Noises
+1. The Castle’s Distant Laughter – Echoing through empty halls
+2. The Wrong Kind of Clock Ticking – Irregular, speeding up when stressed
+3. The Jägerkin Drinking Song – Always slightly out of sync
+4. The Spark’s Workshop Scream – Just once. No one mentions it
+5. The Baron’s Airship Engines – A deep, judgmental drone
+6. The Sewer Gurgle – Too rhythmic to be accidental
+
+### 2. Smells & Odors
+1. Ozone and Oil – The scent of a Spark mid-breakthrough
+2. Overbrewed Coffee – Thick enough to stand a spoon in
+3. Preservation Fluid – Sweet, chemical, with a hint of regret
+4. Wet Jäger – Like a dog, if dogs drank gunpowder
+5. The Carnival’s Sugar Death – Candy floss and something burning
+6. The Other’s Perfume – Roses, blood, and static
+
+### 3. Lighting & Atmosphere
+1. Gutter-Glow – Algae in the canals emits a sickly light
+2. The Wrong Shadow – Moves a second too late
+3. Flickerbulbs – Edison-style, but they dim when lying
+4. The Lightning Farm’s Pulse – A heartbeat of blue light on the horizon
+5. The Muse’s Spotlight – Only illuminates what she finds interesting
+6. The Black Lanterns – Not dark—just missing light
+
+### 4. Fashion & Appearance
+1. Goggles That See Too Much – Lenses tint the world in alarming ways
+2. Waistcoats with Hidden Pockets – Some weren’t put there by the tailor
+3. The Baron’s Uniform – Impeccable, unyielding, never wrinkles
+4. The Spark’s Stained Fingers – Ink, blood, or something stranger?
+5. The Carnival’s Mask – Smiles wider when you’re not looking
+6. The Jägerkin’s First Scarf – Frayed, patched, and never removed
+
+### 5. Little Telling Details
+1. The Coffee Cup That Refills Itself – No one acknowledges it
+2. The Map with Extra Streets – They exist sometimes
+3. The Unkillable Workshop Rat – It watches. It learns
+4. The Portrait That Ages Backwards – Getting younger each year
+5. The Door That Only Appears Wet – Damp to the touch, always
+6. The Music Box That Plays Your Song – Even if it’s new
+
+### 6. Materials & Textures
+1. Brass That Whispers – Warm to the touch, hums when no one’s looking
+2. Tesla-Scorched Wood – Blackened grain with veins of lingering electricity
+3. Heterodyne Blue Iron – A metal that shouldn’t be that color
+4. Rat-Leather Parchment – Smells faintly of ammonia, never rots
+5. Glowglass – Self-illuminating panes, flickering like candlelight
+6. Jägerblood Stains – Greenish-black, stubborn, and slightly alive
+
+===== Events =====
+
+### 1. Scientific Disasters
+1. The Great Time-Slip of Paris – The city vanished for a week, returned changed
+2. The Lightning Plague – A storm that turned people into living conductors
+3. The Flesh-Melding Incident – Two towns merged into one horrific organism
+4. The Clockwork Winter – A rogue weather machine froze a country solid
+5. The Laughing Gas Epidemic – Victims died smiling, then got back up
+6. The Reverse Gravity Field – A lab accident sent buildings into the sky
+
+### 2. Political Upheavals
+1. The Heterodyne Heir Debacle – Multiple claimants, all dangerous
+2. The Baron’s Temporary Death – A two-day power vacuum that nearly shattered Europa
+3. The Parliament of Gears – A clank-led coup in a major city-state
+4. The Bloodless Revolution – A regime change where no one died – suspiciously
+5. The Grand Betrayal – A trusted advisor turned out to be The Other’s pawn
+6. The Silent Coup – A takeover so smooth most citizens didn’t notice
+
+### 3. Natural
+1. The Glass Storm – Rain that turned everything into brittle crystal
+2. The Walking Forest – Trees uprooted themselves and migrated
+3. The River That Forgot Its Course – Flooded cities that should have been safe
+4. The Sky Crack – A visible fissure in the atmosphere – lasted three days
+5. The Great Europan Blackout – Every light went out for a night
+6. The Shadow Plague – Darkness that ate light sources
+
+### 4. Cultural & Social Upheavals
+1. The Carnival of the Damned – A traveling show that left madness in its wake
+2. The Muse’s Awakening – An artist’s creations gained sentience – and opinions
+3. The Fashion Rebellion – When corsets were declared illegal – briefly
+4. The Coffee Riots – A shortage led to Spark-fueled chaos
+5. The Great Library Fire – Some books screamed as they burned
+6. The Anti-Clank Uprising – Mechanized labor banned in six cities
+
+### 5. Mysterious & Unexplained Events
+1. The Vanishing Train – Disappeared mid-journey, still seen in fog
+2. The Castle’s Silence – Mechanicsburg went quiet for 24 hours
+3. The Blood Moon Festival – A celestial event that wasn’t on any charts
+4. The Doppelgänger Plague – People found their exact doubles
+5. The Looming Tower – A structure appeared overnight—no doors, no windows
+6. The Whispering War – A conflict fought entirely through coded letters
+
+### 6. Wars & Conflicts
+1. The Storm King’s Fall – The collapse of the old monarchy, still echoing in politics
+2. The Baron’s Purge – Wulfenbach’s brutal consolidation of power
+3. The Jägerkin Rebellion – A failed uprising that left scars across the Empire
+4. The Spark Civil War – Mad scientists turning cities into battlegrounds
+5. The Airship Armada Crisis – A rogue fleet held Europa hostage for a month
+6. The Sewer Wars – Underground factions fighting for control of the undercity
+
+===== Plot =====
+
+### 1. The Spark Ignites
+1. [MAD SCIENTIST] unveils [DANGEROUS INVENTION] at [PUBLIC EVENT], angering [POWERFUL FACTION]
+2. [SCOUNDREL] steals [MYSTERIOUS ARTIFACT] from [LOCATION], pursued by [UNLIKELY HERO]
+3. [EXILED NOBLE] returns to [HOMETOWN] seeking [VENGEANCE/REDEMPTION], but finds [SHOCKING CHANGE]
+4. [LAB ASSISTANT] accidentally activates [ANCIENT DEVICE], awakening [SLEEPING THREAT]
+5. [JÄGER] delivers a cryptic warning about [UPCOMING DISASTER] to [UNWILLING RECIPIENT]
+6. [CHARACTER] receives [MYSTERIOUS INVITATION] to [ISOLATED LOCATION], signed by [ENIGMATIC FIGURE]
+
+### 2. The Experiment Spirals
+1. [TRUSTED ALLY] reveals they've been working for [VILLAIN], sabotaging [CRUCIAL PLAN]
+2. [ESCAPED EXPERIMENT] rampages through [LOCATION], forcing [CHARACTERS] to work together
+3. [FACTION LEADER] declares [EXTREME MEASURE] to stop [THREAT], risking [COLLATERAL DAMAGE]
+4. [CHARACTER] discovers [SHOCKING SECRET] about [THEIR PAST/INVENTION/FAMILY], undermining [BELIEF]
+5. [SEEMINGLY MINOR ITEM] turns out to be [LEGENDARY ARTIFACT], making [CHARACTER] a target
+6. [NATURAL DISASTER] strikes, revealing [HIDDEN STRUCTURE/ENTRANCE] beneath [FAMILIAR PLACE]
+
+### 3. The Castle Shakes
+1. [VILLAIN] unleashes [DOOMSDAY WEAPON] at [LOCATION], forcing [CHARACTER] to [SACRIFICE]
+2. [TWO RIVAL FACTIONS] declare war over [MISUNDERSTANDING], with [CHARACTER] caught between
+3. [BELOVED LOCATION] is destroyed by [DISASTER], taking [IRREPLACEABLE THING] with it
+4. [CHARACTER] is infected with [TERRIBLE CONDITION] and must [FIND CURE/BETRAY OTHERS] to survive
+5. [SECRET SOCIETY] makes their move, revealing they've manipulated [EVERYTHING]
+6. [TIME ANOMALY] occurs, forcing [CHARACTERS] to relive [PAST TRAUMA] or face [ALTERNATE FUTURE]
+
+### 4. The Monster Emerges
+1. [CHARACTER] must choose between [PERSONAL GOAL] and [GREATER GOOD], sacrificing [SOMETHING DEAR]
+2. [HIDDEN VILLAIN] reveals themselves, having impersonated [TRUSTED FIGURE] all along
+3. [MAD SCIENCE DEVICE] malfunctions spectacularly, merging [TWO THINGS/PEOPLE] into [HORRIFIC HYBRID]
+4. [CHARACTER] challenges [VILLAIN] to [DUEL/SCIENTIFIC SHOWDOWN] at [DANGEROUS LOCATION]
+5. [SEALED EVIL] breaks free, forcing former enemies to [UNITE/PERFORM DESPERATE RITUAL]
+6. [CHARACTER] realizes the only way to win is to [EMBRACE THEIR OWN MADNESS], becoming [NEW THREAT]
+
+### 5. The Smoke Clears
+1. [VICTORIOUS CHARACTER] inherits [LEGACY/POSITION], but now faces [NEW RESPONSIBILITIES]
+2. [SURVIVING VILLAIN] escapes with [CRUCIAL COMPONENT], setting up [NEXT CONFLICT]
+3. [SAVED LOCATION] now views [CHARACTER] as [HERO/TYRANT], dividing public opinion
+4. [DEVASTATED AREA] begins [UNEXPECTED TRANSFORMATION], revealing [STRANGE NEW PROPERTIES]
+5. [CHARACTER] learns [BITTER LESSON], leaving behind [OLD LIFE] to pursue [NEW PURPOSE]
+6. [APPEARED DEAD CHARACTER] returns, now [CHANGED/ENHANCED/CORRUPTED] by [MYSTERIOUS FORCES]
+
+### 6. The Next Experiment
+1. [MYSTERIOUS STRANGER] arrives with news of [DISTANT THREAT], requesting [CHARACTER'S] help
+2. [RECOVERED ARTIFACT] begins [SHOWING SIGNS OF LIFE], whispering [DISTURBING PROMISES]
+3. [NEWSPAPER HEADLINE] reveals [SHOCKING EVENT] has occurred in [PREVIOUSLY SAFE LOCATION]
+4. [SECONDARY CHARACTER] unexpectedly inherits [POWERFUL RELIC], becoming [POTENTIAL ANTAGONIST]
+5. [RUMOR] spreads about [LOST CITY/TECHNOLOGY] being rediscovered, attracting [DANGEROUS INTERESTS]
+6. [CHARACTER] finds [CRYPTIC MESSAGE] hidden in [EVERYDAY OBJECT], hinting at [CONSPIRACY]

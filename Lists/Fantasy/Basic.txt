@@ -1,0 +1,655 @@
+====== Basic ======
+
+common Anonymised Generic DnD Races, themes, Monsters and Magic
+
+===== Roles =====
+
+### 1: The Frontline
+1. Stoic Plate-Clad Knight
+2. Frenzied Tribal Berserker
+3. Disciplined Phalanx Soldier
+4. Scarred Mercenary Veteran
+5. Unyielding Dwarven Defender
+6. Elegant Elven Bladedancer
+
+###  2: The Shadows
+1. Nimble Rooftop Thief
+2. Cold-Blooded Guild Assassin
+3. Sharpshooting Forest Ranger
+4. Charismatic Master Infiltrator
+5. Cunning Street Urchin
+6. Lethal Poison Alchemist
+
+###  3: The Arcane
+1. High Tower Archmage
+2. Wandering Hedge Wizard
+3. Chaotic Wild Sorcerer
+4. Forbidden Necromancy Student
+5. Precise Crystal Enchanter
+6. Eccentric Potion Brewer
+
+###  4: The Devout
+1. Zealous Sun Paladin
+2. Serene Temple Monk
+3. Humble Village Healer
+4. Stern Undead Hunter
+5. Cloistered Scriptural Scholar
+6. Fanatic Flagellant Penitent
+
+###  5: The Primal
+1. Reclusive Grove Druid
+2. Totemic Spirit Shaman
+3. Feral Shape Shifter
+4. Rugged Mountain Guide
+5. Primal Beast Master
+6. Ancient Elemental Speaker
+
+###  6: The Exotic
+1. Cursed Pact Warlock
+2. Travelling Bardic Minstrel
+3. Master Rune Smith
+4. Clockwork Gadget Tinker
+5. Blind Void Seer
+6. Draconic Blood Disciple
+
+===== Ties =====
+
+###  1: Blood and Kin
+1. Exiled Noble Scion
+2. Lost Twin Sibling
+3. Last Clan Survivor
+4. Estranged Parent's Debt
+5. Secret Royal Bastard
+6. Vengeful Orphaned Ward
+
+###  2: Martial Loyalty
+1. Former Squad Comrade
+2. Rescued War Captive
+3. Dishonoured Commander's Pupil
+4. Blood-Sworn Mercenary Brother
+5. Rival Duelist's Respect
+6. Shield-Brother's Life Debt
+
+###  3: Professional Ties
+1. Master's Unfinished Work
+2. Guild Apprentice Rivalry
+3. Shady Informant Contact
+4. Wealthy Merchant Patron
+5. Corrupt Official's Leverage
+6. Desperate Smuggler's Partner
+
+###  4: Romantic and Personal
+1. Forbidden Star-Crossed Lover
+2. Jilted Wedding Suitor
+3. Childhood Heartbreak Memory
+4. Unrequited Hero Worship
+5. Secretive Paramour Spy
+6. Lost Love's Trinket
+
+###  5: Magical and Occult
+1. Shared Vision Soul-Link
+2. Bound Familiar Spirit
+3. Accidental Demon Pact
+4. Reincarnated Enemy Echo
+5. Cursed Bloodline Anchor
+6. Arcane Mentor's Ghost
+
+###  6: Grudges and Debts
+1. Murderer's Marked Target
+2. Escaped Slave Hunter
+3. Swindled Banker's Bounty
+4. False Accuser's Victim
+5. Betrayed Partner's Wrath
+6. Gambling Kingpin's Marker
+
+===== Needs =====
+
+###  1: Wealth and Status
+1. Clear Crushing Debt
+2. Buy Family Estate
+3. Amass Hidden Hoard
+4. Fund Criminal Empire
+5. Secure Noble Title
+6. Control Trade Routes
+
+###  2: Power and Mastery
+1. Learn Forbidden Spells
+2. Slay Legendary Beast
+3. Command Great Army
+4. Master Ancient Technique
+5. Seize Local Throne
+6. Become Divine Avatar
+
+###  3: Justice and Retribution
+1. Avenge Fallen Kin
+2. Expose Corrupt Church
+3. Hunt Notorious Outlaw
+4. Topple Tyrant King
+5. Recover Stolen Heirloom
+6. Clear Slandered Name
+
+###  4: Discovery and Knowledge
+1. Map Uncharted Lands
+2. Find Lost City
+3. Decipher Elder Runes
+4. Prove Mad Theory
+5. Catalogue Rare Monsters
+6. Locate Eternal Fountain
+
+###  5: Duty and Faith
+1. Convert Heathen Tribes
+2. Protect Sacred Grove
+3. Fulfil Ancient Prophecy
+4. Restore Broken Order
+5. Build Great Temple
+6. Guard Holy Relic
+
+###  6: Survival and Freedom
+1. Escape Death Sentence
+2. Lift Dark Curse
+3. Find True Home
+4. Break Slave Chains
+5. Cure Wasting Sickness
+6. Outrun Shadowy Past
+
+===== Things =====
+
+###  1: Martial Steel
+1. Notched Bastard Sword
+2. Balanced Throwing Knife
+3. Heavy Iron Mace
+4. Recurve Yew Bow
+5. Serrated Bone Dagger
+6. Polished Steel Halberd
+
+###  2: Explorer's Kit
+1. Ever-Burning Copper Lantern
+2. Grappling Hook Rope
+3. Detailed Parchment Map
+4. Rusted Skeleton Key
+5. Sealed Glass Canteen
+6. Heavy Canvas Tent
+
+###  3: Arcane Curios
+1. Glowing Mana Crystal
+2. Leather-Bound Spell Tome
+3. Chipped Scrying Orb
+4. Ash-Wood Magic Wand
+5. Cracked Alchemical Retort
+6. Ancient Runed Staff
+
+###  4: Relics and MacGuffins
+1. Golden Dragon Egg
+2. Shattered Crown Shard
+3. Pulsing Demon Heart
+4. Sealed Prophecy Scroll
+5. Eternal Phoenix Feather
+6. Frozen Star Fragment
+
+###  5: Tools and Utility
+1. Finely Tooled Lockpicks
+2. Weighted Brass Compass
+3. Portable Iron Stove
+4. Sharp Woodcutter's Axe
+5. Sturdy Leather Backpack
+6. Weighted Fishing Net
+
+###  6: Trinkets and Props
+1. Tarnished Silver Locket
+2. Weighted Loaded Dice
+3. Faded Letter/Decree
+4. Blood-Stained Signet Ring
+5. Carved Wooden Totem
+6. String of Bone-Beads
+
+===== Places =====
+
+###  1: Civilised Hubs
+1. Bustling Trade Port
+2. Crowded Slum District
+3. Fortified Ducal Castle
+4. High Walled University
+5. Grand Cathedral Square
+6. Steamy Public Bathhouse
+
+###  2: Wilderness Landmarks
+1. Ancient Stone Circle
+2. Hidden Waterfall Basin
+3. Hollowed Giant Tree
+4. Jagged Lightning Ridge
+5. Deep Sulfur Springs
+6. Windswept Lonely Tor
+
+###  3: Subterranean Realms
+1. Abandoned Iron Mine
+2. Sunken Fungal Grotto
+3. Flooded Sewers Network
+4. Crystal-Lined Natural Cavern
+5. Buried Marble Tomb
+6. Deep Magma Forge
+
+###  4: Martial Strongholds
+1. Ruined Border Fort
+2. Hidden Forest Camp
+3. Clifftop Lookout Tower
+4. Palisaded Frontier Village
+5. Secret Mountain Hold
+6. Island Naval Bastion
+
+###  5: Arcane & Occult
+1. Crumbling Wizard Tower
+2. Shifting Mirage Oasis
+3. Defiled Woodland Altar
+4. Floating Earth Shard
+5. Cursed Manor House
+6. Glowing Ley-Line Hub
+
+###  6: Low-Life Hideouts
+1. Salt-Caked Smuggler Cove
+2. Grimy Dockside Tavern
+3. Rooftop Bandit Nest
+4. Desolate Waypost Inn
+5. Abandoned Lepers' Colony
+6. Remote Hermit Shack
+
+===== Foes =====
+
+###  1: Low-Life Scum
+1. Filthy Sewer Rat
+2. Desperate Alley Thug
+3. Scarred Bandit Outlaw
+4. Grimy Wharf Rat
+5. Cowardly Goblin Skulker
+6. Drunken Brawling Sailor
+
+###  2: Martial Infantry
+1. Disciplined Shield Sentry
+2. Plate-Clad Iron Guard
+3. Heavy Crossbow Sniper
+4. Mercenary Pike Soldier
+5. Elite Royal Guard
+6. Mounted Border Patrol
+
+###  3: Monstrous Humanoids
+1. Brutal Mountain Ogre
+2. Savage Orc Marauder
+3. Cunning Deep Troll
+4. Hulking Hill Giant
+5. Scaled Lizardfolk Warrior
+6. Fur-Clad Gnoll Hunter
+
+###  4: The Restless Dead
+1. Shuffling Rotting Zombie
+2. Clattering Bone Archer
+3. Heavy Grave Knight
+4. Spectral Ghostly Apparition
+5. Hissing Desert Mummy
+6. Shrieking Shadow Wraith
+
+###  5: Bestial Threats
+1. Mangy Dire Wolf
+2. Massive Forest Spider
+3. Leaping Cave Panther
+4. Venomed Pit Viper
+5. Aggressive Wild Boar
+6. Iron-Beaked Giant Eagle
+
+###  6: Constructed Malice
+1. Heavy Iron Golem
+2. Whirring Brass Sentinel
+3. Animated Sword Swarm
+4. Rugged Stone Guardian
+5. Clockwork Spying Beetle
+6. Runic Clay Protector
+
+===== Sides =====
+
+###  1: Imperial Might
+1. Expanding Iron Empire
+2. Rigid Solar Hegemony
+3. Decadent Marble Senate
+4. Disciplined Legion Garrison
+5. Golden Throne Loyalists
+6. High-Caste Bureaucrat Guild
+
+###  2: Underworld Webs
+1. Shadowy Assassin Collective
+2. Ruthless Smuggler Ring
+3. Grimy Thieves' Guild
+4. Back-Alley Loan Sharks
+5. Hidden Spy Network
+6. Corrupt Dockside Syndicate
+
+###  3: Sacred Orders
+1. Militant Inquisition Wing
+2. Silent Temple Monks
+3. Charitable Healing Order
+4. Radical Doomsday Cult
+5. Ancient Druidic Circle
+6. Strict Scriptural Priesthood
+
+###  4: Mercenary Bands
+1. Scarred Veteran Company
+2. Rowdy Free-Sailor Fleet
+3. Exotic Desert Raiders
+4. Elite Monster Hunters
+5. Dishonoured Knight Remnants
+6. Brutal Sellsword Pack
+
+###  5: Arcane Assemblies
+1. High Tower Council
+2. Secret Alchemy Society
+3. Renegade Hedge Covens
+4. Ancient Rune-Smith Guild
+5. Forbidden Necromancy Cabal
+6. Wandering Star-Gazer Sect
+
+###  6: Local Stakes
+1. Grimy Mining Collective
+2. Wealthy Merchant Cartel
+3. Desperate Peasant Rebels
+4. Isolated Frontier Settlement
+5. Proud Highland Clans
+6. Prosperous Trade League
+
+===== Twists =====
+
+###  1: Hidden Identities
+1. Long-Lost Royal Heir
+2. Secret Enemy Spy
+3. Target is Parent
+4. Ally is Shapeshifter
+5. Villain is Hero
+6. Victim is Mastermind
+
+###  2: Shifted Allegiances
+1. Patron Betrays Party
+2. Enemy Seeks Asylum
+3. Guild Sells Out
+4. Mentor Works Alone
+5. Faction Changes Leadership
+6. Lover is Assassin
+
+###  3: False Realities
+1. Map is Forged
+2. Prophecy was Misread
+3. Monster is Illusion
+4. Treasure is Cursed
+5. History was Fabricated
+6. Legend is Lie
+
+###  4: Magical Reversals
+1. Spell Backfires Horribly
+2. Relic Drains Life
+3. Curse is Blessing
+4. Mana Source Dying
+5. Portal Leads Elsewhere
+6. Ritual Requires Sacrifice
+
+###  5: Unexpected Stakes
+1. War Already Started
+2. Antidote is Poison
+3. Key is Living
+4. Goal is Trap
+5. Time is Looping
+6. World is Dying
+
+###  6: Moral Grey Areas
+1. Villain is Right
+2. Hero is Monster
+3. Peace is War
+4. Law is Crime
+5. Order is Slavery
+6. Chaos is Freedom
+
+===== Rides =====
+
+###  1: Common Beasts
+1. Shaggy Mountain Pony
+2. High-Strung Desert Stallion
+3. Stubborn Pack Mule
+4. Heavy Draft Horse
+5. Loyal Farm Donkey
+6. Fleet Messenger Mare
+
+###  2: Exotic Mounts
+1. Massive Armoured Elephant
+2. Sure-Footed Giant Ram
+3. Leaping Forest Elk
+4. Great Winged Griffon
+5. Scaled Desert Raptor
+6. Burrowing Giant Beetle
+
+###  3: Watercraft
+1. Low-Slung Canal Barge
+2. Sturdy Coastal Trawler
+3. Sleek Naval Frigate
+4. Heavy Merchant Galleon
+5. Quick River Skiff
+6. Oar-Powered War Longship
+
+###  4: Land Vehicles
+1. Ornate Noble Carriage
+2. Heavy Canvas Wagon
+3. Fast Armoured Chariot
+4. Grimy Coal Cart
+5. Mobile Siege Tower
+6. Simple Wooden Sled
+
+###  5: Arcane & Rare
+1. Floating Earth Disc
+2. Whirring Clockwork Spider
+3. Living Shadow Steed
+4. Glowing Mana Carpet
+5. Ghostly Spectral Galleon
+6. Bronze Mechanical Bull
+
+###  6: Makeshift Transport
+1. Rough Timber Raft
+2. Requisitioned Cattle Truck
+3. Hollowed Log Canoe
+4. Salvaged Junk Caravan
+5. Stolen Guard Patrol-Boat
+6. Linked Floating Barrels
+
+===== Folk =====
+
+###  1: The High-Born
+1. Ancient Sun-Blood Elves
+2. Stoic Marble-Throne Dwarves
+3. Imperial Human Nobles
+4. Silver-Tongued High Clerics
+5. Wealthy Merchant Princes
+6. Distant Star-Touched Elders
+
+###  2: The Common Folk
+1. Hardy Frontier Farmers
+2. Grimy City Labourers
+3. Stout Hillside Halflings
+4. Humble Village Crafters
+5. Robust Lowland Humans
+6. Diligent Mine Workers
+
+###  3: The Outcasts
+1. Scavenging Sewer Goblins
+2. Nomadic Waste Orcs
+3. Cursed Grey-Skin Lepers
+4. Disgraced Exiled Knights
+5. Scaled Marsh Dwellers
+6. Wandering Stateless Refugees
+
+###  4: The Martial Caste
+1. Disciplined Legion Soldiers
+2. Proud Highland Clansmen
+3. Professional Sellsword Companies
+4. Fierce Tribal Warriors
+5. Heavy-Armoured Oath Sworn
+6. Scarred Border Rangers
+
+###  5: The Arcane-Marked
+1. Tower-Bound Magic Scholars
+2. Wild-Blooded Sorcerer Kin
+3. Rune-Etched Stone Giants
+4. Shadow-Veil Night Stalkers
+5. Bound Elemental Hybrids
+6. Draconic Heritage Disciples
+
+###  6: The Underworld
+1. Shrewd Back-Alley Traders
+2. Nimble Street Urchins
+3. Ruthless Syndicate Enforcers
+4. Secretive Cultist Acolytes
+5. Smuggler Cove Pirates
+6. Greed-Driven Bounty Hunters
+
+===== Magic =====
+
+###  1: Combat Spells
+1. Searing Bolt (Fire)
+2. Jagged Ice Shard
+3. Crackling Chain Lightning
+4. Crushing Gravity Well
+5. Piercing Arcane Missile
+6. Choking Cloud (Acid)
+
+###  2: Defensive Arts
+1. Shimmering Kinetic Shield
+2. Iron Skin Infusion
+3. Instant Portal Blink
+4. Mirror Image Decoy
+5. Ward Against Undead
+6. Aura of Silence
+
+###  3: Utility Magic
+1. Ghostly Mage Hand
+2. Magical Light Orb
+3. Comprehend Ancient Tongues
+4. Water Walking Tread
+5. Objects Mending Touch
+6. Animal Vision Link
+
+###  4: Curses and Blights
+1. Wasting Flesh Rot
+2. Eternal Nightmare Sleep
+3. Leadened Limbs Weight
+4. Blindness of Spite
+5. Gold-Lust Heart Madness
+6. Tongues of Toad-Speech
+
+###  5: Divine Blessings
+1. Heroic Valor Surge
+2. Instant Wound Closure
+3. Radiant Shield Protection
+4. Guidance of Fate
+5. Breath of Life
+6. Purify Food/Water
+
+###  6: Geas and Artifacts
+1. Truth-Binding Blood Oath
+2. King-slaying Vorpal Blade
+3. Soul-Trapping Black Gem
+4. Never-Ending Feast Bowl
+5. Invisibility Shadow Cloak
+6. Quest-Bound Iron Shackle
+
+===== Vibes =====
+
+###  1: Weather and Atmosphere
+1. Choking Yellow Fog
+2. Bitter Iron Frost
+3. Oppressive Noon Heat
+4. Constant Drizzling Rain
+5. Howling Dust Storm
+6. Static-Charged Air
+
+###  2: Materials and Textures
+1. Pitted Wrought Iron
+2. Rough-Hewn Granite
+3. Oil-Stained Oak
+4. Scuffed Boar Leather
+5. Verdigris-Coated Brass
+6. Threadbare Velvet Tapestry
+
+###  3: Olfactory Details
+1. Reek of Ozone
+2. Damp Earthy Mould
+3. Acrid Wood Smoke
+4. Cloying Sweet Incense
+5. Stale Copper Blood
+6. Briny Sea Salt
+
+###  4: Auditory Flavour
+1. Distant Tollng Bell
+2. Rhythmic Drum Beats
+3. Low Humming Stones
+4. Screeching Iron Hinges
+5. Whispering Wind Echoes
+6. Clicking Clockwork Gears
+
+###  5: Visual Cues
+1. Flickering Tallow Candles
+2. Deep Shadow Pools
+3. Faded Chalk Symbols
+4. Drifting Ash Flakes
+5. Jagged Broken Glass
+6. Overgrown Ivy Veins
+
+###  6: Local Condition
+1. Grimy Soot Layers
+2. Polished Marble Sheen
+3. Rusted Chain Links
+4. Blood-Spattered Cobbles
+5. Ancient Dust Sheets
+6. Ornate Gold Leaf
+
+
+===== Plot =====
+
+###  1: The Hook (Initial Inciting Incidents)
+1. [FACTION] hires [HERO] to retrieve [OBJECT] from [LOCATION].
+2. [HERO] discovers [OBJECT] while exploring [LOCATION] near [NATION].
+3. [FOE] attacks [LOCATION], forcing [HERO] to flee with [BOND].
+4. [BOND] goes missing in [LOCATION] after seeking [NEED].
+5. [HERO] inherits [OBJECT] which carries a [MAGIC] curse.
+6. [NATION] issues bounty for [FOE] hiding in [LOCATION].
+
+###  2: The Journey (Rising Action and Travel)
+1. [HERO] must secure [MOUNT] to cross the [LOCATION].
+2. [HERO] navigates [LOCATION] but is ambushed by [FOE].
+3. [FACTION] blocks passage through [LOCATION] demanding [NEED].
+4. [BOND] falls ill with [MAGIC], requiring [OBJECT] to cure.
+5. [HERO] seeks guidance from [ROLE] residing in [LOCATION].
+6. [HERO] witnesses [AESTHETIC] signs of [FOE] destroying [LOCATION].
+
+###  3: The Complication (Midpoint and Twists)
+1. [HERO] discovers [BOND] is actually a [TWIST].
+2. [OBJECT] is revealed to be a [TWIST] in disguise.
+3. [FACTION] betrays [HERO] to side with [FOE].
+4. [HERO] is captured by [FOE] and loses [OBJECT].
+5. [LOCATION] is destroyed by [MAGIC] before [HERO] arrives.
+6. [HERO] must choose between [BOND] and their [NEED].
+
+###  4: The Preparation (Training and Planning)
+1. [HERO] recruits [ROLE] to help infiltrate [LOCATION].
+2. [ROLE] teaches [HERO] [MAGIC] to defeat [FOE].
+3. [HERO] forges [OBJECT] using [MATERIAL] found in [LOCATION].
+4. [HERO] strikes a deal with [FACTION] for [VEHICLE].
+5. [BOND] sacrifices [OBJECT] to grant [HERO] a [MAGIC].
+6. [HERO] scouts [LOCATION] noting [AESTHETIC] weaknesses in [FOE].
+
+###  5: The Confrontation (The Climax)
+1. [HERO] duels [FOE] atop the [LOCATION] during [AESTHETIC].
+2. [HERO] uses [MAGIC] to break the [TWIST] over [LOCATION].
+3. [FOE] attempts to activate [OBJECT] to destroy [NATION].
+4. [HERO] leads [FACTION] in a siege against [LOCATION].
+5. [BOND] turns against [FOE] at the critical moment.
+6. [HERO] must destroy [OBJECT] to stop the [FOE].
+
+###  6: The Resolution (Aftermath and Hooks)
+1. [HERO] returns [OBJECT] to [FACTION] and receives [NEED].
+2. [HERO] exiles themselves to [LOCATION] to guard [OBJECT].
+3. [NATION] celebrates [HERO] but [TWIST] remains hidden.
+4. [BOND] takes control of [FACTION] to restore [NATION].
+5. [HERO] buries [BOND] at [LOCATION] and swears [NEED].
+6. [FOE] escapes to [LOCATION], vowing a [TWIST] return.
+

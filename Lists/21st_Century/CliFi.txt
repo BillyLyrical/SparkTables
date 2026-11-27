@@ -1,0 +1,788 @@
+====== CliFi ======
+
+Plausible and Brutal Climate Fiction (Cli-Fi) centered around climate change and environmental degradation, set in the 21st Century. It aims to bring the urgency of climate issues to the forefront through storytelling, using plots that often revolve around disaster, survival, or activism.  dramatize urgent global issues in relatable terms. "American War" by Omar El Akkad;  "The Ministry for the Future" by Kim Stanley Robinson; "The Parable of the Sower" by Octavia E. Butler;  "The Water Knife" by Paolo Bacigalupi;   "The Deluge" by Stephen Markley; "The Water Will Come" by Jeff Goodell; "The Great Transition" by Nick Fuller Googins; "Odds Against Tomorrow" by Nathaniel Rich; "Bangkok Wakes to Rain" by Pitchaya Sudbanthad; "Road Out of Winter" by Alison Stine; "The New Wilderness" by Diane Cook; "Termination Shock" by Neal Stephenson;
+
+===== Roles =====
+
+### 1. The Displaced
+
+1. Climate Refugee
+2. Stateless Migrant
+3. Squatter Camp Medic
+4. Scavenger of Ruins
+5. Border Crosser
+6. "Wet-Foot" Survivor
+
+### 2. The Specialists
+
+1. Desalination Tech
+2. Soil Reclamation Expert
+3. Atmospheric Engineer
+4. Seed Vault Guardian
+5. Disaster Risk Actuary
+6. Hydro-Geologist
+
+### 3. The Enforcers
+
+1. Water Rights Bailiff
+2. Private Security Contractor
+3. Resource Guard
+4. Border Patrol Agent
+5. Supply Chain Warden
+6. Relocation Officer
+
+### 4. The Activists
+
+1. Eco-Saboteur
+2. Mutual Aid Organiser
+3. Underground Journalist
+4. Guerilla Re-Wilder
+5. Community Liaison
+6. Climate Litigator
+
+### 5. The Power-Brokers
+
+1. Carbon Credit Trader
+2. Ark-City Developer
+3. Logistics Coordinator
+4. Relief Aid Director
+5. Drought-Land Speculator
+6. Salvage Corp Executive
+
+### 6. The Fringe
+
+1. Doomsday Cultist
+2. Solar-Punk Tinkerer
+3. Dust-Bowl Nomad
+4. Feral Wilderness Guide
+5. Weather-Pattern Seer
+6. Off-Grid Chemist
+
+===== Ties =====
+
+### 1. Survival Bonds
+
+1. Shared Ration Card
+2. Life Debt Owed
+3. Last Of Kin
+4. Tent-City Neighbours
+5. Mutual Defence Pact
+6. Escape Route Partners
+
+### 2. Professional Ties
+
+1. Salvage Crew Veteran
+2. Supply Chain Contact
+3. Research Lab Rival
+4. Fixer-Client Liaison
+5. Relief Agency Colleague
+6. Outpost Shift-Mate
+
+### 3. Conflict & Tension
+
+1. Water Debt Debtor
+2. Political Ideologue Enemy
+3. Resource Scarcity Grudge
+4. Informant and Handlers
+5. Betrayed Cell Member
+6. Land Dispute Opponent
+
+### 4. Ideological Connections
+
+1. Underground Cell Leader
+2. Fellow Re-Wilder
+3. Mutual Aid Networker
+4. Climate Justice Activist
+5. Sectarian Believer
+6. Reluctant Reformer
+
+### 5. Past & Legacy
+
+1. Pre-Collapse Family
+2. Forgotten Childhood Friend
+3. Inherited Blood Feud
+4. Former Corporate Employee
+5. Abandoned Town Resident
+6. Displaced Community Elder
+
+### 6. Shifting Loyalties
+
+1. Black Market Partner
+2. Double-Agent Contact
+3. Bought Security Guard
+4. Desperate Bribe-Taker
+5. Mercenary Contract Bound
+6. Secret Route Guide
+
+===== Needs =====
+
+### 1. Desperate Needs
+
+1. Secure Clean Water
+2. Find Missing Kin
+3. Clear Debt Burden
+4. Obtain Valid Transit-Papers
+5. Reach Higher Ground
+6. Locate Stable Food-Source
+
+### 2. Duty & Responsibility
+
+1. Protect Vulnerable Community
+2. Repair Essential Infrastructure
+3. Deliver Vital Medical-Supplies
+4. Document Environmental Crimes
+5. Uphold Resource Laws
+6. Maintain Local Order
+
+### 3. Ideological Missions
+
+1. Sabotage Carbon Emitters
+2. Plant Native Forest
+3. Radicalise Local Workers
+4. Expose Corporate Malfeasance
+5. Preserve Genetic Diversity
+6. Build Sustainable Colony
+
+### 4. Personal Ambitions
+
+1. Gain Ark-City Entry
+2. Control Regional Supply-Lines
+3. Amass Black-Market Wealth
+4. Influence Local Policy
+5. Secure High-Ground Property
+6. Establish New Trade-Route
+
+### 5. Revenge & Justice
+
+1. Punish Water Profiteers
+2. Avenge Displaced Ancestors
+3. Reclaim Stolen Land
+4. Target Polluting Executives
+5. Topple Corrupt Officials
+6. Expose False Promises
+
+### 6. Survivalist Aspirations
+
+1. Fortify Off-Grid Sanctuary
+2. Master Primitive Skills
+3. Map Changing Coastlines
+4. Scavenge Ancient Tech
+5. Forge New Tribe
+6. Witness Final Thaw
+
+===== Catastrophes =====
+
+### 1. Hydrological Collapse
+
+1. Megadrought Desiccation
+2. Transboundary Water War
+3. Aquifer Salinisation
+4. Glacial Melt Flood
+5. Perennial River Failure
+6. Monsoon Pattern Shift
+
+### 2. Atmospheric Extremes
+
+1. Wet-Bulb Heat Event
+2. Category 6 Super-Storm
+3. Atmospheric River Deluge
+4. Permanent Smoke Season
+5. Jet Stream Stagnation
+6. Polar Vortex Disruption
+
+### 3. Ecological Breakdown
+
+1. Marine Heatwave Anoxia
+2. Pollinator Population Crash
+3. Tundra Methane Release
+4. Rainforest Savannah Transition
+5. Invasive Species Surge
+6. Coral Bleaching Extinction
+
+### 4. Agricultural Failure
+
+1. Global Breadbasket Failure
+2. Phosphorus Supply Depletion
+3. Novel Cereal Blight
+4. Topsoil Erosion Crisis
+5. Livestock Heat Mass-Die-Off
+6. Genetic Monoculture Collapse
+
+### 5. Sociopolitical Fracture
+
+1. Mass Climate Migration
+2. Resource Nationalisation
+3. Coastal Megacity Abandonment
+4. Supply Chain De-Globalisation
+5. Failed State Collapse
+6. Green Authoritarian Rise
+
+### 6. Technogenic Fallout
+
+1. Geo-Engineering Side-Effects
+2. Power Grid Overload
+3. Nuclear Waste Inundation
+4. Satellite Debris Cascade
+5. Deep-Sea Mining Leak
+6. Permafrost Pathogen Release
+
+===== Things =====
+
+### 1. Survival Tech
+
+1. Portable Solar Still
+2. Personal Respirator Mask
+3. Emergency Desalination Kit
+4. Hand-Crank Radio
+5. High-Calorie Ration Brick
+6. Thermal Cooling Vest
+
+### 2. Digital & Data
+
+1. Offline Map Tablet
+2. Encrypted Satellite Phone
+3. Seed Vault Key-Card
+4. Legacy Hard-Drive Array
+5. Drone Surveillance Link
+6. Climate Model Prototype
+
+### 3. Gear & Weapons
+
+1. Modified Flare Gun
+2. Pneumatic Bolt-Driver
+3. Industrial Bolt Cutters
+4. Machete with Saw-Back
+5. Riot Control Shield
+6. High-Pressure Water Cannon
+
+### 4. Natural Assets
+
+1. Heirloom Seed Packet
+2. Pure Water Sample
+3. Fertile Topsoil Jar
+4. Endangered Species Specimen
+5. Medicinal Forest Bark
+6. Rare Pollinator Larvae
+
+### 5. Scavenged Relics
+
+1. Pre-Collapse Paper Map
+2. Working Internal-Combustion Engine
+3. Luxury Brand Watch
+4. Analog Film Camera
+5. Antique Brass Compass
+6. Vintage Medical Textbook
+
+### 6. Power & Resource
+
+1. Hydrogen Fuel Cell
+2. Graphene Battery Pack
+3. Siphon Pump Kit
+4. Micro-Hydro Turbine
+5. Foldable Solar Panel
+6. Universal Tool Set
+
+===== Places =====
+
+### 1. Urban Decay
+
+1. Flooded Subway Tunnel
+2. Luxury High-rise Squat
+3. Abandoned Shopping Mall
+4. Rooftop Shanty Town
+5. Decaying Multi-storey Carpark
+6. Repurposed Shipping Container
+
+### 2. Industrial Scars
+
+1. Disused Oil Rig
+2. Hollowed Cooling Tower
+3. Rusty Grain Silo
+4. Automated Factory Floor
+5. Decommissioned Open-cast Mine
+6. Salvage Yard Fortress
+
+### 3. Coastal Shifts
+
+1. Half-submerged Boardwalk
+2. Stilted Fishing Village
+3. Beached Cargo Ship
+4. Mangrove Root Camp
+5. Dredged Sandbank Outpost
+6. Concrete Sea-wall Gallery
+
+### 4. Rural Frontiers
+
+1. Hydroponic Barn Cellar
+2. Off-grid Earth-ship
+3. Fortified Hilltop Farm
+4. Dry Creek-bed Trench
+5. High-altitude Fire Lookout
+6. Abandoned Orchard Grove
+
+### 5. High-Tech Enclaves
+
+1. Corporate Bio-dome
+2. Geothermal Power Hub
+3. Hardened Data Centre
+4. Gated Luxury Arcology
+5. Research Station Bunker
+6. Satellite Ground Station
+
+### 6. Harsh Wilderness
+
+1. Deep Limestone Cave
+2. Scorched Forest Clearing
+3. Salt Flat Nomad-tent
+4. Canyonside Rock Shelter
+5. Dust-storm Cellar
+6. Glacial Moraine Base
+
+===== Foes =====
+
+### 1. Corporate Enforcers
+
+1. Extraction Site Guard
+2. Logistics Asset Protector
+3. Debt Collection Bailiff
+4. Armoured Transport Pilot
+5. Executive Bodyguard Unit
+6. Bio-Dome Security Detail
+
+### 2. State & Paramilitary
+
+1. Border Exclusion Soldier
+2. Resource Rationing Police
+3. Riot Suppression Squad
+4. National Guard Deserter
+5. Mandatory Relocation Officer
+6. Military Drone Operator
+
+### 3. Desperate Survivors
+
+1. Highway Bridge Bandit
+2. Scavenger Pack Hunter
+3. Squatter Camp Enforcer
+4. Siphon-Pipe Thief
+5. Desperate Raid Party
+6. Waterfront Protection Racket
+
+### 4. Ideological Hostiles
+
+1. Militant Eco-Terrorist
+2. Doomsday Cult Zealot
+3. Anti-Migrant Vigilante
+4. Sabotage Cell Member
+5. Radical Re-Wilder
+6. Survivalist Militia Rifleman
+
+### 5. Automated Threats
+
+1. Solar-Powered Sentry Bot
+2. Agricultural Drone Swarm
+3. Perimeter Pulse-Turret
+4. Remote Surveillance Crawler
+5. Autonomous Salvage Mech
+6. Facial Recognition Hub
+
+### 6. Environmental Dangers
+
+1. Feral Guard Dog
+2. Invasive Predator Pack
+3. Desperation-Driven Crowd
+4. Infected Vector Swarm
+5. Starving Apex Predator
+6. Toxic-Waste Scavenger
+
+===== Sides =====
+
+### 1. Corporate Entities
+
+1. Global Water Consortium
+2. Helius Energy Conglomerate
+3. Agribank Asset Protection
+4. Terra-Form Solutions Inc
+5. Arca-Life Insurance Group
+6. Orbital Logistics Network
+
+### 2. Governmental Rump-States
+
+1. Coastal Exclusion Authority
+2. Federal Resource Command
+3. Inland Relocation Bureau
+4. Northern Border Guard
+5. Emergency Response Council
+6. Sovereign Debt Union
+
+### 3. Radical Insurgents
+
+1. The Deep-Green Front
+2. Methane Release Cell
+3. Sea-Level Justice Army
+4. Carbon Debt Guerrillas
+5. Total De-Growth Movement
+6. Soil Liberation Front
+
+### 4. Community & Mutual Aid
+
+1. Watershed Protection Collective
+2. Neighbourhood Defense Network
+3. The Seed-Saver Cooperative
+4. Free-Clinic Caravan
+5. Rooftop Farming Syndicate
+6. Modular Housing Guild
+
+### 5. Shadow Organizations
+
+1. The Black-Market Pipeline
+2. Synthetic Fuel Cartel
+3. Data-Haven Cryptographers
+4. Human Trafficking Ring
+5. The Actuary Cabal
+6. Legacy Knowledge Society
+
+### 6. Fringe Societies
+
+1. Solar-Cycle Monk Order
+2. Dust-Storm Nomad Clan
+3. Stilt-City Trade Union
+4. Re-Wilded Forest Tribe
+5. The Final-Generation Cult
+6. Off-Grid Tech Hermits
+
+===== Twists =====
+
+### 1. Environmental Revelations
+
+1. The Tipping Point Passed
+2. Forecast Data Was Faked
+3. Natural Recovery Is Starting
+4. Local Pollution Was Intentional
+5. Hidden Clean Water Source
+6. The Storm Won't End
+
+### 2. Betrayals & Secrets
+
+1. Ally Is Corporate Mole
+2. Leader Is Climate Denier
+3. Hero Is Secret Polluter
+4. Sanctuary Is A Trap
+5. The Ransom Was Paid
+6. False Flag Eco-Attack
+
+### 3. Structural Shocks
+
+1. Central Government Has Collapsed
+2. Currency Is Now Worthless
+3. Communication Grid Goes Dark
+4. Border Is Suddenly Closed
+5. Military Switches Sides
+6. Rationing Is Permanent
+
+### 4. Technical Failures
+
+1. Geo-Engineering Project Fails
+2. Seed Vault Is Compromised
+3. The "Cure" Is Toxic
+4. Ark-City Air-Locks Fail
+5. Battery Reserve Is Dead
+6. Maps Are Factually Wrong
+
+### 5. Hidden Motives
+
+1. Disaster Was Profitable Scheme
+2. Relief Aid Is Poisoned
+3. Mission Was A Diversion
+4. Target Was Already Destroyed
+5. The Enemy Is Family
+6. Survival Requires Extreme Sacrifice
+
+### 6. Shifting Realities
+
+1. The Evacuation Never Happened
+2. New Pandemic Is Spreading
+3. Rescue Team Isn't Human
+4. Conflict Was Staged Theatre
+5. The Resource Is Finite
+6. No One Is Coming
+
+===== Rides =====
+
+### 1. Waterborne Survival
+
+1. Solar-Powered Trimaran
+2. Armoured Swamp Airboat
+3. Salvaged Coastal Trawler
+4. Inflatable Rigid-Hull Raider
+5. Deep-Sea Research Submersible
+6. Stilt-Walking Amphibious Rig
+
+### 2. Overland Scavengers
+
+1. Bio-Diesel Flatbed Truck
+2. Solar-Charged Electric Cycle
+3. Sand-Tyre Dune Buggy
+4. Repurposed Rail-Car Hand-Crank
+5. Hydrogen-Cell Utility Van
+6. Armoured Resource Transporter
+
+### 3. Aerial Observation
+
+1. Fixed-Wing Surveillance Drone
+2. Thermal-Lift Cargo Glider
+3. High-Altitude Weather Balloon
+4. Solar-Electric Light Aircraft
+5. Tethered Observation Blimp
+6. Salvaged Courier Helicopter
+
+### 4. Working Animals
+
+1. Hardy Salt-Marsh Pony
+2. Pack-Bactrian Desert Camel
+3. Drought-Resistant Draft Ox
+4. Trained Messenger Falcon
+5. Feral-Breed Guard Dog
+6. Mountain-bred Sure-footed Mule
+
+### 5. Improvised Transport
+
+1. Magnetic-Track Service Cart
+2. Heavy-Duty Cargo Tricycle
+3. Sail-Augmented Land Yacht
+4. Reinforced Sewer Kayak
+5. Human-Powered Rickshaw Crane
+6. Flat-Bottomed Punting Barge
+
+### 6. High-Tech Enclave
+
+1. Mag-Lev Executive Shuttle
+2. Autonomous Logistics Crawler
+3. Sealed Environment Rover
+4. Stealth Electric Quad
+5. Heavy-Lift Transport VTOL
+6. Rapid-Response Security Interceptor
+
+===== Politics =====
+
+### 1. Hardline Geopolitics
+
+1. Resource Isolationism Policy
+2. Mandatory Carbon Rationing
+3. Strategic Managed Retreat
+4. Border Militarisation Doctrine
+5. Sovereign Debt Forgiveness
+6. Deep-Sea Territory Claims
+
+### 2. Radical Philosophies
+
+1. Neo-Luddite Tech Rejection
+2. Anti-Natalist Extinction Ethics
+3. Gaia-Centric Legal Personhood
+4. Accelerationist Collapse Theory
+5. Digital Afterlife Preservation
+6. Communal Deep-Ecology Faith
+
+### 3. Social Movements
+
+1. Right To Repair Resistance
+2. The Great De-Growth
+3. Urban Re-Wilding Initiative
+4. Debt-Strike Solidarity Front
+5. Open-Source Seed Sharing
+6. Universal Basic Rationing
+
+### 4. Survivalist Fashions
+
+1. Respirator-Chic Face Wear
+2. Up-cycled Polyethylene Ponchos
+3. Solar-Thread Smart Fabrics
+4. Modular Utility-Belt Aesthetic
+5. Bio-Hazard Patchwork Denim
+6. Synthetic Kelp-Fibre Knits
+
+### 5. Sinister Plots
+
+1. False-Flag Storm Seeding
+2. Artificial Famine Engineering
+3. Luxury-Bunker Genetic Purge
+4. Corporate Water-Table Poisoning
+5. Forced Labour Reclamation
+6. Deep-State Climate Denial
+
+### 6. Cultural Trends
+
+1. Pre-Collapse Nostalgia Parties
+2. Digital Mapping Of Ruins
+3. Guerilla Vertical Gardening
+4. Extreme Scarcity Cooking
+5. Nomadic Storytelling Circles
+6. Low-Bandwidth Data Swapping
+
+===== Vibes =====
+
+### 1. Sensory Decay
+
+1. Warm Metallic Tap-Water
+2. Permanent Dust-Coated Glass
+3. Smog-Filtered Orange Sunlight
+4. Humid Salt-Air Corrosion
+5. Acrid Plastic-Fire Scent
+6. Distant Low-Frequency Drone
+
+### 2. Physical Textures
+
+1. Rough Corrugated Iron
+2. Sun-Bleached Grey Timber
+3. Cracked Dry-Earth Pavements
+4. Slick Oil-Shedding Synthetic
+5. Pitted Salt-Eaten Concrete
+6. Gritty Sand-Blasted Surfaces
+
+### 3. Telling Details
+
+1. Faded Pre-Collapse Billboards
+2. Taped-Up Respirator Filters
+3. Stained Reusable Ration-Tins
+4. Improvised Plastic Window-Seals
+5. Hand-Drawn Tide-Line Markers
+6. Visible Heat-Haze Distortion
+
+### 4. Salvage Aesthetic
+
+1. Patchwork Rubber-Tyre Soles
+2. Braided Copper-Wire Jewellery
+3. Mismatched Solar-Panel Arrays
+4. Welded Scrap-Metal Shutters
+5. Scavenged Billboard-Vinyl Tarps
+6. Plastic-Bottle Vertical Gardens
+
+### 5. Tech Realism
+
+1. Flicker-Prone LED Strips
+2. Exposed Ribbon-Cable Repairs
+3. Battery-Level Warning Alarms
+4. Low-Resolution Monochrome Screens
+5. Whirring Cooling-Fan Exhausts
+6. Heavy Manual-Override Levers
+
+### 6. Nature’s Resilience
+
+1. Concrete-Cracking Weed Growth
+2. Algae-Choked Water Tanks
+3. Stunted Salt-Tolerant Vines
+4. Invasive Insect-Swarm Hum
+5. Moss-Covered Ruined Bricks
+6. Scrawny Urban-Scavenger Birds
+
+===== Events =====
+
+### 1. Global Political Shocks
+
+1. G20 Climate Accord Dissolves
+2. UN Declares Permanent Emergency
+3. First Climate-Refugee State Recognized
+4. Global Carbon Tax Imposed
+5. Maritime Trade Routes Redrawn
+6. International Seed Treaty Broken
+
+### 2. Armed Conflicts
+
+1. Nile Basin Water War
+2. Arctic Sovereignty Border Skirmish
+3. Resource-Rich State Civil War
+4. Hydro-Electric Dam Sabotage Campaign
+5. Coastal Enclave Siege Operation
+6. Lithium Mine Insurgent Strike
+
+### 3. Environmental Milestones
+
+1. Last Alpine Glacier Melts
+2. Amazon Rainforest Die-Back Confirmed
+3. Year-Round Arctic Sea-Ice Ends
+4. Global Average Temp +2C
+5. Sixth Mass Extinction Peak
+6. Ocean Current Stagnation Detected
+
+### 4. Technogenic Disasters
+
+1. Geo-Engineering Aerosol Shield Failure
+2. Trans-Continental Grid Blackout
+3. Automated Irrigation System Hack
+4. Nuclear Plant Coastal Inundation
+5. Satellite Debris Shuts Down GPS
+6. Genetic Bio-Pesticide Mutation Spreads
+
+### 5. Social & Mass Movements
+
+1. The Great Coastal Exodus
+2. Global Debt Strike Commences
+3. Mandatory Urban Relocation Edict
+4. Mega-City Rationing Riots Erupt
+5. Stateless Digital-Canton Declaration
+6. Viral "Back-to-Dirt" Religious Revival
+
+### 6. Health & Agriculture
+
+1. Pollinator Collapse Causes Famine
+2. Ancient Permafrost Pathogen Outbreak
+3. Global Wheat Rust Epidemic
+4. Synthetic Protein Supply Contaminated
+5. Heat-Wave Mass Casualty Incident
+6. Water-Borne Cholera Surge Resurgence
+
+===== Plot =====
+
+### 1. The Onset (Inciting Incidents)
+
+1. [PROTAGONIST] discovers [RESOURCE] is contaminated by [FACTION].
+2. [AUTHORITY] issues [EDICT] forcing [PROTAGONIST] to flee [LOCATION].
+3. [EXTREME WEATHER] destroys [ASSET], leaving [PROTAGONIST] desperate for [NEED].
+4. [CONTACT] reveals [SECRET DATA] regarding the imminent failure of [INFRASTRUCTURE].
+5. [PROTAGONIST] witnesses [FOE] seizing [MACGUFFIN] from [VULNERABLE GROUP].
+6. [COMMUNITY] is blindsided by [DISASTER], separating [PROTAGONIST] from [BOND].
+
+### 2. The Journey (Rising Action)
+
+1. [PROTAGONIST] must navigate [DANGEROUS TERRAIN] to reach [SANCTUARY].
+2. [PROTAGONIST] strikes [BARGAIN] with [SHADY FACTION] to obtain [TRANSPORT].
+3. [PROTAGONIST] is hunted across [RUINED LOCATION] by [OPPONENT] for [REASON].
+4. [PROTAGONIST] helps [BOND] survive [HEALTH CRISIS] using [IMPROVISED TOOL].
+5. [PROTAGONIST] infiltrates [ENCLAVE] to recover [KEY DATA] about [PLOTTED DISASTER].
+6. [PROTAGONIST] joins forces with [RIVAL] to bypass [BLOCKADE] at [BORDER].
+
+### 3. The Complication (Midpoint Twists)
+
+1. [PROTAGONIST] learns [SANCTUARY] has already been compromised by [THREAT].
+2. [TRUSTED ALLY] reveals they are actually [FACTION] mole seeking [MACGUFFIN].
+3. [PROTAGONIST] discovers [PLOT TWIST] proving [DISASTER] was intentionally engineered.
+4. [CRITICAL GEAR] fails at [LOCATION], forcing a choice between [BOND] and [MISSION].
+5. [PROTAGONIST] is captured by [OPPONENT] and offered [TEMPTING BRIBE] to defect.
+6. [RESOURCE] scarcity forces [PROTAGONIST] to betray [PHILOSOPHY] to stay alive.
+
+### 4. The Struggle (The Low Point)
+
+1. [PROTAGONIST] loses [BOND] during a failed raid on [STRONGHOLD].
+2. [FACTION] enacts [SCORCHED EARTH POLICY], destroying [PROTAGONIST]'s home base.
+3. [PROTAGONIST] is stranded in [HARSH WILDERNESS] with no [RESOURCE].
+4. [AUTHORITY] frames [PROTAGONIST] for [CRIME], turning [COMMUNITY] against them.
+5. [PROTAGONIST] watches as [FOE] successfully activates [SINISTER PLOT].
+6. [PROTAGONIST] sustains [PHYSICAL INJURY] that makes reaching [GOAL] nearly impossible.
+
+### 5. The Climax (Final Confrontation)
+
+1. [PROTAGONIST] leads [DESPERATE RAID] against [STRONGHOLD] to stop [PLOT].
+2. [PROTAGONIST] confronts [OPPONENT] amidst a [MAJOR DISASTER] at [LOCATION].
+3. [PROTAGONIST] must choose whether to save [BOND] or release [SECRET DATA].
+4. [PROTAGONIST] sabotages [TECHNOGENIC ASSET] to prevent [ECOLOGICAL CATASTROPHE].
+5. [PROTAGONIST] duels [FOE] for control of the last remaining [RESOURCE].
+6. [PROTAGONIST] rallies [FACTION] to defend [SANCTUARY] against [DRONE SWARM].
+
+### 6. The Resolution (Aftermath)
+
+1. [PROTAGONIST] establishes [NEW SETTLEMENT] in the ruins of [LOCATION].
+2. [PROTAGONIST] delivers [MACGUFFIN] to [FACTION], securing [UNCERTAIN FUTURE].
+3. [PROTAGONIST] retreats to [OFF-GRID HIDEOUT] to mourn [BOND] and wait out [STORM].
+4. [SECRET DATA] is broadcasted, triggering [GLOBAL MOVEMENT] against [FACTION].
+5. [PROTAGONIST] watches [ENVIRONMENTAL RECOVERY] begin as [FOE] is brought to justice.
+6. [PROTAGONIST] becomes a [ROLE] to guide the next generation through [THE THAW].
+

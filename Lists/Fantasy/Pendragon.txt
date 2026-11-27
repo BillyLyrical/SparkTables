@@ -1,0 +1,655 @@
+====== Pendragon ======
+
+Pendragon RPG
+
+===== Roles =====
+
+### 1. The Noble Court
+1. Knight-Errant
+2. Courtly Bard
+3. Royal Advisor
+4. Noble Heir
+5. Diplomatic Envoy
+6. Chivalric Champion
+
+### 2. The Martial Orders
+1. Templar Knight
+2. Mercenary Captain
+3. Armored Sentinel
+4. Duelist
+5. Beastmaster (of Warhounds/Hawks)
+6. Siege Engineer
+
+### 3. The Arcane & Mystic
+1. Hermit Sage
+2. Rune-Carver
+3. Astrologer-Seer
+4. Alchemist
+5. Spirit Medium
+6. Cursed Bloodline Scion
+
+### 4. The Wilderness & Outlaws
+1. Forest Warden
+2. Bandit King/Queen
+3. Beast-Tamer
+4. Survivalist Hermit
+5. Poacher-Turned-Hero
+6. Fey-Touched Wanderer
+
+### 5.  The Faithful & Zealous
+1. Pilgrim Priest
+2. Flagellant Prophet
+3. Relic Hunter
+4. Temple Guardian
+5. Heretic Witchfinder
+6. Mendicant Friar/Nun
+
+### 6. The Shadows & Underworld
+1. Master Thief
+2. Spy for the Crown
+3. Assassin with a Code
+4. Black Market Fence
+5. Smuggler
+6. Underground Rebel Leader
+
+===== Ties =====
+
+### 1. Familial Ties
+1. Parent (loving)
+2. Sibling (rivalrous)
+3. Child (devoted)
+4. Extended Family (distant but loyal)
+5. Adopted Kin (grateful)
+6. Black Sheep (estranged)
+
+### 2. Feudal & Social Bonds
+1. Liege Lord – respected
+2. Vassal (dutiful)
+3. Knightly Comrade (trusted)
+4. Noble Rival (envied)
+5. Commoner Ally (sympathetic)
+6. Outcast Patron (secretly supported)
+
+### 3. Romantic & Personal Ties
+1. Beloved (passionate)
+2. Former Lover (regretful)
+3. Arranged Marriage (strained)
+4. Secret Admirer (unspoken)
+5. Forbidden Love (tormented)
+6. Betrayed Partner (vengeful)
+
+### 4.  Spiritual & Mythic Bonds
+1. Divine Patron (blessed)
+2. ncestral Spirit (guided)
+3. Druid Mentor (wise)
+4. Oathbound Ally (fate-tied)
+5. Cursed Foe (doomed)
+6. Pagan Convert (conflicted)
+
+### 5. Conflict & Rivalry
+1. Sworn Enemy (hated)
+2. Former Friend (betrayer)
+3. Ambiguous Adversary (respected foe)
+4. Bandit King (feared)
+5. Political Rival (scheming)
+6. Honor-Duel Opponent (grudgingly admired)
+
+### 6. Adventure & Fellowship
+1. Quest Companion (loyal)
+2. Wounded Ally (protected)
+3. Mercenary Hireling (greedy but reliable)
+4. Mysterious Stranger (fatefully bound)
+5. Fallen Comrade (avenged)
+6. Hidden Benefactor (unknowingly aided)
+
+===== Needs =====
+
+
+### 1. Wealth & Prosperity
+1. Amass a legendary treasure hoard
+2. Secure lucrative trade routes
+3. Own the finest estate in the land
+4. Sponsor a grand tournament or feast
+5. Recover a lost family fortune
+6. Eliminate a financial rival
+
+### 2. Honor & Glory
+1. Win a famed tournament or duel
+2. Earn a place in royal chronicles
+3. Become a knight of unmatched renown
+4. Defend your liege in a critical battle
+5. Slay a monstrous beast terrorizing the land
+6. Forge a legendary weapon or artifact
+
+### 3. Love & Legacy
+1. Win the heart of a noble spouse
+2. Produce a worthy heir
+3. Restore a disgraced family name
+4. Protect a loved one from peril
+5. Reunite with a lost kin or lover
+6. Secure a marriage alliance for political gain
+
+### 4. Faith & Duty
+1. Convert a region to your faith
+2. Build a grand church or shrine
+3. Embark on a holy pilgrimage
+4. Destroy a heretical cult
+5. Recover a sacred relic
+6. Fulfill a divine prophecy
+
+### 5. Revenge & Justice
+1. Avenge a fallen comrade or family member
+2. Bring a corrupt noble to justice
+3. Expose a hidden traitor
+4. Settle a blood feud with an enemy house
+5. Clear your name of false accusations
+6. Punish those who betrayed your trust
+
+### 6. Power & Dominion
+1. Claim a noble title or lordship
+2. Build or conquer a stronghold
+3. Gain the favor of a powerful liege
+4. Overthrow a rival or usurper
+5. Unite fractured lands under your rule
+6. Establish a lasting dynasty
+
+===== Things =====
+
+### 1. Mystical Artifacts
+1. Cracked Crystal Ball (whispers lies)
+2. Bloodstained Ritual Dagger
+3. Fading Scroll of Unknown Tongue
+4. Silver Amulet (always cold to touch)
+5. Petrified Raven’s Claw
+6. Hollowed-Out Skull (glows in moonlight)
+
+### 2. Weapons of Renown
+1. Notched Longsword (Goblinbane)
+2. Blackwood Bow (no string)
+3. Axe with Runic Scratches
+4. Spear Tipped with Beast’s Fang
+5. Mace of a Fallen Knight
+6. Dagger That Never Rusts
+
+### 3. Suspicious Trinkets
+1. Dice That Roll Only 1s or 6s
+2. Coin with a Face You Recognize
+3. Empty Flask (smells of memories)
+4. Key That Fits No Lock
+5. Map Leading to Nowhere
+6. Ring That Tightens When You Lie
+
+### 4. Camp & Tavern Fare
+1. Moldy Hardtack (fights back)
+2. Flask of Dwarven Firewater
+3. Stolen Noble’s Signet Ring
+4. Minstrel’s Broken Lute
+5. Bundle of Bloodstained Letters
+6. Lucky Rabbit’s Foot (not a rabbit’s)
+
+### 5. Ominous MacGuffins
+1. Unopened Letter from the King
+2. Black Iron Crown (too small for humans)
+3. Jar of Pickled Shadows
+4. Bone Whistle (summons something)
+5. Hourglass That Flows Backward
+6. A Child’s Drawing of Your Death
+
+### 6. Common Adventuring Gear
+1. Rope (50 ft, hemp)
+2. Torch (oil-soaked, burns 1 hour)
+3. Waterskin (leather, 1-day supply)
+4. Lockpicks (crude iron set)
+5. Grappling Hook (rusted but sturdy)
+6. Bedroll (stained with old ale)
+
+===== Places =====
+
+### 1. Strongholds of Lords & Knights
+1. Border Keep – A crumbling fort held by a paranoid castellan who sees traitors everywhere
+2. Island Castle – Accessible only at low tide; its lord collects exotic beasts in flooded dungeons
+3. Thornbound Manor – A reclusive noble’s home, wrapped in briars that bleed when cut
+4. Oathbreaker’s Holdfast – Its banners are torn, its wells poisoned, its name struck from chronicles
+5. The Sentinel’s Tower – A lone knight guards an empty vault, insisting his duty is not yet done
+6. Bridge Fortress – Controls a river crossing; its tollmaster demands secrets, not coin
+
+### 2. Hideouts of the Unseen
+1. Beggar-King’s Warren – A maze of tunnels beneath the city, ruled by a blind prophet
+2. Smugglers’ Cove – Accessible only at moonless high tide; casks of wine bear foreign sigils
+3. Heretic’s Printing Cellar – Illegal presses churn out pamphlets defying the Church
+4. Highwayman’s Oak – A hollow tree where stolen goods are hung like pagan offerings
+5. Leper’s Colony – A charitable lord’s excuse to hide prisoners
+6. Witch’s Floating Hut – Lodged in reeds, it moves when no one watches
+
+### 3. Sacred & Cursed Grounds
+1. Stone of Unspoken Vows – Lovers’ promises carved here come true… twistedly
+2. Graveyard of Fallen Swords – Blades thrust into earth hum in the wind
+3. The Ash Grove – Trees grow from pyres; voices whisper from their bark
+4. Fountain of St. Eadric – Heals wounds but steals memories of joy
+5. Cromlech of the Hungry Moon – Sacrifices left here vanish by dawn
+6. Chapel of the Unburied – Corpses sit upright in pews, waiting for Judgment Day
+
+### 4. Taverns & Waystations
+1. The Laughing Gallows – A hanged man’s skeleton still dangles over the hearth
+2. The Pilgrim’s Respite – Free ale for those who tell a true story of miracles
+3. The Devil’s Dice – Gamers bet years of their life; some leave as strangers
+4. The Grinning Cat – A brothel where masks are never removed
+5. The Broken Helm – Veterans drink here; brawls end at the toll of a bell
+6. The Ferryman’s Rest – Built on a burial mound; the cellar door has no handle
+
+### 5. Wilderness Perils
+1. The Weeping Crag – A cliff face that bleeds red moss; climbing it brings visions
+2. Giant’s Hearth – A cavern with a cold firepit and bones too large to name
+3. The Sinking Road – Travelers swear the path shifts, leaving no footprints
+4. Fey Crossing – A ford where reflections show your face aged or childlike
+5. The Beast’s Den – A cave littered with armor shards; something sings inside
+6. Witchfog Hollow – Mist hangs even at noon, and lanterns burn blue
+
+### 6. Ruins of Forgotten Glory
+1. Collapsed Watchtower – A lone stone spire, stairs crumbling, haunted by the ghost of a sentry who never left his post
+2. Drowned Chapel – Half-submerged in a bog, its altar glints with a cursed silver chalice
+3. Shattered Longhall – Only the hearth remains intact, where a spectral feast replays nightly
+4. Pillaged Barrow – Open graves reveal bones… and something else moving in the dark
+5. Overgrown Elf-Circle – Mushrooms grow in perfect rings; trespassers hear laughter at dusk
+6. Blackened Foundry – The furnace still burns with no fuel, and tools lie warm as if just dropped
+
+===== Foes =====
+
+### 1. Monstrous Beasts
+1. White Hart with Bloodied Antlers – Speaks in riddles; those who hunt it vanish
+2. Gore-Hound – A mastiff with exposed ribs and a jaw unhinged like a snake’s
+3. Barrow Rat – Dog-sized, with human teeth; nests in skulls
+4. Carrion Crow – Wingspan of a man; plucks out eyes to hoard in its nest
+5. The Ditch-Worm – A limbless, burrowing thing that smells of open graves
+6. Skinbat – Flaps on leathery wings; leaves sticky, fingerprint bruises on prey
+
+### 2. Cursed & Undead
+1. The Hollow Knight – Armor filled with wet leaves; his sword is rusted to his grip
+2. Drowned Maiden – Hair tangled with riverweed; drags victims into shallow water
+3. Sermon Corpse – A rotting preacher, still delivering its final warning
+4. The Chain-Ghost – Drags spectral irons; seeks to arrest the living
+5. Bone-Owl – A human skull with wings; screeches names of the doomed
+6. The Wax Wight – A candlelit mimic of a loved one, melting as it fights
+
+### 3. Fey & Otherworldly
+1. The Birch-Limbed Dancer – Moves like wind through branches; steals voices
+2. Puckered Goblin – Grinning mouth stretches ear-to-ear; trades curses for kisses
+3. The Hobby-Horse Rider – A skeletal figure astride a wooden mount; tramples laughter into screams
+4. Thorned Jester – Its bells ring backward; laughs as it stabs
+5. The Glass-Eyed Hunter – Arrows tipped with frozen tears; hunts for the court’s amusement
+6. Oath-Twister Imp – Collects broken promises; wears them as armor
+
+### 4. Cultists & Heretics
+1. The Leech-Cloak – A zealot draped in squirming black worms; heals by infestation
+2. Ash-Scribe – Writes blasphemies in burned flesh; carries a hot iron quill
+3. The Blind Choir – Three hooded figures; their humming bursts eardrums
+4. The Knife-Bride – Wears a veil of flayed skin; offers wedding gifts of mutilation
+5. The Black Candle – A priest whose breath ignites parchment; preaches in reverse Latin
+6. The Honey-Mouthed Inquisitor – Lips glisten with poison; asks questions that rot teeth
+
+### 5. Foreign Invaders
+1. Saxon Bone-Carver – Adorns his shield with the faces of fallen Britons
+2. Pictish Shadow-Walker – Painted in woad that writhes like smoke
+3. The Fen-Dane – A raider clad in bog-iron, breathing marsh gas
+4. The Chain-Tyrant – Whips slaves into battle; his whip is made of human hair
+5. The Whale-Rider – Claims to sail on land; rides a siege engine shaped like a beast
+6. The Silent Horde – Mercenaries with sewn-shut mouths; obey without question
+
+### 6. Bandits & Outlaws
+1. Black-Hooded Highwayman – Wields a notched axe; leaves a tarred feather on victims
+2. Deserter Knight – Wears broken chainmail; fights with a splintered lance
+3. Moss-Covered Poacher – His arrows drip with frog venom; claims the forest speaks to him
+4. Gallows Survivor – Neck scarred by rope; immune to fear, laughs when wounded
+5. Coin-Eater Thug – Swallows stolen silver; his belly clinks when he runs
+6. The Silent Plague-Mask – Robs graves; carries a bone saw and a sack of cures
+
+===== Sides =====
+
+### 1. Religious Orders
+1. The White Friars (Healers, pacifists)
+2. The Crimson Veil (Zealots, fire-worshippers)
+3. The Ashen Brotherhood (Death cult, necromancers)
+4. The Order of the Chalice (Holy knights, Grail-seekers)
+5. The Silent Sisters (Oracles, mystics)
+6. The Iron Priests (Smiths, war-blessers)
+
+### 2. Mercenary Bands
+1. The Black Dogs (Brutal, feared)
+2. The Silver Swords (Disciplined, expensive)
+3. The Rusted Blades (Desperate, expendable)
+4. The Storm Riders (Cavalry, raiders)
+5. The Ghost Fangs (Scouts, assassins)
+6. The Bloody Pikes (Defensive, stubborn)
+
+### 3. Barbarian Tribes
+1. The Bone Eaters (Savage, cannibals)
+2. The Frostborn (Northern raiders)
+3. The Wyld Hunt (Beastmasters, druids)
+4. The Shattered Horns (Exiled, vengeful)
+5. The Bloody Tusks (Berserkers)
+6. The Shadow Walkers (Stealthy, night raiders)
+
+### 4. Secret Societies
+1. The Obsidian Circle (Shadow rulers)
+2. The Laughing Masks (Assassins, tricksters)
+3. The Gilded Chain (Slavers, traders)
+4. The Hollow Crown (Usurpers, pretenders)
+5. The Sanguine Pact (Vampires, blood-mages)
+6. The Whispering Veil (Spies, blackmailers)
+
+### 5. Foreign Powers
+1. The Jade Empire (Exotic, disciplined)
+2. The Corsair Dominion (Pirates, slavers)
+3. The Ivory Theocracy (Fanatic, expansionist)
+4. The Dusk Khanate (Nomadic, horse-lords)
+5. The Ashen Republic (Revolutionary, militant)
+6. The Emerald League (Merchant oligarchs)
+
+### 6. Noble Houses
+1. House of the Stag (Proud, traditionalist)
+2. House of the Raven (Cunning, spies)
+3. House of the Lion (Militaristic, honor-bound)
+4. House of the Serpent (Deceptive, ambitious)
+5. House of the Oak (Stalwart, loyal)
+6. House of the Fox (Diplomatic, opportunistic)
+
+===== Twists =====
+
+### 1. Dark Revelations
+1. The kingdom’s founder was a monstrous tyrant
+2. The church’s doctrine is based on a lie
+3. The PCs are unknowingly descendants of a cursed bloodline
+4. A prophesied savior is actually the doom-bringer
+5. The land’s magic is fueled by suffering
+6. The enemy leader is a puppet of something far worse
+
+### 2. Shifting Alliances
+1. A hated enemy offers aid against a greater threat
+2. Two rival factions unite—against the PCs
+3. A neutral power declares war, altering the balance
+4. A faction splinters, creating chaos
+5. A PC’s family/clan switches sides
+6. Mercenaries hired by the party defect mid-battle
+
+### 3. Supernatural Intrigues
+1. A ghost reveals a hidden crime that changes everything
+2. A PC is marked by a deity/demon for an unknown purpose
+3. The weather is cursed—storms herald doom
+4. Animals begin acting as spies for an unseen force
+5. Time loops in a localized area
+6. A PC’s weapon/armor is sentient—and malevolent
+
+### 4. Moral Dilemmas
+1. Victory requires sacrificing an innocent
+2. A PC’s loved one is taken hostage—comply or resist?
+3. The only cure for a plague is morally abhorrent
+4. A law forces the party to betray their ideals
+5. A foe surrenders, begging mercy—but can they be trusted?
+6. The right choice will damn the party’s reputation
+
+### 5. Sudden Disasters
+1. A natural disaster (flame, famine, etc.) strikes mid-quest
+2. A castle/stronghold collapses, burying secrets
+3. A portal to Hell/Otherworld opens unexpectedly
+4. A beloved NPC dies abruptly—no chance to save them
+5. A rival group completes the quest first – with dire consequences
+6. The true villain awakens—far earlier than prophesied
+
+### 6. Betrayals & Deceptions
+1. A trusted ally is secretly working for the enemy
+2. The quest-giver lied about their true motives
+3. A dead nemesis returns, having faked their death
+4. A seemingly loyal knight is a doppelgänger/spy
+5. The party’s patron was the villain all along
+6. A holy relic is a fake, planted to manipulate believers
+
+===== Ships =====
+
+### 1. Exotic & Mythical Mounts
+1. Grimalkin – A giant, battle-trained lynx with a taste for enemy throats
+2. Bog Wyrm – A sinuous, swamp-dwelling lizard-beast that glides through mire
+3. Dusk Stag – An antlered shadow-steed that walks between worlds
+4. Emberback Boar – A smoldering-tusked brute resistant to flame
+5. Mooncalf – A grotesque but loyal creature that sees in absolute darkness
+6. Thunderhoax – A donkey-sized griffin-kin with a deafening shriek
+
+### 2. Ships & Naval Vessels
+1. The Oathbreaker – A black-sailed longship crewed by exiles
+2. The Silver Banshee – A ghostly galley that appears in fog, crewed by the drowned
+3. The Hearthstrider – A fortified river barge with a hidden chapel belowdecks
+4. The Witch’s Jest – A crooked-hulled smuggler’s cog that always finds wind
+5. The Lion’s Maw – A Saxon warship adorned with a roaring prow-beast
+6. The Grail’s Vigil – A humble fishing boat said to repel evil spirits
+
+### 3. Carts & Land Vehicles
+1. The Pilgrim’s Burden – A rickety wagon hiding a relic beneath its false floor
+2. The Ogre’s Yoke – A reinforced oxcart once used to haul troll carcasses
+3. The Lantern Coach – A noble’s carriage with ever-bright lamps – fueled by magic
+4. The Rat King’s Caravan – A mobile thieves’ den disguised as a merchant train
+5. The Wicker Chariot – A druidic war-cart woven from living thorns
+6. The Bone Wain – A cursed hearse that whispers to those who ride in it
+
+### 4. Legendary & Cursed Mounts
+1. Goremane – A demon-horse that drinks blood instead of water
+2. The Pale Rider’s Steed – No one sees its face; those who try go mad
+3. Morgrim’s Pyre – A skeletal horse wreathed in harmless blue flames
+4. The Drowned Mare – A kelpie masquerading as a knight’s lost love
+5. The Chainback – A warhorse fused with its own barding, now a tormented hybrid
+6. The Hollowhoof – A steed that leaves no prints… because it has no feet
+
+### 5. Flying & Arcane Conveyances
+1. The Sky-Reaver – A Viking longship rigged with enchanted sails for flight
+2. The Witch’s Broom – Not a broom, but a sentient spear that carries its wielder aloft
+3. The Storm Chariot – Pulled by two lightning-elementals in horse-shape
+4. The Cloudstrider – A giant, domesticated roc with a saddle-platform
+5. The Phantom Steed – A mount conjured from mist; it dissolves at dawn
+6. The Labyrinth’s Steed – A goat that climbs walls and walks on ceilings
+
+### 6. Noble Steeds
+1. Argent Charger – A silver-maned destrier said to be descended from fairy steeds
+2. Blackhoof – A massive, tireless warhorse with an eerie silence when it gallops
+3. Duskrunner – A shadowy courser that moves unnaturally fast at twilight
+4. Stormheart – A tempestuous stallion whose hooves crackle with static before battle
+5. Pale Vanguard – A ghostly white palfrey that never leaves tracks
+6. Ironhoof – A scarred, barded charger that has borne three knights to their graves
+
+===== Folk =====
+
+### 1. Common Folk
+1. Free Farmers
+2. Guild Artisans
+3. River Traders
+4. Hedge Witches
+5. Vagabond Minstrels
+6. Serfs & Bondsmen
+
+### 2. Mystic Orders
+1. Druidic Circles
+2. Hermit Oracles
+3. Rune-Carvers
+4. Moon-Touched Seers
+5. Sacred Healers
+6. Shadow Weavers
+
+### 3. Barbarian Tribes
+1. Wolf Clan Warriors
+2. Frostborn Reavers
+3. Oakshield Hunters
+4. Bloodaxe Berserkers
+5. Marshfolk Stalkers
+6. Stormcaller Nomads
+
+### 4. Outcast & Shadowed
+1. Blackmarket Rogues
+2. Cursed Bloodlines
+3. Exiled Heretics
+4. Ghost Pact Survivors
+5. Sworn Oathbreakers
+6. Hollow Men (Undead-Touched)
+
+### 5. Otherworldly Kin
+1. Fae-Touched Wanderers
+2. Dwarf-Smith Clans
+3. Giantblooded Kin
+4. Selkie Coastal Folk
+5. Ancient Barrow Wights
+6. Half-Sidhe Nobles
+
+### 6. Noble Houses
+1. High Kings
+2. War Dukes
+3. Landed Barons
+4. Knightly Orders
+5. Courtly Diplomats
+6. Fallen Lords
+
+===== Magic =====
+
+
+### 1. Curses & Geases
+1. The Raven’s Debt (Must bury the dead or suffer nightmares)
+2. The Hollow Oath (Voice fades when lying)
+3. Bloodprice (Wounds heal slowly unless you take a life yearly)
+4. Fey-Marked (Animals distrust you; birds mock your name)
+5. Chain of Regret (Haunted by a ghost only you can see)
+6. The Rotting Gift (Never starve, but food tastes like ash)
+
+### 2. Dark Magic & Hexes
+1. Witch-Sight (See death-omens, but they see you back)
+2. Hag’s Bargain (Gain power, but age rapidly under the moon)
+3. Barrow Breath (Whisper to corpses; they whisper back)
+4. Thornheart (Love fades, but roses grow from your wounds)
+5. Rusttongue (Metal corrodes when you curse it)
+6. The Third Shadow (Your shadow moves on its own at dusk)
+
+### 3. Mystic Spells
+1. Lantern of Souls (Summon a will-o’-wisp to guide or deceive)
+2. Bonebind (Command skeletons, but they remember their names)
+3. Mantle of Mists (Walk unseen, but leave wet footprints)
+4. Hearthbane (Extinguish fires with a word; flames resent you)
+5. Sword-Dance (Blades float around you, but cut allies on a fumble)
+6. Weeping Rune (Inscribe a name to make it rain for a day)
+
+### 4. Haunted Objects
+1. Mirror of the Drowned (Shows how you’ll die if you stare too long)
+2. The Cup of Grudges (Drink to remember a foe’s sins; they remember yours)
+3. Childhood Doll (Whispers nursery rhymes in a dead tongue)
+4. Blackharrow Harp (Plays itself at midnight, summoning lost spirits)
+5. Ash-Urn (Contains a ghost’s remains; shattering frees them)
+6. The Locked Page (A book with one page that cannot be opened)
+
+### 5. Spooky Phenomena
+1. The Bleeding Moon (Animals go mad; wounds reopen under its light)
+2. Hollowing (People vanish if their name isn’t spoken for a year)
+3. Stone Tears (Statues weep blood before disaster)
+4. The Unseen Feast (Ghostly banquet appears in ruined halls)
+5. Witchfog (Mist that steals voices; only lies can be spoken in it)
+6. The Last Hour (A recurring midnight where time stands still)
+
+### 6. Enchanted Weapons
+1. Oathblade (Glows when betrayers are near)
+2. Widow’s Thorn (Dagger that never loses bloodstains)
+3. Stormcaller’s Spear (Summons thunder on a critical hit)
+4. Bonegrinder Axe (Whispers battle-lust to its wielder)
+5. Mourning Bow (Arrows fly silently but weep when loosed)
+6. Duskbringer (Sword that dims torchlight when drawn)
+
+===== Vibes =====
+
+### 1. Colors & Hues
+1. Blight Green (The shade of stagnant water and envy)
+2. Knight’s Sanguine (A red that darkens when dishonored)
+3. Feywild Gold (Too bright, leaves afterimages)
+4. Dusk Violet (Only visible in the hour between sunset and dark)
+5. Witch’s Parchment (Yellow like old teeth, brittle as dry leaves)
+6. Stormfoam Blue (The color of shipwreck waves under lightning)
+
+### 2. Sounds & Echoes
+1. The Lament (A harp string that snaps at midnight)
+2. Crow’s Debate (Ravens cawing in perfect rhyme)
+3. Barrow Drums (Distant, slow beats underfoot in deep earth)
+4. The Silent Bell (Tolls only those who’ve broken oaths can hear)
+5. Hearthwhisper (Flames that crackle in words of a dead tongue)
+6. Dagger’s Dirge (A blade that sings when drawn for vengeance)
+
+### 3. Smells & Tastes
+1. Thunder-Scent (Ozone and burnt rosemary before a storm)
+2. Grave Mead (Honey-sweet, with a aftertaste of soil)
+3. Rust and Roses (The perfume of a knight’s rotting armor)
+4. Witch’s Kitchen (Cinnamon, iron, and spoiled milk)
+5. Salt and Sorrow (The tang of tears on a widow’s bread)
+6. Dragon’s Breath (Sulfur and molten gold)
+
+### 4. Telling Details
+1. A Crown of Thorns (Grows into the wearer’s skin over a year)
+2. The Unfinished Letter (Ink still wet after decades)
+3. The Lock Without a Key (Opens only for the guiltless)
+4. The Bloodless Wound (A scar that aches when its inflictor lies)
+5. The Eaten Name (A tombstone where something gnawed the epitaph)
+6. The Last Flame (A candle that won’t go out until its maker dies)
+
+### 5. Aesthetic Vibes
+1. Drowned Splendor (Gilt-tapestries rotting in a flooded hall)
+2. Hedge-Knight’s Resolve (Patched cloak, dented helm, unwavering eyes)
+3. The Forgotten Feast (Moldering banquet under cobwebs)
+4. Witchlight Waltz (Will-o’-wisps dancing over a battlefield)
+5. Sword-Sleep (A blade plunged into stone, frost creeping up the hilt)
+6. The Hollow Crown (A kingdom’s regalia, flawless but for a single missing gem)
+
+### 6. Textures & Materials
+1. Weathered Oak (Carved with forgotten sigils, warm to the touch)
+2. Blackened Iron (Pitted with age, always cold, smells of old blood)
+3. Bone-White Marble (Veined with crimson, hums when struck)
+4. Woven Shadow (Cloth that drinks torchlight, rustles without wind)
+5. Dragon’s Resin (Amber-like, traps insects that still move inside)
+6. Hollow Bronze (Rings with distant voices when struck at dawn)
+
+===== Plot =====
+
+### 1. The Squire’s Dawn
+1. [YOUNG SQUIRE] wins [FIRST TOURNEY] at [LOCAL LORD’S CASTLE], earning [FAVOR OF A LADY]
+2. [FATHER] sends [HEIR] to [NEIGHBORING COURT] to learn [CHIVALRY & WAR]
+3. [HEADSTRONG YOUTH] defies [ELDER KNIGHT] over [HONOR], suffering [FIRST SCAR]
+4. [DAMSEL] begs [SQUIRE] to recover [STOLEN HEIRLOOM] from [BRIGAND LORD]
+5. [PAGAN OLD ONE] tests [SQUIRE] in [ENCHANTED FOREST], demanding [COURAGE OVER STRENGTH]
+6. [KNIGHT-TO-BE] takes [OATH] before [SIR ECTOR/MORDRED/OTHER], swearing [LOYALTY OR REBELLION]
+
+### 2. The Flower of Knighthood
+1. [NEWLY-DUBBED KNIGHT] rides out to [PROVE WORTH], slaying [GREAT BEAST/VILLAIN]
+2. [LOVER] gifts [FAVOR] before [BATTLE], but [WAR CHANGES THEIR HEART]
+3. [ENCHANTRESS] offers [BOON] in exchange for [SECRET OATH], testing [HONESTY VS. AMBITION]
+4. [FELLOW KNIGHT] challenges [PC] to [DUEL OF HONOR] over [MISUNDERSTOOD DEED]
+5. [PIOUS KNIGHT] resists [TEMPTATION] at [SACRED SITE], gaining [GRAIL VISION/DOUBT]
+6. [ROYAL COMMAND] sends [KNIGHT] to [FAR LAND], where [LOCAL CUSTOM] clashes with [OATH]
+
+### 3. The Shadow Rises
+1. [TRAITOR] murders [BELOVED LORD], forcing [KNIGHT] to choose [VENGEANCE OR MERCY]
+2. [MOR4GANA’S AGENT] sows [DISCORD] at [FEAST], turning [ALLY AGAINST ALLY]
+3. [GRIEVING KNIGHT] forsakes [LOYALTY] after [BATTLE LOSS], joining [HERMIT/BANDITS]
+4. [PROPHECY] foretells [CAMELOT’S FALL] at [STONE CIRCLE], but [KING IGNORES IT]
+5. [LOVER’S SECRET] reveals [ILLEGITIMATE CHILD], threatening [LEGACY & HONOR]
+6. [SIR MORDRED] gains [FAVOR OF THE KING], while [WISE KNIGHTS] whisper [DANGER]
+
+### 4. The Grail Quest
+1. [PURE KNIGHT] sees [GRAIL VISION], but [PRIDE] bars the way
+2. [WOUNDED COMPANION] begs [PC] to [END THEIR SUFFERING], testing [MERCY VS. PIETY]
+3. [HERMIT] reveals [PC’S SECRET SIN], demanding [PENANCE BEFORE GLORY]
+4. [FAERIE LORD] offers [GRAIL CLUE] if [KNIGHT] will [FORSAKE GOD FOR A YEAR AND A DAY]
+5. [GHOST OF PAST KING] judges [KNIGHT’S WORTH], granting [BLESSING OR CURSE]
+6. [KNIGHT] returns [EMPTY-HANDED], but [HEART CHANGED]—or [FOREVER BROKEN]
+
+### 5. The Fall of Logres
+1. [MORDRED] seizes [THRONE] while [ARTHUR] is [AWAY AT WAR]
+2. [FAMILIAR FOE] rides under [MORDRED’S BANNER], forcing [FINAL CONFRONTATION]
+3. [BATTLE OF CAMLANN] begins—[FRIEND KILLS FRIEND] in [FOG OF WAR]
+4. [DYING ARTHUR] commands [LOYAL KNIGHT] to [CAST SWORD INTO LAKE], but [THEY HESITATE]
+5. [CAMELOT BURNS] as [QUEEN GUINEVERE] flees to [NUNNERY/EXILE]
+6. [LAST COMPANION] dies in [KNIGHT’S ARMS], whispering [WAS IT WORTH IT?]
+
+### 6. The Winter of the World
+1. [AGING KNIGHT] tells [TALES OF CAMELOT] to [GRANDCHILD], who [DOESN’T BELIEVE]
+2. [MONASTERY CHRONICLER] begs [KNIGHT] to [RECORD TRUTH], but [SOME SECRETS DIE]
+3. [GRAIL KNIGHT] vanishes into [MIST], leaving only [SWORD IN STONE]
+4. [EXCALIBUR] is [LOST/RETURNED], as [NEW AGE] forgets [ARTHUR’S NAME]
+5. [GHOSTS OF THE ROUND TABLE] ride [ETERNAL HUNT], chasing [A GLORY THAT’S GONE]
+6. [LAST LETTER] arrives from [FAR-OFF LAND], claiming [THE KING WILL RETURN]

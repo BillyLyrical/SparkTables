@@ -1,0 +1,668 @@
+====== genre-agnostic ======
+
+### ROLES  
+1. Doers  
+1. Wheelman  
+2. Fixer  
+3. Scout  
+4. Muscle  
+5. Hacker  
+6. Smuggler  
+
+2. Keepers  
+1. Archivist  
+2. Healer  
+3. Mechanic  
+4. Cook  
+5. Scribe  
+6. Locksmith  
+
+3. Leaders  
+1. Captain  
+2. Boss  
+3. Elder  
+4. Commander  
+5. Overseer  
+6. Foreman  
+
+4. Outcasts  
+1. Exile  
+2. Fugitive  
+3. Heretic  
+4. Ghost  
+5. Drifter  
+6. Castoff  
+
+5. Seekers  
+1. Scholar  
+2. Pilgrim  
+3. Tracker  
+4. Explorer  
+5. Witness  
+6. Student  
+
+6. Wild Cards  
+1. Oracle  
+2. Gambler  
+3. Performer  
+4. Child  
+5. Prophet  
+6. Fool  
+
+---
+
+### TIES  
+1. Blood & Kin  
+1. Sibling  
+2. Parent  
+3. Child  
+4. Cousin  
+5. Twin  
+6. Ancestor  
+
+2. Loyalty Bonds  
+1. Oath Brother  
+2. Battle Buddy  
+3. Sworn Shield  
+4. Trusted Lieutenant  
+5. Lifelong Friend  
+6. Debt Holder  
+
+3. Rivalries  
+1. Old Nemesis  
+2. Jealous Peer  
+3. Usurper  
+4. Former Partner  
+5. Mirror Self  
+6. Bitter Mentor  
+
+4. Secrets Shared  
+1. Witnessed Crime  
+2. Buried Body  
+3. Stolen Letter  
+4. Hidden Identity  
+5. Forbidden Knowledge  
+6. Broken Vow  
+
+5. Obligations  
+1. Patron  
+2. Tenant  
+3. Apprentice  
+4. Benefactor  
+5. Host  
+6. Ward  
+
+6. Romance & Desire  
+1. Lost Love  
+2. Secret Crush  
+3. Ex-Lover  
+4. Forbidden Attraction  
+5. Marriage of Convenience  
+6. Unrequited Devotion  
+
+---
+
+### NEEDS  
+1. Survival  
+1. Find Water  
+2. Stop Bleeding  
+3. Escape Prison  
+4. Outrun Threat  
+5. Hide Body  
+6. Secure Shelter  
+
+2. Redemption  
+1. Clear Name  
+2. Avenge Death  
+3. Repay Debt  
+4. Break Curse  
+5. Save Family  
+6. Undo Mistake  
+
+3. Power  
+1. Claim Throne  
+2. Steal Secret  
+3. Master Skill  
+4. Control Territory  
+5. Command Army  
+6. Unlock Power  
+
+4. Truth  
+1. Find Origin  
+2. Expose Lie  
+3. Recover Memory  
+4. Locate Artifact  
+5. Identify Traitor  
+6. Solve Mystery  
+
+5. Belonging  
+1. Rejoin Crew  
+2. Earn Respect  
+3. Prove Worth  
+4. Rebuild Home  
+5. Heal Rift  
+6. Find Tribe  
+
+6. Escape  
+1. Flee Past  
+2. Break Contract  
+3. Leave City  
+4. Shed Identity  
+5. Cross Border  
+6. Vanish Forever  
+
+---
+
+### THINGS  
+1. Keys & Tokens  
+1. Iron Key  
+2. Blood Seal  
+3. Cipher Ring  
+4. Map Fragment  
+5. Broken Amulet  
+6. Royal Writ  
+
+2. Tools  
+1. Lockpick Set  
+2. Signal Mirror  
+3. Poison Vial  
+4. Grappling Hook  
+5. Cipher Wheel  
+6. Healing Salve  
+
+3. Weapons  
+1. Dueling Pistol  
+2. Poisoned Dagger  
+3. Weighted Chain  
+4. Glass Shard  
+5. Stun Baton  
+6. Hunting Bow  
+
+4. Records  
+1. Burnt Ledger  
+2. Wanted Poster  
+3. Love Letter  
+4. Birth Certificate  
+5. Enemy Dossier  
+6. Prophecy Scroll  
+
+5. Wearables  
+1. Cloak Pin  
+2. Prison Tattoo  
+3. Wedding Band  
+4. Guild Badge  
+5. Mask  
+6. Lucky Charm  
+
+6. Contraband  
+1. Stolen Relic  
+2. Forbidden Book  
+3. Fake Passport  
+4. Smuggled Tech  
+5. Cursed Coin  
+6. Blackmail Photos  
+
+---
+
+### PLACES  
+1. Hiding Spots  
+1. Abandoned Mill  
+2. Rooftop Garden  
+3. Catacomb Niche  
+4. Drain Tunnel  
+5. Storage Locker  
+6. Hidden Cove  
+
+2. Power Centers  
+1. Governor’s Office  
+2. Temple Sanctum  
+3. War Room  
+4. Trading Floor  
+5. Throne Room  
+6. Control Bunker  
+
+3. Transit Hubs  
+1. Ferry Terminal  
+2. Rail Junction  
+3. Skyport Gate  
+4. Crossroads Inn  
+5. Canal Lock  
+6. Mountain Pass  
+
+4. Ruins  
+1. Sunken Ship  
+2. Crumbled Wall  
+3. Burnt Library  
+4. Overgrown Plaza  
+5. Broken Bridge  
+6. Deserted Factory  
+
+5. Vice Dens  
+1. Backroom Casino  
+2. Opium Parlor  
+3. Fighting Pit  
+4. Black Market  
+5. Brothel Lounge  
+6. Speakeasy Booth  
+
+6. Sacred Ground  
+1. Burial Mound  
+2. Oracle Spring  
+3. Ancestral Tree  
+4. War Memorial  
+5. Shrine Cave  
+6. Ritual Circle  
+
+---
+
+### FOES  
+1. Enforcers  
+1. Bounty Hunter  
+2. Royal Guard  
+3. Debt Collector  
+4. Witchfinder  
+5. Corporate Security  
+6. Jail Warden  
+
+2. Predators  
+1. Highwayman  
+2. Kidnapper  
+3. Blackmailer  
+4. Slaver  
+5. Assassin  
+6. Con Artist  
+
+3. Rivals  
+1. Ambitious Lieutenant  
+2. Jealous Sibling  
+3. Former Ally  
+4. Copycat Criminal  
+5. Successor  
+6. Impostor  
+
+4. True Believers  
+1. Zealot  
+2. Inquisitor  
+3. Purist  
+4. Revolutionary  
+5. Crusader  
+6. Fanatic  
+
+5. Monsters  
+1. Feral Beast  
+2. Cursed Knight  
+3. Living Plague  
+4. Golem Guard  
+5. Shadow Stalker  
+6. Blood Hound  
+
+6. Systems  
+1. Bureaucracy  
+2. Surveillance Net  
+3. Supply Chain  
+4. Legal Trap  
+5. Propaganda Machine  
+6. Debt Cycle  
+
+---
+
+### SIDES  
+1. Kin Groups  
+1. Bloodline Clan  
+2. Found Family  
+3. Orphan Gang  
+4. Tribal Council  
+5. Noble House  
+6. Refugee Camp  
+
+2. Ideologues  
+1. Freedom Fighters  
+2. Loyalists  
+3. Reformers  
+4. Traditionalists  
+5. Anarchists  
+6. Utopians  
+
+3. Criminals  
+1. Smuggling Ring  
+2. Forgery Cartel  
+3. Thieves’ Guild  
+4. Assassins’ Circle  
+5. Fence Network  
+6. Protection Racket  
+
+4. Institutions  
+1. Military Order  
+2. Trade Consortium  
+3. Religious Sect  
+4. Academic Guild  
+5. Police Force  
+6. Medical Corps  
+
+5. Outsiders  
+1. Exile Coalition  
+2. Ghost Fleet  
+3. Desert Nomads  
+4. Underground Network  
+5. Refugee Alliance  
+6. Forgotten Tribe  
+
+6. Movements  
+1. Labor Union  
+2. Youth Uprising  
+3. Veteran Brotherhood  
+4. Artists’ Collective  
+5. Whistleblower League  
+6. Preservation Society  
+
+---
+
+### TWISTS  
+1. Hidden Truths  
+1. Ally is Traitor  
+2. Foe is Kin  
+3. Goal is Fake  
+4. Past is Lie  
+5. Patron is Enemy  
+6. Identity is Stolen  
+
+2. Broken Systems  
+1. Safehouse is Compromised  
+2. Escape Route Mined  
+3. Payment is Tracked  
+4. Cure is Poison  
+5. Map is False  
+6. Signal is Bugged  
+
+3. Sacrifices  
+1. Mentor Dies  
+2. Home Burns  
+3. Innocent Captured  
+4. Secret Leaked  
+5. Weapon Fails  
+6. Ally Betrays  
+
+4. Reversals  
+1. Victory is Trap  
+2. Rescue is Kidnapping  
+3. Promotion is Demotion  
+4. Gift is Curse  
+5. Peace Offer is Ploy  
+6. Heir is Impostor  
+
+5. Natural Disasters  
+1. Bridge Collapses  
+2. Storm Hits  
+3. Fire Spreads  
+4. Quake Strikes  
+5. Floods Rise  
+6. Plague Spreads  
+
+6. Moral Tests  
+1. Kill or Spare  
+2. Truth or Lie  
+3. Save One or Many  
+4. Obey or Rebel  
+5. Steal or Starve  
+6. Confess or Conceal  
+
+---
+
+### RIDES  
+1. Ground Mounts  
+1. Warhorse  
+2. Armored Bike  
+3. Sand Skiff  
+4. Pack Mule  
+5. Hover Sled  
+6. Battle Rhino  
+
+2. Watercraft  
+1. Smuggler’s Skiff  
+2. Royal Barge  
+3. Submersible Pod  
+4. Fishing Trawler  
+5. War Galley  
+6. Icebreaker  
+
+3. Sky Vehicles  
+1. Cargo Zeppelin  
+2. Fighter Drone  
+3. Glider Wing  
+4. Sky Barge  
+5. Jetpack  
+6. Ornithopter  
+
+4. Beasts  
+1. Giant Hawk  
+2. Tunnel Worm  
+3. Crystal Spider  
+4. Dire Wolf  
+5. Lava Lizard  
+6. Clockwork Falcon  
+
+5. Chariots & Wagons  
+1. Prison Cart  
+2. Merchant Wagon  
+3. Funeral Bier  
+4. Siege Engine  
+5. Circus Caravan  
+6. Armored Coach  
+
+6. Exotics  
+1. Living Ship  
+2. Teleport Pod  
+3. Dream Vessel  
+4. Gravity Sled  
+5. Phantom Steed  
+6. Memory Vessel  
+
+---
+
+### POLITICS  
+1. Power Struggles  
+1. Succession Crisis  
+2. Coup Plot  
+3. Territory Dispute  
+4. Resource War  
+5. Heir Rivalry  
+6. Election Fraud  
+
+2. Social Codes  
+1. Honor Duel  
+2. Blood Debt  
+3. Hospitality Law  
+4. Silence Oath  
+5. Rank Protocol  
+6. Gift Economy  
+
+3. Corruption  
+1. Bribe Network  
+2. Fake Evidence  
+3. Puppet Ruler  
+4. Stolen Vote  
+5. Blackmail Ring  
+6. Embezzlement Scheme  
+
+4. Revolutions  
+1. Peasant Uprising  
+2. Soldier Mutiny  
+3. Student Strike  
+4. Worker Blockade  
+5. Spy Rebellion  
+6. Priest Revolt  
+
+5. Trends  
+1. Fashion Craze  
+2. Slang Epidemic  
+3. Dance Fad  
+4. Tech Obsession  
+5. Superstition Wave  
+6. Art Movement  
+
+6. Alliances  
+1. Marriage Pact  
+2. Trade Accord  
+3. Non-Aggression Treaty  
+4. Blood Oath  
+5. Mutual Defense  
+6. Secret Coalition  
+
+---
+
+### VIBES  
+1. Sound  
+1. Distant Drums  
+2. Creaking Rope  
+3. Whispered Prayer  
+4. Coin Jingle  
+5. Wind Howl  
+6. Heartbeat Pulse  
+
+2. Smell  
+1. Wet Stone  
+2. Burning Silk  
+3. Ozone Crack  
+4. Spoiled Milk  
+5. Incense Smoke  
+6. Gunpowder Tang  
+
+3. Light  
+1. Flickering Torch  
+2. Sickly Glow  
+3. Blinding Sun  
+4. Candle Halo  
+5. Neon Flicker  
+6. Moonlit Edge  
+
+4. Texture  
+1. Rust Flakes  
+2. Silk Scar  
+3. Bone Smooth  
+4. Mud Slick  
+5. Glass Shard  
+6. Velvet Rot  
+
+5. Weather  
+1. Acid Rain  
+2. Dust Storm  
+3. Fog Blanket  
+4. Ice Sheen  
+5. Blood Hail  
+6. Static Hum  
+
+6. Details  
+1. Fresh Graffiti  
+2. Dried Blood  
+3. Mismatched Buttons  
+4. Cracked Lens  
+5. Empty Bottle  
+6. Faded Tattoo  
+
+---
+
+### EVENTS  
+1. Conflicts  
+1. Border Skirmish  
+2. Street Riot  
+3. Duel at Dawn  
+4. Siege Begins  
+5. Ambush at Crossroads  
+6. Arena Match  
+
+2. Disasters  
+1. Bridge Collapse  
+2. Crop Blight  
+3. Firestorm  
+4. Tsunami  
+5. Plague Outbreak  
+6. Power Grid Failure  
+
+3. Arrivals  
+1. Foreign Envoy  
+2. Fugitive Flees Here  
+3. Mysterious Stranger  
+4. Refugee Caravan  
+5. Lost Heir Returns  
+6. Prophet Appears  
+
+4. Departures  
+1. Fleet Sails  
+2. Exile Banished  
+3. Army Marches  
+4. Train Derails  
+5. Diplomat Recalled  
+6. Heir Flees  
+
+5. Revelations  
+1. Secret Exposed  
+2. Prophecy Fulfilled  
+3. Heir Identified  
+4. Traitor Unmasked  
+5. Ancient Weapon Found  
+6. Treaty Leaked  
+
+6. Gatherings  
+1. Festival Begins  
+2. Council Convenes  
+3. Auction Night  
+4. Funeral Procession  
+5. Wedding Feast  
+6. Trial by Combat  
+
+---
+
+### PLOT (6×6T)  
+
+
+1. Setup  
+1. [HERO] receives [MISSION] from [ALLY] at [PLACE].  
+2. [HERO] owes [DEBT] to [FOE] by [TIME].  
+3. [HERO]’s [THING] is stolen by [FOE] in [PLACE].  
+4. [HERO] is framed for [CRIME] by [ALLY].  
+5. [HERO] must protect [PERSON] from [SIDE].  
+6. [HERO] discovers [SECRET] hidden in [THING].  
+
+2. Complication  
+1. [HERO]’s [RIDE] is sabotaged by [FOE].  
+2. [ALLY] betrays [HERO] for [THING].  
+3. [HERO] is ambushed at [PLACE] by [SIDE].  
+4. [MISSION] requires [THING] held by [FOE].  
+5. [HERO]’s [TIE] is kidnapped by [SIDE].  
+6. [HERO] is double-crossed by [ALLY], losing [KEY ITEM].  
+
+3. Turning Point  
+1. [HERO] uncovers [TWIST] about [ALLY].  
+2. [HERO] must choose: [MISSION] or [TIE].  
+3. [HERO]’s [RIDE] is destroyed in [PLACE].  
+4. [HERO] allies with [RIVAL] against [SIDE].  
+5. [HERO] learns [FOE] is [RELATION] to [PERSON].  
+6. [HERO] loses [THING] but gains [SECRET].  
+
+4. Crisis  
+1. [HERO] is captured by [FOE] at [PLACE].  
+2. [ALLY] sacrifices self to save [HERO].  
+3. [HERO]’s [TIE] is killed by [SIDE].  
+4. [MISSION] is revealed as [TWIST].  
+5. [HERO] must confront [RIVAL] for [THING].  
+6. [HERO]’s [SIDE] turns against them.  
+
+5. Climax  
+1. [HERO] races [FOE] through [PLACE] for [THING].  
+2. [HERO] crashes [RIDE] to stop [FOE].  
+3. [HERO] confronts [ALLY] in [PLACE] over [TWIST].  
+4. [HERO] uses [THING] to expose [FOE].  
+5. [HERO] sacrifices [RIDE] to save [TIE].  
+6. [HERO] outsmarts [SIDE] using [SECRET].  
+
+6. Aftermath  
+1. [HERO] pays [DEBT] but loses [TIE].  
+2. [HERO] rebuilds [PLACE] with [ALLY].  
+3. [HERO] retires with [THING] in [PLACE].  
+4. [HERO] becomes legend after [EVENT].  
+5. [HERO]’s [RIDE] is memorialized in [PLACE].  
+6. [HERO] passes [MISSION] to [ROOKIE].  
+
+
+
+

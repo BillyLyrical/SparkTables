@@ -1,0 +1,1114 @@
+====== Ancient Greek Myth ======
+
+A Roleplaying Game about Generic Ancient Greek Myth
+Classic, Mythic, Heroic, Tragic, with Jungian themes
+Prioritising Classic Ancient Greek Myth,
+but can also include modern interpolations and interpretations based on Ancient Greek Myth,
+
+== Mens names ==
+
+Agamemnon • Achilles • Cadmus • Daedalus • Hector • Jason
+Menelaus • Odysseus • Perseus • Theseus • Orpheus • Bellerophon
+Priam • Paris • Castor • Pollux • Chiron • Peleus
+Tiresias • Ajax • Diomedes • Patroclus • Nestor • Antinous
+Creon • Aegeus • Cecrops • Minos • Tantalus • Sisyphus
+Evander • Lycurgus • Myron • Theron • Zeno • Damon
+
+== Womens names ==
+
+Helen • Penelope • Medea • Circe • Ariadne • Atalanta
+Cassandra • Antigone • Electra • Clytemnestra • Iphigenia • Jocasta
+Andromeda • Psyche • Eurydice • Danae • Callisto • Alcmene
+Phaedra • Hippolyta • Penthesilea • Deianira • Hecuba • Briseis
+Pandora • Galatea • Echo • Daphne • Arethusa • Arachne
+Chloe • Hermione • Parthenope • Aglaea • Melantha • Xanthe
+
+== Family names ==
+
+Atreides • Pelopides • Labdacides • Aeacides • Heracleides • Cecropides
+Alcmaeonides • Eumolpides • Cypselides • Bacchiades • Neleides • Tyndarides
+Aleuades • Argeades • Philaides • Gephyraides • Dardanides • Priamides
+Aetolides • Erechtheides • Codrides • Phoroneides • Deucalionides • Cadmeides
+Agenorides • Tantalides • Hippotides • Amythaonides • Abantiades • Belides
+Oeneides • Polycaonides • Perseides • Asclepiades • Scironides • Inachides
+
+== Place names ==
+
+Athens • Sparta • Thebes • Mycenae • Corinth • Argos
+Troy • Ithaca • Delphi • Knossos • Eleusis • Olympia
+Olympus • Tartarus • Elysium • Delos • Lemnos • Naxos
+Colchis • Seriphos • Tiryns • Epidauros • Dodona • Marathon
+Arcadia • Thessaly • Boeotia • Messenia • Aetolia • Phocis
+Cithaeron • Parnassus • Taygetus • Acheron • Cocytus • Lethe
+
+== Ship names ==
+
+Argo • Prow of Dawn • Wave-Cutter • Triton • Sea-Eagle • Nereid
+Halcyon • Black Sail • Golden Fleece • Iron Beak • Storm-Bringer • Siren's Call
+Delphinus • Aeolus • Poseidon's Grace • Osprey • Salt-Breeze • Crest-Rider
+Amphitrite • Scylla's Bane • Zephyr • Star-Gazer • Foam-Dancer • Gorgon's Wake
+Okeanos • Albatross • Stygian Skiff • Charybdis • Bronze Maiden • Shadow-Barge
+Oceanus • Tide-Tamer • Swift-Oar • Sun-Glare • Sea Nymph • Triton's Fury
+
+
+===== Mortal Roles =====
+
+### 1. Warriors & Martial Roles
+
+1. Bronze-clad hoplite
+2. Cretan archer
+3. Mercenary spearman
+4. Peltast skirmisher
+5. Chariot driver
+6. Veteran campaigner
+
+### 2. Sacred & Devout
+
+1. Temple acolyte
+2. Wandering seer
+3. Sacrificial priest
+4. Oracle guardian
+5. Veiled priestess
+6. Sacred oath-keeper
+
+### 3. Mariners & Wayfarers
+
+1. Seasoned helmsman
+2. Galley oarsman
+3. Coastal fisher
+4. Castaway survivor
+5. Island trader
+6. Freebooter marine
+
+### 4. Artificers & Performers
+
+1. Bronze smith
+2. Wandering bard
+3. Town philosopher
+4. Royal herald
+5. Clay potter
+6. Shipwright carpenter
+
+### 5. Wilderness & Outcasts
+
+1. Mountain hunter
+2. Goat shepherd
+3. Forest bandit
+4. Exiled noble
+5. Wild satyr-kin
+6. Hermit herbalist
+
+### 6. Civic & Rogues
+
+1. Palace scribe
+2. Market merchant
+3. Cutpurse thief
+4. City guard
+5. Tomb robber
+6. Foreign envoy
+
+
+===== NPCs =====
+
+### 1. The Olympian Gods
+1. Zeus – King of the Gods, god of thunder and sky
+2. Hera – Queen of the Gods, goddess of marriage
+3. Athena – Goddess of wisdom and strategic warfare
+4. Apollo – God of the sun, prophecy, and music
+5. Ares – God of war and violence
+6. Aphrodite – Goddess of love and beauty
+
+### 2. The Chthonic & Underworld Deities
+1. Hades – God of the Underworld
+2. Persephone – Queen of the Underworld, goddess of spring
+3. Hecate – Goddess of magic, crossroads, and ghosts
+4. Thanatos – Personification of death
+5. Cerberus – Three-headed guardian hound of the Underworld
+6. The Furies (Erinyes) – Avenging spirits of vengeance
+
+### 3. Legendary Heroes & Demigods
+1. Heracles (Hercules) – Son of Zeus, slayer of monsters
+2. Perseus – Slayer of Medusa, founder of Mycenae
+3. Theseus – Slayer of the Minotaur, king of Athens
+4. Achilles – Invincible warrior of the Trojan War
+5. Odysseus – Cunning hero of the Odyssey
+6. Jason – Leader of the Argonauts, seeker of the Golden Fleece
+
+### 4. Tragic Figures & Mortals
+1. Oedipus – The doomed king who unknowingly fulfilled a prophecy
+2. Antigone – Daughter of Oedipus, defier of unjust law
+3. Medea – Sorceress who betrayed and destroyed her family
+4. Icarus – The boy who flew too close to the sun
+5. Cassandra – Prophetess cursed never to be believed
+6. Niobe – Queen punished for her hubris against the gods
+
+### 5. Monsters & Mythic Beasts
+1. Medusa – Gorgon whose gaze turns men to stone
+2. Minotaur – Half-man, half-bull dweller of the Labyrinth
+3. Chimera – Fire-breathing lion-goat-serpent hybrid
+4. Scylla & Charybdis – Twin sea terrors (monster vs. whirlpool)
+5. Hydra – Multi-headed serpent that regrows heads
+6. Cyclops – One-eyed giants, including Polyphemus
+
+### 6. Modern Interpretations & Jungian Archetypes
+1. The Hero (Jungian Archetype) – Embodies courage, trials, and transformation
+2. The Trickster (Hermes/Loki parallels) – Boundary-crosser, agent of chaos
+3. The Shadow (Hades/Typhon) – Repressed darkness, the unconscious
+4. The Anima/Animus (Persephone/Dionysus) – Feminine/masculine duality
+5. The Wise Old Man (Chiron/Tiresias) – Guide and prophet figure
+6. The Mother/Temptress (Hera/Circe) – Nurturing and destructive feminine forces
+
+===== NPC Ties =====
+
+### 1. Divine Familial Bonds
+1. Zeus & Hera – King and Queen of the Gods (tumultuous marriage)
+2. Zeus & His Children – Often strained (e.g., Athena, Apollo, Heracles)
+3. Cronus & Rhea – Titan parents of the Olympians (cycle of overthrow)
+4. Hades & Persephone – Abduction turned marriage (Underworld duality)
+5. Aphrodite & Hephaestus – Unfaithful wife and scorned artisan husband
+6. Thetis & Peleus – Mortal-immortal union (parents of Achilles)
+
+### 2. Heroic Mentors & Protégés
+1. Chiron & Achilles – Wise centaur trains the greatest Greek warrior
+2. Athena & Odysseus – Goddess of wisdom aids the cunning hero
+3. Hermes & Perseus – Trickster god guides the Gorgon-slayer
+4. Prometheus & Humanity – Titan who defies Zeus to help mortals
+5. Medea & Jason – Sorceress enables hero, then destroys him
+6. Theseus & Hippolyta – Amazon queen and Athenian king (love & betrayal)
+
+### 3. Tragic Love & Obsession
+1. Orpheus & Eurydice – Love beyond death (failed resurrection)
+2. Paris & Helen – Forbidden love that sparks the Trojan War
+3. Narcissus & Echo – Obsession with self vs. unrequited love
+4. Pygmalion & Galatea – Artist falls for his own creation
+5. Clytemnestra & Agamemnon – Vengeful wife murders returning king
+6. Hero & Leander – Star-crossed lovers separated by the sea
+
+### 4. Rivalries & Feuds
+1. Athena vs. Poseidon – Contest for patronage of Athens
+2. Achilles & Agamemnon – Prideful clash over war spoils
+3. Oedipus & Creon – Power struggle in Thebes
+4. Artemis vs. Aphrodite – Chastity vs. passion (e.g., Hippolytus’ fate)
+5. Heracles & Hera – Goddess torments her husband’s illegitimate son
+6. Ajax & Odysseus – Rivalry over Achilles’ armor (leads to madness)
+
+### 5. Monstrous & Cursed Bonds
+1. Medusa & Poseidon – Divine violation leads to monstrous transformation
+2. Pasiphaë & the Minotaur – Queen cursed with unnatural desire
+3. Sisyphus & Thanatos – Trickster king cheats death, eternally punished
+4. Tantalus & the Gods – Betrays divine hospitality, forever starving
+5. Arachne & Athena – Weaver’s hubris turns her into a spider
+6. The Furies & Orestes – Avenging spirits pursue a matricide
+
+### 6. Archetypal & Symbolic Pairings
+1. Eros & Psyche – Love and the soul (trials of trust)
+2. Dionysus & Pentheus – Ecstasy vs. repression (madness of denial)
+3. Prometheus & Zeus – Rebellion vs. order (fire as knowledge)
+4. Demeter & Persephone – Motherhood and loss (seasons’ cycle)
+5. Pandora & Epimetheus – Curiosity and consequence (hope in suffering)
+6. The Oracle & the Seeker – Prophecy and futile resistance (e.g., Oedipus)
+
+===== Needs =====
+
+### 1. Divine Aspirations & Struggles
+1. Zeus’ Ambition – Maintain supremacy over gods and mortals
+2. Hera’s Need – Uphold marital sanctity (while punishing Zeus’ lovers)
+3. Athena’s Goal – Champion wisdom, strategy, and heroic civilization
+4. Apollo’s Drive – Spread prophecy, music, and order (while avoiding hubris)
+5. Poseidon’s Desire – Assert dominance over seas and mortal cities
+6. Ares’ Hunger – Revel in the chaos and glory of war
+
+### 2. Mortal Longings & Tragic Flaws
+1. Achilles’ Need – Achieve eternal glory (kleos), even at the cost of life
+2. Odysseus’ Goal – Return home (nostos) and reclaim his kingdom
+3. Oedipus’ Blind Pursuit – Uncover truth, only to fulfill his doom
+4. Medea’s Vengeance – Destroy those who betray her, at any cost
+5. Icarus’ Ambition – Escape limits, fly higher (defying mortal bounds)
+6. Narcissus’ Obsession – Seek perfect love (yet only find himself)
+
+### 3. Heroes’ Quests & Trials
+1. Heracles’ Redemption – Complete the Twelve Labors to atone for madness
+2. Perseus’ Mission – Slay Medusa and prove his heroic worth
+3. Theseus’ Duty – Liberate Athens from the Minotaur’s terror
+4. Jason’s Arrogance – Retrieve the Golden Fleece (yet fail as a leader)
+5. Hector’s Honor – Defend Troy, even against fate’s inevitability
+6. Orpheus’ Love – Retrieve Eurydice from the Underworld (almost succeed)
+
+### 4. Monstrous & Cursed Desires
+1. Medusa’s Fate – Survive divine punishment (yet become a monster)
+2. Scylla’s Hunger – Feed endlessly after Circe’s curse transforms her
+3. The Minotaur’s Isolation – Exist as a hated abomination in the Labyrinth
+4. Prometheus’ Defiance – Steal fire for humanity, despite Zeus’ wrath
+5. Sisyphus’ Futility – Cheat death, only to roll a boulder forever
+6. Tantalus’ Torment – Crave food and water just out of reach
+
+### 5. Feminine Power & Resistance
+1. Persephone’s Duality – Balance power in the Underworld with maternal ties
+2. Antigone’s Defiance – Bury her brother, defying unjust law
+3. Circe’s Autonomy – Rule her island, turning men into beasts
+4. Cassandra’s Anguish – Be believed in her prophecies (but never is)
+5. Pandora’s Curiosity – Open the jar, unleashing evil (but keeping hope)
+6. Helen’s Agency/Passivity – Flee with Paris? Or be a pawn of gods?
+
+### 6. Universal & Archetypal Drives
+1. The Hero’s Journey – Overcome trials to achieve immortality (through legend)
+2. The Trickster’s Chaos – Disrupt order (Hermes, Loki-esque mischief)
+3. The Lover’s Devotion – Pursue eros or agape, often at great cost
+4. The Outcast’s Return – Reclaim belonging (e.g., Odysseus, Orestes)
+5. The Rebel’s Sacrifice – Challenge tyranny (e.g., Prometheus, Antigone)
+6. The Seeker’s Enlightenment – Pursue truth, even if it destroys (Oedipus)
+
+===== Things =====
+
+
+### 1. Divine Artifacts & Weapons
+1. Zeus’ Thunderbolt – Symbol of supreme power, weapon of the gods
+2. Poseidon’s Trident – Controls the seas, causes earthquakes
+3. Hades’ Helm of Darkness – Grants invisibility to the wearer
+4. Apollo’s Lyre – Instrument of divine music and prophecy
+5. Athena’s Aegis – Shield bearing Medusa’s head, petrifies enemies
+6. Hermes’ Winged Sandals – Allows flight and superhuman speed
+
+### 2. Heroic Tools & Quest Items
+1. Heracles’ Club – Unbreakable weapon of the demigod
+2. Perseus’ Shield – Polished bronze used to avoid Medusa’s gaze
+3. Jason’s Golden Fleece – Magical prize of the Argonauts’ quest
+4. Theseus’ Sword – Gift from Ariadne to slay the Minotaur
+5. Odysseus’ Bow – Unstringable weapon, key to reclaiming Ithaca
+6. Achilles’ Armor – Forged by Hephaestus, prize of the Trojan War
+
+### 3. Cursed & Forbidden Objects
+1. Pandora’s Jar (Box) – Contains all evils (and hope) unleashed on humanity
+2. Narcissus’ Pool – Reflects his image, leading to obsession and death
+3. Icarus’ Wings – Wax and feather contraption that leads to his fall
+4. Medea’s Poisoned Robe – Gift that burns its victim alive
+5. The Labyrinth – Twisting prison of the Minotaur, designed by Daedalus
+6. Sisyphus’ Boulder – Eternal punishment of futile labor
+
+### 4. Mythic Creatures & Their Relics
+1. Medusa’s Head – Retains petrifying power even after death
+2. Minotaur’s Horn – Symbol of the beast’s monstrous nature
+3. Chimera’s Fang – Remnant of the fire-breathing hybrid
+4. Cerberus’ Collar – Proof of capture (e.g., Heracles’ 12th Labor)
+5. Hydra’s Venom – Used by Heracles to poison his arrows
+6. Golden Apple of Discord – Sparked the Trojan War (”For the Fairest”)
+
+### 5. Prophetic & Mystical Items
+1. The Oracle’s Tripod – Seat of the Pythia at Delphi
+2. Tiresias’ Staff – Symbol of his blind wisdom and foresight
+3. Prometheus’ Fire – Stolen gift to humanity, catalyst for civilization
+4. Orpheus’ Lyre – Moves gods and beasts with its music
+5. The Thread of Ariadne – Guides Theseus out of the Labyrinth
+6. The Scales of Themis – Symbol of divine justice and balance
+
+### 6. Symbolic & Archetypal Objects
+1. The Ouroboros – Serpent eating its tail (eternal cycle)
+2. The Phoenix’s Ashes – Rebirth from destruction
+3. The Gordian Knot – ”Cutting” an unsolvable problem
+4. The Waters of Lethe – River of forgetfulness in the Underworld
+5. The Mirror of Dionysus – Reflection of illusion vs. reality
+6. The Wheel of Fortune (Tyche’s Wheel) – Symbol of fate’s unpredictability
+
+===== Places =====
+
+### 1. Divine Realms & Cosmic Spaces
+1. Mount Olympus – Heavenly home of the Olympian gods
+2. The Underworld (Hades) – Realm of the dead with its five rivers
+3. Tartarus – Abyss for punishing Titans and wicked souls
+4. Elysium – Paradise for heroic and virtuous mortals
+5. The River Styx – Boundary between worlds; waters of oath-binding
+6. The Celestial Sphere – Cosmic dome where constellations are placed
+
+### 2. Legendary Cities & Kingdoms
+1. Athens – City of Athena, hub of wisdom and democracy
+2. Troy – Fortress city besieged for Helen in the Iliad
+3. Thebes – Cursed city of Oedipus and Dionysian myths
+4. Mycenae – Golden city of Agamemnon and the Atreides
+5. Corinth – City of Medea’s betrayal and Sisyphus’ tricks
+6. Knossos – Minoan palace of the Labyrinth and Minotaur
+
+### 3. Natural Wonders & Sacred Landscapes
+1. Delphi – Oracle of Apollo nestled on Mount Parnassus
+2. The Aegean Sea – Waters of Odysseus’ wanderings and sea monsters
+3. Mount Ida – Where Paris judged the goddesses and Zeus was raised
+4. The Garden of the Hesperides – Golden apples guarded by a dragon
+5. The Vale of Tempe – Sacred valley of Apollo and the nymphs
+6. The Island of Delos – Floating birthplace of Apollo and Artemis
+
+### 4. Labyrinths & Otherworldly Structures
+1. The Labyrinth of Crete – Daedalus’ maze housing the Minotaur
+2. The Walls of Troy – Impenetrable (until the Trojan Horse)
+3. The Palace of Knossos – Grand Minoan court of King Minos
+4. The Bronze Tower (of Danaë) – Prison where Zeus’ golden rain fell
+5. The Pillars of Heracles – Gateway to the Atlantic (Strait of Gibraltar)
+6. The Loom of Penelope – Woven by day, undone by night (a place of delay)
+
+### 5. Monstrous & Forbidden Zones
+1. The Straits of Scylla & Charybdis – Deadly passage of monster/whirlpool
+2. The Cave of Polyphemus – Cyclops’ lair in the Odyssey
+3. The Gorgon’s Isle – Medusa’s stony lair at the edge of the world
+4. The Fields of Asphodel – Underworld’s gray limbo for common souls
+5. The Island of Circe – Where men are turned to beasts
+6. The Underworld’s Mourning Fields – Where unrequited lovers wander
+
+### 6. Archetypal & Psychological Spaces
+1. The Crossroads – Where fateful choices are made (Oedipus’ patricide)
+2. The Threshold (Liminal Space) – Between mortal and divine realms
+3. The Cave of the Nymphs – Odyssean place of rest and revelation
+4. The Psychopomp’s Path – Hermes’ road guiding souls to the Underworld
+5. The Lethe’s Shore – Where souls drink to forget before reincarnation
+6. The Abyss of Chaos – Primordial void before creation (Hesiod’s Theogony)
+
+===== Foes =====
+
+### 1. Titans & Primordial Beings
+1. Kronos – The Titan who devoured his children; overthrown by Zeus
+2. Typhon – A monstrous storm giant with serpentine limbs, father of many monsters
+3. Echidna – The Mother of Monsters, a half-woman, half-serpent creature
+4. Atlas – The Titan condemned to hold up the heavens for eternity
+5. Hyperion – Titan of light, associated with the sun before Apollo
+6. Coeus – Titan of intellect and the axis of heaven
+
+### 2. Legendary Monsters
+1. Cerberus – The three-headed hound guarding the Underworld
+2. Chimera – A fire-breathing hybrid of lion, goat, and serpent
+3. Scylla – A six-headed sea monster lurking in a narrow strait
+4. Lernaean Hydra – The multi-headed serpent that regrows heads when cut
+5. Nemean Lion – An invulnerable lion slain by Heracles
+6. Talos – A giant bronze automaton guarding Crete
+
+### 3. Cursed & Undead Beings
+1. Medusa – A Gorgon whose gaze turns men to stone
+2. The Minotaur – A half-man, half-bull trapped in the Labyrinth
+3. Empusa – A shape-shifting demoness who fed on travelers
+4. Lamia – A child-devouring night monster, once a beautiful queen
+5. The Spartoi – Sown warriors who sprang from dragon’s teeth
+6. Eurynomos – A flesh-eating Underworld demon
+
+### 4. Hostile Humanoids & Giants
+1. Polyphemus – The Cyclops blinded by Odysseus
+2. The Laestrygonians – A tribe of giant cannibals
+3. Antaeus – A giant who drew strength from the earth, slain by Heracles
+4. The Aloadae (Otus & Ephialtes) – Twin giants who tried to storm Olympus
+5. Tityos – A giant punished in Tartarus for assaulting Leto
+6. The Hecatoncheires – Hundred-handed giants, allies of Zeus
+
+### 5. Divine & Semi-Divine Adversaries
+1. Ares – The war god, often an antagonist in myths
+2. Hera – Queen of the gods, who tormented many heroes
+3. Poseidon – God of the sea, who sent monsters against Odysseus
+4. Dionysus’ Pirates – Men turned into dolphins for opposing the god
+5. The Dioscuri (Castor & Pollux) – Sometimes foes in rival myths
+6. Procrustes – A bandit who stretched or amputated victims to fit his bed
+
+### 6. Modern Interpolations & Reinventions
+1. The Fury (from Percy Jackson) – A vengeance spirit adapted for modern audiences
+2. Kampê (from The Lightning Thief) – A dragon-woman hybrid guarding Tartarus
+3. The Manticore (modern depictions) – Reinvented as a more intelligent, sadistic foe
+4. Automaton Spartoi (from God of War) – Mechanical warriors inspired by myth
+5. The Sirens (modern horror versions) – Reimagined as more monstrous and lethal
+6. The Colchian Bull (modern fantasy) – A fire-breathing bull with enhanced abilities
+
+===== Sides =====
+
+### 1. The Olympian Pantheon & Allies
+1. Zeus’ Faction – The king of gods and his loyalists – Athena, Apollo, Hermes
+2. Hera’s Circle – The queen of gods and her supporters – Hephaestus, some nymphs
+3. Poseidon’s Domain – Sea gods, nymphs, and oceanic creatures
+4. The Underworld Court – Hades, Persephone, and their loyal spirits
+5. Ares’ Warband – The god of war and his chaotic followers
+6. Artemis’ Hunters – The maiden huntresses and their sacred beasts
+
+### 2. The Titans & Their Legacy
+1. The Fallen Titans – Kronos, Iapetus, and other imprisoned Titans
+2. Prometheus’ Rebels – Titans and demigods who side with humanity
+3. Atlas’ Burden-Bearers – Those who resent the Olympian order
+4. Oceanus’ Neutral Waters – The Titan of the sea who avoided war
+5. Themis’ Oracles – Titans who foresaw Olympian victory and adapted
+6. Hyperion’s Remnants – Scattered followers of the sun Titan
+
+### 3. Heroic & Mortal Factions
+1. The Argonauts – Jason’s legendary crew of heroes
+2. The Myrmidons – Achilles’ elite warriors
+3. The Seven Against Thebes – A doomed alliance of champions
+4. The Athenian Royal Line – Theseus’ legacy and defenders
+5. Spartan Warbands – Fierce mortal warriors favored by Ares
+6. The Trojan Loyalists – Defenders of Troy, blessed by Apollo and Aphrodite
+
+### 4. Monstrous & Chthonic Forces
+1. Typhon’s Brood – Storm giants and lesser monstrosities
+2. Echidna’s Spawn – The Hydra, Cerberus, Chimera, etc
+3. The Gorgon Sisters – Medusa’s cursed kin and their followers
+4. The Underworld’s Wrath – Erinyes (Furies), Keres, and vengeful dead
+5. Hecate’s Night Hags – Witch-spirits and crossroads phantoms
+6. The Siren Song Cult – Enchanters who lure sailors to doom
+
+### 5. Neutral & Independent Powers
+1. The Oracle of Delphi – Apollo’s mouthpiece, politically neutral
+2. The Muses’ Court – Patrons of art, above petty conflicts
+3. The Nereids & River Gods – Nature spirits who avoid divine politics
+4. The Satyr Wildbands – Dionysian revelers who serve no master
+5. The Amazons – Warrior women who clash with and aid heroes
+6. The Centaur Tribes – Divided between wisdom (Chiron) and savagery
+
+### 6. Modern Reimaginings & Expanded Lore
+1. The Demigod Rebellion – Modern half-bloods resisting Olympian rule
+2. The New Titans (Percy Jackson) – A resurgent Titan army
+3. Hades’ Reformists – Underworld moderates seeking balance
+4. The Mechanized Hephaestians – Steampunk followers of Hephaestus
+5. The Cult of Kronos (God of War) – A fanatical revivalist sect
+6. The Neo-Mycenaeans – A mortal faction rediscovering ancient magic
+
+===== Twists =====
+
+### 1. Divine Interventions
+1. A God Claims You Are Their Secret Child – DNA test? No. Lightning bolt
+2. Your Fate Was Altered By A Misheard Prophecy – The Oracle sneezed at a key moment
+3. A Deity Switches Bodies With You To Teach You A Lesson – Enjoy being a swan today
+4. Your Greatest Ally Was A God In Disguise (And They’re Done Helping) – Bye, mysterious old beggar!
+5. Two Gods Make You The Prize Of A Bet – Will you choose wisdom or love? (Spoiler: You lose either way.)
+6. Zeus ‘Blesses’ Your Bloodline – Congrats, your family is now cursed for 10 generations
+
+### 2. Prophecy Problems
+1. The Prophecy Was Right… Just Not About You – Wrong chosen one, pal
+2. You Fulfill The Prophecy By Trying To Avoid It – Oedipus.exe has stopped working
+3. The Oracle Left A Key Detail Out (On Purpose) – You’ll win the battle! (The war, though…)
+4. The Prophecy Was A Metaphor – Break the chains meant politically, not the actual chains
+5. A Rival Paid The Oracle To Lie – Surprise, you’ve been gaslit by the divine
+6. The Prophecy Expires At Dawn – Clock’s ticking, and you’re almost there
+
+### 3. Identity Crises
+1. You’re A Reincarnated Hero (But Your Past Life Hates You) – Your soul’s previous owner is pissed
+2. Your Parentage Was Fabricated To Protect You – Surprise, you’re not the lost prince. Or are you?
+3. You’ve Been Raised To Fear Your True Nature – Why do I turn into a wolf on full moons?
+4. Your Mentor Erased Your Memories ‘For Your Own Good’ – Remembering now would break you
+5. You’re A Mortal Copy Of A God’s Lost Lover – They’re very clingy about it
+6. Your Name Was A Typo On The Hero Roster – The Fates won’t admit the mistake
+
+### 4. Monster Mayhem
+1. The Monster Is A Cursed Relative – That’s Auntie Medusa to you
+2. The Beast Is The Guardian Of Something Precious – Kill it, and the treasure crumbles
+3. You’re The Real Monster In This Story – The ‘beast’ was just defending itself
+4. The Monster Is A God’s Pet – Oops, you just kicked Zeus’ favorite hellhound
+5. The Labyrinth Is The Monster – The walls are hungry
+6. The ‘Monster’ Is A Misunderstood Inventor – Daedalus just wanted to help
+
+### 5. Love & Betrayal
+1. Your Lover Is A Spy For Your Enemy – Those sweet nothes? Coded attack plans
+2. Your Greatest Rival Is Your Secret Sibling – Family reunions are awkward
+3. Your Best Friend Took The Credit For Your Deeds – And now they get the godly blessing
+4. You Were The Backup Plan – The prophecy wanted them, but they died. You’ll do
+5. Your Sacrifice Was For Nothing – The gods already forgave them. You just didn’t ask
+6. Your Love Cursed You Both – True love’s kiss? More like true love’s hex
+
+### 6. Cosmic Jokes
+1. Your Divine Gift Is A Monkey’s Paw – Immortality… as a statue
+2. The Artifact You Sought Was In Your Pack The Whole Time – The journey was the point
+3. The War Could’ve Been Avoided With One Conversation – But pride
+4. You Were The Villain In Someone Else’s Prophecy – Congrats, you’re their final boss
+5. The Gods Just Wanted A Good Story – Your suffering is entertaining
+6. The Fates Misplaced Your Thread – You’re technically not supposed to be alive
+
+===== Rides =====
+
+### 1. Divine Chariots & Celestial Steeds
+1. Helios' Solar Chariot – The sun god's fiery chariot pulled by four winged steeds – Pyrois, Aeos, Aethon, Phlegon
+2. Poseidon's Hippocampus-Drawn Chariot – A sea chariot pulled by half-horse, half-fish creatures
+3. Selene's Moon Chariot – Drawn by a pair of silver-white oxen – or horses in later myths
+4. Ares' War Chariot – Black stallions with flaming manes, embodying chaos and battle-lust
+5. Hermes' Psychopomp Chariot – A ghostly vehicle for guiding souls, pulled by shadow-steeds
+6. Athena's Owl-Winged Chariot – A vessel of wisdom, gliding silently on divine winds
+
+### 2. Legendary Beasts & Monstrous Mounts
+1. Pegasus – The winged horse born from Medusa's blood, tamed by Bellerophon
+2. The Mares of Diomedes – Man-eating horses, symbols of untamed fury
+3. The Minotaur's Labyrinthine Chariot – A monstrous, maze-navigating vehicle – modern reinterpretation
+4. Cerberus as a Mount – A three-headed hound ridden by a death-defying hero – modern myth
+5. The Chimera – Part lion, goat, and serpent, a terrifying but rideable hybrid
+6. Griffin-Drawn Chariot – Used by Hyperborean kings or Apollo in some tales
+
+### 3. Heroic Vessels & Tragic Ships
+1. The Argo – Jason's ship, infused with the spirit of the oracle-wood from Dodona
+2. Odysseus' Cursed Raft – A doomed vessel from his wanderings, embodying isolation
+3. Theseus' Ship (Paradox Vessel) – The philosophical ship that renews itself over time
+4. The Black Sail Ship of Aegeus – A tragic vessel carrying false news, leading to a king's suicide
+5. Perseus' Invisible Boat – Gifted by the Nereids to escape unseen – modern elaboration
+6. The Ship of Theseus (Reconstructed) – A ghostly, ever-rebuilt phantom ship – Jungian archetype
+
+### 4. Cosmic & Mythic Spacecraft
+1. The Icarus Ascendant – A golden solar-winged starship that flies too close to a sun
+2. The Okeanides Deep-Dive – A submersible/spaceship exploring celestial oceans – Poseidon-inspired
+3. The Daedalus Labyrinth-Cruiser – A self-reconfiguring vessel that mirrors the Minotaur's maze
+4. The Promethean Firebringer – A stolen divine-tech ship carrying forbidden knowledge
+5. The Nyx Shadow-Jumper – A stealth craft that moves between darkness and light
+6. The Oracle of Delphi (AI Vessel) – A sentient ship that speaks in riddles and prophecies
+
+### 5. Psychopomp Vehicles & Underworld Transports
+1. Charon's Skiff – The ferryman's boat, now reimagined as a spectral barge or ghost-ship
+2. Hades' Silent Chariot – A soundless, obsidian-black vehicle pulled by deathless steeds
+3. Persephone's Seasonal Elevator – A modern take: a biosphere-ship shifting between worlds
+4. Orpheus' Resonance Pod – A musical vessel that harmonizes with the underworld's frequencies
+5. The Elysian Fields Cruiser – A golden ship ferrying heroes to paradise
+6. The Lethe Memory-Wiper – A drone-like craft that erases identities – Jungian shadow-tech
+
+### 6. Jungian Archetype Vehicles
+1. The Anima Skiff – A shape-shifting vessel reflecting the rider's inner self
+2. The Shadow Steed – A dark, untamed mount embodying repressed instincts
+3. The Hero's Quantum Chariot – A probability-riding vehicle that exists in multiple mythic timelines
+4. The Trickster's Mirage Bike – A vehicle that deceives, appearing and vanishing at will
+5. The Wise Old Man's Tortoise-Shell Ship – Slow but infinitely wise, carrying ancient truths
+6. The Self's Ouroboros Craft – A serpentine ship that consumes and renews itself eternally
+
+===== Folk =====
+
+### 1. The Olympian Pantheon
+1. The Celestial Aetherians – Beings of pure cosmic order, embodying the Olympian gods' will
+2. The Chthonic Nyxborn – Shadow-dwellers, children of Nyx (Night) and Erebus – Darkness
+3. The Titan Exiles – Ancient, colossal beings imprisoned in cosmic voids or planetary cores
+4. The Okeanides – Fluid-bodied entities of the celestial seas, descendants of Oceanus
+5. The Cyclopean Forge-Clans – One-eyed smiths who craft divine weapons in stellar foundries
+6. The Fates (Moirai Algorithm) – A tripartite AI or cosmic entity weaving destiny into reality
+
+### 2. Heroic & Cursed Lineages
+1. The Demigod Scions – Half-human, half-divine hybrids with fading powers in a modern cosmos
+2. The Atreides Exiles – A bloodline cursed by the gods, doomed to repeat tragic cycles
+3. The Amazon Star-Kin – A matriarchal warrior race, now expanded beyond Earth
+4. The Minotaur Gene-Tribe – A fractured people carrying the labyrinth’s curse in their DNA
+5. The Sisyphus Repeaters – A race eternally bound to futile tasks, seeking redemption
+6. The Orphic Resonance-Born – Ascended souls who remember past lives through cosmic song
+
+### 3. Mythic Monstrous Races
+1. The Gorgon Exiles – Petrifying gaze-users, now a dying race hiding in asteroid belts
+2. The Harpy Stormcallers – Winged scavengers who ride solar winds and feast on lost ships
+3. The Sphinx Enigma-Cult – A race that guards cosmic riddles, annihilating those who fail
+4. The Centaur Nomads – Half-stellar, half-beast drifters torn between wisdom and savagery
+5. The Lamia Void-Weavers – Energy-draining serpentine beings lurking in dead space
+6. The Echidna Spawn – A shapeshifting brood of hybrid horrors, ever-evolving
+
+### 4. Lost Civilizations & Forgotten Peoples
+1. The Hyperborean Dreamers – An advanced, long-vanished race who transcended physical form
+2. The Atlantean Ruin-Walkers – Survivors of a drowned world, now living in hollow planets
+3. The Lemurian Echo-Clones – A people who exist as psychic imprints in cosmic radiation
+4. The Telchines – Ancient artificers cursed into sea-beasts, now cyborgs seeking revenge
+5. The Myrmidon Swarm – A hive-mind born from ants, now a relentless mechanical legion
+6. The Lotus-Eater Simulacra – A race lost in virtual paradises, their bodies atrophied
+
+### 5. Cosmic & Transcendent Beings
+1. The Chaos Progenitors – Primordial entities of the void, predating gods and time
+2. The Aeon Judges – Time-watchers who ensure mythic cycles repeat across the cosmos
+3. The Oneiroi (Dream Wraiths) – Beings who sculpt reality from collective unconsciousness
+4. The Promethean Rebels – A faction that steals divine fire to uplift mortal races
+5. The Elysian Ascended – Souls who transcended death, now energy-based lifeforms
+6. The Dionysian Fractals – A fragmented hive-mind of ecstasy and madness
+
+### 6. Jungian Archetype Races
+1. The Shadow Dwellers – A race embodying repressed instincts, lurking in dark matter
+2. The Anima/Animus Merge – Androgynous beings of perfect balance, seeking unity
+3. The Puer Aeternus (Eternal Youth) – A race refusing to age, trapped in adolescent stasis
+4. The Senex Tyrants – Ancient, rigid rulers enforcing cosmic order through fear
+5. The Trickster Collective – A chaotic, shapeshifting species that defies all laws
+6. The Self-Realized – A rare, enlightened race who have become living archetypes
+
+
+===== Magic =====
+
+### 1. Spells & Pharmakeia
+
+1. Flesh to marble
+2. Whispers of Pythia
+3. Lotus trance veil
+4. Necromantic blood libation
+5. Siren song lure
+6. Phantom aegis shield
+
+### 2. Ancient Curses
+
+1. Tantalising eternal hunger
+2. Unbelieved true prophecy
+3. Petrifying gorgon glare
+4. Rotting bloodline guilt
+5. Melting wax wings
+6. Iron fate binding
+
+### 3. Mythic Artifacts
+
+1. Golden fleece shroud
+2. Sun-forged bronze spear
+3. Thread of Ariadne
+4. Helm of darkness
+5. Unstringable hero bow
+6. Apple of discord
+
+### 4. Divine Blessings
+
+1. Athena's strategic clarity
+2. Hermes' wind-swift stride
+3. Invincible Achilles skin
+4. Prophetic music grace
+5. Dionysian ecstatic fury
+6. Zeus' thunderous authority
+
+### 5. Sacred Geas & Oaths
+
+1. Stygian oath bound
+2. Sacred Xenia vow
+3. Never look behind
+4. Slay firstborn beast
+5. Refuse mortal crown
+6. Silence before oracle
+
+### 6. Archetypal Transformations
+
+1. Golden rain shower
+2. Beast shape metamorphosis
+3. Star constellation ascension
+4. Shadow self emergence
+5. Laurel tree turning
+6. Living statue rebirth
+
+===== Vibes =====
+
+### 1. Materials & Textures
+
+1. Sun-baked white marble
+2. Weathered bronze patina
+3. Olive oil slick
+4. Bleached goat bone
+5. Coarse woven linen
+6. Smouldering cedar wood
+
+### 2. Visual Aesthetic & Light
+
+1. Harsh Mediterranean sun
+2. Blinding sea glare
+3. Flickering oil lamp
+4. Stark black-figure terracotta
+5. Chthonic cave darkness
+6. Shimmering golden hour
+
+### 3. Sensory Atmosphere
+
+1. Salt air and pine
+2. Buzzing cicada chorus
+3. Distant thunder rumbling
+4. Sweet frankincense smoke
+5. Stagnant underworld mist
+6. Heavy wine-dark sea
+
+### 4. Telling Details & Traces
+
+1. Shattered votive offering
+2. Dried blood on altar
+3. Abandoned sandal strap
+4. Unfinished marble relief
+5. Wine-stained banquet floor
+6. Scraped strigil oil
+
+### 5. Architectural Features
+
+1. Fluted Doric column
+2. Sunlit inner peristyle
+3. Overgrown mountain shrine
+4. Dust-choked olive press
+5. Loom with dangling weights
+6. High cliffside acropolis
+
+### 6. Archetypal & Psychological Vibes
+
+1. Looming tragic fate
+2. Cold divine indifference
+3. Primal Dionysian frenzy
+4. Quiet heroic melancholy
+5. Lingering ancestral guilt
+6. Echoing oracle silence
+
+===== Plot =====
+
+### 1. THE CALL TO ADVENTURE  
+1. [ORACLE] prophesies that [HERO] will [FATEFUL ACT], angering [DIVINE ENTITY]
+2. [HERO] discovers their true parentage is [DIVINE/MONSTROUS], revealed by [MENTOR]
+3. [KING] commands [HERO] to [IMPOSSIBLE TASK] or face [PUNISHMENT]
+4. [HERO]’s homeland is cursed by [GOD] due to [SIN], forcing exile
+5. [HERO] is marked by [DIVINE SIGN] (e.g., lightning, golden fleece), drawing [FOES]
+6. [MENTOR] gifts [HERO] with [MAGICAL ITEM], warning of [FUTURE BETRAYAL]
+
+### 2. TRIALS AND ALLIES
+1. [HERO] outwits [MONSTER] (e.g., Sphinx, Cyclops) using [CLEVER TRICK]
+2. [HERO] is tested by [DIVINE BEING] (e.g., Apollo, Hermes) to prove [VIRTUE]
+3. [SHAPESHIFTING ALLY] aids [HERO] in exchange for [PROMISE]
+4. [HERO] navigates [LABYRINTH/MAZE], pursued by [MINOTAUR-LIKE FOE]
+5. [TEMPTER] (e.g., Siren, Sorceress) offers [HERO] [ILLUSIONARY REWARD], resisted via [FLAW]
+6. [HERO] loses [COMPANION] to [TRAGIC FATE] (e.g., hubris, sacrifice)
+
+### 3. DIVINE INTERVENTION
+1. [GOD] disguises as [MORTAL] to test [HERO]’s [XENIA/HOSPITALITY]
+2. [HERO] angers [GOD] by [DEFIANT ACT], invoking [WRATH (storm, plague)]
+3. [PATRON GOD] intervenes to save [HERO] from [FOE], demanding [LOYALTY OATH]
+4. [HERO] descends to [UNDERWORLD], bargaining with [HADES/PERSEPHONE] for [BOON]
+5. [CURSED OBJECT] (e.g., Pandora’s Box) unleashes [CHAOS] due to [HERO]’s curiosity
+6. [HERO] is granted [DIVINE BOON] (e.g., invincibility) but with [HIDDEN COST]
+
+### 4. THE FALL
+1. [HERO] ignores [WARNING] from [SEER], causing [CATASTROPHE]
+2. [HERO] boasts of [ACHIEVEMENT], provoking [NEMESIS] to [PUNISHING ACT]
+3. [HERO] betrays [LOYAL COMPANION] for [POWER/LOVE], losing [TRUST]
+4. [HERO] kills [INNOCENT] in [BLIND RAGE], cursed by [FURIES]
+5. [HERO] rejects [DIVINE MESSAGE], choosing [PRIDE] over [FATE]
+6. [HERO]’s [FLAW] (e.g., greed, lust) corrupts [MAGICAL GIFT], turning it [EVIL]
+
+### 5. KATABASIS
+1. [HERO] wanders [FOREIGN LAND] as [PENANCE], haunted by [GHOSTS OF PAST]
+2. [HERO] is imprisoned by [TYRANT] and must [SOLVE RIDDLE/PERFORM LABOR]
+3. [HERO] battles [ALTER EGO/SHADOW SELF] in [SYMBOLIC DREAM]
+4. [HERO] sacrifices [BODY PART/LOVED ONE] to [DARK ENTITY] for [KNOWLEDGE]
+5. [HERO] is transformed into [BEAST/STATUE] by [GOD’S CURSE], until [CONDITION]
+6. [HERO] descends to [UNDERWORLD] to rescue [LOVED ONE], but [ETERNAL CONDITION]
+
+### 6. NOSTOS
+1. [HERO] returns in disguise, tests [KINGDOM]’s [MORAL DECAY], then [OVERTHROWS]
+2. [HERO] atones by [FINAL LABOR] (e.g., cleansing stables, slaying dragon)
+3. [HERO] forgives [TRAITOR], but [COSMIC JUSTICE] strikes [TRAITOR] down
+4. [HERO] ascends to [OLYMPUS/STARS], becoming [CONSTELLATION/IMMORTAL]
+5. [HERO]’s [LEGACY] (e.g., city, artifact) becomes [SYMBOL OF HOPE/WARNING]
+6. [HERO] dies in [AMBIGUOUS CIRCUMSTANCE], leaving [PROPHECY UNFULFILLED]
+
+== =================================== ==
+
+== Adventure 1 : The Odyssey ==
+
+### 1. Foundation
+
+1. [PARTY] flees [FALLEN PORT] aboard [VESSEL] carrying [SACRED CARGO], pursued by [ENEMY FLEET]
+2. [HOSTILE GOD] strikes [PARTY'S VESSEL] with [MYTHIC STORM], stranding them near [UNCHARTED ISLE]
+3. [PARTY] discovers [VESSEL'S NAVIGATOR] was murdered, leaving only a [CRYPTIC MAP]
+4. [ORACLE] tasks [PARTY] to collect [THREE DIVINE RELICS] scattered across [FORBIDDEN ARCHIPELAGO]
+5. [PARTY] accepts a contract to escort [EXILED ROYAL] across [MONSTER-INFESTED SEAS]
+6. [DISTRESS BEACON] draws [PARTY'S VESSEL] toward a [MYSTERIOUS REEF] masking a [SINKING CITY]
+
+### 2. Obstacle
+
+1. [HYDRA/SEA BEAST] attacks [PARTY'S VESSEL], forcing [PARTY] to defend the [MAIN MAST]
+2. [ISLAND GUARDIAN] blocks the only [SAFE HARBOUR] until [PARTY] proves their [HEROIC VALOUR]
+3. [SIREN CULT] casts a [SPELL OF APATHY], forcing [PARTY MEMBER] to snap the [CREW] awake
+4. [AUTOMATON] patrols the [SHORELINE], targeting any [VESSEL] carrying [STOLEN METAL]
+5. [PACK OF HARPIES] steals [PARTY'S RATIONS], nesting atop a [PRECIPITOUS CLIFF]
+6. [CURSED FOG] blinds [PARTY], requiring a [RISKY RITUAL] to navigate the [JAGGED ROCKS]
+
+### 3. Complication
+
+1. [SORCERESS] offers [FRESH SUPPLIES] if [PARTY] surrenders [PARTY MEMBER'S ANCESTRAL ITEM]
+2. [PARTY] discovers [ISLAND INHABITANTS] are [CURSED SHADES] who forget everything at [SUNSET]
+3. [ISOLATED CULT] demands [PARTY] choose which [CREW MEMBER] to sacrifice to [LOCAL DEITY]
+4. [PARTY MEMBER'S KIN] appears on [ISLAND], bound in service to a [PARADISE TRAP]
+5. [RIVAL EXPLORERS] reach the [RUINED TEMPLE] first, proposing a [TREACHEROUS ALLIANCE]
+6. [RITUAL PUZZLE] guards the [FRESHWATER SPRING], requiring [SACRED KNOWLEDGE] to unlock
+
+### 4. Reversal
+
+1. [DISASTER] strikes [PARTY'S VESSEL], destroying [PROVISIONS/RUDDER] during a [SUDDEN ATTACK]
+2. [PATRON GOD] withdraws [DIVINE FAVOUR] due to a [SACRED TABOO] broken by [CREW]
+3. [MONSTER] awakens from [DEEP SLUMBER], trapping [PARTY] inside an [ISLAND CAVERN]
+4. [SURPRISE BETRAYAL] by [TRUSTED SHIPMATE] leaves [PARTY] stranded without a [VESSEL]
+5. [DEADLY PLAGUE] infects [CREW], leaving only hours before [VESSEL] becomes a [GHOST SHIP]
+6. [CHTHONIC VORTEX] opens beneath [VESSEL], threatening to drag [PARTY] into [UNDERWORLD]
+
+### 5. Climax
+
+1. [PARTY] confronts [SEA TITAN/CHIEF VILLAIN] in the heart of a [CRUMBLING SANCTUARY]
+2. [PARTY'S VESSEL] engages in a [NAVAL BATTLE] against [USURPER'S WAR-GALLEY] in a [STORMY STRAIT]
+3. [PARTY] fights [CORRUPTED GUARDIAN] to break [ISLAND'S CURSE] before [VOLCANO ERUPTS]
+4. [PARTY] executes a synchronised assault on [PIRATE HAVEN] to reclaim [STOLEN RELIC]
+5. [PARTY] battles [SHAPE-SHIFTING DEITY] on a [SHALLOW REEF] as the [TIDE RISES]
+6. [PARTY] stands against [HERD OF MONSTROSITIES] to defend [LAST SURVIVING REFUGEES]
+
+### 6. Resolution
+
+1. [PARTY] reaches [HOME PORT], realising their [JOURNEY] transformed them into [LIVING LEGENDS]
+2. [DIVINE REVELATION] reveals [REWARD] holds a [NEW PROPHECY] for [PARTY'S FUTURE]
+3. [PARTY] secures [HOME HEARTH], but must reckon with the [COST OF LIVES LOST]
+4. [PATRON DEITY] grants [IMMORTAL FAVOUR], elevating [PARTY'S VESSEL] into a [CONSTELLATION]
+5. [PARTY] claims [CONQUERED ISLE], founding a [NEW POLIS] upon its [RUINS]
+6. [SURVIVING CREW] disperses across [GREEK WORLD], spreading [SONGS OF PARTY'S DEEDS]
+
+== Adventure 2 : The Polis ==
+
+### 1. Foundation
+
+1. [PARTY] leads [EXILED REFUGEES] into [WILD FRONTIER], guided by a [CRYPTIC ORACLE PROPHECY]
+2. [PARTY] surveys [UNCLAIMED VALLEY], discovering [ANCIENT RUINS] guarded by a [LURKING MONSTER]
+3. [REFUGEES] panic as [SACRED HEARTH-FIRE] goes out during a [DIVINE STORM], requiring a [CLEANSING RITUAL]
+4. [PARTY] must choose between settling a [DEFENSIBLE HILLTOP] without water or a [FERTILE RIVERBANK] exposed to [RAIDERS]
+5. [SURVEYING PARTY] finds a [POISONED SPRING], requiring [PARTY] to purge the [CORRUPTION] before [REFUGEES] perish
+6. [DIVINE OMEN] marks a [SACRED TREE], but a [LOCAL CENTAUR TRIBE] claims the land is [FORBIDDEN GROUND]
+
+### 2. Obstacle
+
+1. [TERRITORIAL BEAST] attacks the [INITIAL ENCAMPMENT], threatening to scatter [LIVESTOCK/SUPPLIES]
+2. [ANCIENT NYMPH] demands a [SACRED COMPACT] before allowing [PARTY] to fell [TIMBER FOR WALLS]
+3. [MONSTROUS GUARDIAN] blocks access to the [LOCAL QUARRY], halting construction of [THE ACROPOLIS]
+4. [HOSTILE NATIVE FACTION] ambushes [WORK CREWS], taking a [PROMINENT CITIZEN] hostage
+5. [CHTHONIC SPIRIT] awakens under [FOUNDATION STONES], demanding a [BLOOD SACRIFICE/OFFERING]
+6. [PLAGUE OF BEASTS] swarms [FLESHING FARMS], forcing [PARTY] to secure [CRUCIAL CROPS]
+
+### 3. Complication
+
+1. [FACTION LEADER] inside [SETTLEMENT] demands [TYRANNICAL LAWS], threatening a [CIVIL SCHISM]
+2. [TWO DIVINE PATRONS] demand the [MAIN TEMPLE] be dedicated to them, risking [GODLY WRATH]
+3. [RIVAL KINGDOM'S ENVOY] arrives, demanding [HEAVY TRIBUTE] or facing [IMMEDIATE WAR]
+4. [SETTLER] breaks a [SACRED TABOO], forcing [PARTY] to execute [JUSTICE] without triggering a [BLOOD FEUD]
+5. [SECRET CULT] forms among [REFUGEES], worshipping a [DARK DEITY] in secret [CAVERNS]
+6. [STRANGER] arrives claiming [ANCESTRAL RIGHT] to [THE LAND], bringing a [SEALED ROYAL DECREE]
+
+### 4. Reversal
+
+1. [NEIGHBOURING TYRANT] launches a [SURPRISE SIEGE] before [SETTLEMENT WALLS] are completed
+2. [DIVINE CURSE] strikes [SETTLEMENT'S CROPS], threatening [WINTER STARVATION] unless a [QUEST] is undertaken
+3. [TRAITOR WITHIN] sabotages [GRANARY/ARMOURY], fleeing to [HOSTILE KINGDOM] with the [FOUNDING CHARTER]
+4. [EARTHQUAKE] collapses [THE CITADEL], unearthing an [ANCIENT CHTHONIC HORROR]
+5. [ALLIED NEIGHBOUR] breaks [TREATY] and joins an [INVADING ALLIANCE], leaving [POLIS] isolated
+6. [MONSTROUS HORDE] unites under a [WARLORD], marching directly on the [FLESHING SETTLEMENT]
+
+### 5. Climax
+
+1. [PARTY] leads [SETTLER MILITIA] in a [DESPERATE SIEGE DEFENCE] against [INVADING ARMY] at [CITY GATES]
+2. [PARTY] fights [CORRUPTED TITAN/MONSTER] in the [BURNING PLAZA] to save [THE SACRED HEARTH]
+3. [PARTY] engages [RIVAL TYRANT] in [SINGLE COMBAT] before [BOTH ARMIES] on the [BATTLEFIELD]
+4. [PARTY] performs a [HIGH RITUAL] under a [RAGING STORM] while defending [TEMPLE] from a [CHTHONIC HORDE]
+5. [PARTY] infiltrates [INVADING WARLORD'S CAMP], assassinating [RIVAL LEADER] to break [THE SIEGE]
+6. [PARTY] makes a [FINAL STAND] at [THE ACROPOLIS], channeling [PATRON GOD'S FAVOUR] to turn [THE TIDE]
+
+### 6. Resolution
+
+1. [POLIS] is formally consecrated, with [PARTY] crowned as [FOUNDING ARCHONS/HEROES]
+2. [PATRON GOD] sends a [PERMANENT BLESSING], transforming [POLIS] into a [SACRED SANCTUARY]
+3. [SURVIVING SETTLERS] carve [PARTY'S DEEDS] into a [MARBLE MONUMENT], establishing an [ANNUAL FESTIVAL]
+4. [SURRENDERED FOES] offer a [PERPETUAL ALLIANCE], integrating into the [NEW CITIZENRY]
+5. [PROPHECY] reveals the [NEW POLIS] will one day conquer the [OLD HOMELAND] that exiled [REFUGEES]
+6. [PARTY MEMBER] ascends [THRONE], while [REST OF PARTY] sets out toward the [NEXT FRONTIER]
+
+== Adventure 3 : The Siege ==
+
+### 1. Foundation
+
+1. [PARTY] joins [COALITION ARMY] encamped outside [IMPREGNABLE FORTRESS], tasked with breaking a [YEARS-LONG STALEMATE]
+2. [SUPREME COMMANDER] orders [PARTY] to infiltrate [FORTRESS OUTPOST] to steal [DEFENCE PLANS]
+3. [PARTY] investigates a [SUDDEN PLAGUE] striking [CAMP], suspecting [DIVINE WRATH] or [ENEMY POISON]
+4. [ORACLE] reveals [CITY] cannot fall until [PARTY] retrieves [DIVINE RELIC] hidden inside [SIEGE ZONE]
+5. [PARTY] is tasked with scouting a [SECRET WATERWAY] feeding [FORTRESS], guarded by [HOSTILE NATURE SPIRITS]
+6. [RIVAL HERO] challenges [PARTY] for command of [ELITE VANGUARD UNIT] before [FIRST ASSAULT]
+
+### 2. Obstacle
+
+1. [PARTY] must destroy [MASSIVE SIEGE ENGINE] built by [ENEMY ENGINEER] before it wipes out [COALITION CAMP]
+2. [CHAMPION OF FORTRESS] steps between [ARMIES], demanding [SINGLE COMBAT] against [PARTY MEMBER]
+3. [PATROL OF AUTOMATONS] guards [DEFENSIVE WALLS], targeting any [INFILTRATORS] attempting a [NIGHT CLIMB]
+4. [PARTY] attempts to sabotage [ENEMY SUPPLY CONVOY], but encounters a [BRUTAL MERCENARY BAND]
+5. [DIVINE BEAST] sent by [PATRON GOD OF FORTRESS] guards [MAIN GATES], repelling all [SIEGE TOWERS]
+6. [CURSED TRENCH] filled with [GHOSTLY REVENANTS] blocks [COALITION'S APPROACH], requiring a [BLOOD RITUAL]
+
+### 3. Complication
+
+1. [PARTY] captures [ROYAL HOSTAGE], causing a [MORAL SCHISM] between [COALITION LEADERS] wanting [EXECUTION OR RANSOM]
+2. [PARTY MEMBER'S KIN] is discovered fighting on [ENEMY'S SIDE], bound by an [UNBREAKABLE OATH]
+3. [TRAITOR WITHIN COALITION] leaks [ATTACK PLANS] to [FORTRESS], forcing [PARTY] to unmask them quietly
+4. [GOD OF WAR] demands a [HEROIC SACRIFICE] from [PARTY] before granting [DIVINE FAVOUR] in upcoming battle
+5. [DIPLOMATIC ENVOY] offers [SECRET PASSAGE] into [CITY], but demands [PARTY] betray [COALITION COMMANDER]
+6. [RIVAL COALITION FACTION] threatens to abandon [SIEGE], requiring [PARTY] to resolve an [OLD FEUD]
+
+### 4. Reversal
+
+1. [ENEMY SORCERER] summons [DIVINE FIRE], burning [COALITION FLEET/CAMP] and trapping [ARMY] on [SHORELINE]
+2. [RALLYING COUNTER-ATTACK] breaks through [COALITION LINES], slaying [SUPREME COMMANDER] and causing [MASS PANIC]
+3. [PARTY] is captured during [INFILTRATION MISSION] and thrown into [FORTRESS DUNGEON] before [FINAL ASSAULT]
+4. [PATRON GOD] shifts allegiance to [FORTRESS], striking [PARTY] with a [WEAKENING CURSE]
+5. [SUPPLY LINES] are severed by [ENEMY CAVALRY], leaving [COALITION ARMY] facing [STARVATION]
+6. [SECRET WEAPON] engineered by [PARTY] malfunctions catastrophically, destroying [COALITION DEFENCE LINE]
+
+### 5. Climax
+
+1. [PARTY] leads [ELITE STRIKE TEAM] inside [STRATAGEM/WAR ENGINE] to open [GREAT GATES] from within
+2. [PARTY] battles [ENEMY KING/WARLORD] on [BURNING RAMPARTS] as [CITY] crumbles around them
+3. [PARTY] fights off [DIVINE GUARDIAN] in [TEMPLE DISTRICT] to destroy [RELIC PROTECTING FORTRESS]
+4. [PARTY] holds [GREAT BREACH] against an [OVERWHELMING HORDE] until [REINFORCEMENTS ARRIVE]
+5. [PARTY] confronts [CORRUPTED HERO] at [THE CITADEL], making a final choice between [HONOUR AND VICTORY]
+6. [PARTY] executes a desperate duel against [ENEMY DEMIGOD] while [BALLISTAS] rain fire on [BATTLEFIELD]
+
+### 6. Resolution
+
+1. [FORTRESS] falls to [COALITION], but [PARTY] must reckon with [BRUTAL PILLAGING] that follows
+2. [DIVINE REVELATION] warns [PARTY] that [VICTORY] has incurred [HEAVY DIVINE WRATH] for their [HOMEWARD VOYAGE]
+3. [PARTY] claims [CONQUERED CITADEL], securing [LEGENDARY SPOILS OF WAR] and [ETERNAL KLEOS]
+4. [SURVIVING FOES] swear [OATH OF VASSALAGE] to [PARTY], laying groundwork for a [NEW EMPIRE]
+5. [TRAGIC COST OF SIEGE] leaves [COALITION] fractured, forcing [PARTY] to return home to [CHANGED LANDS]
+6. [FALLEN CHAMPIONS] are given a [MYTHIC FUNERAL PYRE], immortalising [PARTY'S DEEDS] in [EPIC POETRY]
+
+== Adventure 4 : The Prophecy ==
+
+### 1. Foundation
+
+1. [ORACLE] delivers a [TERRIBLE DOOM] predicting [PARTY MEMBER] will cause [CATASTROPHE]
+2. [PATRON GOD] warns [PARTY] that [KINGDOM] is fated to burn before [NEXT ECLIPSE]
+3. [PARTY] discovers an [ANCIENT TABLET] detailing the inevitable downfall of [PARTY MEMBER'S KIN]
+4. [PROPHECY] states that [PARTY] will inadvertently unleash [CHTHONIC MONSTER] upon [HOMELAND]
+5. [DYING SEER] leaves [PARTY] with a [FRAGMENTED WARNING] about a [TRUSTED ALLY'S BETRAYAL]
+6. [PARTY] consults [CHTHONIC ORACLE] to avert [PROPHESIED CURSE], receiving an even [DARKER OMEN]
+
+### 2. Obstacle
+
+1. [AGENT OF FATE] blocks [PARTY'S PATH] to prevent them altering [PROPHESIED OUTCOME]
+2. [GUARDIAN MONSTER] protects [FORBIDDEN TEMPLE] containing the [FLAW IN PROPHECY]
+3. [RESOLUTE SPHINX] demands [PARTY] solve a [PARADOX RIDDLE] before passing [MOUNTAIN BOUNDARY]
+4. [PARTY] must outrun a [DIVINE MESSENGER] bearing [PROPHECY-FULFILLING DECREE] to [RIVAL KING]
+5. [PACK OF FATE-BLESSED BEASTS] attacks [PARTY], driving them directly toward [FORBIDDEN RUIN]
+6. [CURSED STORM] forces [PARTY'S VESSEL] onto [MYTHIC ISLE], where [TIME] flows in reverse
+
+### 3. Complication
+
+1. [PARTY'S ATTEMPT] to prevent [PROPHESIED TRAGEDY] inadvertently sets the [FIRST STAGE] in motion
+2. [WISE HERMIT] reveals [PROPHECY] can only be subverted by sacrificing [PARTY MEMBER'S GREATEST TREASURE]
+3. [PARTY MEMBER] discovers their own [SECRET ANCESTRY] makes them the [CATALYST FOR DOOM]
+4. [RIVAL PARTY] works to fulfill [PROPHECY] to claim a [DIVINE BOON], forcing a [MORAL CONFLICT]
+5. [PARTY] must convince [STUBBORN KING] to abandon [THRONE] to avoid a [PROPHESIED MASSACRE]
+6. [WEAVER OF DESTINY] offers a [LOOPHOLE], but it requires [PARTY] to break a [SACRED OATH]
+
+### 4. Reversal
+
+1. [EVERY PRECAUTION] taken by [PARTY] directly causes the [NEXT PROPHESIED STEP] to occur
+2. [THE FATES] send a [NEMESIS] to enforce [DESTINY], stripping [PARTY] of [DIVINE FAVOUR]
+3. [KEY ARTIFACT] meant to break [CURSE] turns out to be the exact [WEAPON OF DESTRUCTION]
+4. [PROPHECY'S TIMELINE] accelerates due to [PARTY'S INTERFERENCE], leaving only [HOURS TO ACT]
+5. [PARTY MEMBER] is afflicted with [MADDENING HUBRIS], believing they have already [CHEATED FATE]
+6. [FALSE VISION] leads [PARTY] into an [AMBUSH], leaving [HOMELAND] completely undefended
+
+### 5. Climax
+
+1. [PARTY] confronts [AVATAR OF FATE/NEMESIS] inside [SANCTUARY OF DESTINY] as [PROPHECY] unfolds
+2. [PARTY] fights [CORRUPTED CHAMPION] who has embraced [DOOMED DESTINY] at [CRIMSON ALTAR]
+3. [PARTY] executes a [RISKY COSMIC GAMBIT] to trick [THE FATES] during a [TEMPESTUOUS CONJUNCTION]
+4. [PARTY] battles [DESPERATE KING] who tries to sacrifice [PARTY MEMBER] to save [KINGDOM]
+5. [PARTY] stands against [UNLEASHED CHTHONIC BEAST] while trying to avoid fulfilling [FINAL CONDITION]
+6. [PARTY MEMBER] prepares for [SELF-SACRIFICE] to break [THREAD OF DESTINY] before [ALARM TOLLS]
+
+### 6. Resolution
+
+1. [PROPHECY] is broken through [CLEVER LOOPHOLE], but [THE FATES] demand an [UNFORESEEN PRICE]
+2. [PARTY] saves [KINGDOM], but realises [PROPHECY] was a [METAPHOR] for their own [TRANSFORMATION]
+3. [DESTINY] is fulfilled in an [UNEXPECTED MANNER], granting [PARTY] surprising [PEACE AND FREEDOM]
+4. [PARTY] subverts [DOOM], incurring the [PERPETUAL ENMITY] of a [HOSTILE GOD]
+5. [TRAGIC TRIUMPH] leaves [PARTY MEMBER] cleansed of [CURSE], but their [ANCESTRAL LINE] is severed
+6. [NEW ORACLE] emerges from [RUINS], delivering a [FINAL REVELATION] about [PARTY'S NEXT DESTINY]
+
+== Adventure 5 : The Divine ==
+
+### 1. Foundation
+
+1. [FIRST GOD] and [SECOND GOD] select [STRATEGIC CITY] as their battleground, ordering [PARTY] to claim its [SACRED SANCTUARY]
+2. [HERALD OF FIRST GOD] grants [PARTY] a [DIVINE BOON], demanding they eliminate the [CHAMPION OF SECOND GOD]
+3. [PARTY] arrives at [BORDER PASS] to find two [MORTAL FACTIONS] waging war, each empowered by a [COMPETING DEITY]
+4. [DIVINE OMEN] reveals a [SACRED RELIC] in [STRATEGIC POLIS] is the linchpin to [FIRST GOD'S CONTROL]
+5. [PARTY] is caught in the crossfire as [ELEMENTAL MANIFESTATIONS] of [TWO GODS] devastate a [NEUTRAL VALLEY]
+6. [HIGH PRIEST] hires [PARTY] to investigate a [SACRED SHRINE], discovering both [GODS] are manipulating [THE CITY'S RULERS]
+
+### 2. Obstacle
+
+1. [MONSTROUS BEAST] blessed by [SECOND GOD] guards the [ONLY APPROACH] to [STRATEGIC CITY]
+2. [CHAMPION OF SECOND GOD] challenges [PARTY] to [JUDICIAL COMBAT] before [NEUTRAL COUNCIL]
+3. [SACRED GROVE] created by [FIRST GOD] tests [PARTY'S LOYALTY] with [MADDENING VISIONS]
+4. [ZEALOUS CULT] dedicated to [SECOND GOD] fortifies [BRIDGEHEAD], targeting anyone carrying [FIRST GOD'S SYMBOL]
+5. [PARTY] must navigate a [DIVINE MAZE] designed to keep [MORTALS] from reaching [CONSECRATED ALTAR]
+6. [AUTOMATON GUARDIAN] forged by [DIVINE ARTISAN] blocks [PARTY] from retrieving [POWERFUL ARTIFACT]
+
+### 3. Complication
+
+1. [FIRST GOD] demands [PARTY] destroy [NEUTRAL TEMPLE], threatening [FAMILY/HOMELAND] if they refuse
+2. [RIVAL PARTY] serving [SECOND GOD] proposes a [SECRET COMPACT] to betray both [DEITIES]
+3. [PARTY MEMBER] receives a [PERSONAL VISION] from [SECOND GOD], offering [GREATEST DESIRE] to turn traitor
+4. [CITIZENS OF POLIS] face [TOTAL STARVATION/DESTRUCTION] unless [PARTY] breaks a [DIVINE TABOO]
+5. [BOTH GODS] demand [PARTY] execute [BELOVED LOCAL LEADER] for harbouring [OPPOSING FACTION]
+6. [DIVINE BOON] granted to [PARTY] begins to [CORRUPT USER], causing [UNCONTROLLED DESTRUCTION]
+
+### 4. Reversal
+
+1. [FIRST GOD] grows impatient and strikes [CITY] with [PLAGUE/STORM], abandoning [PARTY] to the chaos
+2. [SECOND GOD'S CHAMPION] claims [SACRED ARTIFACT], unlocking a [COSMIC FORCE] that threatens [ENTIRE REGION]
+3. [PARTY'S DIVINE PATRON] withdraws [FAVOUR] after [PARTY] refuses a [CRUEL MANDATE]
+4. [THIRD NEUTRAL GOD] intervenes, imposing a [DEADLY TRIAL] on [PARTY] for desecrating [SACRED GROUND]
+5. [TRUSTED ALLY] turns out to be a [DIVINE SPY], stealing [KEY ITEM] for [SECOND GOD]
+6. [PROXY WAR] escalates into [FULL-SCALE CATACLYSM], tearing open a [PASSAGE TO UNDERWORLD]
+
+### 5. Climax
+
+1. [PARTY] battles [EMPOWERED CHAMPION OF SECOND GOD] inside [BURNING TEMPLE] as [GODS] watch from above
+2. [PARTY] executes a [RISKY RITUAL] at [CENTRAL ALTAR] to sever [BOTH GODS' INFLUENCE] over [CITY]
+3. [PARTY] faces [TWO RIVAL PROXIES] simultaneously in a [COLLAPSING ARENA] to decide [POLIS'S FATE]
+4. [PARTY] stands against an [AVATAR OF SECOND GOD] using a [FORBIDDEN WEAPON] gifted by [FIRST GOD]
+5. [PARTY] defends [SACRED HEARTH] against [COMBINED FORCES] of both [CORRUPTED FACTIONS]
+6. [PARTY] confronts [THEIR OWN PATRON GOD'S HERALD] to prevent the total [ANNIHILATION OF MORTALS]
+
+### 6. Resolution
+
+1. [GODS] abandon [CITY], leaving [PARTY] to govern a [FREE BUT SCARRED POLIS]
+2. [VICTORIOUS PATRON GOD] rewards [PARTY] with [DIVINE IMMUNITY], but curses [THEIR DESCENDANTS]
+3. [PARTY] tricks [BOTH GODS] into a [STALEMATE], earning [ETERNAL KLEOS] among [MORTALS]
+4. [DESTRUCTIVE PROXY WAR] ends, but [PARTY] incurs the [PERPETUAL WRATH] of [VANQUISHED DEITY]
+5. [CITY] is consecrated anew under [PARTY'S PROTECTION], becoming a [NEUTRAL SANCTUARY]
+6. [PROPHECY] reveals the [REAL WINNER] of the proxy war was a [CHTHONIC ENTITY] feeding on [BLOODSHED]
+
+== Adventure 6 : The Heist ==
+
+### 1. Foundation
+
+1. [ORACLE/PATRON] hires [PARTY] to steal [DIVINE RELIC] from [IMPREGNABLE VAULT] to save [DESPERATE POLIS]
+2. [PARTY] must gather intelligence on [SACRED PRECINCT'S] layout from a [RETIRED ARCHITECT/FORMER GUARD]
+3. [HERALD OF A GOD] tasks [PARTY] with retrieving a [STOLEN SPARK OF FIRE] before [NEXT SUNRISE]
+4. [PARTY] infiltrates a [ROYAL BANQUET] to obtain a [MAGIC KEY/PASSPHRASE] from [TYRANT KING]
+5. [MYSTERIOUS BENEFACTOR] provides [PARTY] with a [SPECIAL HERB/CONCOCTION] to pacify [IMMORTAL GUARDIAN]
+6. [PARTY] scouts [SUN-TITAN'S FORGE], discovering the [VAULT] is protected by [DIVINE WARDS]
+
+### 2. Obstacle
+
+1. [SLEEPLESS DRAGON/BEAST] guards [INNER SANCTUM], forcing [PARTY] to use [ENCHANTED MUSIC/DRUG]
+2. [HIGH PRIESTESS] patrols [SACRED GROVE], targeting any [TRESPASSERS] with a [PETRIFYING CURSE]
+3. [LINE OF AUTOMATONS] scans [VAULT ENTRANCE], requiring [PARTY] to bypass [BRONZE SENSORS]
+4. [PARTY] must solve a [DIVINE PUZZLE LOCK] set by [HEPHAESTIAN ARTIFICER] without sounding [ALARM BELLS]
+5. [CURSED LABYRINTH] shifts its walls around [PARTY], demanding a [NAVIGATION RITUAL]
+6. [PACK OF HARPIES] guards [HIGH TOWER WINDOW], forcing a [SILENT PERILOUS CLIMB]
+
+### 3. Complication
+
+1. [INSIDE INFORMANT] demands [PARTY] smuggle out a [ROYAL HOSTAGE/LOVER] in exchange for [VAULT CODES]
+2. [PARTY MEMBER'S KIN] is discovered serving as [HEAD GUARDIAN] of [DIVINE RELIC]
+3. [DIVINE RELIC] is revealed to be a [BOUND LIVING ENTITY], refusing to move without a [SPECIFIC RITUAL]
+4. [RIVAL HEIST CREW] arrives at [TREASURY] at the exact same time, forcing a [TENSE NEGOTIATION]
+5. [RELIC] is trapped in a [SENSITIVE WARD]; removing it triggers an [IMMEDIATE COLLAPSE OF SANCTUARY]
+6. [PARTY] discovers [PATRON] lied about the [INTENDED USE OF RELIC], revealing a [DARK CONSPIRACY]
+
+### 4. Reversal
+
+1. [ALARM IS RAISED] prematurely when a [CREW MEMBER] triggers a [DIVINE TRIPWIRE]
+2. [TYRANT KING] arrives unexpectedly at [VAULT] with [ELITE GUARD], sealing all [PRIMARY EXITS]
+3. [PACIFIED MONSTER] wakes early from [ENCHANTED SLUMBER], enraged and blocking [ESCAPE ROUTE]
+4. [DIVINE RELIC'S POWER] flares out of control, inflicting a [BURNING CURSE] on [CARRIER]
+5. [INSIDE ALLY] betrays [PARTY], locking them inside [TREASURY] to claim [FULL REWARD]
+6. [HOSTILE DEITY] casts [DIVINE DARKNESS] over [PRECINCT], summoning [CHTHONIC HUNTERS]
+
+### 5. Climax
+
+1. [PARTY] fights their way through [BURNING PALACE GATES] while carrying [VOLATILE RELIC]
+2. [PARTY] engages [HIGH PRIEST/CHIEF GUARDIAN] in a [DESPERATE DUEL] atop [RITUAL TOWER]
+3. [PARTY'S GETAWAY SHIP/CHARIOT] is attacked by [AWAKENED DRAGON] during a [RUNAWAY ESCAPE]
+4. [PARTY] holds a [NARROW GATEWAY] against a [WAVE OF GUARDS] while [PARTY MEMBER] breaks the [FINAL WARD]
+5. [PARTY] battles an [AVATAR OF PATRON GOD] who demands [IMMEDIATE SURRENDER OF RELIC]
+6. [PARTY] executes a [HAIR-RAISING LEAP] from a [HIGH CLIFF] onto a [WAITING VESSEL] under [HEAVY ARROW FIRE]
+
+### 6. Resolution
+
+1. [PARTY] delivers [DIVINE RELIC] to [POLIS], triggering a [NEW GOLDEN AGE] but incurring [GODLY WRATH]
+2. [STOLEN SPARK] empowers [PARTY'S FLEET], allowing them to escape into [UNCHARTED SEAS]
+3. [PATRON GOD] rewards [PARTY] with [MYTHIC KLEOS], but a [TYRANT'S CURSE] pursues their [BLOODLINE]
+4. [PARTY] chooses to keep [DIVINE RELIC], establishing themselves as [NEW RULERS OF SANCTUARY]
+5. [RELIC'S TRUE NATURE] is revealed, unleashing a [DIVINE PROPHECY] that transforms [PARTY'S DESTINY]
+6. [PARTY] secures [LEGENDARY TREASURE], but must live as [PERPETUAL OUTLAWS] from [OLYMPUS]
+
+
+

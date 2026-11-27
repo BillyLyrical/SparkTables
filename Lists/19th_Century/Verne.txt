@@ -1,0 +1,692 @@
+====== Verne ======
+
+A Roleplaying Game Fictional World about Freudian Pulp Whimsical Steampunk Punk France, based on the stories of Jules Verne and Dumas, mixing in themes and tropes from Rimbaud, Mallarmé,  Apollinaire, Balzac, Flaubert and Proust.
+Freudian Pulp Whimsical Steampunk Punk France
+A world of brass-clad poets, neurotic duelists, and subconscious machinery.
+
+=== Roles ===
+
+
+1. The Cynic 
+1. The Jaded Flâneur 
+2. Amphetamine Pharmacist 
+3. Debt-Ridden Poet 
+4. Mechanical Chess Master 
+5. Anarchist Saloniste 
+6. Traumatized Aviator
+
+2. The Idealist 
+1. Utopian Engineer 
+2. Synesthesia Painter 
+3. Revolutionary Ballerina 
+4. Phonograph Archivist 
+5. Submarine Naturalist 
+6. Celestial Cartographer
+
+3. The Heir 
+1. Disinherited Aristocrat 
+2. Factory Scion 
+3. Criminal Prodigy 
+4. Doomed Art Collector 
+5. Bastard of the Sûreté 
+6. Debtor's Prison Escapee
+
+4. The Specialist 
+1. Oneiromatic Mechanic 
+2. Linguistic Cryptographer 
+3. Gastronomic Detective 
+4. Ectoplasmic Medium 
+5. Memoir Forger 
+6. Algebraic Duelist
+
+5. The Outcast 
+1. Excommunicated Nun 
+2. Disgraced Academic 
+3. Mutated Miner 
+4. Cross-Dressing Gendarme 
+5. Amnesiac Soldier 
+6. Cannibal Chef
+
+6. The Fixer 
+1. Bureaucratic Saboteur 
+2. Black Market Librarian 
+3. Jury-Rigged Surgeon 
+4. Tabloid Extortionist 
+5. Apartment Broker 
+6. Pere Lachaise Gravedigger
+
+=== Ties ===
+
+
+1. Owed 
+1. A life debt. 
+2. A ruinous gambling IOU. 
+3. For covering a murder. 
+4. For a false alibi. 
+5. For a stolen inheritance. 
+6. For a lost manuscript.
+
+2. Blood 
+1. Estranged twin sibling. 
+2. Blackmailing cousin. 
+3. Disappeared parent. 
+4. Illegitimate child. 
+5. Aunt in the asylum. 
+6. Grandparent's ghost.
+
+3. Art 
+1. Muse and creator. 
+2. Collaborators on a fake. 
+3. Rival critics. 
+4. Subject and portraitist. 
+5. Co-authors of a scandal. 
+6. Plagiarist and victim.
+
+4. Crime 
+1. Cellmate from prison. 
+2. Informant and detective. 
+3. Partners in a heist. 
+4. Hostage and captor. 
+5. Witness to the crime. 
+6. Fence and thief.
+
+5. Love 
+1. Unrequited obsession. 
+2. Mutual destructive passion. 
+3. Former spouses. 
+4. Forbidden affair. 
+5. Chaste epistolary romance. 
+6. Love triangle participant.
+
+6. Craft 
+1. Master and apprentice. 
+2. Competing inventors. 
+3. Union comrades. 
+4. Supplier and artisan. 
+5. Patent thieves. 
+6. Saboteur and foreman.
+
+=== Needs ===
+
+=== = ===
+
+1. Catharsis 
+1. Destroy a symbolic monument. 
+2. Publicly confess a sin. 
+3. Find a forgotten memory. 
+4. Cure a psychic wound. 
+5. Reenact a trauma. 
+6. Forgive an enemy.
+
+2. Creation 
+1. Compose the ultimate poem. 
+2. Build a perpetual motion machine. 
+3. Found a new artistic movement. 
+4. Design a perfect society. 
+5. Cook an impossible meal. 
+6. Synthesize a new color.
+
+3. Acquisition 
+1. Reclaim a family title. 
+2. Steal a rival's blueprints. 
+3. Possess a lost lover. 
+4. Collect every edition. 
+5. Secure a monopoly. 
+6. Obtain absolution.
+
+4. Destruction 
+1. Burn the tax records. 
+2. Sink a corporate fleet. 
+3. Erase your own name. 
+4. Shatter a cultural dogma. 
+5. Poison a fashionable idea. 
+6. Un-invent a technology.
+
+5. Revelation 
+1. Prove a conspiracy true. 
+2. Map the subconscious. 
+3. Decode God's language. 
+4. Expose a secret identity. 
+5. Find the center of the maze. 
+6. Publish the forbidden truth.
+
+6. Preservation 
+1. Save a dying language. 
+2. Protect a fragile heir. 
+3. Embalm a moment in time. 
+4. Keep the peace at any cost. 
+5. Maintain a lie. 
+6. Hoard a dwindling resource.
+
+=== Things ===
+
+=== = ===
+
+1. Written 
+1. Censored last page. 
+2. Blood-stained love letter. 
+3. Encrypted warehouse ledger. 
+4. Poet's unsent apology. 
+5. Blueprint for a soul. 
+6. Recipe for oblivion.
+
+2. Mechanical 
+1. Aphasia-inducing tuning fork. 
+2. Portable mist generator. 
+3. Clockwork lie detector. 
+4. Pneumatic dueling pistol. 
+5. Memory-extraction helmet. 
+6. Subconscious camera.
+
+3. Organic 
+1. Orchid of perpetual melancholy. 
+2. Drugged absinthe reserve. 
+3. Mummified dictator's heart. 
+4. Scent of a lost childhood. 
+5. Hybrid nightingale-rat. 
+6. Lightning-scarred oak gall.
+
+4. Artistic 
+1. Painting that changes viewers. 
+2. Sculpture of compressed regret. 
+3. Opera that triggers riots. 
+4. Dress made of sonnets. 
+5. Film of a future crime. 
+6. Chord that breaks glass.
+
+5. Personal 
+1. Father's broken watch. 
+2. A single silk glove. 
+3. Ticket to a departed balloon. 
+4. Jar of Parisian rain. 
+5. Dentures with a hidden key. 
+6. Tattooed map of the sewers.
+
+6. Arcane 
+1. The First Metaphor. 
+2. A gram of Pure Reason. 
+3. The Silence of God. 
+4. A box containing 'Now'. 
+5. The neuroses of a king. 
+6. A perfume of authenticity.
+
+=== Places ===
+
+=== = ===
+
+1. Parisian 
+1. Rooftop greenhouse slum. 
+2. Disused metro theater. 
+3. Seine barge printing press. 
+4. Department store labyrinth. 
+5. Morgue turned salon. 
+6. Ossuary speakeasy.
+
+2. Industrial 
+1. Automated vineyard factory. 
+2. Subterranean glass forge. 
+3. Dirigible dry dock slums. 
+4. Clocktower signal station. 
+5. Acidic lake refinery. 
+6. Pneumatic tube hub.
+
+3. Domestic 
+1. Boarded-up luxury hotel. 
+2. Artist's garret drug den. 
+3. Bourgeoisie panic room. 
+4. Anagram-filled cottage. 
+5. Apartment of stacked rooms. 
+6. Windowless perfumer's shop.
+
+4. Natural 
+1. Forest of signed trees. 
+2. Fog-bound coastal village. 
+3. Chalk quarry amphitheater. 
+4. Glacier containing ruins. 
+5. Island of wild poets. 
+6. River of slow ink.
+
+5. Intellectual 
+1. Library of rejected books. 
+2. Asylum for the sane. 
+3. Café of endless debate. 
+4. University basement prison. 
+5. Museum of forgotten sounds. 
+6. Taxidermist's philosophical salon.
+
+6. Oniric 
+1. Street that forgets you. 
+2. Room that feels watched. 
+3. Bridge between regrets. 
+4. Garden of shaped fears. 
+5. Staircase to yesterday. 
+6. Plaza of collective memory.
+
+=== Foes ===
+
+
+1. State 
+1. Cryptography Gendarme. 
+2. Public Morals Inspector. 
+3. Tax Collection Automaton. 
+4. Urban Renewal Demolitionist. 
+5. Censorship Librarian. 
+6. Conscription Officer.
+
+2. Corporate 
+1. Patent Enforcer Thug. 
+2. Smiling Company Spy. 
+3. Union-Breaking Mechanic. 
+4. Rent-Collecting Bailiff. 
+5. Soulless Factory Foreman. 
+6. Advertisement Hypnotist.
+
+3. Criminal 
+1. Sewer-Gang Oarsman. 
+2. Elegant Blackmailer. 
+3. Bomb-Making Anarchist. 
+4. Memory-Thief Cat Burglar. 
+5. Poisonous Wine Merchant. 
+6. Duelist for Hire.
+
+4. Personal 
+1. Jealous Former Protégé. 
+2. Creditor with a heart condition. 
+3. Scorned Lover's New Spouse. 
+4. Plagiarizing Rival Artist. 
+5. Fanatical Devotee. 
+6. Doppelgänger.
+
+5. Aberrant 
+1. Sound-Devouring Mute. 
+2. Colour-Draining Pharmacist. 
+3. Rat-King of the Metro. 
+4. Fashion-Terrorist Tailor. 
+5. Literal Grammarian. 
+6. Amnesiac Assassin.
+
+6. Creature 
+1. Steam-Overloaded Hound. 
+2. Razor-Beaked Pigeon Swarm. 
+3. Acid-Spitting Snail. 
+4. Psionic Jellyfish in a tank. 
+5. Gargoyle with a grudge. 
+6. Wine-Golem.
+
+=== Sides ===
+
+
+1. Revolutionary 
+1. The Onetric Front. 
+2. Proudhon's Pneumatic Children. 
+3. The Sublime Ravers. 
+4. Committee of Public Whimsy. 
+5. The Anti-Machine Luddites. 
+6. The New Calendar Cult.
+
+2. Establishment 
+1. The Academy of Accepted Truths. 
+2. The Bank of Intangible Credit. 
+3. The Ministry of Public Sensibility. 
+4. The Second Empire Remnant. 
+5. The Guild of Master Forgers. 
+6. The Patented Reality Trust.
+
+3. Academic 
+1. The Society for Metaphorical Literalism. 
+2. The Collège de 'Pataphysique. 
+3. The Cartographers of the Mind. 
+4. The Synesthetic Symphony. 
+5. The Cult of the Unfinished. 
+6. The Archivists of Silence.
+
+4. Criminal 
+1. The Court of Miracles Gang. 
+2. The Jargon Syndicate. 
+3. The Smoke-Sellers. 
+4. The League of Abandoned Lovers. 
+5. The Debt Collective. 
+6. The Phonograph Pirates.
+
+5. Artistic 
+1. The Decadent Automatonists. 
+2. The School of Melancholy. 
+3. The Vibrationist Painters. 
+4. The Concrete Poetry Brigade. 
+5. The Nausea Club. 
+6. The Association of Fragmented Selves.
+
+6. Esoteric 
+1. The Church of the Waking Dream. 
+2. The Cult of the Yellow King. 
+3. The Order of the Silver Lathe. 
+4. The Sisters of Perpetual Analysis. 
+5. The Brotherhood of the Lost Time. 
+6. The Cabal of the Final Pun.
+
+=== Twists ===
+
+=== = ===
+
+1. Identity 
+1. The foe is your reflection. 
+2. The mentor engineered your flaw. 
+3. You are a clone. 
+4. Your memory is a fiction. 
+5. The heir is a fraud. 
+6. The villain is your future self.
+
+2. Allegiance 
+1. Your faction is the true enemy. 
+2. The mission is a distraction. 
+3. The reward is a cage. 
+4. The contract is void. 
+5. Your ally is the target. 
+6. The rebellion was funded by the state.
+
+3. Nature 
+1. The map is the territory. 
+2. The disease is the cure. 
+3. The weapon is sentient. 
+4. The treasure is worthless. 
+5. The prison is paradise. 
+6. The monster is sacred.
+
+4. Causality 
+1. You caused your own trauma. 
+2. The crime hasn't happened yet. 
+3. The victim hired the assassin. 
+4. The solution creates the problem. 
+5. The prophet is a charlatan. 
+6. The evidence was planted by you.
+
+5. Scale 
+1. The war is a performance. 
+2. The city is a machine. 
+3. The conspiracy is a joke. 
+4. The disaster is a success. 
+5. The empire is bankrupt. 
+6. The god is a child.
+
+6. Truth 
+1. The document is a forgery. 
+2. The witness is lying to themselves. 
+3. The secret is an open one. 
+4. The theory is correct but mad. 
+5. The legacy is a burden. 
+6. The love was never real.
+
+=== Rides ===
+
+=== = ===
+
+1. Land 
+1. Armoured omnibus. 
+2. Six-legged walking carriage. 
+3. Subterranean drill-tram. 
+4. Velocipede of terror. 
+5. Rocket-propelled rickshaw. 
+6. Rolling café-chassis.
+
+2. Air 
+1. Leaky personal ornithopter. 
+2. Luxury liner zeppelin. 
+3. Library balloon. 
+4. Crow-drawn glider. 
+5. Clockwork insect wing-suit. 
+6. Smoke-signal kites.
+
+3. Water 
+1. Glass-bottomed river taxi. 
+2. Prison hulk turned casino. 
+3. Submarine poetry salon. 
+4. Ice-breaking ram-steamer. 
+5. Sewer gondola. 
+6. Wine-barrel raft.
+
+4. Rail 
+1. Non-stop funeral train. 
+2. Alpine spiral railway. 
+3. Armoured bank-vault train. 
+4. Mobile surgical theater car. 
+5. Illegal gambling express. 
+6. Lighthouse-train on tracks.
+
+5. Animal 
+1. Melancholy elephant. 
+2. Augmented messenger hawk. 
+3. Gear-fitted draft horse. 
+4. Trained attack poodle. 
+5. Giant philosophical tortoise. 
+6. Sulky and intelligent camel.
+
+6. Esoteric 
+1. Staircase that moves. 
+2. Door-to-door sedan chair. 
+3. Shared-dream vessel. 
+4. Memory-lane carriage. 
+5. Metaphor-powered sled. 
+6. Ladder to the moon.
+
+=== Politics ===
+
+=== = ===
+
+1. Ideological 
+1. Mechanistic Determinism. 
+2. Radical Sentimentalism. 
+3. Applied Nihilism. 
+4. The Cult of Inefficiency. 
+5. Dialectical Dandyism. 
+6. Neo-Romantic Terror.
+
+2. Aesthetic 
+1. Mourningwear as daywear. 
+2. Asymmetric steam-tailoring. 
+3. The New Ugliness. 
+4. Painted-on poverty. 
+5. The Transparency Craze. 
+6. Nostalgia for the Present.
+
+3. Social 
+1. Abolition of the clock. 
+2. Mandatory confessional duels. 
+3. Tax on boredom. 
+4. State-sanctioned reverie. 
+5. The Poet's Voucher system. 
+6. Exile of the literal-minded.
+
+4. Scientific 
+1. The Taxonomy of Whims. 
+2. Etheric Psychology. 
+3. Catastrophe Mathematics. 
+4. Culinary Alchemy. 
+5. Oneiromantic Engineering. 
+6. The Physics of Regret.
+
+5. Economic 
+1. Speculation on future emotions. 
+2. The Memory Exchange. 
+3. Debt-based identity. 
+4. The Patented Senses Market. 
+5. Barter of unspoken words. 
+6. Fame as currency.
+
+6. Religious 
+1. The Church of the Forgotten Saint. 
+2. Liturgy of the Broken Machine. 
+3. Apocryphal Text Fanatics. 
+4. Cult of the Interior God. 
+5. Synesthetic Mysticism. 
+6. Worship of the Author.
+
+=== Vibes ===
+
+=== = ===
+
+1. Visual 
+1. Tarnished copper verdigris. 
+2. Flickering gaslight amber. 
+3. Peeling art nouveau posters. 
+4. Rain-slick black cobbles. 
+5. Muted velvet and dust. 
+6. Chemical stain rainbows.
+
+2. Auditory 
+1. Hiss of steam valves. 
+2. Distant, arguing cellos. 
+3. Typewriter clave rhythm. 
+4. The hum of aether-wires. 
+5. Echoes in iron halls. 
+6. The pop of a champagne cork.
+
+3. Olfactory 
+1. Ozone and old books. 
+2. Cheap perfume & coal smoke. 
+3. Wet wool and absinthe. 
+4. Hot metal and fear-sweat. 
+5. Rotting flowers and ink. 
+6. Baking bread and gunpowder.
+
+4. Tactile 
+1. Gritty, oil-smeared brass. 
+2. Cold, wet marble. 
+3. Worn velvet plush. 
+4. Crackling parchment. 
+5. Smooth, heavy porcelain. 
+6. The vibration of machinery.
+
+5. Social 
+1. Elaborate, insincere greetings. 
+2. Gossip as warfare. 
+3. Unspoken class tensions. 
+4. Fashionable despair. 
+5. Manic creative bursts. 
+6. The silence of understanding.
+
+6. Psychological 
+1. The anxiety of influence. 
+2. Pervasive nostalgic longing. 
+3. The thrill of decay. 
+4. Intellectual claustrophobia. 
+5. The grandeur of failure. 
+6. Sweet, existential melancholy.
+
+=== Events ===
+
+=== = ===
+
+1. Disaster 
+1. The Great Pneumatic Collapse. 
+2. The Sewer Fever Epidemic. 
+3. The Day of False Memories. 
+4. The Silencing of the Bells. 
+5. The Wine Flood. 
+6. The Collapse of the Symbolic Exchange.
+
+2. Conflict 
+1. The War of the Poets. 
+2. The Bakery Uprising. 
+3. The Duelists' General Strike. 
+4. The Siege of the Memory Bank. 
+5. The Aether-Naval Skirmishes. 
+6. The Coup of the Café Philosophers.
+
+3. Cultural 
+1. The Scandal of the Blank Canvas. 
+2. Banning of the Verb "To Be". 
+3. The First Dream Broadcast. 
+4. The Suicide of a Genre. 
+5. The Auction of a Nation's Sins. 
+6. The Fashion for Invisibility.
+
+4. Scientific 
+1. The Calculation of God's Boredom. 
+2. The Invention of Artificial Nostalgia. 
+3. The Mapping of the Social Cortex. 
+4. The Capture of a Pure Concept. 
+5. The Weather-Control Riot. 
+6. The Telepathy Leak.
+
+5. Political 
+1. The Abdication of Meaning. 
+2. The Exile of the Adjectives. 
+3. The Provisional Government of Whim. 
+4. The Patenting of a Basic Emotion. 
+5. The Election of a Symbol. 
+6. The Treaty of Perpetual Misunderstanding.
+
+6. Supernatural 
+1. The Week When Time Stuttered. 
+2. The Rain of Forgotten Objects. 
+3. The Speaking of All Statues. 
+4. The Materialization of a Rumor. 
+5. The Night Without Shadows. 
+6. The Ascension of a Pun.
+
+=== Plot ===
+
+
+1. The Awakening
+
+1. [THE VISIONARY] discovers [THE PROOF] revealing the truth about [THE TRAGEDY].
+2. [THE ARTIST] is inspired by [THE PHILOSOPHY] to begin building [THE DEVICE] in [THE HIDEOUT].
+3. [THE SCION] learns their [INHERITANCE] is contested by [THE ADVERSARY] who possesses [THE DOCUMENT].
+4. [THE TECHNICIAN] is hired by [THE AUTHORITY] to use their [METHOD] to investigate [THE PHENOMENON].
+5. [THE PARIAH] finds [THE CLUE] leading them to [THE SANCTUARY] and [THE COMPANION].
+6. [THE OPERATIVE] is blackmailed by [THE POWER] into sabotaging [THE EVENT] at [THE VENUE].
+
+
+2. The Pursuit
+1. [THE HUNTER] and [THE BUILDER] pursue [THE ARTIFACT] through [THE MAZE] to escape [THE GUARDIANS].
+2. [THE SEEKER] seeks [THE TRUTH] in [THE ARCHIVE], aided by [THE BEAST] but opposed by [THE ZEALOTS].
+3. [THE DUELIST] must win [THE CONTEST] against [THE KIN] to reclaim [THE TOKEN].
+4. [THE SCHOLAR] decodes [THE CIPHER] pointing to [THE FORTRESS], where [THE ABOMINATION] lies in wait.
+5. [THE PILGRIM] and [THE STRATEGIST] ride [THE VESSEL] to [THE WRECK] to recover [THE HEART].
+6. [THE AGENT] infiltrates [THE INSTITUTION] to destroy [THE LEDGER], sparking [THE UPRISING].
+
+
+3. The Confrontation
+1. At [THE HUB], [THE ALCHEMIST] confronts [THE SHADOW] over control of [THE CREATION].
+2. [THE PERFORMER]’s staging of [THE WORK] at [THE STAGE] is raided by [THE INQUISITOR].
+3. [THE INVESTIGATOR] discovers [THE CABAL] plans to [THE ACT] using [THE ENGINE].
+4. In [THE LABYRINTH], [THE SENSITIVE] battles [THE DISCIPLE] for possession of [THE ESSENCE].
+5. [THE BRUTE] and [THE HEALER] fight atop [THE TOWER] during [THE CATACLYSM].
+6. [THE TRAFFICKER] is betrayed by [THE WITNESS] during the exchange for [THE SCHEMATIC].
+
+
+4. The Unraveling
+1. [THE VETERAN] realizes [THE WAR] was a distraction for [THE SYNDICATE] to steal [THE VOID].
+2. [THE FORGER] learns [THE PATRON] is actually [THE SELF].
+3. [THE CARETAKER] discovers [THE DOMICILE] is [THE ORGANISM] and its occupants are [THE PARTS].
+4. [THE LABORER] finds that [THE SPECIMEN] is the key to [THE FOUNDRY]’s true purpose: [THE ELIXIR].
+5. [THE DREAMER]’s [THE CONDUIT] malfunctions, trapping them inside [THE MEMORY].
+6. [THE DIGGER] unearths proof that [THE PLAGUE] was intentionally caused to [THE ERASURE].
+
+
+5. The Choice
+1. [THE RADICAL] must choose: activate [THE CHARGE] and ignite [THE FIRE], or surrender and betray [THE CIRCLE].
+2. [THE EXPLORER] can retrieve [THE TOME] from [THE DEPTHS], but doing so will drown [THE GARDEN].
+3. [THE MAPMAKER] can stop [THE INCURSION], but must sacrifice [THE CHART] to [THE ORDER].
+4. [THE GLADIATOR] can win the final duel by using [THE FORMULA], but it will also annihilate [THE CONCEPT].
+5. [THE ANALYST] discovers [THE CURE] is actually [THE POISON]; they must decide who receives it.
+6. [THE CHRONICLER] holds [THE EVIDENCE] that could save [THE EXILES] or doom [THE REGIME]; publishing it means [THE SACRIFICE].
+
+
+6. The Resonance
+1. [THE PARTNERS] watch as their [THE INVENTION] creates [THE VEIL] over [THE SQUARE], beginning [THE FAITH].
+2. [THE POET]’s publication of [THE WORD] inadvertently births [THE SCHOOL], making [THE OBLIGATION] obsolete.
+3. [THE CONFLICT] ends not in victory, but in a shared silence that rewrites the dogma of [THE COLLEGE].
+4. [THE DECODED TEXT] becomes the founding scripture of [THE GUILD], transforming [THE VICE] into [THE VIRTUE].
+5. The recovered [THE RELIC] is not preserved, but transmuted into [THE MEDIUM], finally silencing [THE ECHO].
+6. The destruction of [THE RECORD] does not bring anarchy, but compels the genesis of [THE CURRENCY].
+
+
+
+
+
+
+
+
+
+

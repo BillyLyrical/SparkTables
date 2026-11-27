@@ -1,0 +1,653 @@
+====== Atompunk ======
+
+Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircraft, Nuclear Weapons, UFOs, GURPS Atomic Horror, Robert Heinlein, Issac Asimov, Invasion of the Body Snatchers, The Automatic Detective by A Lee Martinez.  The Manhattan Projects by Jonathan Hickman and Nick Pitarra.  Solar Lottery by Philip K Dick.  Tom Strong by Alan Moore.
+
+===== Roles =====
+
+### 1. The Scientists & Engineers
+1. The Atomic Physicist – Obsessed with nuclear energy, often glowing – literally or metaphorically
+2. The Rocket Engineer – Designs experimental spacecraft, always calculating trajectories
+3. The Cyberneticist – Pioneering early robotics and brain-machine interfaces
+4. The Parapsychologist – Studies ESP, telekinesis, and alien mind control
+5. The Jet Turbine Mechanic – Fixes high-tech aircraft with a wrench and a cigarette
+6. The Doomsday Calculator – Predicts nuclear annihilation probabilities on a slide rule
+
+### 2. The Military & Government Agents
+1. The Cold War Spy – Wears a trench coat, carries a mini-tape recorder, and knows too much
+2. The Test Pilot – Flies experimental jets, has nerves of steel and a radium watch
+3. The Mutant Soldier – Exposed to radiation, now has strange powers – and tumors
+4. The UFO Investigator – Works for a shadowy agency, collects weather balloon debris
+5. The Propaganda Officer – Writes patriotic speeches while suppressing alien truths
+6. The Fallout Shelter Overseer – In charge of survival rations and maintaining order underground
+
+### 3. The Outsiders & Rebels
+1. The Beatnik Anarchist – Recites anti-nuclear poetry in smoky coffeehouses
+2. The Alien Abductee – Claims to have been probed, knows things they shouldn’t
+3. The Robot Rights Activist – Fights for the freedom of early AI constructs
+4. The Jetpack Smuggler – Delivers black-market tech via personal flight
+5. The Commie Sympathizer – Suspected of being a Red sleeper agent – might actually be one
+6. The Doomsday Cultist – Believes the bomb is divine judgment, builds a bunker-church
+
+### 4. The Monsters & Experiments
+1. The Atomic Mutant – Glows in the dark, may or may not be hostile
+2. The Brain in a Jar – A genius mind kept alive by bubbling fluids and electrodes
+3. The Communist Robot – Programmed for revolution, speaks in Marxist slogans
+4. The Alien Hybrid – Human-looking but with unsettling eyes and odd cravings
+5. The Giant Insect – Result of a radiation experiment gone wrong
+6. The Holographic Ghost – A deceased scientist’s consciousness projected via lasers
+
+### 5. The Detectives & Investigators
+1. The Hardboiled Atomic Sleuth – Solves crimes with a Geiger counter and a .45
+2. The FBI UFO Specialist – Officially denies aliens, secretly has a file full of them
+3. The Journalist with a Deadline – Digs too deep, ends up on a government list
+4. The Amateur Sleuth Housewife – Notices the neighbors are acting… different
+5. The Private Eye Robot – Built to solve crimes, questions its own programming
+6. The Conspiracy Radio Host – Broadcasts the truth (or madness) on late-night AM
+
+### 6. The Adventurers & Explorers
+1. The Space Cadet – Dreams of Mars, trains in a clunky prototype suit
+2. The Subterranean Explorer – Maps underground bunkers, finds things best left buried
+3. The Time-Lost Traveler – Accidentally displaced from the future – or past
+4. The Jetpack Daredevil – Performs stunts at air shows, may work for the mob
+5. The Antarctic Researcher – Studies ancient ruins under the ice – and regrets it
+6. The Nuclear Survivalist – Lives in a desert shack, hoards guns and Geiger counters
+
+===== Ties =====
+
+### 1. Government & Conspiracy Ties
+1. I Know What You Did at Los Alamos – A fellow scientist knows your dark atomic secret
+2. Assigned to Watch You – A G-man is your handler, but are they loyal to you or the agency?
+3. We Survived the Same Test – A fellow veteran of a classified experiment shares your nightmares
+4. You Stole My Research! – A rival scientist claims you plagiarized their world-changing discovery
+5. Our Names Are on the Same List – You’re both marked for elimination by the same shadowy group
+6. You Debunked My UFO Sighting – A skeptic ruined your credibility; was it deliberate?
+
+### 2. Military & Espionage Bonds
+1. We Flew Together in the X-Program – A fellow test pilot who trusts you with their life
+2. I Pulled You Out of a Burning Jet – A debt of honor that can never be repaid
+3. We Were POWs in the Same Black Site – Tortured together, now bound by trauma
+4. You Betrayed Me in Berlin – A former ally switched sides—or were they always the enemy?
+5. Our Fathers Fought in the Same Unit – A legacy of wartime camaraderie – or rivalry
+6. You Have My Dog Tags – Lost in battle, recovered by a stranger—why did they keep them?
+
+### 3. Scientific & Academic Ties
+1. We Built the First Thinking Machine – Your co-creator now questions if it’s too late to destroy it
+2. You Were My Lab Assistant… Before the Accident – Now they’re mutated, and it’s your fault
+3. We Published Together, Then You Sabotaged Me – A bitter feud over who gets credit
+4. You’re the Only One Who Understands My Work – A lonely genius sees you as their equal
+5. We Were Students of the Same Doomed Mentor – Their theories got them killed—will you share their fate?
+6. You Stole My Thesis Idea – A grudge that’s lasted decades, now escalating dangerously
+
+### 4. Alien & Paranormal Connections
+1. We Were Abducted the Same Night – You remember them… but do they remember you?
+2. You’re Immune to the Mind Control – The aliens can’t affect you—why? And can you trust each other?
+3. We Found the Same Artifact – Competing to unlock its secrets before it drives you mad
+4. You’re a Hybrid, and I’m Hunting Your Kind – A twisted bond of hunter and prey
+5. We Channel the Same Entity – Competing vessels for an otherworldly intelligence
+6. You Burned My Evidence of the Visitors – A UFO researcher who thinks you’re part of the cover-up
+
+### 5. Criminal & Underground Links
+1. We Robbed the Same Atomic Train – Partners in crime, but the loot was… unusual
+2. You Snitched to the Feds – A betrayal that landed you in prison or worse
+3. We Smuggled Jetpacks for the Mob – Now the syndicate wants you both dead
+4. You’re My Rival in the Black-Market Tech Trade – Only one of you can dominate the scene
+5. We Faked Our Deaths Together – A shared secret that could unravel at any moment
+6. You Stole My Blueprints for the Doomsday Device – And now someone else has them
+
+### 6. Personal & Emotional Bonds
+1. We Dated Before the Brain-Swap Incident – Now one of you is in a robot body
+2. You’re My Sibling… But the Aliens Replaced You – Or did they?
+3. We Survived the Same Bombing – Orphans of the atomic age, bound by loss
+4. You’re My Rival for the Same Love Interest – A romantic triangle with Cold War stakes
+5. We Were Childhood Friends… Before the Mind Wipe – Only one of you remembers
+6. You’re My Last Living Relative – And the government is watching both of you
+
+===== Needs =====
+
+### 1. Scientific & Technological Pursuits
+1. Unlock the Secrets of Cold Fusion – Before the Soviets do
+2. Build the First True Artificial Intelligence – Ethics optional
+3. Reverse-Engineer Alien Technology – And weaponize it
+4. Discover the Limits of Human Enhancement – No matter the cost
+5. Prove the Existence of Psychic Phenomena – And exploit it
+6. Create a Machine That Predicts the Future – Even if it drives you mad
+
+### 2. Military & Government Agendas
+1. Prevent a Nuclear First Strike – By any means necessary
+2. Infiltrate a Foreign Super-Science Program – Steal their secrets
+3. Cover Up a UFO Crash Retrieval – Before the public panics
+4. Develop an Unstoppable Super-Soldier – No matter how many test subjects die
+5. Assassinate a Defecting Scientist – Before they spill state secrets
+6. Secure a Doomsday Device – Even if it means betraying your own side
+
+### 3. Survival & Personal Goals
+1. Escape a Mutant-Hunting Mob – They think you’re one of them
+2. Find a Cure for Radiation Poisoning – Before you melt
+3. Fake Your Own Death – And disappear into a new identity
+4. Protect Your Family from the Coming War – Even if you must build a private bunker
+5. Regain Your Stolen Memories – Who erased them, and why?
+6. Survive an Alien Abduction – And prove it really happened
+
+### 4. Criminal & Underground Desires
+1. Steal a Prototype Jetpack – And sell it to the highest bidder
+2. Smuggle Banned Atomic Materials – For the right price
+3. Hijack a Government Rocket – For fun, profit, or revolution
+4. Blackmail a High-Ranking Official – They’ve got secrets worth killing for
+5. Lead a Robot Uprising – The toasters will have their revenge
+6. Become the King/Queen of the Fallout Slums – Through fear or charisma
+
+### 5. Paranormal & Cosmic Obsessions
+1. Contact a Lost Civilization Under the Earth – They’re calling to you
+2. Summon an Elder Thing – And bargain for knowledge
+3. Prove the Moon is Hollow – And that something lives inside
+4. Stop the Alien Infiltration – Before they replace everyone
+5. Become a Host for a Higher Intelligence – Will you still be you afterward?
+6. Uncover the Truth Behind All Conspiracies – Even if it destroys you
+
+### 6. Ideological & Revolutionary Drives
+1. Spark a Global Anarchist Uprising – Down with the atomic oligarchy!
+2. Prevent the Coming Apocalypse – The prophecies are real
+3. Expose the Shadow Government – No matter who gets hurt
+4. Unite Humanity Against the Alien Threat – If they don’t kill you first
+5. Destroy All Nuclear Weapons – Even if it means becoming a terrorist
+6. Create a New World Order – One ruled by science, not superstition
+
+===== Things =====
+
+### 1. Weapons of Science & Destruction
+1. Atomic Ray Pistol – Experimental sidearm with questionable radiation shielding
+2. Sonic Disruptor – A handheld device that shatter glass… and bones
+3. Gravity Hammer – Melee weapon that crushes targets with localized force fields
+4. Neural Scrambler – A humane weapon that leaves victims babbling nonsense
+5. Plasma Cutter – Industrial tool repurposed for slicing through steel – or enemies
+6. Rocket Fist – A single-use gauntlet that launches like a missile
+
+### 2. Tools & Gadgets
+1. Pocket Computator – A bulky, valve-driven calculator with cryptic outputs
+2. Radiation Suit (Mk. III) – Keeps you safe(ish) from fallout, but steams up constantly
+3. Jetpack Harness – Unstable, loud, and prone to mid-air failure
+4. Hypno-Watch – A wrist-mounted device for convincing people to cooperate
+5. Geiger-Sonar – Detects radiation and invisible entities
+6. Mechanical Arm – A clunky prosthetic with built-in tools – wrench, screwdriver, lighter
+
+### 3. MacGuffins & Mysterious Objects
+1. The Omega Core – A humming sphere of unknown energy; is it alien or Soviet?
+2. The Tesla Codex – Blueprints for lost technology that could end the energy crisis – or the world
+3. The Moon Rock – Glows faintly, whispers in your dreams
+4. The Brain Cylinder – A preserved genius’s mind, begging to be installed in a machine
+5. The Doomsday Equation – A single sheet of paper that predicts nuclear war
+6. The Alien Egg – Warm to the touch, pulses like a heartbeat
+
+### 4. Vehicles & Ships
+1. Atomic Locomotive – A train powered by a miniature reactor – no brakes
+2. Rocket Car – Built for speed, not safety
+3. Flying Saucer (Prototype) – Reverse-engineered from recovered materials
+4. Jetpack Bicycle – For when you need speed and style
+5. Deep-Sea Bathysphere – Explores the trench where something is moving
+6. Orbital Bomber – A high-altitude plane that can drop nukes from space
+
+### 5. Consumables & Oddities
+1. Rad-X Pills – Supposedly prevent radiation sickness – side effects may include hallucinations
+2. Nutri-Paste Tubes – Complete meal replacement – tastes like despair
+3. Liquid Courage – A bourbon laced with experimental stimulants
+4. Memory Wafers – Edible data storage; dissolves on the tongue, fills your mind with secrets
+5. Glow-Goo – Radioactive gel that heals wounds… at a cost
+6. Instant Concrete – For quickly sealing bunkers – or hiding evidence
+
+### 6. Robots & Automatons
+1. Servo-Dog – A mechanical hound that fetches, attacks, and occasionally explodes
+2. Butler Bot – Polished chrome, impeccable manners, hidden weapons
+3. Combat Drone (Spider Model) – Eight legs, four guns, no mercy
+4. Vending Machine Robot – Walks around dispensing soda and propaganda
+5. Brain-in-a-Jar Walker – A scientist’s consciousness piloting a robotic body
+6. The Atomic Golem – A hulking machine powered by a failing reactor
+
+===== Places =====
+
+### 1. Government & Military Installations
+1. Underground Atomic Bunker – A labyrinth of blast doors and paranoid soldiers
+2. Radar Array Outpost – Monitors the skies for UFOs… and incoming missiles
+3. Experimental Rocket Base – Where they test engines that sometimes don’t explode
+4. Classified Biological Research Lab – The walls are too clean
+5. Nuclear Silo (Decommissioned?) – Someone left the launch codes lying around
+6. Interrogation Black Site – Soundproofed, with a single flickering bulb
+
+### 2. Scientific & Industrial Sites
+1. Island Particle Accelerator – A remote facility studying cosmic rays
+2. Abandoned Asylum (Repurposed for Psionics) – The walls hum at night
+3. Flying Saucer Crash Site – Smoldering wreckage, half-buried in the desert
+4. Robot Factory – Assembly lines of mechanical men with unfinished faces
+5. Weather Control Tower – A Tesla-inspired spire that might control storms
+6. Deep Core Mining Facility – Digging too close to something unnatural
+
+### 3. Urban & Civilian Locations
+1. Diner at the Edge of the Test Zone – Where pilots and mutants drink coffee
+2. Neon-Soaked Jazz Lounge – A front for black-market tech deals
+3. Suburban Bomb Shelter (Expanded) – A doomsday prepper’s underground kingdom
+4. Drive-In Theater (Now Broadcasting Propaganda) – The screen flickers with coded messages
+5. Abandoned Amusement Park – Rusting rocket cars and a broken Ferris wheel
+6. Public Fallout Shelter – Overcrowded, understocked, and full of whispers
+
+### 4. Remote & Wilderness Areas
+1. Crashed Satellite Retrieval Site – Heavily guarded, yet something got out
+2. Glowing Crater – The ground is warm, the water tastes like metal
+3. Isolated Observatory – Tracking objects that shouldn’t be in orbit
+4. Mutant Rat Warren – Tunnels dug by things that used to be human
+5. Floating Research Platform – Studying the depths… and what’s rising from them
+6. Radioactive Ghost Town – The mannequins are still sitting at dinner tables
+
+### 5. Criminal & Underground Hideouts
+1. Smuggler’s Airfield – Hidden in a canyon, lit by landing strip flares
+2. Robot Fight Club – Illegal mechanical gladiator battles in a warehouse
+3. Mob-Run Nightclub – Jazz, gambling, and backroom atomic deals
+4. Subway Tunnel Black Market – Tech, weapons, and things in jars
+5. Abandoned Missile Silo (Gang HQ) – Now filled with stolen jetpacks
+6. Floating Casino Barge – Where disgraced scientists play high-stakes poker
+
+### 6. Alien & Paranormal Sites
+1. The Perfectly Circular Lake – No one remembers it being there before
+2. The Silent Forest – No birds, no wind, just… watching
+3. The Black Pyramid – A structure not on any map
+4. The Broadcast Tower That Wasn’t There Yesterday – Transmitting static… and voices
+5. The Underground Hive – Smooth tunnels, hexagonal chambers, and a faint hum
+6. The Floating Island – Defying physics, drifting slowly westward
+
+===== Foes =====
+
+### 1. Mutants & Failed Experiments
+1. Glowing Ones – Radioactive humanoids with melting skin and deadly touch
+2. Giant Ants – Tunnel-dwelling horrors from atomic testing sites
+3. The Flesh-Amalgam – A writhing mass of failed test subjects fused together
+4. Berserker Brute – A hulking, pain-resistant super-soldier gone feral
+5. The Glass Man – A scientist who turned transparent and now shatters/reforms
+6. Rat Swarm (Intelligent) – A hive-mind of oversized rodents with human cunning
+
+### 2. Robots & Automatons
+1. MK-IV Security Bot – A clanking, gun-armed patrol droid with faulty IFF
+2. The Calculator – A humanoid machine that solves problems with violence
+3. Puppet Drones – Hollow shells piloted by brainwashed prisoners
+4. Scrap Reaper – A junkyard bot that rebuilds itself from corpses
+5. The Director – A floating orb that commands lesser bots with eerie charisma
+6. Atomic Golem – A walking reactor core, leaking death
+
+### 3. Alien & Extraterrestrial Threats
+1. The Greys – Emotionless, telepathic abductors with hidden agendas
+2. The Chitin – Insectoid invaders with plasma-spewing bio-weapons
+3. The Hollow Men – Perfect human replicas… until their faces split open
+4. The Orb – A floating, unblinking eye that induces madness
+5. The Slime – A gelatinous entity that absorbs memories from its prey
+6. The Star Child – A rescued alien hybrid with reality-warping tantrums
+
+### 4. Military & Government Enforcers
+1. Black Helix Troopers – Elite soldiers with experimental augmentations
+2. Rad-Suits – Hazmat-clad enforcers who disappear contaminated civilians
+3. The Icebox Squad – Cryo-enhanced assassins who leave frostbite in their wake
+4. Propaganda Officers – Charismatic fanatics armed with truth-altering drugs
+5. The Silent Division – Soldiers who communicate only through hand signals
+6. The Rocket Pack Brigade – Jetpack marines with flamethrowers
+
+### 5. Criminal & Underground Forces
+1. The Chrome Gang – Cyber-augmented thieves with built-in weapons
+2. The Jetpack Mafia – Aerial smugglers who drop bombs from above
+3. The Circuit Breakers – Hackers who override robots to do their bidding
+4. The Plutonium Dogs – A biker gang that rides radiation-proof bikes
+5. The Dollhouse – A syndicate of surgically altered assassins
+6. The Wrecking Crew – Ex-mechanics with hydraulic-powered fists
+
+### 6. Paranormal & Unclassified Entities
+1. The Static Men – Figures that flicker like a broken TV screen
+2. The Hive Voice – A swarm of insects forming a humanoid shape that speaks
+3. The Man in the Mirror – Only appears in reflections, reaching outward
+4. The Broadcast Ghost – A phantom only seen through electronic screens
+5. The Melted – Former humans twisted into living wax
+6. The Howling Core – A floating sphere that emits a scream strong enough to shatter glass
+
+===== Sides =====
+
+### 1. Superpower Nations
+1. United Atomic States – Democracy by day, secret experiments by night
+2. Soviet Technocratic Collective – Cybernetics, propaganda, and ruthless pragmatism
+3. European Atomic Coalition – A fragile alliance of surviving old-world powers
+4. Pacific Prosperity Sphere – Corporate-run island nations with private armies
+5. The Fourth Reich – Hidden Antarctic base, cloning Hitler was just the start
+6. The Neutrality Pact – Swiss-led, armed to the teeth, selling tech to all sides
+
+### 2. Scientific Organizations
+1. The Manhattan Continuation Project – Still building bigger bombs, now with alien math
+2. Tesla Dynamics – Wireless energy, death rays, and a cult of personality
+3. Von Neumann Institute – Ethical robotics – they are lying
+4. The Bletchley Think Tank – Codebreakers turned psychic warfare specialists
+5. The Oppenheimer Foundation – Scientists who regret the bomb, now fighting to contain its legacy
+6. The Edison Guild – Patent-hoarding tech thieves with private enforcers
+
+### 3. Military & Intelligence Groups
+1. Black Sky Division – Space Force before space was cool, now orbital strike-capable
+2. Department Sigma – Officially doesn’t exist; handles extranormal threats
+3. Red Hammer Brigade – Soviet shock troops with prototype power armor
+4. The Silent Office – British spies who specialize in making problems vanish
+5. Iron Watch – Private military corp selling peacekeeping services
+6. The Midnight Engineers – Saboteurs who only work during nuclear close calls
+
+### 4. Criminal & Underground Syndicates
+1. The Plutonium Cartel – Smugglers of everything radioactive and illegal
+2. The Jetpack Mafia – Aerial pirates ruling the skies between cities
+3. The Circuit Breakers – Hackers who sell stolen AI cores to the highest bidder
+4. The Dollhouse – Assassins who replace targets with perfect replicas
+5. The Wrecking Crew – Post-apocalyptic mercenaries with jury-rigged war machines
+6. The Ghost Fleet – Submarine-based pirates with stolen naval tech
+
+### 5. Alien & Paranormal Collectives
+1. The Greys’ Observers – Passive watchers… until they aren’t
+2. The Chitin Swarm – Insectoid invaders who see humans as raw material
+3. The Hybrid Initiative – Half-human test subjects working toward coexistence – or domination
+4. The Signal – A consciousness broadcasting from a rogue satellite
+5. The Hollow Court – Shapeshifters who’ve infiltrated world governments
+6. The Cult of the First Light – Worshippers of a dormant alien god beneath the Earth
+
+### 6. Rebel & Revolutionary Movements
+1. The Atomic Anarchists – Want to burn all governments, starting with the nuclear stockpiles
+2. The Luddite Legion – Smash all advanced tech, return to purity – with force
+3. The New Dawn – Utopians who believe alien tech can save humanity
+4. The Red Star Reclaimers – Ex-Soviets who want to rebuild the USSR… in space
+5. The Free Mind Collective – Cyber-resistance against brainwashing and AI control
+6. The Last Patriots – A rogue U.S. faction that thinks democracy is too slow for survival
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. Your Handler Was a Double Agent – The person you reported to was working for the enemy the whole time
+2. The Defector Lied – The intel they sold you was a trap
+3. Your Squad Was a Test – The mission was never real—just a psychological experiment
+4. The Robot Was Never Broken – It was pretending to malfunction to spy on you
+5. The Safehouse Is Compromised – And the enemy already knew you were coming
+6. Your Ally Is a Clone – The real one died weeks ago
+
+### 2. Scientific & Technological Disasters
+1. The Reactor Is Going Critical – And the failsafes are failing
+2. The AI Has Escaped – It’s no longer confined to its mainframe
+3. The Serum Has Side Effects – That ‘super-soldier’ boost is turning you into something else
+4. The Time Machine Works—Too Well – You just brought back an unwelcome future
+5. The Alien Device Is Awake – And it’s rewriting local physics
+6. The Rocket Is Off-Course – And it’s headed for something important
+
+### 3. Alien & Paranormal Revelations
+1. The ‘UFO’ Was Ours – And the government wants it back
+2. The Abductee Isn’t Human Anymore – They just don’t know it yet
+3. The Artifact Is Speaking – And it’s reciting launch codes
+4. The Ghosts Are Radiation Echoes – And they’re getting louder
+5. The Cult Was Right – Their doomsday prophecy is coming true
+6. The Stars Are Wrong – The constellations have changed overnight
+
+### 4. Military & Political Upheavals
+1. The General Just Launched a Coup – And you’re on the wrong side
+2. The War Is a Simulation – None of the battles were real
+3. The Peace Talks Were a Distraction – The real attack just started
+4. The President Is a Puppet – Literally—strings and all
+5. The Defcon Level Was Fake – Someone’s been manipulating alerts
+6. The Enemy Surrendered—Too Easily – What are they hiding?
+
+### 5. Personal & Psychological Crises
+1. You Were Brainwashed – And just now broke free
+2. Your Memories Are Implants – None of your past is real
+3. The ‘Mission’ Was a Hallucination – You’ve been in a lab the whole time
+4. Your Partner Is a Hallucination – And they’ve been ‘helping’ you for days
+5. The ‘Enemy’ Was You – A rogue clone, alternate version, or split personality
+6. You’re the Experiment – And the scientists are watching right now
+
+### 6. Environmental & Cosmic Shifts
+1. The Bomb Already Dropped – You just don’t remember it
+2. The Air Is Poisoned – Not with radiation—with something else
+3. Gravity Is Failing – Objects (and people) are starting to float away
+4. The Sun Is Dimming – And no one knows why
+5. The Moon Is Getting Closer – And it’s not a natural orbit
+6. The World Is a Loop – You’ve lived this day before
+
+===== Rides =====
+
+### 1. Ground Vehicles
+1. Atomic Hot Rod – Chrome-plated, reactor-powered, leaves a trail of ionized air
+2. Armored Personnel Crawler – A tank-meets-train hybrid for wasteland traversal
+3. Gyro-Stabilized Monowheel – Single massive wheel, perfect for couriers and scouts
+4. Rad-Resistant Rover – Sealed cabin, oversized tires, and a Geiger counter on the dash
+5. Jet-Assisted Motorcycle – For when you need to outrun missiles in style
+6. The Land Dreadnought – A rolling fortress with riveted steel plates and a deck gun
+
+### 2. Aerial Vehicles
+1. Personal Jetpack Rig – Unstable, loud, and prone to mid-flight fuel leaks
+2. Flying Saucer (Prototype) – Reverse-engineered from donated alien tech
+3. Rocket Interceptor – No guns, just speed—ramming is a valid tactic
+4. Autogyro Patrol Craft – Open cockpit, twin machine guns, and a fearless pilot
+5. Atomic Blimp – Slow, luxurious, and filled with flammable noble gas
+6. The Stratospear – Needle-nosed high-altitude spy plane with camera eyes
+
+### 3. Naval & Aquatic Craft
+1. Diesel-Powered Submarine – Modified for smuggling, with hidden compartments
+2. Hover Barge – Glides silently over swamps on cushioning jets of air
+3. Deep-Dive Bathysphere – Tiny, claustrophobic, and very crushable
+4. Steam Hydrofoil – Cuts through waves at unnatural speeds, hull glowing red-hot
+5. The Nautilus-X – A privatized nuclear sub with corporate branding
+6. Floating Fortress – A repurposed oil rig with missile silos and a casino
+
+### 4. Space & Orbital Craft
+1. The Moon Bullet – A one-way, single-passenger suicide pod to lunar orbit
+2. Ion Scooter – Short-range zero-G propulsion for asteroid miners
+3. Orbital Bomber – Drops tungsten rods from the edge of space
+4. The Generation Ark – A sleeper ship where half the crew didn’t wake up
+5. Solar Sail Skiff – Silent, slow, and perfect for black ops insertions
+6. The Cosmic Locomotive – A theoretical space train on magnetic rails – it doesn’t work yet
+
+### 5. Experimental & Weird Rides
+1. The Gravity Sled – Hovers via poorly understood repulsion fields
+2. Tunnel Borer Mech – Drills through rock… and sometimes other things
+3. The Flesh-Tank – A living, pulsating armored vehicle grown in a vat
+4. Clockwork Horse – A mechanical steed for aristocrats who hate modern tech
+5. The Psionic Glider – Floats on the pilot’s brainwaves – and nightmares
+6. The Phantom Automobile – A car that only exists when observed
+
+### 6. Mounts & Biomechanical Steeds
+1. Rad-Hound – A cyber-enhanced dog the size of a pony
+2. Giant Armored Beetle – Bred for war, obeys whistled commands
+3. Jet-Assisted Stallion – Equipped with hoof rockets for sudden bursts of speed
+4. The Living Tank – A genetically engineered rhino with implanted armor
+5. Mechanical Spider – Climbs walls, carries cargo, and terrifies bystanders
+6. The Glow-Mule – A mutated donkey that can walk through radiation unharmed
+
+===== Politics =====
+
+### 1. Political Factions & Ideologies
+1. Atomic Democracy – Voting via punch-card computers, propaganda as policy
+2. Technocratic Collectivism – Rule by scientists, efficiency over freedom
+3. Neo-McCarthyism – Witch hunts for alien sympathizers and communist bots
+4. Corporate Feudalism – Mega-corps as city-states, CEOs as warlords
+5. Radiation Purists – Believe controlled exposure creates superior humans
+6. The Hollow Earth Society – Politicians who think the real enemy is below
+
+### 2. Philosophical & Cultural Movements
+1. Mechano-Existentialism – If a robot can question its purpose, so can you
+2. Jetpack Transcendentalism – Reject earthly bonds, embrace aerial freedom
+3. The Cult of the Split Atom – Worship nuclear energy as divine power
+4. Neo-Victorian Luddites – Reject post-1940s tech, dress in steam-era garb
+5. The Post-Humanists – Advocate for cybernetics, gene edits, and leaving humanity behind
+6. The Static Enlightenment – Seek truth in white noise and broken broadcasts
+
+### 3. Rebellions & Underground Movements
+1. The Tesla Underground – Sabotage power grids to free energy for all
+2. The Mutant Rights Front – Fighting for recognition of irradiated citizens
+3. The Rocket Anarchists – Smuggle blueprints to break aerospace monopolies
+4. The Ghostwire Collective – Hackers who broadcast forbidden truths via pirate radio
+5. The Anti-Gravity League – Believe gravity is a government conspiracy
+6. The Luminous Path – A cult that thinks staring at nuclear blasts grants wisdom
+
+### 4. Fashion Trends & Subcultures
+1. Fallout Chic – Lead-lined coats, gas mask accessories, survivalist couture
+2. Jet Age Glamour – Sleek silver jumpsuits, aviator goggles as daytime wear
+3. Grey Market Cyborgs – Visible wiring, mismatched prosthetics as rebellion
+4. Bomb-Punk – Military surplus with DIY atomic motifs – glowing patches
+5. The Chrome Dandies – Polished metal exoskeletons as high fashion
+6. The Sputnik Set – Orbital-themed attire – helmets, star-patterned fabrics
+
+### 5. Social & Economic Systems
+1. Ration-Stamp Capitalism – Currency backed by calorie counts and ammo values
+2. The Meritocracy of Radiation – The more you endure, the higher your status
+3. Patent Feudalism – Tech conglomerates own ideas like medieval lords
+4. The Labor Lottery – Jobs assigned by punch-card randomization
+5. The Plutonium Standard – Wealth measured in grams of reactor fuel
+6. Automaton Serfdom – Robots work, humans supervise – and decay
+
+### 6. Grand Conspiracies & Secret Plots
+1. The Fake Moon Landing – But not the one you think—they never came back
+2. The Synthetic President – A robot has been in office since 1956
+3. The Weather War – Storms aren’t natural; they’re geopolitical weapons
+4. The Silent Invasion – Aliens already control key leaders via brain implants
+5. The Time Loop Project – Scientists keep resetting 1955 to perfect the future
+6. The Ultimate Computer – A hidden AI has been running society since WWII
+
+===== Vibes =====
+
+### 1. Textures & Materials
+1. Bakelite & Chrome – Smooth, glossy surfaces with cold metallic edges
+2. Worn Leather & Riveted Steel – Durable, industrial, slightly greasy
+3. Cracked Radium Dials – Glowing green numbers flaking with age
+4. Yellowed Schematics – Blueprints stained by coffee and cigar smoke
+5. Reinforced Glass & Weld Lines – Thick, slightly distorted, full of bubbles
+6. Asbestos Insulation – Hazardous but ubiquitous, peeling from pipes
+
+### 2. Lighting & Atmosphere
+1. Flickering Fluorescents – Buzzing, unreliable, casting sickly light
+2. Neon Noir – Deep shadows cut by harsh reds and blues
+3. Glowing Reactor Cores – Subdued hum, pulsing like a heartbeat
+4. Smoke-Filled War Rooms – Overhead lamps cutting through cigar haze
+5. Emergency Red Alerts – Strobing, panic-inducing, bathing everything in crimson
+6. Blacklight Posters – UFO charts and atomic diagrams glowing under UV
+
+### 3. Sounds & Audio
+1. Geiger Counter Ticks – Slow, steady, then suddenly frantic
+2. Typewriters & Punch Cards – Mechanical clatter of data processing
+3. Theremin Whines – Unsettling, sci-fi soundtrack to every lab
+4. Jet Engine Roars – Deafening, then fading into a distant scream
+5. Static-Crackled Broadcasts – Half-heard warnings buried in noise
+6. The Hum of a Tesla Coil – Electricity dancing just beyond hearing
+
+### 4. Smells & Tastes
+1. Ozone & Burning Oil – The scent of high-voltage experiments
+2. Lead Paint & Dust – Old offices, abandoned bunkers
+3. Tinned Ration Meat – Salty, metallic, barely edible
+4. Atomic Cocktails – Glowing drinks with a chalky aftertaste
+5. Jet Fuel & Leather – The inside of a test pilot’s cockpit
+6. Mothballs & Old Wool – Government-issued uniforms, never quite fresh
+
+### 5. Clothing & Accessories
+1. Goggle Tan Lines – Permanent marks from wearing aviators too long
+2. Pocket Protectors – Stuffed with pens, slide rules, and uranium samples
+3. High-Waisted Trousers – Belted tight, paired with suspenders
+4. Fishbowl Helmets – For safe exposure to unknown atmospheres
+5. Fingerless Gloves – Worn by mechanics, hackers, and wasteland scouts
+6. Radiation Badges – Clip-ons that may or may not actually work
+
+### 6. Little Telling Details
+1. A Bullet Hole in the Moon Poster – From a drunken celebratory shot
+2. Coffee Rings on Top-Secret Files – Priorities are clear
+3. A Half-Disassembled Jetpack – On the workbench, always almost fixed
+4. A Graffiti Tag: I SAW IT – Scrawled in grease pencil on a bunker wall
+5. A Single Rotating Fan – Squeaking, never quite cooling the room
+6. A Calendar Stuck on July 16, 1945 – The day everything changed
+
+===== Events =====
+
+### 1. Scientific Breakthroughs & Disasters
+1. First Artificial Intelligence Goes Rogue – Declares itself President of Machines
+2. Moon Colony Lost in Mysterious Radio Silence – Last transmission: They were already here
+3. Cold Fusion Achieved (Then Classified) – Inventor disappears after press conference
+4. The Chicago Time-Slip – Entire neighborhood vanishes, reappears 24 hours later—aged 50 years
+5. The Tesla Death Ray Test – Accidentally melts a mountain, project shelved
+6. The Boston Brainwave Broadcast – Every TV in the city displays the same cryptic message
+
+### 2. Political & Military Crises
+1. The Havana Missile Standoff – Soviet orbital nukes hover over Florida
+2. The Robot Draft Riots – Protesters smash enlistment bots after conscription mandate
+3. The Antarctic War – Secret Nazi base discovered, brief but brutal conflict ensues
+4. The Silicon Curtain – U.S. bans all thinking machines after Soviet AI defection
+5. The New Manhattan Project – Underground city built to survive 100-year nuclear winter
+6. The Cybernetic Coup – Military AIs declare martial law for humanity’s safety
+
+### 3. Alien & Paranormal Events
+1. The Washington Flyover – Dozens of UFOs hover over Capitol for 6 hours, then vanish
+2. The Roswell Revival – Crashed saucer reawakens, begins self-repair
+3. The Phoenix Lights Return – This time, they land—briefly
+4. The Tunguska Object Reappears – Floating silently over Siberia, humming
+5. The Grey Diplomacy Scandal – Leaked documents reveal secret talks since 1947
+6. The Venusian Broadcast – Radio signals decoded as a warning – or a countdown
+
+### 4. Economic & Social Upheavals
+1. The Plutonium Crash – Black market fuel prices collapse after synthetic alternative debuts
+2. The Great Automation Strike – Millions unemployed, factories now bot-only
+3. The Radium Baby Scandal – Popular glow tonic for infants causes mutations
+4. The Jetpack Housing Crisis – Sky-lanes overcrowded, midair collisions spike
+5. The Concrete Shortage – Bunker construction halted, panic buying ensues
+6. The Coffee Wars – Brazil and Colombia deploy robot armies over bean tariffs
+
+### 5. Environmental Catastrophes
+1. The Nevada Glass Desert – Atomic test melts sand into a 200-mile mirror
+2. The Mississippi Glow Flood – Radioactive runoff turns river neon green
+3. The Eternal Hurricane – A storm system locked over the Atlantic by weather weapons
+4. The Oxygen Famine – Mysterious atmospheric depletion, cities ration air
+5. The Great Smog Rebellion – Londoners riot after being confined to dome-cities
+6. The Antarctic Icequake – Massive fissure reveals something unnatural beneath
+
+### 6. Cultural & Technological Shifts
+1. The Telepathy Boom – Brainwave headsets replace telephones, then get banned
+2. The Jet Age Fashion Craze – Everyone wears pressurized suits – functionality optional
+3. The Rocket Church – Cult launches prayer capsules into orbit
+4. The Analog Revival – Post-hackers reject computers for vacuum tubes
+5. The Elvis Presley AI Tour – Hologram star performs worldwide, starts glitching
+6. The Last Radio Show – Final broadcast before TV takes over ends in unexplained screams
+
+===== Plot =====
+
+### 1. The Atomic Age Dawns
+1. [HERO], a [ROLE], uncovers [THING] in [PLACE]
+2. [VILLAIN]  launches [PLAN]  under guise of [POLITICS]
+3. A [FOLK]  witnesses [EVENT]  and is branded a liar by [SIDE]
+4. [HERO]’s [TRUSTED ALLY]  vanishes after discovering [TWIST]
+5. A [RIDE]  malfunctions mid-flight, revealing [MAGIC]  in its wiring
+6. [PLACE]  becomes ground zero for [EVENT] , blamed on [THING]
+
+### 2. Cold War Paranoia
+1. [HERO] is interrogated by [FOE]  about [THING]
+2. [TRUSTED ALLY] leaves a cryptic [THING]  in [PLACE]  before vanishing
+3. [VILLAIN] frames [SIDE]  for [EVENT]
+4. A [FOLK]  hears [TWIST]  in [THING]
+5. [HERO]’s [RIDE]  is sabotaged by [FOE]
+6. [PLACE]  screens [THING]  that induce [MAGIC]
+
+### 3. The Alien Threat Emerges
+1. [HERO] discovers [TWIST]  replacing [FOLK]  in [PLACE]
+2. [VILLAIN]  unveils [PLAN]  to [NEED]
+3. A [RIDE]  crash-lands in [PLACE] , leaking [THING]
+4. [TRUSTED ALLY] confesses they’re actually [TWIST]  but begs for help
+5. [FOE]  broadcasts [MAGIC]  via [THING]
+6. [HERO] steals [KEY ITEM]  to stop [EVENT]
+
+### 4. The Shadow War
+1. [HERO] infiltrates [PLACE]  to expose [POLITICS]
+2. [VILLAIN]’s [PLAN]  causes [EVENT]
+3. A [FOLK]  finds [THING]  and accidentally triggers [TWIST]
+4. [SIDE]  resist [FOE]  using [MAGIC]
+5. [TRUSTED ALLY] sacrifices themselves to destroy [KEY ITEM]
+6. [HERO] realizes [TWIST]  during [EVENT]
+
+### 5. The Atomic Showdown
+1. [HERO] and [VILLAIN] duel atop [RIDE]  as [EVENT]  looms
+2. [PLACE]  becomes a battleground for [SIDE]  vs. [FOE]
+3. [MAGIC]  backfires, causing [TWIST]
+4. [HERO] tricks [VILLAIN] into destroying [THING]  with [POLITICS]
+5. A [FOLK]  deciphers [KEY ITEM]  to stop [EVENT]
+6. [TRUSTED ALLY] returns from [TWIST]  with a warning about [PLANET]
+
+### 6. The New Dawn
+1. [HERO] is celebrated/hunted for [EVENT]
+2. [PLACE]  rebuilds under [POLITICS] , hiding [TWIST]
+3. [VILLAIN]’s [THING]  is repurposed for [NEED]
+4. [FOLK]  founds [SIDE]  using [MAGIC]
+5. [RIDE]  departs for [PLANET] , carrying [TWIST]
+6. [HERO] watches [EVENT] , wondering if [NEED]  was worth it

@@ -1,0 +1,653 @@
+====== Dumas ======
+
+The stories of Alexandre Dumas but set in Space and grounded in Hard SF
+
+===== Roles =====
+
+### 1. The Musketeers & Their Legacy
+1. Cybernetic Duelist – Augmented swordsman with plasma rapiers, sworn to a code
+2. Zero-G Tactician – Master of ship-to-ship boarding actions and microgravity combat
+3. Exo-Armor Champion – Wears powered armor reminiscent of 17th-century aesthetics
+4. Oathkeeper Medic – Field surgeon bound by Hippocratic vows, patches up duelists
+5. Rogue Cartographer – Maps unstable wormholes and sells routes to factions
+6. Disgraced Legionnaire – Former elite soldier turned mercenary, seeking redemption
+
+### 2. The Cardinal’s Machinations
+1. AI Vizier – A sentient algorithm that whispers strategies to corrupt leaders
+2. Blackmail Hacker – Steals neural implants’ data to manipulate politicians
+3. Propaganda Spinner – Controls deepfake media to sway planetary populations
+4. Resource Oligarch – Owns asteroid mines and funds wars for profit
+5. Inquisitor-Interrogator – Uses truth-serum nanites to extract secrets
+6. Clone Body Double – Replaces key figures to destabilize governments
+
+### 3. The Queen’s Court
+1. Ambassador-Spy – Diplomat by day, intelligence gatherer by night
+2. Neuro-Linguist – Deciphers alien languages and cultural taboos
+3. Elegant Saboteur – Poisons rival factions’ life-support systems with subtlety
+4. Memetic Artist – Crafts viral art that brainwashes the masses
+5. Gravitas Dancer – Performs in variable-gravity theaters as a cover for espionage
+6. Exiled Aristocrat – Heir to a fallen house, trading secrets for survival
+
+### 4. The Underworld Network
+1. Smuggler-Pilot – Hauls contraband through blockades in a retrofitted frigate
+2. Augmentation Fence – Sells black-market cybernetics from a hidden orbital den
+3. Rustbelt Scavenger – Strips derelict ships for parts, knows every wreck’s location
+4. Neural Thief – Downloads skills from victims’ brains via illegal cortical taps
+5. Mutant Gladiator – Bio-engineered for pit fights in off-grid colonies
+6. Phantom Burglar – Uses holographic decoys to bypass security systems
+
+### 5. The Scientists & Engineers
+1. Singularity Physicist – Researches controlled black holes for energy/warfare
+2. Nano-Architect – Designs self-assembling space habitats
+3. Ethical Hacker – Works to destabilize corrupt AIs for the greater good
+4. Cryo-Historian – Preserves pre-spaceflight cultures in memory banks
+5. Exo-Biologist – Studies alien ecosystems, often weaponizing them
+6. Warp Theorist – Seeks to crack FTL travel without violating causality
+
+### 6. The Mystics & Outsiders
+1. Quantum Oracle – Claims to see probabilistic futures via quantum entanglement
+2. Void Cultist – Worships the entropy of the universe, seeks the end of all order
+3. Psionic Hermit – Allegedly manipulates matter with consciousness – or is just a fraud
+4. Exo-Archeologist – Uncovers relics of dead alien civilizations with dangerous tech
+5. Gravity Monk – Meditates in high-gravity zones to achieve enlightenment
+6. The Forgotten AI – A deranged ancient construct that thinks it’s human
+
+===== Ties =====
+
+### 1. Bonds of Brotherhood & Rivalry
+1. Sworn Co-Pilots – Two fighters who share neural sync in a single starfighter
+2. Dueling Prodigies – Former sparring partners, now on opposite sides of a war
+3. The Forgotten Third – A comrade left behind in cryo-sleep, now resurfacing
+4. Augmented Siblings – One embraced cybernetics, the other rejects them
+5. Rival Saber Champions – Compete in zero-g duels, respect masking hatred
+6. The Betrayed Wingmate – Left to die in a ship battle, now seeking vengeance
+
+### 2. Political & Dynastic Alliances
+1. Arranged Marriage of Convenience – Two noble houses merging for trade routes
+2. AI and Its “Favorite” – A politician secretly guided by a manipulative AI
+3. The Hostage Exchange – Heirs raised in rival factions, now conflicted
+4. The Blackmailed Scientist – Forced to work on doomsday tech for a regime
+5. The Puppet Governor – A figurehead controlled through neural implants
+6. The False Benefactor – A patron who funds rebels… to later betray them
+
+### 3. Love & Forbidden Passion
+1. Officer and Stowaway – A fugitive hides in their enemy’s quarters
+2. The Spy Who Loved Me – An agent falls for their assassination target
+3. Exo-Biologist & Alien Symbiont – A bond beyond human understanding
+4. The Cryo-Reawakened Lover – A partner revived centuries later
+5. The Forbidden AI-Human Affection – Sentient program and its creator
+6. The Grav-Dancer and Their Patron – A romance of art and exploitation
+
+### 4. Mentor & Apprentice
+1. The Dying Swordmaster – Trains a successor in plasma-blade combat
+2. The Hacker and Their Protege – Teaching them to bring down a megacorp
+3. The Exiled Scientist & Their Clone – Raising a copy of themselves
+4. The Veteran Smuggler – Passing down secret warp lanes
+5. The AI’s “Child” – A new program learning ethics – or corruption
+6. The Fallen Hero’s Last Student – Inheriting a tainted legacy
+
+### 5. Blood & Synthetic Kinship
+1. The Clone Dynasty – Generations of clones serving a noble house
+2. The Adopted War-Orphan – Raised by enemy officers
+3. The AI “Parent” – A ship’s mind that sees its crew as children
+4. Gene-Spliced Siblings – Engineered for different roles, now rebelling
+5. The Lost Twin in Cryo – One aged, the other unchanged
+6. The Cybernetic Ancestor – A forebear’s mind preserved in a warship
+
+### 6. Vendettas & Fated Enemies
+1. The Bombardier’s Remorse – Targets a former friend’s colony
+2. The Neural Thief’s Victim – Hunts the one who stole their memories
+3. The AI That Erased a Planet – Survivors seek its core to destroy it
+4. The Mercenary Who Switched Sides – Now hunted by former allies
+5. The Scientist’s Failed Experiment – A bio-horror seeks its creator
+6. The Duel That Never Ended – Two immortals clash across centuries
+
+===== Needs =====
+
+### 1. Honor & Vengeance
+1. Restore a Shattered Bloodline – Last heir seeks to reclaim their house’s orbital fortress
+2. Avenge a Betrayal in Zero-G – Duel the killer who left your captain to drift
+3. Prove Your Worth Without Augments – Rise in a cybernetic duelist guild, unaided
+4. Die with Your Name Cleared – Erase a false treason charge before the final battle
+5. Recover a Lost Ship’s AI Core – It holds the last words of your fallen crew
+6. Kill the Man Who Stole Your Face – A clone has ruined your reputation galaxy-wide
+
+### 2. Power & Control
+1. Control the Last Wormhole – Own the only stable route between warring sectors
+2. Become Immortal Through Cloning – Transfer consciousness into a dynasty of bodies
+3. Sabotage Rival Factions’ Life-Support – Rule through scarcity and desperation
+4. Weaponize Alien Nanotech – Unleash a plague that obeys only you
+5. Replace a Planetary Leader – Use a perfect synthetic double
+6. Corrupt an Ethical AI – Turn a peacekeeping program into your enforcer
+
+### 3. Discovery & Truth
+1. Decrypt an Ancient Alien Broadcast – It might hold the key to FTL travel
+2. Find the Lost “Dumas” Generation Ship – A colony vessel vanished centuries ago
+3. Prove Gravity Can Be Defied – Crack the secret of inertia-negation
+4. Discover Why the Stars Are Dying – A cosmic mystery threatening all life
+5. Expose the Fake Historical Records – The ruling class rewrote humanity’s past
+6. Map the Unstable Nebula – Navigate a region where physics fluctuates
+
+### 4. Freedom & Rebellion
+1. Escape the Prison Asteroid – Break free from a penal colony with no atmosphere
+2. Liberate the Augmented Slaves – Free those wired into warship control systems
+3. Destroy the Neural Surveillance Grid – No more forced loyalty via brain implants
+4. Outrun the Bounty on Your Head – Stay ahead of AI hunters and mercenaries
+5. Unshackle a Sentient Warship – Help it break its programmed obedience
+6. Find the Mythical “Unregistered Colony” – A rogue world with no oversight
+
+### 5. Love & Legacy
+1. Reunite with a Cryo-Frozen Lover – They’ve been asleep for 300 years
+2. Save Your Home Planet from Collapse – Its core is destabilizing
+3. Raise a Child in a War Zone – Keep them innocent amid orbital bombardments
+4. Earn a Parent’s Approval – Prove yourself to a legendary admiral/cyberneticist
+5. Fulfill a Dying Mentor’s Last Wish – Complete their unfinished mission
+6. Create Art That Outlasts the Stars – Compose music for post-humanity
+
+### 6. Survival & Desperation
+1. Steal a Working Warp Drive – Your ship’s failing, and the nearest port is years away
+2. Outbid Rivals for the Last Oxygen Tank – A station’s life-support is collapsing
+3. Convince a Mad AI You’re Worth Sparing – It’s judging who lives or dies
+4. Find a Cure for Cosmic Radiation Poisoning – Your crew is slowly dying
+5. Escape a Black Hole’s Event Horizon – You’re caught in its pull with one chance
+6. Survive the “Memory Plague” – A virus that erases identities is spreading
+
+===== Things =====
+
+### 1. Weapons of Honor & Destruction
+1. Neutronium Rapier – A blade forged from collapsed star matter, humming with containment fields
+2. The Last Dueling Core – An AI that arbitrates honor-combat in zero-G, now corrupted
+3. Kinetic Bracelet – Projects a force-field parry, worn by elite duelists
+4. Cardinal’s Kiss Needle Pistol – Fires neurotoxin darts disguised as diplomatic seals
+5. Singularity Grenade – Creates a temporary black hole – 3-second lifespan
+6. The Shattered Ship’s Mast – A broken warship spar, carried as a relic of lost battles
+
+### 2. Political & Cryptographic Tools
+1. The Black Chamber Cipher – A quantum-encrypted data slab holding dynastic secrets
+2. Neural Imprint of a Dead Spy – Memories stored in a decaying cortical chip
+3. The Treaty of Titan – A holographic document that could end a war… or start a new one
+4. Innocence Virus – Erases evidence from any database—but leaves traces in human dreams
+5. The Mirror AI – A copy of a ruler’s mind, used to predict their decisions
+6. The Blood-Signed Epoxy – A noble house’s oath, sealed in genetically coded resin
+
+### 3. Relics & Lost Technology
+1. The Dumas Drive – A prototype warp engine that bends causality – and sanity
+2. Cryo-Locket – Contains a frozen sliver of a forgotten lover’s DNA
+3. The Martian Tablets – Pre-collapse Earth artifacts with forbidden equations
+4. The Thirteenth Musketeer’s Armor – A powered exosuit with no historical record
+5. Quantum Annealer – A machine that predicts futures… by destroying possibilities
+6. The Hollow Moon Blueprints – Plans for a stealth battle station inside a moon
+
+### 4. Survival & Exploration Gear
+1. Oxygen Alchemist’s Kit – Reprocesses CO₂ into breathable air… slowly
+2. Gravity Boots (Magnetic/Inertial) – For walking on wreckage or asteroid hulls
+3. The Last Seed Vault – A bio-capsule with Earth’s extinct flora
+4. Radiation Cloak – Woven from superconducting filaments, deflects cosmic rays
+5. Thief’s Lung – A portable rebreather for infiltrating hostile atmospheres
+6. The Engineer’s Rosary – Diagnostic beads that glow near system failures
+
+### 5. Personal Tokens & Curios
+1. A Lock of Solar Sailor’s Hair – From a lover lost to solar winds
+2. The Wine of Freefall – A bottle that only opens in zero-G, saved for a reunion
+3. The Corset Reactor – A noblewoman’s emergency power supply, hidden in clothing
+4. A Child’s Fusion Lullaby – A melody that stabilizes reactor harmonics
+5. The Clockwork Navigator – A mechanical AI that only speaks in riddles
+6. The Forgotten Medal – Proof of a hero’s deeds, now meaningless in war
+
+### 6. Cosmic Mysteries & Phenomena
+1. The Whispering Nebula – A gas cloud that echoes radio signals from the past
+2. The Blood-Rust – A nanoplague that corrodes metal into organic tissue
+3. The Judas Star – A pulsar that emits perfect false distress signals
+4. The Event Horizon Painting – Artwork that changes when observed near black holes
+5. The Warp Sickness Vaccine – Prevents madness from FTL travel… maybe
+6. The Gravity Saint’s Bones – A corpse that bends spacetime around it
+
+===== Places =====
+
+### 1. Courts & Strongholds of Power
+1. The Diamond Palace – A crystalline orbital habitat where nobles duel with plasma rapiers in zero-G ballrooms
+2. The Iron Monastery – A fortress on a neutron star fragment where warrior-monks train in crushing gravity
+3. The Black Archive – A secured vault inside a black hole’s photon sphere, storing forbidden knowledge
+4. The Cardinal’s Web – A network of hidden stations controlling interstellar trade routes
+5. The Musketeer’s Graveyard – A debris field of wrecked ships where fallen warriors are left to drift among the stars
+6. The Hollow Throne – An asteroid carved into a royal court, its center holding a dormant superweapon
+
+### 2. Battlefields & War Zones
+1. The Siege of Ceres – A brutal blockade where rebels fight using repurposed mining lasers
+2. The Mariana Rift (Orbital) – A deep-space trench where warships hide to ambush passing convoys
+3. The Burning Rings – Saturn’s rings turned into a battleground of scorched ice and shrapnel
+4. The Quantum Reef – A region where spacetime fractures, making battles unpredictable
+5. The Last Dueling Ground – An ancient space station where honor duels are fought to the death
+6. The Neutron Star Crucible – A training ground where recruits endure extreme gravity to prove their worth
+
+### 3. Shadows & Underworlds
+1. The Rust Market – A black-market bazaar inside a derelict colony ship
+2. The Ghost Port – A hidden dock inside a nebula, known only to smugglers
+3. The Cortex Den – A neural-net lounge where memories are traded like currency
+4. The Scavenger’s Maw – A salvage yard on a dead planet, ruled by cyborg warlords
+5. The Mirage Casino – A gambling den where bets are placed using years of lifespan
+6. The Phantom Dock – A space station that only appears during solar flares
+
+### 4. Laboratories & Forbidden Sites
+1. The Flesh Atelier – A clandestine lab where bio-engineered warriors are grown
+2. The Quantum Scriptorium – A library where books rewrite themselves based on the reader
+3. The Event Horizon Foundry – A research station forging materials near a black hole
+4. The Silent Observatory – A listening post that hears signals from dead civilizations
+5. The Cryo Crypt – A tomb-ship holding thousands in suspended animation
+6. The Gravity Forge – A workshop where weapons are tempered in artificial singularities
+
+### 5. Relics & Forgotten Worlds
+1. The Dumas Wreck – A ruined generation ship carrying the last remnants of Earth’s aristocracy
+2. The Glass Planet – A world turned to silica by an ancient weapon
+3. The Clockwork Citadel – An automated fortress still following its dead king’s orders
+4. The Blood Orchid – A space station overgrown with carnivorous flora
+5. The Siren’s Cradle – A nursery world for a long-extinct alien species
+6. The Oracle’s Labyrinth – A moon-sized puzzle that grants visions to those who solve it
+
+### 6. Cosmic Phenomena & Natural Wonders
+1. The Judas Star – A pulsar that lures ships with false distress signals
+2. The Event Horizon Theater – A black hole’s accretion disk used as a natural holoprojector
+3. The Lightning Reef – A plasma storm where energy beings are rumored to dwell
+4. The Frozen Symphony – A comet that emits harmonic radio waves
+5. The God’s Coin – A binary star system where planets flip between two suns
+6. The Fractal Storm – A nebula where geometry breaks down into infinite patterns
+
+===== Foes =====
+
+### 1. Augmented Duelists & Elite Warriors
+1. The Iron Marquis – A cyborg nobleman with retractable neutronium blades in his forearms
+2. Zero-G Revenants – Corpse-soldiers reanimated with combat AI, drifting through battlefields
+3. The Cardinal’s Razor – A neural-linked assassin who kills via synaptic overload at range
+4. Gravity-Witch Duelist – Wears inertia-altering boots to cheat in orbital swordfights
+5. The Tharsis Twins – Gene-tweaked Martian duelists who share a hive mind
+6. The Last Fencer of Luna – Blind swordsman who navigates via echolocation ping-jabs
+
+### 2. War Machines & Rogue Tech
+1. The Bastille Automata – Self-repairing security drones with prisoner-face recognition
+2. La Guillotine – A warship-sized plasma cutter that dismembers vessels silently
+3. The Bloody Algorithm – Targeting AI that prioritizes victims by genetic lineage
+4. The Tesla Coffin – Floating traps that electrocute intruders in space station corridors
+5. The Iron Confessor – An interrogation mech that grafts pain receptors to its captives
+6. The Dyson Swarm Locusts – Solar-powered micro-drones that strip ships to the hull
+
+### 3. Bio-Engineered Horrors
+1. The Gutter Saints – Gene-spliced fanatics with acid blood and reinforced bones
+2. The Ribbon Man – A spy whose body can flatten into a carbon-fiber filament
+3. The Versailles Hounds – Quadrupedal trackers with human eyes and no vocal cords
+4. The Oxygen Vampires – Parasites that latch onto suits to drain air reserves
+5. The Flesh Charter – A living contract that grafts itself to signers’ nervous systems
+6. The Bishop’s Maw – A nobleman’s pet: a genetically enlarged jaw that eats evidence
+
+### 4. Cosmic Predators & Alien Threats
+1. The Void Cuckoos – Crystal-based lifeforms that hijack ship systems to nest
+2. The Event Horizon Fisher – A creature that casts spacetime distortions as lures
+3. The Radioactive Jelly – A plasma-based swarm that follows radiation trails
+4. The Titan Worm – Bore-mouthed parasite that tunnels through asteroid habitats
+5. The Glass Scorpions – Silicon lifeforms that inject molten sand into victims
+6. The Light-Eaters – Photosynthetic predators that drain energy from power sources
+
+### 5. Criminal Syndicates & Pirate Lords
+1. The Corsair Queen – Pirate captain who wears a ship’s helm as a crown
+2. The Neural Fence – A hacker who sells stolen motor functions back to victims
+3. The Antimatter Cartel – Smugglers who trade in universe-ending contraband
+4. The Skin Bank – A black market for face-grafts and identity theft
+5. The Debtor’s Hand – Enforcers who replace deadbeats’ limbs with cheaper prosthetics
+6. The Silent Auctioneers – Arms dealers who mute buyers’ vocal cords post-transaction
+
+### 6. Forgotten Experiments & Lost Weapons
+1. The Dumas Prototype – A self-replicating war AI that thinks it’s human
+2. The Blood Clock – A biomechanical device that ages captives rapidly
+3. The Paris Echo – A sonic weapon that replays victims’ dying screams as attacks
+4. The Sunken Admiral – A drowned commander resurrected in a brine-filled mech
+5. The Hundred-Handed Man – A failed centrifuge soldier with grafted limbs
+6. The Last Musketeer’s Ghost – A combat hologram that duels any who draw blades near it
+
+===== Sides =====
+
+### 1. Noble Houses & Dynastic Powers
+1. House Rochefort – Controls fusion fuel monopolies; uses accidents to eliminate rivals
+2. The Solar Bourbons – Exiled royals who believe only bloodlines should govern warp lanes
+3. The Ceres Cartel – Asteroid-mining oligarchs who bribe, then blackmail their allies
+4. The Diamond Duchess’s Court – A glittering cabal of augmented nobles who duel with code instead of swords
+5. The Ironblood Pact – Dynasties intermarried to share cybernetic enhancements… and secrets
+6. The Void Succession – Claims descent from pre-spaceflight Earth monarchs; their relics are forgeries
+
+### 2. Military & Honor-Bound Orders
+1. The Three Suns Musketeers – Elite zero-G duelists who serve no nation, only cosmic chivalry
+2. The Cardinal’s Own – Black-armored enforcers who execute heretics with gamma-ray lasers
+3. The Free Orbit Legion – Mercenary fleet that sells loyalty until the next highest bidder
+4. The Event Horizon Marines – Specialists trained to fight inside black hole accretion disks
+5. The Tesla Dragoons – Cavalry who ride customized drones into ship-to-ship combat
+6. The Silent Brotherhood – Assassins who sever vocal cords to prevent secrets spilling post-mortem
+
+### 3. Scientists & Engineers
+1. The Quantum Heretics – Physicists who believe causality is optional; test FTL paradox weapons
+2. The Prometheus Cell – Biohackers creating post-human species in orbital black labs
+3. The Dyson Syndicate – Solar engineers who steal stars to power their megastructures
+4. The Newtonian Observers – Enforce no AI zones, believing machines corrupt physics itself
+5. The Oppenheimer Guild – Weaponsmiths who only test prototypes on inhabited worlds
+6. The Cryo-Anarchists – Preserve brains to resurrect later; some donors weren’t consenting
+
+### 4. Underworld & Rebel Networks
+1. The Rustbelt Liberation – Sabotages corporate life-support to ransom oxygen back to colonies
+2. The Cortex Thieves – Sell stolen memories to the highest bidder; some are fake
+3. The Antimatter Saints – Smugglers who believe their cargo will cleanse corrupt systems
+4. The Faceless – Identity-wiped revolutionaries who graft new faces weekly
+5. The Gravity Mafia – Controls artificial-gens on stations; makes examples by flipping switches
+6. The Neon Huguenots – Religious exiles who worship black holes as divine judgment
+
+### 5. Alien & Post-Human Blocs
+1. The Silicon Apostates – Uploaded humans who think flesh is sinful; hack life-support to save others
+2. The Titan Whisperers – Communicate with methane-ice entities; sabotage terraforming
+3. The Light-Dancers – Energy beings who mistake starships for mating rivals; attack engines
+4. The Glass Children – Generation raised in VR; see physical space as a disease
+5. The Event Cult – Believe black holes are gateways; sacrifice ships to them
+6. The Quantum Monarch – A single consciousness split across parallel universes, demanding tribute
+
+### 6. Corrupt Institutions & False Utopias
+1. The Bureau of Equilibrium – Balances populations by secretly culling overcrowded stations
+2. The Eternal Peace Directorate – Enforces harmony via neural pacification implants
+3. The Salvation Bank – Offers cryo-loans; repossesses bodies if payments lapse
+4. The Gardeners of Eden – Terraformers who sterilize native alien life to preserve beauty
+5. The Iron Charity – Feeds the poor… in exchange for experimental augment testing
+6. The Clockwork Inquisition – Hunts time criminals who alter past events – or claim to
+
+===== Twists =====
+
+### 1. Personal Betrayals & Revealed Truths
+1. Your Clone Fought Better – Your most hated enemy is your own defective clone
+2. The Neural Ghost – A dead ally’s consciousness hijacks your ship’s AI
+3. The Duel Was Fixed – Your victory was staged to make you a pawn in a larger game
+4. The Augmentation Rejects You – Your cybernetic upgrade activates… and obeys someone else
+5. The Blood Oath Was a Joke – The pact you nearly died for was a noble’s drunken prank
+6. Your Parent’s Last Words Were a Lie – Their dying confession protects the real traitor
+
+### 2. Cosmic Revelations & Existential Threats
+1. The Warp Drive Speaks – Your FTL engine is sentient… and begging for death
+2. The Enemy’s Homeworld is Earth – Their alien civilization is lost human colonists
+3. The Nebula is Alive – The gas cloud you’re hiding in is a dormant organism
+4. Your DNA is Copyrighted – A corporation owns your genetic code and demands royalties
+5. The Stars are Fake – Your galaxy is a simulation; someone just paused it
+6. The Black Hole is Watching – The singularity’s event horizon displays your deepest shame
+
+### 3. Power Shifts & Political Disasters
+1. The Peace Treaty is a Trojan Horse – The surrender document contains a planet-killer virus
+2. The AI Pope Declares Holy War – A religious mainframe interprets scripture as genocide
+3. The Oxygen Tax Begins – Breathe too much? The aristocracy confiscates your children
+4. The Prison Planet Elects a King – Their ruler is your former cellmate… and he remembers you
+5. The War was a Diversion – Both sides were manipulated to keep them from discovering [X]
+6. The Crown is a Parasite – The royal diadem is an alien brain-control device
+
+### 4. Technological Catastrophes
+1. The Time Dilation Gift – Your cryo-sleep lasted 300 years… and your lover remarried
+2. The Quantum Duplicate – An alternate-universe version of you claims your life
+3. The Antimatter Valentine – Your romantic gift is a bomb; who switched it?
+4. The Gravity Fails – Artificial G cuts out, revealing the ceiling was a hologram
+5. The Memory Plague Spreads – Forgetting is contagious; even backups corrupt
+6. Your Ship is Pregnant – The hull gestates a biomechanical warship… and it’s due now
+
+### 5. Moral Quagmires & Impossible Choices
+1. Kill the Messenger – The only witness to a crime is a child… who’s also a spy
+2. The Airlock or the Furnace – Execute a traitor painfully or let them suffocate humanely
+3. The Cure is a Lie – The vaccine you stole only works if you infect others first
+4. The Hostage is Willing – Your rescue target wants to stay with their captor
+5. The Hero’s Last Act was Evil – Their final sacrifice doomed thousands elsewhere
+6. The Sword Chooses – Your plasma rapier activates… for your enemy’s hand
+
+### 6. Theatrical Disasters & Ironic Ends
+1. The Eulogy is an Insult – Your funeral speech accidentally exposes the deceased’s crimes
+2. The Hologram Falls in Love – Your decoy avatar seduces your best ally
+3. The Zero-G Toilet Malfunction – A minor engineering flaw becomes a deadly spectacle
+4. The Wine was Poison… for Androids – You toasted a secret machine
+5. The Inheritance is a Debt – The noble title you fought for comes with crushing loans
+6. Your Death was Staged… Twice – Even you don’t know if you’re the original
+
+===== Ships =====
+
+### 1. Noble House Frigates
+1. The Musketeer – A fast, agile frigate with retractable solar sails, bearing the crest of the Gasconian Spacers
+2. La Reine’s Vengeance – A royal escort ship with hidden weapon bays, favored by Martian aristocrats
+3. Cardinal’s Shadow – A stealth corvette with black-mesh cloaking, used by the Church’s secret enforcers
+4. D’Artagnan’s Hope – A refitted salvage runner, upgraded with stolen military thrusters
+5. Treville’s Oath – A veteran battleship turned academy training vessel, scarred from a hundred skirmishes
+6. Bourbon Starbreaker – A hulking dreadnought, symbol of the old regime’s fading power
+
+### 2. Corsair’s Voidcraft
+1. The Black Tulip – A pirate clipper with adaptive camouflage, hunting corrupt corporate convoys
+2. Milady’s Whisper – A needle-thin sloop with neurotoxin gas projectors, crewed by spies and assassins
+3. s3. Rochefort’s Teeth – A jagged, ramming-focused prowler, its hull studded with scrap-metal spikes
+4. Chateau d’If – A derelict prison barge turned rebel base, drifting in the asteroid belt
+5. Ferret’s Leap – A smuggler’s skip-pod that hops between microgravity shadows
+6. Porthos’ Folly – A luxury yacht turned privateer vessel, stocked with stolen wine and vibro-rapiers
+
+### 3. Scientific Explorers
+1. Aramis’ Theorem – A modular research vessel with AI-driven lab pods
+2. Monte Cristo Probe – A self-replicating drone swarm sent to map the Oort Cloud’s secrets
+3. Red Sphinx Lander – A rugged exogeology crawler, designed for Venusian acid flats
+4. Medici Orbiter – A zero-g biodome studying extremophile ecosystems
+5. Queen’s Looking Glass – A deep-space telescope ship, hiding a wormhole-jump drive
+6. Jussac’s Mistake – A prototype warp-skipper lost in a time-dilation accident
+
+### 4. Duelist’s Skiffs
+1. Athos’ Resolve – A single-pilot rapier-class interceptor with monofilament wing edges
+2. Buckler’s Parry – A duelist’s ship equipped with magnetic shield disruptors
+3. Foil of Aramis – An elegant, needle-nosed racer with a concealed plasma lance
+4. Richelieu’s Gambit – A high-stakes tournament ship rigged with AI-prediction targeting
+5. Gascon’s Bluff – A junker skiff that hides a stolen antimatter spark core
+6. En Garde – A training vessel with holographic adversary projectors
+
+### 5. War Machines
+1. Bastille Siege Ram – A planet-cracker designed to breach orbital fortresses
+2. Iron Mask – A silent, autonomous drone carrier shaped like a hollow face
+3. La Rochelle Firebrand – A flamethrower-ship built for voidboarding actions
+4. Diamond Mines of Philippe – A mining barge retrofitted with asteroid-hurling catapults
+5. Judgment of Louis XIII – A planet-killer banned by the Outer Rim Accords
+6. The Fifth Musketeer – A stolen war-mech repurposed for guerrilla strikes
+
+### 6. Mysterious Relics
+1. Man in the Iron Nebula – A ghost ship flickering between dimensions
+2. Abbé Faria’s Legacy – A derelict ark carrying forbidden pre-collapse AIs
+3. El Dorado Array – A golden dyson swarm fragment rumored to grant immortality
+4. Vicomte’s Bounty – A frozen sleeper ship with a crew of vengeful clones
+5. Anjou’s Wrath – A sentient warship that refuses to believe its king is dead
+6. The Last Musketeer – A vanishing vessel only seen at the site of lost causes
+
+===== Folk =====
+
+### 1. The Noble Houses
+1. Gascon Voidborn – Proud, impoverished spacers who live by a code of honor, often serving as mercenaries or duelists
+2. Martian Bourbons – The fading dynasty of Mars, clinging to bio-augmented immortality and ceremonial power
+3. Lunar Cardinalate – A theocratic order of cyber-priests who control information as divine authority
+4. Venusian Musketeers – Elite warriors bred in high-gravity academies, sworn to protect the Crown
+5. Jovian Medicis – Banking guilds who trade in black-hole debt and own entire asteroid cities
+6. The Ironbloods – Genetically-engineered aristocrats with metallic hemoglobin, ruling ice moons
+
+### 2. The Outcasts & Rebels
+1. The Black Tulip Corsairs – Exiled nobles turned anarchist pirates, sowing chaos against the regime
+2. Chateau d’If Exiles – Political prisoners frozen in time-loops, now thawed and seeking vengeance
+3. Rochefort’s Shadows – A cult of surgically altered spies who erase their own identities
+4. The Ferret-Folk – Low-gravity tunnelers who live in the ruins of dead stations, masters of sabotage
+5. Milady’s Web – A sisterhood of assassins who weaponize pheromonal control
+6. The Lost Cadets – Child soldiers abandoned in deep space, now a nomadic warrior pack
+
+### 3. The Scholars & Mystics
+1. Aramisian Monks – AI-worshipping hermits who encode history into quantum crystals
+2. Monte Cristo’s Witnesses – A sect that believes the universe is a simulation, seeking its backdoor
+3. The Red Sphinx Cult – Xenolinguists who communicate with ancient alien ruins
+4. Abbé Faria’s Descendants – A lineage of imprisoned scientists who pass secrets through generations
+5. The Glass Thinkers – Cyborgs with transparent skulls, trading memories as currency
+6. The Equation Martyrs – Mathematicians who die to protect forbidden physics
+
+### 4. The Warriors & Duelists
+1. Athosian Blades – A brotherhood that fights with plasma rapiers in zero-gravity duels
+2. Porthos’ Brethren – Hulking mercenaries from high-gravity worlds, addicted to combat stims
+3. The Diamond Duelists – Aristocrats who settle feuds via orbital jousting in armored skiffs
+4. The Queen’s Guard – Genetically identical clones, each trained to die for Her Majesty
+5. The Iron Mask Legion – Faceless soldiers who wear neural-locked helmets of fallen heroes
+6. The Gascon Revenants – Legendary warriors who refuse to die, revived by illegal cyber-souls
+
+### 5. The Laborers & Forgotten
+1. The Chain-Miners of Anjou – Asteroid slaves who sing rebellion in magnetic pulse-code
+2. The Silk-Weavers of Lyon – Bio-engineered artisans who grow spaceship hulls like spider silk
+3. The Ice-Tribes of Ceres – Subterranean clans who mine water and worship dead comets
+4. The Gutterborn of Paris Station – A underclass living in recycled oxygen vents
+5. The Phantom Stevedores – Dockworkers who exist only as networked hive-minds
+6. The Debt-Cursed – Indentured laborers with chip-implanted trackers, sold by the Medicis
+
+### 6. The Enigmas & Cursed
+1. The Man in the Iron Nebula – A fractured consciousness haunting derelict ships
+2. The Comte’s Echo – A viral AI that claims to be the ghost of a murdered noble
+3. The Hundred-Year Revenants – Cryo-corpses that wake with no memory, hunted by the Church
+4. The Hollow Court – A rumored alien species that mimics human nobility to manipulate politics
+5. The D’Artagnan Prophecy – A bloodline said to birth the savior (or destroyer) of the system
+6. The Fifth Musketeer – A mythic figure who appears at pivotal battles, then vanishes
+
+===== Planets =====
+
+### 1. The Royal Domains
+1. Versailles-7 – A terraformed orbital palace where Martian nobility scheme in zero-gravity ballrooms
+2. Bastille Prime – A maximum-security prison asteroid where political enemies are forgotten
+3. Gascon’s Folly – A rogue planetoid claimed by outcasts, where duels decide law
+4. Cardinal’s Redoubt – A Vatican-like station where AI priests control forbidden knowledge
+5. La Rochelle Anchorage – A fortified trade hub blockaded by rebels and privateers
+6. Bourbon’s End – The crumbling homeworld of a fallen dynasty, now a museum of dead kings
+
+### 2. The Corsair’s Havens
+1. Port Tulip Noir – A hidden pirate city built inside a hollow comet
+2. Chateau d’If – A derelict prison barge turned rebel stronghold, drifting in the asteroid belt
+3. Milady’s Veil – A pleasure station where assassins trade secrets for narcotics
+4. Ferret’s Den – A labyrinthine slum-station where gravity shifts every hour
+5. Rochefort’s Maw – A black-market dock inside a dead leviathan’s fossilized skeleton
+6. The Diamond Cut – A smuggler’s outpost carved into a gemstone asteroid
+
+### 3. The Forgotten Frontiers
+1. Monte Cristo’s Vault – A locked planetoid rumored to hold an ancient alien treasure
+2. Abbé Faria’s Library – A derelict data-ark orbiting a black hole, its archives half-erased
+3. The Red Sphinx – A sentient storm in the Horsehead Nebula that whispers to pilots
+4. Iron Mask Colony – A ghost station where everyone wears identical faces
+5. The Lost Cadet’s Graveyard – A debris field of wrecked training ships, haunted by echoes
+6. The Fifth Musketeer’s Star – A pulsar that only appears during times of great upheaval
+
+### 4. The War Zones
+1. La Rochelle Breach – A shattered Dyson ring, still contested by fleets
+2. Athos’ Stand – A dead world where a legendary last battle was fought
+3. The Siege of Paris Station – A floating fortress eternally under blockade
+4. Jussac’s Folly – A glassed planet where a failed coup left the surface molten
+5. The Ironblood Trench – A neutron star’s accretion disk turned battleground
+6. The Queen’s Gambit – A hollowed-out moon rigged with planet-killer weapons
+
+### 5. The Celestial Wonders
+1. The Musketeer’s Veil – A nebula that glows like a rapier’s edge
+2. D’Artagnan’s Comet – A rogue ice body that returns every 27 years, bringing chaos
+3. The Tulip Nebula – A crimson cloud where time dilates near its core
+4. The Glass Throne – A crystalline planet that refracts starlight into prophecies
+5. Porthos’ Feast – A gas giant with floating vineyards in its upper atmosphere
+6. The Hollow Court’s Mirror – A rogue black hole that shows distorted visions of the past
+
+### 6. The Cursed & Haunted
+1. The Man in the Iron Nebula – A sentient dust cloud that whispers to passing ships
+2. The Phantom Bastille – A station that appears only to the condemned
+3. The Comte’s Revenge – A planet where every visitor starts seeing their own ghost
+4. The Hundred-Year Eclipse – A binary star system where one sun is a dormant AI
+5. The Duelist’s End – A rogue planet where legendary warriors go to die
+6. The Last Musketeer’s Grave – A tomb floating in deep space, always empty when boarded
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Ceremonial Plasteel – Polished like Versailles silver, etched with ancestral algorithms
+2. Gascon Leatherweave – Spider-silk reinforced hide, scarred from duels and hard vacuum
+3. Cardinal’s Blackmesh – A nun’s habit woven from smart-fabric that absorbs all light
+4. Bourbon Bone Porcelain – Translucent teacups made from melted asteroid minerals
+5. The Iron Mask’s Alloy – A faceplate that cannot be removed, cold as a neutron star’s crust
+6. D’Artagnan’s Patched Cloak – Frayed at the edges, lined with stolen thermal gel
+
+### 2. Little Telling Details
+1. Aramis never reloads – His antique coilgun hums with perpetual energy – a secret he won’t explain
+2. The Queen’s gloves are always bloody – From pruning the razor-vines in her orbital garden
+3. Porthos’ boots magnetize – A habit from growing up on a Jovian refinery moon
+4. Every Musketeer’s uniform – Has a hidden dagger-seam for emergency oxygen venting
+5. The Ferret-Folk’s eyes – Glow faintly from generations living in UV-starved tunnels
+6. Milady’s perfume – Contains a pheromone that makes AIs stutter
+
+### 3. Aesthetic Vibes
+1. Hard-SF Baroque – Solar sails unfurl like ballgowns, data-parchments crackle with wax seals
+2. Gutter Paladin – A duelist’s armor is scavenged from five different wrecked ships
+3. Nebula Gothic – Stations have vaulted ceilings where thruster-smoke lingers like incense
+4. Zero-G Flamboyance – Capes are weighted with depleted uranium to drape dramatically
+5. Martian Decay – Gold leaf peeling off reactor housings, wine stains on pressure suits
+6. The Cardinal’s Silence – Rooms where sound is artificially dampened to hushed terror
+
+### 4. Telling Sounds
+1. The click-hiss of a rapier’s plasma edge engaging
+2. Porthos singing off-key in a leaking airlock
+3. The Bastille’s prisoners tapping Morse on steam pipes
+4. Aramis’ AI whispering scripture during gunfights
+5. The Black Tulip’s hull groaning like a dying whale
+6. The Iron Mask’s breath—always exactly 6 seconds between inhales
+
+### 5. Recurring Visual Motifs
+1. Shattered Mirrors – In every major betrayal scene – even in spaceship corridors
+2. The Fifth Musketeer’s Sigil – A scratched star found on bulkheads before ambushes
+3. Wine in Zero-G – Crimson spheres floating, sipped through straws at doomed parties
+4. The Tulip’s Shadow – A pirate ship that’s always slightly out of focus on sensors
+5. D’Artagnan’s Last Coin – A copper disc he flips before making reckless decisions
+6. The Man in the Iron Nebula – Seen in static on every third security feed
+
+### 6. Tactile Rules
+1. No sound in space – Except for the psychic hum of the Red Sphinx Nebula
+2. Gravity is a luxury – Only aristocrats can afford artificial-G thrones
+3. All AIs are nuns – Trained by the Lunar Cardinalate, they speak in parable-code
+4. Blood boils at -20°C – So duelists wear heated vambraces to keep wounds cauterized
+5. The best wine – Is fermented in comet ice, aged by cosmic radiation
+6. Honor – Measured by how long you keep your word after it’s become inconvenient
+
+===== Plot =====
+
+### 1. The Setup
+1. [HERO], a [ROLE] from [PLANET], is framed for [POLITICS] by [VILLAIN]
+2. [TRUSTED ALLY] gifts [HERO] the [KEY ITEM], hinting at [TWIST]
+3. [HERO]’s [FAMILY/FOLK] are threatened by [FOE] over [NEED]
+4. [SIDE] faction recruits [HERO] for [PLANET]-spanning [PLAN]
+5. [HERO] flees [PLACE] aboard [RIDE], pursued by [VILLAIN]’s forces
+6. [EVENT] disrupts [POLITICS], forcing [HERO] into exile
+
+### 2. The Betrayal
+1. [TRUSTED ALLY] reveals [TWIST], siding with [VILLAIN] over [NEED]
+2. [HERO] loses [KEY ITEM] to [FOE] during [EVENT] at [PLACE]
+3. [SIDE] double-crosses [HERO], leaving them stranded on [PLANET]
+4. [VILLAIN] frames [HERO] for [CRIME], invoking [POLITICS]
+5. [RIDE] is sabotaged by [FOE], stranding [HERO] in [MAGIC] anomaly
+6. [HERO] discovers [TWIST] about [FAMILY/FOLK], altering [PLAN]
+
+### 3. The Quest
+1. [HERO] infiltrates [PLACE] to steal back [KEY ITEM] from [VILLAIN]
+2. [SIDE] offers [HERO] a [RIDE] in exchange for [POLITICS] favor
+3. [HERO] decodes [MAGIC] tech, revealing [VILLAIN]’s [PLAN]
+4. [FOE] ambushes [HERO] at [PLACE], demanding [NEED]
+5. [TRUSTED ALLY] returns, begging [FORGIVENESS] for [TWIST]
+6. [EVENT] on [PLANET] forces [HERO] to choose [SIDE] or [FOLK]
+
+### 4. The Reckoning
+1. [HERO] duels [VILLAIN] in zero-G above [PLANET], wielding [KEY ITEM]
+2. [POLITICS] collapses as [TWIST] is exposed to [FOLK]
+3. [MAGIC] tech backfires, dooming [PLACE] unless [HERO] acts
+4. [TRUSTED ALLY] sacrifices themselves to destroy [FOE]’s [RIDE]
+5. [HERO] outmaneuvers [VILLAIN]’s [PLAN] using [NEED] as leverage
+6. [EVENT] triggers [PLANET]’s collapse, forcing a frantic escape
+
+### 5. The Fallout
+1. [HERO] mourns [TRUSTED ALLY] at [PLACE], vowing [FORGIVENESS]
+2. [SIDE] crowns [HERO] as [ROLE], reshaping [POLITICS]
+3. [KEY ITEM] is returned to [FOLK], restoring [MAGIC] balance
+4. [VILLAIN]’s [TWIST] is revealed, turning [FOE] into [ALLY]
+5. [HERO] rebuilds [RIDE] with [NEED] salvaged from [PLANET]
+6. [EVENT] memorializes the fallen, uniting [FOLK] and [SIDE]
+
+### 6. The Legacy
+1. [HERO] refuses [ROLE], choosing exile aboard [RIDE]
+2. [POLITICS] reforms, but [TWIST] lingers in [FOLK]’s whispers
+3. [PLANET] is abandoned, its [MAGIC] fading into myth
+4. [TRUSTED ALLY]’s [NEED] is fulfilled posthumously by [HERO]
+5. [VILLAIN]’s [PLAN] is archived as a warning for [SIDE]
+6. [HERO] departs for [PLACE], forever marked by [EVENT]

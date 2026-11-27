@@ -1,0 +1,655 @@
+====== Oz ======
+
+A Roleplaying Game set in Frank Baum's Oz
+
+===== Roles =====
+
+### 1. The Faithful and the Folk
+1. Munchkin Farm-hand
+2. Winkie Tin-smith
+3. Quadling Marsh-runner
+4. Gillikin Goat-herd
+5. Emerald City Page
+6. Ozemite Border Guard
+
+### 2. The Artificial and Animated
+1. Clockwork Copper Soldier
+2. Patchwork Rag-doll
+3. Sawhorse Scout
+4. Living Glass Statuette
+5. Stuffed Straw Guardian
+6. Ornamented Porcelain Dancer
+
+### 3. Seekers of the Spark
+1. Wandering Balloonist
+2. Heart-seeking Tin-woodsman
+3. Courage-less Beast-hunter
+4. Wisdom-starved Scholar
+5. Lost Kansas Tourist
+6. Nomad Gump-pilot
+
+### 4. Practitioners of the Craft
+1. Glinda-trained Sorceress
+2. Hedge-witch Herbalist
+3. Charlatan Stage-magician
+4. Dr. Pipt Apprentice
+5. Magical Toy-maker
+6. Sand-boat Navigator
+
+### 5. Outcasts and Oddities
+1. Rebellious Flying Monkey
+2. Wheelers Gang-leader
+3. Scoodler Acrobat
+4. Hammer-head Pugilist
+5. Flathead Mountain-climber
+6. Exile from Ev
+
+### 6. Nature's Chosen
+1. Hungry Tiger Knight
+2. Queen's Field-mouse
+3. Fighting Tree-tender
+4. Deadly Poppy-harvester
+5. Kalidah Tracker
+6. Cowardly Lion-tamer
+
+===== Ties =====
+
+### 1. Debts and Obligations
+1. Owed life-debt
+2. Unpaid magical favor
+3. Broken silver contract
+4. Stolen family heirloom
+5. Bound by oath
+6. Escaped service duty
+
+### 2. Blood and Belonging
+1. Long-lost sibling
+2. Distant Munchkin cousin
+3. Last of kin
+4. Adopted by Quadlings
+5. Rival clan member
+6. Ancestral land guardian
+
+### 3. Professional and Practical
+1. Former circus partner
+2. Apprentice to master
+3. Fellow balloon passenger
+4. Trusted caravan guard
+5. Rival artisan smith
+6. Secret spy contact
+
+### 4. Shared History
+1. Surviving storm survivors
+2. Battle-hardened war mates
+3. Former Wicked-witch slaves
+4. Childhood farm neighbors
+5. Prison-break accomplices
+6. Royal court colleagues
+
+### 5. Spiritual and Strange
+1. Shared prophetic dream
+2. Linked by hex
+3. Heart-sworn companions
+4. Possess matching charms
+5. Bound to spirit
+6. Shared animal totem
+
+### 6. Conflict and Friction
+1. Bitter inheritance rival
+2. Jilted former lover
+3. Targeted by grudge
+4. Mistaken identity foe
+5. Competitive trophy hunter
+6. Political faction enemy
+
+===== Needs =====
+
+### 1. Material Wealth and Power
+1. Claim the throne
+2. Amass emerald riches
+3. Control the trade-route
+4. Build grand palace
+5. Seize magical artifact
+6. Overthrow local tyrant
+
+### 2. Identity and Self-Worth
+1. Find missing heart
+2. Gain true courage
+3. Acquire vast wisdom
+4. Discover real name
+5. Prove noble birth
+6. Shed artificial skin
+
+### 3. Restoration and Healing
+1. Break ancient curse
+2. Reassemble broken kin
+3. Cure magical sleeping
+4. Restore dead land
+5. Cleanse wicked corruption
+6. Mend shattered mind
+
+### 4. Knowledge and Mastery
+1. Learn Great Sorcery
+2. Map Uncharted Oz
+3. Master clockwork craft
+4. Decode Great Book
+5. Find Fountain Water
+6. Tame wild Kalidah
+
+### 5. Escape and Return
+1. Find way home
+2. Flee royal service
+3. Cross Deadly Desert
+4. Hide from Witches
+5. Break silver contract
+6. Reach Emerald City
+
+### 6. Justice and Order
+1. Revenge for kin
+2. Enforce Ozma's law
+3. Protect the weak
+4. Expose the impostor
+5. End the war
+6. Unite divided tribes
+
+===== Things =====
+
+### 1. Essential Gear
+1. Sturdy wicker basket
+2. Enchanted dinner bell
+3. Magnetic compass watch
+4. Self-lighting brass lantern
+5. Bottomless canvas sack
+6. Folding wooden ladder
+
+### 2. Weapons and Defense
+1. Vorpal glass blade
+2. Clockwork repeating crossbow
+3. Thistle-wood quarterstaff
+4. Reflective tin shield
+5. Jar of bees
+6. Heavy iron mallet
+
+### 3. Magical Curiosities
+1. Silver whistle-flute
+2. Powder of Life
+3. Truth-telling hand mirror
+4. Ever-filling water canteen
+5. Cloak of invisibility
+6. Singing emerald ring
+
+### 4. Tools of the Trade
+1. Golden sewing needle
+2. Master-key skeleton set
+3. Alchemist's portable lab
+4. Precision clockwork pliers
+5. Star-chart leather map
+6. Heavy leather apron
+
+### 5. Relics and MacGuffins
+1. Lost King's crown
+2. Forbidden Wicked grimoire
+3. Original balloon blueprint
+4. Ruby-studded key
+5. Ancient mechanical heart
+6. Seed of immortality
+
+### 6. Whimsical Oddities
+1. Jar of rainbow-paint
+2. Infinite ball of twine
+3. Self-writing quill pen
+4. Box of flying-seeds
+5. Talking animal collar
+6. Instant-bridge umbrella
+
+===== Places =====
+
+### 1. Urban Centres and Seats of Power
+1. Emerald City Spire
+2. Munchkin Village Square
+3. Tin-man's Metal Palace
+4. Glinda's Ruby Castle
+5. Winkie Yellow Fortress
+6. Quadling Red Bastion
+
+### 2. Nature and the Wilds
+1. Whispering Pine Forest
+2. Deadly Poppy Field
+3. Shifting Sand Dunes
+4. Great Waterfall Cave
+5. Hollow Tree Grove
+6. Rolling Hill Ravine
+
+### 3. Ruined and Forbidden Sites
+1. Buried Wicked Lair
+2. Sunken Glass City
+3. Abandoned Balloon Hangar
+4. Crumbling Sky Bridge
+5. Overgrown Garden Labyrinth
+6. Haunted Porcelain Ruin
+
+### 4. Hideouts and Outposts
+1. Rebel Mountain Pass
+2. Nomadic Gump Camp
+3. Secret Underground Bunker
+4. Tree-top Scout Nest
+5. Desert Oasis Shanty
+6. Hidden Valley Hamlet
+
+### 5. Industry and Craft
+1. Clockwork Assembly Mill
+2. Tin-smith's Smelting Forge
+3. Great Canal Lock
+4. Magnetic Ore Mine
+5. Glass-blower's Coastal Studio
+6. Silk-weaver's Forest Farm
+
+### 6. The Strange and Subterranean
+1. Hammer-head Rock Tunnel
+2. Wheelers' Paved Track
+3. Deep-earth Gnome Mine
+4. Floating Island Dock
+5. Luminous Mushroom Cavern
+6. Reflective Hallway Maze
+
+===== Foes =====
+
+### 1. The Wicked and the Warped
+1. Winged Ape Scout
+2. Iron-clawed Wolf
+3. Giant Poisonous Spider
+4. Wicked Witch Shadow
+5. Corrupted Patchwork Man
+6. Glass-eyed Crow Swarm
+
+### 2. Biological Beasts of Oz
+1. Hungry Tiger Prowler
+2. Razor-maned Kalidah
+3. Giant Fighting Tree
+4. Rock-hurling Hammer-head
+5. Marsh-dwelling Hip-po-gy-raf
+6. Giant Gopher Sapper
+
+### 3. Mechanical and Artificial Menaces
+1. Copper Soldier Sentry
+2. Clockwork Steam-tank
+3. Rusty Tin-brigand
+4. Porcelain Guard Construct
+5. Animated Scythe-arm
+6. Wooden Gargoyle Flyer
+
+### 4. Urban Enforcers and Rulers
+1. Emerald City Guard
+2. Golden-capped Monkey King
+3. Silver-tongued Royal Spy
+4. Wheeler Pavement-terror
+5. Chariot-riding Winkie Captain
+6. Red-robed Quadling Archer
+
+### 5. Hidden and Subterranean Horrors
+1. Nome King Rock-crusher
+2. Shadow-weaving Scoodler
+3. Long-necked Quox Dragon
+4. Invisible Valley Stalker
+5. Underground Cave-bat
+6. Living Stone Golem
+
+### 6. Environmental and Swarming Dangers
+1. Sleep-inducing Poppy Cloud
+2. Drifting Dust-devil
+3. Field-mouse Swarm
+4. Mimicking Talking-head
+5. Entangling Bramble-snare
+6. Deadly Desert Mirage
+
+===== Sides =====
+
+### 1. The Four Dominions
+1. Munchkinland Farmer Union
+2. Winkie Country Metal-workers
+3. Quadling South-land Clans
+4. Gillikin Northern Tribes
+5. Ozemite Border Patrol
+6. Emerald City Bureaucracy
+
+### 2. The Magical Elites
+1. Glinda's Ruby Sisterhood
+2. Dr. Pipt's Alchemical Circle
+3. Lost Wicked-Witch Loyalists
+4. Independent Hedge-wizard Cabal
+5. Good Witch Emissaries
+6. Forbidden Magic Underground
+
+### 3. Mechanical and Constructed
+1. Tik-Tok's Clockwork Army
+2. Patchwork Liberation Front
+3. Tin-woodsman's Guild
+4. Animated Object Assembly
+5. Porcelain City Sentinels
+6. Smith & Tinker Engineers
+
+### 4. Territorial Outcasts
+1. Rebel Wheeler Gangs
+2. Hammer-head Mountain Defense
+3. Flying Monkey Flight-corps
+4. Scoodler Tribal Council
+5. Flathead High-land Resistance
+6. Exile Colony of Ev
+
+### 5. Royal and Imperial
+1. Ozma's Palace Guard
+2. Nome King's Subterranean Empire
+3. General Jinjur's Revolt
+4. Sky-island Cloud-lords
+5. Secret Royalist Spies
+6. Imperial Mascot Knights
+
+### 6. Nature and Primal Forces
+1. Kingly Forest Predator Pact
+2. Queen Mouse Field-scouts
+3. Fighting Tree Guardians
+4. Water-nymph River Alliance
+5. Kalidah Great-pack
+6. Desert Mirage Nomads
+
+===== Twists =====
+
+### 1. Hidden Identities
+1. Ally is clockwork spy
+2. Secret royal heir found
+3. Villain is lost relative
+4. Mentor is charlatan fraud
+5. Friend is transformed beast
+6. Hero is artificial construct
+
+### 2. Shifts in Allegiance
+1. Faction switches sides now
+2. Trusted guide betrays party
+3. Enemy seeks sudden sanctuary
+4. Patron was the villain
+5. Rival saves your life
+6. Guards accept higher bribe
+
+### 3. Subverted Reality
+1. Map is intentionally forged
+2. History is royal propaganda
+3. Magic has hidden cost
+4. Landmark is actually alive
+5. Prophecy was misinterpreted omen
+6. World is tiny toy
+
+### 4. Environmental Reversals
+1. Safe haven is trap
+2. Deadly desert is hallucination
+3. Path leads to ruin
+4. Weather turns magically violent
+5. Walls begin to shrink
+6. Floor is massive illusion
+
+### 5. Mechanical Failures
+1. Clockwork heart stops ticking
+2. Powder of Life expires
+3. Flying machine loses power
+4. Magic tool breaks mid-use
+5. Silver contract found void
+6. Key fits wrong lock
+
+### 6. Power Vacuums
+1. Ruler was puppet all-along
+2. Throne is actually empty
+3. Law is suddenly abolished
+4. Magic source runs dry
+5. War starts without warning
+6. Forbidden gate left open
+
+===== Rides =====
+
+### 1. Beasts of Burden and Travel
+1. Stout Munchkin Ox
+2. Giant Blue Beetle
+3. Painted Carousel Horse
+4. Long-legged Stork Carrier
+5. Shaggy Woolly-bear
+6. Glass-hoofed Mountain Goat
+
+### 2. The Animated and Constructed
+1. Gump-headed Flying Sofa
+2. Galloping Wooden Sawhorse
+3. Clockwork Brass Ostrich
+4. Iron-wheeled Steam Wagon
+5. Rolling Tin Barrel
+6. Walking Tripod Chair
+
+### 3. Aerial Transport
+1. Patchwork Hot-air Balloon
+2. Giant Butterfly Harness
+3. Glider-winged Sky Boat
+4. Magic Umbrella Parachute
+5. Captured Cloud Platform
+6. Wicker Basket Airship
+
+### 4. Nautical and River Craft
+1. Hollow Log Canoe
+2. Glass-bottomed Lake Skiff
+3. Sand-boat Wind Sailer
+4. Giant Lily-pad Float
+5. Ornate Swan Barge
+6. Submersible Iron Shell
+
+### 5. Royal and Ceremonial
+1. Emerald City Carriage
+2. Ruby-encrusted Palanquin
+3. Golden Monkey Litter
+4. Silver-wheeled Royal Cycle
+5. Ornate Throne Sled
+6. Decorated Elephant Howdah
+
+### 6. Rare and Unconventional
+1. Hungry Tiger Saddle
+2. Cowardly Lion Prowler
+3. Giant Field-mouse Team
+4. Jumping Jack Spring-boots
+5. Magnetic Rail Cart
+6. Whirlwind Dust-rider
+
+===== Folk =====
+
+### 1. The Four Lands
+1. Munchkin Blue-folk
+2. Winkie Yellow-folk
+3. Quadling Red-folk
+4. Gillikin Purple-folk
+5. Ozemite Green-folk
+6. Deadly Desert Nomad
+
+### 2. The High-Born
+1. Emerald City Aristocrat
+2. Ruby Castle Courtier
+3. Hereditary Land-owner
+4. Royal Lineage Claimant
+5. Displaced Evite Noble
+6. Silver-spoon Merchant
+
+### 3. The Artificial Citizens
+1. Clockwork Mechanical Man
+2. Stuffed Burlap Person
+3. Porcelain China Doll
+4. Patchwork Fabric Being
+5. Carved Wooden Figure
+6. Animated Glass Statue
+
+### 4. The Toiling Class
+1. Rural Peasant Farmer
+2. Industrial Tin-smith
+3. Underground Nome Miner
+4. Wandering Tinker-trader
+5. Indentured Palace Servant
+6. River-lock Keeper
+
+### 5. Hidden and Isolated Tribes
+1. Flathead High-lander
+2. Jumping-hide Gargoyle
+3. Mountain Hammer-head
+4. Forest Scoodler
+5. Pavement-dwelling Wheeler
+6. Sky-island Cloud-dweller
+
+### 6. The Awakened Beasts
+1. Sophisticated Talking Animal
+2. Forest-guarding Great Cat
+3. Winged Primate Exile
+4. Underground Gopher Scout
+5. Field-mouse Sentinel
+6. Ancient Fighting Tree
+
+===== Magic =====
+
+### 1. Transformation and Form
+1. Instant Growth Drop
+2. Shrinking Violet Brew
+3. Stone-to-Flesh Balm
+4. Patchwork Limb Graft
+5. Animal-speech Tongue
+6. Inanimate Life Spark
+
+### 2. Movement and Space
+1. Silver Slipper Step
+2. Whirlwind Flight Path
+3. Bubble Travel Sphere
+4. Wall-walking Ointment
+5. Sand-boat Gale
+6. Folded-map Shortcut
+
+### 3. Protection and Warding
+1. Anti-gravity Anchor
+2. Magnetic Iron Shield
+3. Poppy-sleep Immunity
+4. Invisible Ink Sigil
+5. Witch-repelling Charm
+6. Glass-skin Armor
+
+### 4. Knowledge and Sight
+1. Truth-telling Mirror
+2. Far-seeing Telescope
+3. Past-vision Pool
+4. Secret-door Key
+5. Language-translating Ear
+6. Prophetic Smoke Ring
+
+### 5. Curses and Blights
+1. Rust-touch Finger
+2. Eternal Stutter Hex
+3. Clockwork Heart Stall
+4. Lead-foot Weight
+5. Memory-drain Fog
+6. Shadow-theft Bind
+
+### 6. Blessings and Geas
+1. Unbreakable Silver Vow
+2. Lion-heart Courage
+3. Never-empty Flask
+4. Royal Command Voice
+5. Sacred Orchard Bond
+6. Guiding North Star
+
+===== Vibes =====
+
+### 1. Materials and Textures
+1. Riveted tin plating
+2. Painted gingham cloth
+3. Polished green glass
+4. Cracked white porcelain
+5. Weathered yellow brick
+6. Rough burlap stitching
+
+### 2. Sights and Colours
+1. Blinding emerald glare
+2. Desaturated grey dust
+3. Vivid primary hues
+4. Whirring brass gears
+5. Infinite poppy fields
+6. Rainbow-tinted bubbles
+
+### 3. Sounds and Audio
+1. Metallic joint clicking
+2. Wind-up spring tension
+3. Distant calliope music
+4. Rustling straw guts
+5. Tinkling glass chimes
+6. Booming wizard voice
+
+### 4. Smells and Atmosphere
+1. Ozone and grease
+2. Drying prairie hay
+3. Heavy floral musk
+4. Wet river mud
+5. Fresh wood shavings
+6. Sharp sulfur puff
+
+### 5. Small Telling Details
+1. Painted-on facial features
+2. Exposed copper wiring
+3. Silver-buckled shoes
+4. Keyhole in chest
+5. Embroidered silk hem
+6. Stuffed button eyes
+
+### 6. Architectural Flourishes
+1. Spiral-carved pillars
+2. Pointed felt roofs
+3. Oversized garden gates
+4. Miniature picket fences
+5. Elaborate stained glass
+6. Floating stone arches
+
+===== Plot =====
+
+### 1. The Call and The Cyclone
+1. [HERO] is whisked from [HOME] to [STRANGE LAND]
+2. [HERO] accidentally crushes [LOCAL TYRANT] with [OBJECT]
+3. [LOCAL LEADER] gifts [HERO] with [ENCHANTED CLOTHING]
+4. [HERO] discovers [GUIDE] who knows [THE WAY]
+5. [HERO] is warned about [WITCH] by [BENEFACTOR]
+6. [HERO] sets out upon [COLOURED ROAD] seeking [POWERFUL WIZARD]
+
+### 2. The Road and The Fellowship
+1. [HERO] rescues [BROKEN ALLY] from [ENVIRONMENTAL TRAP]
+2. [HERO] promises to help [ALLY] find [MISSING VIRTUE]
+3. [PARTY] is blocked by [NATURE'S FOE] at [CROSSING]
+4. [HERO] uses [SPECIFIC TOOL] to solve [CREATIVE PUZZLE]
+5. [PARTY] takes shelter in [OASIS] before [DANGER] strikes
+6. [ALLY] proves worth by defeating [MINOR THREAT] using [SKILL]
+
+### 3. The City and The Audience
+1. [PARTY] reaches [GRAND CAPITAL] and meets [GATEKEEPER]
+2. [HERO] is awed by [ARCHITECTURAL MARVEL] at [SQUARE]
+3. [PARTY] is fitted with [COLOUR-TINTED EYEWEAR] by [OFFICIAL]
+4. [WIZARD] appears as [IMPOSING FORM] to [HERO]
+5. [WIZARD] demands [IMPOSSIBLE TASK] in exchange for [NEED]
+6. [PARTY] leaves [CITY] armed with [SINGLE CLUE]
+
+### 4. The Quest and The Witch
+1. [PARTY] enters [FORBIDDEN TERRITORY] controlled by [VILLAIN]
+2. [VILLAIN] sends [MONSTER SWARM] to capture [HERO]
+3. [ALLY] is incapacitated by [MAGICAL HAZARD] or [MINION]
+4. [HERO] is imprisoned in [DUNGEON] by [VILLAIN]
+5. [HERO] discovers [HIDDEN WEAKNESS] of [VILLAIN] during [CONFRONTATION]
+6. [HERO] destroys [VILLAIN] using [SIMPLE PHYSICAL OBJECT]
+
+### 5. The Return and The Reveal
+1. [PARTY] returns to [WIZARD] claiming [QUEST OBJECT]
+2. [TOTAL STRANGER] accidentally reveals [WIZARD] is [FRAUD]
+3. [WIZARD] grants [SYMBOLIC ITEM] to [ALLY] as [REWARD]
+4. [HERO] learns that [VIRTUE] was [WITHIN THEM] all-along
+5. [WIZARD] attempts to leave via [FLIGHT VEHICLE] but [FAILS]
+6. [HERO] seeks [TRUE MAGICIAN] to find [WAY HOME]
+
+### 6. The Heart and The Home
+1. [HERO] travels to [REMOTE CORNER] to meet [GOOD WITCH]
+2. [PARTY] faces [FINAL TRIBULATION] from [ISOLATED TRIBE]
+3. [HERO] learns [SECRET POWER] of [ENCHANTED CLOTHING]
+4. [HERO] says [TEARFUL GOODBYE] to [LOYAL FELLOWSHIP]
+5. [HERO] performs [RITUAL ACTION] to trigger [TRANSITION]
+6. [HERO] wakes in [HOME] realizing [WORLD] has [CHANGED]
+
+

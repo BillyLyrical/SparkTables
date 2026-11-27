@@ -1,0 +1,655 @@
+====== Mork Borg ======
+
+Mörk Borg RPG
+
+===== Roles =====
+
+### 1. The Doomed Warriors
+1. Broken Sellsword – A disgraced mercenary with nothing left to lose
+2. Cursed Knight – Hollow armor clinging to a rotting corpse
+3. Feral Reaver – Half-mad scavenger who fights with teeth and rust
+4. Ashen Duelist – Blademaster who burns their own soul for speed
+5. Chain-Gouged Thrall – Escaped slave dragging their manacles as weapons
+6. Plague Zealot – Fanatic who spreads disease as divine punishment
+
+### 2. The Forgotten Mystics
+1. Withered Oracle – Seer whose visions rot their own flesh
+2. Black-Fingered Witch – Herb-wife who poisons to heal
+3. Husk Necromancer – Their body is a hollow vessel for stolen spirits
+4. Mute Prophet – Speaks only in tongues of the dead
+5. Throat-Slit Shaman – Communicates with gods through blood bubbles
+6. Limbless Medium – Floating torso chained to a spectral familiar
+
+### 3. The Wretched Outcasts
+1. Rat-King Beggar – Rules a swarm of vermin from a trash throne
+2. Branded Heretic – Face melted by holy fire, still preaching
+3. Gutter Saint – Hallucinates divine mandate in the filth
+4. Carrion Child – Raised by ghouls, eats only the dead
+5. Leper Messiah – Followers lick their wounds for visions
+6. Coin-Eater – Swallows wealth to curse their enemies
+
+### 4. The Shadowborn Killers
+1. Hanged Assassin – Executed, but the rope didn’t take
+2. Knife-Swallower – Conceals blades in their own guts
+3. Dusk Stalker – Only visible at the hour of their birth
+4. Blood-Pact Butcher – Kills to feed a sentient weapon
+5. Spectral Cutthroat – Their shadow murders while they sleep
+6. Crownbreaker – Specializes in regicide and defiled thrones
+
+### 5. The Ruin-Touched
+1. Fractured Revenant – A corpse puppeteered by its past lives
+2. Hollow-Eyed Pilgrim – Walked backwards to avoid seeing doom
+3. Bone Speaker – Whispers secrets through a jawless skull
+4. Mold-Cursed – Their body blooms with fungal prophecies
+5. Glass-Eater – Chews shards to divine the future
+6. Thirteenth Hour Priest – Only exists in stolen moments of time
+
+### 6. The Lords of Filth
+1. Gore-Duke – Wears a cloak of flayed enemies
+2. Sewer Tyrant – Rules a kingdom of sludge and despair
+3. Pox-Baron – Infests their court with delightful plagues
+4. Rot-Queen – Her kisses liquefy flesh
+5. Vermin Chancellor – Negotiates treaties in rat-speech
+6. The Unburied King – A corpse too wretched for even the earth to claim
+
+===== Ties =====
+
+### 1. Blood & Betrayal
+1. You executed my kin. Now I wear their face as a mask
+2. We shared a womb. Now we share a curse
+3. I bled for you in battle. You left me to die
+4. Our bloodline ends with us. The gods demand it
+5. You stole my last name. I’ll steal your last breath
+6. We are the last. The world forgets us tomorrow
+
+### 2. Debt & Damnation
+1. You owe me a death. I’ll collect it slowly
+2. I sold my soul to save yours. You never thanked me
+3. Your sins are carved into my bones. I’ll make you read them
+4. We gambled with a demon. You cheated. Now it hunts us both
+5. I ate your sorrow to spare you. Now I hunger for more
+6. You promised me heaven. All I got was this rotting body
+
+### 3. Faith & Heresy
+1. We knelt at the same altar. Now I spit on its ruins
+2. You preached salvation. I only learned how to drown
+3. Our god is dead. We keep killing in its name
+4. You saw the same vision. Why did you laugh?
+5. They called you prophet. I call you liar
+6. We drank the same poison. Why did I survive?
+
+### 4. Shadows & Secrets
+1. I know what you buried. It’s whispering to me now
+2. We murdered the same man. Neither of us remembers why
+3. You taught me to lie. Now I can’t believe a word you say
+4. Our pact was written in blood. Yours is fading
+5. You stole my shadow. I want it back
+6. We swore an oath in the dark. The dark remembers
+
+### 5. Ruin & Regret
+1. We burned the village together. You kept the ashes
+2. You begged me to stay. I left. Now we’re both ghosts
+3. I built this tomb for us. You’ll die in it first
+4. We could have ruled. Now we scavenge like rats
+5. You gave me a crown of thorns. I’ll give you a coffin of nails
+6. We were beautiful once. Look at us now
+
+### 6. Fate & Futility
+1. The stars say we’ll kill each other. Why wait?
+2. We’re bound by the same curse. It hates you more
+3. You died in my dream last night. Tonight, I’ll make it real
+4. We’re the last verse in a dead world’s hymn
+5. You remember the past differently. Which of us is lying?
+6. The prophecy says we’ll save the world. The world is already gone
+
+===== Needs =====
+
+### 1. The Hungry & Hollow
+1. I must eat something sacred to silence the voices
+2. My skin is not my own. I need to find who it belongs to
+3. I sold my hunger to a demon. Now I starve eternally
+4. Only a king’s heart can fill the hole in my chest
+5. I need to drown in wine, or I’ll drown in blood
+6. The worms in my veins demand a feast. I obey
+
+### 2. The Vengeful & Vile
+1. I will carve my name into the one who forgot me
+2. They took my shadow. I’ll take their eyes
+3. I’ll build a throne from the bones of my bloodline
+4. The man who laughed at my pain will choke on it
+5. I will ruin the saint who promised me salvation
+6. Before I die, I’ll make the world flinch
+
+### 3. The Lost & Seeking
+1. I must find the grave where I was born
+2. The map is tattooed on a dead man’s tongue
+3. God whispered a secret to me. I forgot. I must hear it again
+4. My reflection walks without me. I want it back
+5. I seek the sword that murdered the sun
+6. There’s a door in my dreams. I need to open it
+
+### 4. The Power-Mad & Cursed
+1. I will wear a crown of hanged men’s teeth
+2. The throne is empty. My corpse will fill it
+3. I must bathe in eclipse-light to stop my decay
+4. I will learn the name that kills when spoken
+5. The stars owe me a debt. I’ll collect in flesh
+6. I will live forever—even if I’m the last thing alive
+
+### 5. The Broken & Yearning
+1. I need to hear my mother’s voice one last time—even if I must dig her up
+2. I want to see the sky again before I go blind
+3. I must hold something beautiful before my hands rot off
+4. I will find the child I abandoned in the war
+5. I need to be forgiven by someone who’s already dead
+6. I crave a moment of silence before the world ends
+
+### 6. The Zealous & Damned
+1. I must baptize the unbelievers in molten gold
+2. The apocalypse is late. I will start it myself
+3. I will build a temple from the bones of false prophets
+4. My god is starving. I will feed it a city
+5. The scriptures are incomplete. I will write the last verse in blood
+6. I must die gloriously, or my soul will dissolve
+
+===== Things =====
+
+### 1. The Hungry & Hollow
+1. I must eat something sacred to silence the voices
+2. My skin is not my own. I need to find who it belongs to
+3. I sold my hunger to a demon. Now I starve eternally
+4. Only a king’s heart can fill the hole in my chest
+5. I need to drown in wine, or I’ll drown in blood
+6. The worms in my veins demand a feast. I obey
+
+### 2. The Vengeful & Vile
+1. I will carve my name into the one who forgot me
+2. They took my shadow. I’ll take their eyes
+3. I’ll build a throne from the bones of my bloodline
+4. The man who laughed at my pain will choke on it
+5. I will ruin the saint who promised me salvation
+6. Before I die, I’ll make the world flinch
+
+### 3. The Lost & Seeking
+1. I must find the grave where I was born
+2. The map is tattooed on a dead man’s tongue
+3. God whispered a secret to me. I forgot. I must hear it again
+4. My reflection walks without me. I want it back
+5. I seek the sword that murdered the sun
+6. There’s a door in my dreams. I need to open it
+
+### 4. The Power-Mad & Cursed
+1. I will wear a crown of hanged men’s teeth
+2. The throne is empty. My corpse will fill it
+3. I must bathe in eclipse-light to stop my decay
+4. I will learn the name that kills when spoken
+5. The stars owe me a debt. I’ll collect in flesh
+6. I will live forever—even if I’m the last thing alive
+
+### 5. The Broken & Yearning
+1. I need to hear my mother’s voice one last time—even if I must dig her up
+2. I want to see the sky again before I go blind
+3. I must hold something beautiful before my hands rot off
+4. I will find the child I abandoned in the war
+5. I need to be forgiven by someone who’s already dead
+6. I crave a moment of silence before the world ends
+
+### 6. The Zealous & Damned
+1. I must baptize the unbelievers in molten gold
+2. The apocalypse is late. I will start it myself
+3. I will build a temple from the bones of false prophets
+4. My god is starving. I will feed it a city
+5. The scriptures are incomplete. I will write the last verse in blood
+6. I must die gloriously, or my soul will dissolve
+
+===== Places =====
+
+### 1. Ruined Sanctuaries
+1. The Ashen Priory – A monastery where the monks burned themselves alive; their charred hands still turn the prayer wheels
+2. Hollowfont Cathedral – The holy water is black and whispers, the pews are filled with petrified worshippers
+3. The Last Tollhouse – A bridgekeeper’s tower where the only currency accepted is years of life
+4. The Rat King’s Hospice – A plague ward where the sick are kept alive… but why do their bandages never unravel?
+5. The Sepulcher of False Dawn – A tomb where the dead rise at dusk to reenact their deaths, believing it’s morning
+6. The Dripping Chapel – Its walls weep blood when the wind blows from the east
+
+### 2. Forsaken Strongholds
+1. Bleakspire – A tower where the stones scream when touched; the higher you climb, the louder they get
+2. The Husk Citadel – A fortress of hollow statues; their eyes follow movement, and sometimes their hands do too
+3. Goregate Keep – Its portcullis is made of fused bones; every night, a new corpse dangles from the spikes
+4. The Dread Chapterhouse – A warlord’s archive where the books are bound in flayed skin, and the ink is still wet
+5. The Black Maw – A fortress built into a giant’s skull; its teeth are the drawbridge
+6. The Bastion of the Voiceless – No one who enters can speak; those who leave find their tongues turned to ash
+
+### 3. Hidden Dens
+1. The Leper’s Warren – A network of tunnels where the walls are lined with trembling hands
+2. The Moth-Keeper’s Hole – A burrow lit by bioluminescent fungi; the spores make you see your own death
+3. The Sallow Den – A smuggler’s hideout where the air is thick with the scent of rotting lilies
+4. The Guttershrine – A sewer alcove where rats bring offerings of severed fingers
+5. The Hag’s Crawlspace – A cramped attic where the floorboards are made of children’s coffins
+6. The Knife’s Rest – A tavern cellar where every murder committed above is reenacted in shadows at midnight
+
+### 4. Cursed Landmarks
+1. The Weeping Cairn – A pile of stones that hums a funeral dirge; those who add a stone lose a memory
+2. The Gallows Orchard – Trees grow from hanged corpses; their fruit is sweet but full of teeth
+3. The Shattered Monolith – A broken pillar that shows reflections of those who will die by dawn
+4. The Bonefield – A stretch of land where the earth coughs up skeletal hands at twilight
+5. The Blind Well – Drinking from it cures all ailments… except the thirst that follows
+6. The Wailing Dunes – Sand that screams when walked upon; the screams form words by moonlight
+
+### 5. Macabre Hideouts
+1. The Coffin Inn – A lodging where guests sleep in upright coffins; some don’t wake up
+2. The Last Hearth – A fire that never dies, but those who warm themselves by it age rapidly
+3. The Husk Cellar – A wine cellar where the vintages are brewed from memories – drink enough, and you forget yourself
+4. The Rat Prophet’s Burrow – A hole where a blind seer whispers truths… in exchange for pieces of your flesh
+5. The Black Vein – A mine where the ore is congealed shadow; those who carry it too long cast no reflection
+6. The Silent Scriptorium – A library where the books rewrite themselves to include the reader’s fate
+
+### 6. Doomed Waypoints
+1. The Gibbet Crossroads – A gallows stands at the center; hanged men point the way to danger
+2. The Wyrmscale Ferry – A raft piloted by a hooded figure who accepts only curses as payment
+3. The Hollow Market – A bazaar where the vendors are faceless, and the wares are all stolen from the dead
+4. The Ashen Toll – A checkpoint where travelers must burn something precious to pass
+5. The Bloodmire Stile – A fence where every climber leaves a patch of skin behind
+6. The Final Milestone – A marker that always reads One League Left no matter how far you go
+
+===== Foes =====
+
+### 1. The Wretched
+1. Gutworm Stalker – A scavenger with a distended belly full of parasitic worms that burst out when struck
+2. Black-Lung Bandit – Coughs clouds of spores that choke the living; wears a mask made of a dead priest’s face
+3. Hollow-Eyed Beggar – Its fingers are bone needles; it mends wounds by sewing mouths and eyes shut
+4. The Last Conscript – A soldier who doesn’t realize they’re dead; their rusted armor is fused to rotting flesh
+5. Ash-Smeared Prophet – Spews apocalyptic truths; those who listen too long start bleeding from their ears
+6. The Starving – A pack of emaciated cannibals with too many teeth; they weep as they eat
+
+### 2. The Cursed
+1. Chainbound Apostate – A heretic wrapped in cursed iron chains; the chains lash out like serpents
+2. The Husk Knight – Armor filled with crawling insects; its sword is a fused spine
+3. Wailing Penitent – A self-flagellating zealot whose whip cracks reality itself on a critical hit
+4. The Glass-Eyed Man – Sees through every reflective surface; shattering his eyes blinds you instead
+5. The Leper King – A rotting monarch whose touch spreads decay; his crown is nailed into his skull
+6. The Drowned Oracle – Bloated and waterlogged, it speaks in gurgling prophecy while drowning others
+
+### 3. The Forgotten
+1. Grave Hound – A skeletal dog with a jaw unhinged like a snake; it digests souls instead of flesh
+2. The Last Librarian – A mummified scholar whose touch turns skin to parchment
+3. Statue of the Weeping General – Only moves when unobserved; its stone blade crumbles to dust after each kill
+4. The Bellringer – A faceless figure who tolls a funeral bell; each ring ages listeners by a year
+5. The Butcher’s Apprentice – Wields a cleaver that never stops sharpening; its cuts never stop bleeding
+6. The Plague-Bearer – A corpse-pale figure carrying a jar of buzzing flies; when opened, the swarm seeks lungs
+
+### 4. The Constructed
+1. The Gutter Golem – A shambling mass of sewage, rusted blades, and screaming faces
+2. The Bleeding Sentinel – An armored automaton that leaks black oil; its joints scream when it moves
+3. The Husk Harvester – A spindly machine that collects skin and hangs it to dry like laundry
+4. The Last Engine – A steam-powered monstrosity fueled by burning books; its whistle induces madness
+5. The Dollmaker’s Creation – A puppet of stitched-town children; its voice is a chorus of whispers
+6. The Iron Psalmist – A brass-and-bone construct that sings hymns; those who sing along cough up nails
+
+### 5. The Bestial
+1. The Mire Stag – A skeletal deer with antlers of broken swords; its hooves leave bleeding footprints
+2. Rotwing Vulture – Feathers glisten with disease; its shriek forces vomiting
+3. The Burrow Maw – A giant worm with a mouth full of human hands that drag prey underground
+4. The Black-Furred Wolf – Its shadow moves independently, attacking while the beast distracts
+5. The Husk Rat – A rodent with translucent skin, revealing squirming parasites beneath
+6. The Gallows Crow – Speaks with the voice of the last person it pecked to death
+
+### 6. The Enforcers
+1. The Pale Bailiff – Judges the guilty on sight; its gavel cracks skulls like eggshells
+2. The Huskguard – Soldiers wrapped in burial shrouds; their spears are made of fused femur bones
+3. The Blacktongue Inquisitor – Its tongue is a barbed whip; it extracts confessions by flaying
+4. The Silent Headsman – Wears a hood stitched from the faces of its victims; it only speaks in sentencing
+5. The Bloodwarden – A jailer who locks prisoners in their own nightmares; carries a key that opens veins
+6. The Apostate Hunter – A masked tracker who smells heresy; its arrows are dipped in liquid despair
+
+===== Sides =====
+
+### 1. The Zealots
+1. The Ashen Choir – Blind priests who sing the world’s funeral dirge; their hymns induce weeping scars
+2. The Bloodfont Congregation – Worship a god that thirsts; their rituals involve draining veins into a black well
+3. The Husk Saints – Self-mummifying fanatics who believe pain is purity; their relics are their own bones
+4. The Penitent Legion – Flagellant soldiers who fight to atone for sins no one remembers
+5. The Black Candle Cult – Light only cursed flames; their enemies burn with cold blue fire
+6. The Last Confessors – Extract sins with hooked knives; the guilty pay in flesh, not words
+
+### 2. The Tyrants
+1. The Dusk Counts – Aristocrats who prolong their lives by bathing in orphan blood
+2. The Iron Covenant – Warlords encased in living armor that feeds on their pain
+3. The Gutter Throne – A council of plague-masked oligarchs who rule from a sewer palace
+4. The Bleak Regency – A line of child monarchs, each born already rotting
+5. The Chain-Lords – Slavers who believe freedom is the root of suffering
+6. The Husk King’s Court – A ruler whose body is a hollow shell filled with scorpions
+
+### 3. The Outcasts
+1. The Rat Apostles – Live in filth, worship vermin, and spread the Gospel of Gnawing
+2. The Ghost-Eaters – Cannibals who consume the dead to steal their memories
+3. The Wailing Brotherhood – Men who stitch their mouths shut after witnessing something unspeakable
+4. The Asylum Saints – Lunatics who believe madness is the only true clarity
+5. The Last Pilgrims – Wanderers seeking a paradise they’ll never find; they leave trails of broken icons
+6. The Hollow Veil – A secret society that removes their own faces to see the truth
+
+### 4. The Warmongers
+1. The Black Leopard Company – Mercenaries who fight only at night and skin their fallen foes
+2. The Gallow’s Men – Soldiers who hang a corpse before every battle for luck
+3. The Bonebreakers – Berserkers who fight with splintered femurs and shattered minds
+4. The Dreadwheel Cartel – Raiders on chariots of fused skeletons; their wheels scream
+5. The Scarred Hundred – A legion where each recruit must carve a tally of their kills into their flesh
+6. The Husk Legion – Undead conscripts still wearing the uniforms of a dead kingdom
+
+### 5. The Scholars
+1. The Bleak Librarians – Hoard books bound in human skin; their ink is made from nightmares
+2. The Surgeons of the Unseen – Dissect corpses to find the soul; their scalpels cut memories
+3. The Last Alchemists – Seek the Philosopher’s Stone, unaware it’s a cursed black tumor
+4. The Black Star Astrologers – Chart the descent of a malevolent comet; their predictions always come true
+5. The Hollow Scholars – Study only erased histories; their libraries are full of blank pages
+6. The Moth Cabal – Believe enlightenment lies in consuming forbidden texts—literally
+
+### 6. The Shadow Powers
+1. The Whisper Pact – A network of spies who communicate only through shared hallucinations
+2. The Thirteen Knives – Assassins who kill by severing the threads of fate
+3. The Husk Syndicate – Crime lords who deal in memories, selling them like contraband
+4. The Black Vein Cartel – Smuggle cursed relics in their own hollowed-out bones
+5. The Apostates of the Final Dawn – Believe the apocalypse is a lie—and work to make it true
+6. The Dripping Court – A secret tribunal that judges souls before death; their verdicts are always guilty
+
+===== Twists =====
+
+### 1. Divine Betrayals
+1. The Last Prayer was a Curse – The holy words the party has been reciting are actually summoning the apocalypse
+2. The God is Dead… and Rotting – The deity they serve is a corpse, and its decay is poisoning reality
+3. The Prophecy is a Lie – The foretold savior was never meant to save anyone—just die spectacularly
+4. The Saints are the Sinners – The revered holy figures were the ones who doomed the world in the first place
+5. The Divine Feast – The gods are eating the last remnants of the world… and the party is next
+6. The Altar is a Mouth – Every prayer has been feeding something far older and hungrier than any god
+
+### 2. The World Itself is a Lie
+1. The Sun is a False Eye – It’s always been watching, judging… and now it’s blinking
+2. The Ground is Skin – The earth is the flesh of a slumbering titan, and it’s starting to twitch
+3. Time is a Spiral – The apocalypse has happened before, and it will happen again—forever
+4. The Stars are Holes – The night sky is riddled with punctures, and something is reaching through
+5. The Air is Poisoned by Truth – Breathing too deeply makes you remember past lives… all of them horrible
+6. The World is a Prison – And the warden just turned the key
+
+### 3. The Enemy Was Right
+1. The Tyrant Was Holding Back the Dark – Now that they’re dead, something worse is coming
+2. The Cultists Were Trying to Save the World – Their ritual was the only thing keeping the true horror at bay
+3. The War Was a Distraction – Both sides were puppets of a third force, now ready to strike
+4. The Lich is the Last Healer – Their necromancy was the only thing keeping souls from dissolving into the void
+5. The Monster Was a Shield – The beast they slew was the only thing keeping an ancient evil buried
+6. The Heretic Knew the Truth – Their blasphemy was the only real scripture
+
+### 4. The Party’s Doom
+1. They Were Dead All Along – Their missions were just the echoes of their final moments
+2. They Are the Villains – Every noble act was actually making things worse
+3. They Are the Sacrifice – Their entire journey was orchestrated to lead them to the altar
+4. They Are Revenants – Their memories are implants; their real selves died long ago
+5. They Are the Harbingers – Unknowingly, their actions are triggering the end times
+6. They Are the Last Dream – The world is already dead, and they’re just its final nightmare
+
+### 5. The Artifact’s Curse
+1. The Relic is Alive – And it hates them
+2. The Weapon is the Prison – The sword/shield/staff holds a trapped entity… now escaping
+3. The Map is a Skin – It’s made from the flayed flesh of the last party who followed it
+4. The Treasure is a Seed – What they took will grow into something far worse
+5. The Key Opens Everything – Including doors that should stay shut
+6. The Crown is a Parasite – It’s fusing to the wearer’s skull… and thoughts
+
+### 6. The True Enemy Revealed
+1. The BBEG Was a Pawn – Something older just woke up
+2. The Dark God is a Child – Scared, angry, and lashing out
+3. The Apocalypse is Sentient – And it’s bored of waiting
+4. The Nobility are Meat Puppets – Something has been wearing them for years
+5. The Dead are the Lucky Ones – The afterlife is worse
+6. The World is Food – And the dinner bell just rang
+
+===== Rides =====
+
+### 1. Cursed Steeds
+1. The Hollowmare – A horse with no insides; riders hear whispers from its ribcage
+2. The Gallows Mule – Its bray sounds like a hanged man’s last gasp; carries corpses willingly
+3. The Blackhoof Stag – Antlers drip molten lead; its hooves leave burning prints
+4. The Wormtide Ox – Flesh ripples with parasites; those who ride it too long cough up larvae
+5. The Ashen Hound – A dog the size of a wolf, its fur smolders but never burns away
+6. The Screaming Steed – Its bridle is a gag; when removed, its wails rupture eardrums
+
+### 2. Forgotten Chariots
+1. The Bonewheel Barrow – A chariot of fused skeletons; the wheels scream when turning
+2. The Husk Chariot – Pulled by mummified slaves; their hollow eyes still track the living
+3. The Dreadflayer – Bladed carriage that grooms the battlefield, collecting skin
+4. The Black Coach – Its lanterns burn with ghostlight; the driver hasn’t turned around yet
+5. The Plague Herald’s Wagon – Drips pestilence; those who follow it too long sicken and rot
+6. The Last Legion’s Cart – Hauls an ever-growing pile of weapons… all broken
+
+### 3. Doomed Ships
+1. The Drownsoul Schooner – Crewed by waterlogged corpses; sails are stitched from suicide notes
+2. The Bleakmire Barge – Floats on a river of black sludge; passengers slowly sink into the deck
+3. The Husk Galleon – Shipworms in its hull whisper the names of those it will sink
+4. The Wraithskiff – A ghostly longship that only appears to those about to drown
+5. The Iron Coffin – A submerged warship that surfaces at midnight to claim new crew
+6. The Last Tide’s Raft – Made from the bones of a dead god; drifts where the world ends
+
+### 4. Ruin-Walkers
+1. The Gutter Colossus – A shambling tower of scrap and corpses; its footsteps birth sinkholes
+2. The Husk Titan – A hollow statue animated by trapped souls; their wails power its limbs
+3. The Blackpowder Behemoth – A cannon-laden monstrosity that fires prisoners as ammunition
+4. The Wailing Mantlet – A mobile siege shield that sings lullabies… in a dead tongue
+5. The Gallows Crawler – A spidery siege engine that strings up victims as it advances
+6. The Dread Maw – A wheeled fortress with a gate shaped like jaws; it eats castle walls
+
+### 5. Forsaken Vehicles
+1. The Last Locomotive – Runs on burning books; its whistle induces weeping
+2. The Husk Omnibus – A bone-and-rust carriage that only stops at graveyards
+3. The Black Cog Chariot – Powered by a grinding gear mechanism… fueled by blood
+4. The Ashen Tram – Rides rails of fused skulls; passengers must pay with memories
+5. The Screaming Pulley-Cart – Hauled by prisoners on a meat-grinder winch system
+6. The Final Ferry – A cable-drawn barge across a chasm; the operator is long dead
+
+### 6. Shadow Transports
+1. The Nightmare Stallion – Rides through dreams; waking riders find their hands full of sand
+2. The Black Vein Carriage – Moves without horses; its wheels drip tarry blood
+3. The Dusk Strider – A spider-legged palanquin that walks on shadows
+4. The Hollow Chariot – Pulled by invisible beasts; their breath frosts the air
+5. The Ghost Gale – A ship that sails on wind stolen from the lungs of the drowned
+6. The Apostate’s Howl – A wolf-drawn sled that only moves when the rider blasphemes
+
+===== Folk =====
+
+### 1. The Dying Nobility
+1. The Gilded Worms – Nobles who replace their rotting flesh with gold leaf and lies
+2. The Hollow Court – Aristocrats who wear masks because their faces have melted away
+3. The Last Bloodline – Inbred rulers cursed with prophetic dreams of their own extinction
+4. The Ashen Dukes – Smoke-stained warlords who burn villages to feel warmth
+5. The Pale Syndicate – Oligarchs who trade in suffering, bottling screams as currency
+6. The Husk Monarchs – A dynasty of living corpses propped up by black magic
+
+### 2. The Broken Laborers
+1. The Chain-Brethren – Slaves fused together by rusted manacles
+2. The Gutter Tillers – Farmers who sow salt and reap cursed wheat
+3. The Blacklung Miners – Cough up chunks of coal… and sometimes their own lungs
+4. The Rat-Eaters – Sewer-scavengers with too many teeth and too few morals
+5. The Bone-Grinders – Millers who use cemeteries as their granaries
+6. The Last Porters – Carry the weight of the world—literally. Their backs are breaking
+
+### 3. The Forgotten Races
+1. The Moon-Cursed – A clan of lycanthropes whose transformations are permanent… and rotting
+2. The Hollowborn – Children born without souls, their eyes black and hungry
+3. The Coal Dwarves – Delve too deep; now their beards are made of smoke
+4. The Molting Elves – Once immortal, now their flesh sloughs off in parchment strips
+5. The Trenchfolk – Subterranean mutants with translucent skin and no mouths
+6. The Bleak Mer – Aquatic ghouls who swim in rivers of their own tears
+
+### 4. The Zealot Cults
+1. The Final Dawn – Believe suicide is the only sacrament
+2. The Church of the Black Thumb – Cripple themselves to match their crippled god
+3. The Apostles of the Last Breath – Strangle converts to share divine suffocation
+4. The Cult of the Dripping Saint – Drink from a chalice that never stops bleeding
+5. The Penitent Crawlers – Drag themselves on shattered knees to atone for unborn sins
+6. The Sandy Choir – Sing hymns in a language that erodes the tongue
+
+### 5. The Outcast Clans
+1. The Scar-Eaters – Ritually consume their own wounds to hold onto pain
+2. The Nightsoil Gatherers – Harvest filth for alchemical rituals… and worse
+3. The Wailing Kin – Communicate only through screams. Their lullabies rupture eardrums
+4. The Blacktooth Nomads – File their teeth to points and drink from skulls
+5. The Rotbloods – Immune to disease, but carry plagues in their veins
+6. The Ghost-Flesh Tribe – Skin so pale, you can see their slow death beneath
+
+### 6. The Shadow Societies
+1. The Silent Veil – Assassins who strangle with their own hair
+2. The Apostate Cartel – Sell forbidden knowledge… written on flayed skin
+3. The Dusk Ravens – Spy for a dead kingdom that doesn’t know it’s fallen
+4. The Black Quill Guild – Rewrite history by burning the original records
+5. The Straw Syndicate – Deal in cursed artifacts… and the fools who buy them
+6. The Last Contract – A brotherhood who believe the world’s end is a debt to be paid
+
+===== Magic =====
+
+### 1. Spells of the Dying World
+1. Quiet Communion – Speak with the recently dead, but their answers come as screams
+2. Black Psalm – Sing a hymn that melts flesh, including your own tongue
+3. Corpsewalk – Possess a corpse… until its original soul fights back
+4. Gutwire – Pull a victim’s intestines like puppet strings – they stay alive for it
+5. The Last Breath – Kill a creature to steal its final words—they’re always prophetic
+6. Dripstone Curse – Target’s bones slowly turn to porous stone; they crumble in 6 days
+
+### 2. Curses Worse Than Death
+1. The Hungry Shadow – Victim’s shadow peels away and strangles them in their sleep
+2. The Weeping Brand – A wound that never heals and weeps black tears when lied to
+3. The Rat King’s Kiss – Victim’s teeth loosen, replaced by squirming rodent incisors
+4. The Hundredth Cut – Every injury ever suffered suddenly reopens at midnight
+5. The Papery Plague – Skin turns to brittle parchment; words appear on it—someone else’s memories
+6. The Drowning Dream – Victim drowns in their sleep once a week until they die for real
+
+### 3. Artifacts of Doom
+1. The Screaming Helm – Grants +2 Armor, but the visor is a mouth that bites the wearer’s face
+2. The Black Quill – Writes in blood (user’s or others’), but the words become real if read aloud
+3. The Gallows Key – Opens any door… but the next door you see is already ajar, with something waiting
+4. The Last Coin – Always returns to the owner. Each time it does, they remember a sin they didn’t commit
+5. The Bone Flute – Summons the dead to dance… until dawn, when they demand payment in flesh
+6. The Dripstone Crown – Grants visions of the future, but the wearer’s head slowly petrifies
+
+### 4. False Blessings
+1. The Saint’s Endurance – Feel no pain… because your nerves are dead. Rot follows
+2. The Apostate’s Clarity – See through lies… including the comforting ones you tell yourself
+3. The Martyr’s Hands – Heal wounds by touch… but the wounds transfer to you slowly
+4. The Prophet’s Friendly Tongue – Speak any language… but forget your own
+5. The Black Sun’s Vigor – Never tire… because your body now runs on borrowed time
+6. The Last Rite’s Shield – Immune to curses… because you’re already damned
+
+### 5. Geas of the Damned
+1. The Oath of Screaming Iron – Sworn on a red-hot blade. Breaking it makes the blade reappear in your gut
+2. The Chain Vow – A spectral collar tightens each time you stray from your word
+3. The Black Bargain – A contract signed in your own bile. The fine print is written in your dreams
+4. The Dripstone Pact – Your blood turns to slow stone if you break faith
+5. The Basilic Oath – Your body hollows out, filled with scorpions, if you betray your word
+6. The Last Breath Vow – If you break it, you forget how to breathe
+
+### 6. Blood Miracles
+1. The Bleeding Eucharist – Drink your own blood to gain a vision of your death
+2. The Black Communion – Eat a corpse’s flesh to inherit their worst memory
+3. The Wounds of the Saint – Your injuries glow golden… and attract hungry ghosts
+4. The Last Rite – Speak a dead man’s name to resurrect them for 6 minutes… but they’re furious
+5. The Transfiguration – Shed your skin like a snake… but what’s underneath isn’t human
+6. The Dripstone Benediction – Turn a drop of blood into a weapon… it always returns to your veins, poisoned
+
+===== Vibes =====
+
+### 1. Materials of the Doomed World
+1. Bleached Wormwood – Warped timber riddled with holes, as if something burrowed out
+2. Husk Iron – Brittle, blackened metal that flakes like dead skin
+3. Gutcord – Rope woven from dried intestines; still twitches when wet
+4. Parchment Flesh – Scrolls made from stretched human skin, with veins as ink lines
+5. Weeping Obsidian – Glassy stone that sweats blood when held too long
+6. Rotporcelain – Delicate, cracked ceramic that smells of spoiled milk
+
+### 2. Little Telling Details
+1. Fingernail Scratches – Inside every doorframe, as if something tried desperately to escape
+2. Teeth in the Dust – Tiny, scattered molars crunching underfoot
+3. Black Tears – Stains down every statue’s face, never drying
+4. Hollow Birds – Feathered but weightless, their bones are missing
+5. The Wrong Reflection – Mirrors show you with wounds you don’t have… yet
+6. Whispering Rust – Flakes of corrosion that murmur when no one’s looking
+
+### 3. Colors of the Apocalypse
+1. Bile Yellow – The hue of sickness, old bruises, and cowardice
+2. Rust Red – Not the color of blood, but the color of blood after
+3. Husk Gray – The shade of a corpse left in the sun too long
+4. Dripstone Black – A porous, weeping darkness, like tar-stained bone
+5. Plague Green – The tint of stagnant water and rotting promises
+6. Ash White – Not pure, but the grimy remains of something burned
+
+### 4. Textures of Decay
+1. Gritty – Like sand, but it’s always ground bone between your fingers
+2. Slick – Not with water, but with something that refuses to dry
+3. Brittle – Crumbles like old plaster, revealing something wet underneath
+4. Puckered – Scar tissue, rotten fruit, or lips sewn shut
+5. Fibrous – Stringy, like muscle torn apart or old rope fraying
+6. Throbbing – Warm, pulsing… alive, even when it shouldn’t be
+
+### 5. Sounds of the End
+1. Dripping – But never into water. Something thicker
+2. Creaking – Like a gallows rope or a dying man’s joints
+3. Scuttling – Just out of sight, always just a little too fast
+4. Moaning – The wind, or something pretending to be
+5. Clicking – Insectile, metallic, or teeth in the dark
+6. Silence – The kind that feels like it’s listening back
+
+### 6. Aesthetic Motifs
+1. Everything is Broken – Not shattered dramatically, but worn down, exhausted
+2. Nothing Fits Right – Doors ajar, clothes too loose, armor misaligned
+3. Things are Missing – Eyes from statues, pages from books, names from graves
+4. Everything is Stained – Not with blood (just), but with things less identifiable
+5. Life is Crooked – Trees grow sideways, towers lean unnaturally, smiles are lopsided
+6. The World is Tired – Even the flames burn sluggishly, like they can’t be bothered
+
+===== Plot =====
+
+### 1. The World Crumbles
+1. [CULTIST] burns [SACRED TOME] at [RUINED ALTAR], summoning [UNSPEAKABLE HORROR]
+2. [DRUNKEN KING] orders [LAST SOLDIERS] to march into [ABYSS], seeking [FALSE HOPE]
+3. [PROPHET] foretells [FINAL DAYS] in [SQUALID TAVERN], but [NO ONE LISTENS]
+4. [GRAVEDIGGER] uncovers [CURSED RELIC] in [MASS GRAVE], unleashing [PLAGUE]
+5. [BEGGAR] steals [DARK SECRET] from [DYING PRIEST], becoming [ACCURSED]
+6. [BLACK SMITH] forges [DOOMED WEAPON] with [INNOCENT BLOOD], damning [THEIR SOUL]
+
+### 2. Shadows Stir
+1. [WITCH] offers [FOOLISH HERO] [PACT] in exchange for [THEIR SHADOW]
+2. [GHOUL PACK] descends upon [ABANDONED VILLAGE], feasting on [LAST SURVIVORS]
+3. [PALE STRANGER] whispers [FORBIDDEN TRUTH] to [LONELY TRAVELER], driving them [MAD]
+4. [BROKEN KNIGHT] hunts [BETRAYER] through [AShen FOREST], seeking [VENGEFUL DEATH]
+5. [CURSED CHILD] opens [SEALED WELL], releasing [WHISPERING SPIRITS]
+6. [HERETIC] carves [SIGIL OF DOOM] into [CHURCH WALL], mocking [THE SAINTS]
+
+### 3. Blood is Spilled
+1. [MERCENARY] betrays [PATRON] over [RUSTY COIN], staining [HOLY GROUND]
+2. [BEAST] with [HUMAN EYES] slaughters [PILGRIMS] on [DESECRATED SHRINE]
+3. [SCOURGED PROPHET] leads [SUICIDAL MOB] into [DARKNESS], chanting [FINAL PRAYER]
+4. [DYING WIZARD] begs [THIEF] to destroy [GRIMOIRE], but they [KEEP IT]
+5. [EXECUTIONER] refuses [LAST ORDER], instead killing [CORRUPT BISHOP]
+6. [FAMISHED VILLAGERS] turn to [CANNIBALISM], devouring [THEIR OWN]
+
+### 4. The Gates Open
+1. [CULT] sacrifices [INNOCENT] at [CRACKED MONOLITH], widening [THE VOID]
+2. [HERO] finds [SERPENT KEY], unlocking [FORGOTTEN TOMB], but [IT WAS A TRAP]
+3. [HOUNDS OF JUDGEMENT] emerge from [MIST], hunting [THOSE WHO STILL HOPE]
+4. [DARK PRIEST] completes [RITUAL], merging [FLESH] with [ABYSSAL ENTITY]
+5. [LOST SOUL] stumbles into [OTHERWORLDLY CITY], realizing [THEY ARE DEAD]
+6. [CLOCKTOWER] strikes [THIRTEEN], and [TIME ITSELF] begins to [UNRAVEL]
+
+### 5. The End is Nigh
+1. [LAST KING] swallows [POISON], as [PALACE] collapses into [FLAMES]
+2. [BLIND ORACLE] screams [TRUE NAME OF GOD], and [THE SKY BLEEDS]
+3. [WARRIOR] stands alone against [RISING TIDE OF SHADOWS], knowing [IT MEANS NOTHING]
+4. [SORCERER] attempts [LAST SPELL], but [MAGIC ITSELF] has [DIED]
+5. [GRAVEYARD] gives birth to [CRAWLING CADAVERS], as [DEATH LOSES MEANING]
+6. [SUN] is [EATEN] by [SOMETHING BEYOND], leaving only [COLD LIGHT]
+
+### 6. Silence Falls
+1. [LAST LIVING THING] whispers [FINAL WORD] before [ETERNAL DARKNESS]
+2. [ASHES] of [THE WORLD] are scattered by [WIND THAT DOES NOT EXIST]
+3. [UNKNOWN ENTITY] picks up [DISCARDED DIE], rolling it [ONCE MORE]
+4. [RUINED TEMPLE] collapses, burying [LAST TRUTH] under [INFINITE SILENCE]
+5. [VOID] consumes [CONCEPT OF TIME], leaving only [EMPTY ECHOES]
+6. [SOMETHING] begins to [STIR] in [THE DARK], but [NO ONE IS LEFT TO SEE IT]
+
+

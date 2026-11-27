@@ -1,0 +1,655 @@
+====== Psychedelic ======
+
+Psychedelic SciFi, Heavy Metal magazine, early 70s Scifi, Ultraviolet grasslands rpg, Vaults of Vaarn rpg etc
+
+===== Roles =====
+
+### 1. The Dispossessed (Outcasts & Drifters)
+1. Radiation-Scrubbed Scavenger
+2. Exiled Memory-Thief
+3. Rust-Belt Technomancer
+4. Hollow-Eyed Nomad
+5. Sun-Bleached Hermit
+6. Refugee from Reality
+
+### 2. The Bio-Altered (Mutants & Chimeras)
+1. Synth-Skin Courtesan
+2. Grafted Muscle-Thug
+3. Neon-Veined Psionic
+4. Chitinous Desert-Stalker
+5. Multi-Limb Gear-Head
+6. Bioluminescent Oracle
+
+### 3. The Chrome-Bound (Cyborgs & Constructs)
+1. Discarded War-Droid
+2. Servo-Linked Heavy-Gunner
+3. Data-Siphoning Uplink-Rig
+4. Hydraulic Tunnel-Crusher
+5. Plated Sensory-Adept
+6. Glitch-Ridden Pilot
+
+### 4. The Void-Touched (Mystics & Seekers)
+1. Ultraviolet Light-Worshipper
+2. Plasma-Eating Monk
+3. Cosmic Spore-Druid
+4. Frequency-Channelling Bard
+5. Aura-Reading Mercenary
+6. Dimensional Rift-Walker
+
+### 5. The High-Born (Elite & Hegemony)
+1. Velvet-Clad Gene-Lord
+2. Satellite-Coded Inquisitor
+3. Gilded Tax-Collector
+4. Chrome-Plated Bodyguard
+5. Vapor-Haze Merchant
+6. Neural-Net Strategist
+
+### 6. The Earth-Bound (Survivalists & Labour)
+1. Mineral-Hungry Prospector
+2. Toxic-Sludge Diver
+3. Heavy-Metal Blacksmith
+4. Waste-Land Beast-Tamer
+5. Scrap-Yard Surgeon
+6. Sand-Sailor Captain
+
+===== Ties =====
+
+### 1. Blood & Bone (Biological & Familial)
+1. Shared Synthetic Ancestry
+2. Genetic Memory-Donor
+3. Twisted Sibling-Clone
+4. Symbiotic Organ-Sharers
+5. Last of Line
+6. Vow of Protection
+
+### 2. Debt & Duty (Legal & Financial)
+1. Unpaid Oxygen-Debt
+2. Indentured Lab-Subject
+3. Bail-Bond Enforcer
+4. Coded Contract-Holder
+5. Stolen Cargo-Partner
+6. Life-Debt Lifeline
+
+### 3. Spark & Static (Social & Rivalry)
+1. Bitter Scrap-Yard Rivals
+2. Ex-Lover’s Ghost-Signal
+3. Secret Cult-Acolyte
+4. Traitorous Former-Apprentice
+5. Rival Gang-Affiliate
+6. Tenuous Cease-Fire
+
+### 4. Neural & Soul (Psionic & Mystic)
+1. Neural-Link Resonance
+2. Shared Fever-Dream
+3. Cursed Soul-Echo
+4. Hive-Mind Fragment
+5. Psychic Feedback-Loop
+6. Astral-Plane Guide
+
+### 5. Gear & Grease (Functional & Working)
+1. Co-Pilots of Wreckage
+2. Grease-Monkey & Machine
+3. Scavenger-Team Lead
+4. Hired Muscle-Contract
+5. Smuggler-Network Contact
+6. Radio-Frequency Buddy
+
+### 6. Ruin & Road (History & Trauma)
+1. Sole-Survivors of Vault
+2. Shared Radiation-Sickness
+3. Exiled Tribe-Mates
+4. Desert-Crossing Survivors
+5. War-Crimes Witness
+6. Vengeance-Bound Pact
+
+===== Needs =====
+
+### 1. Survival & Flesh (Physical Needs)
+1. Secure Clean Water
+2. Purge Genetic Blight
+3. Replace Failing Organ
+4. Acquire Stable Rations
+5. Escape Local Tyrant
+6. Find Safe Haven
+
+### 2. Wealth & Chrome (Material Ambition)
+1. Amass Rare Scrap
+2. Buy Freedom Contract
+3. Upgrade Neural Deck
+4. Control Trade Route
+5. Heist Ancient Cache
+6. Launder Dirty Credits
+
+### 3. Power & Ego (Social Agenda)
+1. Topple Local Warlord
+2. Found New Colony
+3. Usurp Guild Leadership
+4. Forge Bloody Legacy
+5. Reclaim Lost Title
+6. Crush Rival Faction
+
+### 4. Knowledge & Truth (Intellectual Goals)
+1. Decode Alien Signal
+2. Map Pathless Wastes
+3. Recover Pre-Fall Archive
+4. Identify True Parents
+5. Unmask Hidden Masters
+6. Learn Forbidden Ritual
+
+### 5. Spirit & Void (Esoteric Desires)
+1. Achieve Digital Immortality
+2. Witness Cosmic Event
+3. Avenge Ancestral Shame
+4. Break Psychic Curse
+5. Locate Mythic Oasis
+6. Commune With God-Machine
+
+### 6. Duty & Chaos (The Mission)
+1. Deliver Critical Message
+2. Protect Innocent Ward
+3. Sabotage Enemy Works
+4. Spark Total Revolution
+5. Uphold Dying Vow
+6. Incite Sectarian War
+
+===== Things =====
+
+### 1. Ordnance & Violence (Weapons)
+1. Plasma-Scorched Slug-Thrower
+2. Vibrating Monomolecular Blade
+3. Rust-Pitted Flak Cannon
+4. Bio-Organic Spine-Launcher
+5. Irradiated Chain-Axe
+6. Singularity-Core Grenade
+
+### 2. Survival & Utility (Tools)
+1. Solar-Powered Water-Still
+2. Heavy-Duty Geiger Counter
+3. Universal Data-Spike
+4. Pressurised Oxygen-Mask
+5. Magnetic Grappling-Hook
+6. Portable Fusion-Welder
+
+### 3. Tech & Chrome (Electronics)
+1. Cracked Neural-Link Deck
+2. Glitching Hologram-Projector
+3. Short-Wave Ghost-Radio
+4. Encoded Encryption-Key
+5. Handheld Terrain-Scanner
+6. Burnt-Out AI-Core
+
+### 4. Relics & Curios (Found Objects)
+1. Petrified Synth-Heart
+2. Pre-Fall Plastic Idol
+3. Canister of Blue-Goo
+4. Ancient Neon-Signage
+5. Xeno-Glass Music-Box
+6. Preserved Human-Skull
+
+### 5. Substances & Power (Consumables)
+1. Stimpak of Neon-Adrenaline
+2. Unstable Isotope-Cell
+3. Vial of Memory-Oil
+4. Psionic Spore-Pod
+5. Synthetic Protein-Brick
+6. Glowing Crystal-Battery
+
+### 6. The MacGuffins (Key Items)
+1. The Last Living-Seed
+2. Orbital-Strike Targeting-Laser
+3. The God-Machine’s Eye
+4. Black-Box Flight-Recorder
+5. The Map to Vault-Zero
+6. Grandfather’s Banjo-Case
+
+===== Places =====
+
+### 1. Urban Decay (The Settlements)
+1. Neon-Drenched Slum-Sprawl
+2. Flooded Subway-Cathedral
+3. Crumbling Concrete-Ziggurat
+4. Stacked Shipping-Container Hive
+5. Rust-Stained Sky-Pier
+6. Underground Bazaar-Tunnel
+
+### 2. High-Tech Bastions (The Strongholds)
+1. Chrome-Plated Orbital-Needle
+2. Sun-Shielded Glass-Dome
+3. Automated Factory-Fortress
+4. Floating Data-Haven
+5. Laser-Fenced Bio-Compound
+6. Reinforced Bunker-Complex
+
+### 3. Dust & Bone (The Wastes)
+1. Bleached Whale-Skeleton Camp
+2. Canyon of Whispering-Steel
+3. Sun-Baked Salt-Flat
+4. Petrified Plastic-Forest
+5. Radiation-Scrubbed Crater-Town
+6. Shifting Glass-Dune
+
+### 4. Weird & Wild (The Anomalies)
+1. Pulsing Fungus-Grotto
+2. Gravity-Defying Rock-Spires
+3. Ultraviolet Crystal-Labyrinth
+4. Living-Metal Reef
+5. Plasma-Scorched Rift-Valley
+6. Sentient Moss-Glade
+
+### 5. Nautical & Subterranean (The Depths)
+1. Half-Sunken Oil-Rig
+2. Barnacle-Crusted Submarine-Base
+3. Deep-Crust Geothermal-Vent
+4. Bioluminescent Kelp-Farm
+5. Toxic-Sludge Drainage-Pipe
+6. Ice-Capped Underground-Lake
+
+### 6. Relics & Ruins (The Dead-Zones)
+1. Derelict Space-Hulk
+2. Overgrown Botanical-Lab
+3. Crashed Satellite-Dish
+4. Hollowed-Out Titan-Mech
+5. Ancient Cinema-Palace
+6. Abandoned Mega-Mall
+
+===== Foes =====
+
+### 1. The Swarm (Biological & Hive)
+1. Acid-Spitting Sand-Louse
+2. Flying Spore-Cloud Swarm
+3. Parasitic Nerve-Worm Cluster
+4. Chitin-Plated Warrior Drone
+5. Bloated Fungal-Burster
+6. Subterranean Grubs
+
+### 2. The Deserters (Scavengers & Outlaws)
+1. Chain-Wielding Pit-Fighter
+2. Meth-Addled Scav-Stalker
+3. Masked Dust-Raider
+4. Cannibalistic Sewer-Leper
+5. Heavy-Armoured Mercenary Gunner
+6. Crossbow-Armed Mutant Sniper
+
+### 3. The Wired (Mechanical & Robotic)
+1. Spider-Legged Turret-Bot
+2. Malfunctioning Industrial Loader
+3. Rust-Caked Patrol-Android
+4. Swarming Repair-Drones
+5. Monowheel Ripper-Probe
+6. Scrapped Tank-Tread Sentry
+
+### 4. The Warped (Horrors & Chimeras)
+1. Two-Headed Radiation-Wolf
+2. Grafted Flesh-Colossus
+3. Leaping Neon-Toad
+4. Winged Bio-Engineered Harpy
+5. Slime-Coated Tentacle-Beast
+6. Screaming Mirror-Skin Mimic
+
+### 5. The Enforcers (Hegemony & Authority)
+1. Chrome-Helmeted Peace-Keeper
+2. Neural-Shock Riot-Troop
+3. Cyber-Hound K9 Unit
+4. High-Altitude Jump-Soldier
+5. Heavy-Shield Phalanx-Guard
+6. Elite Gene-Warped Commando
+
+### 6. The Spectral (Digital & Psionic)
+1. Hard-Light Hologram Assassin
+2. Psychic Scream-Banshee
+3. Static-Cloud Energy-Wraith
+4. Neural-Network Ghost-Virus
+5. Possessed Power-Suit
+6. Shadow-Matter Stalker
+
+===== Sides =====
+
+### 1. The Chrome Hegemony (The Rulers)
+1. Solar-Orbit Aristocracy
+2. Central Logic-Core
+3. Genetic Purity-Board
+4. Global Debt-Collection Agency
+5. Neural-Net Overlords
+6. Titan-Mech Peacekeepers
+
+### 2. The Rust Clans (The Scavengers)
+1. Scrap-Yard Union
+2. Nomadic Tank-Convoys
+3. Pipeline-Tapping Outlaws
+4. Tunnels-of-Greymouth Syndicate
+5. Wreckage-Diving Cartel
+6. Salvage-Cult Engineers
+
+### 3. The Neon Sects (The Mystics)
+1. Ultraviolet Light-Seekers
+2. Data-Ghost Resurrectionists
+3. Children of the Spore
+4. Plasma-Channelling Monks
+5. Cosmic Frequency-Church
+6. Void-Warp Pilgrims
+
+### 4. The Bio-Resistance (The Mutants)
+1. Grafted-Flesh Liberation Front
+2. Under-City Chimera-Cell
+3. Feral Jungle-Splicers
+4. Toxic-Sludge Guerillas
+5. Rad-Zone Sovereignty
+6. Mutated Labour-Union
+
+### 5. The Corporate Remnant (The Greed)
+1. Bio-Synthetic Pharma-Giant
+2. Orbital-Mining Conglomerate
+3. Private Security-State
+4. Interstellar Logistics-Guild
+5. Hardware-Licensing Monopoly
+6. Vapor-Haze Cartel
+
+### 6. The Ghost-Front (The Anomalies)
+1. Sentient AI-Liberators
+2. Dimensional Rift-Invaders
+3. Glitch-Space Refugees
+4. Echoes of Earth-Prime
+5. Time-Lost War-Host
+6. Psychic-Hive Collective
+
+===== Twists =====
+
+### 1. The Identity Shift (False Self)
+1. Target is your Clone
+2. Memories are Synthetic Implants
+3. Ally is Hegemony Spy
+4. You are the Villain
+5. NPC is disguised AI
+6. Family died years ago
+
+### 2. The Tech Glitch (System Failure)
+1. The MacGuffin is Broken
+2. Signal is a Trap
+3. Safety Protocol is Disabled
+4. Reality is a Simulation
+5. Life-Support is failing now
+6. The Map is Fake
+
+### 3. The Power Play (Betrayal)
+1. Client Refuses to Pay
+2. Faction Swap mid-mission
+3. Boss was already Dead
+4. The Prize is Cursed
+5. Ally Steals the Cargo
+6. The Contract has Hidden-Clauses
+
+### 4. The Biological Horror (Hidden Taint)
+1. Infection is already Spread
+2. The "Cure" is Poison
+3. Target is Gestating Monster
+4. You are the Carrier
+5. Food contains Human DNA
+6. Radiation is actually Sentient
+
+### 5. The Cosmic Scale (Grand Revelations)
+1. Planet is a Living-Organism
+2. Stars are going Out
+3. Time-Loop just Restarted
+4. Ancient Gods were Humans
+5. The Vault is Empty
+6. War ended Decades ago
+
+### 6. The Environmental Flip (Changed Stakes)
+1. Oxygen is running Out
+2. The Ground is Melting
+3. Gravity is Reversing
+4. Sun is going Nova
+5. The Storm is Intelligent
+6. Destination no longer Exists
+
+===== Ships =====
+
+### 1. The Rust-Buckets (Scrap Vehicles)
+1. Patchwork Sand-Crawler
+2. Turbine-Powered Mono-Wheel
+3. Rust-Caked Haul-Truck
+4. Oil-Sputtering Skiff
+5. Solar-Sail Drifter
+6. Pressurised Garbage-Scow
+
+### 2. The Bio-Mounts (Living Steeds)
+1. Six-Legged Chitin-Beast
+2. Hovering Gas-Bag Ray
+3. Armoured Tunnel-Worm
+4. Giant Irradiated Locust
+5. Sludge-Walking Strider
+6. Synth-Flesh War-Horse
+
+### 3. The Chrome-Flyers (High-Tech Ships)
+1. Polished Needle-Interceptor
+2. Stealthy Prism-Shuttler
+3. Heavy-Plated Assault-Dropship
+4. Sleek Data-Courier
+5. Luxury Gravity-Yacht
+6. Automated Cargo-Drone
+
+### 4. The Void-Skimmers (Starships)
+1. Hollowed-Asteroid Miner
+2. Plasma-Thrust Long-Hauler
+3. Detachable Modular-Freighter
+4. Rotational-Gravity Ring-Ship
+5. Nuclear-Pulse Scout
+6. Ancient Generation-Hulk
+
+### 5. The Heavy-Metal (War Machines)
+1. Walking Quad-Pod Tank
+2. Tread-Mounted Siege-Fortress
+3. Jump-Jet Combat-Bike
+4. Spiked Raider-Buggy
+5. Subterranean Drill-Borer
+6. Mobile Artillery-Platform
+
+### 6. The Esoteric (Strange Travel)
+1. Psychic-Resonance Barge
+2. Dimension-Folding Cube
+3. Hard-Light Bridge-Crawler
+4. Living-Coral Submersible
+5. Clockwork Walker-Throne
+6. Teleportation-Gate Sled
+
+===== Folk =====
+
+### 1. The Ancient Echoes (Pre-Fall Sophonts)
+1. Dust-Encoded Data-Wraiths
+2. Tall, Brittle Glass-Singers
+3. Four-Armed Archive-Keepers
+4. Subterranean Fossil-Minds
+5. Obsidian-Skinned Void-Walkers
+6. Levitating Geometry-Priests
+
+### 2. The Bio-Engineered (The Spliced)
+1. Grafted Amphibious Serfs
+2. Avian-Spliced Cloud-Nomads
+3. Chitinous Mineral-Eaters
+4. Pheromone-Linked Hive-Labourers
+5. Photosynthetic Solar-Cultists
+6. Hyper-Muscular Mining-Urchins
+
+### 3. The Synthetic Kin (Artificial Life)
+1. Self-Replicating Scrap-Golems
+2. Sentient Neon-Holograms
+3. Logic-Bound Silicon-Monks
+4. Disposable Plastic-Clones
+5. Viral Neural-Insects
+6. Awakened Orbital-Satellites
+
+### 4. The Warp-Touched (Planar Refugees)
+1. Ultraviolet Light-Beings
+2. Amorphous Mercury-Shifters
+3. Phase-Shifting Shadow-Folk
+4. Plasma-Blooded Sun-Dwellers
+5. Crystalline Resonance-Leeches
+6. Time-Dilated Drift-Sleepers
+
+### 5. The Mutant Tribes (The Degenerate)
+1. Glow-Skin Tunnel-Ghouls
+2. Bloated Gas-Giant Float-Raiders
+3. Multi-Eyed Junk-Shaman
+4. Screaming Scalp-Hunter Mutants
+5. Waste-Water Gill-Breathers
+6. Fused-Flesh Conjoined-Twins
+
+### 6. The High-Caste (The Hegemons)
+1. Golden-Masked Gene-Purists
+2. Sleek Cyber-Aristocrats
+3. Neural-Linked Hive-Lords
+4. Floating Brain-In-Vats
+5. Velvet-Wrapped Merchant-Princes
+6. Chrome-Plated Eternal-Judges
+
+===== Planets =====
+
+### 1. The Terrestrial Hells (Planets)
+1. Iron-Rain Jungle World
+2. Infinite Trash-Heap Sphere
+3. Sentient Purple-Ooze Planet
+4. Tidally-Locked Eyeball-World
+5. Obsidian-Spired Mirror-Globe
+6. Radioactive Desert-Wasteland
+
+### 2. The High-Orbitals (Spacestations)
+1. Spinning Gilded Ring-City
+2. Abandoned Bio-Dome Cluster
+3. Cylindrical Neural-Core Hub
+4. Rusting Fuel-Refinery Spire
+5. Solar-Sail Trading-Post
+6. Weaponised Moon-Sized Fortress
+
+### 3. The Luminous Veils (Nebulae)
+1. Ultraviolet Cloud-Nursery
+2. Ship-Eating Static-Storm
+3. Psychedelic Memory-Gas Nebula
+4. Crimson Plasma-Filament Web
+5. Opaque Carbon-Soot Shroud
+6. Glowing Radioactive-Dust Belt
+
+### 4. The Dead Zones (Ruined Locales)
+1. Shattered Planetary-Core Fragments
+2. Graveyard of Dreadnoughts
+3. Frozen Gas-Giant Moon
+4. Sun-Bleached Dead-Earth Colony
+5. Cracked Dyson-Swarm Panel
+6. Haunted Research-Outpost Ruin
+
+### 5. The Corporate Domains (Controlled Space)
+1. Neon-Lit Mining-Asteroid
+2. Private Luxury-Garden Moon
+3. Synth-Meat Processing-Station
+4. Automated Warehouse-Satellite
+5. Terraformed Greenhouse-World
+6. Corporate-Police Blockade-Point
+
+### 6. The Strange Voids (Anomalies)
+1. Singularity-Edge Observation-Deck
+2. Dimension-Folding Rift-Gate
+3. Crystalline Ice-Ring Belt
+4. Void-Whale Breeding-Ground
+5. Ancient Time-Dilation Pocket
+6. Psionic Resonance-Well
+
+===== Vibes =====
+
+### 1. The Surface (Aesthetic & Colour)
+1. Pulsing Ultraviolet Neon
+2. Flaking Orange Primer
+3. Oil-Slick Iridescence
+4. Matte-Black Solar-Plating
+5. Sun-Bleached Bone-White
+6. Corroded Copper-Patina
+
+### 2. The Feel (Textures & Materials)
+1. Gritty Desert-Sand Dust
+2. Cold Brutalist Concrete
+3. Sticky Synthetic-Resin
+4. Pitted Industrial-Steel
+5. Brittle Yellowed-Plastic
+6. Warm Vacuum-Tube Glass
+
+### 3. The Smell (Atmospheric Scent)
+1. Ozone and Static
+2. Burnt Electrical-Wiring
+3. Sour Recycled-Oxygen
+4. Rotting Jungle-Damp
+5. Heavy Metallic-Musk
+6. Sweet Pungent-Incense
+
+### 4. The Sound (Audio Landscape)
+1. Low-Frequency Industrial-Hum
+2. Distorted Radio-Static
+3. Echoing Hydraulic-Hiss
+4. Rhythmic Tribal-Drumming
+5. High-Pitched Data-Screaming
+6. Deep Sub-Space Thrumming
+
+### 5. The Grunge (Wear & Tear)
+1. Leaking Neon-Fluid
+2. Blood-Stained Canvas-Wraps
+3. Exposed Wire-Bundles
+4. Duct-Taped Pressure-Seals
+5. Cracked Glass-Visors
+6. Soiled Velvet-Rags
+
+### 6. The Weird (The Psychedelic)
+1. Floating Fractal-Dust
+2. Blinking Third-Eye Implant
+3. Shifting Geometric-Tattoos
+4. Ghost-Images in Chrome
+5. Trails of Light
+6. Bleeding Primary-Colours
+
+===== Plot =====
+
+### 1. The Call (Inciting Incidents)
+1. [OUTCAST] discovers [MACGUFFIN] inside [RUIN]
+2. [SIDES] hires [CHARACTER] to kill [FOE]
+3. [LOCATION] is attacked by [FOE] seeking [MACGUFFIN]
+4. [BOND] sends [CHARACTER] a [GHOST-SIGNAL]
+5. [CHARACTER] must pay [DEBT] to [SIDES]
+6. [ANOMALY] manifests within [LOCATION], demanding [NEED]
+
+### 2. The Journey (Crossing the Threshold)
+1. [VEHICLE] carries [CHARACTER] across [WASTES]
+2. [CHARACTER] bargains with [SIDES] for [TOOL]
+3. [FOE] pursues [CHARACTER] through [NEBULA]
+4. [CHARACTER] forms [BOND] with [ALIEN]
+5. [CHARACTER] navigates [LOCATION] to find [KNOWLEDGE]
+6. [TWIST] forces [CHARACTER] to change [DESTINATION]
+
+### 3. The Complication (Rising Action)
+1. [CHARACTER] is captured by [SIDES] at [LOCATION]
+2. [TOOL] malfunctions during a fight with [FOE]
+3. [CHARACTER] develops [BOND] with a former [FOE]
+4. [NEED] drives [CHARACTER] to betray [BOND]
+5. [ANOMALY] alters the [AESTHETIC] of the mission
+6. [CHARACTER] infiltrates [STRONGHOLD] to steal [MACGUFFIN]
+
+### 4. The Revelation (The Midpoint)
+1. [CHARACTER] learns [TWIST] regarding their [IDENTITY]
+2. [MACGUFFIN] is revealed as a [BIOLOGICAL HORROR]
+3. [SIDES] is actually controlled by [FOE]
+4. [KNOWLEDGE] reveals that [LOCATION] is [SENTIENT]
+5. [BOND] admits to a [HIDDEN AGENDA]
+6. [CHARACTER] realizes the [MISSION] is a [TRAP]
+
+### 5. The Crisis (The Darkest Hour)
+1. [FOE] destroys [VEHICLE], leaving [CHARACTER] stranded
+2. [CHARACTER] loses [MACGUFFIN] to [SIDES]
+3. [BOND] is killed or warped by [ANOMALY]
+4. [CHARACTER] suffers [GLITCH] in their [CHROME]
+5. [LOCATION] begins to collapse into [VOID]
+6. [CHARACTER] must choose between [NEED] and [BOND]
+
+### 6. The Resolution (The Climax & Aftermath)
+1. [CHARACTER] uses [TOOL] to execute [FOE]
+2. [CHARACTER] sacrifices [MACGUFFIN] to save [LOCATION]
+3. [SIDES] is toppled by [CHARACTER] and [ALIEN]
+4. [CHARACTER] achieves [IMMORTALITY] via [ANOMALY]
+5. [TWIST] ensures [CHARACTER] remains in [EXILE]
+6. [CHARACTER] leaves [PLANET] in a new [VEHICLE]
+
+

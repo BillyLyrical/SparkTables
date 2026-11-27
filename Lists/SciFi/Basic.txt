@@ -1,0 +1,705 @@
+====== Basic ======
+
+common generic Dungeons and Dragons in SPAAAAACE
+
+===== Roles =====
+
+### 1. The High Command
+1. Battle-Hardened Captain
+2. Tactical Bridge Officer
+3. Fleet Logistician
+4. Diplomatic Envoy
+5. Military Police Enforcer
+6. Starship Pilot
+
+### 2. The Tech-Guild
+1. Plasma Torch Mechanic
+2. Rogue AI Specialist
+3. Systems Security Hacker
+4. Salvage Scavenger
+5. Experimental Gadgeteer
+6. Industrial Robotics Engineer
+
+### 3. The Void-Touched
+1. Telekinetic Drifter
+2. Precognitive Navigator
+3. Eldritch Energy Channeler
+4. Neural Parasite Host
+5. Astral Projectionist
+6. Gravity Manipulator
+
+### 4. The Frontier Mercenaries
+1. Heavy Weapons Specialist
+2. Stealth Infiltration Operative
+3. Bounty Hunter Tracker
+4. Close-Quarters Combatant
+5. Demolitions Expert
+6. Orbital Sniper
+
+### 5. The Scientific Initiative
+1. Xenobiologist Researcher
+2. Planetary Surveyor
+3. Field Medic Surgeon
+4. Astro-Physicist
+5. Cyberneticist
+6. Chemist / Alchemist
+
+### 6. The Outer-Rim Lowlife
+1. Fast-Talking Smuggler
+2. Black Market Fixer
+3. Space-Station Urchin
+4. Debt-Ridden Miner
+5. Rebellious Outlaw
+6. Drifter / Castaway
+
+===== Ties =====
+
+### 1. Military & Duty
+1. Former Squad Mate
+2. Strict Commanding Officer
+3. Saved Life Once
+4. Unresolved Court Martial
+5. Defected Together
+6. Owed Military Favour
+
+### 2. Family & Blood
+1. Estranged Space-Miner Father
+2. Protective Older Sibling
+3. Last Clan Survivor
+4. Hidden Secret Heir
+5. Distant Trading Relative
+6. Adopted AI Parent
+
+### 3. Crime & Shadows
+1. Massive Gambling Debt
+2. Smuggling Ring Partner
+3. Betrayed Former Boss
+4. Bounty On Head
+5. Black Market Contact
+6. Shared Prison Sentence
+
+### 4. Professional & Tech
+1. Rival Corporate Engineer
+2. Former Research Assistant
+3. Salvage Crew Mentor
+4. Corporate Spy Link
+5. Prototype Test Subject
+6. Industrial Sabotage Partner
+
+### 5. Spiritual & Psionic
+1. Shared Hive-Mind Dream
+2. Monastery Training Peer
+3. Skeptical Occult Scholar
+4. Master-Apprentice Bond
+5. Religious Sect Refugee
+6. Soul-Bound Neural Link
+
+### 6. Chance & Circumstance
+1. Drunken Station Brawl
+2. Sole Shipwreck Survivors
+3. Accidental Identity Swap
+4. Childhood Pen Pal
+5. Found In Stasis
+6. Rival Bounty Target
+
+===== Needs =====
+
+### 1. Wealth and Assets
+1. Clear Crippling Debt
+2. Buy Private Moon
+3. Fund Secret Laboratory
+4. Monopolise Trade Route
+5. Recover Stolen Inheritance
+6. Secure Pension Fund
+
+### 2. Status and Power
+1. Overthrow Corrupt Governor
+2. Earn Fleet Promotion
+3. Restore Family Honour
+4. Found New Colony
+5. Assassinate Rival Leader
+6. Lead Workers Revolt
+
+### 3. Knowledge and Discovery
+1. Find Alien Relic
+2. Map Uncharted Sector
+3. Unlock Neural Potential
+4. Solve Ancient Mystery
+5. Document New Species
+6. Prove Fringe Theory
+
+### 4. Justice and Revenge
+1. Hunt Down Betrayer
+2. Expose Corporate Crime
+3. Liberate Penal Colony
+4. Avenge Destroyed Homeworld
+5. Rescue Kidnapped Kin
+6. Bring War-Criminal Justice
+
+### 5. Survival and Security
+1. Find Life-Saving Cure
+2. Locate Lost Sibling
+3. Escape Sector Hunt
+4. Fix Dying Mothership
+5. Secure Safe Haven
+6. Reach Neutral Space
+
+### 6. Philosophy and Spirit
+1. Achieve Digital Transcendence
+2. Spread Sacred Word
+3. Preserve Ancient Culture
+4. Find Inner Peace
+5. Complete Great Pilgrimage
+6. Destroy Forbidden Technology
+
+===== Things =====
+
+### 1. Personal Armament
+1. Scuffed Plasma Pistol
+2. Monomolecular Edge Blade
+3. Collapsible Sniper Rail
+4. EMP Grenade Cluster
+5. Heavy Rotary Autocannon
+6. Ceramic Combat Knife
+
+### 2. Utility & Survival
+1. Industrial Fusion Torch
+2. Multi-Spectral Scanning Visor
+3. Emergency Oxygen Cannister
+4. Magnetic Climbing Boots
+5. Portable Shield Generator
+6. Universal Translation Unit
+
+### 3. Data & Tech
+1. Encrypted Black Box
+2. Cracked Data Slate
+3. Prototype AI Core
+4. Bio-Metric Security Override
+5. Ancient Star Chart
+6. Illegal Signal Jammer
+
+### 4. Salvage & Cargo
+1. Depleted Uranium Slugs
+2. Rare Isotope Vial
+3. Damaged Android Chassis
+4. Stabilised Wormhole Coil
+5. Pressurised Fuel Cell
+6. Contraband Spice Crate
+
+### 5. Curios & Relics
+1. Glowing Alien Egg
+2. Pre-Collapse Paper Book
+3. Strange Gravity Marble
+4. Fading Holographic Locket
+5. Fossilised Xeno-Skull
+6. Inert Nanite Swarm
+
+### 6. Medical & Chemical
+1. Rapid-Tissue Repair Gel
+2. Combat Stimulant Injector
+3. Sedative Gas Grenade
+4. Synthetic Blood Pack
+5. Radiation Scrubbing Pills
+6. Experimental Neural Booster
+
+===== Places =====
+
+### 1. High-Orbit Stations
+1. Decaying Research Hub
+2. Luxury Casino Spire
+3. Automated Cargo Port
+4. Heavily Armed Bastion
+5. Crowded Refugee Platform
+6. Secret Ship-Breaking Yard
+
+### 2. Planetary Surface
+1. Sun-Bleached Desert Outpost
+2. Overgrown Jungle Ruins
+3. Subterranean Mining Hive
+4. Floating Kelp Farm
+5. Toxic Chemical Bog
+6. Frozen Tundra Settlement
+
+### 3. Deep Space Anomalies
+1. Hollowed-Out Asteroid Base
+2. Ancient Relic Cathedral
+3. Derelict Generation Ship
+4. Nebula-Hidden Fuel Depot
+5. Rogue Planet Monastery
+6. Stabilised Singularity Lab
+
+### 4. Urban Infrastructure
+1. Neon-Drenched Trade District
+2. Crumbling Industrial Slum
+3. High-Security Data Vault
+4. Underground Speakeasy
+5. Government Palace Grounds
+6. Interstellar Transit Terminal
+
+### 5. Frontier Outposts
+1. Makeshift Salvage Camp
+2. Lone Radio Observatory
+3. Rugged Homestead Farm
+4. Fortified Border Crossing
+5. Prospector's Supply Shack
+6. Lawless Free-Port Town
+
+### 6. Hostile Environments
+1. Active Volcano Foundry
+2. Sunken Ocean Domeworld
+3. Radiation-Scrubbed Wastes
+4. Pressure-Crushing Gas Mine
+5. Violent Storm Peaks
+6. Biological Spore Forest
+
+===== Foes =====
+
+### 1. Corporate Security
+1. Armoured Tactical Enforcer
+2. Lethal Pulse-Rifle Turret
+3. Doberman-Class Guard Drone
+4. Shielded Riot Officer
+5. Elite Rapid-Response Team
+6. Corporate Bounty Hunter
+
+### 2. Robotic & AI
+1. Heavy Industrial Lifter
+2. Swarming Repair Nanites
+3. Tracked Sentry Unit
+4. Malfunctioning Combat Android
+5. High-Speed Interceptor Drone
+6. Multi-Legged Spider Tank
+
+### 3. Biological Horrors
+1. Chitinous Hive Warrior
+2. Acid-Spitting Larva
+3. Camouflaged Stalker Beast
+4. Bloated Parasitic Carrier
+5. Winged Night-Hunter
+6. Massive Burrowing Worm
+
+### 4. Spacefaring Scum
+1. Void-Suited Pirate Raider
+2. Desperate Scavenger Scrapper
+3. Cybernetic Gang Lieutenant
+4. Drugged-Up Pit Fighter
+5. Harpoon-Wielding Slaver
+6. Rogue Mercenary Sniper
+
+### 5. Mutants & Outcasts
+1. Radiation-Scarred Brute
+2. Feral Sewer Mutant
+3. Toxic Waste Shambler
+4. Multiple-Limbed Freak
+5. Glowing Ghoul Scavenger
+6. Blind Tunnel Creeper
+
+### 6. Automated Defenses
+1. Ceiling-Mounted Laser Cannon
+2. Mobile Barricade Unit
+3. Sonic Suppression Array
+4. Thermal Seeking Mine
+5. Nerve-Gas Dispenser Bot
+6. Electric Floor Grid
+
+===== Sides =====
+
+### 1. The Core Hegemony
+1. Terran High Command
+2. Solar Trade Syndicate
+3. United Fleet Navy
+4. Imperial Diplomatic Corps
+5. Core System Aristocracy
+6. Colonial Oversight Bureau
+
+### 2. Corporate Mega-Blocks
+1. Bio-Genetics Research Group
+2. Deep-Space Mining Conglomerate
+3. Orbital Weaponry Manufacturers
+4. Cybernetic Enhancement Labs
+5. Interstellar Shipping Giant
+6. Private Security Firm
+
+### 3. Religious & Ideological
+1. Machine Intelligence Cult
+2. Solar Flare Monasticism
+3. Great Void Pilgrims
+4. Preservationist Nature Sect
+5. Transhumanist Evolution Front
+6. Cosmic Order Inquisition
+
+### 4. Criminal Underworld
+1. Asteroid Belt Cartel
+2. Nebula Smuggling Ring
+3. Black Market Syndicate
+4. Independent Pirate Fleet
+5. High-Tech Hacker Collective
+6. Organised Bounty Network
+
+### 5. Frontier Independence
+1. Outer-Rim Settler Union
+2. Free World Coalition
+3. Independent Mining League
+4. Planetary Militia Alliance
+5. Rogue Colony Resistance
+6. Homesteaders Defense Pact
+
+### 6. Alien & Unknown
+1. Ancient Hive Mind
+2. Nomadic Star-Tribe
+3. Elder Civilization Remnants
+4. Xenophobic Isolationist Empire
+5. Exotic Energy Lifeforms
+6. Mysterious Signal Originators
+
+===== Twists =====
+
+### 1. Hidden Identities
+1. Ally is secret spy
+2. Target is long-lost kin
+3. Villain is body double
+4. Patron is AI hologram
+5. Victim is criminal mastermind
+6. Mentor is actually traitor
+
+### 2. Technological Malfunction
+1. Ship computer gaining sentience
+2. Life support failing rapidly
+3. Navigation data was forged
+4. Stasis pods won't open
+5. Weapon safety locks engaged
+6. Communications signal is looped
+
+### 3. Shifted Stakes
+1. Treasure is biological weapon
+2. Location is sentient organism
+3. War is staged distraction
+4. MacGuffin is self-destruct key
+5. Rescue target refuses rescue
+6. Reward is counterfeit currency
+
+### 4. Environmental Peril
+1. Sun about to supernova
+2. Station orbit is decaying
+3. Invisible toxic gas leak
+4. Hull breach in progress
+5. Gravity generator reversing polarity
+6. Local flora rapidly mutating
+
+### 5. Factional Betrayal
+1. Peace treaty was ambush
+2. Employer filed "expendable" report
+3. Reinforcements join the enemy
+4. Local authorities are bribed
+5. Rebels are religious extremists
+6. Bounty was placed by ally
+
+### 6. Cosmic Revelations
+1. Ancient ruins are active
+2. Planet is giant egg
+3. Time dilation has passed
+4. Crew are actually clones
+5. Reality is digital simulation
+6. Aliens were humans all-along
+
+===== Ships =====
+
+### 1. Light Craft & Scouts
+1. Sleek Interceptor Fighter
+2. Stealthy Reconnaissance Drone
+3. Armoured Atmospheric Drop-Pod
+4. High-Speed Racing Pinnace
+5. Short-Range Utility Shuttle
+6. Single-Seat Courier Yacht
+
+### 2. Working Vessels
+1. Bulky Ore-Hauler Freighter
+2. Multi-Armed Salvage Tug
+3. Automated Fuel Tanker
+4. Clunky Deep-Space Trawler
+5. Modular Science Vessel
+6. Industrial Planetary Lander
+
+### 3. Capital Ships
+1. Heavy Orbital Destroyer
+2. Sprawling Carrier Flagship
+3. Fortress-Class Dreadnought
+4. Mobile Command Cruiser
+5. Long-Range Colony Ark
+6. Armoured Troop Transport
+
+### 4. Civilian & Luxury
+1. Gilded Merchant Clipper
+2. Cramped Commuter Transit
+3. Luxury Interstellar Liner
+4. Retro-Fitted Tramp Freighter
+5. Floating Hospital Ship
+6. Solar-Sail Pleasure Barge
+
+### 5. Ground & Surface Vehicles
+1. All-Terrain Rover
+2. Heavy Treaded Crawler
+3. High-Speed Hover Bike
+4. Armoured Personnel Carrier
+5. Submersible Deep-Sea Explorer
+6. Walk-Legged Survey Rig
+
+### 6. Bio-Mounts & Living Ships
+1. Genetically Engineered War-Beast
+2. Giant Hovering Ray
+3. Void-Hardened Space Whale
+4. Cybernetic Pack Hound
+5. Six-Legged Desert Strider
+6. Living Chitinous Scout-Ship
+
+===== Folk =====
+
+### 1. The Ancient Echoes
+1. Tall Ethereal Light-Beings
+2. Floating Geometric Obelisks
+3. Crystalline Hive Mind
+4. Silent Dust-Form Nomads
+5. Holographic Data Remnants
+6. Six-Armed Marble Giants
+
+### 2. The Bio-Engineered
+1. Chitinous Insectoid Workers
+2. Amphibious Cephalopod Scholars
+3. Avian High-G Gliders
+4. Photosynthetic Plant People
+5. Rubbery Multi-Eyed Brutes
+6. Parasitic Symbiotic Slimes
+
+### 3. The Synthetic Kin
+1. Sentient Gas-Cloud Intelligence
+2. Clockwork Brass Automatons
+3. Liquid Metal Shifters
+4. Logic-Driven Android Serfs
+5. Swarming Micro-Bot Colonies
+6. Virtual Ghost Uploads
+
+### 4. The Savage Fringe
+1. Furred Mammalian Raiders
+2. Cold-Blooded Reptilian Hunters
+3. Gritty Subterranean Burrowers
+4. Spiny Desert Scavengers
+5. Bioluminescent Deep-Sea Predators
+6. Leathery Winged Harpies
+
+### 5. The Exotic States
+1. Radioactive Energy Wraiths
+2. Living Silicon Golems
+3. Gaseous Tentacled Philosophers
+4. High-Pressure Magma Dwellers
+5. Frozen Ammonia Breathers
+6. Void-Walking Shadow Entities
+
+### 6. The Near-Human
+1. Pale Low-Gravity Belters
+2. Stout High-G Miners
+3. Blue-Skinned Aristocratic Elites
+4. Cyber-Enhanced Transhuman Tribes
+5. Feral Genetic Outcasts
+6. Aquatic Gilled Colonists
+
+===== Magic =====
+
+### 1. Offensive Arcana
+1. Searing Plasma Bolt
+2. Kinetic Force Slam
+3. Corrosive Acid Spray
+4. Chain Lightning Arc
+5. Vacuum Collapse Sphere
+6. Molecular Disruption Wave
+
+### 2. Defensive Wards
+1. Shimmering Energy Shield
+2. Reactive Kinetic Barrier
+3. Thermal Dampening Field
+4. Temporal Stasis Shell
+5. Holographic Decoy Veil
+6. Refractive Stealth Cloak
+
+### 3. Utility & Manipulation
+1. Zero-G Levitation
+2. Short-Range Warp Blink
+3. Matter Phase Shift
+4. Remote Object Manipulation
+5. Universal Speech Fluency
+6. Atmospheric Breath Bubble
+
+### 4. Curses & Afflictions
+1. Wasting Radiation Sickness
+2. Neural Feedback Loop
+3. Frozen Motor Functions
+4. Eternal Nightmare Visions
+5. Digital Virus Infection
+6. Gravity Anchor Weight
+
+### 5. Blessings & Boons
+1. Enhanced Reflex Surge
+2. Rapid Cellular Regeneration
+3. Infinite Lung Capacity
+4. Hardened Mental Fortress
+5. Probability Luck Shift
+6. Supernatural Sight Range
+
+### 6. Relics & Geas
+1. Soul-Binding Blood Contract
+2. Ancient Forbidden Codex
+3. Cursed Star-Metal Blade
+4. Sentient Totem Mask
+5. Unbreakable Vow Mark
+6. Sacred Sunstone Battery
+
+===== Planets =====
+
+### 1. Rocky Worlds
+1. Scorch-Marked Tidally-Locked Planet
+2. Desolate Iron-Rich Moon
+3. Volcanic Sulfur-Spewing Sphere
+4. Cavernous Crystalline Geode World
+5. Impact-Cratered Graveyard Planet
+6. Dense High-Gravity Pebble
+
+### 2. Garden & Life Worlds
+1. Bioluminescent Deep-Jungle Planet
+2. Infinite Turquoise Archipelago World
+3. Endless Golden Prairie Planet
+4. Toxic Spore-Cloud Rainforest
+5. Sentient Hive-Mind Ecosystem
+6. Shifting Red-Sand Oasis
+
+### 3. Gas & Ice Giants
+1. Violent Purple Super-Storm
+2. Frozen Methane Ice Giant
+3. Emerald Gas Trade Hub
+4. Shimmering Diamond-Rain World
+5. Ringed Cobalt Gas Sphere
+6. Crushing Gravity Fluid World
+
+### 4. Space Stations
+1. Spinning O'Neill Cylinder Colony
+2. Hollowed-Out Asteroid Fortress
+3. Luxury Spire Casino Hub
+4. Decaying Low-Orbit Junkyard
+5. Automated Solar-Siphon Array
+6. High-Security Prison Rock
+
+### 5. Nebulae & Anomalies
+1. Corrosive Crimson Dust Cloud
+2. Electric-Blue Ion Storm
+3. Ghostly Mirror-Reflecting Nebula
+4. Time-Dilating Gravity Well
+5. Ancient Star-Birthing Nursery
+6. Fading Supernova Remnant Shell
+
+### 6. Impossible Horizons
+1. Flat Disc-World Artifact
+2. Dysons-Swarm Solar Fragment
+3. Fragmented Shattered Planet Belt
+4. Reality-Warping Psychic Rift
+5. Abandoned Mechanical Clockwork World
+6. Infinite Liquid Ocean Sphere
+
+===== Vibes =====
+
+### 1. Visual Aesthetics
+1. Flickering Neon Signs
+2. Scuffed Industrial Paint
+3. Polished Chrome Surfaces
+4. Grimy Oil Stains
+5. Worn Leather Padding
+6. Intricate Tā Moko Engravings
+
+### 2. Sensory Atmosphere
+1. Recycled Oxygen Smell
+2. Low Hum of Engines
+3. Harsh Fluorescent Lighting
+4. Static-Heavy Radio Chatter
+5. Metallic Aftertaste in Air
+6. Constant Distant Vibrations
+
+### 3. Materials & Textures
+1. Corrugated Sheet Metal
+2. Transparent Reinforced Plastic
+3. Braided Copper Wiring
+4. Rough Synthetic Canvas
+5. Smooth Obsidian Glass
+6. Cold Dense Concrete
+
+### 4. Signs of Decay
+1. Patched Hull Plates
+2. Frayed Electrical Cables
+3. Rusted Support Beams
+4. Layered Graffiti Tags
+5. Cracked Viewport Screens
+6. Leaking Hydraulic Fluid
+
+### 5. High-Tech Details
+1. Floating Blue Holograms
+2. Glowing Fiber-Optic Bundles
+3. Rapid Sequential Beeping
+4. Whirring Cooling Fans
+5. Scrolling Green Code
+6. Magnetic Locking Thuds
+
+### 6. Small Living Touches
+1. Potted Synthetic Plants
+2. Hand-Drawn Nav-Charts
+3. String of Fairy-Lights
+4. Faded Family Photographs
+5. Lucky Brass Charms
+6. Half-Finished Protein Rations
+
+===== Plot =====
+
+### 1. The Call to Adventure
+1. [HERO] receives [URGENT-MESSAGE] regarding a [HIDDEN-THREAT].
+2. [SQUAD] is hired by [FACTION] to retrieve [OBJECT].
+3. [CHARACTER] discovers [ANCIENT-RELIC] inside a [DERELICT-SHIP].
+4. [PROTAGONIST] escapes [PRISON-STATION] during a [SUDDEN-RIOTS].
+5. [COLONIST] witnesses [ALIEN-INCURSION] at the [FRONTIER-OUTPOST].
+6. [MERCENARY] is blackmailed by [CRIME-BOSS] into [HEIST].
+
+### 2. Refusal and Threshold
+1. [HERO] attempts to ignore [MESSAGE] due to [PAST-TRAUMA].
+2. [PILOT] refuses [MISSION] until [VEHICLE] is sabotaged.
+3. [CHARACTER] seeks [MENTOR] at [REMOTE-LOCATION] for guidance.
+4. [SQUAD] crosses the [NEBULA-BORDER] into [UNMAPPED-SPACE].
+5. [PROTAGONIST] abandons [FORMER-LIFE] after [LOCATION] is destroyed.
+6. [HERO] accepts [BOND] with [UNLIKELY-ALLY] to survive.
+
+### 3. The Rising Conflict
+1. [SQUAD] fights off [FOE-MINIONS] while repairing [SPACESHIP].
+2. [CHARACTER] infiltrates [CORPORATE-VAULT] to find [SECRET-DATA].
+3. [HERO] navigates [ENVIRONMENTAL-HAZARD] to reach [PLANET-SURFACE].
+4. [FACTION] demands [LOYALTY-TEST] from [PROTAGONIST] at [STATION].
+5. [SQUAD] survives [AMBUSH] orchestrated by [RIVAL-GROUP].
+6. [CHARACTER] uses [TOOL] to bypass [AUTOMATED-DEFENSES].
+
+### 4. The Midpoint Twist
+1. [HERO] discovers [PATRON] is actually [SECRET-VILLAIN].
+2. [TRUSTED-ALLY] reveals they are a [HIDDEN-IDENTITY].
+3. [OBJECT] is revealed to be a [BIOLOGICAL-WEAPON].
+4. [SQUAD] finds that [LOCATION] is a [SENTIENT-ORGANISM].
+5. [CHARACTER] learns they are actually a [CLONE/ANDROID].
+6. [MISSION-GOAL] changes when [COSMIC-REVELATION] occurs.
+
+### 5. The Low Point
+1. [HERO] is captured and stripped of [KEY-ITEM].
+2. [MENTOR] is killed by [PRIMARY-FOE] at [BATTLE-SITE].
+3. [SPACESHIP] is crippled, leaving [SQUAD] stranded in [VOID].
+4. [FACTION] betrays [HERO], placing a [BOUNTY] on them.
+5. [CHARACTER] succumbs to [CURSE/AFFLICTION] during a [CRITICAL-MOMENT].
+6. [HOME-BASE] is razed by [ENFORCERS], killing [LOVED-ONE].
+
+### 6. The Climax and Resolution
+1. [HERO] confronts [VILLAIN] at the [HEART-OF-POWER].
+2. [SQUAD] triggers [SELF-DESTRUCT] to stop the [ALlEN-THREAT].
+3. [CHARACTER] sacrifices [KEY-ITEM] to save the [PLANET].
+4. [PROTAGONIST] defeats [PRIMARY-FOE] using [UNEXPECTED-POWER].
+5. [SQUAD] escapes [STATION] just as it [SUPERNOVAS/COLLAPSES].
+6. [HERO] achieves [GOAL/AMBITION], but loses their [FORMER-STATUS].
+
+

@@ -1,0 +1,657 @@
+====== Japanese ======
+
+Japanese Fantasy, Mythology and Folk Lore
+
+===== Roles =====
+
+### 1. The Martial Path
+1. Ronin swordsman
+2. Disgraced samurai
+3. Sohei warrior monk
+4. Shinobi infiltrator
+5. Matagi wilderness hunter
+6. Sumo wrestler
+
+### 2. The Spiritual Path
+1. Shinto priest
+2. Wandering miko
+3. Blind biwa hoshi
+4. Onmyoji diviner
+5. Ascetic yamabushi
+6. Exorcist monk
+
+### 3. The Shadow Path
+1. Yakuza enforcer
+2. Street urchin
+3. Professional gambler
+4. Poisoner-for-hire
+5. Master thief
+6. Smuggler captain
+
+### 4. The Folk Path
+1. Sake brewer
+2. Traveling merchant
+3. Village headman
+4. Humble woodcutter
+5. Silk weaver
+6. Master blacksmith
+
+### 5. The Artistic Path
+1. Kabuki actor
+2. Noh mask maker
+3. Geisha performer
+4. Calligraphy scholar
+5. Tea master
+6. Haiku poet
+
+### 6. The Supernatural Path
+1. Kitsune shapeshifter
+2. Cursed grave-robber
+3. Half-yokai outcast
+4. Spirit medium
+5. Demon-slayer initiate
+6. Haunted warrior
+
+===== Ties =====
+
+### 1. Blood and Family
+1. Disowned elder sibling
+2. Adopted orphan child
+3. Hidden royal lineage
+4. Vengeful twin brother
+5. Estranged clan patriarch
+6. Loyal distant cousin
+
+### 2. Duty and Service
+1. Sworn bodyguard oath
+2. Indebted village protector
+3. Master-apprentice pact
+4. Retired lord's messenger
+5. Temple servant duty
+6. Tax collector's assistant
+
+### 3. Conflict and Rivalry
+1. Childhood dojo rival
+2. Unfinished duel opponent
+3. Family blood feud
+4. Betrayed former partner
+5. Jealous suitor competition
+6. Political faction enemy
+
+### 4. Romance and Emotion
+1. Forbidden star-crossed lover
+2. Secret tea-house tryst
+3. Arranged marriage prospect
+4. Unrequited childhood crush
+5. Rescued damsel/knight debt
+6. Ghostly past spouse
+
+### 5. Crime and Greed
+1. Shared heist secret
+2. Blackmarket debt holder
+3. Underground syndicate contact
+4. Corrupt magistrate bribe
+5. Fugitive's silent accomplice
+6. Stolen heirloom possessor
+
+### 6. Mystic and Fate
+1. Shared prophetic dream
+2. Yokai's life-debt
+3. Cursed bloodline link
+4. Reincarnated soul companion
+5. Binding spirit contract
+6. Shrines-guardian's ward
+
+===== Needs =====
+
+### 1. Honor and Legacy
+1. Restore clan name
+2. Avenge fallen master
+3. Clear false accusation
+4. Achieve legendary mastery
+5. Protect ancestral shrine
+6. Secure honorable death
+
+### 2. Power and Status
+1. Seize provincial control
+2. Influence the Emperor
+3. Overthrow corrupt magistrate
+4. Command elite army
+5. Become guild leader
+6. Earn noble title
+
+### 3. Wealth and Prosperity
+1. Monopolise silk trade
+2. Pay off crushing debt
+3. Find lost treasure
+4. Fund village irrigation
+5. Establish merchant empire
+6. Buy family freedom
+
+### 4. Knowledge and Skill
+1. Learn forbidden jutsu
+2. Document every yokai
+3. Perfect ultimate sword-technique
+4. Translate ancient scrolls
+5. Master tea ceremony
+6. Discover immortality secret
+
+### 5. Spiritual and Mystic
+1. Break ancestral curse
+2. Reach enlightened state
+3. Exorcise powerful demon
+4. Find reincarnated lover
+5. Restore spiritual balance
+6. Appease angry kami
+
+### 6. Survival and Freedom
+1. Escape death sentence
+2. Find safe haven
+3. Hide secret identity
+4. End local famine
+5. Abandon violent past
+6. Survive winter season
+
+===== Things =====
+
+### 1. Weapons of War
+1. Chipped katana blade
+2. Masterwork yumi bow
+3. Heavy iron tetsubo
+4. Concealed tanto blade
+5. Naginata polearm
+6. Weighted kusarigama chain
+
+### 2. Tools of Trade
+1. Ornate tea whisk
+2. Sharp woodcarving chisel
+3. Weighted gambling dice
+4. Portable ink stone
+5. Sturdy bamboo pole
+6. Iron smithing hammer
+
+### 3. Sacred Artifacts
+1. Shinto kagura bell
+2. Blessed omamori charm
+3. Ancient bronze mirror
+4. Sealed sutra scroll
+5. Purifying salt pouch
+6. Fragmented magatama bead
+
+### 4. Gear and Travel
+1. Conical sedge hat
+2. Paper lantern frame
+3. Weathered leather sandals
+4. Waxed paper umbrella
+5. Lacquered bento box
+6. Hollow bamboo canteen
+
+### 5. Shadow Tools
+1. Multi-colored smoke bomb
+2. Iron climbing claws
+3. Slow-burning fuse cord
+4. Vial of hemlock
+5. Forged travel permit
+6. Skeleton key set
+
+### 6. Mystic MacGuffins
+1. Cursed noh mask
+2. Golden kitsune statue
+3. Blood-stained fan
+4. Ever-burning candle stub
+5. Map to Ryugu-jo
+6. Demon-trapping gourd
+
+===== Places =====
+
+### 1. Imperial and Noble
+1. High stone fortress
+2. Golden pavilion palace
+3. Secluded hunting lodge
+4. Fortified provincial gate
+5. Ornamental rock garden
+6. Lakeside summer villa
+
+### 2. Spiritual and Sacred
+1. Mountaintop Shinto shrine
+2. Silent cedar grove
+3. Cliffside Buddhist temple
+4. Crumbling roadside altar
+5. Hidden hot-spring bath
+6. Sacred waterfall basin
+
+### 3. Urban and Living
+1. Crowded market square
+2. Riverside tea house
+3. Dimly lit gambling-den
+4. Narrow geisha district
+5. Busy post-town inn
+6. Stinking fish market
+
+### 4. Rural and Wild
+1. Terraced rice paddy
+2. Mist-shrouded bamboo forest
+3. Isolated charcoal-burner's hut
+4. Wind-swept coastal cliff
+5. Deep limestone cavern
+6. Overgrown forest graveyard
+
+### 5. Shadow and Ruin
+1. Burned-out village remains
+2. Secret shinobi compound
+3. Bandit forest camp
+4. Abandoned silk mill
+5. Derelict coastal lighthouse
+6. Haunted battlefield mound
+
+### 6. Mystic and Otherworldly
+1. Gate to Underworld
+2. Spirited-away Fox-village
+3. Moon-reflecting pond
+4. Floating lotus isle
+5. Ancient dragon's reef
+6. Shifting shadow labyrinth
+
+===== Foes =====
+
+### 1. Military Threats
+1. Ashigaru spearman
+2. Mounted samurai archer
+3. Elite palace guard
+4. Mercenary crossbowman
+5. Heavy iron-clad infantry
+6. Fanatical banner-bearer
+
+### 2. Underworld Threats
+1. Tattooed yakuza thug
+2. Roof-running shinobi
+3. Street-gang brawler
+4. Hidden blowgun assassin
+5. Corrupt magistrate's henchman
+6. Trained attack hound
+
+### 3. Wild and Feral
+1. Scarred mountain bear
+2. Pack of wolves
+3. Giant forest spider
+4. Venomous pit viper
+5. Rabid wild boar
+6. Territorial macaque troop
+
+### 4. Lesser Yokai
+1. Mischievous kappa warrior
+2. Long-necked rokurokubi
+3. Fire-breathing bakeneko
+4. Tree-dwelling kodama
+5. Umbrella-shaped kasa-obake
+6. Wall-mimicking nurikabe
+
+### 5. Greater Monsters
+1. Massive red oni
+2. Beaked tengu swordsman
+3. Giant centipede horror
+4. Many-headed river serpent
+5. Bull-headed ushi-oni
+6. Skeletal gashadokuro giant
+
+### 6. The Restless Dead
+1. Armor-clad zombie soldier
+2. Vengeful drowning ghost
+3. Headless horseman spirit
+4. Shambling mud-corpse
+5. Possessed katana blade
+6. Cursed temple guardian
+
+===== Sides =====
+
+### 1. Imperial Authority
+1. Celestial Throne loyalists
+2. Rising Sun bureaucracy
+3. Northern Shogunate army
+4. Imperial court conspirators
+5. Grand Emerald Navy
+6. Provincial tax collectors
+
+### 2. Religious Orders
+1. Pure Land monks
+2. Five Peaks yamabushi
+3. Hidden Sun miko
+4. Iron Bell monastery
+5. Lotus Sutra sect
+6. Silent Shrine guardians
+
+### 3. Martial Clans
+1. Red Tiger clan
+2. Iron Crane dojo
+3. Shadowed Dragon syndicate
+4. White Lotus rebellion
+5. Mountain Wolf ronin
+6. Storm Hawk cavalry
+
+### 4. Merchant Guilds
+1. Golden Carp cartel
+2. Seven Seas traders
+3. Silk Road syndicate
+4. Iron Works union
+5. Sake Brewers' alliance
+6. Rice Exchange board
+
+### 5. Shadow Networks
+1. Black Spider clan
+2. Night Wind shinobi
+3. Broken Mask assassins
+4. Underworld gambling ring
+5. Silent Crow spies
+6. Poison Lily society
+
+### 6. Mythic Factions
+1. Kitsune fox-court
+2. Oni mountain kingdom
+3. Tengu sword-masters
+4. Deep Sea palace
+5. Forest Spirit council
+6. Dead King's legion
+
+===== Twists =====
+
+### 1. Hidden Identity
+1. Secret royal heir
+2. Disguised kitsune spy
+3. Long-lost sibling
+4. Masked enemy leader
+5. False monk charlatan
+6. Reincarnated ancient hero
+
+### 2. Betrayal and Allegiance
+1. Paid-off trusted ally
+2. Secret clan defector
+3. Double-agent shinobi
+4. Corrupt mentor figure
+5. Blackmailed village headman
+6. Lover-turned-assassin
+
+### 3. Spiritual Revelations
+1. Ancestor was villainous
+2. Shrine protects demon
+3. Prophecy was mistranslated
+4. Ritual requires sacrifice
+5. God is dying
+6. Curse is self-inflicted
+
+### 4. Environmental Shifts
+1. Village never existed
+2. Land is dreaming
+3. Bridge leads elsewhere
+4. Castle is alive
+5. Forest is illusion
+6. Mountain is hollow
+
+### 5. Object Complications
+1. Sword is cursed
+2. Relic is forgery
+3. Map leads home
+4. Tool is sentient
+5. MacGuffin is poison
+6. Key opens tomb
+
+### 6. External Interference
+1. Third-party ambush
+2. Sudden volcanic eruption
+3. Forbidden army arrives
+4. Yokai hunt starts
+5. Sudden plague outbreak
+6. Celestial eclipse begins
+
+===== Rides =====
+
+### 1. Land Mounts
+1. Hardy mountain pony
+2. Armoured war horse
+3. Swift desert camel
+4. Shaggy pack ox
+5. Giant forest stag
+6. Trained riding elk
+
+### 2. River Craft
+1. Flat-bottomed rice barge
+2. Narrow bamboo raft
+3. Swift messenger skiff
+4. Covered pleasure boat
+5. Heavy ferry platform
+6. Log-driver's dugout canoe
+
+### 3. Sea Vessels
+1. Multi-masted junk ship
+2. Iron-plated turtle ship
+3. Coastal fishing trawler
+4. Sleek pirate galley
+5. Grand imperial yacht
+6. Rugged whaling boat
+
+### 4. Human-Powered
+1. Lacquered noble palanquin
+2. Simple bamboo litter
+3. Two-wheeled rickshaw cart
+4. Heavy freight wagon
+5. Covered pilgrimage carriage
+6. Steerable festival float
+
+### 5. Shadow Transport
+1. Silent black skiff
+2. Hidden trapdoor tunnel
+3. Disguised merchant wagon
+4. Collapsible folding kite
+5. Submersible diving bell
+6. Fast-climbing pulley chair
+
+### 6. Mythic Steeds
+1. Flying paper crane
+2. Celestial cloud-chariot
+3. Giant sea turtle
+4. Fire-breathing kirin beast
+5. Spectral skeletal horse
+6. Massive winged eagle
+
+===== Folk =====
+
+### 1. High Society
+1. Imperial court noble
+2. Provincial daimyo lord
+3. High-ranking kuge scholar
+4. Retired regent advisor
+5. Crown prince heir
+6. Clan matriarch elder
+
+### 2. The Warrior Class
+1. Landed samurai knight
+2. Mounted horse archer
+3. Dojo sword master
+4. Castle town guardsman
+5. Frontier scout ranger
+6. Hereditary bannerman soldier
+
+### 3. Common Folk
+1. Rice paddy farmer
+2. Coastal village fisher
+3. Mountain charcoal burner
+4. Skilled town artisan
+5. Traveling spice merchant
+6. Humble servant laborer
+
+### 4. Outcasts and Hinin
+1. Wandering ronin drifter
+2. Itinerant street performer
+3. Corpse-handling undertaker
+4. Fugitive mountain bandit
+5. Beggar king leader
+6. Disgraced temple exile
+
+### 5. Spiritual Beings
+1. Pure-blood kitsune fox
+2. Mountain-dwelling tengu
+3. River-born kappa youth
+4. Half-oni wild-man
+5. Serpent-blooded human
+6. Crane-spirit maiden
+
+### 6. Foreigners and Outsiders
+1. Distant islander sailor
+2. Northern tundra nomad
+3. Southern sea barbarian
+4. Western desert monk
+5. Shipwrecked foreign explorer
+6. High-mountain hermit tribe
+
+===== Magic =====
+
+### 1. Elemental Arts
+1. Dancing fox-fire orb
+2. Sudden gale blast
+3. Earth-binding mud grasp
+4. Piercing frost needle
+5. Rushing river wave
+6. Living lightning spark
+
+### 2. Spiritual Wards
+1. Evil-averting salt circle
+2. Demon-binding paper seal
+3. Ghost-repelling iron bell
+4. Purity-restoring water rite
+5. Ancestral protection aura
+6. Sacred mirror deflection
+
+### 3. Dark Curses
+1. Wasting bone rot
+2. Eternal nightmare sleep
+3. Uncontrollable weeping fit
+4. Sight-stealing shadow veil
+5. Incurable unlucky streak
+6. Animal-transformation hex
+
+### 4. Divine Blessings
+1. Sure-strike arrow flight
+2. Untiring traveler's stride
+3. Bountiful harvest touch
+4. Poison-cleansing breath
+5. Iron-skin defensive prayer
+6. Calm-mind meditation focus
+
+### 5. Binding Geas
+1. Silence-vow blood oath
+2. Forbidden-door entry ban
+3. Truth-telling silver tongue
+4. Master-protection life link
+5. Seven-day death timer
+6. Item-retrieval holy quest
+
+### 6. Relic Powers
+1. Spirit-cutting blade edge
+2. Truth-revealing crystal lens
+3. Weather-controlling silk fan
+4. Invisibility-granting straw cloak
+5. Memory-stealing ink brush
+6. Time-slowing sand clock
+
+===== Vibes =====
+
+### 1. Natural Materials
+1. Weathered cedar planks
+2. Woven bamboo lattice
+3. Rough river stones
+4. Bleached handmade paper
+5. Polished dark hardwood
+6. Dried rice straw
+
+### 2. Textile and Fabric
+1. Indigo-dyed hemp cloth
+2. Heavily embroidered silk
+3. Patchwork peasant rags
+4. Waxed paper rain-cloak
+5. Thick braided cord
+6. Stiff lacquered leather
+
+### 3. Sensory Details
+1. Bitter green tea
+2. Pungent cedar incense
+3. Distant temple bell
+4. Damp forest moss
+5. Acrid charcoal smoke
+6. Ripe persimmon scent
+
+### 4. Visual Motifs
+1. Falling cherry blossoms
+2. Jagged lightning bolts
+3. Crashing ocean waves
+4. Coiling dragon smoke
+5. Perfect crimson sun
+6. Spilled black ink
+
+### 5. Decay and Age
+1. Moss-covered stone lantern
+2. Rusted iron hinges
+3. Faded vermilion paint
+4. Cracked ceramic glaze
+5. Termite-eaten wood beams
+6. Dust-choked silk curtains
+
+### 6. Seasonal Moods
+1. Sweltering cicada buzz
+2. Howling winter wind
+3. Gentle spring mist
+4. Golden autumn leaves
+5. Driving monsoon rain
+6. Silent morning frost
+
+===== Plot =====
+
+### 1. The Call to Action
+1. [HERO] receives [OBJECT] from [SPIRIT]
+2. [VILLAGE] is attacked by [MONSTER]
+3. [MASTER] is murdered by [FACTION]
+4. [RIVAL] challenges [HERO] to [DUEL]
+5. [LORD] commands [HERO] to [LOCATION]
+6. [HERO] discovers [SECRET] about [BLOODLINE]
+
+### 2. The Journey Begins
+1. [HERO] hires [GUIDE] at [LOCATION]
+2. [HERO] survives [AMBUSH] by [FOE]
+3. [ALLY] joins [HERO] seeking [AMBITION]
+4. [HERO] crosses [LOCATION] using [VEHICLE]
+5. [SPIRIT] grants [BLESSING] to [HERO]
+6. [HERO] loses [OBJECT] to [THIEF]
+
+### 3. The Shadows Deepen
+1. [FOE] kidnaps [BOND] to [LOCATION]
+2. [HERO] is cursed by [YOKAI]
+3. [FACTION] demands [HERO] commit [CRIME]
+4. [HERO] discovers [LOCATION] is [TWIST]
+5. [ALLY] reveals [AMBITION] conflicts with [HERO]
+6. [HERO] must infiltrate [LOCATION] using [GEAR]
+
+### 4. The Turning Point
+1. [ALLY] is revealed as [TWIST]
+2. [HERO] breaks [GEAS] to save [BOND]
+3. [OBJECT] is destroyed by [FOE]
+4. [HERO] masters [MAGIC] at [LOCATION]
+5. [RIVAL] offers [TRUCE] against [FOE]
+6. [HERO] sacrifices [BOND] for [AMBITION]
+
+### 5. The Final Confrontation
+1. [HERO] duels [FOE] at [LOCATION]
+2. [HERO] uses [MAGIC] to banish [MONSTER]
+3. [FACTION] besieges [HERO] at [STRONGHOLD]
+4. [HERO] must choose between [AMBITION] and [BOND]
+5. [SPIRIT] intervenes to judge [HERO]
+6. [HERO] unleashes [OBJECT] to end [CURSE]
+
+### 6. The Aftermath
+1. [HERO] restores [HONOR] to [FACTION]
+2. [HERO] becomes [ROLE] of [LOCATION]
+3. [BOND] is mourned at [LOCATION]
+4. [HERO] leaves [OBJECT] at [SHRINE]
+5. [LOCATION] is transformed by [BLESSING]
+6. [HERO] wanders into [WILDERNESS] alone
+
+
+
+

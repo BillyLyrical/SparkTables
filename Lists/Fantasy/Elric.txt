@@ -1,0 +1,653 @@
+====== Elric ======
+
+The Elric of Melniboné saga by Michael Moorcock
+
+===== Roles =====
+
+### 1. Warriors & Fighters
+1. Doomed Swordsman
+2. Barbarian Reaver
+3. Black Knight
+4. Bloodthirsty Berserker
+5. Fallen Champion
+6. Mercenary Sellsword
+
+### 2. Sorcerers & Mystics
+1. Demon-Binding Sorcerer
+2. Heretical Witch
+3. Mad Prophet
+4. Necromantic Priest
+5. Chaos Cultist
+6. Soul-Drinking Mage
+
+### 3. Rogues & Outcasts
+1. Cursed Thief
+2. Pirate Exile
+3. Assassin of the Old Ways
+4. Wretched Deserter
+5. Smuggler with a Secret
+6. Betrayed Spymaster
+
+### 4. Nobles & Rulers
+1. Decadent Emperor
+2. Tyrannical Overlord
+3. Exiled Prince(ss)
+4. Scheming Vizier
+5. Broken Warlord
+6. Aristocratic Vampire
+
+### 5. Monsters & Cursed Beings
+1. Shapeshifting Horror
+2. Demon in Human Form
+3. Undying Revenant
+4. Mutated Abomination
+5. Eldritch Spawn
+6. Possessed Husk
+
+### 6. Outsiders & Wanderers
+1. Wandering Sellsword
+2. Doomed Seeker
+3. Eternal Wanderer
+4. Lost Scholar
+5. Heretic Pilgrim
+6. Dimension-Hopping Exile
+
+===== Ties =====
+
+### 1. Blood Ties
+1. Doomed Twin (shared soul, opposing fate)
+2. Traitorous Sibling (heir to your throne, thief of your legacy)
+3. Ghost of a Parent (haunts your choices)
+4. Dynastic Rival (cousin who covets your birthright)
+5. Exiled Kin (cast out, but bound by blood-oaths)
+6. Prophecy’s Child (destined to surpass or destroy you)
+
+### 2. Bonds of War & Battle
+1. Brother-in-Arms (saved your life, but resents you for it)
+2. Honorable Enemy (fights you with respect, dies with a curse)
+3. Mercenary Turned Ally (loyal only until the gold runs out)
+4. Fallen Comrade’s Ghost (demands vengeance or remembrance)
+5. Rival Duelist (obsessed with proving their superiority)
+6. War-Criminal Ally (you hate their methods, need their brutality)
+
+### 3. Love & Obsession
+1. Doomed Lover (destined to die by your hand or curse)
+2. Witch-Queen’s Affection (a gift more dangerous than hate)
+3. Possessive Muse (inspires your art, demands your soul)
+4. Betrayed Paramour (once adored you, now plots revenge)
+5. Chained Demon Spouse (bound by ritual, not choice)
+6. The One Who Got Away (their absence is your torment)
+
+### 4. Sorcerous Pacts
+1. Demon’s Bargain (your soul for power—terms unclear)
+2. Apprentice’s Oath (they hunger for your knowledge—and your doom)
+3. Ancient Rival Mage (centuries of grudges, neither can die)
+4. Bound Elemental (serves you, but whispers rebellion)
+5. God’s Unwilling Champion (chosen against your will)
+6. The Forgotten Pact (a debt comes due at the worst time)
+
+### 5. Servitude & Slavery
+1. Loyal Bodyguard (would die for you—but questions your worth)
+2. Enslaved Beastman (hates you, obeys out of cursed magic)
+3. Spy in Your Court (plays loyal, sells secrets)
+4. The Debt-Bound Assassin (kills for you until their price is paid)
+5. Ghostly Retainer (served your bloodline for centuries)
+6. The Regretful Torturer (hates their craft, excels at it)
+
+### 6. Cosmic & Existential Bonds
+1. Eternal Adversary (reborn each age to oppose you)
+2. The God Who Hates You (your existence offends them)
+3. Parallel Self (alternate version of you, hunting you)
+4. The Sword’s Will (sentient blade with its own desires)
+5. The Land’s Curse (the earth itself rejects you)
+6. Fate’s Plaything (the universe bends to make you suffer)
+
+===== Needs =====
+
+### 1. Power & Dominion
+1. Claim the Ruby Throne of Melniboné
+2. Wield Stormbringer to its full, cursed potential
+3. Command legions of demons and elementals
+4. Reclaim Melniboné’s lost imperial glory
+5. Destroy all rival sorcerer-kings
+6. Become an unchallenged god-emperor
+
+### 2. Survival & Necessity
+1. Sustain life through stolen souls (Stormbringer’s curse)
+2. Resist the manipulations of Chaos Lords
+3. Escape the doom foretold by prophecy
+4. Find a cure for his albinism’s weaknesses
+5. Avoid assassination by Melnibonéan rivals
+6. Balance dependence on drugs/elixirs
+
+### 3. Knowledge & Secrets
+1. Uncover the deepest secrets of the Young Kingdoms
+2. Decipher the true nature of the Cosmic Balance
+3. Learn forbidden Melnibonéan sorceries
+4. Discover Arioch’s true intentions
+5. Master control over the Pan Tangian cults
+6. Obtain the Black Sword’s full history
+
+### 4. Revenge & Retribution
+1. Punish those who betrayed Melniboné
+2. Destroy the nobles who scorned him
+3. Hunt down Yyrkoon’s remaining allies
+4. Make the Lords of Chaos pay for their deceit
+5. Avenge fallen comrades (e.g., Moonglum)
+6. Bring ruin to the ungrateful Young Kingdoms
+
+### 5. Existential & Philosophical
+1. Defy his role as the Eternal Champion
+2. Seek meaning beyond fate’s cruel design
+3. Escape the cycle of tragedy and rebirth
+4. Reconcile his morality with his atrocities
+5. Find a purpose beyond destruction
+6. Decide whether Melniboné deserves salvation
+
+### 6. Allies & Relationships
+1. Protect Cymoril (before her demise)
+2. Maintain his uneasy alliance with Moonglum
+3. Resist Arioch’s corrupting influence
+4. Forge temporary pacts with Lawful forces
+5. Manipulate lesser sorcerers for his ends
+6. Decide if love is a weakness or strength
+
+===== Things =====
+
+### 1. Cursed & Legendary Weapons
+1. Black Blade of Doom (sentient, soul-drinking sword)
+2. Serpentine Whip of the Pit (venomous, alive)
+3. Horn of Chaos (summons a demonic horde)
+4. Dagger of Forgotten Screams (steals memories)
+5. Flail of the Broken God (shatters magic)
+6. Bow of the Phantom Hunt (arrows never miss, but demand a price)
+
+### 2. Arcane Artifacts & Relics
+1. The Obsidian Grimoire (binds demons, burns the reader’s flesh)
+2. Melnibonéan Dreamstone (gateway to lost realms)
+3. The Clockwork Heart (keeps a dead king alive)
+4. Brazier of Eternal Embers (scrys into other worlds)
+5. The Shattered Mask (wearing it reveals hidden truths—and madness)
+6. The Cipher of the Old Ones (deciphers cosmic secrets, if you survive)
+
+### 3. Treasures & Decadent Luxuries
+1. The Ruby Throne’s Last Gem (holds the soul of an emperor)
+2. Golden Lotus of Xanyaw (blooms in blood)
+3. Ivory Dice of Fate (roll them to alter destiny—once)
+4. The Wine of the Damned (grants visions of the past, at a cost)
+5. The Black Pearl of Dhoz-Kam (whispers lies)
+6. The Mirror of a Thousand Sighs (shows what you’ve lost)
+
+### 4. Tools of Sorcery & War
+1. The Witch-Queen’s Cauldron (brews poisons and elixirs)
+2. Bone Keys of the Labyrinth (open doors between worlds)
+3. The Scalpel of the Fleshcrafter (reshapes bodies, warps minds)
+4. The Siege-Staff of Imrryr (summons spectral dragons)
+5. The Chains of the Bound Demon (enslave, but corrode the wielder)
+6. The Ashen Compass (points toward doom)
+
+### 5. MacGuffins of Cosmic Power
+1. The Crown of Kings (grants rule over ruins)
+2. The Last Egg of the Phoenix (hatches only in fire)
+3. The Eye of Arioch (sees through time, but is watching you)
+4. The Book of the Black Sun (forbidden apocalypse text)
+5. The Dagger of Balance (kills gods—but which side wields it?)
+6. The Hollow Crown (worn by the ruler of a dead empire)
+
+### 6. Haunting & Mysterious Props
+1. The Puppet of the Fallen Lord (moves on its own)
+2. The Skull-Goblet of Yyrkoon (drink from it, hear his laughter)
+3. The Tapestry of Screaming Silk (depicts your fate)
+4. The Iron Rose (never wilts, pricks with cursed thorns)
+5. The Bell of Lost Hours (tolls for time stolen)
+6. The Lantern of the Drowned (lights the way to shipwrecks)
+
+===== Places =====
+
+### 1. Melnibonéan Strongholds
+1. The Ruby Throne (Imrryr) – Heart of the Dragon Isle’s decadent empire
+2. The Dreaming City – Ruined capital, haunted by past atrocities
+3. The Tower of Dharzi – Ancient sorcerous spire, now crumbling
+4. The Pits of Myyrrhn – Where slaves and monsters are bred
+5. The Maze of Xanyaw – A shifting labyrinth of forgotten horrors
+6. The Obsidian Palaces – Black-glass fortresses of Melnibonéan nobles
+
+### 2. Chaos & Sorcery
+1. Arioch’s Black Cathedral – A shifting nightmare-chapel in the Chaos realms
+2. The Fortress of Four – Demonic stronghold where four Chaos Lords meet
+3. The Caverns of Pan Tang – Isle of warlocks and dark rituals
+4. The Howling Tower – A spire that screams with trapped souls
+5. The Shade Gate – Portal to the Realm of Shadows
+6. The Womb of Chaos – Where the Lords of Entropy whisper
+
+### 3. Law & Resistance
+1. The White Temple of Law – Sanctuary of the Balance’s servants
+2. Tanelorn (The Eternal City) – Haven beyond time and strife
+3. The Silver Citadel – Bastion of Order, hidden in the Young Kingdoms
+4. The Grove of the Just – A sacred place where Law’s champions rest
+5. The Crystal Spires of Myrrhyn – Ancient ruins aligned with Order
+6. The Shield-Wall of Uroch – Last defense against Chaos incursions
+
+### 4. The Young Kingdoms
+1. Karlaak, City of the Jade Towers – Peaceful, yet doomed
+2. Dhoz-Kam’s Slaughterhouse – A cursed battlefield where blood never dries
+3. The Sighing Desert – Endless wastes hiding lost sorceries
+4. Nadsokor, the City of Beggars – A festering den of thieves and mutants
+5. The Weeping Cliffs of Ilmiora – Where exiled sorcerers dwell
+6. The Black Anvil (Jhakor) – A forge-city of mercenaries
+
+### 5. Otherworldly & Dream Realms
+1. The Vanishing Tower (Castle Kaneloon) – A fortress between worlds
+2. The Ship Which Sails the Void – A ghostly vessel traversing dimensions
+3. The Vale of Xanyaw – A dreamland where past and future blur
+4. The Moonbeam Roads – Paths walked by gods and madmen
+5. The Garden of Madness – Where reality rots into Chaos
+6. The Last Inn (at World’s End) – A tavern for doomed travelers
+
+### 6. Battlegrounds & Cursed Sites
+1. The Plain of Bones – Where Elric’s wars leave mountains of corpses
+2. The Burning Sea – Waters set aflame by sorcery
+3. The Pit of the Black Sun – A sinkhole to forgotten hells
+4. The Bridge of Seven Sorrows – A cursed crossing where ghosts duel
+5. The Crumbling Coliseum of Dhakos – Arena of forgotten gladiators
+6. The Silent Marshes of Eshmir – Where the dead rise as puppets
+
+===== Foes =====
+
+### 1. Human(oid) Warriors
+1. Melnibonéan Dragon Knight
+2. Chaos-Mutated Reaver
+3. Black Armor Mercenary
+4. Drug-Frenzied Pit Fighter
+5. Cursed Legionnaire
+6. Savage Beastmaster
+
+### 2. Sorcerous & Cursed Foes
+1. Blood-Drinking Sorcerer
+2. Possessed Acolyte
+3. Golem of Ancient Sorcery
+4. Husk of a Forgotten Mage
+5. Chainbound Demonhost
+6. Wailing Ghost Knight
+
+### 3. Monstrous Beasts & Mutants
+1. Chaos-Spawned Warhound
+2. Giant Venomous Serpent
+3. Winged Soulreaver Bat
+4. Mutated Jagged-Tusked Boar
+5. Armored Scorpion Horror
+6. Many-Eyed Stalker
+
+### 4. Undead & Necrotic Horrors
+1. Skeletal Boneguard
+2. Rotting Plague Zombie
+3. Mournful Wraithblade
+4. Hollow-Eyed Ghoul King
+5. Revenant of a Fallen Hero
+6. Cursed Mummy Lord
+
+### 5. Demonic & Extraplanar
+1. Horned Bloodletter Fiend
+2. Slithering Shadow-Demon
+3. Burning Eye of Chaos
+4. Jagged-Clawed Soulflayer
+5. Iron-Skinned Pit Demon
+6. Whispering Temptor
+
+### 6. Eldritch & Alien Terrors
+1. Tentacled Void Spawn
+2. Many-Mouthed Abomination
+3. Glass-Limbed Stalker
+4. Living Runeblade Horror
+5. Faceless Dimensional Drifter
+6. Flesh-Warping Chaos Beast
+
+===== Sides =====
+
+### 1. The Melnibonéan Legacy
+1. The Ruby Throne Loyalists – Elric’s dwindling supporters in Imrryr
+2. Yyrkoon’s Remnant – Exiled nobles plotting to restore pure Melniboné
+3. The Dreaming City’s Ghosts – Phantom aristocracy haunting the ruins
+4. The Dragon Cults – Secret orders preserving ancient pacts
+5. The Reaver Fleets – Pirate-kings looting in Melniboné’s name
+6. The Black Sword Brotherhood – Warriors who seek Stormbringer’s power
+
+### 2. The Young Kingdoms’ Factions
+1. Karlaak’s Jade Alliance – Pacifist city-states resisting Chaos
+2. Pan Tang’s Theocracy – Human zealots outdoing Melniboné’s cruelty
+3. Nadsokor’s Beggar Court – A festering hive of thieves and mutants
+4. The Purple Towns’ Pirate Lords – Neutral profiteers selling to all sides
+5. Eshmir’s Ice Tribes – Barbarians with frost-wielding shamans
+6. Dhoz-Kam’s War Leagues – Mercenary armies for hire
+
+### 3. Forces of Chaos
+1. Arioch’s Silverhand Slayers – Elite warriors blessed/cursed by the Duke of Hell
+2. Xiombarg’s Brides – A coven of reality-warping sorceresses
+3. The Beast Legions of Kakatal – Shapeshifting hordes
+4. The Howling Cult – Madmen who summon Chaos storms
+5. The Blackened Ones – Mortals fused with demon flesh
+6. The Laughing Fiends – Chaos tricksters who weaponize irony
+
+### 4. Servants of Law
+1. The White Council – Mystics preserving the Cosmic Balance
+2. Tanelorn’s Guardians – Warriors who remember all past ages
+3. The Moonbeam Knights – Celestial warriors bound to duty
+4. The Silent Judges – Hooded enforcers of absolute order
+5. The Argent Blade Sect – Assassins who kill to prevent Chaos
+6. The Clockwork Priests – Zealots who seek to fix free will
+
+### 5. Outsiders & Outcasts
+1. The Nihrain Exiles – Time-lost wanderers with future knowledge
+2. The Pukwadji Free Company – Mischievous spirits turned mercenaries
+3. The Ghayar Stone-Seers – Elementalists hiding in mountains
+4. The Dharzi Survivors – Last descendants of a pre-Melnibonéan race
+5. The Grey Fleet – Ghost ships crewed by dead sailors
+6. The Unaligned Sorcerers – Power-hungry loners playing all sides
+
+### 6. Cosmic Wildcards
+1. The Eternal Champion’s Echoes – Past/future incarnations meddling
+2. The Star Vampires – Entities feeding on dimensional breaches
+3. The Balance’s Arbiters – Neutral enigmas enforcing equilibrium
+4. The Laughing Mask Cult – Who worship the idea of futility
+5. The Godless Legion – Warriors who murder deities for sport
+6. The Ship Which Sails the Void – A sentient vessel with its own agenda
+
+===== Twists =====
+
+### 1. Power Shifts & Betrayals
+1. The Ruby Throne Cracks – Melniboné’s imperial seat shatters, revealing a darker power beneath
+2. Arioch’s Favor Shifts – Your patron Chaos Lord abandons you mid-ritual
+3. The Black Sword Chooses a New Wielder – Stormbringer leaps to another’s hand
+4. The Last Dragon Awakens – And it hates Melnibonéans
+5. A Forgotten Heir Appears – With better claim to your title/loyalties
+6. Your Greatest Ally Reveals They Serve the Balance – And you’re their next target
+
+### 2. Cosmic Interventions
+1. The Cosmic Balance Tips Audibly – Reality groans; all magic falters
+2. A Moonbeam Road Opens Beneath You – Depositing you in another Champion’s era
+3. The White Lords Demand a Sacrifice – And name you as the offering
+4. A Forgotten God Wakes – And mistakes you for its murderer
+5. Your Soul is Temporarily Erased – Only Stormbringer remembers you
+6. The Multiverse Thins – You see all your past/future lives at once
+
+### 3. Curses & Geases Unleashed
+1. Stormbringer’s Hunger Turns on You – It now feeds on your soul slowly
+2. A Victim’s Dying Curse Takes Hold – Your shadow now attacks you
+3. You Inherit Yyrkoon’s Madness – Hear his laughter in your skull
+4. The Albino’s Weakness Intensifies – Sunlight now burns your flesh
+5. A Rival Casts the “Doom of Kings” – Your every decision brings ruin
+6. Your True Name is Shouted into Chaos – Now every demon knows it
+
+### 4. Warfare & Upheaval
+1. Imrryr’s Defenses Fail – The Young Kingdoms invade the Dreaming City
+2. Pan Tang’s Fleet Appears – Led by a clone of you
+3. Melnibonéan Rebels Rise – Slaves wield sorcery against nobles
+4. The Seas Turn to Blood – All ships founder except one cursed vessel
+5. A Mercenary Company Defects – Taking your war plans with them
+6. The Plains of Bones Stir – Every corpse you’ve made rises
+
+### 5. Personal Tragedies
+1. Cymoril’s Ghost Returns – And blames you for her fate
+2. Moonglum Vanishes – Only his sword remains, whispering
+3. Your Drug Reserve is Poisoned – With something worse than withdrawal
+4. A Lover is Revealed as a Chaos Spy – But claims genuine affection
+5. Your Greatest Victory is Erased – No one remembers it but you
+6. You Outlive Your Legend – Everyone believes you’re an impostor
+
+### 6. Reality Unravels
+1. Tanelorn Rejects You – The gates slam shut as you approach
+2. The Black Sword Speaks in Your Voice – And says what you secretly fear
+3. Time Loops Locally – You relive the same battle endlessly
+4. Your Reflection Steps Out – And seeks to replace you
+5. All Metal Turns to Blood – Weapons, armor, even crowns
+6. The Stars Go Out One by One – And each extinguishing grants a vision
+
+===== Ships =====
+
+### 1. Melnibonéan Conveyances
+1. Dragon Galleys - Ebony warships with flame cannons & living figureheads
+2. Dream Chariots - Psychic vehicles pulled by enslaved nightmare steeds
+3. The Obsidian Palanquin - Floating throne-platform for Dragon Princes
+4. Horned War Barges - Spiked river vessels for slave raids
+5. The Emperor's Phantom Gondola - Ghostly craft that sails on mist
+6. Basalt Steeds - Animated stone horses for noble riders
+
+### 2. Chaos-Warped Mounts
+1. The Hounds of Haaashastaak - Six-legged Chaos warhounds
+2. Xiombarg's Screaming Steed - A horse with a human face that wails
+3. The Living Chariot - A bone vehicle fused with screaming souls
+4. The Flayed Wing - Bat-like creature with exposed musculature
+5. The Many-Mawed Crawler - Giant centipede with human mouths
+6. The Boiling Stallion - A horse made of molten flesh
+
+### 3. Ships of the Young Kingdoms
+1. The Purple Towns' War Dhows - Fast pirate ships with crimson sails
+2. Karlaak's Jade Skiffs - Peaceful but magically reinforced vessels
+3. Nadsokor's Plague Barge - Floating slum spreading pestilence
+4. The Black Anvil's Ironclad - First crude armored warship
+5. Eshmir's Ice Cutters - Reinforced hulls for northern seas
+6. The Sighing Desert's Sand Ships - Wind-powered land vessels
+
+### 4. Otherworldly Transports
+1. The Ship Which Sails the Void - Ghostly interdimensional vessel
+2. The Moonbeam Chariot - Silver vehicle traveling dream roads
+3. Arioch's Bone Frigate - Floating cathedral of screaming skulls
+4. The Vanishing Barge - Appears only at certain tides
+5. The Laughing Coach - Haunted carriage with no driver
+6. The Storm Bull's Chariot - Drawn by lightning elementals
+
+### 5. Legendary Mounts
+1. The Last Melnibonéan Dragon - Only surviving fire-drake
+2. The Silver Stallion of Law - Appears to champions in need
+3. The Beast of Dhoz-Kam - Cursed warhorse that drinks blood
+4. The Pukwadji's Shadow Mare - Can ride through walls
+5. The Glass Spider of Xanyaw - Crystal steed for sorcerers
+6. The Black Unicorn - Omen of death when seen
+
+### 6. Cursed & Doomed Vehicles
+1. The Bleeding Ship - Leaks blood instead of water
+2. Yyrkoon's Funeral Chariot - Carries only the dead
+3. The Chain-Horse - Skeletal mount dragging its own entrails
+4. The Drowning Barge - Sinks daily only to resurface
+5. The Screaming Wheel - Rolling torture device
+6. Stormbringer's Shadow - A darkness that follows like a steed
+
+===== Folk =====
+
+### 1. The Melnibonéan Hierarchy
+1. The Ruby Throne (Emperor/Imperator) – The last of the bloodline (Elric, Yyrkoon)
+2. Dragon Princes/Nobles – Decadent, cruel aristocrats of Imrryr
+3. Sorcerer-Priests of Melniboné – Keepers of ancient, sadistic magic
+4. Dragon Knights – Elite warriors bound to dragon steeds
+5. Slave-Masters – Overseers of captive races and laborers
+6. Pleasure Artists – Courtesans, dream-weavers, and torturers
+
+### 2. The Young Kingdoms’ Peoples
+1. Free City Merchants – Pragmatic traders (e.g., Karlaak’s jade lords)
+2. Mercenary Companies – Sellswords like the Crimson Guard
+3. Barbarian Clans (Vilmir, Eshmir) – Fierce but superstitious tribes
+4. Peasant Revolts – Desperate rebels against Melnibonéan remnants
+5. Pirate Lords of the Purple Towns – Raiders and opportunists
+6. Heretic Cults – Those who worship fallen gods or Chaos
+
+### 3. Servants of Chaos
+1. The Dukes of Hell (Arioch, Xiombarg, etc.) – Chaos Lords who toy with mortals
+2. Pan Tangian Sorcerers – Human zealots of Chaos, rivaling Melniboné
+3. Chaos-Born Mutants – Warped creatures from the Realm of Madness
+4. Demon Brides – Half-human, half-fiendish concubines
+5. The Beast Lords – Shape-shifting warlords of Chaos
+6. Cultists of the Black Sword – Stormbringer’s unwitting worshippers
+
+### 4. Agents of Law & Balance
+1. White Lords (Servants of Law) – Mystics who oppose Chaos
+2. Tanelorn’s Exiles – Those who seek refuge beyond strife
+3. Scholar-Monks of Phum – Keepers of the Cosmic Balance’s secrets
+4. The Silverhand Order – Warriors sworn to resist Chaos
+5. Ghostly Champions – Fallen heroes bound to Law’s cause
+6. The Starfarers – Mysterious beings from beyond the Multiverse
+
+### 5. Subjugated & Forgotten Races
+1. Slaves of Melniboné – Broken peoples from conquered lands
+2. The Ghayar (Stone-Watchers) – Ancient, crumbling elemental beings
+3. The Pukwadji – Mischievous, dying spirits of the Young Kingdoms
+4. The Fishfolk of the Weeping Ocean – Mutated deep-dwellers
+5. The Crawling Ones – Insectoid hive-minds in ruins
+6. The Last Dharijim – A near-extinct race of scholar-warriors
+
+### 6. Outsiders & Wanderers
+1. Eternal Champions – Doomed incarnations like Erekosë, Corum
+2. The Grey Seers – Prophets who walk between worlds
+3. The Black Jesters – Mad wanderers who mock fate
+4. The Moon-Beast Hybrids – Alien horrors from beyond
+5. The Drug-Addled Visionaries – Those who see too much
+6. The Forgotten Mercenaries – Sellswords with no allegiances
+
+===== Magic =====
+
+### 1. Melnibonéan Sorcery
+1. Dragon Summoning – Calling and binding the ancient wyrms of Imrryr
+2. Dream Thievery – Stealing memories or sanity through enchanted dreams
+3. The Black Bands of Vasso – Unbreakable bonds of dark energy
+4. Bloodfire Invocation – Spells fueled by sacrificial blood
+5. The Sixteen Words of Dominance – Commands that enslave minds
+6. The Doom of Kings – A curse that ensures dynasties fall
+
+### 2. Chaos Magic
+1. Arioch’s Gift – Temporary godlike power at a terrible price
+2. The Howling of the Hounds – Summoning Chaos war-beasts
+3. Flesh Sculpting – Warping bodies into monstrous forms
+4. The Screaming Mirror – A portal that devours souls
+5. The Boon of Xiombarg – Granting immortality as a sentient statue
+6. The Rune of Entropy – Accelerating decay in all things
+
+### 3. Lawful Magic
+1. The White Shield – A barrier that repels Chaos
+2. The Oath of Balance – A geas that compels fairness
+3. The Silver Chains – Binding spells that imprison demons
+4. The Quieting – A spell that pacifies violence
+5. The Lawbringer’s Gaze – Revealing hidden truths
+6. The Final Word – A command that banishes Chaos entities
+
+### 4. Necromantic & Soul Magic
+1. Stormbringer’s Hunger – The sword’s curse to devour souls
+2. The Whispering Dead – Communing with slain ancestors
+3. The Black Resurrection – Returning a corpse to life (but soulless)
+4. The Pact of the Damned – Trading souls for power
+5. The Lich’s Bargain – Escaping death by becoming undead
+6. The Wailing Dirge – A song that kills all who hear it
+
+### 5. Elemental & Eldritch Spells
+1. The Sea Lords’ Wrath – Summoning tidal waves and storms
+2. The Fire of Kaneloon – Eternal flames that never extinguish
+3. The Stone Tongue – Speaking to and commanding earth
+4. The Wind Whispers – Sending messages on the breeze
+5. The Moon’s Madness – Inducing lunacy under moonlight
+6. The Void’s Embrace – Erasing matter from existence
+
+### 6. Curses & Geases
+1. The Eternal Champion’s Doom – A fate that binds one to endless cycles
+2. The Brand of Chaos – Marking someone for demonic attention
+3. The Oathbreaker’s Agony – Pain for violating sworn vows
+4. The Bleeding Eyes – A curse that makes one see only suffering
+5. The Geas of Vengeance – Compelling pursuit of a sworn enemy
+6. The Last Laugh – A dying mage’s final, ironic curse
+
+===== Vibes =====
+
+### 1. Materials & Textures
+1. Black Jade (cold, veined with crimson, hums when touched)
+2. Witch-Iron (forged in dying stars, heavy with curses)
+3. Bone Porcelain (smooth, etched with screaming faces)
+4. Hollow Gold (glistens but weighs nothing—stolen from dead gods)
+5. Eldritch Silk (shimmers unnaturally, repels dust and time)
+6. Fossilized Tears (amber holding the sorrow of ancient kings)
+
+### 2. Colors & Hues
+1. Melnibonéan Purple (so deep it’s almost black, dyes extracted from rare void-beasts)
+2. Chaos Green (shifts in the light, hurts mortal eyes)
+3. Bruise-Blue (the shade of dying stormclouds)
+4. Blood-Ochre (dried and powdered, used in sacred murals)
+5. Witchfire White (a cold, hungry glow)
+6. The Grey of Forgotten Graves (not a color, but an absence)
+
+### 3. Aesthetic Details
+1. Tarnished Sigils (once-gleaming, now flaking like dead skin)
+2. Hollow-Eyed Statues (their gaze follows, lips parted as if to speak)
+3. Tattered Dream-Flags (banners of extinct houses, still waving in no wind)
+4. The Scent of Dying Incense (clings like regret)
+5. Fingerbone Wind Chimes (rattle warnings in forgotten tongues)
+6. Towers That Lean Wrong (defying geometry, built on nightmare logic)
+
+### 4. Sounds & Echoes
+1. The Laughter of Dying Dragons (echoes in deep caves)
+2. The Moan of the Black Ship’s Hull (a sound like a wounded leviathan)
+3. The Whisper of Necrotic Parchment (words crawl when read aloud)
+4. The Silence Before a Sorcerer’s Scream (thicker than any noise)
+5. The Dry Click of a Demon’s Talons (on marble floors, in the dark)
+6. The Hollow Knell of a Drowned Bell (tolling from sunken temples)
+
+### 5. Decay & Opulence
+1. Gilded Rot (mold creeping over gold leaf)
+2. Shattered Stained Glass (depicting forgotten martyrs)
+3. Wine-Stained Tapestries (the vintage was blood)
+4. Ivory Keys to Broken Locks (doors that no longer exist)
+5. A Crown Eaten by Rust (still worn on ceremonial corpses)
+6. The Last Petal of a Doom-Orchid (crumbles when touched)
+
+### 6. Cosmic & Dreamlike Vibes
+1. The Weight of Dead Stars (in the hilt of a sword)
+2. The Taste of Labyrinth Dust (on the tongue after teleportation)
+3. The Echo of Unmade Decisions (haunting crossroads)
+4. The Shadow That Moves Without You (when the moon is wrong)
+5. The Memory of a City That Never Was (lingers in old maps)
+6. The Sound of a Colour That Doesn’t Exist (heard in deep meditation)
+
+===== Plot =====
+
+### 1. The Fall of Melniboné
+1. [ELRIC] inherits the [THRONE OF MELNIBONÉ], but is haunted by [DOUBT]
+2. [IMRRYRIAN NOBLES] plot against [ELRIC], accusing him of [WEAKNESS]
+3. [ELRIC] defies [MELNIBONÉAN TRADITION] by sparing [ENEMY PRISONER]
+4. [STORMBRINGER] is claimed by [ELRIC], sealing his [FATE]
+5. [ELRIC] is betrayed by [YYRKOON], who steals [THE THRONE]
+6. [MELNIBONÉ] burns as [CHAOS] consumes its [GLORY]
+
+### 2. The Quest for Vengeance
+1. [ELRIC] swears to reclaim [THE THRONE] from [YYRKOON]
+2. [MOONGOD] grants [ELRIC] cryptic [PROPHECY] about his [DESTINY]
+3. [ELRIC] allies with [STRANGE COMPANIONS], including [RACKHIR THE RED]
+4. [YYRKOON] wields [SORCERY] to summon [DEMONIC HORDE]
+5. [ELRIC] battles [YYRKOON] in the [DREAM REALMS], losing [CYNTHION]
+6. [ELRIC] banishes [YYRKOON] but suffers [SPIRITUAL RUIN]
+
+### 3. The Weight of Stormbringer
+1. [STORMBRINGER] demands [SOULS], forcing [ELRIC] to kill [INNOCENT]
+2. [ELRIC] rages against [FATE], cursing [ARIOCH OF CHAOS]
+3. [ELRIC] meets [ZAROZINIA], offering fleeting [HOPE]
+4. [LOVE] is destroyed when [STORMBRINGER] claims [ZAROZINIA]
+5. [ELRIC] wanders as [THE WHITE WOLF], haunted by [GHOSTS]
+6. [ELRIC] realizes he is [ETERNAL CHAMPION], bound to [COSMIC WAR]
+
+### 4. The Cosmic Balance
+1. [ELRIC] is recruited by [LORD ARIOC] to serve [CHAOS]
+2. [ELRIC] learns of [THE BALANCE] from [SEERS OF TANELORN]
+3. [ELRIC] defies [CHAOS GODS], sparing [ORDER’S CHAMPION]
+4. [ELRIC] is hunted by [DHAZIOR], who seeks [STORMBRINGER]
+5. [ELRIC] bargains with [FATE WEAVERS] to delay [DOOM]
+6. [ELRIC] accepts his role as [PAWN OF THE GODS]
+
+### 5. The Doom of Kings
+1. [ELRIC] confronts [EMPEROR GROMOOVICH], who wields [BLADE OF LAW]
+2. [ELRIC] destroys [KINGDOM OF LAW], unleashing [CHAOS]
+3. [ELRIC] is tormented by [MOURNBLADE], twin to [STORMBRINGER]
+4. [ELRIC] slays [FRIEND] in battle, feeding [STORMBRINGER]
+5. [ELRIC] flees to [TANELORN], seeking [REDEMPTION]
+6. [TANELORN] falls, proving [NO ESCAPE FROM FATE]
+
+### 6. The Final Sacrifice
+1. [ELRIC] learns he must kill [THE LAST MELNIBONÉAN]—[HIMSELF]
+2. [ELRIC] returns to [IMRRYRIAN RUINS], facing [FINAL FOE]
+3. [STORMBRINGER] betrays [ELRIC], devouring [HIS SOUL]
+4. [ELRIC] dies laughing as [THE MULTIVERSE SHUDDERS]
+5. [STORMBRINGER] flies to [NEW HOST], continuing [THE CYCLE]
+6. [LEGEND OF ELRIC] echoes across [A THOUSAND WORLDS]

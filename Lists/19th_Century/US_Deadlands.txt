@@ -1,0 +1,653 @@
+====== US Deadlands ======
+
+Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gunslingers, the Reckoners, a haunted wasteland, Deadlands: Reloaded, Deadlands: Varmints, Dime Novels, Jonah Hex,  undead gunslingers, hostile Indian spirits, strange cults, and deadly creatures, Mad Scientists, Grazed Preachers, Confederate agents. Federal agents and Texas Rangers
+
+===== Roles =====
+
+### 1. Arcane Practitioners
+1. Huckster – Gambler-mages who bargain with demons for hex magic
+2. Shaman – Native American spirit-talkers wielding ancient powers
+3. Mad Scientist – Unhinged inventors with reality-bending contraptions
+4. Voodoo Houngan – Creole necromancers commanding the dead
+5. Blessed (Preacher) – Holy warriors with divine miracles – some grazed by doubt
+6. Witch – Cunning folk using folk magic and curses
+
+### 2. Gunslingers & Outlaws
+1. Fastest Gun in the West – Lightning-quick duelist with a deadly rep
+2. Outlaw – Bandit living outside the law – Jesse James types
+3. Bounty Hunter – Cold-eyed tracker hunting men for cash
+4. Undead Gunslinger – Cursed shooters back from the grave – think Jonah Hex
+5. Renegade – Former soldier/lawman gone rogue
+6. Dime Novel Hero – Larger-than-life legend – real or self-proclaimed
+
+### 3. Lawmen & Agents
+1. Texas Ranger – Tough-as-nails enforcers of frontier justice
+2. Federal Agent – Union operatives with secret agendas
+3. Confederate Spy – Southern loyalists working in the shadows
+4. Pinkerton Detective – Corporate lawmen with questionable morals
+5. Marshal – Town-taming badge-wearer with a iron will
+6. Vigilante – Self-appointed judge, jury, and executioner
+
+### 4. Frontier Survivors
+1. Trapper/Scout – Wilderness expert surviving the haunted wastes
+2. Saloon Girl/Gambler – Charismatic hustler with secrets
+3. Prospector – Grizzled miner hunting ghost rock – and trouble
+4. Desperate Drifter – Haunted loner with nothing left to lose
+5. Ex-Slave Turned Rebel – Freedom fighter against oppression
+6. Circus Freak – Mutant or blessed oddity on the run
+
+### 5. Monsters & Cursed
+1. Harrowed – Undead gunslingers possessed by a demon
+2. Skinwalker – Shapeshifting horror wearing human skin
+3. Revenant – Vengeful spirit returned to settle a score
+4. Ghoul – Cannibal lurking in the shadows
+5. Werewolf/Wendigo – Cursed beast driven by hunger
+6. Cultist – Fanatic serving the Reckoners or darker powers
+
+### 6. Specialists & Oddities
+1. Steampunk Tinkerer – Gadgeteer with jury-rigged marvels
+2. Snake Oil Salesman – Con artist peddling miraculous cures
+3. Grave Robber – Shady entrepreneur dealing in corpses
+4. Gunsmith – Craftsman of deadly, experimental firearms
+5. Occult Scholar – Bookworm hunting forbidden knowledge
+6. Former Soldier (Blue/Gray) – War veteran with PTSD and skills
+
+===== Ties =====
+
+### 1. Blood Ties
+1. Sibling Outlaws – Partners in crime, bound by more than just shared heists
+2. Avenging Kin – A dead brother/sister’s ghost won’t rest until justice is served
+3. Disgraced Family Name – Your clan’s reputation is mud; can you redeem it?
+4. Adopted by Natives/Outsiders – Raised by those your birth family would call enemies
+5. The Prodigal Returns – Left for dead, but now you’re back—and someone’s furious
+6. Feud-Bound – Generations of hatred, and you’re the latest to carry the weight
+
+### 2. Comrades in Arms
+1. Last of the Regiment – Only you and one other survived that battle
+2. Ride-or-Die Posse – Wouldn’t trust many, but these fools? With your life
+3. Betrayed by a Brother-in-Arms – They took the bounty; you took the scars
+4. The Old Unit’s Secret – Your platoon did something unspeakable during the War
+5. Mentor & Protege – Taught ’em everything… except how to bury the past
+6. The Debt of Blood – They saved your life; now you owe them, no matter what
+
+### 3. Love & Loss
+1. The One Who Got Away – Left ’em behind, but the heart won’t forget
+2. Widow(er) with a Vow – The grave wasn’t enough to end your promises
+3. Forbidden Romance – Love across enemy lines—Union/Confederate, Settler/Native, etc
+4. The Ghost of a Lover – Their spirit won’t move on until you do… or join them
+5. Dance-Hall Sweetheart – A saloon flame who knows too many of your secrets
+6. Shotgun Wedding – Married for honor, convenience, or a loaded reason
+
+### 4. Rivalries & Grudges
+1. The Duel That Never Ended – A draw, and now they’re back to finish it
+2. Lawman vs. Outlaw – You’re the reason they hung up their badge – or took it up
+3. Gambler’s Vendetta – Cheated you once, and you’ve been tracking them ever since
+4. Harrowed Nemesis – A fellow undead gunslinger who won’t stay dead
+5. Mad Scientist’s Test Subject – Their experiments left you… changed
+6. Preacher & Sinner – They see your soul’s corruption; you see their hypocrisy
+
+### 5. Strange & Supernatural Bonds
+1. Bound by a Curse – Shared damnation means you’re stuck together
+2. Harrowed & Their Demon – The thing in your head won’t shut up
+3. Shaman’s Spirit Guide – A totem creature that won’t let you stray
+4. The Pact – Sold your soul alongside others; now you’re bound in Hell’s ledger
+5. Ghostly Guardian – A specter watches over you… for its own reasons
+6. Reckoner’s Mark – Something otherworldly has taken an interest in you
+
+### 6. Community & Obligation
+1. Town Savior or Scourge – They either cheer your name or spit at your shadow
+2. Oath to a Dying Man – Swore to carry out their last wish, no matter the cost
+3. The Only Doctor for Miles – Folks depend on you, even the ones who hate you
+4. Protector of the Innocent – Kids, refugees, or fools who don’t know better
+5. Gang’s Last Honor – Your crew’s gone, but their legacy is yours to uphold
+6. The Debt of Shelter – A town took you in once; now they call in the favor
+
+===== Needs =====
+
+### 1. Personal Redemption & Vengeance
+1. Clear Your Name - Prove you didn't commit that infamous crime
+2. Settle the Score - Hunt down whoever wronged you or yours
+3. Outrun Your Past - But it keeps finding you in every town
+4. Repay a Life Debt - Someone saved you; now you owe them everything
+5. Forgive the Unforgivable - If you can even remember how
+6. Die With Honor - After living without it for so long
+
+### 2. Power & Control
+1. Claim a Legendary Weapon - The kind folks write ballads about
+2. Build an Empire - Railroads, ranches, or crime - it's all territory
+3. Master Forbidden Knowledge - The price? More than you bargained
+4. Rule a Town - By law or by fear, doesn't matter which
+5. Become Untouchable - So no one can hurt you ever again
+6. Control the Ghost Rock Trade - It's the future, and the future is yours
+
+### 3. Survival & Freedom
+1. Escape the Noose - Literally or figuratively
+2. Find a Safe Haven - If such a thing still exists
+3. Cure Your Affliction - Before the Harrowing takes you completely
+4. Break the Curse - That's been on your family for generations
+5. Stay One Step Ahead - Of the law, your past, or something worse
+6. Live Off the Grid - Away from the Reckoners' gaze
+
+### 4. Discovery & Truth
+1. Solve the Mystery - That got your mentor killed
+2. Find the Lost City - Of gold, of ghosts, or something stranger
+3. Decode the Journal - That promises power beyond reckoning
+4. Track the Legend - Is the Harrowed gunslinger really your father?
+5. Expose the Conspiracy - That reaches all the way to Washington
+6. Learn Your True Name - The one your parents never told you
+
+### 5. Protection & Community
+1. Save Your Town - Even if they don't deserve it
+2. Rescue the Captives - Before the ritual at midnight
+3. Rebuild What Was Lost - Your family's honor, your tribe's land
+4. Mentor the Next Generation - So they don't make your mistakes
+5. Create a Sanctuary - For others like you – Harrowed, hucksters, etc
+6. Keep the Peace - In a world that wants to burn
+
+### 6. Cosmic & Supernatural
+1. Cheat Death - Again. And again. And again
+2. Bind the Demon - Before it consumes you entirely
+3. Break the Reckoners' Game - The ultimate long shot
+4. Become a Legend - The kind that outlives flesh
+5. Walk the Spirit World - And return with its secrets
+6. Meet Your Maker - And ask them what the hell they were thinking
+
+===== Things =====
+
+### 1. Weapons of the Weird West
+1. Hellfire Revolver – A six-shooter that burns ghost rock cartridges, leaving green smoke
+2. Bowie Knife with a Past – Etched with names of its victims; whispers to its wielder
+3. Gatling Harpoon – A steam-powered monstrosity used by whalers-toutlaws
+4. Shaman’s Storm Bow – Arrows call lightning… if the spirits approve
+5. The Harrowed’s Gun – Never needs reloading, but its bullets scream
+6. Tesla Shock-Whip – A coiled lash that crackles with blue energy
+
+### 2. Tools & Gadgets
+1. Ghost Rock Lantern – Illuminates the unseen… and attracts the unnatural
+2. Pinkerton Detective Kit – Lockpicks, fingerprint dust, and a vial of truth serum
+3. Surgeon’s Bloodied Saw – Used for amputations… and darker procedures
+4. Spirit Board Telegraph – Contacts the dead, but they lie often
+5. Mad Scientist’s Toolbelt – Wrenches that tighten bones, pliers that extract memories
+6. Outlaw’s Lockbox – Holds deeds, wanted posters, and a single unspent bullet
+
+### 3. Mysterious Objects
+1. The Devil’s Deck – A cursed poker set; winning deals require real sacrifices
+2. The Bone Compass – Points to what you fear most
+3. The Last Sheriff’s Badge – Grants authority… but slowly turns wearer to stone
+4. The Scalped Map – Human skin parchment showing locations no town should have
+5. The Blood Locket – Contains a portrait that ages while the subject doesn’t
+6. The Grave-Rattle – Shake it to summon the dead… if you dare
+
+### 4. MacGuffins & Plot Devices
+1. The Reckoner’s Contract – A signed pact granting power… in exchange for your story
+2. The Ghost Rock Motherlode – A vein large enough to fuel a war… or end the world
+3. The Confederate Gold Train – Lost during the War, now guarded by something worse
+4. The Skinwalker’s Mask – Wear it to become another person… permanently
+5. The Clockwork Heart – Could resurrect a loved one… or create an abomination
+6. The Black Psalm Book – Reciting its verses opens a door to the Hunting Grounds
+
+### 5. Ships & Vehicles
+1. The Iron Gator – A steam-powered riverboat with a furnace that burns corpses
+2. The Hellbound Express – A train that runs on damned souls; stops only at cursed towns
+3. The Sioux Spirit Canoe – Glides on air, powered by ancestral whispers
+4. The Junkyard Dirigible – A patchwork airship held together by luck and spit
+5. The Ranger’s Steel Horse – A mechanized cavalry mount that bucks like the real thing
+6. The Skeleton Wagon – A stagecoach pulled by undead horses; passengers rarely arrive alive
+
+### 6. Props & Flavor Items
+1. A Noose with Two Knots – One for the hanged, one for the hangman
+2. A Saloon Piano Key – Plays a note that makes glass shatter
+3. A Jar of Pickled Eyes – They still watch
+4. A Soldier’s Last Letter – Unopened, bloodstained, and addressed to you
+5. A Broken Pocket Watch – Stuck at 3:15 AM, the devil’s hour
+6. A Tombstone Blank – Carves whatever name is spoken over it
+
+===== Places =====
+
+### 1. Haunted Settlements
+1. Gomorrah – A sin city burning with ghost rock fire, where vice and damnation thrive
+2. Rattlesnake Ridge – A mining town where the dead outnumber the living
+3. Sorrow’s End – A village where it’s always twilight, and laughter turns to screams
+4. Bleeding Gulch – A canyon where the rocks weep blood every full moon
+5. The Hollow – A town built inside a giant, petrified skeleton
+6. Lost Angels – A vanished settlement that reappears at midnight, unchanged since its doom
+
+### 2. Outlaw Territories
+1. The Devil’s Due Saloon – A neutral ground where even Reckoners fear to draw iron
+2. The Rusted Nail Fort – A bandit hideout made from wrecked locomotives
+3. The Coyote’s Den – A cave network where stolen gold and wanted men disappear
+4. The Hangman’s Oasis – A desert watering hole where every drink comes with a curse
+5. The Bone Orchard – A graveyard where outlaws bury their secrets—alive
+6. The Iron Hive – A rusted steamboat turned into a floating thieves’ guild
+
+### 3. Supernatural Sites
+1. The Dead Man’s Hand Mesa – A plateau where spectral gunslingers duel eternally
+2. The Witching Tree – A lone oak where nooses grow like fruit
+3. The Maze of Lost Souls – A canyon where travelers walk in circles until they starve
+4. The Black Cathedral – A spire of fused bones, rising where no church should be
+5. The Ghost Rock Chasm – A glowing fissure where reality frays at the edges
+6. The Screaming Caves – Hollows that whisper your darkest secrets back to you
+
+### 4. Fortified Strongholds
+1. Fort Damnation – A Union outpost where the walls are lined with Harrowed sentries
+2. The Iron Judge’s Courthouse – A steel-plated prison where the warden is a hanging ghost
+3. The Rail Baron’s Tower – A skyscraper of scrap metal, looming over a company town
+4. The Sioux Spirit Fort – A palisade guarded by totems that come to life
+5. The Confederate Ironclad Graveyard – A shipyard where dead warships still fire their guns
+6. The Ranger’s Last Stand – A lone watchtower where the last lawmen make their final stand
+
+### 5. Hidden & Mysterious Places
+1. The Librarium of the Damned – A buried archive of forbidden knowledge, tended by mummies
+2. The Clockwork City – A mechanical metropolis that appears in the desert mirage
+3. The Blood Altar – A stone slab where cultists trade lives for power
+4. The Door to Nowhere – A lone cabin door in the wastes; open it, and step elsewhere
+5. The Graveyard Express Stop – A train platform where the departed wait for their final ride
+6. The Shaman’s Silent Valley – A place where no sound exists, and spirits speak in sign language
+
+### 6. Faction Bases & Infamous Locales
+1. The Reckoner’s Arena – A coliseum where souls are gambled for infernal favor
+2. The Agency’s Black Site – A Pinkerton prison where inmates are erased from records
+3. The Mad Scientist’s Lab – A lightning-rod tower full of chained monsters
+4. The Huckster’s Gambit Hall – A casino where the chips are years off your life
+5. The Voodoo Queen’s Court – A bayou palace of charms, curses, and resurrected servants
+6. The Hellstromme Factory – A fortress of industry where workers are more machine than man
+
+===== Foes =====
+
+### 1. The Walking Dead
+1. Harrowed Gunslinger – A revenant duelist with a demon riding shotgun in his skull
+2. Plague Zombies – Corpses bloated with toxic ghost rock fumes, bursting with disease
+3. The Hanged Men – Lynched outlaws who swing from nooses but still draw iron
+4. Bone Picker – A scavenger ghoul that wears its victims’ skin as camouflage
+5. Gravewurm Host – A corpse puppeteered by a parasitic worm colony
+6. The Sheriff of Nowhere – A lawman who won’t stop enforcing justice… even after death
+
+### 2. Native Curses & Spirits
+1. Wendigo – A gaunt, frostbitten cannibal that was once human
+2. Skinwalker – A witch wearing stolen flesh like a suit
+3. Thunderbird’s Wrath – A storm spirit in avian form, crackling with lightning
+4. The Burrower – A giant, blind worm that hunts by vibration
+5. Stone Scouts – Petrified warriors that awaken when trespassers disturb their land
+6. The Empty Children – Pale, fingerless spirits that mimic voices to lure prey
+
+### 3. Infernal & Occult Horrors
+1. Hellstromme Automaton – A steam-powered killing machine with a human brain inside
+2. The Devil’s Jury – Twelve hanged men sewn together into a shambling tribunal
+3. Hollow Preacher – A faithless cleric whose sermons summon swarms of locusts
+4. The Flesh-Reckoner – A mass of fused bodies that speaks with one screaming mouth
+5. Chain Demon – A skeletal entity bound by rusted iron, dragging its victims to Hell
+6. The Bookwyrm – A living tome that eats memories and spits out cursed knowledge
+
+### 4. Beastly Abominations
+1. Ghost Rock Coyote – A mangy predator that vomits radioactive bile
+2. Razorjack – A boar with blades grafted to its tusks, trained to hunt humans
+3. The Great Basin Rattler – A serpent large enough to swallow stagecoaches whole
+4. Iron Vulture – A steam-enhanced carrion bird that drops scrap-metal bombs
+5. Hoodoo Gator – A bayou-dwelling reptile with human eyes and a taste for souls
+6. The Howling Maw – A wolf pack possessed by a single, hungry spirit
+
+### 5. Human(ish) Adversaries
+1. Pinkerton Steam-Sniper – A Union assassin with a pneumatic rifle and no remorse
+2. The Bloody Bride – A Confederate widow who poisons suitors and wears their rings
+3. Rail Baron Enforcer – A brute with a hydraulic fist and a monopoly on violence
+4. The Preacher of Lead – A fanatic who fires blessed bullets from a Gatling gun
+5. The Surgeon General – A mad doctor who recruits test subjects at gunpoint
+6. The Dime Novel Villain – An outlaw who commits crimes just to see them printed
+
+### 6. Soldiers & Warbands
+1. The Gray Ghost Battalion – Confederate holdouts who think the War never ended
+2. The Iron Scouts – Native warriors armored in salvaged Union steel
+3. Hell’s Company – A regiment of deserters turned cannibal raiders
+4. The Reckoner’s Volunteers – A militia that wants the apocalypse
+5. The Ghost Rock Legion – Mercenaries addicted to irradiated shards
+6. The Bone Collectors – A cavalry unit that takes trophies from every battle
+
+===== Sides =====
+
+### 1. Government & Law
+1. The Union Remnants – What’s left of the U.S. government, clinging to power with Pinkerton guns
+2. The Texas Rangers – Lone Star lawmen who hunt monsters as often as outlaws
+3. The Confederate Remnant – Ex-Rebels still fighting a lost war from hidden strongholds
+4. The Agency – A shadowy Union bureau that disappears supernatural threats
+5. The Rail Barons – Industrial tycoons who own towns, laws, and souls
+6. The Mormon Deseret Militia – Holy warriors enforcing God’s law in Utah’s wastes
+
+### 2. Outlaws & Rebels
+1. The Coyote Confederation – A coalition of Native tribes, bandits, and deserters fighting back
+2. The Reckoner’s Disciples – Cultists who believe the end times should be hurried along
+3. The Hellstromme Outcasts – Mad scientists exiled for crimes even they regret
+4. The Ghost Rock Syndicate – Smugglers who traffic in the West’s most volatile substance
+5. The Night Riders – Masked vigilantes who hang sinners… and sometimes innocents
+6. The Broken Star Gang – Ex-lawmen turned rogue, hunting their former allies
+
+### 3. Supernatural Powers
+1. The Reckoners – Four horsemen feeding on fear, war, famine, and death
+2. The Harrowed Cabal – Undead gunslingers bound by a shared demonic patron
+3. The Voodoo Court – A bayou kingdom ruled by a resurrected queen
+4. The Skinwalker Clans – Shapeshifters who wear human faces like costumes
+5. The Lost Gods – Forgotten spirits waking up hungry in the Hunting Grounds
+6. The Maze Dragons – Ancient serpents who whisper secrets to those who enter their domain
+
+### 4. Native Nations
+1. The Sioux Spirit Riders – Warriors guided by thunderbird visions
+2. The Navajo Night Singers – Shamans who battle curses with sacred songs
+3. The Comanche Ghost Dancers – A rebellion that won’t stay dead
+4. The Apache Iron Scouts – Raiders armed with stolen Union tech
+5. The Pueblo Bone Keepers – Guardians of tombs that should stay sealed
+6. The Cherokee Steam Lodge – Inventors blending tradition with ghost rock machinery
+
+### 5. Foreign Interests
+1. The British Occult Bureau – Spies collecting American horrors for the Crown
+2. The French Louisiana Cartel – New Orleans crime lords dealing in souls
+3. The Russian Ice Merchants – Siberian traders selling relics that thaw into monsters
+4. The Mexican Santa Muerte Cult – Borderland necromancers worshipping death
+5. The Chinese Tong Shadows – Railroad laborers with a sideline in forbidden magic
+6. The Vatican’s Black Inquisition – Jesuit witch hunters with very flexible morals
+
+### 6. Independent Factions
+1. The Sodom Saints – A saloon church where every vice is a sacrament
+2. The Iron Judges – Steam-powered enforcers who dispense justice without trial
+3. The Circus Macabre – A traveling freak show that collects new exhibits in each town
+4. The Salt Lake Vigil – A doomsday sect stockpiling weapons for the end times
+5. The Maverick Inventors’ Guild – Tinkerers who answer to no government
+6. The Wasteland Medics – Doctors who heal… for a price worse than money
+
+===== Twists =====
+
+### 1. Betrayals & Shifting Loyalties
+1. I Know What You Did Last Night – A PC’s darkest secret is now in the hands of their worst enemy
+2. The Devil’s Bargain – A deal you made comes due at the worst possible moment
+3. The Judas Kiss – Your most trusted ally was working against you the whole time
+4. The Wrong Corpse – You killed the wrong man, and the right one is coming for revenge
+5. The Poisoned Gift – That artifact you stole? It’s cursed, and now it’s yours
+6. The Turncoat’s Gambit – A faction you betrayed has suddenly become your only hope
+
+### 2. Supernatural Complications
+1. The Dead Remember – A ghost from your past manifests, demanding unfinished business
+2. The Harrowing – A PC’s Harrowed demon wakes up… and it’s pissed
+3. The Blood Moon Rises – Tonight, all wounds reopen, and the dead walk
+4. The Talking Gun – Your weapon starts whispering… and it hungers
+5. The Skin Thief – Someone in the group isn’t who they say they are
+6. The Reckoner’s Gaze – You’ve drawn the attention of something far worse than men
+
+### 3. Desperation & Impossible Choices
+1. The Lesser Evil – Save the town or save your soul—pick one
+2. The Last Bullet – You have one shot left… and two targets
+3. The Devil’s Hourglass – A sand timer appears; when it runs out, someone unseen dies
+4. The Hungry Dark – The shadows are alive, and they’re closing in
+5. The Oathbreaker’s Curse – Break your word and suffer, or keep it and doom another
+6. The Rotting Truth – A lie you told is now literally eating you from the inside
+
+### 4. Chaos & Mayhem
+1. The Stampede of the Damned – A herd of undead cattle plows through town at midnight
+2. The Duel You Didn’t Start – Someone challenges you to a shootout… and you’ve got no idea why
+3. The Bank Job Gone Wrong – The vault you robbed? It wasn’t money inside
+4. The Wrong Wanted Poster – The bounty on your head isn’t yours
+5. The Exploding Deal – A negotiation turns into a bloodbath when someone cheats
+6. The Possessed Posse – One by one, your allies start acting… wrong
+
+### 5. Revelations & Dark Truths
+1. The Bloodline Curse – Your family’s sins are your inheritance
+2. The Doppelgänger – There’s another you out there… and they’re better
+3. The Missing Year – You wake up with a gun in your hand and no memory of the last 12 months
+4. The Prophet’s Last Words – A dying man whispers a secret that changes everything
+5. The Map to Nowhere – That treasure you’ve been hunting? It was a trap
+6. The Name in the Ledger – Your soul is already sold—you just didn’t know it
+
+### 6. The Reckoning’s Touch
+1. The Four Horsemen Ride – Apocalyptic omens appear, and you’re the cause
+2. The Black Rain – A storm washes away sins… and everyone who remembers them
+3. The Hungry Ground – The earth itself starts swallowing people
+4. The Silent Scream – No one in town can speak—except to confess crimes
+5. The Mirror Plague – Reflections show what you could become… if you survive
+6. The End of the Line – The train you’re on isn’t stopping… because there’s no track left
+
+===== Ships/Rides =====
+
+### 1. Steam-Powered Behemoths
+1. Hellfire Locomotive – A Union Pacific train fueled by damned ghost rock, leaving emerald flames in its wake
+2. The Iron Gator – A paddlewheel riverboat with a furnace that burns corpses instead of coal
+3. Junkyard Dirigible – A rickety airship held together by hope and spare parts, favored by sky bandits
+4. Confederate Land Ram – A armored, spider-legged siege engine left over from the War
+5. Ghost Rock Tanker Wagon – Hauls volatile fuel; one spark turns it into a rolling bomb
+6. The Reckoner’s Chariot – A black steam-coach pulled by skeletal horses, appearing before disasters
+
+### 2. Unnatural Mounts
+1. Undead Steed – A horse brought back via dark magic—its eyes burn, and it never tires
+2. Clockwork Stallion – A mechanical marvel that whirs and hisses, needing constant winding
+3. Wendigo-Possessed Bull – A monstrous, frost-breathing beast that craves human flesh
+4. Thunderbird’s Roost – A giant, half-tamed eagle ridden by Sioux sky warriors
+5. Harrowed’s Nightmare – A demonic horse that walks through shadows, loyal only to its damned rider
+6. The Skinwalker’s Stag – A shapeshifting creature that serves as both mount and assassin
+
+### 3. Frontier Workhorses
+1. Prairie Schooner – A covered wagon reinforced with scrap iron, for those fleeing the Reckoning
+2. Pony Express Relic – A skeletal rider’s horse, still making its rounds long after death
+3. Cattle Drive Oxen – Massive, stubborn beasts that can survive on ghost rock-tainted grass
+4. Miner’s Crawler – A slow, armored wagon for hauling ghost rock through hostile territory
+5. Gambler’s Caravan – A mobile saloon and brothel on wheels, always one step ahead of the law
+6. Preacher’s Mule – Stubborn, holy-water-blessed, and immune to possession
+
+### 4. Ships of the Damned
+1. The Bayou Phantom – A rotting steamboat that glides through fog, crewed by revenants
+2. The Skeleton Wagon – A stagecoach drawn by headless horses, appearing at midnight
+3. The Iron Leviathan – A Confederate submarine lost at sea, now haunted and hunting
+4. The River Witch’s Canoe – A dugout that moves against the current, guided by spirits
+5. The Dead Man’s Barge – A floating prison for the worst outlaws, where escape means drowning
+6. The Ghost Fleet Schooner – A Spanish galleon that materializes in deserts during sandstorms
+
+### 5. Experimental & Mad Science Contraptions
+1. Tesla’s Thunderwagon – An electric carriage that crackles with unstable energy
+2. The Spider-Tank – A walking artillery platform designed by a deranged inventor
+3. The Pneumatic Stagecoach – Propelled by pressurized ghost rock, but prone to explosions
+4. The Automaton Horse – A robotic steed that follows orders… until its gears jam
+5. The Aether Skiﬀ – A hovercraft that glides inches above the ground, defying physics
+6. The Bonewheel Bike – A motorcycle-like contraption powered by a trapped spirit
+
+### 6. Legendary & Cursed Rides
+1. The Hellbound Express – A train that only stops in ghost towns, collecting doomed souls
+2. The Pale Rider’s Horse – A white stallion that appears before plagues and massacres
+3. The Wandering Jailcart – A prison wagon that drags the guilty back inside, no matter how far they run
+4. The Witch’s Hearse – A black carriage that delivers corpses to unmarked graves
+5. The Outlaw’s Last Ride – A spectral stallion that carries dying gunslingers to judgment
+6. The Reckoner’s Wagon – A covered wagon with no driver; those who peek inside go mad
+
+===== Politics =====
+
+### 1. Political Factions & Power Struggles
+1. The Reconstruction Raiders – Ex-Confederates turned warlords in ungoverned territories
+2. The Ghost Rock Cartel – Industrialists willing to burn towns for mining rights
+3. The Deseret Theocracy – Mormon zealots enforcing God’s Law with rifle and revelation
+4. The Pinkerton Empire – Private law answering only to railroad money
+5. The Coyote Confederation – Native tribes united under a spirit-war prophet
+6. The Lost State of Jefferson – Separatists carving a nation from chaos
+
+### 2. Frontier Philosophies
+1. The Steel Gospel – Machines will save our souls from the Reckoning
+2. Blood Quantum – The land belongs to those who bleed for it—literally
+3. Harrowed Existentialism – If death means nothing, do any rules matter?
+4. The Third Testament – God’s new covenant is written in gunpowder and ghost rock
+5. The Darwinian West – Out here, evolution favors the cruelest
+6. The Ballad of the Damned – Every man’s life is just a song waiting for its last verse
+
+### 3. Cultural Movements
+1. The Clockwork Revival – Steam-obsessed cultists replacing limbs with gears
+2. The Dime Novel Revolution – Outlaws crafting their own legends in real time
+3. The Graveyard Poets – Macabre authors chronicing the West’s death throes
+4. The New Spiritualism – Séances replacing Sunday sermons
+5. The Anti-Reckoner Underground – Whispering that the monsters can be killed
+6. The Ghost Dance Reborn – This time, the dancers carry repeating rifles
+
+### 4. Fashion of the Damned
+1. Mourning Veils & Revolvers – Widows’ weeds with quick-draw holsters
+2. Harrowed Chic – Rotten frock coats preserved by demonic will
+3. Mad Scientist Goggles – Worn even at dinner to filter infernal spectra
+4. War Paint & Waistcoats – Native warriors adopting Euro styles on their own terms
+5. Rail Baron Excess – Gold-stitched dusters that’ll get you murdered for the thread
+6. Preacher’s Razor-Hat – Bible pages folded into the brim, edges sharp enough to kill
+
+### 5. Secret Plots & Conspiracies
+1. The Grand Hellfire Casino – A Reckoner-built saloon where souls are gambled nightly
+2. The Lincoln Impersonators – Actor-spies keeping the dead president’s cause alive
+3. The Bone Railroad – Tracks laid with human remains to… somewhere unholy
+4. The Twenty-Three Martyrs – A cult wanting to be sacrificed to empower their god
+5. The Maze Program – Pinkertons mapping towns so they can disappear them later
+6. The Doomsday Book – A ledger predicting who dies next—in your handwriting
+
+### 6. Social Contradictions
+1. Undead Suffrage – Should a Harrowed get to vote? (It’s dividing the territory.)
+2. The Slave-&-Shackle Debate – Freed men still in debtors’ chains to the same masters
+3. The Ghost Rock Dilemma – Progress needs it… but it’s literally damned
+4. The Angelic Lynchings – Vigilantes hanging demons who turn out to be saints
+5. The Ballot-or-Bullet Towns – Elections decided at gunpoint before the polls open
+6. The Great Lie – Everyone knows the Reckoners exist… but no one admits it
+
+===== Vibes =====
+
+### 1. The Weird West’s Gritty Texture
+1. Yellowed Wanted Posters – Faded ink, torn edges, names scratched out by time or vengeance
+2. Whiskey-Stained Poker Tables – Sticky with spilled liquor, scarred by knife fights, and haunted by old debts
+3. Tarnished Tin Stars – Lawmen’s badges, bent from bullets or buried with their owners
+4. Ghost Rock Glow – A sickly green phosphorescence pulsing in the veins of the earth
+5. Blood-Rust on Spurs – Old cowboys never clean ’em; the desert does it slow
+6. Graveyard Wind Chimes – Bottles and bones strung up, singing in the midnight breeze
+
+### 2. Haunted Atmospheres
+1. The Sound of a Distant Harmonica – Played by no living soul, but always getting closer
+2. Candle Wax on Tombstones – Left by mourners… or something that pretended to mourn
+3. Shadows That Don’t Match – A gunslinger’s silhouette has too many teeth
+4. Whispers in the Saloon Mirror – The reflection mouths words the original never spoke
+5. Cold Patches in the Desert – Where something died, and the ground remembers
+6. The Scent of Gunpowder & Roses – A phantom duelist’s calling card
+
+### 3. Frontier Decay & Industry
+1. Abandoned Rail Tracks – Warped by heat, leading to ghost towns or worse
+2. Steam-Powered Limbs – Grinding pistons where flesh used to be, hissing at odd moments
+3. Crumbling Mission Walls – Weathered adobe, painted with fading saints and older things
+4. Asymmetrical Telegraph Poles – Some lean like hanged men; others hum with wrongness
+5. Oil-Lamp Soot – Blackens ceilings in patterns that look like faces if you stare too long
+6. Repurposed War Relics – Confederate coats dyed black, Union sabers reforged into plowshares – or worse
+
+### 4. Sin & Salvation
+1. Gospel Tracts Stuffed with Bullets – Scripture as shrapnel
+2. Broken Church Pews – Splintered by gunfire, now used as barricades
+3. Gold Teeth in the Offering Plate – Taken from the dead, given to the desperate
+4. Saloon Girls’ Hidden Derringers – Silk garters hold more than secrets
+5. Bible Pages Rolled into Cigarettes – The word of God, smoked like a last prayer
+6. Confession-Booth Knife Marks – Some sins can’t be spoken; they’re carved instead
+
+### 5. Monstrous Traces
+1. Claw Marks on Jail Cell Doors – The sheriff swears he didn’t lock up no animal
+2. Feathers Stuck in Bullet Wounds – Not from any bird that flies by day
+3. Sewing-Kit Fetishes – Dolls made of twine and rat bones, hung above cribs
+4. Horses with Red Eyes – They never blink, and they remember their riders
+5. Empty Boots Full of Teeth – Found at the edge of town after the last sandstorm
+6. The Taste of Copper – In the air before a Harrowed rides into town
+
+### 6. The Little Things That Unsettle
+1. Pocket Watches That Tick Backward – Especially in the presence of the dead
+2. Dust That Doesn’t Settle – Swirls in unnatural patterns, like something’s breathing
+3. Children’s Chalk Drawings – Of things they couldn’t possibly know
+4. Barrel Cactus That Drips Black – Cut one open, and it whimpers
+5. The Moon’s Reflection in a Puddle – Stays full even when the real moon is a sliver
+6. A Single Chess Piece – Left in the middle of a trail, waiting for a player
+
+===== Events =====
+
+### 1. Supernatural Catastrophes
+1. The Great Quake of ‘68 – Ghost Rock eruptions reshape the West, unleashing horrors
+2. The Reckoning’s Shadow – Unexplained darkness swallows entire towns overnight
+3. The Dead Walk in Dodge – A mass undead uprising terrorizes a major cattle town
+4. The Witching Storm – A hurricane of black magic ravages the Gulf Coast
+5. The Maze of Lost Souls – A cursed canyon traps travelers in an endless loop
+6. The Hellstromme Blackout – All ghost rock tech fails simultaneously
+
+### 2. Frontier Wars & Conflicts
+1. The Second Civil War (Still Smoldering) – Confederate holdouts wage guerrilla war
+2. The Rail Wars – Bloody battles between railroad barons and saboteurs
+3. The Sioux Uprising – Spirit-empowered tribes reclaim sacred lands violently
+4. The Texas-Republic Feud – Lone Star independence clashes with Union authority
+5. The Mormon War – Deseret’s zealots clash with federal agents
+6. The Salt Lake Massacre – A secret massacre blamed on hostiles
+
+### 3. Man-Made Disasters
+1. The Gomorra Fire – A sin city burns, but some say it was purged
+2. The Black River Massacre – A town poisoned by a mad scientist’s experiment
+3. The Iron Dragon Derailment – A luxury train crashes, revealing monstrous cargo
+4. The Ghost Rock Rush Riots – Mining towns explode in violence over claims
+5. The Confederate Superweapon Test – A failed experiment leaves a crater of horrors
+6. The Bayou Vermilion Plague – An unnatural sickness turns folk into husks
+
+### 4. Hauntings & Curses
+1. The Tombstone Nightmare – The Earp brothers’ ghosts demand vengeance
+2. The Lonesome Choir – A ghostly congregation sings travelers to their doom
+3. The Cursed Silver Mine – Anyone who takes its ore dies screaming
+4. The Phantom Cattle Drive – Undead cowboys herd skeletal longhorns
+5. The Hangman’s Tree – A lone oak where nooses appear at dawn
+6. The Shadow of Lost Angels – A vanished town reappears at midnight
+
+### 5. Cult & Reckoner Activity
+1. The Church of Lost Hope’s Pilgrimage – Fanatics march toward salvation – a mass grave
+2. The Four Horsemen Sightings – Mysterious riders herald doom in four territories
+3. The Harvest of Fear – A cult sacrifices townsfolk to feed the Reckoners
+4. The Black Cathedral Rises – A spire of bone grows in the Badlands
+5. The Blood Moon Revel – A secret society gathers under an eerie red moon
+6. The Reckoner’s Gambit – A high-stakes game where souls are the ante
+
+### 6. Strange Phenomena & Discoveries
+1. The Clockwork City – A mechanical metropolis appears in the desert
+2. The Sky Serpent – A colossal flying beast spotted over the Rockies
+3. The Talking Dead – Corpses begin whispering prophecies
+4. The Maze of Mirrors – A saloon’s mirror shows alternate realities
+5. The Blood Rain of El Paso – A storm showers the town in crimson droplets
+6. The Door to Nowhere – A lone cabin door stands in the wastes… and opens inward
+
+===== Plot =====
+
+### 1. The Weird Arrival
+1. [HUCKSTER/GUNSLINGER] rides into [HAUNTED TOWN], sensing [UNNATURAL PRESENCE]
+2. [LOCALS] whisper of [RECENT DISAPPEARANCES] tied to [CULT/UNDEAD]
+3. [MAD SCIENTIST] demonstrates [TERRIFYING INVENTION], demanding [TOWN’S RESOURCES]
+4. [SHAMAN/SPIRIT] warns [POSSE] of [COMING DOOM] through [DARK OMEN]
+5. [CONFEDERATE AGENT] tries to recruit [HERO] for [SHADY MISSION]
+6. [GRAVEYARD/SALOON] erupts with [GHOULS/SPECTERS], forcing [FIRST BLOOD]
+
+### 2. The Town’s Dark Secret
+1. [MAYOR/PREACHER] is secretly a [CULT LEADER/MONSTER], hiding [SACRIFICIAL SITE]
+2. [CHILDREN/DRIFTERS] vanish near [ABANDONED MINE/CAVE], leaving [STRANGE MARKS]
+3. [TEXAS RANGER] reveals [FEDERAL AGENT] is actually [UNDEAD/DOUBLE AGENT]
+4. [NATIVE SPIRIT] demands [POSSE] recover [STOLEN RELIC] from [GRAVE ROBBER]
+5. [MAD SCIENTIST’S LAB] holds [EXPERIMENTAL ABOMINATIONS], begging for [MERCY/KILLING]
+6. [HUCKSTER] draws cursed card from [DEMONIC DECK], unleashing [UNINTENDED EFFECT]
+
+### 3. Unholy Alliances
+1. [POSSE] teams up with [OUTLAW SHAMAN] to track [HOSTILE MANITOU]
+2. [GHOST RIDER] offers [DARK BARGAIN] in exchange for [SOUL/FAVOR]
+3. [GRAZED PREACHER] joins the fight, wielding [BLESSED/HAUNTED WEAPON]
+4. [UNDEAD GUNSLINGER] demands help avenging [OLD WRONG] before moving on
+5. [CONFEDERATE SPY] betrays [POSSE], stealing [ARCANE ARTIFACT]
+6. [STEAMPUNK AUTOMATON] awakens, obeying [MYSTERIOUS COMMANDS]
+
+### 4. The Reckoning Approaches
+1. [RECKONERS’ SERVANT] arrives, turning [TOWN] into [NIGHTMARE REALM]
+2. [CULT RITUAL] begins, summoning [HARROWED/ELDRITCH HORROR]
+3. [POSSE] discovers [VILLAIN] is powered by [HEART OF A LOST GOD]
+4. [NATIVE CURSE] causes [TIME LOOP/PHANTOM BATTLE] to repeat endlessly
+5. [HUCKSTER’S HEX] backfires, trapping [ALLY] in [POCKET DIMENSION]
+6. [FINAL STAND] at [DEVIL’S TOWER/RUINED FORT] as [HELLSTORM BREAKS LOOSE]
+
+### 5. The Bloody Resolution
+1. [HERO] duels [HARROWED VILLAIN] atop [TRAIN/STEAM LOCOMOTIVE]
+2. [SHAMAN] performs [COSTLY RITUAL] to banish [ENTITY], losing [SIGHT/LIFE]
+3. [MAD SCIENCE DEVICE] overloads, consuming [VILLAIN] in [GREEN FIRE/GEYSER]
+4. [UNDEAD HORDE] rises, forcing [POSSE] to [COLLAPSE MINE/BURN TOWN]
+5. [SOUL-TAKING PISTOL] is used to [KILL/TRAP] [IMMORTAL FOE]
+6. [LOVE INTEREST] sacrifices themselves to seal [PORTAL TO THE HUNTING GROUNDS]
+
+### 6. The Cost of Survival
+1. [SURVIVORS] bury [FALLEN], but [GRAVES REFUSE TO HOLD THEM]
+2. [HUCKSTER] gains [POWERFUL HEX], but now [WHISPERS FOLLOW THEM]
+3. [TOWN] is erased from maps, becoming [ANOTHER HAUNTED LEGEND]
+4. [RANGER] brands [HERO] as [OUTLAW/AVENGER], forcing them [ON THE RUN]
+5. [SHAMAN] warns of [NEW THREAT], as [STARS ALIGN FOR NEXT RECKONING]
+6. [POSSE] rides into [BLOOD-RED SUNSET], knowing [THEIR SOULS ARE MARKED]
