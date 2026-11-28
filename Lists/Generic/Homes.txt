@@ -1,6 +1,6 @@
 ====== Homes ======
 
-1. Living Areas
+### 1. Living Areas
 1. Great room
 2. Living room
 3. Family room
@@ -8,7 +8,7 @@
 5. Sunroom
 6. Lounge
 
-2. Kitchen & Dining
+### 2. Kitchen & Dining
 1. Kitchen
 2. Dining room
 3. Breakfast nook
@@ -16,7 +16,7 @@
 5. Butcher-block island
 6. Walk-in larder
 
-3. Bedrooms & Private Spaces
+### 3. Bedrooms & Private Spaces
 1. Master bedroom
 2. Guest room
 3. Nursery
@@ -24,7 +24,7 @@
 5. Dressing room
 6. Attic bedroom
 
-4. Bathrooms & Hygiene
+### 4. Bathrooms & Hygiene
 1. Master bathroom
 2. Powder room
 3. Jack-and-Jill bath
@@ -32,7 +32,7 @@
 5. Linen closet
 6. Sauna or steam room
 
-5. Utility & Storage
+### 5. Utility & Storage
 1. Laundry room
 2. Garage
 3. Basement
@@ -40,7 +40,7 @@
 5. Tool shed (attached)
 6. Utility closet
 
-6. Outdoor & Transitional Spaces
+### 6. Outdoor & Transitional Spaces
 1. Front porch
 2. Back deck
 3. Patio
@@ -50,7 +50,7 @@
 
 ===== Types =====
 
-1. Single-Family Dwellings
+### 1. Single-Family Dwellings
 1. Cottage
 2. Ranch house
 3. Bungalow
@@ -58,7 +58,7 @@
 5. Cape Cod
 6. Tudor-style home
 
-2. Multi-Unit & Urban Residences
+### 2. Multi-Unit & Urban Residences
 1. Apartment
 2. Studio flat
 3. Loft
@@ -66,7 +66,7 @@
 5. Townhouse
 6. Brownstone
 
-3. Rural & Off-Grid Homes
+### 3. Rural & Off-Grid Homes
 1. Farmhouse
 2. Cabin
 3. Homestead
@@ -74,7 +74,7 @@
 5. Earth-sheltered home
 6. A-frame house
 
-4. Mobile & Temporary Structures
+### 4. Mobile & Temporary Structures
 1. Mobile home
 2. Tiny house (on wheels)
 3. Houseboat
@@ -82,7 +82,7 @@
 5. Trailer
 6. Modular prefab home
 
-5. Luxury & Estate Properties
+### 5. Luxury & Estate Properties
 1. Mansion
 2. Villa
 3. Château
@@ -90,7 +90,7 @@
 5. Country estate
 6. Gated compound
 
-6. Cultural & Regional Styles
+### 6. Cultural & Regional Styles
 1. Adobe house
 2. Stilt house
 3. Thatched-roof cottage
@@ -100,7 +100,7 @@
 
 ===== Adjectives =====
 
-1. Size & Scale
+### 1. Size & Scale
 1. Cozy
 2. Spacious
 3. Compact
@@ -108,7 +108,7 @@
 5. Modest
 6. Roomy
 
-2. Age & Condition
+### 2. Age & Condition
 1. Weathered
 2. Brand-new
 3. Crumbling
@@ -116,7 +116,7 @@
 5. Historic
 6. Dilapidated
 
-3. Atmosphere & Mood
+### 3. Atmosphere & Mood
 1. Welcoming
 2. Haunted
 3. Serene
@@ -124,7 +124,7 @@
 5. Inviting
 6. Oppressive
 
-4. Style & Architecture
+### 4. Style & Architecture
 1. Rustic
 2. Modern
 3. Victorian
@@ -132,7 +132,7 @@
 5. Quaint
 6. Ornate
 
-5. Cleanliness & Order
+### 5. Cleanliness & Order
 1. Spotless
 2. Dusty
 3. Immaculate
@@ -140,7 +140,7 @@
 5. Grungy
 6. Tidy
 
-6. Emotional Resonance
+### 6. Emotional Resonance
 1. Nostalgic
 2. Lonely
 3. Cheerful
@@ -150,7 +150,7 @@
 
 ===== Decor =====
 
-1. Classic & Timeless Styles
+### 1. Classic & Timeless Styles
 1. Traditional
 2. Colonial
 3. Victorian
@@ -158,7 +158,7 @@
 5. English Cottage
 6. Shabby Chic
 
-2. Modern & Contemporary
+### 2. Modern & Contemporary
 1. Minimalist
 2. Scandinavian
 3. Industrial
@@ -166,7 +166,7 @@
 5. Contemporary
 6. Monochrome
 
-3. Rustic & Natural
+### 3. Rustic & Natural
 1. Farmhouse
 2. Rustic
 3. Cabin
@@ -174,7 +174,7 @@
 5. Bohemian (Boho)
 6. Wabi-Sabi
 
-4. Cultural & Regional Influences
+### 4. Cultural & Regional Influences
 1. Mediterranean
 2. Moroccan
 3. Japanese Zen
@@ -182,7 +182,7 @@
 5. Tuscan
 6. Nordic
 
-5. Bold & Eclectic
+### 5. Bold & Eclectic
 1. Art Deco
 2. Hollywood Regency
 3. Maximalist
@@ -190,16 +190,11 @@
 5. Retro (1970s/80s)
 6. Eclectic Mix
 
-6. Thematic & Niche Aesthetics
+### 6. Thematic & Niche Aesthetics
 1. Coastal Grandmother
 2. Dark Academia
 3. Cottagecore
 4. Japandi (Japanese + Scandinavian)
 5. Grandmillennial
 6. Urban Jungle
-
-
-
-
-
 

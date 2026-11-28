@@ -4,7 +4,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Roles =====
 
-## 1. The Broadcast Professional
+### 1. The Broadcast Professional
 1. TV News Host - Commands the airwaves, bears witness to horror
 2. Radio Producer - Orchestrates live content, controls the narrative flow
 3. Camera Operator - Sees all through the lens, captures the truth
@@ -12,7 +12,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Floor Director - Manages chaos, coordinates the live show
 6. Teleprompter Operator - Feeds the words that may seal destinies
 
-## 2. The Investigative Mind
+### 2. The Investigative Mind
 1. Investigative Journalist - Digs for buried truths
 2. Commission Researcher - Documents the disappeared and the damned
 3. Former Intelligence Officer - Knows the machinery of state terror
@@ -20,7 +20,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Private Detective - Navigates the grey areas of justice
 6. Academic Historian - Uncovers occult connections in official records
 
-## 3. The Occult Practitioner
+### 3. The Occult Practitioner
 1. Cursed Medium - Channels voices of the disappeared
 2. Government Occultist - Serves dark masters in high places
 3. Street Witch - Practices folk magic against state power
@@ -28,7 +28,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Ritual Specialist - Maintains the supernatural infrastructure
 6. Paranormal Investigator - Seeks to understand the incomprehensible
 
-## 4. The Resistance Fighter
+### 4. The Resistance Fighter
 1. Guerrilla Medic - Heals the wounded, tends to trauma
 2. Underground Courier - Moves information through dangerous networks
 3. Safe House Operator - Protects the hunted
@@ -36,7 +36,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Saboteur - Disrupts the machinery of oppression
 6. Former Political Prisoner - Survives to fight another day
 
-## 5. The System Insider
+### 5. The System Insider
 1. Government Minister - Wields official power, conceals occult influence
 2. Military Intelligence Officer - Plans operations both earthly and eldritch
 3. State Bureaucrat - Processes disappearances through red tape
@@ -44,7 +44,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Embassy Official - Facilitates international cover-ups
 6. Corporate Executive - Funds the conspiracy through legitimate business
 
-## 6. The Innocent Witness
+### 6. The Innocent Witness
 1. Young Intern - New to the station, sees too much too fast
 2. Concerned Citizen - Calls in with crucial information
 3. Family Member of Disappeared - Seeks answers on live television
@@ -54,7 +54,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Ties =====
 
-## 1. The Broadcast Team
+### 1. The Broadcast Team
 1. "We go live in five" – The unbreakable rhythm of the production team under pressure  
 2. "That shot stays on air" – Camera operator loyal to the host’s vision at any cost  
 3. "You feed me the truth, I’ll say it" – Host and teleprompter operator’s pact of defiance  
@@ -62,7 +62,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. "This broadcast is our weapon" – Collective belief binding the news crew together  
 6. "We don’t cut away, no matter what" – Floor director and anchor’s silent agreement
 
-## 2. Survivor Bonds
+### 2. Survivor Bonds
 1. "We were in the same cell block" – Shared trauma between two of the disappeared  
 2. "You saved my child" – Lifelong debt between families broken by state violence  
 3. "They never found your body" – A mother’s refusal to believe her daughter is gone  
@@ -70,7 +70,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. "You testified about me" – Trust forged in the fire of public truth-telling  
 6. "I buried your name in the report" – Archivist protecting a survivor’s identity
 
-## 3. Occult Allegiances
+### 3. Occult Allegiances
 1. "The ritual demands a blood heir" – Bloodline bound to serve an ancient pact  
 2. "You owe me from the last summoning" – Debt between a medium and a hidden power  
 3. "We speak the same dead language" – Scholars of forbidden texts, drawn together  
@@ -78,7 +78,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. "The voices told me to find you" – Paranormal connection guiding one to another  
 6. "Our names are linked in the ledger" – Bureaucrat and occultist entangled in records
 
-## 4. Resistance Networks
+### 4. Resistance Networks
 1. "The safe house was your idea" – Trust built between underground operatives  
 2. "You gave me the fake papers" – Forger and fugitive bound by necessity  
 3. "We broadcast the list together" – Journalist and activist united by exposure  
@@ -86,7 +86,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. "I saw you in the crowd that night" – Silent recognition between protest survivors  
 6. "You smuggled the tape out" – Courier and editor risking everything for truth
 
-## 5. Institutional Loyalties
+### 5. Institutional Loyalties
 1. "We trained together at the academy" – Officers upholding a corrupt system  
 2. "You covered for me in '78" – Enduring silence between complicit bureaucrats  
 3. "The General trusts both of us" – Shared access to power and its secrets  
@@ -94,7 +94,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. "We dined with the ambassador" – Elite connected through social rituals  
 6. "The files connect our names" – Two officials bound by incriminating evidence
 
-## 6. Fractured Personal Ties
+### 6. Fractured Personal Ties
 1. "You denounced me to save yourself" – Lover turned informant, trust shattered  
 2. "My father disappeared yours" – Next generation grappling with inherited guilt  
 3. "You were my torturer" – Victim confronting their abuser in secret  
@@ -104,7 +104,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Needs =====
 
-## 1. Truth and Testimony  
+### 1. Truth and Testimony  
 1. Expose the Conspiracy – Reveal the occult machinery behind the disappearances  
 2. Name Every Victim – Ensure no one is erased from history  
 3. Broadcast the Forbidden Footage – Air evidence no one else will show  
@@ -112,7 +112,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Bear Witness Live – Use airtime as a weapon against forgetting  
 6. Record the Confessions – Capture truths before they vanish again  
 
-## 2. Survival and Silence  
+### 2. Survival and Silence  
 1. Disappear Without a Trace – Escape the state’s reach permanently  
 2. Protect My Real Identity – Live under a new name, never look back  
 3. Keep My Family Safe – Sacrifice truth for the sake of loved ones  
@@ -120,7 +120,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Stay Off the List – Avoid detection by any means necessary  
 6. Make Them Think I’m Dead – Stage my own disappearance  
 
-## 3. Power and Control  
+### 3. Power and Control  
 1. Complete the Ritual – Seal the pact that secures national “order”  
 2. Ascend Through the Ranks – Use occult knowledge to climb the regime  
 3. Corrupt the Archive – Rewrite history in real time  
@@ -128,7 +128,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Become the New Medium – Replace the old seer with my own voice  
 6. Preserve the Regime Forever – Stabilize chaos through supernatural means  
 
-## 4. Redemption and Reckoning  
+### 4. Redemption and Reckoning  
 1. Atone for My Complicity – Use my insider knowledge to undo past harm  
 2. Find My Sister’s Bones – Recover physical proof to lay her soul to rest  
 3. Break the Cycle – Stop the next generation from repeating the horror  
@@ -136,7 +136,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Destroy the Ledger – Erase the records that bind souls to the state  
 6. Protect the Next Victim – Intercede before it’s too late  
 
-## 5. Knowledge and Revelation  
+### 5. Knowledge and Revelation  
 1. Decode the Occult Cipher – Unravel the hidden language of the junta  
 2. Interview the Last Survivor – Gather final testimony before they die  
 3. Reconstruct the Ritual Site – Map where the disappearances truly began  
@@ -144,7 +144,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Understand the Voices – Learn what the spirits of the disappeared want  
 6. Trace the Foreign Involvement – Uncover international occult networks  
 
-## 6. Legacy and Memory  
+### 6. Legacy and Memory  
 1. Build a Memorial That Screams – Create art that refuses silence  
 2. Teach the Truth to Children – Ensure schools can’t whitewash history  
 3. Pass the Torch – Train a new generation to keep watching  
@@ -154,7 +154,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Things =====
 
-## 1. Media & Transmission  
+### 1. Media & Transmission  
 1. The Unedited Broadcast Reel – A tape showing a "live" guest who vanished mid-sentence  
 2. Live Studio Microphone (Cursed) – Picks up voices of the disappeared when no one is speaking  
 3. Teleprompter with Glitches – Displays text no one typed—names, dates, warnings  
@@ -162,7 +162,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Photographic Film That Develops Itself – Images appear hours later: people who were erased, rituals in progress  
 6. Emergency Broadcast Override Key – Grants access to airwaves during blackouts; hunted by all sides  
 
-## 2. Documents & Records  
+### 2. Documents & Records  
 1. The Nunca Más Draft Copy – Annotated with redacted names and occult symbols in the margins  
 2. Disappearance Ledger – Government logbook listing victims, some with checkmarks indicating “ritual use”  
 3. Burn Notice File – Contains your name—destroy it, and they might forget you exist  
@@ -170,7 +170,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Map of Safe Houses & Black Sites – Drawn in blood, updated nightly by unknown hands  
 6. Forged Identity Packet – Includes photos, papers, and a birth certificate that wasn’t issued by any hospital  
 
-## 3. Occult & Ritual Objects  
+### 3. Occult & Ritual Objects  
 1. The General’s Rosary – Beads made from compressed ash of political prisoners  
 2. Mirror That Reflects Missing People – Shows those who vanished, but only at 3:07 AM  
 3. Ritual Bell from a Closed Church – Rung once, it silences all sound within a city block  
@@ -178,7 +178,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Vial of Holy Water (Contaminated) – Not blessed—used in dark rites to bind souls to the state  
 6. Cassette Tape Labeled “Confesión Final” – Plays a voice describing your death, in your own words  
 
-## 4. Survival & Resistance Gear  
+### 4. Survival & Resistance Gear  
 1. Whistle That Alerts Neighbors – Used during raids; blowing it risks everyone’s safety  
 2. Sewing Kit with Disappearing Thread – Used to stitch wounds—and to hide messages in clothing seams  
 3. Pocket Watch Stopped at Midnight – Belonged to a victim; restarts when someone nearby vanishes  
@@ -186,7 +186,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Burner Notebook (Self-Erasing Ink) – Words fade after 24 hours unless rewritten in blood  
 6. Crowbar Wrapped in Radio Wire – Tool for breaking in—and broadcasting from inside silenced buildings  
 
-## 5. Instruments of Power & Control  
+### 5. Instruments of Power & Control  
 1. Black Telephone (No Dial Tone) – Rings once a year. Answering connects you to the highest level of power—or something worse  
 2. Military ID Badge (Unissued Rank) – Grants access to forbidden zones; the photo slowly changes to yours  
 3. Briefcase with Biometric Lock – Contains classified audio of a president bargaining with unseen forces  
@@ -194,7 +194,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Eavesdropping Device That Hears Thoughts – Only works near those who’ve been tortured  
 6. Inkpad That Leaves No Visible Print – But anyone stamped with it becomes “invisible” to official records  
 
-## 6. Personal & Haunted Objects  
+### 6. Personal & Haunted Objects  
 1. Child’s Shoe from a Mass Grave – Still warm. Whispers lullabies in a language no one remembers  
 2. Wedding Ring with Engraved Coordinates – Leads to a body buried beneath a TV transmitter  
 3. Photo Album with Faces Cut Out – One page shows you, even if you were never there  
@@ -204,7 +204,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Places =====
 
-## 1. Media & Infrastructure  
+### 1. Media & Infrastructure  
 1. Studio 6B – Abandoned TV Studio – Where a live broadcast cut to static in 1978; equipment still hums at midnight  
 2. The Transmitter Hill Bunker – A state-run radio relay station rumored to beam coded messages into the subconscious  
 3. Clandestine Cable Access Room – Hidden basement where pirate broadcasts are routed through public networks  
@@ -212,7 +212,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. The Archive Vault (Sublevel 3) – Government audio repository with tapes that play when no machine is on  
 6. The Emergency Broadcast Booth – Reinforced booth with one button: Override All Channels. No one knows who controls it  
 
-## 2. Safe Havens & Resistance Nests  
+### 2. Safe Havens & Resistance Nests  
 1. La Casa de las Madres – Unmarked house run by survivors’ families, guarded by silence and memory  
 2. Basement of the Defunct Bookstore – Front for an underground press printing forbidden testimonies  
 3. Railway Car #47 – Derelict train car parked in a forgotten yard, used for secret meetings  
@@ -220,7 +220,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Church of Saint Memory (Unconsecrated) – Chapel with walls papered in names; candles burn without wax  
 6. The Typist’s Apartment – A lone journalist lives here, compiling reports no printer will touch  
 
-## 3. Sites of State Terror & Occult Power  
+### 3. Sites of State Terror & Occult Power  
 1. ESMA Revisited – The former Navy School now abandoned, but lights flicker in windows every November 24th  
 2. Ministry of Truth & Order (Basement Corridor D) – Where documents are burned—and some say, reborn  
 3. The Silent Courthouse – Courtroom 7 never holds trials, but echoes with voices from 1976  
@@ -228,7 +228,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. The Blood Bank Annex – Officially closed; unofficially used for rituals requiring "donations" from the detained  
 6. Observatory of National Harmony – High-altitude facility tracking “subversive energy patterns” via occult astronomy  
 
-## 4. Thresholds & In-Between Spaces  
+### 4. Thresholds & In-Between Spaces  
 1. The Midnight Bus Line (Route 19) – Only runs during blackouts; passengers board but rarely disembark  
 2. Abandoned Subway Tunnel – Platform Zero – Graffiti reads “They didn’t die. They went off-air.”  
 3. Border Radio Tower (No Signal Zone) – Stands between countries; broadcasts voices in no known language  
@@ -236,7 +236,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. The Mirror Hall in the Old Theatre – Reflections move independently. One shows Argentina as it was—and as it will be  
 6. Phone Booth at Kilometer 41 – Never repaired, yet rings once per week. Answering may connect you to the dead  
 
-## 5. Domestic Spaces Turned Haunted  
+### 5. Domestic Spaces Turned Haunted  
 1. The Apartment with Two Doors – One opens to the hallway. The other… doesn’t exist on the outside  
 2. Empty Childhood Home – Family disappeared. Furniture remains. The fridge still runs  
 3. Widow’s Balcony – She sits nightly, watching the street for a son who vanished in 1980  
@@ -244,7 +244,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Orphanage of the Forgotten Names – Children have no surnames. Records list only birth dates—and disappearance dates  
 6. The Kitchen Table Where They Came For Him – Still set for dinner. Every night, a new note appears under the salt shaker  
 
-## 6. Occult & Forbidden Grounds  
+### 6. Occult & Forbidden Grounds  
 1. The Circle of Stones Behind the Cemetery – Not on any map. Used for rites when the moon is dark  
 2. Well of Voices – Deep in a rural estate; whispers rise when you drop a tape recorder down  
 3. The Black Library – Hidden behind a false wall in the National Archives. Books written in disappearing ink  
@@ -254,7 +254,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Foes =====
 
-## 1. State Enforcers  
+### 1. State Enforcers  
 1. Task Force “Silencio” Operative – Plainclothes agents specializing in media suppression; always arrives in unmarked Ford Falcons  
 2. Military Intelligence Interrogator – Trained in psychology and torture; carries a briefcase with tape recorder and medical gloves  
 3. Federal Police Riot Officer – Wears outdated gear from the ’70s; responds to protests with practiced brutality  
@@ -262,7 +262,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Airfield Security Captain – Controls who leaves the country; holds lists of banned names and known dissidents  
 6. Coast Guard Patrolman (Disappearance Detail) – Assigned to night runs where detainees are drugged and dumped at sea  
 
-## 2. Complicit Civilians  
+### 2. Complicit Civilians  
 1. Neighborhood Watch Informant – Elderly resident who reports “suspicious activity” for extra rations or favor  
 2. Corrupt Union Foreman – Blacklists troublemakers and feeds names to the authorities for personal gain  
 3. State-TV News Anchor (Willing Collaborator) – Reads propaganda scripts with calm authority; privately attends occult functions  
@@ -270,7 +270,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Taxi Driver on the Payroll – Picks up “undesirables” and drops them at detention centers  
 6. Private School Headmaster – Reports students’ families for “subversive thinking”; hosts regime officials at dinner  
 
-## 3. Mercenaries & Hired Violence  
+### 3. Mercenaries & Hired Violence  
 1. Ex-Paratrooper Freelancer – Works for both the state and criminal syndicates; carries a silenced pistol and wire cutters  
 2. Bouncer from “El Muro” Nightclub – Enforces curfews and disposes of witnesses; knows where bodies go  
 3. Rural Enforcer (“El Capataz”) – Oversees forced labor camps on remote estates; uses cattle prods and dogs  
@@ -278,7 +278,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Black Market Surgeon – Performs emergency surgeries on wanted fugitives—for a price, or a favor  
 6. Demolition Expert (Regime Contractor) – Destroys evidence by leveling buildings; plants bombs that look like accidents  
 
-## 4. Ideological True Believers  
+### 4. Ideological True Believers  
 1. Ultra-Nationalist College Professor – Publishes essays justifying disappearances as “cleansing”; recruits student spies  
 2. Militant Catholic Chaplain – Blesses interrogation rooms; preaches that dissent is heresy  
 3. Anti-Communist Street Orator – Leads mobs against bookstores, theaters, and universities  
@@ -286,7 +286,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Veteran of the Falklands (Radicalized) – Blames liberals for Argentina’s defeat; now hunts “traitors” with military precision  
 6. Patriotic Housewife (Spy Cell Leader) – Hosts tea circles that double as surveillance networks  
 
-## 5. Opportunistic Survivors  
+### 5. Opportunistic Survivors  
 1. Stool Pigeon in the Detainee Line – Buys freedom by naming others; always appears in holding cells  
 2. Fence for Stolen Identities – Sells passports, birth certificates, and Social Security numbers of the disappeared  
 3. Ex-Guerrilla Turned Informant – Betrayed their cell for immunity; now wears a wedding ring made from a comrade’s dog tag  
@@ -294,7 +294,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Gravedigger with a List – Buries bodies in unmarked plots—but keeps coordinates for “future reference”  
 6. Radio Pirate Selling Airtime – Lets anyone broadcast… for cash or secrets, regardless of who gets hurt  
 
-## 6. Occult-Adjacent Enforcers  
+### 6. Occult-Adjacent Enforcers  
 1. Regime Occult Assistant – Not a mystic, but a loyal aide who prepares ritual spaces: cleans blood, arranges bones, secures candles  
 2. Archivist of the Forbidden Files – Wears gloves, never speaks; retrieves records for dark ceremonies  
 3. Driver for the “Night Commission” – Chauffeurs officials to remote sites; keeps the engine running while they work  
@@ -304,7 +304,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 
 ===== Sides =====
 
-## 1. State Power & The Hidden Regime  
+### 1. State Power & The Hidden Regime  
 1. La Comisión del Silencio (The Silence Commission) – A shadow council within the government that decides who vanishes and why; meets only in soundproofed rooms during blackouts  
 2. Dirección de Equilibrio Nacional (DEN) – Not officially recognized, but controls intelligence, media, and occult operations under the guise of “national stability”  
 3. Familia Grau – A military dynasty spanning three generations; owns radio stations, sugar plantations, and a private cemetery with no names  
@@ -312,7 +312,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Proyecto Eternidad – A classified program merging state terror with ritual sacrifice to ensure the regime never falls  
 6. La Red de los Miradores (The Watchers’ Network) – Civil servants, teachers, and clerks embedded across cities who report dissent—not out of loyalty, but fear of being reported themselves  
 
-## 2. Resistance & Truth-Seekers  
+### 2. Resistance & Truth-Seekers  
 1. Los Que Quedaron (Those Who Remained) – Survivors of detention centers who now document crimes using stolen broadcast equipment and dead-letter drops  
 2. Radio Nunca Más – A pirate signal broadcasting testimonies from hidden transmitters; changes frequency every 72 hours  
 3. Archivo Vivo – A decentralized network of librarians, journalists, and nuns preserving uncensored records in church basements and subway tunnels  
@@ -320,7 +320,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Comité del Último Testigo – A cell dedicated to protecting the final survivor of each major massacre; rotates safe houses weekly  
 6. Cámara Oscura (The Dark Chamber) – Former film editors and camera operators who reconstruct erased footage from fragments and memory  
 
-## 3. Occult Orders & Secret Societies  
+### 3. Occult Orders & Secret Societies  
 1. La Hermandad del Umbral (The Threshold Brotherhood) – Elite officers and clergy who perform rituals at midnight using names from the Disappearance Ledgers  
 2. Orden de la Página Blanca – Believes history must be rewritten by erasing individuals entirely; uses cursed typewriters and ink made from bone ash  
 3. Sociedad del Reloj Invertido – Worships time as a spiral; conducts ceremonies when clocks stop or run backward  
@@ -328,7 +328,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Culto del Estado Eterno – Not religious, but ritualistic; views the nation as a living god sustained by silence and sacrifice  
 6. La Liga de los Sin Nombre – An underground coven of former bureaucrats who now use red tape as a magical system—filing false reports to summon or banish people  
 
-## 4. Media & Information Factions  
+### 4. Media & Information Factions  
 1. Pan y Televisión (Bread & Television) – The national broadcaster that sanitizes news; its executives receive monthly visits from unnamed men in dark coats  
 2. Canal 9 Fantasma – A defunct station whose signal occasionally returns, airing programs no one produced—featuring hosts who died years ago  
 3. La Agencia de Noticias Oficiales (ANO) – Distributes approved headlines; reporters who deviate are reassigned to “media reeducation” farms  
@@ -336,7 +336,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Los Editores del Silencio – Film cutters who work after hours to restore banned scenes into reruns and commercials  
 6. La Cadena del Testimonio – A relay network where witnesses pass recordings hand-to-hand until they reach international press  
 
-## 5. Foreign & Transnational Forces  
+### 5. Foreign & Transnational Forces  
 1. Operación Cóndor Ampliado – The original Cold War alliance reborn—now includes digital surveillance and psychic warfare units  
 2. Embajada Fantasma (U.S. Liaison Group - Unacknowledged) – Operates outside diplomatic channels; funds deniable operations through shell corporations  
 3. La Misión Alemana – Descendants of WWII exiles embedded in Argentine science and engineering; experiment with mind control via radio waves  
@@ -344,7 +344,7 @@ A Dark but realistic Roleplaying Game about Nunca Mas: The Report of the Argenti
 5. Corporación Panamericana de Comunicaciones (CPC) – Multinational media conglomerate that buys local stations to suppress uncomfortable truths  
 6. Alianza del Sur Profundo – A rumored pact between South American dictatorships to share torture techniques, burial sites, and occult knowledge  
 
-## 6. Urban & Folk Networks  
+### 6. Urban & Folk Networks  
 1. Los Trenes del Olvido – Railroad workers who control access to forgotten lines; some say they transport more than cargo at night  
 2. Barrio de las Ventanas Ciegas – A neighborhood where every home has boarded-up windows; residents communicate through wall taps and gestures  
 3. La Hermandad de los Teléfonos Muertos – Scavengers who reactivate disconnected phone lines to listen to echoes of past calls  

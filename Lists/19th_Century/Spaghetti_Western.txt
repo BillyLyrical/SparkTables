@@ -4,7 +4,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 
 ===== Roles =====
 
-## 1. The Gunslinger
+### 1. The Gunslinger
 1. Fast-draw specialist with lightning reflexes
 2. Haunted veteran of countless gunfights
 3. Methodical marksman who never misses
@@ -12,7 +12,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Young hotshot looking to make a name
 6. Retired killer trying to live peacefully
 
-## 2. The Lawman
+### 2. The Lawman
 1. Corrupt sheriff in a company town
 2. Federal marshal tracking dangerous outlaws
 3. Bumbling local law with good intentions
@@ -20,7 +20,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Hard-nosed Texas Ranger
 6. Judge with unlimited jurisdiction
 
-## 3. The Outlaw
+### 3. The Outlaw
 1. Noble bandit who robs from the rich
 2. Cold-blooded killer for hire
 3. Charismatic gang leader
@@ -28,7 +28,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Professional bank robber
 6. Vengeful ex-convict seeking justice
 
-## 4. The Professional
+### 4. The Professional
 1. Grizzled bounty hunter with a price list
 2. Mysterious stranger with unknown motives
 3. Traveling gambler and card sharp
@@ -36,7 +36,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Pinkerton detective in disguise
 6. Medicine show con artist
 
-## 5. The Innocent
+### 5. The Innocent
 1. Preacher trying to save lost souls
 2. Schoolmarm bringing civilization west
 3. Immigrant seeking a better life
@@ -44,7 +44,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Widowed farmer protecting family
 6. City dweller lost in the wilderness
 
-## 6. The Villain
+### 6. The Villain
 1. Railroad baron destroying communities
 2. Sadistic bounty killer
 3. Crooked politician pulling strings
@@ -54,7 +54,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 
 ===== Ties =====
 
-## 1. Blood Oaths
+### 1. Blood Oaths
 1. Sworn brotherhood forged in a desert gunfight  
 2. Vow to avenge a murdered sibling  
 3. Pact to protect each other’s last living family member  
@@ -62,7 +62,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Oath taken over a shared bottle of whiskey at dawn  
 6. Binding promise made at a grave, sealed with a bullet  
 
-## 2. Shared Trauma
+### 2. Shared Trauma
 1. Survivors of the same massacre that wiped out their town  
 2. Both witnessed the same man kill a child—and did nothing  
 3. Captured and tortured together by the same militia  
@@ -70,7 +70,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Both were framed for crimes they didn’t commit  
 6. Witnessed each other break under torture—and still trust each other  
 
-## 3. Debt & Duty
+### 3. Debt & Duty
 1. One saved the other’s life—now they owe a year’s service  
 2. Borrowed money to buy a gun—and now must repay it in blood  
 3. Took care of the other’s child during a raid  
@@ -78,7 +78,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Swore to deliver a letter to someone who’s now dead  
 6. Left a partner behind in a burning saloon—must make it right  
 
-## 4. Forbidden Affections
+### 4. Forbidden Affections
 1. In love with the enemy’s daughter  
 2. Married to a woman who doesn’t know he’s an outlaw  
 3. Secretly caring for the lawman who hunts them  
@@ -86,7 +86,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Romantic bond across racial lines in a town that hates it  
 6. Obsessed with a ghost—someone they loved who vanished in the desert  
 
-## 5. Rivalries & Resentments
+### 5. Rivalries & Resentments
 1. Once best friends—now enemies over a woman and a betrayal  
 2. Twin brothers fighting on opposite sides of a war  
 3. The gunslinger who stole their reputation—and their name  
@@ -94,7 +94,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. The man who shot their horse—and still rides it  
 6. A rival who keeps surviving every showdown—and won’t die  
 
-## 6. Sacred Trusts
+### 6. Sacred Trusts
 1. Guarding a secret that could burn a town to ash  
 2. Carrying a child who’s the last heir to a murdered dynasty  
 3. Holding a letter that names the real killer of a beloved sheriff  
@@ -104,7 +104,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 
 ===== Needs =====
 
-## 1. Vengeance
+### 1. Vengeance
 1. Hunt the man who murdered your father—no matter how long it takes  
 2. Make the railroad baron pay for burning your village  
 3. Kill every member of the gang that left you for dead in the canyon  
@@ -112,7 +112,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Avenge your lover’s death by destroying the man who ordered it  
 6. Wipe out a bloodline that wronged your family a generation ago  
 
-## 2. Redemption
+### 2. Redemption
 1. Atone for massacring an innocent village by saving another  
 2. Protect someone as pure as the soul you once took  
 3. Return stolen gold to the people you betrayed  
@@ -120,7 +120,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Raise an orphan whose parents you gunned down  
 6. Die saving a town that hates your name  
 
-## 3. Freedom
+### 3. Freedom
 1. Escape the noose, the law, and your past—once and for all  
 2. Buy a boat and sail east, never looking back at the West  
 3. Break your partner out of the territorial prison  
@@ -128,7 +128,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Secure enough gold to vanish into Mexico forever  
 6. Free a loved one from indentured servitude to a mining tycoon  
 
-## 4. Fortune
+### 4. Fortune
 1. Find the buried payroll from the Great Santa Fe Robbery  
 2. Win a high-stakes poker game that’ll change your life  
 3. Steal the deed to the richest ranch in three territories  
@@ -136,7 +136,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Locate the lost Jesuit mine whispered about in Apache legends  
 6. Swindle a railroad baron out of his private train car—and everything in it  
 
-## 5. Legacy
+### 5. Legacy
 1. Build a town where outcasts like you can live in peace  
 2. Pass your guns to a worthy heir before your final duel  
 3. Leave behind a name children will whisper with awe, not fear  
@@ -144,7 +144,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Plant an orchard on the ashes of your enemy’s estate  
 6. Father a child who’ll never have to pull a trigger  
 
-## 6. Truth
+### 6. Truth
 1. Uncover who really killed the governor—and why  
 2. Learn your true name, hidden since childhood  
 3. Find out if your brother’s ghost is real… or guilt  
@@ -404,7 +404,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 
 ===== Rides =====
 
-## 1. Horses & Steeds
+### 1. Horses & Steeds
 1. Painted Mustang - Wild horse with distinctive white and black markings, skittish but fast
 2. Old War Horse - Battle-tested mare, steady under gunfire, missing an eye
 3. Racing Colt - Young, untrained but lightning quick, throws riders easily
@@ -412,7 +412,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Lame Stallion - Once proud, now limping, but still responds to the right touch
 6. Stolen Horse - Fresh mount with a bullet wound in its side, blood trail following
 
-## 2. Wheeled Conveyances
+### 2. Wheeled Conveyances
 1. Busted Wagon - Broken wheel, covered in bloodstains, still has supplies inside
 2. Fast Coach - Six horses, leather suspension, belongs to someone important
 3. Gypsy Cart - Colorful, loaded with mysterious goods, fortune teller inside
@@ -420,7 +420,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Prison Wagon - Bars on windows, chains hanging loose, keys still in the lock
 6. Empty Hearse - Black carriage, wide doors open, coffin-sized space waiting
 
-## 3. River & Water Craft
+### 3. River & Water Craft
 1. Dingy Rowboat - Rotted hull, single oar, crosses the river in three trips
 2. Fishing Boat - Small sail, hidden weapons under the seats, old fisherman aboard
 3. River Ferry - Cable-guided, takes passengers and horses, operator long dead
@@ -428,7 +428,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Paddle Boat - Steam-powered, luxury seats, runs on whiskey instead of coal
 6. Sinking Boat - Hole in the bottom, taking on water, worth saving?
 
-## 4. Exotic Mounts
+### 4. Exotic Mounts
 1. Camel - Desert bred, spits at strangers, can go days without water
 2. Oxen Team - Slow but strong, won't run from danger, good for heavy loads
 3. Wild Burro - Nervous, kicks hard, but knows every trail in a hundred miles
@@ -436,7 +436,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Bull - Massive, unpredictable, but no bandit wants to tangle with one
 6. Mountain Goat - Sure-footed as a horse, climbs cliffs, rider must be skilled
 
-## 5. Mechanized Transport
+### 5. Mechanized Transport
 1. Steam Carriage - Belches smoke, loud as thunder, breaks down every twenty miles
 2. Motor Wagon - Early automobile, four cylinders, attracts every eye in town
 3. Train Car - Passenger car, full of sleeping passengers, no conductor aboard
@@ -444,7 +444,7 @@ A Roleplaying Game about Spaghetti westerns, like Sergio Leone's films, and Barb
 5. Motorcycle - Single cylinder, dangerous to ride, faster than any horse
 6. Biplane - Crashed in the desert, pilot dead, engine might still work
 
-## 6. Miscellaneous Conveyances
+### 6. Miscellaneous Conveyances
 1. Hand Cart - Small, quiet, good for sneaking, carries one person's gear
 2. Sedan Chair - Carried by four men, luxurious but slow, draws attention
 3. Sleigh - No horses attached, runners bloody, recent use obvious

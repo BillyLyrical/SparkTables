@@ -2,10 +2,9 @@
 
 Generic Male Descriptives
 
-
 ===== Body =====
 
-1. Lean / Athletic
+### 1. Lean / Athletic
 1. Defined
 2. Slim
 3. Toned
@@ -13,7 +12,7 @@ Generic Male Descriptives
 5. Lithe
 6. Ripped
 
-2. Muscular / Strong
+### 2. Muscular / Strong
 1. Burly
 2. Brawny
 3. Beefy
@@ -21,7 +20,7 @@ Generic Male Descriptives
 5. Rugged
 6. Sturdy
 
-3. Average / Standard
+### 3. Average / Standard
 1. Average
 2. Typical
 3. Ordinary
@@ -29,7 +28,7 @@ Generic Male Descriptives
 5. Regular
 6. Unremarkable
 
-4. Overweight / Heavy
+### 4. Overweight / Heavy
 1. Chubby
 2. Plump
 3. Portly
@@ -37,7 +36,7 @@ Generic Male Descriptives
 5. Stocky
 6. Thickset
 
-5. Tall / Lanky
+### 5. Tall / Lanky
 1. Lanky
 2. Gangly
 3. Towering
@@ -45,7 +44,7 @@ Generic Male Descriptives
 5. Lean-tall
 6. Slender
 
-6. Compact / Short
+### 6. Compact / Short
 1. Compact
 2. Sturdy-short
 3. Squat
@@ -55,7 +54,7 @@ Generic Male Descriptives
 
 ===== Hair =====
 
-1. Length & Flow
+### 1. Length & Flow
 1. Bald
 2. Short
 3. Buzzed
@@ -63,7 +62,7 @@ Generic Male Descriptives
 5. Shoulder-length
 6. Flowing
 
-2. Texture & Feel
+### 2. Texture & Feel
 1. Coarse
 2. Fine
 3. Thick
@@ -71,7 +70,7 @@ Generic Male Descriptives
 5. Wiry
 6. Silky
 
-3. Style & Grooming
+### 3. Style & Grooming
 1. Neat
 2. Messy
 3. Tousled
@@ -79,7 +78,7 @@ Generic Male Descriptives
 5. Spiked
 6. Unkempt
 
-4. Curl & Wave
+### 4. Curl & Wave
 1. Straight
 2. Wavy
 3. Curly
@@ -87,7 +86,7 @@ Generic Male Descriptives
 5. Kinky
 6. Frizzy
 
-5. Density & Coverage
+### 5. Density & Coverage
 1. Full
 2. Sparse
 3. Receding
@@ -95,7 +94,7 @@ Generic Male Descriptives
 5. Lush
 6. Patchy
 
-6. Color & Tone
+### 6. Color & Tone
 1. Salt-and-pepper
 2. Jet-black
 3. Sandy
@@ -106,7 +105,7 @@ Generic Male Descriptives
 
 ===== Eyes =====
 
-1. Color
+### 1. Color
 1. Hazel
 2. Steel-gray
 3. Deep brown
@@ -114,7 +113,7 @@ Generic Male Descriptives
 5. Green
 6. Amber
 
-2. Shape
+### 2. Shape
 1. Almond-shaped
 2. Hooded
 3. Round
@@ -122,7 +121,7 @@ Generic Male Descriptives
 5. Deep-set
 6. Wide-set
 
-3. Expression
+### 3. Expression
 1. Piercing
 2. Warm
 3. Stern
@@ -130,7 +129,7 @@ Generic Male Descriptives
 5. Intense
 6. Distant
 
-4. Condition & Clarity
+### 4. Condition & Clarity
 1. Bright
 2. Bloodshot
 3. Clear
@@ -138,7 +137,7 @@ Generic Male Descriptives
 5. Glazed
 6. Sharp
 
-5. Size & Prominence
+### 5. Size & Prominence
 1. Large
 2. Small
 3. Prominent
@@ -146,7 +145,7 @@ Generic Male Descriptives
 5. Average
 6. Expressive
 
-6. Mood & Gaze
+### 6. Mood & Gaze
 1. Watchful
 2. Distracted
 3. Steely
@@ -157,7 +156,7 @@ Generic Male Descriptives
 
 ===== Nose =====
 
-1. Size
+### 1. Size
 1. Large
 2. Small
 3. Average
@@ -165,7 +164,7 @@ Generic Male Descriptives
 5. Petite
 6. Prominent
 
-2. Shape
+### 2. Shape
 1. Straight
 2. Hooked
 3. Roman
@@ -173,7 +172,7 @@ Generic Male Descriptives
 5. Aquiline
 6. Crooked
 
-3. Bridge & Profile
+### 3. Bridge & Profile
 1. High-bridged
 2. Low-bridged
 3. Flat
@@ -181,7 +180,7 @@ Generic Male Descriptives
 5. Sloped
 6. Angular
 
-4. Tip & Nostrils
+### 4. Tip & Nostrils
 1. Pointed
 2. Rounded
 3. Bulbous
@@ -189,7 +188,7 @@ Generic Male Descriptives
 5. Upturned
 6. Drooping
 
-5. Texture & Features
+### 5. Texture & Features
 1. Ruddy
 2. Weathered
 3. Bumpy
@@ -197,7 +196,7 @@ Generic Male Descriptives
 5. Veined
 6. Scarred
 
-6. Overall Impression
+### 6. Overall Impression
 1. Distinguished
 2. Rugged
 3. Sharp
@@ -208,7 +207,7 @@ Generic Male Descriptives
 
 ===== Mouth =====
 
-1. Shape & Structure
+### 1. Shape & Structure
 1. Wide
 2. Narrow
 3. Full-lipped
@@ -216,7 +215,7 @@ Generic Male Descriptives
 5. Bow-shaped
 6. Straight-lined
 
-2. Expression & Demeanor
+### 2. Expression & Demeanor
 1. Stern
 2. Smirking
 3. Grinning
@@ -224,7 +223,7 @@ Generic Male Descriptives
 5. Relaxed
 6. Tight-lipped
 
-3. Condition & Texture
+### 3. Condition & Texture
 1. Chapped
 2. Smooth
 3. Cracked
@@ -232,7 +231,7 @@ Generic Male Descriptives
 5. Moist
 6. Weathered
 
-4. Movement & Speech
+### 4. Movement & Speech
 1. Articulate
 2. Mumbling
 3. Expressive
@@ -240,7 +239,7 @@ Generic Male Descriptives
 5. Loose
 6. Animated
 
-5. Size & Proportion
+### 5. Size & Proportion
 1. Small
 2. Large
 3. Balanced
@@ -248,7 +247,7 @@ Generic Male Descriptives
 5. Delicate
 6. Square-jawed
 
-6. Overall Impression
+### 6. Overall Impression
 1. Commanding
 2. Friendly
 3. Reserved
@@ -258,7 +257,7 @@ Generic Male Descriptives
 
 ===== Face =====
 
-1. Shape & Structure
+### 1. Shape & Structure
 1. Square-jawed
 2. Angular
 3. Oval
@@ -266,7 +265,7 @@ Generic Male Descriptives
 5. Long
 6. Chiseled
 
-2. Skin Texture & Tone
+### 2. Skin Texture & Tone
 1. Weathered
 2. Rugged
 3. Smooth
@@ -274,7 +273,7 @@ Generic Male Descriptives
 5. Leathery
 6. Clear
 
-3. Expression & Demeanor
+### 3. Expression & Demeanor
 1. Stern
 2. Kindly
 3. Intense
@@ -282,7 +281,7 @@ Generic Male Descriptives
 5. Approachable
 6. Imposing
 
-4. Features & Prominence
+### 4. Features & Prominence
 1. Broad
 2. Narrow
 3. High-cheekboned
@@ -290,7 +289,7 @@ Generic Male Descriptives
 5. Deep-lined
 6. Soft-featured
 
-5. Age & Wear
+### 5. Age & Wear
 1. Youthful
 2. Grizzled
 3. Wrinkled
@@ -298,7 +297,7 @@ Generic Male Descriptives
 5. Fresh-faced
 6. Mature
 
-6. Overall Impression
+### 6. Overall Impression
 1. Distinguished
 2. Ordinary
 3. Commanding
@@ -309,7 +308,7 @@ Generic Male Descriptives
 
 ===== Chin =====
 
-1. Shape
+### 1. Shape
 1. Square
 2. Pointed
 3. Rounded
@@ -317,7 +316,7 @@ Generic Male Descriptives
 5. Angular
 6. Tapered
 
-2. Prominence
+### 2. Prominence
 1. Strong
 2. Weak
 3. Pronounced
@@ -325,7 +324,7 @@ Generic Male Descriptives
 5. Jutting
 6. Subtle
 
-3. Definition & Contour
+### 3. Definition & Contour
 1. Chiseled
 2. Soft
 3. Defined
@@ -333,7 +332,7 @@ Generic Male Descriptives
 5. Sharp
 6. Sloped
 
-4. Size
+### 4. Size
 1. Broad
 2. Narrow
 3. Large
@@ -341,7 +340,7 @@ Generic Male Descriptives
 5. Proportional
 6. Oversized
 
-5. Texture & Surface
+### 5. Texture & Surface
 1. Smooth
 2. Dimpled
 3. Scarred
@@ -349,7 +348,7 @@ Generic Male Descriptives
 5. Clean-shaven
 6. Stubbled
 
-6. Overall Impression
+### 6. Overall Impression
 1. Commanding
 2. Refined
 3. Boyish
@@ -360,7 +359,7 @@ Generic Male Descriptives
 
 ===== Ears =====
 
-1. Size
+### 1. Size
 1. Large
 2. Small
 3. Average
@@ -368,7 +367,7 @@ Generic Male Descriptives
 5. Petite
 6. Proportionate
 
-2. Shape
+### 2. Shape
 1. Rounded
 2. Pointed
 3. Lobed
@@ -376,7 +375,7 @@ Generic Male Descriptives
 5. Cupped
 6. Irregular
 
-3. Prominence
+### 3. Prominence
 1. Prominent
 2. Close-set
 3. Sticking out
@@ -384,7 +383,7 @@ Generic Male Descriptives
 5. Flared
 6. Subtle
 
-4. Position & Angle
+### 4. Position & Angle
 1. High-set
 2. Low-set
 3. Forward-tilted
@@ -392,7 +391,7 @@ Generic Male Descriptives
 5. Symmetrical
 6. Asymmetrical
 
-5. Texture & Features
+### 5. Texture & Features
 1. Wrinkled
 2. Smooth
 3. Veined
@@ -400,7 +399,7 @@ Generic Male Descriptives
 5. Scarred
 6. Weathered
 
-6. Overall Impression
+### 6. Overall Impression
 1. Noticeable
 2. Unremarkable
 3. Rugged
@@ -410,7 +409,7 @@ Generic Male Descriptives
 
 ===== Skin =====
 
-1. Tone & Hue
+### 1. Tone & Hue
 1. Olive
 2. Fair
 3. Tan
@@ -418,7 +417,7 @@ Generic Male Descriptives
 5. Sallow
 6. Bronze
 
-2. Texture
+### 2. Texture
 1. Smooth
 2. Rough
 3. Leathery
@@ -426,7 +425,7 @@ Generic Male Descriptives
 5. Coarse
 6. Weathered
 
-3. Condition
+### 3. Condition
 1. Clear
 2. Blotchy
 3. Oily
@@ -434,7 +433,7 @@ Generic Male Descriptives
 5. Flaky
 6. Dewy
 
-4. Signs of Age or Wear
+### 4. Signs of Age or Wear
 1. Wrinkled
 2. Youthful
 3. Sun-damaged
@@ -442,7 +441,7 @@ Generic Male Descriptives
 5. Lined
 6. Unlined
 
-5. Surface Features
+### 5. Surface Features
 1. Freckled
 2. Scarred
 3. Veined
@@ -450,7 +449,7 @@ Generic Male Descriptives
 5. Stubbled
 6. Unblemished
 
-6. Overall Impression
+### 6. Overall Impression
 1. Rugged
 2. Healthy
 3. Grizzled
@@ -460,7 +459,7 @@ Generic Male Descriptives
 
 ===== Features =====
 
-1. Facial Marks
+### 1. Facial Marks
 1. Scar across cheek
 2. Prominent mole
 3. Eyebrow notch
@@ -468,7 +467,7 @@ Generic Male Descriptives
 5. Birthmark on temple
 6. Shrapnel dimple
 
-2. Facial Hair Traits
+### 2. Facial Hair Traits
 1. Patchy beard
 2. Salt-and-pepper goatee
 3. Handlebar mustache
@@ -476,7 +475,7 @@ Generic Male Descriptives
 5. Braided sideburns
 6. Full beard with chin braid
 
-3. Unusual Eyes or Gaze
+### 3. Unusual Eyes or Gaze
 1. Heterochromia (two-colored eyes)
 2. Lazy eye
 3. Intense unblinking stare
@@ -484,7 +483,7 @@ Generic Male Descriptives
 5. Glass eye
 6. Deep-set eyes with heavy lids
 
-4. Hair Anomalies
+### 4. Hair Anomalies
 1. Widow’s peak
 2. Bald spot with fringe
 3. Single silver streak
@@ -492,7 +491,7 @@ Generic Male Descriptives
 5. Permanent cowlick
 6. Shaved sides with top knot
 
-5. Posture or Physical Quirks
+### 5. Posture or Physical Quirks
 1. Permanent limp
 2. Hunched shoulders
 3. One shoulder higher than the other
@@ -500,7 +499,7 @@ Generic Male Descriptives
 5. Twists ring when nervous
 6. Left hand tremor
 
-6. Accessories or Modifications
+### 6. Accessories or Modifications
 1. Gold front tooth
 2. Nose ring
 3. Tribal ear gauge
@@ -510,7 +509,7 @@ Generic Male Descriptives
 
 ===== Scars =====
 
-1. Facial Scars
+### 1. Facial Scars
 1. Thin scar across eyebrow
 2. Knife nick on cheek
 3. Burn mark along jawline
@@ -518,7 +517,7 @@ Generic Male Descriptives
 5. Stitched gash on forehead
 6. Old dueling slash near lip
 
-2. Body Scars
+### 2. Body Scars
 1. Surgical scar across abdomen
 2. Ragged shoulder wound
 3. Circular bullet scar
@@ -526,7 +525,7 @@ Generic Male Descriptives
 5. Burned forearm (old kitchen fire)
 6. Faded tattoo removal scar
 
-3. Wrinkles & Lines
+### 3. Wrinkles & Lines
 1. Deep crow’s feet
 2. Furrowed brow lines
 3. Nasolabial folds
@@ -534,7 +533,7 @@ Generic Male Descriptives
 5. Forehead creases
 6. Neck cord wrinkles
 
-4. Hair & Pigment Changes
+### 4. Hair & Pigment Changes
 1. Salt-and-pepper temples
 2. Fully gray beard
 3. Receding hairline
@@ -542,7 +541,7 @@ Generic Male Descriptives
 5. White chest hair
 6. Patchy eyebrow graying
 
-5. Skin Texture & Tone Shifts
+### 5. Skin Texture & Tone Shifts
 1. Leathery sun-damaged skin
 2. Age spots on hands
 3. Broken capillaries on nose
@@ -550,14 +549,12 @@ Generic Male Descriptives
 5. Yellowed sclera (eye whites)
 6. Dry, flaky scalp
 
-6. Posture & Physical Wear
+### 6. Posture & Physical Wear
 1. Stooped shoulders
 2. Arthritic knuckles
 3. Slight limp from old injury
 4. Stiff neck from tension
 5. Rounded upper back
 6. Calloused hands with cracked knuckles
-
-
 
 

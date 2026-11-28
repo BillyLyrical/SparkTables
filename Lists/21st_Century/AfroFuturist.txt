@@ -4,7 +4,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === ROLES ===
 
-1. Star Command
+### 1. Star Command
 1. Cosmic Detective
 2. Space Diplomat
 3. Astro Engineer
@@ -12,7 +12,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Nebula Navigator
 6. Solar Priest
 
-2. Street Legends
+### 2. Street Legends
 1. Funk Lord
 2. Glam Gangster
 3. Chrome Panther
@@ -20,7 +20,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Psychedelic Hustler
 6. Velvet Vigilante
 
-3. Spiritual Warriors
+### 3. Spiritual Warriors
 1. Ancestor Channeler
 2. Drum Circle Seer
 3. Starlight Healer
@@ -28,7 +28,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Cosmic Griot
 6. Oracle of Soul
 
-4. Rebels & Outlaws
+### 4. Rebels & Outlaws
 1. Freedom Pilot
 2. Data Smuggler
 3. Memory Thief
@@ -36,7 +36,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Ghost Codebreaker
 6. Off-Grid Prophet
 
-5. Artists & Visionaries
+### 5. Artists & Visionaries
 1. Hologram Poet
 2. Synth Weaver
 3. Light Sculptor
@@ -44,7 +44,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Dream Painter
 6. Sound Architect
 
-6. Elders & Keepers
+### 6. Elders & Keepers
 1. Star Elder
 2. Memory Keeper
 3. Funk Archivist
@@ -54,7 +54,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === TIES ===
 
-1. Blood & Ancestors
+### 1. Blood & Ancestors
 1. Twin Flame
 2. Stolen Sibling
 3. Cursed Bloodline
@@ -62,7 +62,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Spirit Twin
 6. Cosmic Kin
 
-2. Crew Loyalty
+### 2. Crew Loyalty
 1. Funk Family
 2. Starship Siblings
 3. Bassline Brotherhood
@@ -70,7 +70,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Chrome Crew
 6. Velvet Collective
 
-3. Love & Rivalry
+### 3. Love & Rivalry
 1. Rival Lovers
 2. Ex-Lover, Now Foe
 3. Forbidden Romance
@@ -78,7 +78,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Soul Bond
 6. Broken Harmony
 
-4. Secrets Shared
+### 4. Secrets Shared
 1. Witnessed Star Death
 2. Shared Dream Vision
 3. Stole Cosmic Code
@@ -86,7 +86,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Sang Same Frequency
 6. Felt Ancestor Call
 
-5. Betrayals
+### 5. Betrayals
 1. Leaked Star Map
 2. Sold Funk Secret
 3. Framed Crewmate
@@ -94,7 +94,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Fake Defector
 6. Stole Memory Core
 
-6. Spiritual Bonds
+### 6. Spiritual Bonds
 1. Drum Circle Oath
 2. Shared Ancestor
 3. Starlight Initiation
@@ -104,7 +104,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === NEEDS ===
 
-1. Justice & Truth
+### 1. Justice & Truth
 1. Avenge Ancestors
 2. Expose Corporate Lie
 3. Recover Stolen Song
@@ -112,7 +112,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Restore Cosmic Balance
 6. Unmask False Prophet
 
-2. Freedom & Power
+### 2. Freedom & Power
 1. Liberate Star Colony
 2. Control Bass Frequency
 3. Steal Solar Core
@@ -120,7 +120,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Command Starship
 6. Break Gravity Chains
 
-3. Identity & Legacy
+### 3. Identity & Legacy
 1. Find True Name
 2. Reclaim Stolen Past
 3. Heal Generational Wound
@@ -128,7 +128,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Meet Star Ancestor
 6. Sing Lost Anthem
 
-4. Survival
+### 4. Survival
 1. Escape Data Prison
 2. Outrun Chrome Patrol
 3. Hide in Neon Alley
@@ -136,7 +136,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Cross Void Desert
 6. Dodge Memory Wipe
 
-5. Expression
+### 5. Expression
 1. Drop Truth Bomb
 2. Paint Cosmic Mural
 3. Broadcast Rebel Anthem
@@ -144,7 +144,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Sculpt Sound Form
 6. Dance Through Fire
 
-6. Connection
+### 6. Connection
 1. Reunite Scattered Crew
 2. Heal Broken Harmony
 3. Link to Ancestors
@@ -154,7 +154,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === THINGS ===
 
-1. Tech & Funk
+### 1. Tech & Funk
 1. Bassline Generator
 2. Hologram Mirror
 3. Starlight Synthesizer
@@ -162,7 +162,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity Boots
 6. Chrome Visor
 
-2. Sacred Relics
+### 2. Sacred Relics
 1. Ancestor Drum
 2. Cosmic Quill
 3. Star Map Scarf
@@ -170,7 +170,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Funk Bible
 6. Dream Locket
 
-3. Weapons & Tools
+### 3. Weapons & Tools
 1. Sound Blaster
 2. Light Whip
 3. Data Dagger
@@ -178,7 +178,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bass Grenade
 6. Truth Mirror
 
-4. Personal Style
+### 4. Personal Style
 1. Velvet Cape
 2. Glitter Gloves
 3. Platform Boots
@@ -186,7 +186,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Cosmic Sunglasses
 6. Ancestor Necklace
 
-5. Keys & Tokens
+### 5. Keys & Tokens
 1. Starship Keycard
 2. Data Vault Code
 3. Ancestor Frequency
@@ -194,7 +194,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Memory Core Key
 6. Funk Passport
 
-6. Contraband
+### 6. Contraband
 1. Forbidden Anthem
 2. Stolen Star Map
 3. Rebel Manifesto
@@ -204,7 +204,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === PLACES ===
 
-1. Urban Futures
+### 1. Urban Futures
 1. Neon Bazaar
 2. Bassline District
 3. Chrome Ghetto
@@ -212,7 +212,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Alley
 6. Synth Market
 
-2. Cosmic Zones
+### 2. Cosmic Zones
 1. Solar Citadel
 2. Nebula Lounge
 3. Starlight Garden
@@ -220,7 +220,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity Club
 6. Ancestor Orbit
 
-3. Hidden Sanctuaries
+### 3. Hidden Sanctuaries
 1. Memory Vault
 2. Funk Archive
 3. Drum Circle Grove
@@ -228,7 +228,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Dreamer’s Loft
 6. Bassline Sanctuary
 
-4. Power Centers
+### 4. Power Centers
 1. Corporate Spire
 2. Chrome HQ
 3. Data Prison
@@ -236,7 +236,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. False Prophet Temple
 6. Gravity Control
 
-5. Natural Wonders
+### 5. Natural Wonders
 1. Singing Dunes
 2. Light Falls
 3. Sound Canyon
@@ -244,7 +244,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline River
 6. Ancestor Grove
 
-6. Rebel Havens
+### 6. Rebel Havens
 1. Freedom Station
 2. Off-Grid Oasis
 3. Pirate Satellite
@@ -254,7 +254,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === FOES ===
 
-1. Corporate Oppressors
+### 1. Corporate Oppressors
 1. Chrome CEO
 2. Data Warden
 3. Memory Eraser
@@ -262,7 +262,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Funk Censor
 6. Gravity Enforcer
 
-2. False Prophets
+### 2. False Prophets
 1. Cult Leader
 2. Fake Ancestor
 3. Soul Stealer
@@ -270,7 +270,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Truth Twister
 6. Dream Corruptor
 
-3. Chrome Enforcers
+### 3. Chrome Enforcers
 1. Chrome Patrol
 2. Synth Soldier
 3. Data Drone
@@ -278,7 +278,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Memory Hunter
 6. Bassline Sniper
 
-4. Cosmic Traitors
+### 4. Cosmic Traitors
 1. Turncoat Star Pilot
 2. Stolen Identity
 3. Leaked Frequency
@@ -286,7 +286,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Saboteur DJ
 6. Poisoned Prophet
 
-5. Systemic Horrors
+### 5. Systemic Horrors
 1. Memory Wipe
 2. Funk Suppression
 3. Ancestor Erasure
@@ -294,7 +294,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Sound Silence
 6. Starlight Blindness
 
-6. Natural Threats
+### 6. Natural Threats
 1. Sound Storm
 2. Void Leech
 3. Light Eater
@@ -304,7 +304,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === SIDES ===
 
-1. Cosmic Resistance
+### 1. Cosmic Resistance
 1. Freedom Collective
 2. Off-Grid Alliance
 3. Bassline Brotherhood
@@ -312,7 +312,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Star Elders
 6. Funk Liberation Front
 
-2. Corporate Powers
+### 2. Corporate Powers
 1. Chrome Dominion
 2. Data Empire
 3. Gravity Syndicate
@@ -320,7 +320,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Monopoly
 6. Funk Suppression Bureau
 
-3. Spiritual Orders
+### 3. Spiritual Orders
 1. Ancestor Choir
 2. Drum Circle Sect
 3. Starlight Healers
@@ -328,7 +328,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Cosmic Griots
 6. Dream Weavers
 
-4. Rebel Factions
+### 4. Rebel Factions
 1. Data Smugglers
 2. Memory Thieves
 3. Ghost Pilots
@@ -336,7 +336,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Light Rebels
 6. Sound Anarchists
 
-5. Star Communities
+### 5. Star Communities
 1. Solar Citizens
 2. Nebula Nomads
 3. Void Dwellers
@@ -344,7 +344,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Starlight Farmers
 6. Ancestor Keepers
 
-6. Ideals
+### 6. Ideals
 1. Funk is Freedom
 2. Ancestors Guide Us
 3. Sound Heals All
@@ -354,7 +354,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === TWISTS ===
 
-1. Identity Secrets
+### 1. Identity Secrets
 1. Hero is Clone
 2. Foe is Ancestor
 3. Crewmate is Spy
@@ -362,7 +362,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Starship is Alive
 6. Memory is Stolen
 
-2. Corporate Lies
+### 2. Corporate Lies
 1. Funk is Weaponized
 2. Ancestors are AI
 3. Star Map is Trap
@@ -370,7 +370,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Data Prison is Lab
 6. Freedom is Brand
 
-3. Spiritual Truths
+### 3. Spiritual Truths
 1. Stars are Ancestors
 2. Bassline is Life
 3. Sound Creates Worlds
@@ -378,7 +378,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Silence is Death
 6. Funk is Divine
 
-4. Betrayals
+### 4. Betrayals
 1. Mentor sells Crew
 2. Lover leaks Frequency
 3. Prophet steals Memory
@@ -386,7 +386,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Pilot fakes Death
 6. Elder hides Truth
 
-5. Cosmic Shifts
+### 5. Cosmic Shifts
 1. Stars Go Silent
 2. Bassline Fades
 3. Ancestors Awaken
@@ -394,7 +394,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Data Floods Reality
 6. Funk Returns
 
-6. Moral Choices
+### 6. Moral Choices
 1. Destroy Data or Free Souls
 2. Kill Prophet or Heal Lie
 3. Save One or Many
@@ -404,7 +404,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === RIDES ===
 
-1. Street Cruisers
+### 1. Street Cruisers
 1. Chrome Lowrider
 2. Funkmobile
 3. Velvet Speeder
@@ -412,7 +412,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Glitter Skiff
 6. Neon Rickshaw
 
-2. Sky & Space
+### 2. Sky & Space
 1. Starship Soul
 2. Nebula Cruiser
 3. Gravity Sled
@@ -420,7 +420,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Data Skiff
 6. Dream Glider
 
-3. Beasts & Mounts
+### 3. Beasts & Mounts
 1. Light Panther
 2. Sound Serpent
 3. Bassline Rhino
@@ -428,7 +428,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Void Mantis
 6. Memory Hawk
 
-4. Corporate Rigs
+### 4. Corporate Rigs
 1. Chrome Patrol Car
 2. Data Transport
 3. Gravity Enforcer
@@ -436,7 +436,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Seizure Unit
 6. Funk Suppression Drone
 
-5. Rebel Rides
+### 5. Rebel Rides
 1. Freedom Buggy
 2. Off-Grid Rover
 3. Ghost Speeder
@@ -444,7 +444,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Bike
 6. Light Weaver’s Chariot
 
-6. Mythic Mounts
+### 6. Mythic Mounts
 1. Ancestor Steed
 2. Starlight Lion
 3. Cosmic Whale
@@ -454,7 +454,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === POLITICS ===
 
-1. Corporate Control
+### 1. Corporate Control
 1. Data Ownership
 2. Funk Licensing
 3. Gravity Tax
@@ -462,7 +462,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Ancestor Suppression
 6. Sound Regulation
 
-2. Resistance Doctrines
+### 2. Resistance Doctrines
 1. Data Freedom
 2. Funk Liberation
 3. Ancestor Rights
@@ -470,7 +470,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Off-Grid Autonomy
 6. Style as Protest
 
-3. Spiritual Movements
+### 3. Spiritual Movements
 1. Ancestor Worship
 2. Bassline Harmony
 3. Sound Healing
@@ -478,7 +478,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Starlight Guidance
 6. Cosmic Unity
 
-4. Rebel Agendas
+### 4. Rebel Agendas
 1. Smash Data Prisons
 2. Liberate Star Colonies
 3. Restore Funk Archives
@@ -486,7 +486,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Broadcast Truth Anthem
 6. Heal Generational Wounds
 
-5. Corporate Propaganda
+### 5. Corporate Propaganda
 1. Funk is Chaos
 2. Ancestors are Myth
 3. Data is Order
@@ -494,7 +494,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity is Safety
 6. Style is Rebellion
 
-6. Cosmic Ideals
+### 6. Cosmic Ideals
 1. Stars Remember
 2. Sound Creates
 3. Funk is Life
@@ -504,7 +504,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === VIBES ===
 
-1. Sound
+### 1. Sound
 1. Bassline Thump
 2. Synth Whine
 3. Drum Circle Pulse
@@ -512,7 +512,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Chrome Screech
 6. Velvet Whisper
 
-2. Light
+### 2. Light
 1. Neon Glow
 2. Starlight Beam
 3. Glitter Flash
@@ -520,7 +520,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Velvet Shadow
 6. Hologram Flicker
 
-3. Smell
+### 3. Smell
 1. Cosmic Incense
 2. Bassline Ozone
 3. Neon Rain
@@ -528,7 +528,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Chrome Oil
 6. Ancestor Smoke
 
-4. Texture
+### 4. Texture
 1. Velvet Cape
 2. Chrome Skin
 3. Glitter Dust
@@ -536,7 +536,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Rubber
 6. Memory Foam
 
-5. Weather
+### 5. Weather
 1. Sound Storm
 2. Light Rain
 3. Bassline Quake
@@ -544,7 +544,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Void Drizzle
 6. Ancestor Wind
 
-6. Details
+### 6. Details
 1. Platform Boot Print
 2. Star Earring Gleam
 3. Glitter on Chrome
@@ -554,7 +554,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === FOLK ===
 
-1. Street Dwellers
+### 1. Street Dwellers
 1. Neon Hustler
 2. Bassline Kid
 3. Chrome Scavenger
@@ -562,7 +562,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Synth Vendor
 6. Hologram Kid
 
-2. Cosmic Citizens
+### 2. Cosmic Citizens
 1. Starlight Farmer
 2. Nebula Weaver
 3. Gravity Miner
@@ -570,7 +570,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Solar Baker
 6. Ancestor Child
 
-3. Outcasts
+### 3. Outcasts
 1. Memory Wiped
 2. Funk Silenced
 3. Off-Grid Hermit
@@ -578,7 +578,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Sound Deaf
 6. Star Blind
 
-4. Artists
+### 4. Artists
 1. Light Painter
 2. Beat Poet
 3. Dream Sculptor
@@ -586,7 +586,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Dancer
 6. Velvet Singer
 
-5. Mystics
+### 5. Mystics
 1. Drum Keeper
 2. Bassline Reader
 3. Star Gazer
@@ -594,7 +594,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Sound Healer
 6. Dream Interpreter
 
-6. Elders
+### 6. Elders
 1. Funk Archivist
 2. Memory Keeper
 3. Star Elder
@@ -604,7 +604,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === MAGIC ===
 
-1. Ancestral Arts
+### 1. Ancestral Arts
 1. Spirit Channeling
 2. Drum Summoning
 3. Ancestor Walking
@@ -612,7 +612,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Star Calling
 6. Generational Healing
 
-2. Sound Magic
+### 2. Sound Magic
 1. Bassline Shield
 2. Synth Blast
 3. Drum Healing
@@ -620,7 +620,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Silence Breaker
 6. Harmony Binding
 
-3. Light Arts
+### 3. Light Arts
 1. Glitter Cloak
 2. Starlight Heal
 3. Neon Vision
@@ -628,7 +628,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Illusion
 6. Chrome Mirror
 
-4. Cosmic Rituals
+### 4. Cosmic Rituals
 1. Star Alignment
 2. Bassline Tuning
 3. Dream Weaving
@@ -636,7 +636,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity Bending
 6. Funk Awakening
 
-5. Forbidden Magic
+### 5. Forbidden Magic
 1. Memory Stealing
 2. Sound Erasure
 3. Ancestor Binding
@@ -644,7 +644,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Corruption
 6. Funk Suppression
 
-6. Healing Arts
+### 6. Healing Arts
 1. Drum Circle Mending
 2. Starlight Poultice
 3. Bassline Massage
@@ -654,7 +654,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === SPACESHIPS ===
 
-1. Freedom Fleet
+### 1. Freedom Fleet
 1. Soul Starship
 2. Funk Arkestra
 3. Velvet Voyager
@@ -662,7 +662,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Neon Nomad
 6. Glitter Galley
 
-2. Corporate Cruisers
+### 2. Corporate Cruisers
 1. Chrome Dominator
 2. Data Dreadnought
 3. Gravity Goliath
@@ -670,7 +670,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Seizer
 6. Funk Suppressor
 
-3. Rebel Raiders
+### 3. Rebel Raiders
 1. Ghost Skiff
 2. Off-Grid Outrider
 3. Pirate Phantom
@@ -678,7 +678,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Light Lancer
 6. Sound Stinger
 
-4. Ancestral Vessels
+### 4. Ancestral Vessels
 1. Star Elder Ship
 2. Drum Circle Ark
 3. Memory Keeper
@@ -686,7 +686,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Cosmic Librarian
 6. Time Weaver’s Yacht
 
-5. Luxury Liners
+### 5. Luxury Liners
 1. Velvet Cruiser
 2. Neon Pleasure Barge
 3. Glitter Galleon
@@ -694,7 +694,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Harem
 6. Bassline Boudoir
 
-6. Cosmic Wonders
+### 6. Cosmic Wonders
 1. Living Starship
 2. Singing Nebula
 3. Bassline Comet
@@ -704,7 +704,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === PLANETS ===
 
-1. Urban Worlds
+### 1. Urban Worlds
 1. Neon Prime
 2. Chrome Metropolis
 3. Velvet Slumworld
@@ -712,7 +712,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Synthopolis
 6. Hologram Haven
 
-2. Cosmic Realms
+### 2. Cosmic Realms
 1. Solar Citadel
 2. Nebula Lounge
 3. Starlight Garden
@@ -720,7 +720,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity Club
 6. Ancestor Orbit
 
-3. Natural Wonders
+### 3. Natural Wonders
 1. Singing Dunes
 2. Light Falls
 3. Sound Canyon
@@ -728,7 +728,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline River
 6. Ancestor Grove
 
-4. Corporate Zones
+### 4. Corporate Zones
 1. Data Prison Moon
 2. Memory Wipe World
 3. Gravity Control
@@ -736,7 +736,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Funk Suppression Planet
 6. Chrome HQ
 
-5. Rebel Havens
+### 5. Rebel Havens
 1. Freedom Station
 2. Off-Grid Oasis
 3. Pirate Satellite
@@ -744,7 +744,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Data Smuggler Den
 6. Cosmic Church
 
-6. Mythic Spheres
+### 6. Mythic Spheres
 1. Ancestor Star
 2. Funk Supernova
 3. Bassline Black Hole
@@ -754,7 +754,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === WEAPONS ===
 
-1. Sound Arms
+### 1. Sound Arms
 1. Bass Blaster
 2. Synth Rifle
 3. Drum Cannon
@@ -762,7 +762,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Silence Dagger
 6. Harmony Whip
 
-2. Light Weapons
+### 2. Light Weapons
 1. Glitter Grenade
 2. Starlight Lance
 3. Neon Knife
@@ -770,7 +770,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Hologram Illusion
 6. Chrome Mirror
 
-3. Data Tools
+### 3. Data Tools
 1. Memory Eraser
 2. Data Dagger
 3. Truth Scanner
@@ -778,7 +778,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Code Breaker
 6. Ghost Key
 
-4. Ancestral Arms
+### 4. Ancestral Arms
 1. Spirit Staff
 2. Ancestor Blade
 3. Drum Shield
@@ -786,7 +786,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Blood Memory Vial
 6. Generational Axe
 
-5. Funk Gear
+### 5. Funk Gear
 1. Platform Boot Stomp
 2. Velvet Cape Whip
 3. Glitter Smoke Bomb
@@ -794,7 +794,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Gauntlet
 6. Cosmic Sunglasses
 
-6. Improvised
+### 6. Improvised
 1. Chrome Pipe
 2. Neon Sign Shard
 3. Synth Wire
@@ -804,7 +804,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === ALIENS ===
 
-1. Cosmic Kin
+### 1. Cosmic Kin
 1. Starlight Elders
 2. Nebula Nomads
 3. Void Dwellers
@@ -812,7 +812,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Solar Farmers
 6. Ancestor Beings
 
-2. Corporate Entities
+### 2. Corporate Entities
 1. Chrome Executives
 2. Data Warden Bots
 3. Memory Erasers
@@ -820,7 +820,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Funk Censors
 6. Gravity Enforcers
 
-3. Rebel Allies
+### 3. Rebel Allies
 1. Off-Grid Hermit
 2. Data Smuggler
 3. Memory Thief
@@ -828,7 +828,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Light Rebel
 6. Sound Anarchist
 
-4. Spiritual Beings
+### 4. Spiritual Beings
 1. Drum Spirits
 2. Bassline Elementals
 3. Starlight Angels
@@ -836,7 +836,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Dream Walkers
 6. Cosmic Griots
 
-5. Natural Aliens
+### 5. Natural Aliens
 1. Light Panthers
 2. Sound Serpents
 3. Bassline Rhinos
@@ -844,7 +844,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Void Mantises
 6. Memory Hawks
 
-6. Cosmic Horrors
+### 6. Cosmic Horrors
 1. Sound Leeches
 2. Light Eaters
 3. Bassline Quakes
@@ -854,7 +854,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === MONSTERS ===
 
-1. Corporate Horrors
+### 1. Corporate Horrors
 1. Data Golem
 2. Memory Wraith
 3. Chrome Behemoth
@@ -862,7 +862,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Funk Suppressor
 6. Gravity Horror
 
-2. Cosmic Terrors
+### 2. Cosmic Terrors
 1. Void Leviathan
 2. Star Silence
 3. Sound Storm
@@ -870,7 +870,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassline Quake
 6. Memory Fog
 
-3. Natural Beasts
+### 3. Natural Beasts
 1. Neon Scorpion
 2. Velvet Spider
 3. Synth Serpent
@@ -878,7 +878,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Glitter Wasp
 6. Chrome Wolf
 
-4. Ancestral Spirits
+### 4. Ancestral Spirits
 1. Cursed Ancestor
 2. Lost Griot
 3. Broken Drum
@@ -886,7 +886,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Forgotten Memory
 6. Wandering Soul
 
-5. Rebel Abominations
+### 5. Rebel Abominations
 1. Off-Grid Mutant
 2. Data Ghost
 3. Memory Leech
@@ -894,7 +894,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Light Phantom
 6. Bassline Horror
 
-6. Mythic Nightmares
+### 6. Mythic Nightmares
 1. Funk Void
 2. Starless Night
 3. Silence Behemoth
@@ -904,7 +904,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === MEN’S NAMES ===
 
-1. Cosmic Names
+### 1. Cosmic Names
 1. Solaris
 2. Nebulon
 3. Starlight
@@ -912,7 +912,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Gravity
 6. Bass
 
-2. Funk Names
+### 2. Funk Names
 1. Bootsy
 2. Shaftric
 3. Glam
@@ -920,7 +920,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Chrome
 6. Synth
 
-3. Ancestral Names
+### 3. Ancestral Names
 1. Kofi
 2. Jabari
 3. Amari
@@ -928,7 +928,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Darian
 6. Malik
 
-4. Rebel Names
+### 4. Rebel Names
 1. Freedom
 2. Ghost
 3. Off-Grid
@@ -936,7 +936,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Light
 6. Sound
 
-5. Mythic Names
+### 5. Mythic Names
 1. Orion
 2. Cassius
 3. Zephyr
@@ -944,7 +944,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Vale
 6. Kael
 
-6. Street Names
+### 6. Street Names
 1. Neon
 2. Glitter
 3. Platform
@@ -954,7 +954,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === WOMEN’S NAMES ===
 
-1. Cosmic Names
+### 1. Cosmic Names
 1. Lunaria
 2. Stellara
 3. Nebula
@@ -962,7 +962,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Voida
 6. Gravita
 
-2. Funk Names
+### 2. Funk Names
 1. Glitter
 2. Velvet
 3. Synthia
@@ -970,7 +970,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Bassa
 6. Neon
 
-3. Ancestral Names
+### 3. Ancestral Names
 1. Amina
 2. Zola
 3. Nia
@@ -978,7 +978,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Imani
 6. Kemi
 
-4. Rebel Names
+### 4. Rebel Names
 1. Freedom
 2. Ghosta
 3. Off-Grida
@@ -986,7 +986,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Lighta
 6. Sounda
 
-5. Mythic Names
+### 5. Mythic Names
 1. Lyra
 2. Cassia
 3. Zephyra
@@ -994,7 +994,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Valea
 6. Kaia
 
-6. Street Names
+### 6. Street Names
 1. Neon
 2. Glitter
 3. Platform
@@ -1004,7 +1004,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === SURNAMES ===
 
-1. Cosmic Surnames
+### 1. Cosmic Surnames
 1. Starlight
 2. Voidwalker
 3. Gravitas
@@ -1012,7 +1012,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Solaris
 6. Bassline
 
-2. Funk Surnames
+### 2. Funk Surnames
 1. Chrome
 2. Velvet
 3. Glitter
@@ -1020,7 +1020,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Platform
 6. Hologram
 
-3. Ancestral Surnames
+### 3. Ancestral Surnames
 1. Okafor
 2. Mensah
 3. Diallo
@@ -1028,7 +1028,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Adeyemi
 6. Kone
 
-4. Rebel Surnames
+### 4. Rebel Surnames
 1. Off-Grid
 2. Datastream
 3. Lightweaver
@@ -1036,7 +1036,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Ghostcode
 6. Freedom
 
-5. Mythic Surnames
+### 5. Mythic Surnames
 1. Starborn
 2. Voidtouched
 3. Gravity
@@ -1044,7 +1044,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. Solstice
 6. Bassborn
 
-6. Street Surnames
+### 6. Street Surnames
 1. Neontouch
 2. Glitterhand
 3. Velvetfoot
@@ -1054,7 +1054,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 
 === PLOT ===
 
-1. Setup
+### 1. Setup
 1. [HERO] wins [THING] in [BATTLE] at [PLACE].
 2. [HERO]’s [THING] reveals truth about [ANCESTORS].
 3. [HERO] witnesses [STAR] die at [PLACE].
@@ -1062,7 +1062,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. [HERO] is exiled for [HERESY] to [PLACE].
 6. [HERO] finds [SECRET] in [ARCHIVE].
 
-2. Complication
+### 2. Complication
 1. [HERO]’s [RIDE] is seized by [FOE].
 2. [ALLY] is revealed as [SPY] for [SIDE].
 3. [HERO] is framed for [CRIME] by [TRAITOR].
@@ -1070,7 +1070,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. [HERO]’s [TIE] is captured by [FOES] at [PLACE].
 6. [HERO]’s [FREQUENCY] is jammed by [CORPORATE].
 
-3. Turning Point
+### 3. Turning Point
 1. [HERO] uncovers [TWIST]: [PROPHET] is [FRAUD].
 2. [HERO] must choose: save [TIE] or free [DATA].
 3. [RIDE] is sacrificed in [VOID DESERT].
@@ -1078,7 +1078,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. [HERO] learns [FOE] is [ANCESTOR].
 6. [HERO]’s faith in [FUNK] is tested.
 
-4. Crisis
+### 4. Crisis
 1. [HERO] is captured by [WARDEN] at [PLACE].
 2. [ALLY] sacrifices self to destroy [CORE].
 3. [TIE] is memory-wiped by [CORPORATE].
@@ -1086,7 +1086,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. [HERO]’s name is erased from [RECORDS].
 6. [HERO]’s [THING] reveals they caused [DISASTER].
 
-5. Climax
+### 5. Climax
 1. [HERO] duels [FOE] in [CLUB] at eclipse.
 2. [HERO] crashes [RIDE] into [CORPORATE TOWER].
 3. [HERO] confronts [PROPHET] in [TEMPLE].
@@ -1094,7 +1094,7 @@ Afrofuturist Pulp — where Sun Ra’s Arkestra rides gravity basslines through 
 5. [HERO] sacrifices [RIDE] to save [TIE].
 6. [HERO] broadcasts [TRUTH ANTHEM], defying [SIDE].
 
-6. Aftermath
+### 6. Aftermath
 1. [HERO] walks into [VOID]—legend born.
 2. [WORLD] pretends nothing happened.
 3. [HERO] buries [THING] under [STAR STONE].

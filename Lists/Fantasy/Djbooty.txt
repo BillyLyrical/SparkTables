@@ -51,8 +51,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Roles =====
 
-## 1. Bagdad - Academics & Arcanists
-
+### 1. Bagdad - Academics & Arcanists
 1. Grand Library Scholar
 2. Automaton Mechanician
 3. Celestial Astrologer
@@ -60,8 +59,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Ancient Scroll Cipher
 6. House of Wisdom Physician
 
-## 2. Djbooty - Mariners & Merchants
-
+### 2. Djbooty - Mariners & Merchants
 1. Merchant Fleet Captain
 2. Harbor Smuggler
 3. Market Enforcer
@@ -69,8 +67,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Silk Guild Broker
 6. Exotic Beast Tamer
 
-## 3. Babylon - Botanists & Mystics
-
+### 3. Babylon - Botanists & Mystics
 1. Hanging Garden Druid
 2. Royal Spice Botanist
 3. Canal Water Warden
@@ -78,8 +75,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Venom Harvester
 6. Lotus Dreamer
 
-## 4. Damascas - Rogues & Shadows
-
+### 4. Damascas - Rogues & Shadows
 1. Damascene Hashashin
 2. Vizier Cipher Agent
 3. Alley Cutpurse
@@ -87,8 +83,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Poison Ring Chemist
 6. Beggar Guild Master
 
-## 5. Heartlands Waterways - River Folk & Delvers
-
+### 5. Heartlands Waterways - River Folk & Delvers
 1. D'Nile River Barge-Master
 2. Grand Canal Pilot
 3. Sunken Relic Salvager
@@ -96,8 +91,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Papyrus Marsh Tracker
 6. Water Toll Enforcer
 
-## 6. Court & Faith - Holy Orders & Summoners
-
+### 6. Court & Faith - Holy Orders & Summoners
 1. Djinn Binder
 2. Palace Eunuch Sentinel
 3. Sun Temple Dervish
@@ -107,8 +101,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Foreigners =====
 
-## 1. The West - Chindi Imperial High Castes
-
+### 1. The West - Chindi Imperial High Castes
 1. Imperial Jade Inquisitor
 2. Silk Armor Guardsman
 3. Brahmin Court Priest
@@ -116,8 +109,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Chindi Noble Envoy
 6. Palanquin Heavy Bodyguard
 
-## 2. The West - Chindi Outcasts & Rebels
-
+### 2. The West - Chindi Outcasts & Rebels
 1. Casteless Martial Monk
 2. Escaped Plantation Slave
 3. Outlaw Knife Thrower
@@ -125,8 +117,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Chindi Pit Fighter
 6. Shadow Caste Assassin
 
-## 3. The North - Barbarian Tribes
-
+### 3. The North - Barbarian Tribes
 1. Steppe Horse Archer
 2. Bear Clan Berserker
 3. Frozen Waste Shaman
@@ -134,8 +125,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Wolf Pack Tracker
 6. Northern War Skald
 
-## 4. The East - Desert Wastelands & Dead Empire
-
+### 4. The East - Desert Wastelands & Dead Empire
 1. Dead Empire Tomb Robber
 2. Ash Waste Nomad
 3. Glass Desert Scout
@@ -143,8 +133,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Ancient Ruin Scavenger
 6. Dust Storm Strider
 
-## 5. The South - Tropical Isles & Jungles
-
+### 5. The South - Tropical Isles & Jungles
 1. Deep Jungle Tracker
 2. Lizard Folk Exile
 3. Swamp God Shaman
@@ -152,8 +141,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Island Blowpipe Hunter
 6. Cannibal Tribe Warrior
 
-## 6. The Far Frontiers - Outlander Specialists
-
+### 6. The Far Frontiers - Outlander Specialists
 1. Western Mercenary Crossbowman
 2. Foreign Beast Tamer
 3. Outlander Slave Trader
@@ -163,8 +151,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Ties =====
 
-## 1. Debts & Favours
-
+### 1. Debts & Favours
 1. Owes life to vizier
 2. Stole merchant debt ledger
 3. Pledged to Grand Library
@@ -172,8 +159,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Holds illegal canal marker
 6. Pawned ancestral palace scimitar
 
-## 2. Family & Bloodlines
-
+### 2. Family & Bloodlines
 1. Exiled palace noble sibling
 2. Secret Chindi caste bastard
 3. Heir to fallen merchant
@@ -181,8 +167,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Orphaned by desert bandits
 6. Lost twin in ruins
 
-## 3. Secrets & Betrayals
-
+### 3. Secrets & Betrayals
 1. Damascene spy network contact
 2. Framed for vizier murder
 3. Shares dangerous palace secret
@@ -190,8 +175,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Unmasked court assassin friend
 6. Betrayed former river captain
 
-## 4. Faith & Mysticism
-
+### 4. Faith & Mysticism
 1. Bound by djinn pact
 2. Saved by dervish saint
 3. Haunted by ancient demon
@@ -199,8 +183,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Cursed by sun priest
 6. Guarding sacred garden artifact
 
-## 5. Guilds & Brotherhoods
-
+### 5. Guilds & Brotherhoods
 1. Sworn to Hashashin order
 2. D'Nile river crewmate
 3. Beggar guild oath brother
@@ -208,8 +191,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Former slave pit ally
 6. Royal guard veteran buddy
 
-## 6. Expeditions & Rivals
-
+### 6. Expeditions & Rivals
 1. Surviving ruin expedition partner
 2. Rival Sinbad style captain
 3. Hunted by lizard men
@@ -219,8 +201,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Needs =====
 
-## 1. Wealth & Commerce
-
+### 1. Wealth & Commerce
 1. Claim Babylon spice monopoly
 2. Buy palace in Djbooty
 3. Clear immense guild debt
@@ -228,8 +209,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Control Grand Canal toll
 6. Fund grand trade fleet
 
-## 2. Power & Influence
-
+### 2. Power & Influence
 1. Overthrow corrupt palace vizier
 2. Become Damascene shadow master
 3. Seize city guard command
@@ -237,8 +217,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Claim vacant royal throne
 6. Infiltrate Chindi high court
 
-## 3. Knowledge & Secrets
-
+### 3. Knowledge & Secrets
 1. Decipher ancient cyclopean scrolls
 2. Master djinn binding ritual
 3. Map the Eastern Wastes
@@ -246,8 +225,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Discover sacred lotus secret
 6. Expose court vizier plot
 
-## 4. Freedom & Survival
-
+### 4. Freedom & Survival
 1. Escape Chindi slave debt
 2. Cure ancient desert curse
 3. Evade Damascene assassin blades
@@ -255,8 +233,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Buy back family heritage
 6. Flee harbour enforcer bounty
 
-## 5. Faith & Destiny
-
+### 5. Faith & Destiny
 1. Build desert dervish shrine
 2. Purge ancient ruin demon
 3. Fulfill mad prophet vision
@@ -264,8 +241,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Convert Chindi court nobles
 6. Avenge fallen sun priest
 
-## 6. Revenge & Legacy
-
+### 6. Revenge & Legacy
 1. Slay rival merchant prince
 2. Reclaim stolen family scimitar
 3. Destroy rival spice orchard
@@ -275,8 +251,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Things =====
 
-## 1. Weapons & Armour
-
+### 1. Weapons & Armour
 1. Damascus Steel Scimitar
 2. Poisoned Jambiya Dagger
 3. Reinforced Silk Shield
@@ -284,8 +259,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Gilded Crescent Spear
 6. Bronze Cataphract Plate
 
-## 2. Alchemical & Arcane Tools
-
+### 2. Alchemical & Arcane Tools
 1. Djinn Binding Brass Lamp
 2. Glass Astrolabe Mechanism
 3. Flask of Greek Fire
@@ -293,8 +267,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Alchemical Mercury Mirror
 6. Star Chart Telescope
 
-## 3. Nautical & Travel Gear
-
+### 3. Nautical & Travel Gear
 1. Grand Canal Lock Key
 2. Pearl Diver Diving Bell
 3. D'Nile Papyrus Map
@@ -302,8 +275,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Sunken Anchor Hook
 6. Silt Dredging Shovel
 
-## 4. Royal Goods & Relics
-
+### 4. Royal Goods & Relics
 1. Babylonian Spice Seal Ring
 2. Bagdad Grand Library Scroll
 3. Damascene Cipher Ring
@@ -311,8 +283,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Vizier Sceptre of Office
 6. Imperial Chindi Jade Idol
 
-## 5. Exotic & Trade Items
-
+### 5. Exotic & Trade Items
 1. Pouch of Rare Lotus
 2. Flask of Serpent Venom
 3. Crate of Saffron Threads
@@ -320,8 +291,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Carved Ivory Chess Piece
 6. Bag of Desert Pearls
 
-## 6. Ancient Ruins & MacGuffins
-
+### 6. Ancient Ruins & MacGuffins
 1. Cyclopean Relic Key
 2. Dead Empire Obsidian Skull
 3. Automaton Heart Gem
@@ -331,8 +301,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Places =====
 
-## 1. Bagdad - Academies & Vaults
-
+### 1. Bagdad - Academies & Vaults
 1. Grand Library Vaults
 2. Observatory Tower Apex
 3. Alchemical Furnace Cellar
@@ -340,8 +309,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Abandoned Translation Workshop
 6. Sunken Physician Academy
 
-## 2. Djbooty - Docks & Bazaars
-
+### 2. Djbooty - Docks & Bazaars
 1. Pearl Market Vaults
 2. Crowded Harbour Docks
 3. Opium Merchant Warehouse
@@ -349,8 +317,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Guildmaster Secluded Villa
 6. Smuggler Sea Cave
 
-## 3. Babylon - Gardens & Orchards
-
+### 3. Babylon - Gardens & Orchards
 1. Hanging Terraced Gardens
 2. Poison Lotus Greenhouse
 3. Canal Pumping Station
@@ -358,8 +325,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Saffron Spice Mill
 6. Overgrown Royal Conservatory
 
-## 4. Damascas - Shadows & Dens
-
+### 4. Damascas - Shadows & Dens
 1. Masked Court Ballroom
 2. Shadowed Alley Network
 3. Vizier Secret Chamber
@@ -367,8 +333,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Subterranean Hashashin Crypt
 6. Rooftop Pigeon Loft
 
-## 5. Heartlands - Waterways & Locks
-
+### 5. Heartlands - Waterways & Locks
 1. Grand Canal Lockhouse
 2. D'Nile Floating Fortress
 3. Silt Dredger Barge
@@ -376,8 +341,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Papyrus Marsh Hideout
 6. Sunken Galley Hulk
 
-## 6. Strongholds & Ancient Ruins
-
+### 6. Strongholds & Ancient Ruins
 1. Cyclopean Desert Keep
 2. Cliffside Sun Temple
 3. Ruined Oasis Tower
@@ -387,8 +351,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Wonders =====
 
-## 1. Ancient Monuments
-
+### 1. Ancient Monuments
 1. Hanging Terraced Gardens
 2. Golden Step Ziggurat
 3. Obsidian Desert Monolith
@@ -396,8 +359,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Great Marble Sphinx
 6. Broken Titan Statue
 
-## 2. Arcane Engineering
-
+### 2. Arcane Engineering
 1. Clockwork Star Observatory
 2. Towering Glass Minaret
 3. Floating Stone Spire
@@ -405,8 +367,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Singing Stone Obelisk
 6. Perpetual Water Wheel
 
-## 3. Natural Marvels
-
+### 3. Natural Marvels
 1. Whispering Sand Dunes
 2. Sapphire Salt Geysers
 3. Glowing Crystal Cavern
@@ -414,8 +375,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Boiling Turquoise Lake
 6. Roaring Fire Chasm
 
-## 4. Solar & Celestial Works
-
+### 4. Solar & Celestial Works
 1. Great Solar Mirror
 2. Star-Metal Sky Dome
 3. Sunken Eclipse Altar
@@ -423,8 +383,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Prism Light Spire
 6. Midnight Star Basin
 
-## 5. Subterranean Wonders
-
+### 5. Subterranean Wonders
 1. Subterranean Trade Canal
 2. Echoing Tomb Vault
 3. Sunken Salt Palace
@@ -432,8 +391,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Luminous Cave River
 6. Serpent Canyon Bridge
 
-## 6. Sacred Structures
-
+### 6. Sacred Structures
 1. Bound Djinn Vault
 2. Silver Youth Fountain
 3. Emerald Palm Idol
@@ -443,8 +401,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Foes =====
 
-## 1. City Guards & Cutthroats
-
+### 1. City Guards & Cutthroats
 1. Damascene Shadow Assassin
 2. Palace Scimitar Guard
 3. Rooftop Crossbow Sentinel
@@ -452,8 +409,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Corrupt Vizier Enforcer
 6. Babylonian Market Brawler
 
-## 2. Desert & Ruin Beasts
-
+### 2. Desert & Ruin Beasts
 1. Giant Sand Scorpion
 2. Wasteland Bone Vulture
 3. Cyclopean Hill Ogre
@@ -461,8 +417,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Giant Trapdoor Spider
 6. Oasis Pit Viper
 
-## 3. Arcane & Mechanical Constructs
-
+### 3. Arcane & Mechanical Constructs
 1. Clockwork Bronze Automaton
 2. Alchemical Fire Salamander
 3. Animated Marble Statue
@@ -470,8 +425,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Enchanted Clay Golem
 6. Glass Mirror Phantom
 
-## 4. River & Waterway Hazards
-
+### 4. River & Waterway Hazards
 1. D'Nile Giant Crocodile
 2. River Pirate Boarder
 3. Grand Canal Marine
@@ -479,8 +433,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Marsh Venom Toad
 6. Sunken Hulk Hag
 
-## 5. Jungle & Island Horrors
-
+### 5. Jungle & Island Horrors
 1. Armoured Lizardfolk Warrior
 2. Giant Jungle Python
 3. Swamp Temple Beast
@@ -488,8 +441,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Island Cannibal Chieftain
 6. Tropical Hydra Beast
 
-## 6. Undead & Fiendish Servants
-
+### 6. Undead & Fiendish Servants
 1. Desert Tomb Ghoul
 2. Ancient Linen Mummy
 3. Skeletal Guard Infantry
@@ -499,8 +451,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Sides =====
 
-## 1. Heartland City-State Powers
-
+### 1. Heartland City-State Powers
 1. Bagdad House of Wisdom
 2. Damascene Vizier Secret Police
 3. Babylonian Terrace Spice Syndicate
@@ -508,8 +459,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Grand Caliph Royal Guard
 6. Beggar King Shadow Guild
 
-## 2. Heartland Waterway & Faith Orders
-
+### 2. Heartland Waterway & Faith Orders
 1. D'Nile River Barge Guild
 2. Grand Canal Pilot Union
 3. Sun Temple Flame Keepers
@@ -517,8 +467,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Dervish Order of Saints
 6. Djinn Binder Arcane Cabal
 
-## 3. The Western Chindi Empire
-
+### 3. The Western Chindi Empire
 1. Chindi Imperial High Court
 2. Jade Dragon Inquisitor Order
 3. Brahmin Temple Caste Elite
@@ -526,8 +475,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Casteless Peasant Rebel Army
 6. Iron Elephant Legions
 
-## 4. Northern Barbarian Tribes
-
+### 4. Northern Barbarian Tribes
 1. Steppe Horse Archer Horde
 2. Bear Clan Mountain League
 3. Iron Glacier Smith Clan
@@ -535,8 +483,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Frost Temple Shaman Council
 6. High Peaks Cataphract Clan
 
-## 5. Eastern Wastes & Dead Empire
-
+### 5. Eastern Wastes & Dead Empire
 1. Ash Waste Nomad Clans
 2. Dead Empire Cultist Order
 3. Salt Flat Caravan Syndicate
@@ -544,8 +491,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Glass Desert Scavenger Tribe
 6. Sunken Vault Spectres
 
-## 6. Southern Jungles & Isles
-
+### 6. Southern Jungles & Isles
 1. Lizardfolk Dynasty Cohort
 2. Island Cannibal Tribe Confederation
 3. Swamp God Temple Cult
@@ -555,8 +501,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Twists =====
 
-## 1. Betrayals & False Identities
-
+### 1. Betrayals & False Identities
 1. Vizier was masked assassin
 2. Trusted guide works for Chindi
 3. Saint is bound demon
@@ -564,8 +509,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Ally is shape-shifting djinn
 6. Target is long-lost sibling
 
-## 2. Secrets of the Relics
-
+### 2. Secrets of the Relics
 1. Artifact is ticking bomb
 2. Map leads to trap
 3. Magic mirror drains souls
@@ -573,8 +517,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Key opens demon prison
 6. Treasure is fake decoy
 
-## 3. Political & Court Shifts
-
+### 3. Political & Court Shifts
 1. Sultan dies mid-mission
 2. City state declares war
 3. Spies framed the party
@@ -582,8 +525,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Vizier was innocent target
 6. Rebellion starts tonight
 
-## 4. Supernatural & Arcane Turns
-
+### 4. Supernatural & Arcane Turns
 1. Ruin is ancient ship
 2. Prophet predicted party failure
 3. Oasis is massive illusion
@@ -591,8 +533,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Dead empire isn't dead
 6. Sun temple worshipping shadow
 
-## 5. Factional Entanglements
-
+### 5. Factional Entanglements
 1. Hashashin marked the client
 2. Canal locks sabotaged internally
 3. Merchant cartel bought army
@@ -600,8 +541,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Beggars control city guard
 6. Enemy is secretly funding party
 
-## 6. Environmental & Location Hazards
-
+### 6. Environmental & Location Hazards
 1. Ruin sinking in sand
 2. River canal drying fast
 3. Cyclopean tomb waking up
@@ -611,8 +551,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Rides =====
 
-## 1. Desert & Overland Mounts
-
+### 1. Desert & Overland Mounts
 1. Armoured War Camel
 2. Swift Arabian Courser
 3. Heavy Baggage Dromedary
@@ -620,8 +559,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Desert Nomad Stallion
 6. Giant Riding Ostrich
 
-## 2. River & Canal Vessels
-
+### 2. River & Canal Vessels
 1. D'Nile Papyrus Skiff
 2. Grand Canal Lock-Barge
 3. Royal Pleasure Felucca
@@ -629,8 +567,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Reed River Raft
 6. Babylon Spice Lugger
 
-## 3. Open Sea & Gulf Ships
-
+### 3. Open Sea & Gulf Ships
 1. Sinbad Merchant Dhow
 2. Djbooty Pearl Galley
 3. Lateen-Rigged Corsair Warship
@@ -638,8 +575,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Fire-Throwing Byzantine Trireme
 6. Double-Decked Cargo Ship
 
-## 4. War Steeds & Siege Transports
-
+### 4. War Steeds & Siege Transports
 1. Chindi Armoured War Elephant
 2. Byzantine Cataphract Warhorse
 3. Iron-Spiked War Chariot
@@ -647,8 +583,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Covered Troop Transport
 6. Reinforced Siege Tower
 
-## 5. Exotic & Arcane Transports
-
+### 5. Exotic & Arcane Transports
 1. Enchanted Flying Carpet
 2. Clockwork Brass Automaton
 3. Bound Flame Ifrit
@@ -656,8 +591,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Golden Sun Litter
 6. Giant Flying Roc
 
-## 6. Jungle & Frontier Rides
-
+### 6. Jungle & Frontier Rides
 1. Armoured Lizardfolk Beast
 2. Deep Jungle Outrigger
 3. Swamp Catfish Barge
@@ -667,8 +601,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Folk =====
 
-## 1. Heartland Elite & Nobles
-
+### 1. Heartland Elite & Nobles
 1. Royal Court Patrician
 2. Wealthy Spice Aristocrat
 3. High Guild Merchant
@@ -676,8 +609,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Grand Canal Warden
 6. Vizier Dynastic Kin
 
-## 2. Heartland Urban Commoners
-
+### 2. Heartland Urban Commoners
 1. Bazaar Guild Artisan
 2. Canal Silt Labourer
 3. Street Beggar Caste
@@ -685,8 +617,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Temple Garden Hand
 6. City Gate Watchman
 
-## 3. Desert & Wasteland Nomads
-
+### 3. Desert & Wasteland Nomads
 1. Ash Waste Bedouin
 2. Salt Flat Wanderer
 3. Sunken Oasis Nomad
@@ -694,8 +625,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Dervish Pilgrim Clan
 6. Glass Desert Trader
 
-## 4. River & Waterway Peoples
-
+### 4. River & Waterway Peoples
 1. D'Nile Papyrus Farmer
 2. Grand Canal Pilot
 3. Djbooty Pearl Diver
@@ -703,8 +633,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Marsh Reed Dweller
 6. River Barge Helmsman
 
-## 5. Foreigners & Border Peoples
-
+### 5. Foreigners & Border Peoples
 1. Chindi Imperial Brahmin
 2. Chindi Casteless Outcast
 3. Northern Steppe Nomad
@@ -712,8 +641,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Southern Jungle Islander
 6. Western Sea Voyager
 
-## 6. Exotic & Ancient Lineages
-
+### 6. Exotic & Ancient Lineages
 1. Djinn-Touched Fire-Kin
 2. Serpent Cult Bloodline
 3. Lizardfolk Marsh Native
@@ -723,8 +651,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Magic =====
 
-## 1. Spells & Incantations
-
+### 1. Spells & Incantations
 1. Mirage Wall Illusion
 2. Serpent Swarm Call
 3. Sandstorm Veil
@@ -732,8 +659,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Scimitar Blade Enchantment
 6. Tongue of Spirits
 
-## 2. Curses & Afflictions
-
+### 2. Curses & Afflictions
 1. Salt Waste Blindness
 2. Tomb Rot Decay
 3. Gold Lust Madness
@@ -741,8 +667,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Endless Thirst Curse
 6. Voice-Stealing Silence
 
-## 3. Blessings & Miracles
-
+### 3. Blessings & Miracles
 1. Sun Priest Grace
 2. Dervish Shield of Air
 3. Oasis Water Purity
@@ -750,8 +675,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Sacred Flame Ward
 6. D'Nile River Endurance
 
-## 4. Geas & Sacred Oaths
-
+### 4. Geas & Sacred Oaths
 1. Vizier Vow of Silence
 2. Djinn Binding Oath
 3. Temple Blood Debt
@@ -759,8 +683,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Royal Guest Right
 6. Forbidden Relic Guard
 
-## 5. Relics & Arcane Objects
-
+### 5. Relics & Arcane Objects
 1. Flying Carpet Scrap
 2. Brass Djinn Vessel
 3. Solar Glass Lens
@@ -768,8 +691,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Lotus Nectar Vial
 6. Singing Steel Scimitar
 
-## 6. Djinn Magic & Sorceries
-
+### 6. Djinn Magic & Sorceries
 1. Wish Grafting Ritual
 2. Smoke Form Shift
 3. Ember Command Ward
@@ -779,8 +701,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Schools =====
 
-## 1. Bagdad Academies of Science
-
+### 1. Bagdad Academies of Science
 1. Clockwork Automaton Engineers
 2. Celestial Astrological Society
 3. House of Wisdom Physicians
@@ -788,8 +709,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Elemental Alchemy Guild
 6. Optical Glass Illuminators
 
-## 2. Sacred Orders & Faiths
-
+### 2. Sacred Orders & Faiths
 1. Sun Temple Flame Keepers
 2. Wandering Dervish Ascetics
 3. Desert Prophet Monks
@@ -797,8 +717,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Oasis Water Blessed
 6. Sky Burial Priests
 
-## 3. Schools of Philosophy
-
+### 3. Schools of Philosophy
 1. Fatalist Wheel Thinkers
 2. Court Logic Rhetoricians
 3. Desert Solitude Stoics
@@ -806,8 +725,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Royal Harmony Moralists
 6. Illusionary Reality Cynics
 
-## 4. Arcane & Sorcerous Traditions
-
+### 4. Arcane & Sorcerous Traditions
 1. Brass Bottle Djinn Binders
 2. Damascene Shadow Weavers
 3. Mirror Mirage Sorcerers
@@ -815,8 +733,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Elemental Flame Invokers
 6. Sigil Rune Scribes
 
-## 5. Botanical & Alchemical Sciences
-
+### 5. Botanical & Alchemical Sciences
 1. Sacred Lotus Alchemists
 2. Venom Extract Physicians
 3. Hanging Garden Agronomists
@@ -824,8 +741,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Papyrus Ink Herbalists
 6. Soil Canal Hydrologists
 
-## 6. Forbidden & Ancient Cults
-
+### 6. Forbidden & Ancient Cults
 1. Cyclopean Star Worshippers
 2. Dead Empire Necromancers
 3. Serpent Blood Cultists
@@ -835,8 +751,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Vibes =====
 
-## 1. Architecture & Stone
-
+### 1. Architecture & Stone
 1. Blue glazed tile mosaics
 2. Carved marble archways
 3. Crumbling cyclopean stone
@@ -844,8 +759,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Cool limestone courtyards
 6. Sun-baked mud brick
 
-## 2. Textiles & Apparel
-
+### 2. Textiles & Apparel
 1. Crimson silk turbans
 2. Gold-embroidered slippers
 3. Heavy wool cloaks
@@ -853,8 +767,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Patterned Persian rugs
 6. Dyed leather belts
 
-## 3. Scents & Smells
-
+### 3. Scents & Smells
 1. Sweet frankincense smoke
 2. Pungent saffron spice
 3. Jasmine blossom perfume
@@ -862,8 +775,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Camel dung smoke
 6. Damp canal silt
 
-## 4. Light & Atmosphere
-
+### 4. Light & Atmosphere
 1. Flickering brass oil lamps
 2. Shafts of dusty sunlight
 3. Geometric shadow patterns
@@ -871,8 +783,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Shimmering heat haze
 6. Deep palace shade
 
-## 5. Materials & Precious Goods
-
+### 5. Materials & Precious Goods
 1. Polished brass instruments
 2. Deep lapis lazuli
 3. Tarnished silver coins
@@ -880,8 +791,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. Carved elephant ivory
 6. Fragile blown glass
 
-## 6. Cinematic & Pulp Vibes
-
+### 6. Cinematic & Pulp Vibes
 1. Dramatic silhouette curtains
 2. Sparkling magic dust
 3. Towering treasure piles
@@ -891,8 +801,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 
 ===== Plot =====
 
-## 1. The Hook & Call to Fortune
-
+### 1. The Hook & Call to Fortune
 1. [PATRON] hires [PARTY] to steal [RELIC]
 2. [PARTY] finds [MAP] leading to [RUIN]
 3. [VIZIER] frames [PARTY] for [CRIME]
@@ -900,8 +809,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. [PROPHET] warns [PARTY] about [DOOM]
 6. [RIVER CAPTAIN] offers [PARTY] passage for [FAVOUR]
 
-## 2. The Journey Beyond the Walls
-
+### 2. The Journey Beyond the Walls
 1. [PARTY] braves [HAZARD] crossing [LOCATION]
 2. [BANDITS] attack [PARTY] near [OASIS]
 3. [MONSTER] stalks [PARTY] through [RUIN]
@@ -909,8 +817,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. [GUIDE] leads [PARTY] into [STORM]
 6. [PARTY] discovers [OUTPOST] held by [FACTION]
 
-## 3. Entanglement & Palace Intrigue
-
+### 3. Entanglement & Palace Intrigue
 1. [SPY] sells [SECRET] to [PARTY]
 2. [PARTY] infiltrates [LOCATION] wearing [DISGUISE]
 3. [RIVAL] challenges [PARTY] over [REWARD]
@@ -918,8 +825,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. [NOBLE] seeks [PARTY] to poison [RIVAL]
 6. [PARTY] uncovers [FACTION] infiltrating [CITY]
 
-## 4. Peril, Traps & Betrayal
-
+### 4. Peril, Traps & Betrayal
 1. [TRUSTED ALLY] double-crosses [PARTY] for [WEALTH]
 2. [PARTY] triggers [TRAP] inside [VAULT]
 3. [FOE] captures [PARTY] in [LOCATION]
@@ -927,8 +833,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. [DJINN] tricks [PARTY] with [CURSED WISH]
 6. [PARTY] surrounded by [SOLDIERS] at [CANAL]
 
-## 5. The Climax & Final Confrontation
-
+### 5. The Climax & Final Confrontation
 1. [PARTY] confronts [VIZIER] in [PALACE]
 2. [PARTY] battles [MONSTER] inside [RUIN]
 3. [PARTY] disrupts [RITUAL] before [DOOM]
@@ -936,8 +841,7 @@ Tripoli • Algiers • Muscat • Khorasan • Tabriz • Smyrna
 5. [PARTY] seals [DEMON] using [RELIC]
 6. [PARTY] defends [LOCATION] from [FACTION]
 
-## 6. Aftermath, Reward & Escape
-
+### 6. Aftermath, Reward & Escape
 1. [PARTY] escapes [LOCATION] as [RUIN] collapses
 2. [PATRON] rewards [PARTY] with [ARTIFACT]
 3. [PARTY] learns [RELIC] is [CURSED]

@@ -4,603 +4,603 @@ Generic Modern Offices
 
 ===== Types =====
 
-1. Corporate & Professional  
-1. Executive Suite  
-2. Law Firm Office  
-3. Financial Advisor Office  
-4. Architect’s Studio  
-5. Medical Practice Office  
-6. Consulting Firm Office  
+### 1. Corporate & Professional
+1. Executive Suite
+2. Law Firm Office
+3. Financial Advisor Office
+4. Architect’s Studio
+5. Medical Practice Office
+6. Consulting Firm Office
 
-2. Creative & Freelance  
-1. Graphic Design Studio  
-2. Writer’s Home Office  
-3. Photography Studio (Office Side)  
-4. Music Producer’s Booth/Office  
-5. Fashion Designer Atelier  
-6. Freelancer Co-Working Nook  
+### 2. Creative & Freelance
+1. Graphic Design Studio
+2. Writer’s Home Office
+3. Photography Studio (Office Side)
+4. Music Producer’s Booth/Office
+5. Fashion Designer Atelier
+6. Freelancer Co-Working Nook
 
-3. Government & Institutional  
-1. City Hall Office  
-2. Courthouse Chambers  
-3. University Faculty Office  
-4. Public Library Administrative Office  
-5. DMV Service Office  
-6. Embassy Consular Office  
+### 3. Government & Institutional
+1. City Hall Office
+2. Courthouse Chambers
+3. University Faculty Office
+4. Public Library Administrative Office
+5. DMV Service Office
+6. Embassy Consular Office
 
-4. Remote & Non-Traditional  
-1. Home Office  
-2. Coffee Shop “Office”  
-3. Mobile Office (Van or RV)  
-4. Co-Working Space Pod  
-5. Hotel Business Suite  
-6. Shared Desk in Startup Loft  
+### 4. Remote & Non-Traditional
+1. Home Office
+2. Coffee Shop “Office”
+3. Mobile Office (Van or RV)
+4. Co-Working Space Pod
+5. Hotel Business Suite
+6. Shared Desk in Startup Loft
 
-5. Industrial & Technical  
-1. Engineering Field Office  
-2. Construction Site Trailer Office  
-3. IT Server Room Office  
-4. Broadcast Booth  
-5. Research Lab Office  
-6. Warehouse Manager’s Office  
+### 5. Industrial & Technical
+1. Engineering Field Office
+2. Construction Site Trailer Office
+3. IT Server Room Office
+4. Broadcast Booth
+5. Research Lab Office
+6. Warehouse Manager’s Office
 
-6. Retail & Service-Based  
-1. Real Estate Agency Office  
-2. Insurance Agent Office  
-3. Hair Salon Back Office  
-4. Bank Teller Office  
-5. Auto Repair Shop Office  
+### 6. Retail & Service-Based
+1. Real Estate Agency Office
+2. Insurance Agent Office
+3. Hair Salon Back Office
+4. Bank Teller Office
+5. Auto Repair Shop Office
 6. Boutique Owner’s Office
 
 ===== Locations =====
 
-1. Workspaces  
-1. Cubicle  
-2. Private office  
-3. Open-plan desk area  
-4. Hot-desking station  
-5. Standing desk zone  
-6. Executive corner office  
+### 1. Workspaces
+1. Cubicle
+2. Private office
+3. Open-plan desk area
+4. Hot-desking station
+5. Standing desk zone
+6. Executive corner office
 
-2. Meeting & Collaboration Areas  
-1. Conference room  
-2. Huddle room  
-3. Brainstorming lounge  
-4. War room  
-5. Video call booth  
-6. Whiteboard collaboration nook  
+### 2. Meeting & Collaboration Areas
+1. Conference room
+2. Huddle room
+3. Brainstorming lounge
+4. War room
+5. Video call booth
+6. Whiteboard collaboration nook
 
-3. Support & Utility Spaces  
-1. Break room  
-2. Server room  
-3. Supply closet  
-4. Mailroom  
-5. Print/copy station  
-6. IT support desk  
+### 3. Support & Utility Spaces
+1. Break room
+2. Server room
+3. Supply closet
+4. Mailroom
+5. Print/copy station
+6. IT support desk
 
-4. Reception & Entry Zones  
-1. Front reception desk  
-2. Waiting area  
-3. Security checkpoint  
-4. Lobby  
-5. Sign-in kiosk  
-6. Coat and bag check  
+### 4. Reception & Entry Zones
+1. Front reception desk
+2. Waiting area
+3. Security checkpoint
+4. Lobby
+5. Sign-in kiosk
+6. Coat and bag check
 
-5. Wellness & Personal Areas  
-1. Restrooms  
-2. Mother’s room  
-3. Quiet/meditation room  
-4. Nap pod alcove  
-5. First aid station  
-6. Locker room  
+### 5. Wellness & Personal Areas
+1. Restrooms
+2. Mother’s room
+3. Quiet/meditation room
+4. Nap pod alcove
+5. First aid station
+6. Locker room
 
-6. Social & Informal Zones  
-1. Kitchenette  
-2. Coffee bar  
-3. Casual seating lounge  
-4. Game or relaxation corner  
-5. Outdoor patio (office-attached)  
+### 6. Social & Informal Zones
+1. Kitchenette
+2. Coffee bar
+3. Casual seating lounge
+4. Game or relaxation corner
+5. Outdoor patio (office-attached)
 6. Snack pantry
 
 ===== Adjectives =====
 
-1. Atmosphere & Mood  
-1. Professional  
-2. Tense  
-3. Calm  
-4. Bustling  
-5. Sterile  
-6. Inviting  
+### 1. Atmosphere & Mood
+1. Professional
+2. Tense
+3. Calm
+4. Bustling
+5. Sterile
+6. Inviting
 
-2. Cleanliness & Order  
-1. Immaculate  
-2. Cluttered  
-3. Tidy  
-4. Dusty  
-5. Organized  
-6. Chaotic  
+### 2. Cleanliness & Order
+1. Immaculate
+2. Cluttered
+3. Tidy
+4. Dusty
+5. Organized
+6. Chaotic
 
-3. Design & Aesthetic  
-1. Minimalist  
-2. Corporate  
-3. Industrial  
-4. Sleek  
-5. Outdated  
-6. Stylish  
+### 3. Design & Aesthetic
+1. Minimalist
+2. Corporate
+3. Industrial
+4. Sleek
+5. Outdated
+6. Stylish
 
-4. Lighting & Ambiance  
-1. Fluorescent-lit  
-2. Dim  
-3. Sun-drenched  
-4. Harshly lit  
-5. Warm-toned  
-6. Gloomy  
+### 4. Lighting & Ambiance
+1. Fluorescent-lit
+2. Dim
+3. Sun-drenched
+4. Harshly lit
+5. Warm-toned
+6. Gloomy
 
-5. Size & Layout  
-1. Cramped  
-2. Spacious  
-3. Open-plan  
-4. Claustrophobic  
-5. Modular  
-6. Labyrinthine  
+### 5. Size & Layout
+1. Cramped
+2. Spacious
+3. Open-plan
+4. Claustrophobic
+5. Modular
+6. Labyrinthine
 
-6. Emotional & Functional Tone  
-1. Productive  
-2. Soulless  
-3. Collaborative  
-4. Isolating  
-5. Efficient  
+### 6. Emotional & Functional Tone
+1. Productive
+2. Soulless
+3. Collaborative
+4. Isolating
+5. Efficient
 6. Drab
 
 ===== Decor =====
 
-1. Professional & Corporate  
-1. Neutral-toned palette (beige, gray, navy)  
-2. Framed business certifications  
-3. Sleek ergonomic furniture  
-4. Subtle branded accents  
-5. Frosted glass partitions  
-6. Recessed LED lighting  
+### 1. Professional & Corporate
+1. Neutral-toned palette (beige, gray, navy)
+2. Framed business certifications
+3. Sleek ergonomic furniture
+4. Subtle branded accents
+5. Frosted glass partitions
+6. Recessed LED lighting
 
-2. Modern & Minimalist  
-1. Clean white desks with hidden cables  
-2. Monochrome wall art  
-3. Slimline monitors and tech  
-4. Potted succulents or air plants  
-5. Floating shelves  
-6. Matte black or brushed metal fixtures  
+### 2. Modern & Minimalist
+1. Clean white desks with hidden cables
+2. Monochrome wall art
+3. Slimline monitors and tech
+4. Potted succulents or air plants
+5. Floating shelves
+6. Matte black or brushed metal fixtures
 
-3. Industrial & Urban  
-1. Exposed ductwork or brick walls  
-2. Metal-and-wood furniture  
-3. Edison bulb pendant lights  
-4. Vintage filing cabinets (repurposed)  
-5. Concrete or polished cement floors  
-6. Steel room dividers  
+### 3. Industrial & Urban
+1. Exposed ductwork or brick walls
+2. Metal-and-wood furniture
+3. Edison bulb pendant lights
+4. Vintage filing cabinets (repurposed)
+5. Concrete or polished cement floors
+6. Steel room dividers
 
-4. Creative & Eclectic  
-1. Bold accent walls (teal, mustard, etc.)  
-2. Mood boards or inspiration collages  
-3. Colorful ergonomic chairs  
-4. Handmade or artisan desk accessories  
-5. Gallery wall of team photos/art  
-6. Whiteboards with doodles and quotes  
+### 4. Creative & Eclectic
+1. Bold accent walls (teal, mustard, etc.)
+2. Mood boards or inspiration collages
+3. Colorful ergonomic chairs
+4. Handmade or artisan desk accessories
+5. Gallery wall of team photos/art
+6. Whiteboards with doodles and quotes
 
-5. Biophilic & Wellness-Focused  
-1. Abundant indoor plants (ferns, snake plants)  
-2. Natural wood finishes  
-3. Full-spectrum or circadian lighting  
-4. Living green walls  
-5. Nature-inspired artwork  
-6. Aromatherapy diffusers or sound machines  
+### 5. Biophilic & Wellness-Focused
+1. Abundant indoor plants (ferns, snake plants)
+2. Natural wood finishes
+3. Full-spectrum or circadian lighting
+4. Living green walls
+5. Nature-inspired artwork
+6. Aromatherapy diffusers or sound machines
 
-6. Cozy & Hybrid (Home-Office Inspired)  
-1. Soft area rugs  
-2. Warm ambient lamps  
-3. Personal bookshelves  
-4. Throw blankets on guest chairs  
-5. Family photos or travel mementos  
+### 6. Cozy & Hybrid (Home-Office Inspired)
+1. Soft area rugs
+2. Warm ambient lamps
+3. Personal bookshelves
+4. Throw blankets on guest chairs
+5. Family photos or travel mementos
 6. Comfortable seating nook with cushions
 
 ===== Vibes =====
 
-1. Professional & Polished  
-1. Corporate  
-2. Executive  
-3. Boardroom-ready  
-4. Impeccably tidy  
-5. Confident  
-6. Authoritative  
+### 1. Professional & Polished
+1. Corporate
+2. Executive
+3. Boardroom-ready
+4. Impeccably tidy
+5. Confident
+6. Authoritative
 
-2. Creative & Energetic  
-1. Inspiring  
-2. Playful  
-3. Experimental  
-4. Artistic  
-5. Dynamic  
-6. Unconventional  
+### 2. Creative & Energetic
+1. Inspiring
+2. Playful
+3. Experimental
+4. Artistic
+5. Dynamic
+6. Unconventional
 
-3. Calm & Focused  
-1. Serene  
-2. Minimalist  
-3. Zen-like  
-4. Quietly productive  
-5. Grounded  
-6. Balanced  
+### 3. Calm & Focused
+1. Serene
+2. Minimalist
+3. Zen-like
+4. Quietly productive
+5. Grounded
+6. Balanced
 
-4. Chaotic & Lived-In  
-1. Overstuffed  
-2. Perpetually in-progress  
-3. Paper-cluttered  
-4. “Organized mess”  
-5. Hustle-driven  
-6. Ad-hoc  
+### 4. Chaotic & Lived-In
+1. Overstuffed
+2. Perpetually in-progress
+3. Paper-cluttered
+4. “Organized mess”
+5. Hustle-driven
+6. Ad-hoc
 
-5. Warm & Inviting  
-1. Cozy  
-2. Human-centered  
-3. Welcoming  
-4. Thoughtful  
-5. Homey  
-6. Nurturing  
+### 5. Warm & Inviting
+1. Cozy
+2. Human-centered
+3. Welcoming
+4. Thoughtful
+5. Homey
+6. Nurturing
 
-6. Cold & Impersonal  
-1. Sterile  
-2. Soulless  
-3. Fluorescent-buzz  
-4. Transactional  
-5. Institutional  
+### 6. Cold & Impersonal
+1. Sterile
+2. Soulless
+3. Fluorescent-buzz
+4. Transactional
+5. Institutional
 6. Forgotten
 
 ===== Politics =====
 
-1. Power & Hierarchy Maneuvers  
-1. Gatekeeping information  
-2. Undermining a rival’s authority  
-3. Playing favorites with leadership  
-4. Blocking promotions strategically  
-5. Creating artificial bottlenecks  
-6. Leveraging title or seniority unfairly  
+### 1. Power & Hierarchy Maneuvers
+1. Gatekeeping information
+2. Undermining a rival’s authority
+3. Playing favorites with leadership
+4. Blocking promotions strategically
+5. Creating artificial bottlenecks
+6. Leveraging title or seniority unfairly
 
-2. Alliances & Cliques  
-1. Forming exclusive lunch groups  
-2. Whisper networks sharing “insider” gossip  
-3. Team loyalty over company goals  
-4. Secret coalitions to oppose change  
-5. Social exclusion of outsiders  
-6. Cross-departmental backroom deals  
+### 2. Alliances & Cliques
+1. Forming exclusive lunch groups
+2. Whisper networks sharing “insider” gossip
+3. Team loyalty over company goals
+4. Secret coalitions to oppose change
+5. Social exclusion of outsiders
+6. Cross-departmental backroom deals
 
-3. Credit & Recognition Games  
-1. Taking credit for others’ work  
-2. Downplaying team contributions in meetings  
-3. Name-dropping to inflate influence  
-4. Sabotaging a peer before a big presentation  
-5. Selective visibility (only showing up for leadership)  
-6. Rewriting project history in emails  
+### 3. Credit & Recognition Games
+1. Taking credit for others’ work
+2. Downplaying team contributions in meetings
+3. Name-dropping to inflate influence
+4. Sabotaging a peer before a big presentation
+5. Selective visibility (only showing up for leadership)
+6. Rewriting project history in emails
 
-4. Passive-Aggressive Tactics  
-1. “Forgetting” to invite someone to key meetings  
-2. Backhanded compliments in group chats  
-3. Overly formal emails to imply disapproval  
-4. Silent treatment after minor disagreements  
-5. Micromanaging disguised as “help”  
-6. Scheduling conflicts as subtle retaliation  
+### 4. Passive-Aggressive Tactics
+1. “Forgetting” to invite someone to key meetings
+2. Backhanded compliments in group chats
+3. Overly formal emails to imply disapproval
+4. Silent treatment after minor disagreements
+5. Micromanaging disguised as “help”
+6. Scheduling conflicts as subtle retaliation
 
-5. Information Control  
-1. Selective email forwarding  
-2. “Accidentally” leaving someone off a thread  
-3. Hoarding client or project data  
-4. Spreading half-truths in hallway chats  
-5. Leaking rumors to test reactions  
-6. Withholding feedback until it’s too late  
+### 5. Information Control
+1. Selective email forwarding
+2. “Accidentally” leaving someone off a thread
+3. Hoarding client or project data
+4. Spreading half-truths in hallway chats
+5. Leaking rumors to test reactions
+6. Withholding feedback until it’s too late
 
-6. Image & Perception Management  
-1. Over-polishing work for leadership eyes only  
-2. Publicly aligning with popular initiatives  
-3. Feigning busyness to appear indispensable  
-4. Cultivating a “victim” narrative  
-5. Strategic flattery of decision-makers  
+### 6. Image & Perception Management
+1. Over-polishing work for leadership eyes only
+2. Publicly aligning with popular initiatives
+3. Feigning busyness to appear indispensable
+4. Cultivating a “victim” narrative
+5. Strategic flattery of decision-makers
 6. Curating a flawless meeting persona vs. real output
 
 ===== Culture =====
 
-1. Performance-Driven  
-1. Results-at-all-costs  
-2. High-pressure sales environment  
-3. Stack-ranking competition  
-4. Bonus-based motivation  
-5. “Hustle” mentality  
-6. Metrics-obsessed  
+### 1. Performance-Driven
+1. Results-at-all-costs
+2. High-pressure sales environment
+3. Stack-ranking competition
+4. Bonus-based motivation
+5. “Hustle” mentality
+6. Metrics-obsessed
 
-2. Collaborative & Team-Oriented  
-1. Flat hierarchy  
-2. Consensus decision-making  
-3. Cross-functional projects  
-4. Open-door policies  
-5. Shared credit culture  
-6. Regular team retrospectives  
+### 2. Collaborative & Team-Oriented
+1. Flat hierarchy
+2. Consensus decision-making
+3. Cross-functional projects
+4. Open-door policies
+5. Shared credit culture
+6. Regular team retrospectives
 
-3. Bureaucratic & Process-Focused  
-1. Rule-heavy workflows  
-2. Multi-layer approvals  
-3. Strict adherence to protocol  
-4. Role rigidity  
-5. Documentation over action  
-6. Risk-averse mindset  
+### 3. Bureaucratic & Process-Focused
+1. Rule-heavy workflows
+2. Multi-layer approvals
+3. Strict adherence to protocol
+4. Role rigidity
+5. Documentation over action
+6. Risk-averse mindset
 
-4. Innovative & Experimental  
-1. Fail-fast mentality  
-2. “Blue-sky” brainstorming  
-3. Autonomy in problem-solving  
-4. Prototype-first approach  
-5. Encouragement of dissenting ideas  
-6. Tech-forward and adaptive  
+### 4. Innovative & Experimental
+1. Fail-fast mentality
+2. “Blue-sky” brainstorming
+3. Autonomy in problem-solving
+4. Prototype-first approach
+5. Encouragement of dissenting ideas
+6. Tech-forward and adaptive
 
-5. Traditional & Hierarchical  
-1. Top-down communication  
-2. Formal dress and decorum  
-3. Seniority-based advancement  
-4. Respect for legacy systems  
-5. Clear chain of command  
-6. Reserved interpersonal dynamics  
+### 5. Traditional & Hierarchical
+1. Top-down communication
+2. Formal dress and decorum
+3. Seniority-based advancement
+4. Respect for legacy systems
+5. Clear chain of command
+6. Reserved interpersonal dynamics
 
-6. People-First & Supportive  
-1. Work-life balance emphasis  
-2. Mental health awareness  
-3. Flexible schedules  
-4. Empathetic leadership  
-5. Inclusive meeting practices  
+### 6. People-First & Supportive
+1. Work-life balance emphasis
+2. Mental health awareness
+3. Flexible schedules
+4. Empathetic leadership
+5. Inclusive meeting practices
 6. Growth-focused feedback (not punitive)
 
 ===== Roles =====
 
-1. Executive Leadership  
-1. Chief Executive Officer (CEO)  
-2. Chief Operating Officer (COO)  
-3. Chief Financial Officer (CFO)  
-4. Chief Technology Officer (CTO)  
-5. Chief Marketing Officer (CMO)  
-6. Managing Director  
+### 1. Executive Leadership
+1. Chief Executive Officer (CEO)
+2. Chief Operating Officer (COO)
+3. Chief Financial Officer (CFO)
+4. Chief Technology Officer (CTO)
+5. Chief Marketing Officer (CMO)
+6. Managing Director
 
-2. Middle Management  
-1. Department Manager  
-2. Team Lead  
-3. Project Manager  
-4. Operations Supervisor  
-5. Regional Director  
-6. Product Owner  
+### 2. Middle Management
+1. Department Manager
+2. Team Lead
+3. Project Manager
+4. Operations Supervisor
+5. Regional Director
+6. Product Owner
 
-3. Administrative & Support  
-1. Executive Assistant  
-2. Office Manager  
-3. Receptionist  
-4. Administrative Coordinator  
-5. Facilities Coordinator  
-6. Mailroom Clerk  
+### 3. Administrative & Support
+1. Executive Assistant
+2. Office Manager
+3. Receptionist
+4. Administrative Coordinator
+5. Facilities Coordinator
+6. Mailroom Clerk
 
-4. Creative & Content  
-1. Graphic Designer  
-2. Copywriter  
-3. Content Strategist  
-4. UX/UI Designer  
-5. Brand Manager  
-6. Video Producer  
+### 4. Creative & Content
+1. Graphic Designer
+2. Copywriter
+3. Content Strategist
+4. UX/UI Designer
+5. Brand Manager
+6. Video Producer
 
-5. Technical & IT  
-1. IT Support Specialist  
-2. Systems Administrator  
-3. Software Developer  
-4. Data Analyst  
-5. Cybersecurity Officer  
-6. Network Engineer  
+### 5. Technical & IT
+1. IT Support Specialist
+2. Systems Administrator
+3. Software Developer
+4. Data Analyst
+5. Cybersecurity Officer
+6. Network Engineer
 
-6. Operational & Client-Facing  
-1. Account Manager  
-2. Sales Representative  
-3. Customer Success Specialist  
-4. Human Resources Generalist  
-5. Business Analyst  
+### 6. Operational & Client-Facing
+1. Account Manager
+2. Sales Representative
+3. Customer Success Specialist
+4. Human Resources Generalist
+5. Business Analyst
 6. Logistics Coordinator
 
 ===== People =====
 
-1. The Achievers  
-1. The Overachiever – Always first in, last out  
-2. The Quiet Performer – Delivers excellence with zero fanfare  
-3. The Innovator – Constantly pitching “what if we tried…?”  
-4. The Deadline Ninja – Thrives under pressure, never misses a beat  
-5. The Mentor – Genuinely lifts others while excelling themselves  
-6. The Goal Crusher – Sets targets and obliterates them  
+### 1. The Achievers
+1. The Overachiever – Always first in, last out
+2. The Quiet Performer – Delivers excellence with zero fanfare
+3. The Innovator – Constantly pitching “what if we tried…?”
+4. The Deadline Ninja – Thrives under pressure, never misses a beat
+5. The Mentor – Genuinely lifts others while excelling themselves
+6. The Goal Crusher – Sets targets and obliterates them
 
-2. The Social Glue  
-1. The Office Mom/Dad – Checks in, brings snacks, knows everyone’s coffee order  
-2. The Connector – Links people across teams for mutual benefit  
-3. The Celebrator – Remembers birthdays, plans after-work hangouts  
-4. The Empath – Notices when someone’s off and offers quiet support  
-5. The Storyteller – Keeps morale up with humor and anecdotes  
-6. The Welcomer – Makes new hires feel seen from day one  
+### 2. The Social Glue
+1. The Office Mom/Dad – Checks in, brings snacks, knows everyone’s coffee order
+2. The Connector – Links people across teams for mutual benefit
+3. The Celebrator – Remembers birthdays, plans after-work hangouts
+4. The Empath – Notices when someone’s off and offers quiet support
+5. The Storyteller – Keeps morale up with humor and anecdotes
+6. The Welcomer – Makes new hires feel seen from day one
 
-3. The Complicators  
-1. The Gossip – Knows (and spreads) everyone’s business  
-2. The Complainer – Finds fault in every policy, person, or project  
-3. The Credit-Stealer – Presents others’ ideas as their own  
-4. The Passive-Aggressive – Leaves vague Slack messages or “cc’s just in case”  
-5. The Micromanager – Can’t delegate without 3 check-ins per task  
-6. The Drama Magnet – Turns minor issues into crises  
+### 3. The Complicators
+1. The Gossip – Knows (and spreads) everyone’s business
+2. The Complainer – Finds fault in every policy, person, or project
+3. The Credit-Stealer – Presents others’ ideas as their own
+4. The Passive-Aggressive – Leaves vague Slack messages or “cc’s just in case”
+5. The Micromanager – Can’t delegate without 3 check-ins per task
+6. The Drama Magnet – Turns minor issues into crises
 
-4. The Survivors  
-1. The Clock-Watcher – Counts minutes until 5 p.m.  
-2. The Invisible Worker – Quietly does their job, avoids attention  
-3. The Burnout Case – Going through the motions, emotionally checked out  
-4. The Job-Hopper – Already updating LinkedIn, always interviewing  
-5. The Rule-Follower – Does exactly what’s asked, nothing more  
-6. The Disengaged – Physically present, mentally elsewhere  
+### 4. The Survivors
+1. The Clock-Watcher – Counts minutes until 5 p.m.
+2. The Invisible Worker – Quietly does their job, avoids attention
+3. The Burnout Case – Going through the motions, emotionally checked out
+4. The Job-Hopper – Already updating LinkedIn, always interviewing
+5. The Rule-Follower – Does exactly what’s asked, nothing more
+6. The Disengaged – Physically present, mentally elsewhere
 
-5. The Culture Carriers  
-1. The Values Champion – Quotes company mission in meetings  
-2. The DEI Advocate – Pushes for inclusivity in practice, not just posters  
-3. The Wellness Promoter – Shares stretches, hydration tips, mental health resources  
-4. The Sustainability Nerd – Calls out waste, brings reusable everything  
-5. The Onboarding Buddy – Volunteers to train newcomers  
-6. The Tradition Keeper – Organizes annual events, preserves team rituals  
+### 5. The Culture Carriers
+1. The Values Champion – Quotes company mission in meetings
+2. The DEI Advocate – Pushes for inclusivity in practice, not just posters
+3. The Wellness Promoter – Shares stretches, hydration tips, mental health resources
+4. The Sustainability Nerd – Calls out waste, brings reusable everything
+5. The Onboarding Buddy – Volunteers to train newcomers
+6. The Tradition Keeper – Organizes annual events, preserves team rituals
 
-6. The Wild Cards  
-1. The Office Philosopher – Drops profound questions mid-Zoom call  
-2. The Hobby Bragger – Talks endlessly about weekend woodworking/ultramarathons  
-3. The Tech Tinkerer – Fixes the printer, hacks the coffee machine  
-4. The Conspiracy Theorist – Thinks HR is hiding something  
-5. The Aspiring Influencer – Films TikToks in the break room  
+### 6. The Wild Cards
+1. The Office Philosopher – Drops profound questions mid-Zoom call
+2. The Hobby Bragger – Talks endlessly about weekend woodworking/ultramarathons
+3. The Tech Tinkerer – Fixes the printer, hacks the coffee machine
+4. The Conspiracy Theorist – Thinks HR is hiding something
+5. The Aspiring Influencer – Films TikToks in the break room
 6. The Mysterious One – Never shares personal details, vanishes at lunch
 
 ===== Pathologies =====
 
-1. Leadership Failures  
-1. Absentee management – Leaders disengaged or invisible  
-2. Narcissistic leadership – Ego-driven decisions, no empathy  
-3. Inconsistent direction – Constant pivots with no rationale  
-4. Favoritism – Unequal access, rewards, or leniency  
-5. Blame-shifting – Leaders deflect accountability  
-6. Over-promising, under-delivering – Creates chronic disillusionment  
+### 1. Leadership Failures
+1. Absentee management – Leaders disengaged or invisible
+2. Narcissistic leadership – Ego-driven decisions, no empathy
+3. Inconsistent direction – Constant pivots with no rationale
+4. Favoritism – Unequal access, rewards, or leniency
+5. Blame-shifting – Leaders deflect accountability
+6. Over-promising, under-delivering – Creates chronic disillusionment
 
-2. Communication Breakdowns  
-1. Radio silence – Critical info withheld or delayed  
-2. Passive-aggressive messaging – Vague emails, snide comments  
-3. Meeting overload – Talk replaces action  
-4. Siloed teams – No cross-department sharing  
-5. Rumor-based updates – Official channels ignored  
-6. Mixed signals – Words contradict actions or policies  
+### 2. Communication Breakdowns
+1. Radio silence – Critical info withheld or delayed
+2. Passive-aggressive messaging – Vague emails, snide comments
+3. Meeting overload – Talk replaces action
+4. Siloed teams – No cross-department sharing
+5. Rumor-based updates – Official channels ignored
+6. Mixed signals – Words contradict actions or policies
 
-3. Cultural Toxins  
-1. Presenteeism – Valuing face time over output  
-2. Fear-based compliance – People stay quiet to avoid backlash  
-3. Forced “fun” – Mandatory socials breed resentment  
-4. Perfection paralysis – Nothing ships until it’s “flawless”  
-5. Hustle glorification – Burnout worn as a badge of honor  
-6. Zero psychological safety – Mistakes = shame  
+### 3. Cultural Toxins
+1. Presenteeism – Valuing face time over output
+2. Fear-based compliance – People stay quiet to avoid backlash
+3. Forced “fun” – Mandatory socials breed resentment
+4. Perfection paralysis – Nothing ships until it’s “flawless”
+5. Hustle glorification – Burnout worn as a badge of honor
+6. Zero psychological safety – Mistakes = shame
 
-4. Structural Dysfunction  
-1. Role ambiguity – No one knows who owns what  
-2. Broken feedback loops – No performance reviews or growth paths  
-3. Promotion of incompetence – “Peter Principle” in action  
-4. Resource hoarding – Teams starved while others overfunded  
-5. Process bloat – Endless approvals for minor tasks  
-6. Metrics without meaning – Tracking activity, not impact  
+### 4. Structural Dysfunction
+1. Role ambiguity – No one knows who owns what
+2. Broken feedback loops – No performance reviews or growth paths
+3. Promotion of incompetence – “Peter Principle” in action
+4. Resource hoarding – Teams starved while others overfunded
+5. Process bloat – Endless approvals for minor tasks
+6. Metrics without meaning – Tracking activity, not impact
 
-5. Interpersonal Rot  
-1. Gossip networks – Information weaponized socially  
-2. Credit theft – Ideas stolen with no acknowledgment  
-3. Exclusionary cliques – Informal groups control access  
-4. Chronic undermining – Subtle sabotage disguised as “help”  
-5. Boundary violations – Oversharing, emotional dumping, oversharing  
-6. Backchannel lobbying – Decisions made outside official forums  
+### 5. Interpersonal Rot
+1. Gossip networks – Information weaponized socially
+2. Credit theft – Ideas stolen with no acknowledgment
+3. Exclusionary cliques – Informal groups control access
+4. Chronic undermining – Subtle sabotage disguised as “help”
+5. Boundary violations – Oversharing, emotional dumping, oversharing
+6. Backchannel lobbying – Decisions made outside official forums
 
-6. Systemic Stagnation  
-1. Innovation theater – “Brainstorming” with no follow-through  
-2. Legacy thinking – “We’ve always done it this way”  
-3. Resistance to feedback – Surveys ignored or punished  
-4. Diversity without inclusion – Token hires, no real belonging  
-5. Change fatigue – Constant reorgs with no clarity  
+### 6. Systemic Stagnation
+1. Innovation theater – “Brainstorming” with no follow-through
+2. Legacy thinking – “We’ve always done it this way”
+3. Resistance to feedback – Surveys ignored or punished
+4. Diversity without inclusion – Token hires, no real belonging
+5. Change fatigue – Constant reorgs with no clarity
 6. Quiet quitting culture – Minimal effort in response to broken trust
 
 ===== Events =====
 
-1. Routine & Operational  
-1. Weekly team stand-up  
-2. Monthly payroll processing  
-3. Quarterly budget review  
-4. Daily sync huddle  
-5. Client status meeting  
-6. IT system update rollout  
+### 1. Routine & Operational
+1. Weekly team stand-up
+2. Monthly payroll processing
+3. Quarterly budget review
+4. Daily sync huddle
+5. Client status meeting
+6. IT system update rollout
 
-2. Milestones & Celebrations  
-1. Project launch party  
-2. Employee work anniversary  
-3. Product release celebration  
-4. Department win recognition  
-5. Retirement send-off  
-6. New hire welcome lunch  
+### 2. Milestones & Celebrations
+1. Project launch party
+2. Employee work anniversary
+3. Product release celebration
+4. Department win recognition
+5. Retirement send-off
+6. New hire welcome lunch
 
-3. Formal Reviews & Planning  
-1. Annual performance evaluations  
-2. Year-end goal setting  
-3. Promotion announcement meeting  
-4. Compensation review cycle  
-5. Strategic planning offsite  
-6. 360-degree feedback sessions  
+### 3. Formal Reviews & Planning
+1. Annual performance evaluations
+2. Year-end goal setting
+3. Promotion announcement meeting
+4. Compensation review cycle
+5. Strategic planning offsite
+6. 360-degree feedback sessions
 
-4. Training & Development  
-1. Onboarding orientation  
-2. Software training workshop  
-3. Leadership development seminar  
-4. Compliance refresher course  
-5. Cross-department shadowing day  
-6. Lunch-and-learn session  
+### 4. Training & Development
+1. Onboarding orientation
+2. Software training workshop
+3. Leadership development seminar
+4. Compliance refresher course
+5. Cross-department shadowing day
+6. Lunch-and-learn session
 
-5. Social & Culture-Building  
-1. Office holiday party  
-2. Casual Friday happy hour  
-3. Team volunteer day  
-4. Birthday potluck  
-5. Wellness challenge kickoff  
-6. “Desk decorating” contest  
+### 5. Social & Culture-Building
+1. Office holiday party
+2. Casual Friday happy hour
+3. Team volunteer day
+4. Birthday potluck
+5. Wellness challenge kickoff
+6. “Desk decorating” contest
 
-6. Crisis & Disruption  
-1. Layoff announcement meeting  
-2. Server outage emergency response  
-3. Office evacuation drill  
-4. Client escalation crisis call  
-5. Sudden leadership resignation  
+### 6. Crisis & Disruption
+1. Layoff announcement meeting
+2. Server outage emergency response
+3. Office evacuation drill
+4. Client escalation crisis call
+5. Sudden leadership resignation
 6. Data breach incident briefing
 
 ===== Plot =====
 
-1. SETUP – Introducing the Office World  
-1. [NEW HIRE] arrives at [COMPANY] on [FIRST DAY], immediately clashing with [CYNICAL COWORKER].  
-2. [STRUGGLING EMPLOYEE] faces a performance warning from [MID-LEVEL MANAGER] over [RECENT FAILURE].  
-3. [LONGTIME STAFFER] reflects on [YEARS OF LOYALTY] while watching [YOUNG RIVAL] get promoted.  
-4. [TEAM LEAD] tries to rally [DISPIRITED DEPARTMENT] ahead of [UPCOMING AUDIT].  
-5. [QUIET INTERN] overhears [SECRET CONVERSATION] between [EXECUTIVE] and [HUMAN RESOURCES].  
+### 1. SETUP – Introducing the Office World
+1. [NEW HIRE] arrives at [COMPANY] on [FIRST DAY], immediately clashing with [CYNICAL COWORKER].
+2. [STRUGGLING EMPLOYEE] faces a performance warning from [MID-LEVEL MANAGER] over [RECENT FAILURE].
+3. [LONGTIME STAFFER] reflects on [YEARS OF LOYALTY] while watching [YOUNG RIVAL] get promoted.
+4. [TEAM LEAD] tries to rally [DISPIRITED DEPARTMENT] ahead of [UPCOMING AUDIT].
+5. [QUIET INTERN] overhears [SECRET CONVERSATION] between [EXECUTIVE] and [HUMAN RESOURCES].
 6. [OFFICE ROMANTIC INTERESTS] share a moment in [BREAK ROOM], interrupted by [PASSIVE-AGGRESSIVE BOSS].
 
-2. INCITING INCIDENT – The Disruption  
-1. [CORPORATE] announces sudden [MERGER/RESTRUCTURING], placing [DEPARTMENT] under [NEW LEADERSHIP].  
-2. [KEY CLIENT] threatens to leave unless [TEAM] delivers [IMPOSSIBLE DEMAND] in [UNREALISTIC TIMEFRAME].  
-3. [EMPLOYEE] discovers [DAMNING EMAIL] implicating [SUPERVISOR] in [FRAUDULENT SCHEME].  
-4. [ANONYMOUS COMPLAINT] triggers an HR investigation into [POPULAR MANAGER].  
-5. [OFFICE BUDGET] is slashed, forcing [TEAM] to choose between [LAYOFFS] or [COST-CUTTING MEASURES].  
+### 2. INCITING INCIDENT – The Disruption
+1. [CORPORATE] announces sudden [MERGER/RESTRUCTURING], placing [DEPARTMENT] under [NEW LEADERSHIP].
+2. [KEY CLIENT] threatens to leave unless [TEAM] delivers [IMPOSSIBLE DEMAND] in [UNREALISTIC TIMEFRAME].
+3. [EMPLOYEE] discovers [DAMNING EMAIL] implicating [SUPERVISOR] in [FRAUDULENT SCHEME].
+4. [ANONYMOUS COMPLAINT] triggers an HR investigation into [POPULAR MANAGER].
+5. [OFFICE BUDGET] is slashed, forcing [TEAM] to choose between [LAYOFFS] or [COST-CUTTING MEASURES].
 6. [TECHNICAL GLITCH] wipes [CRITICAL DATA], and [BLAME] falls squarely on [JUNIOR STAFFER].
 
-3. RISING ACTION – Tensions Escalate  
-1. [ALLY] betrays [PROTAGONIST] by taking credit for [MAJOR PROJECT] in front of [EXECUTIVE TEAM].  
-2. [RIVAL FACTIONS] form over [NEW POLICY], splitting the office into [CAMPS].  
-3. [SECRET RELATIONSHIP] between [TWO EMPLOYEES] is exposed during [TEAM RETREAT].  
-4. [WHISTLEBLOWER] leaks [INTERNAL DOCUMENTS] to [PRESS], causing chaos at [HEADQUARTERS].  
-5. [PROTAGONIST] is forced to partner with [DISLIKED COWORKER] on [HIGH-STAKES ASSIGNMENT].  
+### 3. RISING ACTION – Tensions Escalate
+1. [ALLY] betrays [PROTAGONIST] by taking credit for [MAJOR PROJECT] in front of [EXECUTIVE TEAM].
+2. [RIVAL FACTIONS] form over [NEW POLICY], splitting the office into [CAMPS].
+3. [SECRET RELATIONSHIP] between [TWO EMPLOYEES] is exposed during [TEAM RETREAT].
+4. [WHISTLEBLOWER] leaks [INTERNAL DOCUMENTS] to [PRESS], causing chaos at [HEADQUARTERS].
+5. [PROTAGONIST] is forced to partner with [DISLIKED COWORKER] on [HIGH-STAKES ASSIGNMENT].
 6. [SABOTAGE] delays [PRODUCT LAUNCH], and suspicion falls on [RECENTLY FIRED EMPLOYEE].
 
-4. MIDPOINT – Point of No Return  
-1. [PROTAGONIST] confronts [CORRUPT BOSS] in [PRIVATE OFFICE], demanding [ACCOUNTABILITY].  
-2. [LAYOFF LIST] is accidentally sent company-wide, revealing [PROTAGONIST]’s name.  
-3. [EMPLOYEE] quits dramatically during [ALL-HANDS MEETING], accusing [LEADERSHIP] of [ETHICAL FAILURE].  
-4. [ROMANTIC CONFESSION] happens in [ELEVATOR], witnessed by [ENTIRE TEAM].  
-5. [SECRET PROJECT] is unveiled—[PROTAGONIST] realizes it violates [PERSONAL VALUES].  
+### 4. MIDPOINT – Point of No Return
+1. [PROTAGONIST] confronts [CORRUPT BOSS] in [PRIVATE OFFICE], demanding [ACCOUNTABILITY].
+2. [LAYOFF LIST] is accidentally sent company-wide, revealing [PROTAGONIST]’s name.
+3. [EMPLOYEE] quits dramatically during [ALL-HANDS MEETING], accusing [LEADERSHIP] of [ETHICAL FAILURE].
+4. [ROMANTIC CONFESSION] happens in [ELEVATOR], witnessed by [ENTIRE TEAM].
+5. [SECRET PROJECT] is unveiled—[PROTAGONIST] realizes it violates [PERSONAL VALUES].
 6. [OFFICE PARTY] spirals out of control, leading to [IRREPARABLE CONFLICT] between [KEY CHARACTERS].
 
-5. CRISIS – Everything Falls Apart  
-1. [PROTAGONIST] is framed for [DATA LEAK] and suspended pending [INTERNAL INVESTIGATION].  
-2. [TRUSTED MENTOR] sides with [MANAGEMENT], abandoning [PROTAGONIST] in [CRITICAL MOMENT].  
-3. [CLIENT WALKS AWAY], costing [COMPANY] millions—and [PROTAGONIST]’s job.  
-4. [EVIDENCE] surfaces that [ALLY] has been [WORKING FOR COMPETITOR] all along.  
-5. [OFFICE LOCKDOWN] occurs due to [SECURITY BREACH], trapping [KEY PLAYERS] together.  
+### 5. CRISIS – Everything Falls Apart
+1. [PROTAGONIST] is framed for [DATA LEAK] and suspended pending [INTERNAL INVESTIGATION].
+2. [TRUSTED MENTOR] sides with [MANAGEMENT], abandoning [PROTAGONIST] in [CRITICAL MOMENT].
+3. [CLIENT WALKS AWAY], costing [COMPANY] millions—and [PROTAGONIST]’s job.
+4. [EVIDENCE] surfaces that [ALLY] has been [WORKING FOR COMPETITOR] all along.
+5. [OFFICE LOCKDOWN] occurs due to [SECURITY BREACH], trapping [KEY PLAYERS] together.
 6. [FINAL WARNING] is issued: fix [CATASTROPHIC MISTAKE] by [5 PM] or [ENTIRE TEAM] is fired.
 
-6. RESOLUTION – New Normal  
-1. [PROTAGONIST] exposes [CORRUPTION] in [BOARD MEETING], leading to [LEADERSHIP CHANGE].  
-2. [EMPLOYEE] chooses [PERSONAL INTEGRITY] over [PROMOTION], walking away from [COMPANY].  
-3. [FORMER RIVALS] co-found a [NEW VENTURE], leaving [OLD OFFICE] behind.  
-4. [TEAM] rallies to rebuild [REPUTATION], earning [CLIENT]’s trust—and [BONUS].  
-5. [QUIET HERO] is finally recognized during [AWARDS CEREMONY] for [UNSUNG SACRIFICE].  
-6. [OFFICE] is shuttered—but [CORE GROUP] vows to stay connected, meeting at [LOCAL CAFE] every [FRIDAY].  
+### 6. RESOLUTION – New Normal
+1. [PROTAGONIST] exposes [CORRUPTION] in [BOARD MEETING], leading to [LEADERSHIP CHANGE].
+2. [EMPLOYEE] chooses [PERSONAL INTEGRITY] over [PROMOTION], walking away from [COMPANY].
+3. [FORMER RIVALS] co-found a [NEW VENTURE], leaving [OLD OFFICE] behind.
+4. [TEAM] rallies to rebuild [REPUTATION], earning [CLIENT]’s trust—and [BONUS].
+5. [QUIET HERO] is finally recognized during [AWARDS CEREMONY] for [UNSUNG SACRIFICE].
+6. [OFFICE] is shuttered—but [CORE GROUP] vows to stay connected, meeting at [LOCAL CAFE] every [FRIDAY].
 
 
 

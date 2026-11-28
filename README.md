@@ -24,7 +24,7 @@ I find it interesting to just invent crazy new Genres and read the results.
 Take a moment to skim some Spark Tables in this collection.
 For instance.. SciFi/ColdwarCartoon.txt or Fantasy/Djbooty.txt
 
-A lot of the early Spark Tables i did last year, have an Early LLM Flavour, an instant emphasis on "Maw", "Ashen", "Gore", "Fang" etc. I blame adolescent edgelords polluting the training data.
+A lot of the early Spark Tables i did last year, have an Early LLM Flavour, an insistent emphasis on "Maw", "Ashen", "Gore", "Fang" etc. I blame adolescent edgelords polluting the training data.
 
 But that's ok, we can crowdsource improved items, we can TUNE the entries.  If I had time I could reprompt the LLMs all over again or hand edit or...
 

@@ -4,663 +4,653 @@ Gritty European Dark ages and early Medieval 700AD..1400AD, Historical Realism a
 
 ===== Roles =====
 
-1. Warrior Archetypes  
-1. Hearthguard – Veteran housecarl or clan retainer sworn to protect a lord or homestead; battle-scarred and pragmatic.  
-2. Free Companion – Mercenary sellsword drifting between villages and warbands, armed with salvaged Roman steel.  
-3. Shieldmaiden – Female warrior from northern fjords or Pictish isles, trained in axe and spear, respected but mistrusted.  
-4. Penitent Knight – Fallen nobleman performing armed pilgrimage or holy penance, clad in rusted mail and regret.  
-5. Border Reiver – Ruthless raider from contested marches (e.g., Anglo-Scottish or Frankish-Saxon), expert in night raids.  
+### 1. Warrior Archetypes
+1. Hearthguard – Veteran housecarl or clan retainer sworn to protect a lord or homestead; battle-scarred and pragmatic.
+2. Free Companion – Mercenary sellsword drifting between villages and warbands, armed with salvaged Roman steel.
+3. Shieldmaiden – Female warrior from northern fjords or Pictish isles, trained in axe and spear, respected but mistrusted.
+4. Penitent Knight – Fallen nobleman performing armed pilgrimage or holy penance, clad in rusted mail and regret.
+5. Border Reiver – Ruthless raider from contested marches (e.g., Anglo-Scottish or Frankish-Saxon), expert in night raids.
 6. Orc-Blooded Berserker – Half-orc outcast raised among humans, feared for his fury and ties to ancestral Norse orc clans.
 
-2. Arcane & Occult Practitioners  
-1. Hedge-Wise – Village cunning-man or wise-woman using folk charms, bone-reading, and whispered pacts with unseen spirits.  
-2. Runemaster – Norse-influenced mystic who carves protective or cursing runes into wood, stone, or flesh.  
-3. Dreamer of the Mound – Celtic elf-blooded seer who communes with ancestral spirits in burial mounds and sacred groves.  
-4. Heretic Alchemist – Disgraced church scholar brewing poisons, salves, and forbidden elixirs from Roman ruins.  
-5. Omen-Reader – Augur interpreting flight of ravens, entrails, or storm patterns; often blind or marked by prophecy.  
+### 2. Arcane & Occult Practitioners
+1. Hedge-Wise – Village cunning-man or wise-woman using folk charms, bone-reading, and whispered pacts with unseen spirits.
+2. Runemaster – Norse-influenced mystic who carves protective or cursing runes into wood, stone, or flesh.
+3. Dreamer of the Mound – Celtic elf-blooded seer who communes with ancestral spirits in burial mounds and sacred groves.
+4. Heretic Alchemist – Disgraced church scholar brewing poisons, salves, and forbidden elixirs from Roman ruins.
+5. Omen-Reader – Augur interpreting flight of ravens, entrails, or storm patterns; often blind or marked by prophecy.
 6. Witch of the Wild Choir – Pact-bound to forest hags or river-wights; sings curses that twist bone and root.
 
-3. Divine & Devout Orders  
-1. Penitent Pilgrim – Barefoot wanderer bearing relics, seeking absolution or divine signs amid plague and ruin.  
-2. Black Abbey Monk – Isolationist cleric from a crumbling monastery, preserving forbidden texts and martial rites.  
-3. Zealot of the Old Ways – Follower of pre-Christian gods (Odin, Brigantia, etc.), clashing with church and crown alike.  
-4. Relic Hunter – Ecclesiastical agent or rogue priest seeking saintly bones or cursed idols to control or destroy.  
-5. Anchorite – Walled-in hermit offering cryptic counsel through a stone grate; rumored to be half-ghost already.  
+### 3. Divine & Devout Orders
+1. Penitent Pilgrim – Barefoot wanderer bearing relics, seeking absolution or divine signs amid plague and ruin.
+2. Black Abbey Monk – Isolationist cleric from a crumbling monastery, preserving forbidden texts and martial rites.
+3. Zealot of the Old Ways – Follower of pre-Christian gods (Odin, Brigantia, etc.), clashing with church and crown alike.
+4. Relic Hunter – Ecclesiastical agent or rogue priest seeking saintly bones or cursed idols to control or destroy.
+5. Anchorite – Walled-in hermit offering cryptic counsel through a stone grate; rumored to be half-ghost already.
 6. Crusading Serf – Peasant turned holy warrior after divine vision; poorly armed but fanatically resilient.
 
-4. Outcasts & Folkloric Beings  
-1. Cú-Síth Stray – Human raised by or marked by Celtic death-hounds; speaks little, hunts the dying.  
-2. Moss-Walker – Elf-touched recluse covered in lichen and vines, neither fully human nor fully Sidhe.  
-3. Gallows-Sprite – Spirit-bound thief who survived hanging; cheats death but attracts crows and ill luck.  
-4. Stone-Sighted – Dwarf-blooded stonecutter who sees veins of power in rock and hears the whispers of buried giants.  
-5. Draugr-Touched – Survivor of a Norse undead burial mound; cursed with cold flesh and prophetic nightmares.  
+### 4. Outcasts & Folkloric Beings
+1. Cú-Síth Stray – Human raised by or marked by Celtic death-hounds; speaks little, hunts the dying.
+2. Moss-Walker – Elf-touched recluse covered in lichen and vines, neither fully human nor fully Sidhe.
+3. Gallows-Sprite – Spirit-bound thief who survived hanging; cheats death but attracts crows and ill luck.
+4. Stone-Sighted – Dwarf-blooded stonecutter who sees veins of power in rock and hears the whispers of buried giants.
+5. Draugr-Touched – Survivor of a Norse undead burial mound; cursed with cold flesh and prophetic nightmares.
 6. Banshee’s Kin – Descendant of keening spirits; wails foretell death, and neighbors shun their bloodline.
 
-5. Crafters & Survivors  
-1. Bonecarver – Artisan shaping charms, tools, and weapons from battlefield remains and sacred animal bones.  
-2. Rune-Smith – Blacksmith who tempers steel with spoken oaths and ancient glyphs for warlords and jarls.  
-3. Salvager – Scavenger of Roman ruins, mapping fallen aqueducts and recovering lost artifacts for coin or secrets.  
-4. Beeswax Sealer – Scribe and document-keeper using wax seals infused with minor wards and family crests.  
-5. Mire-Trapper – Fen-dweller who sets snares for beast and man alike, trading in pelts, poisons, and rumors.  
+### 5. Crafters & Survivors
+1. Bonecarver – Artisan shaping charms, tools, and weapons from battlefield remains and sacred animal bones.
+2. Rune-Smith – Blacksmith who tempers steel with spoken oaths and ancient glyphs for warlords and jarls.
+3. Salvager – Scavenger of Roman ruins, mapping fallen aqueducts and recovering lost artifacts for coin or secrets.
+4. Beeswax Sealer – Scribe and document-keeper using wax seals infused with minor wards and family crests.
+5. Mire-Trapper – Fen-dweller who sets snares for beast and man alike, trading in pelts, poisons, and rumors.
 6. Wayfinder – Pathfinder who navigates cursed forests and mist-choked rivers using star-charts and elf-song.
 
-6. Rogues & Manipulators  
-1. Crow-Tongue – Spy fluent in three tongues and the art of disguise; sells secrets to warlords or fey courts.  
-2. Grave-Singer – Professional mourner who chants dirges to soothe vengeful dead—or awaken them for a price.  
-3. Coinless Noble – Disinherited aristocrat surviving on wit, forged charters, and blackmail among peasant rabble.  
-4. Fey-Debtor – Human bound by a debt to elves or hags; must complete impossible tasks or lose their shadow.  
-5. Witch-Pricker – Inquisitor hunting folk-magic users, but secretly uses their victims’ power for himself.  
+### 6. Rogues & Manipulators
+1. Crow-Tongue – Spy fluent in three tongues and the art of disguise; sells secrets to warlords or fey courts.
+2. Grave-Singer – Professional mourner who chants dirges to soothe vengeful dead—or awaken them for a price.
+3. Coinless Noble – Disinherited aristocrat surviving on wit, forged charters, and blackmail among peasant rabble.
+4. Fey-Debtor – Human bound by a debt to elves or hags; must complete impossible tasks or lose their shadow.
+5. Witch-Pricker – Inquisitor hunting folk-magic users, but secretly uses their victims’ power for himself.
 6. Oathbreaker – Former knight or chieftain stripped of name and honor; now a conman selling false relics and oaths.
 
 ===== Ties =====
 
-1. Blood & Kinship  
-1. Sworn Sibling – Bound by childhood oath or blood-mixing; you would die for them, but they may already be dead.  
-2. Last of the Line – You are the final heir to a ruined clan or forgotten noble house; your survival is their legacy.  
-3. Foster-Child of the North – Raised among Norse orcs or Pictish tribes; your heart is torn between two peoples.  
-4. Cursed Bloodline – Your family bears a hereditary mark—madness, elf-sight, or orc-strength—that brings shame or fear.  
-5. Widowed Vow-Keeper – Your spouse was slain in raid or plague; you wear their ring and fight in their name.  
+### 1. Blood & Kinship
+1. Sworn Sibling – Bound by childhood oath or blood-mixing; you would die for them, but they may already be dead.
+2. Last of the Line – You are the final heir to a ruined clan or forgotten noble house; your survival is their legacy.
+3. Foster-Child of the North – Raised among Norse orcs or Pictish tribes; your heart is torn between two peoples.
+4. Cursed Bloodline – Your family bears a hereditary mark—madness, elf-sight, or orc-strength—that brings shame or fear.
+5. Widowed Vow-Keeper – Your spouse was slain in raid or plague; you wear their ring and fight in their name.
 6. Lost Twin – Separated at birth by storm, war, or fae swap; dreams suggest they live—and hunt you.
 
-2. Oaths & Allegiances  
-1. Oath-Bound to the Mute King – Swore fealty to a ruler who cannot speak, perhaps cursed or posthumously animated.  
-2. Shield-Sworn – You pledged your axe to another’s back; breaking it means exile or ritual self-mutilation.  
-3. Blood Price Unpaid – A kinsman was murdered; until vengeance or silver is rendered, your clan bleeds inward.  
-4. Exile with a Token – Banished from your village, but carry a signet ring or holy shard that could reclaim you.  
-5. Debt to the Black Abbey – Saved by monks who now demand service: guard their crypt, deliver a message, stay silent.  
+### 2. Oaths & Allegiances
+1. Oath-Bound to the Mute King – Swore fealty to a ruler who cannot speak, perhaps cursed or posthumously animated.
+2. Shield-Sworn – You pledged your axe to another’s back; breaking it means exile or ritual self-mutilation.
+3. Blood Price Unpaid – A kinsman was murdered; until vengeance or silver is rendered, your clan bleeds inward.
+4. Exile with a Token – Banished from your village, but carry a signet ring or holy shard that could reclaim you.
+5. Debt to the Black Abbey – Saved by monks who now demand service: guard their crypt, deliver a message, stay silent.
 6. Sworn to the Standing Stones – Guardian of an ancient megalithic circle; neglect invites wrath from earth and sky.
 
-3. Spiritual & Otherworldly Bonds  
-1. Chosen of the Raven Mother – A crow alighted on your cradle; now she whispers names of the soon-to-die.  
-2. Spirit-Twin – You share dreams and wounds with a forest wight, river nymph, or ancestral ghost.  
-3. Marked by the Elf-Mound – Entered a Sidhe barrow and returned changed; the elves know your name and call occasionally.  
-4. Host of the Hollow Saint – A martyred spirit dwells within you, speaking through tooth-grinding visions.  
-5. Bound to the Old Tree – Your life-force tied to an ancient oak; if it burns, you weaken. If it falls, you die.  
+### 3. Spiritual & Otherworldly Bonds
+1. Chosen of the Raven Mother – A crow alighted on your cradle; now she whispers names of the soon-to-die.
+2. Spirit-Twin – You share dreams and wounds with a forest wight, river nymph, or ancestral ghost.
+3. Marked by the Elf-Mound – Entered a Sidhe barrow and returned changed; the elves know your name and call occasionally.
+4. Host of the Hollow Saint – A martyred spirit dwells within you, speaking through tooth-grinding visions.
+5. Bound to the Old Tree – Your life-force tied to an ancient oak; if it burns, you weaken. If it falls, you die.
 6. Dreams of the Drowned God – Nightly pulled into visions of a sunken temple; something down there wants your hands.
 
-4. Comrades & Conflicts  
-1. Rival of Equal Skill – Trained together; now one leads a rival warband or claims your lover’s heart.  
-2. The One Who Saved You – Pulled you from a burning church or orc pit; you owe them three lives, not just one.  
-3. Shared Trauma Bond – Both survived the same massacre, shipwreck, or cursed pilgrimage; silence binds you tighter than words.  
-4. Love in Shadow – Secret affection for someone of opposing faith, bloodline, or station; exposure means death.  
-5. Brother-in-Arms Turned Zealot – Once fought side-by-side; now they hunt your kind as witch or heretic.  
+### 4. Comrades & Conflicts
+1. Rival of Equal Skill – Trained together; now one leads a rival warband or claims your lover’s heart.
+2. The One Who Saved You – Pulled you from a burning church or orc pit; you owe them three lives, not just one.
+3. Shared Trauma Bond – Both survived the same massacre, shipwreck, or cursed pilgrimage; silence binds you tighter than words.
+4. Love in Shadow – Secret affection for someone of opposing faith, bloodline, or station; exposure means death.
+5. Brother-in-Arms Turned Zealot – Once fought side-by-side; now they hunt your kind as witch or heretic.
 6. The Nameless One – A companion lost in fog or battle; some say they walk still, head bowed and face erased.
 
-5. Patrons & Masters  
-1. Patron in the Ruins – A reclusive sage or elf-lord grants you knowledge from a buried villa—but demands offerings.  
-2. Lord of the Ashen Hall – A jarl or petty king employs you, but his halls stink of decay and unburied dead.  
-3. The Silent Bishop – A high-ranking cleric uses you as their blade in darkness; they never speak, only write in blood-ink.  
-4. Witch of the Thirteen Stones – An ancient hag who fostered you; obedience earns power, defiance brings boils and blight.  
-5. Merchant of Last Chances – A blind trader who deals in second lives; each favor costs a memory or a year of service.  
+### 5. Patrons & Masters
+1. Patron in the Ruins – A reclusive sage or elf-lord grants you knowledge from a buried villa—but demands offerings.
+2. Lord of the Ashen Hall – A jarl or petty king employs you, but his halls stink of decay and unburied dead.
+3. The Silent Bishop – A high-ranking cleric uses you as their blade in darkness; they never speak, only write in blood-ink.
+4. Witch of the Thirteen Stones – An ancient hag who fostered you; obedience earns power, defiance brings boils and blight.
+5. Merchant of Last Chances – A blind trader who deals in second lives; each favor costs a memory or a year of service.
 6. The Iron Pilgrim – A knight encased in rusted armor who sends you on grim errands across the wasteland.
 
-6. Folk & Community Ties  
-1. Village Watcher – Not one of them, but you guard their fields from wolves and revenants; they leave milk at the border.  
-2. Story-Keeper – The only one who remembers the old ballad, map, or curse; the people need you but fear your tongue.  
-3. Heir to the Plague Bell – Your family rang the bell when sickness came; now the villagers shun even your shadow.  
-4. Foundling of the Fens – Raised by bog-folk or nuns; your true origin lies beneath black water and willow roots.  
-5. Bearer of the Hearth-Oath – Custodian of a communal vow written in wax and ash; break it, and the village burns.  
+### 6. Folk & Community Ties
+1. Village Watcher – Not one of them, but you guard their fields from wolves and revenants; they leave milk at the border.
+2. Story-Keeper – The only one who remembers the old ballad, map, or curse; the people need you but fear your tongue.
+3. Heir to the Plague Bell – Your family rang the bell when sickness came; now the villagers shun even your shadow.
+4. Foundling of the Fens – Raised by bog-folk or nuns; your true origin lies beneath black water and willow roots.
+5. Bearer of the Hearth-Oath – Custodian of a communal vow written in wax and ash; break it, and the village burns.
 6. The Returnee – You vanished for seven years—captured, enchanted, or dead? They welcome you, but eyes linger too long.
 
 ===== Needs =====
 
-1. Survival & Refuge  
-1. Secure a Hearth – Find or build a defensible home before winter claims another soul.  
-2. Escape the Blood Price – Flee a clan feud, royal warrant, or fae curse that paints your name in ash.  
-3. Find Clean Water – A blight poisons wells, rivers run thick with rot—survival hinges on a pure spring.  
-4. Protect the Last Seed – Carry the final grain, vine-cutting, or livestock heirloom to replant a dead village.  
-5. Break the Hunger-Dream – End the phantom famine haunting you since the siege; food tastes of ash and worms.  
+### 1. Survival & Refuge
+1. Secure a Hearth – Find or build a defensible home before winter claims another soul.
+2. Escape the Blood Price – Flee a clan feud, royal warrant, or fae curse that paints your name in ash.
+3. Find Clean Water – A blight poisons wells, rivers run thick with rot—survival hinges on a pure spring.
+4. Protect the Last Seed – Carry the final grain, vine-cutting, or livestock heirloom to replant a dead village.
+5. Break the Hunger-Dream – End the phantom famine haunting you since the siege; food tastes of ash and worms.
 6. Shelter the Innocent – Lead orphans, widows, or refugees to sanctuary—church, forest, or ruin—before raiders strike.
 
-2. Redemption & Penance  
-1. Atone for the Burning – You lit the torch that razed the abbey; now you seek relics to rebuild it.  
-2. Lift the Kin-Curse – Your ancestor broke a sacred vow; only returning a stolen idol can end generations of blight.  
-3. Walk the Thorns Barefoot – Undertake a pilgrimage of pain to forgive yourself for surviving when others fell.  
-4. Cleanse the Tainted Name – Your house is branded oathbreakers; restore honor through sacrifice or silence.  
-5. Bury the Unburied – Recover your warband’s corpses from a cursed battlefield to grant them peace—and stop their wailing.  
+### 2. Redemption & Penance
+1. Atone for the Burning – You lit the torch that razed the abbey; now you seek relics to rebuild it.
+2. Lift the Kin-Curse – Your ancestor broke a sacred vow; only returning a stolen idol can end generations of blight.
+3. Walk the Thorns Barefoot – Undertake a pilgrimage of pain to forgive yourself for surviving when others fell.
+4. Cleanse the Tainted Name – Your house is branded oathbreakers; restore honor through sacrifice or silence.
+5. Bury the Unburied – Recover your warband’s corpses from a cursed battlefield to grant them peace—and stop their wailing.
 6. Silence the Voices – The dead speak through your dreams; only completing their final task will grant you sleep.
 
-3. Power & Legacy  
-1. Claim the Iron Throne of Ash – Seize a ruined hill-fort and declare yourself king before rival warlords do.  
-2. Master the Dead Tongue – Decipher the last scrolls of Roman magi to unlock forgotten arts of command or ruin.  
-3. Forge the Blood-Blade – Reassemble the shattered ancestral weapon of your line; each shard hidden in a monster’s lair.  
-4. Sire an Heir Before the Plague Takes You – Ensure your name lives beyond the coming pestilence, even through bastard or foster-child.  
-5. Carve Your Name in the Rune-Stone – Become legend so your deeds echo in mead-halls when you are dust.  
+### 3. Power & Legacy
+1. Claim the Iron Throne of Ash – Seize a ruined hill-fort and declare yourself king before rival warlords do.
+2. Master the Dead Tongue – Decipher the last scrolls of Roman magi to unlock forgotten arts of command or ruin.
+3. Forge the Blood-Blade – Reassemble the shattered ancestral weapon of your line; each shard hidden in a monster’s lair.
+4. Sire an Heir Before the Plague Takes You – Ensure your name lives beyond the coming pestilence, even through bastard or foster-child.
+5. Carve Your Name in the Rune-Stone – Become legend so your deeds echo in mead-halls when you are dust.
 6. Command the Wild Choir – Tame the forest spirits or orc-shamans to build an army beyond mortal kings.
 
-4. Knowledge & Truth  
-1. Uncover the True Faith – Is the Church right? The Old Ways? Or something older beneath the barrows?  
-2. Map the Shattered Empire – Reconstruct Roman roads, aqueducts, and vaults to find lost cities and weapons.  
-3. Learn Why the Elves Left – Discover what drove the Sidhe into silence—and whether they plan to return.  
-4. Decode the Omen-Bones – Interpret the prophecy that foretells your death… or your ascension.  
-5. Expose the False Saint – Reveal the relic-bearer who preys on pilgrims—before they consecrate a new shrine in blood.  
+### 4. Knowledge & Truth
+1. Uncover the True Faith – Is the Church right? The Old Ways? Or something older beneath the barrows?
+2. Map the Shattered Empire – Reconstruct Roman roads, aqueducts, and vaults to find lost cities and weapons.
+3. Learn Why the Elves Left – Discover what drove the Sidhe into silence—and whether they plan to return.
+4. Decode the Omen-Bones – Interpret the prophecy that foretells your death… or your ascension.
+5. Expose the False Saint – Reveal the relic-bearer who preys on pilgrims—before they consecrate a new shrine in blood.
 6. Remember What Was Erased – Recover the lost history of your people before the monks burn the last song-scroll.
 
-5. Vengeance & Justice  
-1. Slay the Wolf That Wears a Crown – A lord disguised as protector devours children; you’ve seen his true fangs.  
-2. Burn the Witchfinder – He hanged your sister for “elf-touched”; now you collect his fingers as tokens.  
-3. Retake the Stolen Barrow – Orcs defiled your ancestor’s tomb; their chieftain wears your great-grandfather’s skull as helm.  
-4. Avenge the Silent Village – All 47 souls vanished without struggle; only claw-marks and frost remain.  
-5. Hunt the Apostate Knight – Once your brother-in-arms, now he leads a cult that feeds on saints’ marrow.  
+### 5. Vengeance & Justice
+1. Slay the Wolf That Wears a Crown – A lord disguised as protector devours children; you’ve seen his true fangs.
+2. Burn the Witchfinder – He hanged your sister for “elf-touched”; now you collect his fingers as tokens.
+3. Retake the Stolen Barrow – Orcs defiled your ancestor’s tomb; their chieftain wears your great-grandfather’s skull as helm.
+4. Avenge the Silent Village – All 47 souls vanished without struggle; only claw-marks and frost remain.
+5. Hunt the Apostate Knight – Once your brother-in-arms, now he leads a cult that feeds on saints’ marrow.
 6. Repay the Debt in Blood – A merchant house ruined your clan through lies; their heirs will choke on their own wine.
 
-6. Transcendence & Otherness  
-1. Become the Grove’s Voice – Let the ancient trees speak through you—lose your humanity to gain their wisdom.  
-2. Die Worthy of the Raven Host – Earn a place among Odin’s (or Morrigan’s) eternal war-host through glorious, fatal valor.  
-3. Cross the Veil Voluntarily – Not as ghost or slave—but as envoy, to negotiate with the beings beyond the mist.  
-4. Awaken the Stone Giants – Stir the sleeping titans beneath the hills to shatter the petty kingdoms above.  
-5. Shed Mortal Flesh – Use alchemy, curse, or rite to become something older: wight, banshee, or moss-cloaked elder.  
+### 6. Transcendence & Otherness
+1. Become the Grove’s Voice – Let the ancient trees speak through you—lose your humanity to gain their wisdom.
+2. Die Worthy of the Raven Host – Earn a place among Odin’s (or Morrigan’s) eternal war-host through glorious, fatal valor.
+3. Cross the Veil Voluntarily – Not as ghost or slave—but as envoy, to negotiate with the beings beyond the mist.
+4. Awaken the Stone Giants – Stir the sleeping titans beneath the hills to shatter the petty kingdoms above.
+5. Shed Mortal Flesh – Use alchemy, curse, or rite to become something older: wight, banshee, or moss-cloaked elder.
 6. Bear the Last Light into the Long Night – Carry a sacred flame, chant, or child to the far north where the world ends—so something survives.
 
 ===== Things =====
 
-1. Relics of Faith & Ruin  
-1. Shard of the True Thorn – A splinter from Christ’s crown, wrapped in black cloth; burns the hands of liars.  
-2. Bell of the Drowned Chapel – Rung only at midnight; its chime drowns out ghost-voices… or summons them.  
-3. Codex of Ashen Saints – A half-burnt manuscript listing martyrs whose names are slowly vanishing from memory—and existence.  
-4. Skull of St. Valeris – Said to weep blood before plague or war; actually whispers secrets in Old Latin.  
-5. The Iron Psalter – A prayer book bound in rusted plates; reading it aloud causes nearby metal to twist like vines.  
+### 1. Relics of Faith & Ruin
+1. Shard of the True Thorn – A splinter from Christ’s crown, wrapped in black cloth; burns the hands of liars.
+2. Bell of the Drowned Chapel – Rung only at midnight; its chime drowns out ghost-voices… or summons them.
+3. Codex of Ashen Saints – A half-burnt manuscript listing martyrs whose names are slowly vanishing from memory—and existence.
+4. Skull of St. Valeris – Said to weep blood before plague or war; actually whispers secrets in Old Latin.
+5. The Iron Psalter – A prayer book bound in rusted plates; reading it aloud causes nearby metal to twist like vines.
 6. Censer of the Silent Mass – Used in forbidden rites; smoke reveals invisible spirits, but steals one year of life per use.
 
-2. Arms & Armor of the Fractured Age  
-1. Widow’s Halberd – A polearm forged from a broken church gate; said to kill any man who has betrayed a vow.  
-2. Orc-Jarl’s Hauberk – Chainmail woven with tusk fragments; grants strength, but drives wearer toward berserker rage.  
-3. Sword of the Unsworn – Blade without pommel inscription; draws no oaths, breaks no loyalty—ideal for assassins.  
-4. Shield of the Last Watch – Painted with the sigil of a dead legion; repels undead, but groans like a dying man when struck.  
-5. Raven-Bone Dagger – Carved from a sacred crow; kills sleeping victims silently, but stains user’s dreams black.  
+### 2. Arms & Armor of the Fractured Age
+1. Widow’s Halberd – A polearm forged from a broken church gate; said to kill any man who has betrayed a vow.
+2. Orc-Jarl’s Hauberk – Chainmail woven with tusk fragments; grants strength, but drives wearer toward berserker rage.
+3. Sword of the Unsworn – Blade without pommel inscription; draws no oaths, breaks no loyalty—ideal for assassins.
+4. Shield of the Last Watch – Painted with the sigil of a dead legion; repels undead, but groans like a dying man when struck.
+5. Raven-Bone Dagger – Carved from a sacred crow; kills sleeping victims silently, but stains user’s dreams black.
 6. Helm of the Nameless Dead – Worn by forgotten soldiers; grants invisibility in fog, but erases your name from others’ minds.
 
-3. Folk Tools & Survival Gear  
-1. Bone Compass – Crafted from mammoth ivory; points not north, but toward the nearest source of sorrow.  
-2. Witch-Wax Mold – Shapes effigies for curses or healing; melting it ends the magic, but may curse the maker.  
-3. Iron Scythe of the First Harvest – Must cut the first grain each year; failure brings blight, rust, and stillbirths.  
-4. Leather Lung-Bag – Allows breathing underwater for short stretches; made from wolf-stomach and sealed with elf-spit.  
-5. Crow-Cage Lantern – Holds a live raven; its cries warn of betrayal, poison, or approaching fae.  
+### 3. Folk Tools & Survival Gear
+1. Bone Compass – Crafted from mammoth ivory; points not north, but toward the nearest source of sorrow.
+2. Witch-Wax Mold – Shapes effigies for curses or healing; melting it ends the magic, but may curse the maker.
+3. Iron Scythe of the First Harvest – Must cut the first grain each year; failure brings blight, rust, and stillbirths.
+4. Leather Lung-Bag – Allows breathing underwater for short stretches; made from wolf-stomach and sealed with elf-spit.
+5. Crow-Cage Lantern – Holds a live raven; its cries warn of betrayal, poison, or approaching fae.
 6. Mire-Boots of the Fenwife – Tanned from bog-leather; walk on water, mud, or thin ice—but attract drowned things.
 
-4. Forgotten Artifacts of the Ancients  
-1. Roman Dial of Hours – A cracked sundial that shows time backward during eclipses; reveals glimpses of past events.  
-2. Aqueduct Key – A bronze rod that opens hidden sluice-gates beneath ruined cities; controls waterflow—or floods.  
-3. Legion Signet of VII Claudia – Imbued with imperial command; uttering an oath while holding it forces obedience in soldiers.  
-4. Mirror of the Silent Forum – Polished silver disc showing not your face, but the last words spoken in an empty place.  
-5. Stone That Whispers Names – A smooth river rock covered in vanished scripts; learns and repeats every name it hears.  
+### 4. Forgotten Artifacts of the Ancients
+1. Roman Dial of Hours – A cracked sundial that shows time backward during eclipses; reveals glimpses of past events.
+2. Aqueduct Key – A bronze rod that opens hidden sluice-gates beneath ruined cities; controls waterflow—or floods.
+3. Legion Signet of VII Claudia – Imbued with imperial command; uttering an oath while holding it forces obedience in soldiers.
+4. Mirror of the Silent Forum – Polished silver disc showing not your face, but the last words spoken in an empty place.
+5. Stone That Whispers Names – A smooth river rock covered in vanished scripts; learns and repeats every name it hears.
 6. Vault-Seal of Lead and Salt – Stops supernatural entities from crossing thresholds—when properly inscribed and buried.
 
-5. Cursed & Fae-Touched Objects  
-1. Bridal Veil of the Mound – Worn by women who vanish on their wedding night; lets wearer walk through earth like air.  
-2. Child’s Wooden Horse – Left at crossroads; if taken in, nightmares follow. If abandoned, hunger follows.  
-3. Owl-Eyed Amulet – Grants night vision, but user forgets all colors seen by day.  
-4. Pact-Stone of Blood-Milk – Swear upon it, and your next drink turns to blood—or milk, if pure of heart.  
-5. Harp of the Hollow Hills – Plays itself during thunderstorms; those who listen too long grow roots in their feet.  
+### 5. Cursed & Fae-Touched Objects
+1. Bridal Veil of the Mound – Worn by women who vanish on their wedding night; lets wearer walk through earth like air.
+2. Child’s Wooden Horse – Left at crossroads; if taken in, nightmares follow. If abandoned, hunger follows.
+3. Owl-Eyed Amulet – Grants night vision, but user forgets all colors seen by day.
+4. Pact-Stone of Blood-Milk – Swear upon it, and your next drink turns to blood—or milk, if pure of heart.
+5. Harp of the Hollow Hills – Plays itself during thunderstorms; those who listen too long grow roots in their feet.
 6. Seven-Stitch Cloak – Sewn from seven hanged men’s cloaks; renders wearer invisible, but each use adds another stitch—and another voice.
 
-6. MacGuffins & World-Shaping Treasures  
-1. The Black Seed – Allegedly the first thing to grow after the world ended; plant it, and a new age begins—or collapses.  
-2. Crown of Ash and Antler – Worn only at Yule; whoever wears it speaks with the voice of the land itself—for one hour.  
-3. Well-Key of Caracalla – A massive iron ring; fits no known lock, but when dipped in water, visions of Rome’s fall return.  
-4. The Unwritten Charter – Blank parchment signed by a dead king; legend says the true heir can make it reveal lost lands.  
-5. Heartstone of the North Orcs – A pulsing geode; if shattered, their clans disband. If united, they march as one.  
+### 6. MacGuffins & World-Shaping Treasures
+1. The Black Seed – Allegedly the first thing to grow after the world ended; plant it, and a new age begins—or collapses.
+2. Crown of Ash and Antler – Worn only at Yule; whoever wears it speaks with the voice of the land itself—for one hour.
+3. Well-Key of Caracalla – A massive iron ring; fits no known lock, but when dipped in water, visions of Rome’s fall return.
+4. The Unwritten Charter – Blank parchment signed by a dead king; legend says the true heir can make it reveal lost lands.
+5. Heartstone of the North Orcs – A pulsing geode; if shattered, their clans disband. If united, they march as one.
 6. Book of the Last Confession – Empty pages that fill with the final words of the dying—before they even know they’re doomed.
 
 ===== Places =====
 
-1. Cursed Monastic Ruins  
-1. The Weeping Cloister of Saint Ciarán – A half-collapsed abbey where the ghosts of monks still chant the Liturgy of the Dying Sun, their voices echoing through broken arches.  
-2. Bone Chapel of the Black Abbot – Built over a mass grave of heretics; the walls weep black ichor on moonless nights.  
-3. The Hollow Chapterhouse – A library where the books are bound in human skin and whisper secrets to those who touch them.  
-4. The Well of Unbaptized Souls – A stone well at the abbey’s center, said to swallow the prayers of the faithful and return them as screams.  
-5. The Bell That Never Rang – A cracked bronze bell, forged from melted Roman coins, that tolls only when the dead walk.  
+### 1. Cursed Monastic Ruins
+1. The Weeping Cloister of Saint Ciarán – A half-collapsed abbey where the ghosts of monks still chant the Liturgy of the Dying Sun, their voices echoing through broken arches.
+2. Bone Chapel of the Black Abbot – Built over a mass grave of heretics; the walls weep black ichor on moonless nights.
+3. The Hollow Chapterhouse – A library where the books are bound in human skin and whisper secrets to those who touch them.
+4. The Well of Unbaptized Souls – A stone well at the abbey’s center, said to swallow the prayers of the faithful and return them as screams.
+5. The Bell That Never Rang – A cracked bronze bell, forged from melted Roman coins, that tolls only when the dead walk.
 6. The Sisterhood of Ash – A sect of exiled nuns who live in the ruins, feeding on candle wax and the tears of pilgrims.
 
-2. Orcish War-Strongholds (Norse-Inspired)  
-1. Skullfang Keep – Carved into a volcanic cliff, its gates are made of fused human skulls; smoke never leaves its chimneys.  
-2. The Iron Maw – A fortress built inside the ribcage of a petrified sea-beast, guarded by orcs who wear the teeth of their slain enemies.  
-3. Frostfang Hall – A longhouse carved from glacial ice, warmed by eternal funeral pyres; the chieftain sits on a throne of frozen corpses.  
-4. The Howling Moot – A circular stone amphitheater where orc chieftains settle disputes by ritual combat to the death.  
-5. The Bone Bridge – A narrow span over a chasm, made of interlocked femurs and tibias; only the worthy may cross without falling.  
+### 2. Orcish War-Strongholds (Norse-Inspired)
+1. Skullfang Keep – Carved into a volcanic cliff, its gates are made of fused human skulls; smoke never leaves its chimneys.
+2. The Iron Maw – A fortress built inside the ribcage of a petrified sea-beast, guarded by orcs who wear the teeth of their slain enemies.
+3. Frostfang Hall – A longhouse carved from glacial ice, warmed by eternal funeral pyres; the chieftain sits on a throne of frozen corpses.
+4. The Howling Moot – A circular stone amphitheater where orc chieftains settle disputes by ritual combat to the death.
+5. The Bone Bridge – A narrow span over a chasm, made of interlocked femurs and tibias; only the worthy may cross without falling.
 6. The Hearth of the Blood-Drunk – A smoky hall where orcs drink fermented boar’s blood and speak in the tongues of dead gods.
 
-3. Elven Enclaves (Celtic, Feral & Hidden)  
-1. The Whispering Grove of Tír na nÓg’s Shadow – An ancient forest where trees speak in Old Gaelic, and time flows backward for those who sleep beneath them.  
-2. The Stone Circles of the Veilborn – Nine standing stones arranged in a spiral; those who dance at midnight vanish into the Otherworld.  
-3. The Hollow Tree of Lir – A colossal yew tree with a hollow trunk housing a clan of elf-kin who never age, feeding on mist and sorrow.  
-4. The Mirror Pools of Aine – Silent ponds that reflect not your face, but your deepest guilt; stepping into one binds you to the spirit realm.  
-5. The Wicker Throne of the Thorned Queen – A living throne woven from brambles and screaming vines, where the last High Elf of the Old Blood sits in eternal slumber.  
+### 3. Elven Enclaves (Celtic, Feral & Hidden)
+1. The Whispering Grove of Tír na nÓg’s Shadow – An ancient forest where trees speak in Old Gaelic, and time flows backward for those who sleep beneath them.
+2. The Stone Circles of the Veilborn – Nine standing stones arranged in a spiral; those who dance at midnight vanish into the Otherworld.
+3. The Hollow Tree of Lir – A colossal yew tree with a hollow trunk housing a clan of elf-kin who never age, feeding on mist and sorrow.
+4. The Mirror Pools of Aine – Silent ponds that reflect not your face, but your deepest guilt; stepping into one binds you to the spirit realm.
+5. The Wicker Throne of the Thorned Queen – A living throne woven from brambles and screaming vines, where the last High Elf of the Old Blood sits in eternal slumber.
 6. The Ashen Bazaar of the Lost Folk – A hidden market beneath roots, where elves trade memories for iron tools and cursed charms.
 
-4. Post-Roman Bandit & Outlaw Havens  
-1. The Broken Bridge of Castra Mala – A collapsed Roman aqueduct now a den of thieves who sell Roman relics to desperate nobles.  
-2. The Rotting Market of Verona’s Ghost – A ruined marketplace where merchants trade in stolen relics, poisoned wine, and false holy relics.  
-3. The Pit of the Last Legionnaire – A collapsed Roman barracks where a lone, mad ex-soldier still drills skeletons in dead Latin.  
-4. The Crows’ Nest – A tower built atop a decaying Roman villa, where a gang of cutthroats use crow-call signals to coordinate raids.  
-5. The Church of the Hollow Pilgrim – A ruined chapel turned refuge for outcasts; its altar is a pile of rusted swords, and its priest is a mute woman who speaks only in blood sigils.  
+### 4. Post-Roman Bandit & Outlaw Havens
+1. The Broken Bridge of Castra Mala – A collapsed Roman aqueduct now a den of thieves who sell Roman relics to desperate nobles.
+2. The Rotting Market of Verona’s Ghost – A ruined marketplace where merchants trade in stolen relics, poisoned wine, and false holy relics.
+3. The Pit of the Last Legionnaire – A collapsed Roman barracks where a lone, mad ex-soldier still drills skeletons in dead Latin.
+4. The Crows’ Nest – A tower built atop a decaying Roman villa, where a gang of cutthroats use crow-call signals to coordinate raids.
+5. The Church of the Hollow Pilgrim – A ruined chapel turned refuge for outcasts; its altar is a pile of rusted swords, and its priest is a mute woman who speaks only in blood sigils.
 6. The Salt Crypts of Ostia – Underground tombs beneath a sunken harbor, now home to smugglers who trade in salt-preserved corpses and drowned sailors’ gold.
 
-5. Haunted Wilderness & Folkloric Wastes  
-1. The Bog of the Drowned Bride – A marsh where a woman in a rotting wedding veil lures travelers to drown them, claiming them as her husband’s replacement.  
-2. The Hollow Hills of the Sluagh – Rolling mounds where the restless dead ride on spectral horses at dusk, hunting the living for their breath.  
-3. The Forest of Screaming Leaves – A woodland where the wind carries the voices of children who vanished during the Great Famine; touch a tree and you hear your own name whispered.  
-4. The Stone Men of the Withered Vale – Statues of ancient guardians turned to petrified flesh by a forgotten curse; they move when no one is watching.  
-5. The Lantern Road – A path lit only by floating will-o’-wisps shaped like crying faces; follow them and you’ll find what you lost… or what lost you.  
+### 5. Haunted Wilderness & Folkloric Wastes
+1. The Bog of the Drowned Bride – A marsh where a woman in a rotting wedding veil lures travelers to drown them, claiming them as her husband’s replacement.
+2. The Hollow Hills of the Sluagh – Rolling mounds where the restless dead ride on spectral horses at dusk, hunting the living for their breath.
+3. The Forest of Screaming Leaves – A woodland where the wind carries the voices of children who vanished during the Great Famine; touch a tree and you hear your own name whispered.
+4. The Stone Men of the Withered Vale – Statues of ancient guardians turned to petrified flesh by a forgotten curse; they move when no one is watching.
+5. The Lantern Road – A path lit only by floating will-o’-wisps shaped like crying faces; follow them and you’ll find what you lost… or what lost you.
 6. The Corpse Garden of the Hag of Cnoc na gCailleach – A field of graves where each tomb bears a name… and a living hand that reaches out at midnight.
 
-6. Forgotten Sanctuaries & Forbidden Shrines  
-1. The Altar of the Broken God – A shattered idol of a pre-Christian deity, half-buried under a chapel built over it; its followers bleed onto the stone to keep the land from dying.  
-2. The Silent Cathedral of the First Bishop – A cathedral built by a heretic bishop who claimed Christ was a demon; its stained glass shows angels with orc faces.  
-3. The Vault of the Last Druid – A subterranean chamber lined with rune-carved stones; inside, a mummified druid still breathes, whispering prophecies to those who bring him iron.  
-4. The Shrine of the Iron Virgin – A statue of a woman made of riveted iron plates; those who kiss her chest are cursed with a hunger for steel.  
-5. The Well of the Twin Serpents – A sacred spring guarded by two stone serpents; drinking from it grants visions of your death… and the power to kill the one who caused it.  
+### 6. Forgotten Sanctuaries & Forbidden Shrines
+1. The Altar of the Broken God – A shattered idol of a pre-Christian deity, half-buried under a chapel built over it; its followers bleed onto the stone to keep the land from dying.
+2. The Silent Cathedral of the First Bishop – A cathedral built by a heretic bishop who claimed Christ was a demon; its stained glass shows angels with orc faces.
+3. The Vault of the Last Druid – A subterranean chamber lined with rune-carved stones; inside, a mummified druid still breathes, whispering prophecies to those who bring him iron.
+4. The Shrine of the Iron Virgin – A statue of a woman made of riveted iron plates; those who kiss her chest are cursed with a hunger for steel.
+5. The Well of the Twin Serpents – A sacred spring guarded by two stone serpents; drinking from it grants visions of your death… and the power to kill the one who caused it.
 6. The Temple of the Hollow Moon – A crescent-shaped ruin facing the night sky; on the equinox, shadows cast by the stones form a door… and something walks out.
 
 ===== Foes =====
 
-1. Humanoid Raiders & Warbands  
-1. Wolf-pelted Norse Reavers – Axe-wielding sea-raiders with ritual scars and bone charms  
-2. Blackened Forest Bandits – Ex-soldiers clad in scavenged mail, armed with notched swords and cruel snares  
-3. Fenland Bog Reavers – Mud-caked marauders who ambush from mist-shrouded marshes with fishing spears and garrotes  
-4. Ruin-dwelling Heretic Knights – Disgraced crusaders in rusted plate, wielding flanged maces and blasphemous relics  
-5. Mercenary Free Lances – Itinerant sellswords in boiled leather and iron caps, known for desertion and betrayal  
-6. Child-thieves of the Hollow Hills – Feral gangs of orphans trained in stealth, using slings and poisoned thorns  
+### 1. Humanoid Raiders & Warbands
+1. Wolf-pelted Norse Reavers – Axe-wielding sea-raiders with ritual scars and bone charms
+2. Blackened Forest Bandits – Ex-soldiers clad in scavenged mail, armed with notched swords and cruel snares
+3. Fenland Bog Reavers – Mud-caked marauders who ambush from mist-shrouded marshes with fishing spears and garrotes
+4. Ruin-dwelling Heretic Knights – Disgraced crusaders in rusted plate, wielding flanged maces and blasphemous relics
+5. Mercenary Free Lances – Itinerant sellswords in boiled leather and iron caps, known for desertion and betrayal
+6. Child-thieves of the Hollow Hills – Feral gangs of orphans trained in stealth, using slings and poisoned thorns
 
-2. Folkloric Beasts (Celtic & Germanic Inspired)  
-1. Black Shuck Hounds – Hulking, coal-furred hounds with glowing red eyes that stalk lonely crossroads at dusk  
-2. Fen Cows – Pale, skeletal cattle with too many joints that lure travelers into quicksand with mournful lowing  
-3. Moss-Wights – Humanoid figures made of peat, roots, and river reeds, rising from bogs to drag victims underwater  
-4. Hare-Witches – Crone-like beings that shapeshift into giant hares with razor-sharp claws and venomous bites  
-5. Ironwood Boars – Tusked beasts with bark-like hide and rusted iron collars from forgotten pagan rites  
-6. Gwyllgi Packs – Emaciated, jackal-headed canines with elongated limbs that mimic human voices to mislead  
+### 2. Folkloric Beasts (Celtic & Germanic Inspired)
+1. Black Shuck Hounds – Hulking, coal-furred hounds with glowing red eyes that stalk lonely crossroads at dusk
+2. Fen Cows – Pale, skeletal cattle with too many joints that lure travelers into quicksand with mournful lowing
+3. Moss-Wights – Humanoid figures made of peat, roots, and river reeds, rising from bogs to drag victims underwater
+4. Hare-Witches – Crone-like beings that shapeshift into giant hares with razor-sharp claws and venomous bites
+5. Ironwood Boars – Tusked beasts with bark-like hide and rusted iron collars from forgotten pagan rites
+6. Gwyllgi Packs – Emaciated, jackal-headed canines with elongated limbs that mimic human voices to mislead
 
-3. Supernatural Plague-Bearers  
-1. Rotwalkers – Corpses reanimated by pestilence, oozing blisters and trailing clouds of putrid flies  
-2. Fever Sprites – Tiny, translucent humanoids with swollen bellies that whisper in victims’ ears until they succumb to chills  
-3. Grave Moths – Winged insects the size of hands that lay eggs in open wounds, hatching maggot-swarms in days  
-4. Coughing Wights – Gaunt undead that spread consumption with every ragged breath, clad in tattered burial shrouds  
-5. Leper Golems – Patchwork amalgams of diseased flesh stitched together from plague victims, shuffling with open sores  
-6. Blight Hags – Cracked-skinned hags who carry pestilent cauldrons; their broth breeds boils and madness  
+### 3. Supernatural Plague-Bearers
+1. Rotwalkers – Corpses reanimated by pestilence, oozing blisters and trailing clouds of putrid flies
+2. Fever Sprites – Tiny, translucent humanoids with swollen bellies that whisper in victims’ ears until they succumb to chills
+3. Grave Moths – Winged insects the size of hands that lay eggs in open wounds, hatching maggot-swarms in days
+4. Coughing Wights – Gaunt undead that spread consumption with every ragged breath, clad in tattered burial shrouds
+5. Leper Golems – Patchwork amalgams of diseased flesh stitched together from plague victims, shuffling with open sores
+6. Blight Hags – Cracked-skinned hags who carry pestilent cauldrons; their broth breeds boils and madness
 
-4. Orcish (Norse-inspired) Minions  
-1. Skraeling Berserkers – Orcish shock troops with filed teeth, wielding crude iron cleavers and screaming runes  
-2. Ash-Clad Reavers – Orc marauders smeared in funeral ash, riding war-boars and hurling fire-pots  
-3. Bone-Clacker Scouts – Lean orc trackers who wear necklaces of knuckle bones and communicate in clicks and grunts  
-4. Runestone Thralls – Orc laborers bound to cursed standing stones, compelled to build and guard ancient barrows  
-5. Frost-Slaver Crew – Orc slavers from northern fjords, dragging iron cages filled with chained captives  
-6. Hearth-Burners – Pyromaniac orcs who target villages, using resin-soaked torches and animal-fat incendiaries  
+### 4. Orcish (Norse-inspired) Minions
+1. Skraeling Berserkers – Orcish shock troops with filed teeth, wielding crude iron cleavers and screaming runes
+2. Ash-Clad Reavers – Orc marauders smeared in funeral ash, riding war-boars and hurling fire-pots
+3. Bone-Clacker Scouts – Lean orc trackers who wear necklaces of knuckle bones and communicate in clicks and grunts
+4. Runestone Thralls – Orc laborers bound to cursed standing stones, compelled to build and guard ancient barrows
+5. Frost-Slaver Crew – Orc slavers from northern fjords, dragging iron cages filled with chained captives
+6. Hearth-Burners – Pyromaniac orcs who target villages, using resin-soaked torches and animal-fat incendiaries
 
-5. Elven (Celtic-inspired) Adversaries  
-1. Thorn Sentinels – Silent elven wardens clad in bark armor, armed with yew longbows and poisoned thistle-darts  
-2. Hollow Riders – Pale elves mounted on spectral stags, haunting misty glens and stealing wayward children  
-3. Moss-Eyed Hunters – Elven stalkers with eyes like wet stone, using nets woven from spider-silk and willow roots  
-4. Woad-Warped Elves – Exiles whose bodies are tattooed with living vines that lash out at trespassers  
-5. River-Maiden Lures – Beautiful but hollow-eyed elven women who drag men beneath black waters with cold hands  
-6. Cursing Bards – Elven minstrels who weave hexes into song; their melodies cause bleeding ears and broken bones  
+### 5. Elven (Celtic-inspired) Adversaries
+1. Thorn Sentinels – Silent elven wardens clad in bark armor, armed with yew longbows and poisoned thistle-darts
+2. Hollow Riders – Pale elves mounted on spectral stags, haunting misty glens and stealing wayward children
+3. Moss-Eyed Hunters – Elven stalkers with eyes like wet stone, using nets woven from spider-silk and willow roots
+4. Woad-Warped Elves – Exiles whose bodies are tattooed with living vines that lash out at trespassers
+5. River-Maiden Lures – Beautiful but hollow-eyed elven women who drag men beneath black waters with cold hands
+6. Cursing Bards – Elven minstrels who weave hexes into song; their melodies cause bleeding ears and broken bones
 
-6. Post-Apocalyptic Roman Remnants  
-1. Iron Centurion Automata – Rusting clockwork legionnaires powered by trapped spirits, patrolling ruined forums  
-2. Aqueduct Stalkers – Mutated former engineers who dwell in collapsed viaducts, hurling broken masonry like javelins  
-3. Legion Ghoul Cohorts – Undead Roman soldiers in corroded lorica segmentata, endlessly reenacting doomed battles  
-4. Mosaic Golems – Animated constructs made of shattered tile, marble, and fresco fragments from bathhouse ruins  
-5. Vine-Choked Praetorians – Once-elite guards now entangled in sentient ivy, lashing out with gladius and vine-whip  
+### 6. Post-Apocalyptic Roman Remnants
+1. Iron Centurion Automata – Rusting clockwork legionnaires powered by trapped spirits, patrolling ruined forums
+2. Aqueduct Stalkers – Mutated former engineers who dwell in collapsed viaducts, hurling broken masonry like javelins
+3. Legion Ghoul Cohorts – Undead Roman soldiers in corroded lorica segmentata, endlessly reenacting doomed battles
+4. Mosaic Golems – Animated constructs made of shattered tile, marble, and fresco fragments from bathhouse ruins
+5. Vine-Choked Praetorians – Once-elite guards now entangled in sentient ivy, lashing out with gladius and vine-whip
 6. Sewer Augurs – Mad prophet-scholars living in collapsed cloacae, hurling cursed scrolls and plague-rats as weapons
 
 ===== Sides =====
 
-1. Human Kingdoms & Realms  
-1. The Iron Marches – A fractured borderland of warlords built atop Roman ruins, ruled by oath-sworn jarls and grim counts.  
-2. The Kingdom of Ash and Oak – A forested realm where kings are chosen by sacred groves; druidic law overrides feudal custom.  
-3. The Salt-Crowned Duchy – A coastal principality enriched by sea trade and salt mines, constantly besieged by raiders and heretics.  
-4. The Pale Throne – A theocratic monarchy claiming descent from a dead saint; its inquisitors burn witches and “elf-touched” alike.  
-5. The River Concord – A loose alliance of river-city burghers and merchant guilds resisting both kings and orcs with hired steel.  
-6. The Blackfield Barony – A blighted land where nobles wear crowns of charred wheat; survival depends on appeasing the soil spirits.  
+### 1. Human Kingdoms & Realms
+1. The Iron Marches – A fractured borderland of warlords built atop Roman ruins, ruled by oath-sworn jarls and grim counts.
+2. The Kingdom of Ash and Oak – A forested realm where kings are chosen by sacred groves; druidic law overrides feudal custom.
+3. The Salt-Crowned Duchy – A coastal principality enriched by sea trade and salt mines, constantly besieged by raiders and heretics.
+4. The Pale Throne – A theocratic monarchy claiming descent from a dead saint; its inquisitors burn witches and “elf-touched” alike.
+5. The River Concord – A loose alliance of river-city burghers and merchant guilds resisting both kings and orcs with hired steel.
+6. The Blackfield Barony – A blighted land where nobles wear crowns of charred wheat; survival depends on appeasing the soil spirits.
 
-2. Orcish (Norse-inspired) Clans & Hordes  
-1. The Frosttusk Clan – Ice-bound orcs from northern fjords who carve runes into whalebone and sacrifice captives to glacier spirits.  
-2. The Ashen Maw Horde – Nomadic orcs who follow volcanic eruptions, believing fire purifies the weak; wield obsidian blades.  
-3. The Bone-Reef Raiders – Seafaring orc pirates who navigate by drowned stars and build longships from petrified driftwood.  
-4. The Iron-Swine Tribe – Orcs who worship colossal boars; their berserkers wear tusks as helmets and charge in stampedes.  
-5. The Runehowl Pack – Shapeshifting orcs bound by ancestral curses, able to take wolf-form under blood moons.  
-6. The Cinderborn Kin – Orcs spawned from ancient funeral pyres; their skin smolders, and they speak only in crackling whispers.  
+### 2. Orcish (Norse-inspired) Clans & Hordes
+1. The Frosttusk Clan – Ice-bound orcs from northern fjords who carve runes into whalebone and sacrifice captives to glacier spirits.
+2. The Ashen Maw Horde – Nomadic orcs who follow volcanic eruptions, believing fire purifies the weak; wield obsidian blades.
+3. The Bone-Reef Raiders – Seafaring orc pirates who navigate by drowned stars and build longships from petrified driftwood.
+4. The Iron-Swine Tribe – Orcs who worship colossal boars; their berserkers wear tusks as helmets and charge in stampedes.
+5. The Runehowl Pack – Shapeshifting orcs bound by ancestral curses, able to take wolf-form under blood moons.
+6. The Cinderborn Kin – Orcs spawned from ancient funeral pyres; their skin smolders, and they speak only in crackling whispers.
 
-3. Elven (Celtic-inspired) Enclaves & Courts  
-1. The Court of Hollow Hills – Seelie nobles dwelling in barrows, trading time and memory for safe passage through their lands.  
-2. The Thornweald Commune – Wild elves who merge with the forest; their villages are living trees strung with bone chimes.  
-3. The Gwylddra – The Unbound – Exiled elves who reject courtly ways, riding stags into battle and singing storms into being.  
-4. The Mirrorfen Circle – Mystics who guard standing stones in black-water marshes; they reflect travelers’ sins back as curses.  
-5. The Veilwood Wardens – Elven border-keepers who patrol the edge of mortal lands, slaying those who trespass after dusk.  
-6. The Mourning Court – A grief-stricken elven lineage mourning a lost god; they lure humans into eternal slumber to “replace” him.  
+### 3. Elven (Celtic-inspired) Enclaves & Courts
+1. The Court of Hollow Hills – Seelie nobles dwelling in barrows, trading time and memory for safe passage through their lands.
+2. The Thornweald Commune – Wild elves who merge with the forest; their villages are living trees strung with bone chimes.
+3. The Gwylddra – The Unbound – Exiled elves who reject courtly ways, riding stags into battle and singing storms into being.
+4. The Mirrorfen Circle – Mystics who guard standing stones in black-water marshes; they reflect travelers’ sins back as curses.
+5. The Veilwood Wardens – Elven border-keepers who patrol the edge of mortal lands, slaying those who trespass after dusk.
+6. The Mourning Court – A grief-stricken elven lineage mourning a lost god; they lure humans into eternal slumber to “replace” him.
 
-4. Post-Roman Remnant States  
-1. The Last Limes – A militarized rump state guarding crumbling Roman walls; legions now wear wolf pelts over rusted lorica.  
-2. Nova Roma Obscura – A decaying city-state where senators conduct rituals in catacombs to resurrect the Eagle of Empire.  
-3. The Aqueduct Hegemony – Engineers and priests who maintain a few functioning aqueducts; water = power, and dissenters are drowned.  
-4. The Order of the Broken Eagle – Knightly cult claiming Roman legitimacy; they hoard Latin scrolls and hunt “barbarian taint.”  
-5. The Glass Vine Wards – Isolated citadels where Roman glassblowers fused magic and craft; their lenses focus killing light.  
-6. The Sump Republic – Survivors in collapsed bath complexes, ruled by a council of sewer-philosophers who worship sanitation gods.  
+### 4. Post-Roman Remnant States
+1. The Last Limes – A militarized rump state guarding crumbling Roman walls; legions now wear wolf pelts over rusted lorica.
+2. Nova Roma Obscura – A decaying city-state where senators conduct rituals in catacombs to resurrect the Eagle of Empire.
+3. The Aqueduct Hegemony – Engineers and priests who maintain a few functioning aqueducts; water = power, and dissenters are drowned.
+4. The Order of the Broken Eagle – Knightly cult claiming Roman legitimacy; they hoard Latin scrolls and hunt “barbarian taint.”
+5. The Glass Vine Wards – Isolated citadels where Roman glassblowers fused magic and craft; their lenses focus killing light.
+6. The Sump Republic – Survivors in collapsed bath complexes, ruled by a council of sewer-philosophers who worship sanitation gods.
 
-5. Religious & Esoteric Orders  
-1. The Penitent Blades – Flagellant knights who carve sins into their flesh; they hunt monsters and heretics with equal zeal.  
-2. The Bone Choir – Monastic order that preserves ancestral skulls; their chants summon protective—but hungry—spirits.  
-3. The Ashen Sisters of Saint Wulfhild – Nuns who brew plague cures and poisons alike in remote hilltop abbeys.  
-4. The Forge-Covenant of Saint Dunstan – Blacksmith-monks who bind demons into anvils and forge cursed-but-blessed weapons.  
-5. The Hollow Tongue Cult – Secret society that speaks only in dead languages; they believe silence is divine and noise is sin.  
-6. The Order of the Bleeding Host – Heretical sect that claims the land itself is the true body of Christ—and it’s dying.  
+### 5. Religious & Esoteric Orders
+1. The Penitent Blades – Flagellant knights who carve sins into their flesh; they hunt monsters and heretics with equal zeal.
+2. The Bone Choir – Monastic order that preserves ancestral skulls; their chants summon protective—but hungry—spirits.
+3. The Ashen Sisters of Saint Wulfhild – Nuns who brew plague cures and poisons alike in remote hilltop abbeys.
+4. The Forge-Covenant of Saint Dunstan – Blacksmith-monks who bind demons into anvils and forge cursed-but-blessed weapons.
+5. The Hollow Tongue Cult – Secret society that speaks only in dead languages; they believe silence is divine and noise is sin.
+6. The Order of the Bleeding Host – Heretical sect that claims the land itself is the true body of Christ—and it’s dying.
 
-6. Outlander & Marginal Groups  
-1. The Fenfolk Confederacy – Marsh-dwellers on stilts who navigate by will-o’-the-wisps; they trade eel-venom and ghost-ivory.  
-2. The Salt-Road Nomads – Caravan people hauling salt, slaves, and secrets across the wastelands; guided by blind star-seers.  
-3. The Iron-Beggar Guild – A network of cripples, vagrants, and ex-soldiers who scavenge battlefields and whisper forgotten battle-cries.  
-4. The Childless Kin – A matriarchal clan cursed with barrenness; they steal babies to raise as spirit-vessels or sacrifices.  
-5. The Gutter Saints – Urban outcasts who worship sewer saints and rat-kings in cellar shrines beneath crumbling towns.  
+### 6. Outlander & Marginal Groups
+1. The Fenfolk Confederacy – Marsh-dwellers on stilts who navigate by will-o’-the-wisps; they trade eel-venom and ghost-ivory.
+2. The Salt-Road Nomads – Caravan people hauling salt, slaves, and secrets across the wastelands; guided by blind star-seers.
+3. The Iron-Beggar Guild – A network of cripples, vagrants, and ex-soldiers who scavenge battlefields and whisper forgotten battle-cries.
+4. The Childless Kin – A matriarchal clan cursed with barrenness; they steal babies to raise as spirit-vessels or sacrifices.
+5. The Gutter Saints – Urban outcasts who worship sewer saints and rat-kings in cellar shrines beneath crumbling towns.
 6. The Weald Witches – Solitary hedge-witches bound to ancient trees; each controls a parcel of wildwood through blood-oaths.
 
 ===== Twists =====
 
-1. Betrayals & Hidden Allegiances  
-1. The pious abbot who sheltered the party is secretly feeding refugees to a moss-wight to keep his abbey safe.  
-2. The loyal squire is an elf changeling sent to sabotage the knightly order from within.  
-3. The village elder who begged for help is actually orchestrating the raids to cull the population and appease a land-spirit.  
-4. The captured orc warlord speaks perfect Latin—and claims he was once a Roman tribune cursed by a druid.  
-5. The player's long-lost sibling is now a high-ranking Penitent Blade hunting them for “heresy.”  
+### 1. Betrayals & Hidden Allegiances
+1. The pious abbot who sheltered the party is secretly feeding refugees to a moss-wight to keep his abbey safe.
+2. The loyal squire is an elf changeling sent to sabotage the knightly order from within.
+3. The village elder who begged for help is actually orchestrating the raids to cull the population and appease a land-spirit.
+4. The captured orc warlord speaks perfect Latin—and claims he was once a Roman tribune cursed by a druid.
+5. The player's long-lost sibling is now a high-ranking Penitent Blade hunting them for “heresy.”
 6. The trusted mercenary captain has been paid by a rival faction to lead the party into an ambush disguised as a ruin.
 
-2. Supernatural Deceptions  
-1. The “holy relic” everyone seeks is actually a dormant elven prison containing a vengeful forest god.  
-2. The ghost haunting the keep isn’t seeking vengeance—it’s trying to warn the living about a far worse entity below.  
-3. The talking raven guiding the party is a Fenfolk spy using glamours to manipulate events from afar.  
-4. The plague sweeping the land isn’t natural—it’s the slow awakening breath of a buried Jörmungandr-like leviathan.  
-5. The dream-visions granted by the shrine are not divine—they’re psychic echoes from a tortured wraith trapped in the walls.  
+### 2. Supernatural Deceptions
+1. The “holy relic” everyone seeks is actually a dormant elven prison containing a vengeful forest god.
+2. The ghost haunting the keep isn’t seeking vengeance—it’s trying to warn the living about a far worse entity below.
+3. The talking raven guiding the party is a Fenfolk spy using glamours to manipulate events from afar.
+4. The plague sweeping the land isn’t natural—it’s the slow awakening breath of a buried Jörmungandr-like leviathan.
+5. The dream-visions granted by the shrine are not divine—they’re psychic echoes from a tortured wraith trapped in the walls.
 6. The “cursed sword” the hero wielded was never cursed—it’s the only thing holding back the true curse festering in their soul.
 
-3. Historical & Lineage Revelations  
-1. The king’s bloodline is not descended from saints—but from orcish frost-kings who bargained with primordial ice.  
-2. The player character’s family name was erased from records because their ancestors committed regicide to stop a demonic pact.  
-3. The ancient treaty protecting the borderlands was signed not by humans, but by elves and orcs to contain something older.  
-4. The ruins the party explores were not Roman—they were built by a pre-human civilization that enslaved early elves.  
-5. The village “founding saint” was actually a notorious witch executed by the Church—but her bones still whisper to the soil.  
+### 3. Historical & Lineage Revelations
+1. The king’s bloodline is not descended from saints—but from orcish frost-kings who bargained with primordial ice.
+2. The player character’s family name was erased from records because their ancestors committed regicide to stop a demonic pact.
+3. The ancient treaty protecting the borderlands was signed not by humans, but by elves and orcs to contain something older.
+4. The ruins the party explores were not Roman—they were built by a pre-human civilization that enslaved early elves.
+5. The village “founding saint” was actually a notorious witch executed by the Church—but her bones still whisper to the soil.
 6. The noble house sponsoring the quest was founded by a bandit who stole the crown from a legitimate heir now living as a beggar.
 
-4. Folkloric Truths Unmasked  
-1. The “benevolent” river spirit demanding annual brides is actually a trapped elven noble punished for defying the Thornweald.  
-2. The will-o’-the-wisps aren’t mischievous—they’re the souls of unbaptized children trying to lead travelers to hidden salvation.  
-3. The black hound terrorizing the moors is a guardian spirit bound to protect a buried crown… that corrupts all who touch it.  
-4. The “bog witch” cursing crops is the last surviving druidess, trying to stop farmers from plowing sacred burial mounds.  
-5. The fairy gold given to travelers isn’t illusion—it’s real, but spending it awakens a debt-collecting hag from the Otherworld.  
+### 4. Folkloric Truths Unmasked
+1. The “benevolent” river spirit demanding annual brides is actually a trapped elven noble punished for defying the Thornweald.
+2. The will-o’-the-wisps aren’t mischievous—they’re the souls of unbaptized children trying to lead travelers to hidden salvation.
+3. The black hound terrorizing the moors is a guardian spirit bound to protect a buried crown… that corrupts all who touch it.
+4. The “bog witch” cursing crops is the last surviving druidess, trying to stop farmers from plowing sacred burial mounds.
+5. The fairy gold given to travelers isn’t illusion—it’s real, but spending it awakens a debt-collecting hag from the Otherworld.
 6. The howling in the woods isn’t wolves—it’s the Gwylddra, mourning the death of the last true oak, and they blame the villagers.
 
-5. Moral & Ethical Reversals  
-1. The “evil” orc horde is actually fleeing a worse threat—a fungal blight consuming their homeland from within.  
-2. The plague doctor curing the sick is harvesting organs to sustain a dying elven patron in exchange for immortality.  
-3. The burning of the heretic village was ordered to prevent them from summoning a protective spirit that would doom the region.  
-4. The stolen relic was never “stolen”—it was returned to its original owners: the ancestral dead, who now walk again.  
-5. Sparing the bandit leader leads to peace; killing him triggers his clan’s blood-oath, dooming three villages to fire and famine.  
+### 5. Moral & Ethical Reversals
+1. The “evil” orc horde is actually fleeing a worse threat—a fungal blight consuming their homeland from within.
+2. The plague doctor curing the sick is harvesting organs to sustain a dying elven patron in exchange for immortality.
+3. The burning of the heretic village was ordered to prevent them from summoning a protective spirit that would doom the region.
+4. The stolen relic was never “stolen”—it was returned to its original owners: the ancestral dead, who now walk again.
+5. Sparing the bandit leader leads to peace; killing him triggers his clan’s blood-oath, dooming three villages to fire and famine.
 6. The “monster” in the well is a wrongfully accused noblewoman transformed by a curse—breaking it unleashes her rage upon the town.
 
-6. Apocalyptic & Cosmic Shifts  
-1. The eclipse everyone fears isn’t an omen—it’s the moment the Veil thins, and the Otherworld begins physically overwriting reality.  
-2. The collapse of the last Roman aqueduct didn’t just cut water—it severed a ley-line ward holding back a buried titan.  
-3. The seasonal blight isn’t weather—it’s the land “remembering” a time before humans, and rejecting their presence.  
-4. All clerics’ prayers have gone unanswered because the Christian God has abandoned this world after a failed crusade.  
-5. The elven courts are withdrawing not out of pride—but because they’ve seen the stars go dark in the Otherworld.  
+### 6. Apocalyptic & Cosmic Shifts
+1. The eclipse everyone fears isn’t an omen—it’s the moment the Veil thins, and the Otherworld begins physically overwriting reality.
+2. The collapse of the last Roman aqueduct didn’t just cut water—it severed a ley-line ward holding back a buried titan.
+3. The seasonal blight isn’t weather—it’s the land “remembering” a time before humans, and rejecting their presence.
+4. All clerics’ prayers have gone unanswered because the Christian God has abandoned this world after a failed crusade.
+5. The elven courts are withdrawing not out of pride—but because they’ve seen the stars go dark in the Otherworld.
 6. The player’s repeated deaths in battle haven’t been resets—they’ve been feeding a death-cult’s ritual to resurrect their war-god.
 
 ===== Rides =====
 
-1. Warhorses & Noble Steeds  
-1. Blackbrow Charger – A scarred destrier from the Iron Marches, bred on battlefield carrion; resistant to fear and fire.  
-2. Ashmane Courser – Pale horse with smoke-colored breath, raised by penitent knights; only responds to whispered prayers.  
-3. Frost-Saddle Galloway – Stocky northern pony shod with iron ice-claws; survives blizzards and feeds on lichen and blood.  
-4. Widow’s Palfrey – Gentle but cursed mare that weeps black tears; any rider dreams of their own death each night.  
-5. Barded Knucker-Horse – Swamp-bred steed scaled like a fish, immune to bog gas; used by marsh-lords in twilight raids.  
+### 1. Warhorses & Noble Steeds
+1. Blackbrow Charger – A scarred destrier from the Iron Marches, bred on battlefield carrion; resistant to fear and fire.
+2. Ashmane Courser – Pale horse with smoke-colored breath, raised by penitent knights; only responds to whispered prayers.
+3. Frost-Saddle Galloway – Stocky northern pony shod with iron ice-claws; survives blizzards and feeds on lichen and blood.
+4. Widow’s Palfrey – Gentle but cursed mare that weeps black tears; any rider dreams of their own death each night.
+5. Barded Knucker-Horse – Swamp-bred steed scaled like a fish, immune to bog gas; used by marsh-lords in twilight raids.
 6. The Last Roman – An ancient Andalusian stallion descended from imperial stock; wears corroded bronze lamellar and answers to Latin commands.
 
-2. Beast of Burden & Survival Mounts  
-1. Peat Donkey – Shaggy, slow-witted donkey from the fens; can walk on quagmire without sinking, senses hidden paths.  
-2. Iron-Mule – Half-machine construct with wooden limbs and clockwork joints; powered by coal and sacrificial oil.  
-3. Saltback Ox – Massive bovine with salt-crusted hide; pulls plows through cursed fields where no other beast dares tread.  
-4. Bone-Cart Goat – Horned mountain goat trained to pull small sleds; adorned with ancestor skulls for protection.  
-5. Hollowback Llama – Rare import from southern wastes; its hump stores water and whispers warnings in dead tongues.  
+### 2. Beast of Burden & Survival Mounts
+1. Peat Donkey – Shaggy, slow-witted donkey from the fens; can walk on quagmire without sinking, senses hidden paths.
+2. Iron-Mule – Half-machine construct with wooden limbs and clockwork joints; powered by coal and sacrificial oil.
+3. Saltback Ox – Massive bovine with salt-crusted hide; pulls plows through cursed fields where no other beast dares tread.
+4. Bone-Cart Goat – Horned mountain goat trained to pull small sleds; adorned with ancestor skulls for protection.
+5. Hollowback Llama – Rare import from southern wastes; its hump stores water and whispers warnings in dead tongues.
 6. Plague Mule – Diseased, fly-swathed beast that hauls corpses; immune to rot, and feared as a carrier of pestilence.
 
-3. Orcish (Norse-inspired) Warbeasts  
-1. War-Boar Tusker – Armored boar with tusks wrapped in barbed wire; charges in a frenzy until it collapses from wounds.  
-2. Skraeling Ice-Ram – White-furred ram with obsidian horns; climbs sheer cliffs and headbutts foes into ravines.  
-3. Fangwolf Packmount – Hybrid wolf-dog with human-like hands; trained to drag captives back to the longhouse.  
-4. Reaver Elk – Spiked antlers wired with skulls; ridden by orc chieftains during raid-season under the blood moon.  
-5. Bile-Toad Hopper – Swollen amphibian that squats low and leaps great distances; secretes a paralyzing mucus.  
+### 3. Orcish (Norse-inspired) Warbeasts
+1. War-Boar Tusker – Armored boar with tusks wrapped in barbed wire; charges in a frenzy until it collapses from wounds.
+2. Skraeling Ice-Ram – White-furred ram with obsidian horns; climbs sheer cliffs and headbutts foes into ravines.
+3. Fangwolf Packmount – Hybrid wolf-dog with human-like hands; trained to drag captives back to the longhouse.
+4. Reaver Elk – Spiked antlers wired with skulls; ridden by orc chieftains during raid-season under the blood moon.
+5. Bile-Toad Hopper – Swollen amphibian that squats low and leaps great distances; secretes a paralyzing mucus.
 6. Cinderstalker Dire Hyena – Smoke-breathing scavenger-beast with three eyes; orcs ride them into battle singing war-chants.
 
-4. Elven (Celtic-inspired) Otherworldly Steeds  
-1. Hollow Stag – Antlered elk with bark skin and glowing eyes; walks silently and vanishes at dawn. Only elves may ride it.  
-2. Mistpacer Mare – Silver-gray horse that treads on fog; leaves no footprints and can cross rivers without touching water.  
-3. Thornsteed – Living briar-horse grown from cursed hedges; draws elven chariots and bleeds sap when wounded.  
-4. Dreamhart Fawn – Tiny, spectral deer that carries children into the Hollow Hills—never returns them the same.  
-5. Rootrider Serpent – Slender, legless wyrm that glides through soil and roots; used by elven scouts beneath forests.  
+### 4. Elven (Celtic-inspired) Otherworldly Steeds
+1. Hollow Stag – Antlered elk with bark skin and glowing eyes; walks silently and vanishes at dawn. Only elves may ride it.
+2. Mistpacer Mare – Silver-gray horse that treads on fog; leaves no footprints and can cross rivers without touching water.
+3. Thornsteed – Living briar-horse grown from cursed hedges; draws elven chariots and bleeds sap when wounded.
+4. Dreamhart Fawn – Tiny, spectral deer that carries children into the Hollow Hills—never returns them the same.
+5. Rootrider Serpent – Slender, legless wyrm that glides through soil and roots; used by elven scouts beneath forests.
 6. Moonhare Chariot – Not a steed, but a team of giant hares pulling a bone-and-vine cart under starlight only.
 
-5. River & Sea Vessels  
-1. Black Keel Longship – Norse-style drakkar built from shipwreck wood; sails only at night, crewed by oath-bound revenants.  
-2. Wealdskiff – Elven boat carved from a single willow-log; invisible in mist, steered by silent flute signals.  
-3. Salt-Reaver Cog – Broad-hulled merchant ship converted to piracy; its hull is lined with spikes and screaming figureheads.  
-4. Bone-Raft – Crude raft made of fused human bones and tarred hides; used by Fenfolk to drift through haunted marshes.  
-5. The Drowned Galley – Semi-submerged Roman liburna pulled by ghost oarsmen; surfaces once per decade to collect new souls.  
+### 5. River & Sea Vessels
+1. Black Keel Longship – Norse-style drakkar built from shipwreck wood; sails only at night, crewed by oath-bound revenants.
+2. Wealdskiff – Elven boat carved from a single willow-log; invisible in mist, steered by silent flute signals.
+3. Salt-Reaver Cog – Broad-hulled merchant ship converted to piracy; its hull is lined with spikes and screaming figureheads.
+4. Bone-Raft – Crude raft made of fused human bones and tarred hides; used by Fenfolk to drift through haunted marshes.
+5. The Drowned Galley – Semi-submerged Roman liburna pulled by ghost oarsmen; surfaces once per decade to collect new souls.
 6. Iron Hull Barge – Steam-less paddle barge sheathed in rusted plates; powered by chained laborers below deck.
 
-6. Land Vehicles & Siege Engines  
-1. Cairn Wain – Giant stone-laden cart pulled by oxen; used to rebuild ancient burial mounds or crush enemy lines.  
-2. Flame-Chariot – Wheel-mounted brazier on axles; pushed downhill into enemy ranks, setting grass and shields ablaze.  
-3. Penitent Cart – Mobile shrine with spiked wheels; heretics are strapped underneath and dragged over rough terrain.  
-4. Orcish Bone-Trebuchet – Siege engine framed from the ribs of a colossal beast; fires severed heads and cursed relics.  
-5. The Silent Carriage – Black four-wheeled hearse drawn by two faceless horses; appears at crossroads before great deaths.  
+### 6. Land Vehicles & Siege Engines
+1. Cairn Wain – Giant stone-laden cart pulled by oxen; used to rebuild ancient burial mounds or crush enemy lines.
+2. Flame-Chariot – Wheel-mounted brazier on axles; pushed downhill into enemy ranks, setting grass and shields ablaze.
+3. Penitent Cart – Mobile shrine with spiked wheels; heretics are strapped underneath and dragged over rough terrain.
+4. Orcish Bone-Trebuchet – Siege engine framed from the ribs of a colossal beast; fires severed heads and cursed relics.
+5. The Silent Carriage – Black four-wheeled hearse drawn by two faceless horses; appears at crossroads before great deaths.
 6. Roman Scorpion Wagon – Reclaimed ballista mounted on a creaking wagon; last relic of imperial mobile warfare, poorly maintained.
 
 ===== Folk =====
 
-1. Human Peasantry & Common Folk  
-1. The Field-Bound (Serfs) – Tied to blighted soil; speak in whispers fearing the earth listens. Marked by cracked, clay-stained hands.  
-2. Moor-Dwellers – Isolated clans on windswept highlands who live in stone huts and worship storm-worn standing stones.  
-3. Fenfolk – Marsh-haunting families who fish with poisoned reeds and bury their dead in hollow logs above water.  
-4. Ashmen – Survivors of a volcanic eruption; skin grayed, eyes milky, believed cursed by fire gods for abandoning old rites.  
-5. Salt-Walkers – Nomadic salt harvesters who follow ancient Roman routes; trade in crystal shards and dried eel venom.  
+### 1. Human Peasantry & Common Folk
+1. The Field-Bound (Serfs) – Tied to blighted soil; speak in whispers fearing the earth listens. Marked by cracked, clay-stained hands.
+2. Moor-Dwellers – Isolated clans on windswept highlands who live in stone huts and worship storm-worn standing stones.
+3. Fenfolk – Marsh-haunting families who fish with poisoned reeds and bury their dead in hollow logs above water.
+4. Ashmen – Survivors of a volcanic eruption; skin grayed, eyes milky, believed cursed by fire gods for abandoning old rites.
+5. Salt-Walkers – Nomadic salt harvesters who follow ancient Roman routes; trade in crystal shards and dried eel venom.
 6. Widow’s Kin – Communities ruled entirely by widows after a war wiped out all men; inheritance passes through mourning rites.
 
-2. Nobility & Warrior Castes  
-1. Oath-Knights of the Broken Vow – Warlords bound by blood oaths; each carries a shard of their lord’s shattered sword as token.  
-2. Iron Jarls – Norse-descended chieftains who wear wolf pelts and judge disputes by trial of spear and cold.  
-3. Ruincourts – Decaying aristocracy living in collapsed Roman villas, clinging to Latin titles and forgotten laws.  
-4. Thorn Lords – Celtic-inspired war-chiefs crowned with blackthorn; must bleed once per season to keep their lands fertile.  
-5. Plague Counts – Nobles who survived the Great Pestilence; wear masks of wax and believe death spared them for a purpose.  
+### 2. Nobility & Warrior Castes
+1. Oath-Knights of the Broken Vow – Warlords bound by blood oaths; each carries a shard of their lord’s shattered sword as token.
+2. Iron Jarls – Norse-descended chieftains who wear wolf pelts and judge disputes by trial of spear and cold.
+3. Ruincourts – Decaying aristocracy living in collapsed Roman villas, clinging to Latin titles and forgotten laws.
+4. Thorn Lords – Celtic-inspired war-chiefs crowned with blackthorn; must bleed once per season to keep their lands fertile.
+5. Plague Counts – Nobles who survived the Great Pestilence; wear masks of wax and believe death spared them for a purpose.
 6. Sword-Sons – Hereditary warrior caste who inherit their father’s weapon—and his enemies—upon coming of age.
 
-3. Elven (Celtic-inspired) Tribes & Clans  
-1. Hollow Hill Folk – Pale elves dwelling beneath barrows; time flows differently for them; appear ageless but forget names quickly.  
-2. Thornweald Stalkers – Forest-bound elves with bark-like skin; communicate through bird calls and leave no footprints.  
-3. River-Swimmers – Aquatic elves with webbed fingers and gill-slit throats; dwell in flooded Roman aqueducts and sewers.  
-4. Mistwalkers – Elves who exist half-in and half-out of the mortal world; visible only at dawn and dusk.  
-5. Gwylddra the Unbound – Wild elves who reject courts and crowns; ride stags, paint faces with ash, and sing curses into storms.  
+### 3. Elven (Celtic-inspired) Tribes & Clans
+1. Hollow Hill Folk – Pale elves dwelling beneath barrows; time flows differently for them; appear ageless but forget names quickly.
+2. Thornweald Stalkers – Forest-bound elves with bark-like skin; communicate through bird calls and leave no footprints.
+3. River-Swimmers – Aquatic elves with webbed fingers and gill-slit throats; dwell in flooded Roman aqueducts and sewers.
+4. Mistwalkers – Elves who exist half-in and half-out of the mortal world; visible only at dawn and dusk.
+5. Gwylddra the Unbound – Wild elves who reject courts and crowns; ride stags, paint faces with ash, and sing curses into storms.
 6. Stone-Singers – Ancient elven masons who can shape rock with voice; now mute, serving human lords under duress.
 
-4. Orcish (Norse-inspired) Tribes & Kin  
-1. Skraeling Reavers – Northern orcs with blue-black skin and frost-crusted beards; raid in silence under moonless skies.  
-2. Ash-Maws – Fire-worshipping orcs who scar themselves with hot iron and eat live coals before battle.  
-3. Bone-Reef Clan – Coastal orcs who build homes from shipwrecks and whale bones; navigate by stars swallowed in oil.  
-4. Iron-Tusk Tribe – Orcs who implant metal tusks and believe pain purifies the soul; children undergo ritual flaying.  
-5. Frostboar Kin – Orcs bred alongside monstrous boars; ride them into war and share food, bed, and fate.  
+### 4. Orcish (Norse-inspired) Tribes & Kin
+1. Skraeling Reavers – Northern orcs with blue-black skin and frost-crusted beards; raid in silence under moonless skies.
+2. Ash-Maws – Fire-worshipping orcs who scar themselves with hot iron and eat live coals before battle.
+3. Bone-Reef Clan – Coastal orcs who build homes from shipwrecks and whale bones; navigate by stars swallowed in oil.
+4. Iron-Tusk Tribe – Orcs who implant metal tusks and believe pain purifies the soul; children undergo ritual flaying.
+5. Frostboar Kin – Orcs bred alongside monstrous boars; ride them into war and share food, bed, and fate.
 6. Runehorns – Shaman-led orcs who carve runes into their skulls; believe they channel the voices of dead ancestors.
 
-5. Religious & Esoteric Orders  
-1. The Penitent Blades – Self-flagellating warrior-monks who wear iron shirts and fight barefoot in snow.  
-2. Bone Choir Monks – Keepers of ancestral skulls; chant in harmony to commune with the dead and ward off wights.  
-3. Ashen Sisters – Nuns who live in remote towers, brewing plague antidotes and poisons alike in ceramic stills.  
-4. Forge-Covenant Smith-Priests – Blacksmiths who bind spirits into tools; their anvils weep blood when struck.  
-5. The Hollow Tongue – Silent cultists who communicate only through gestures and dead languages; hoard forbidden texts.  
+### 5. Religious & Esoteric Orders
+1. The Penitent Blades – Self-flagellating warrior-monks who wear iron shirts and fight barefoot in snow.
+2. Bone Choir Monks – Keepers of ancestral skulls; chant in harmony to commune with the dead and ward off wights.
+3. Ashen Sisters – Nuns who live in remote towers, brewing plague antidotes and poisons alike in ceramic stills.
+4. Forge-Covenant Smith-Priests – Blacksmiths who bind spirits into tools; their anvils weep blood when struck.
+5. The Hollow Tongue – Silent cultists who communicate only through gestures and dead languages; hoard forbidden texts.
 6. Root Confessors – Druidic hermits buried up to the neck in sacred groves; speak prophecies once per season.
 
-6. Outcast & Marginalized Peoples  
-1. The Cursed-Blooded – Families marked by elf-blood; shunned, burned, or drafted into border patrols against their kin.  
-2. Leper Colonies – Exiled sufferers who dwell in abandoned quarries; trade in fungal remedies and stolen relics.  
-3. Gutter Saints – Urban beggars who worship rat-kings and sewer deities; claim visions from drowned saints.  
-4. Childless Kin – Women exiled for barrenness; steal infants to raise as spirit-vessels or sacrifice to forgotten goddesses.  
-5. Iron-Beggars – Maimed veterans who roam with rusted weapons strapped to backs; demand coin or vengeance.  
+### 6. Outcast & Marginalized Peoples
+1. The Cursed-Blooded – Families marked by elf-blood; shunned, burned, or drafted into border patrols against their kin.
+2. Leper Colonies – Exiled sufferers who dwell in abandoned quarries; trade in fungal remedies and stolen relics.
+3. Gutter Saints – Urban beggars who worship rat-kings and sewer deities; claim visions from drowned saints.
+4. Childless Kin – Women exiled for barrenness; steal infants to raise as spirit-vessels or sacrifice to forgotten goddesses.
+5. Iron-Beggars – Maimed veterans who roam with rusted weapons strapped to backs; demand coin or vengeance.
 6. The Nameless – People erased from records for heresy, regicide, or breaking sacred oaths; survive as shadows and assassins.
 
 ===== Magic =====
 
-1. Folk Curses (Whispered, Blood-Bound, or Ancestral)  
-1. The Crow’s Silence – Victim’s voice is stolen at dawn; only returns if they sacrifice something dear before sunset.  
-2. Blackthorn’s Due – Every wound inflicted on the cursed bleeds thorns that root into the ground and sprout cursed brambles.  
-3. Oathrot – Breaking a sworn vow causes flesh to slough off in patches; only confession or death halts decay.  
-4. Mother’s Empty Lap – A barrenness curse laid by a wronged widow; strikes all women in a bloodline for seven generations.  
-5. Fen Fever – Victim dreams of drowning nightly; wakes weaker each day, craving mud and whispering in dead tongues.  
+### 1. Folk Curses (Whispered, Blood-Bound, or Ancestral)
+1. The Crow’s Silence – Victim’s voice is stolen at dawn; only returns if they sacrifice something dear before sunset.
+2. Blackthorn’s Due – Every wound inflicted on the cursed bleeds thorns that root into the ground and sprout cursed brambles.
+3. Oathrot – Breaking a sworn vow causes flesh to slough off in patches; only confession or death halts decay.
+4. Mother’s Empty Lap – A barrenness curse laid by a wronged widow; strikes all women in a bloodline for seven generations.
+5. Fen Fever – Victim dreams of drowning nightly; wakes weaker each day, craving mud and whispering in dead tongues.
 6. The Iron Tongue – Liar’s tongue swells with rust-colored sores; cannot speak truth until they carve their own lie into oak.
 
-2. Low Magic & Hedgecraft (Practical, Earth-Bound, Risky)  
-1. Bone-Whisper – Rub marrow from a hanged man’s femur on ears to hear the dead for one hour—but they may follow you home.  
-2. Milk Mirror – Pour milk into a black bowl under moonlight to see a hidden truth; if spilled, invites a milk-thief spirit into your house.  
-3. Widow’s Knot – Tie nine knots in hempen rope while chanting names; slows pursuers but binds your own luck tighter each time.  
-4. Ash-Warding – Smear hearth ash on doors to repel spirits—but only works if no one in the house has broken hospitality.  
-5. Crow-Candle – Render fat from a crow that died on a crossroads; burns with green flame that reveals hidden paths.  
+### 2. Low Magic & Hedgecraft (Practical, Earth-Bound, Risky)
+1. Bone-Whisper – Rub marrow from a hanged man’s femur on ears to hear the dead for one hour—but they may follow you home.
+2. Milk Mirror – Pour milk into a black bowl under moonlight to see a hidden truth; if spilled, invites a milk-thief spirit into your house.
+3. Widow’s Knot – Tie nine knots in hempen rope while chanting names; slows pursuers but binds your own luck tighter each time.
+4. Ash-Warding – Smear hearth ash on doors to repel spirits—but only works if no one in the house has broken hospitality.
+5. Crow-Candle – Render fat from a crow that died on a crossroads; burns with green flame that reveals hidden paths.
 6. Hearth-Ghost Brew – Ferment nettles, grave-moss, and a drop of blood to see through your home’s walls for one night.
 
-3. Divine Blessings & Penitent Miracles (Church, Saint, or Spirit-Given)  
-1. Saint Wulfhild’s Scar – A glowing wound appears on the devout; heals others but drains the bearer’s strength daily.  
-2. Bread of Sustenance – A priest’s blessing makes one loaf feed five—but only if eaten in silence and shared fairly.  
-3. Penitent’s Light – Candle blessed by a martyr burns underwater and repels rotwalkers, but melts faster near sinners.  
-4. The Fisher’s Grace – Blessing from river-saint allows safe crossing once—but demands a memory as toll (chosen by the river).  
-5. Iron Halo – Temporary divine protection against fae magic; manifests as a ring of rusted nails floating above the head.  
+### 3. Divine Blessings & Penitent Miracles (Church, Saint, or Spirit-Given)
+1. Saint Wulfhild’s Scar – A glowing wound appears on the devout; heals others but drains the bearer’s strength daily.
+2. Bread of Sustenance – A priest’s blessing makes one loaf feed five—but only if eaten in silence and shared fairly.
+3. Penitent’s Light – Candle blessed by a martyr burns underwater and repels rotwalkers, but melts faster near sinners.
+4. The Fisher’s Grace – Blessing from river-saint allows safe crossing once—but demands a memory as toll (chosen by the river).
+5. Iron Halo – Temporary divine protection against fae magic; manifests as a ring of rusted nails floating above the head.
 6. Ashen Tongue – Grants ability to speak truth so piercing it wounds liars—but speaker cannot lie again for a lunar cycle.
 
-4. Elven (Celtic) Glamours & Geasa (Otherworldly, Binding, Fae Law)  
-1. Geas of the Hollow Hill – “Never refuse bread from a stranger.” Breaking it causes roots to grow from your ribs by dawn.  
-2. Mistwalk – Temporary invisibility in fog, but each use erases one memory of home.  
-3. Thorn Oath – Swear on a blackthorn branch: if broken, thorns sprout in your throat until you choke.  
-4. Moonhare’s Pact – Ride a spectral hare once to outrun death—but it returns each year to claim a year of your life.  
-5. River-Song Binding – Sing a certain melody to command water spirits—but they will demand a child’s name in return.  
+### 4. Elven (Celtic) Glamours & Geasa (Otherworldly, Binding, Fae Law)
+1. Geas of the Hollow Hill – “Never refuse bread from a stranger.” Breaking it causes roots to grow from your ribs by dawn.
+2. Mistwalk – Temporary invisibility in fog, but each use erases one memory of home.
+3. Thorn Oath – Swear on a blackthorn branch: if broken, thorns sprout in your throat until you choke.
+4. Moonhare’s Pact – Ride a spectral hare once to outrun death—but it returns each year to claim a year of your life.
+5. River-Song Binding – Sing a certain melody to command water spirits—but they will demand a child’s name in return.
 6. The Green Bargain – Trade your shadow to an elf for one wish; your shadow hunts you at night, trying to reclaim its body.
 
-5. Orcish (Norse) Runes & Blood-Rites (Brutal, Fatalistic, Elemental)  
-1. Blood-Rune of Skarlag – Carve into flesh before battle; grants berserker strength but severs a tendon with each wound taken.  
-2. Frostbind – Chew ice infused with ancestor bone; freeze one limb of an enemy—but your own limb numbs for a day.  
-3. Boar’s Last Charge – Drink fermented boar’s blood; charge without fear, but heart bursts if you strike no foe within three breaths.  
-4. Runestone Ward – Speak a dead clan’s rune over a stone; repels spirits but draws orcish vengeance-seekers to its holder.  
-5. Cinder-Sight – Press hot ash to eyes to see through fire and smoke—but lose vision in one eye permanently.  
+### 5. Orcish (Norse) Runes & Blood-Rites (Brutal, Fatalistic, Elemental)
+1. Blood-Rune of Skarlag – Carve into flesh before battle; grants berserker strength but severs a tendon with each wound taken.
+2. Frostbind – Chew ice infused with ancestor bone; freeze one limb of an enemy—but your own limb numbs for a day.
+3. Boar’s Last Charge – Drink fermented boar’s blood; charge without fear, but heart bursts if you strike no foe within three breaths.
+4. Runestone Ward – Speak a dead clan’s rune over a stone; repels spirits but draws orcish vengeance-seekers to its holder.
+5. Cinder-Sight – Press hot ash to eyes to see through fire and smoke—but lose vision in one eye permanently.
 6. Oath-Eater’s Chant – Recite names of betrayed kin; curse grows in power with each recitation but erodes your soul like rust.
 
-6. Artifacts of Ruined Empires & Forgotten Ages  
-1. The Salted Crown – Iron circlet fused with Roman silver; grants authority over ruins, but whispers in Latin and craves sacrifice.  
-2. Lantern of the Drowned Saint – Glass lantern filled with brackish water and a floating finger-bone; light reveals drowned truths.  
-3. Sword of the Oathbreaker – Blade that never dulls, but each kill binds the wielder closer to a forgotten geas.  
-4. The Bone Bell of Nova Roma – Small bell forged from a senator’s skull; when rung, calls Roman ghosts—but they demand orders.  
-5. Cloak of the Fen Mother – Woven from reeds and child-hair; wearer walks on water but dreams only of the drowned.  
+### 6. Artifacts of Ruined Empires & Forgotten Ages
+1. The Salted Crown – Iron circlet fused with Roman silver; grants authority over ruins, but whispers in Latin and craves sacrifice.
+2. Lantern of the Drowned Saint – Glass lantern filled with brackish water and a floating finger-bone; light reveals drowned truths.
+3. Sword of the Oathbreaker – Blade that never dulls, but each kill binds the wielder closer to a forgotten geas.
+4. The Bone Bell of Nova Roma – Small bell forged from a senator’s skull; when rung, calls Roman ghosts—but they demand orders.
+5. Cloak of the Fen Mother – Woven from reeds and child-hair; wearer walks on water but dreams only of the drowned.
 6. The Iron Gospels – Heavy tome bound in chainmail; readable only by firelight, contains miracles—but each page burns the reader’s skin.
 
 ===== Vibes =====
 
-1. Architecture & Ruins  
-1. Cracked Roman Aqueducts – Half-collapsed stone arches choked with ivy, where moss grows in the shape of weeping faces.  
-2. Thatched Longhouses with Bone Rafters – Roofs woven from reeds and sinew; skulls of fallen enemies nailed above the hearth as ward.  
-3. Churches Built Over Barrows – Stone chapels erected atop ancient burial mounds, their altars stained black with old blood.  
-4. Fenwood Huts on Stilts – Homes raised above black water, built from driftwood and stitched hides; doors never lock—only bolt from within.  
-5. Ruined Roman Baths – Crumbling marble pools now filled with algae and floating bones; steam rises at dusk, carrying whispers.  
+### 1. Architecture & Ruins
+1. Cracked Roman Aqueducts – Half-collapsed stone arches choked with ivy, where moss grows in the shape of weeping faces.
+2. Thatched Longhouses with Bone Rafters – Roofs woven from reeds and sinew; skulls of fallen enemies nailed above the hearth as ward.
+3. Churches Built Over Barrows – Stone chapels erected atop ancient burial mounds, their altars stained black with old blood.
+4. Fenwood Huts on Stilts – Homes raised above black water, built from driftwood and stitched hides; doors never lock—only bolt from within.
+5. Ruined Roman Baths – Crumbling marble pools now filled with algae and floating bones; steam rises at dusk, carrying whispers.
 6. Cairn-Castles – Towers built from stacked human skulls and river stones, each layer representing a slain rival or sacrificed child.
 
-2. Clothing & Adornment  
-1. Wool Tunics Dyed with Blood-Root – Deep burgundy garments that smell faintly of iron and never fully fade, even after washing.  
-2. Fur Cloaks Lined with Human Scalps – Worn by northern warlords; the hair still moves slightly in wind, as if alive.  
-3. Iron-Bracelets with Runes Chiseled into Skin – Orcish warriors wear their runes as tattoos, then forge iron bands over them to seal the magic.  
-4. Elven Hooded Robes Woven from Spider-Silk & Thorns – Shimmer like mist but snag on every branch; bleed sap when torn.  
-5. Pilgrim’s Sackcloth with Sewn-Off Tongues – Penitents wear robes stitched with the tongues of liars they’ve caught—each one rattles when they speak.  
+### 2. Clothing & Adornment
+1. Wool Tunics Dyed with Blood-Root – Deep burgundy garments that smell faintly of iron and never fully fade, even after washing.
+2. Fur Cloaks Lined with Human Scalps – Worn by northern warlords; the hair still moves slightly in wind, as if alive.
+3. Iron-Bracelets with Runes Chiseled into Skin – Orcish warriors wear their runes as tattoos, then forge iron bands over them to seal the magic.
+4. Elven Hooded Robes Woven from Spider-Silk & Thorns – Shimmer like mist but snag on every branch; bleed sap when torn.
+5. Pilgrim’s Sackcloth with Sewn-Off Tongues – Penitents wear robes stitched with the tongues of liars they’ve caught—each one rattles when they speak.
 6. Leather Boots Stuffed with Dried Moss & Grave-Dirt – Worn by marsh-walkers to walk silently and avoid spirit-traps.
 
-3. Tools & Everyday Objects
+### 3. Tools & Everyday Objects
 
-1. Bone Spoons Carved with Names of the Dead – Used to eat porridge; each spoon holds a memory of someone lost.  
-2. Rusted Iron Lanterns Filled with Glow-Moths – Captured insects trapped in glass; their wings emit a sickly green light that doesn’t warm.  
-3. Ceramic Jugs with Faces Molded into the Neck – Used to store water; if left unattended, they weep black tears at midnight.  
-4. Wicker Cradles with Iron Nails Driven into the Base – For infants; the nails ward off changelings—but the child never laughs again.  
-5. Knives with Handles Made of Fossilized Bone – Each blade was forged from the rib of a drowned saint; they never dull, but grow colder with use.  
+### 1. Bone Spoons Carved with Names of the Dead – Used to eat porridge; each spoon holds a memory of someone lost.
+2. Rusted Iron Lanterns Filled with Glow-Moths – Captured insects trapped in glass; their wings emit a sickly green light that doesn’t warm.
+3. Ceramic Jugs with Faces Molded into the Neck – Used to store water; if left unattended, they weep black tears at midnight.
+4. Wicker Cradles with Iron Nails Driven into the Base – For infants; the nails ward off changelings—but the child never laughs again.
+5. Knives with Handles Made of Fossilized Bone – Each blade was forged from the rib of a drowned saint; they never dull, but grow colder with use.
 6. Salt-Encrusted Mirrors – Found in abandoned Roman villas; reflect not your face, but the face of someone who died in that room.
 
-4. Natural Materials & Environmental Textures  
-1. Blackened Oak – Trees struck by lightning and left to rot; bark peels like parchment, revealing runes carved by forgotten hands.  
-2. Peat-Soaked Earth – Spongy, sour-smelling soil that preserves corpses for centuries; dig too deep and the dead whisper up through the muck.  
-3. Rusted Iron Moss – A metallic lichen that grows on old weapons and armor; it absorbs blood and hums faintly in rain.  
-4. Bone-White Reeds – Tall grasses that grow only in burial grounds; they snap with a sound like breaking teeth when stepped on.  
-5. Milk-White Lichen – Covers the stones of ancient temples; if touched bare-handed, it causes temporary blindness and vivid dreams of the dead.  
+### 4. Natural Materials & Environmental Textures
+1. Blackened Oak – Trees struck by lightning and left to rot; bark peels like parchment, revealing runes carved by forgotten hands.
+2. Peat-Soaked Earth – Spongy, sour-smelling soil that preserves corpses for centuries; dig too deep and the dead whisper up through the muck.
+3. Rusted Iron Moss – A metallic lichen that grows on old weapons and armor; it absorbs blood and hums faintly in rain.
+4. Bone-White Reeds – Tall grasses that grow only in burial grounds; they snap with a sound like breaking teeth when stepped on.
+5. Milk-White Lichen – Covers the stones of ancient temples; if touched bare-handed, it causes temporary blindness and vivid dreams of the dead.
 6. Ash-Flakes – Fine grey powder that falls from the sky after volcanic eruptions; settles on everything like snow, and tastes like burnt prayers.
 
-5. Sounds & Sensory Details  
-1. The Whispering of the Hollow Hills – Not wind, but a low, overlapping murmur from the earth—only heard when standing still at dusk.  
-2. The Clicking of Bone-Clackers – Orc scouts tap knuckle-bones together to signal in the dark; each pattern means a different death.  
-3. The Creak of a Dying Bell – A church bell, half-melted by fire, swings in the wind—its tone is always one note too low to be natural.  
-4. The Wet Sigh of Fen-Wights – A slow, sucking inhalation from the marshes, followed by silence—always just before something pulls you under.  
-5. The Rustle of a Hundred Hidden Tongues – When you pass a shrine of the Gutter Saints, the sacks of stolen tongues in the rafters stir like sleeping serpents.  
+### 5. Sounds & Sensory Details
+1. The Whispering of the Hollow Hills – Not wind, but a low, overlapping murmur from the earth—only heard when standing still at dusk.
+2. The Clicking of Bone-Clackers – Orc scouts tap knuckle-bones together to signal in the dark; each pattern means a different death.
+3. The Creak of a Dying Bell – A church bell, half-melted by fire, swings in the wind—its tone is always one note too low to be natural.
+4. The Wet Sigh of Fen-Wights – A slow, sucking inhalation from the marshes, followed by silence—always just before something pulls you under.
+5. The Rustle of a Hundred Hidden Tongues – When you pass a shrine of the Gutter Saints, the sacks of stolen tongues in the rafters stir like sleeping serpents.
 6. The Silence of the Iron Marches – No birds sing there. No wolves howl. Even the wind holds its breath when you enter.
 
-6. Smells, Tastes & Organic Aesthetics  
-1. Smell of Roasted Crow – Burnt feathers and iron; served at war feasts to honor fallen berserkers. Tastes like ash and regret.  
-2. Taste of Salted Tears – Collected from widows during mourning rites; drunk to “bind grief to the land.” Salty, metallic, and cold.  
-3. Scent of Dying Fire in a Wet Hearth – Smoke that curls like ghosts, carrying the smell of charred pine, wet wool, and old blood.  
-4. Flavor of Bog-Root Bread – Dense, sour, and gritty; made from roots pulled from cursed soil; leaves a lingering taste of mud and memory.  
-5. Odor of the Bone-Choir – A thick, sweet rot—like honeyed meat left in a crypt—clings to monks who handle ancestral skulls.  
+### 6. Smells, Tastes & Organic Aesthetics
+1. Smell of Roasted Crow – Burnt feathers and iron; served at war feasts to honor fallen berserkers. Tastes like ash and regret.
+2. Taste of Salted Tears – Collected from widows during mourning rites; drunk to “bind grief to the land.” Salty, metallic, and cold.
+3. Scent of Dying Fire in a Wet Hearth – Smoke that curls like ghosts, carrying the smell of charred pine, wet wool, and old blood.
+4. Flavor of Bog-Root Bread – Dense, sour, and gritty; made from roots pulled from cursed soil; leaves a lingering taste of mud and memory.
+5. Odor of the Bone-Choir – A thick, sweet rot—like honeyed meat left in a crypt—clings to monks who handle ancestral skulls.
 6. The Taste of Moon-Milk – A milky sap secreted by elven trees at lunar high; intoxicating, euphoric—but if drunk too often, you forget your name.
 
 ===== Plot =====
 
-1. The Call (Ordinary World Disrupted)  
-1. [PEASANT] witnesses [ELVEN HUNT] abduct [LOVED ONE] beneath the [HOLLOW HILL] at dusk.  
-2. [KNIGHT] receives [BLOOD-SEALED LETTER] from [DYING LORD] begging for aid against [UNNATURAL BLIGHT].  
-3. [OUTCAST] is branded with [RUNIC MARK] by [VILLAGE ELDERS] after surviving [PLAGUE THAT KILLED ALL OTHERS].  
-4. [ORPHAN] finds [ANCIENT RELIC] buried in [FENLAND GRAVE], awakening [DORMANT CURSE].  
-5. [MERCENARY] is hired by [MASKED PATRON] to retrieve [STOLEN SAINT’S BONE] from [ABANDONED ABBEY].  
+### 1. The Call (Ordinary World Disrupted)
+1. [PEASANT] witnesses [ELVEN HUNT] abduct [LOVED ONE] beneath the [HOLLOW HILL] at dusk.
+2. [KNIGHT] receives [BLOOD-SEALED LETTER] from [DYING LORD] begging for aid against [UNNATURAL BLIGHT].
+3. [OUTCAST] is branded with [RUNIC MARK] by [VILLAGE ELDERS] after surviving [PLAGUE THAT KILLED ALL OTHERS].
+4. [ORPHAN] finds [ANCIENT RELIC] buried in [FENLAND GRAVE], awakening [DORMANT CURSE].
+5. [MERCENARY] is hired by [MASKED PATRON] to retrieve [STOLEN SAINT’S BONE] from [ABANDONED ABBEY].
 6. [WIDOW] hears [WHISPERING IN HEARTH-FIRE] that names [HER DEAD CHILD] as the key to stopping [COMING FAMINE].
 
-2. Threshold Crossing (Entering the Dangerous World)  
-1. [HERO] crosses the [BLACKENED BRIDGE] into [ELFHAUNT WOODS], forbidden since [LAST MASSACRE].  
-2. [EXILE] boards the [BONE-RAISED LONGSHIP] of [ORCISH REAVER], trading [EYE] for passage to [FROST-BOUND ISLE].  
-3. [CLERIC] violates [CHURCH LAW] by opening the [TOMB OF THE BLASPHEMER] to find [LOST GOSPEL].  
-4. [THIEF] steals the [IRON KEY] from [RUINCOURT NOBLE] and unlocks the [DROWNED ROMAN CRYPT].  
-5. [WITCH] drinks [MOONHARE’S BLOOD] to step through the [MIST VEIL] into the [OTHERWORLD MARKET].  
+### 2. Threshold Crossing (Entering the Dangerous World)
+1. [HERO] crosses the [BLACKENED BRIDGE] into [ELFHAUNT WOODS], forbidden since [LAST MASSACRE].
+2. [EXILE] boards the [BONE-RAISED LONGSHIP] of [ORCISH REAVER], trading [EYE] for passage to [FROST-BOUND ISLE].
+3. [CLERIC] violates [CHURCH LAW] by opening the [TOMB OF THE BLASPHEMER] to find [LOST GOSPEL].
+4. [THIEF] steals the [IRON KEY] from [RUINCOURT NOBLE] and unlocks the [DROWNED ROMAN CRYPT].
+5. [WITCH] drinks [MOONHARE’S BLOOD] to step through the [MIST VEIL] into the [OTHERWORLD MARKET].
 6. [SOLDIER] deserts during [NIGHT BATTLE] and flees into the [ASHEN MOORS], pursued by [GHOST LEGION].
 
-3. Trials & Alliances (Tests, Enemies, Companions)  
-1. [HERO] earns the trust of [FENFOLK ELDER] by returning [STOLEN INFANT] but must swear [BLOOD GEAS].  
-2. [COMPANION] is revealed to be a [CHANGELING] after refusing to cross [HOLY STREAM] at dawn.  
-3. [PARTY] survives [FEN WIGHT AMBUSH] only because [OUTCAST] knew the [OLD SONG THAT BINDS THE DEAD].  
-4. [WARRIOR] defeats [BERSERKER CHAMPION] in ritual combat, winning [RUNE-ENCRUSTED AXE] but attracting [ORCISH BLOOD FEUD].  
-5. [MAGIC-USER] bargains with [RIVER HAG] for safe passage, paying with [MEMORIES OF MOTHER’S FACE].  
+### 3. Trials & Alliances (Tests, Enemies, Companions)
+1. [HERO] earns the trust of [FENFOLK ELDER] by returning [STOLEN INFANT] but must swear [BLOOD GEAS].
+2. [COMPANION] is revealed to be a [CHANGELING] after refusing to cross [HOLY STREAM] at dawn.
+3. [PARTY] survives [FEN WIGHT AMBUSH] only because [OUTCAST] knew the [OLD SONG THAT BINDS THE DEAD].
+4. [WARRIOR] defeats [BERSERKER CHAMPION] in ritual combat, winning [RUNE-ENCRUSTED AXE] but attracting [ORCISH BLOOD FEUD].
+5. [MAGIC-USER] bargains with [RIVER HAG] for safe passage, paying with [MEMORIES OF MOTHER’S FACE].
 6. [SCOUT] is captured by [PENITENT BLADES] and must choose: betray [ALLIES] or lose [VOICE TO THE IRON TONGUE CURSE].
 
-4. Descent (Darkest Hour, Sacrifice, False Defeat)  
-1. [HERO]’s [TRUSTED ALLY] is revealed as [CULTIST OF THE BURIED TITAN] and sacrifices [VILLAGE] to awaken it.  
-2. [LAST DEFENDER] dies holding [GATE OF SALTED STONES], allowing [PARTY] to flee with [THE CROWN OF ASH].  
-3. [MAGIC-USER] uses [FORBIDDEN SPELL] to banish [ELVEN HUNT] but becomes [ROOTBOUND TO THE HOLLOW HILL].  
-4. [VILLAGE] burns while [HERO] watches—[CHURCH] refused aid because [THEY SUSPECTED ELF-BLOOD].  
-5. [RELIC] is shattered, releasing [TRAPPED WRAITH], which possesses [LOVED ONE] and flees into [MIST.  
+### 4. Descent (Darkest Hour, Sacrifice, False Defeat)
+1. [HERO]’s [TRUSTED ALLY] is revealed as [CULTIST OF THE BURIED TITAN] and sacrifices [VILLAGE] to awaken it.
+2. [LAST DEFENDER] dies holding [GATE OF SALTED STONES], allowing [PARTY] to flee with [THE CROWN OF ASH].
+3. [MAGIC-USER] uses [FORBIDDEN SPELL] to banish [ELVEN HUNT] but becomes [ROOTBOUND TO THE HOLLOW HILL].
+4. [VILLAGE] burns while [HERO] watches—[CHURCH] refused aid because [THEY SUSPECTED ELF-BLOOD].
+5. [RELIC] is shattered, releasing [TRAPPED WRAITH], which possesses [LOVED ONE] and flees into [MIST.
 6. [ARMY] is slaughtered at [BATTLE OF BLACK FURROWS]; [HERO] survives only by playing dead among [ROT-WALKERS].
 
-5. Revelation (Truth Unveiled, Choice Made)  
-1. [HERO] learns [KING] is [ORCISH FROST-KING IN DISGUISE], and the [WAR] was a ritual to thaw [ANCIENT GOD].  
-2. The [PLAGUE] isn’t disease—it’s the land rejecting [HUMANS] for breaking [OLD PACT WITH THE THORNWEALD].  
-3. [LOST SAINT] was never holy—[THEY] were the first [WITCH] who bound the [FEN WIGHTS] using stolen [ELVEN MAGIC].  
-4. [HERO]’s [BLOODLINE] is cursed not for sin—but for [SAVING THE WORLD ONCE BEFORE], and the debt is due.  
-5. The [IRON GOSPELS] reveal [CHRIST ABANDONED THIS LAND] after [CRUSADE MASSACRED THE INNOCENT].  
+### 5. Revelation (Truth Unveiled, Choice Made)
+1. [HERO] learns [KING] is [ORCISH FROST-KING IN DISGUISE], and the [WAR] was a ritual to thaw [ANCIENT GOD].
+2. The [PLAGUE] isn’t disease—it’s the land rejecting [HUMANS] for breaking [OLD PACT WITH THE THORNWEALD].
+3. [LOST SAINT] was never holy—[THEY] were the first [WITCH] who bound the [FEN WIGHTS] using stolen [ELVEN MAGIC].
+4. [HERO]’s [BLOODLINE] is cursed not for sin—but for [SAVING THE WORLD ONCE BEFORE], and the debt is due.
+5. The [IRON GOSPELS] reveal [CHRIST ABANDONED THIS LAND] after [CRUSADE MASSACRED THE INNOCENT].
 6. [TRUSTED MENTOR] admits they orchestrated [EVERY EVENT] to lure [HERO] into becoming the [NEW VESSEL FOR THE TITAN].
 
-6. Return or Ruin (Resolution—Redemption, Doom, or Ambiguity)  
-1. [HERO] places [CROWN OF ASH] on [STANDING STONE], restoring [THE VEIL]—but becomes [STONE-SINGER], forever silent.  
-2. [VILLAGE] is saved, but [ALL MAGIC] fades from the world—[ELVES] vanish, [ORCS] grow mortal, and [WONDER DIES].  
-3. [HERO] chooses [LOVED ONE] over the world; [THE TITAN] awakens, and [EVERY TOWN BURNS IN GREEN FIRE].  
-4. [OUTCAST] is hailed as [SAVIOR], but wears [MASK OF DYING LORD]—and begins to hear [ITS WHISPERS].  
-5. [PARTY] sails west on [BLACK KEEL LONGSHIP]—not to escape, but to seek [LAST ROMAN OUTPOST] beyond the [DYING SEA].  
+### 6. Return or Ruin (Resolution—Redemption, Doom, or Ambiguity)
+1. [HERO] places [CROWN OF ASH] on [STANDING STONE], restoring [THE VEIL]—but becomes [STONE-SINGER], forever silent.
+2. [VILLAGE] is saved, but [ALL MAGIC] fades from the world—[ELVES] vanish, [ORCS] grow mortal, and [WONDER DIES].
+3. [HERO] chooses [LOVED ONE] over the world; [THE TITAN] awakens, and [EVERY TOWN BURNS IN GREEN FIRE].
+4. [OUTCAST] is hailed as [SAVIOR], but wears [MASK OF DYING LORD]—and begins to hear [ITS WHISPERS].
+5. [PARTY] sails west on [BLACK KEEL LONGSHIP]—not to escape, but to seek [LAST ROMAN OUTPOST] beyond the [DYING SEA].
 6. [CHURCH] declares [HERO] a saint, but their bones are enshrined in [NEW RELIQUARY]—and already [BEGIN TO WHISPER].
-
-
-
-
-
-
-
-
-
-
 
 

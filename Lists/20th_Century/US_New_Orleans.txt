@@ -1,706 +1,706 @@
 ====== US New Orleans ======
 
-tabletop RPG, novels and amazing movies...mid-late 20th Century New Orleans and Louisiana, with the Blues and Jazz and Voodoo and racism, corruption, gulf oil, bayou, Creole, Religion, The French Quarter, A Streetcar Named Desire, A Confederacy of Dunces by John Kennedy Toole, Tubby Dubonnet Mysteries by Tony Dunbar, A Walk on the Wild Side by Nelson Algren, Angel Heart (1987), The Big Easy (1987), The Cincinnati Kid (1965), 
+tabletop RPG, novels and amazing movies...mid-late 20th Century New Orleans and Louisiana, with the Blues and Jazz and Voodoo and racism, corruption, gulf oil, bayou, Creole, Religion, The French Quarter, A Streetcar Named Desire, A Confederacy of Dunces by John Kennedy Toole, Tubby Dubonnet Mysteries by Tony Dunbar, A Walk on the Wild Side by Nelson Algren, Angel Heart (1987), The Big Easy (1987), The Cincinnati Kid (1965),
 
 === ROLES ===
 
-1. Street Musicians  
- 1. Trumpet-playing river ghost  
- 2. Blind piano tuner  
- 3. Washboard blues kid  
- 4. Gospel harmonica preacher  
- 5. Jazz funeral drummer  
- 6. Bourbon Street busker  
+### 1. Street Musicians
+1. Trumpet-playing river ghost
+2. Blind piano tuner
+3. Washboard blues kid
+4. Gospel harmonica preacher
+5. Jazz funeral drummer
+6. Bourbon Street busker
 
-2. Working Folks  
- 1. Shrimp boat captain  
- 2. Oyster shucker with secrets  
- 3. Creole cook at diner  
- 4. Oil rig welder  
- 5. Streetcar conductor (retired)  
- 6. Dockside longshoreman unionist  
+### 2. Working Folks
+1. Shrimp boat captain
+2. Oyster shucker with secrets
+3. Creole cook at diner
+4. Oil rig welder
+5. Streetcar conductor (retired)
+6. Dockside longshoreman unionist
 
-3. Spiritual Figures  
- 1. Rootworker with chicken bones  
- 2. Catholic nun activist  
- 3. Spiritual church tambourine elder  
- 4. Hoodoo shopkeeper  
- 5. Preacher with gambling debts  
- 6. Syncretic saint devotee  
+### 3. Spiritual Figures
+1. Rootworker with chicken bones
+2. Catholic nun activist
+3. Spiritual church tambourine elder
+4. Hoodoo shopkeeper
+5. Preacher with gambling debts
+6. Syncretic saint devotee
 
-4. Underworld  
- 1. Riverboat cardsharp  
- 2. Numbers runner  
- 3. Fence for stolen relics  
- 4. Corrupt vice cop  
- 5. Voodoo-doll-for-hire  
- 6. Smuggler of contraband rum  
+### 4. Underworld
+1. Riverboat cardsharp
+2. Numbers runner
+3. Fence for stolen relics
+4. Corrupt vice cop
+5. Voodoo-doll-for-hire
+6. Smuggler of contraband rum
 
-5. Bourgeoisie  
- 1. Decadent Garden District dowager  
- 2. Oil heiress in mourning  
- 3. Jazz club owner with ledger  
- 4. Newspaper editor hiding scandals  
- 5. Failed Tulane professor  
- 6. Real estate speculator  
+### 5. Bourgeoisie
+1. Decadent Garden District dowager
+2. Oil heiress in mourning
+3. Jazz club owner with ledger
+4. Newspaper editor hiding scandals
+5. Failed Tulane professor
+6. Real estate speculator
 
-6. Outsiders  
- 1. Yankee blues tourist  
- 2. FBI wiretap agent  
- 3. Exiled union organizer  
- 4. Runaway convent girl  
- 5. Cajun draft dodger  
- 6. Disgraced seminarian  
+### 6. Outsiders
+1. Yankee blues tourist
+2. FBI wiretap agent
+3. Exiled union organizer
+4. Runaway convent girl
+5. Cajun draft dodger
+6. Disgraced seminarian
 
 === TIES ===
 
-1. Blood  
- 1. Bastard cousin feud  
- 2. Matriarch’s dying wish  
- 3. Shared hurricane trauma  
- 4. Secret twin brother  
- 5. Inherited curse  
- 6. Lost adoption papers  
+### 1. Blood
+1. Bastard cousin feud
+2. Matriarch’s dying wish
+3. Shared hurricane trauma
+4. Secret twin brother
+5. Inherited curse
+6. Lost adoption papers
 
-2. Obligations  
- 1. IOU signed in blood  
- 2. Debt to voodoo queen  
- 3. Promise at grave  
- 4. Union loyalty oath  
- 5. Church tithe vow  
- 6. Bar tab guarantee  
+### 2. Obligations
+1. IOU signed in blood
+2. Debt to voodoo queen
+3. Promise at grave
+4. Union loyalty oath
+5. Church tithe vow
+6. Bar tab guarantee
 
-3. Romance  
- 1. Forbidden Creole affair  
- 2. One-night jazz love  
- 3. Letters to prisoner  
- 4. Marriage of convenience  
- 5. Rivalry over saxophonist  
- 6. Ghostly widow’s devotion  
+### 3. Romance
+1. Forbidden Creole affair
+2. One-night jazz love
+3. Letters to prisoner
+4. Marriage of convenience
+5. Rivalry over saxophonist
+6. Ghostly widow’s devotion
 
-4. Enemies  
- 1. Betrayed by childhood friend  
- 2. Cop who framed you  
- 3. Rival rootworker’s hex  
- 4. Oil exec’s vendetta  
- 5. Preacher’s public shaming  
- 6. Ex-lover’s revenge  
+### 4. Enemies
+1. Betrayed by childhood friend
+2. Cop who framed you
+3. Rival rootworker’s hex
+4. Oil exec’s vendetta
+5. Preacher’s public shaming
+6. Ex-lover’s revenge
 
-5. Mentorship  
- 1. Piano lessons for secrets  
- 2. Fishing boat apprenticeship  
- 3. Hoodoo herb training  
- 4. Boxing gym discipline  
- 5. Journalism ethics mentor  
- 6. Cooking with grandma’s ghost  
+### 5. Mentorship
+1. Piano lessons for secrets
+2. Fishing boat apprenticeship
+3. Hoodoo herb training
+4. Boxing gym discipline
+5. Journalism ethics mentor
+6. Cooking with grandma’s ghost
 
-6. Community  
- 1. Second line parade role  
- 2. Church choir harmony  
- 3. Fish market gossip chain  
- 4. Mardi Gras krewe duty  
- 5. Neighborhood watch pact  
- 6. Dockworkers’ strike line  
+### 6. Community
+1. Second line parade role
+2. Church choir harmony
+3. Fish market gossip chain
+4. Mardi Gras krewe duty
+5. Neighborhood watch pact
+6. Dockworkers’ strike line
 
 === SURNAMES ===
 
-1. Creole & French  
- 1. Boudreaux  
- 2. Landry  
- 3. Thibodeaux  
- 4. Robichaux  
- 5. Charbonnet  
- 6. LeBlanc  
+### 1. Creole & French
+1. Boudreaux
+2. Landry
+3. Thibodeaux
+4. Robichaux
+5. Charbonnet
+6. LeBlanc
 
-2. Afro-Caribbean  
- 1. Baptiste  
- 2. Saint-Clair  
- 3. Duvalier  
- 4. Celestin  
- 5. Montrose  
- 6. Valence  
+### 2. Afro-Caribbean
+1. Baptiste
+2. Saint-Clair
+3. Duvalier
+4. Celestin
+5. Montrose
+6. Valence
 
-3. Spanish & Isleño  
- 1. Gonzales  
- 2. Molina  
- 3. Fuentes  
- 4. Morales  
- 5. Delgado  
- 6. Vega  
+### 3. Spanish & Isleño
+1. Gonzales
+2. Molina
+3. Fuentes
+4. Morales
+5. Delgado
+6. Vega
 
-4. Anglo & Irish  
- 1. O’Malley  
- 2. Finch  
- 3. Granger  
- 4. Hargrove  
- 5. Whitaker  
- 6. Dobbins  
+### 4. Anglo & Irish
+1. O’Malley
+2. Finch
+3. Granger
+4. Hargrove
+5. Whitaker
+6. Dobbins
 
-5. Italian & Sicilian  
- 1. Lombardi  
- 2. Moretti  
- 3. Romano  
- 4. DeLuca  
- 5. Giordano  
- 6. Santoro  
+### 5. Italian & Sicilian
+1. Lombardi
+2. Moretti
+3. Romano
+4. DeLuca
+5. Giordano
+6. Santoro
 
-6. Invented or Evocative  
- 1. Dubonnet  
- 2. LeRoux  
- 3. Beausoleil  
- 4. Fontenot  
- 5. Arceneaux  
- 6. Mire  
+### 6. Invented or Evocative
+1. Dubonnet
+2. LeRoux
+3. Beausoleil
+4. Fontenot
+5. Arceneaux
+6. Mire
 
 === NEEDS ===
 
-1. Survival  
- 1. Clean water after flood  
- 2. Bail money tonight  
- 3. Painkiller for tooth  
- 4. Safe house from cops  
- 5. Boat to escape storm  
- 6. Food for baby  
+### 1. Survival
+1. Clean water after flood
+2. Bail money tonight
+3. Painkiller for tooth
+4. Safe house from cops
+5. Boat to escape storm
+6. Food for baby
 
-2. Truth  
- 1. Who killed cousin?  
- 2. Real father’s name  
- 3. Where’s stolen ledger?  
- 4. Secret of voodoo doll  
- 5. Truth behind fire  
- 6. Real cause of death  
+### 2. Truth
+1. Who killed cousin?
+2. Real father’s name
+3. Where’s stolen ledger?
+4. Secret of voodoo doll
+5. Truth behind fire
+6. Real cause of death
 
-3. Redemption  
- 1. Confess to priest  
- 2. Return stolen ring  
- 3. Apologize to sister  
- 4. Clean up oil spill  
- 5. Save old church  
- 6. Rebuild burned house  
+### 3. Redemption
+1. Confess to priest
+2. Return stolen ring
+3. Apologize to sister
+4. Clean up oil spill
+5. Save old church
+6. Rebuild burned house
 
-4. Power  
- 1. Union leadership seat  
- 2. Control of juke joint  
- 3. Hoodoo queen’s blessing  
- 4. Oil contract signature  
- 5. Police commissioner’s ear  
- 6. Mayor’s election support  
+### 4. Power
+1. Union leadership seat
+2. Control of juke joint
+3. Hoodoo queen’s blessing
+4. Oil contract signature
+5. Police commissioner’s ear
+6. Mayor’s election support
 
-5. Love  
- 1. Rekindle old romance  
- 2. Win back child  
- 3. Find soulmate in Quarter  
- 4. Break engagement  
- 5. Marry across color line  
- 6. Heal broken heart  
+### 5. Love
+1. Rekindle old romance
+2. Win back child
+3. Find soulmate in Quarter
+4. Break engagement
+5. Marry across color line
+6. Heal broken heart
 
-6. Freedom  
- 1. Escape chain gang  
- 2. Leave abusive husband  
- 3. Quit oil job  
- 4. Flee Jim Crow  
- 5. Break generational curse  
- 6. Go north forever  
+### 6. Freedom
+1. Escape chain gang
+2. Leave abusive husband
+3. Quit oil job
+4. Flee Jim Crow
+5. Break generational curse
+6. Go north forever
 
 === THINGS ===
 
-1. Musical  
- 1. Dented trumpet  
- 2. Sheet music stained  
- 3. Broken piano key  
- 4. Harmonica in pocket  
- 5. Record of lost blues  
- 6. Tambourine with blood  
+### 1. Musical
+1. Dented trumpet
+2. Sheet music stained
+3. Broken piano key
+4. Harmonica in pocket
+5. Record of lost blues
+6. Tambourine with blood
 
-2. Sacred  
- 1. Saint medallion  
- 2. Conjure bag  
- 3. Bible with notes  
- 4. Crucifix with bullet  
- 5. Altar candle stub  
- 6. Holy water flask  
+### 2. Sacred
+1. Saint medallion
+2. Conjure bag
+3. Bible with notes
+4. Crucifix with bullet
+5. Altar candle stub
+6. Holy water flask
 
-3. Evidence  
- 1. Smudged photograph  
- 2. Burnt contract  
- 3. Ledger page torn  
- 4. Bloodstained handkerchief  
- 5. Anonymous letter  
- 6. Wiretap tape  
+### 3. Evidence
+1. Smudged photograph
+2. Burnt contract
+3. Ledger page torn
+4. Bloodstained handkerchief
+5. Anonymous letter
+6. Wiretap tape
 
-4. Everyday  
- 1. Café du Monde cup  
- 2. Streetcar token  
- 3. Fishing net hole  
- 4. Work boots muddy  
- 5. Raincoat with tear  
- 6. Pocket watch stopped  
+### 4. Everyday
+1. Café du Monde cup
+2. Streetcar token
+3. Fishing net hole
+4. Work boots muddy
+5. Raincoat with tear
+6. Pocket watch stopped
 
-5. Dangerous  
- 1. Switchblade engraved  
- 2. Bottle of poison  
- 3. Shotgun shells  
- 4. Police file  
- 5. Voodoo doll pin  
- 6. Dynamite fuse  
+### 5. Dangerous
+1. Switchblade engraved
+2. Bottle of poison
+3. Shotgun shells
+4. Police file
+5. Voodoo doll pin
+6. Dynamite fuse
 
-6. Lost  
- 1. Wedding ring pawned  
- 2. Child’s shoe  
- 3. Ancestor’s recipe  
- 4. Boat deed  
- 5. Lottery ticket  
- 6. Memory of home  
+### 6. Lost
+1. Wedding ring pawned
+2. Child’s shoe
+3. Ancestor’s recipe
+4. Boat deed
+5. Lottery ticket
+6. Memory of home
 
 === PLACES ===
 
-1. French Quarter  
- 1. Jackson Square bench  
- 2. Café with ghosts  
- 3. Haunted antique shop  
- 4. Absinthe bar basement  
- 5. Rooftop jazz jam  
- 6. Alley cat sanctuary  
+### 1. French Quarter
+1. Jackson Square bench
+2. Café with ghosts
+3. Haunted antique shop
+4. Absinthe bar basement
+5. Rooftop jazz jam
+6. Alley cat sanctuary
 
-2. Bayou & Swamp  
- 1. Gator-infested fishing shack  
- 2. Moonshine still clearing  
- 3. Abandoned church ruin  
- 4. Spanish moss cemetery  
- 5. Alligator hunter’s canoe  
- 6. Cypress knee altar  
+### 2. Bayou & Swamp
+1. Gator-infested fishing shack
+2. Moonshine still clearing
+3. Abandoned church ruin
+4. Spanish moss cemetery
+5. Alligator hunter’s canoe
+6. Cypress knee altar
 
-3. Working New Orleans  
- 1. Fish market at dawn  
- 2. Wharf warehouse fire  
- 3. Streetcar barn  
- 4. Laundry with gossip  
- 5. Union hall basement  
- 6. Diner with jukebox  
+### 3. Working New Orleans
+1. Fish market at dawn
+2. Wharf warehouse fire
+3. Streetcar barn
+4. Laundry with gossip
+5. Union hall basement
+6. Diner with jukebox
 
-4. Garden District  
- 1. Mansions with secrets  
- 2. Ivy-covered mausoleum  
- 3. Tennis club facade  
- 4. Abandoned nursery  
- 5. Library with lies  
- 6. Fountain with stain  
+### 4. Garden District
+1. Mansions with secrets
+2. Ivy-covered mausoleum
+3. Tennis club facade
+4. Abandoned nursery
+5. Library with lies
+6. Fountain with stain
 
-5. Industrial & Edge  
- 1. Oil refinery flare  
- 2. Rail yard switch  
- 3. Barge rusting dock  
- 4. Flooded pump station  
- 5. Abandoned sugar mill  
- 6. Power substation hum  
+### 5. Industrial & Edge
+1. Oil refinery flare
+2. Rail yard switch
+3. Barge rusting dock
+4. Flooded pump station
+5. Abandoned sugar mill
+6. Power substation hum
 
-6. Sacred Grounds  
- 1. St. Louis Cemetery  
- 2. Spiritual church pew  
- 3. Voodoo altar grove  
- 4. River baptism spot  
- 5. Catholic monastery wall  
- 6. Ancestral shrine tree  
+### 6. Sacred Grounds
+1. St. Louis Cemetery
+2. Spiritual church pew
+3. Voodoo altar grove
+4. River baptism spot
+5. Catholic monastery wall
+6. Ancestral shrine tree
 
 === FOES ===
 
-1. Corrupt Officials  
- 1. Sheriff with ledger  
- 2. Mayor’s fixer  
- 3. Judge on take  
- 4. Police chief racist  
- 5. Councilman with oil  
- 6. Warden selling prisoners  
+### 1. Corrupt Officials
+1. Sheriff with ledger
+2. Mayor’s fixer
+3. Judge on take
+4. Police chief racist
+5. Councilman with oil
+6. Warden selling prisoners
 
-2. Supernatural  
- 1. Restless river spirit  
- 2. Trickster loa  
- 3. Cursed gambler ghost  
- 4. Swamp haint  
- 5. Doll with eyes  
- 6. Possessed preacher  
+### 2. Supernatural
+1. Restless river spirit
+2. Trickster loa
+3. Cursed gambler ghost
+4. Swamp haint
+5. Doll with eyes
+6. Possessed preacher
 
-3. Criminals  
- 1. Cardsharp with knives  
- 2. Drug-running priest  
- 3. Arsonist for hire  
- 4. Loan shark enforcer  
- 5. Blackmailing reporter  
- 6. Kidnapper in mask  
+### 3. Criminals
+1. Cardsharp with knives
+2. Drug-running priest
+3. Arsonist for hire
+4. Loan shark enforcer
+5. Blackmailing reporter
+6. Kidnapper in mask
 
-4. Big Industry  
- 1. Oil exec drone  
- 2. Foreman with baton  
- 3. Lawyer with evictions  
- 4. PR spin doctor  
- 5. Security goon  
- 6. Scientist with lies  
+### 4. Big Industry
+1. Oil exec drone
+2. Foreman with baton
+3. Lawyer with evictions
+4. PR spin doctor
+5. Security goon
+6. Scientist with lies
 
-5. Bigots  
- 1. Klan night rider  
- 2. Segregationist deacon  
- 3. Landlord with rules  
- 4. School board bigot  
- 5. Newspaper race baiter  
- 6. Neighbor with rifle  
+### 5. Bigots
+1. Klan night rider
+2. Segregationist deacon
+3. Landlord with rules
+4. School board bigot
+5. Newspaper race baiter
+6. Neighbor with rifle
 
-6. Personal Demons  
- 1. Drunk twin brother  
- 2. Jealous ex-wife  
- 3. Gambling addiction  
- 4. Secret cowardice  
- 5. Family shame  
- 6. Lost faith  
+### 6. Personal Demons
+1. Drunk twin brother
+2. Jealous ex-wife
+3. Gambling addiction
+4. Secret cowardice
+5. Family shame
+6. Lost faith
 
 === SIDES ===
 
-1. Working Class  
- 1. Longshoremen’s union  
- 2. Fishermen’s co-op  
- 3. Street musicians guild  
- 4. Laundry women network  
- 5. Taxi drivers’ alliance  
- 6. Janitors’ night shift  
+### 1. Working Class
+1. Longshoremen’s union
+2. Fishermen’s co-op
+3. Street musicians guild
+4. Laundry women network
+5. Taxi drivers’ alliance
+6. Janitors’ night shift
 
-2. Spiritual  
- 1. Spiritual church elders  
- 2. Catholic worker priests  
- 3. Voodoo queens council  
- 4. Gospel choir network  
- 5. Rootworkers’ market  
- 6. Saints devotion group  
+### 2. Spiritual
+1. Spiritual church elders
+2. Catholic worker priests
+3. Voodoo queens council
+4. Gospel choir network
+5. Rootworkers’ market
+6. Saints devotion group
 
-3. Underground  
- 1. Numbers runners  
- 2. Smuggler’s river route  
- 3. Bootleggers’ stills  
- 4. Fence’s backroom  
- 5. Speakeasy cellar  
- 6. Card game circuit  
+### 3. Underground
+1. Numbers runners
+2. Smuggler’s river route
+3. Bootleggers’ stills
+4. Fence’s backroom
+5. Speakeasy cellar
+6. Card game circuit
 
-4. Reformers  
- 1. Civil rights cells  
- 2. Environmental activists  
- 3. Tenant union  
- 4. Free clinic nurses  
- 5. Literacy volunteers  
- 6. Anti-corruption journalists  
+### 4. Reformers
+1. Civil rights cells
+2. Environmental activists
+3. Tenant union
+4. Free clinic nurses
+5. Literacy volunteers
+6. Anti-corruption journalists
 
-5. Elites  
- 1. Garden District club  
- 2. Oil exec golf  
- 3. Carnival krewe board  
- 4. Real estate cabal  
- 5. Newspaper ownership  
- 6. University trustees  
+### 5. Elites
+1. Garden District club
+2. Oil exec golf
+3. Carnival krewe board
+4. Real estate cabal
+5. Newspaper ownership
+6. University trustees
 
-6. Youth & Outsiders  
- 1. Jazz apprentice circle  
- 2. Runaway teen network  
- 3. Draft dodger hideout  
- 4. College radical cell  
- 5. Blues pilgrim trail  
- 6. Artist squat commune  
+### 6. Youth & Outsiders
+1. Jazz apprentice circle
+2. Runaway teen network
+3. Draft dodger hideout
+4. College radical cell
+5. Blues pilgrim trail
+6. Artist squat commune
 
 === TWISTS ===
 
-1. Identity  
- 1. Foe is blood kin  
- 2. Hero caused disaster  
- 3. Lover is spy  
- 4. Mentor is villain  
- 5. Stranger is ghost  
- 6. Child is yours  
+### 1. Identity
+1. Foe is blood kin
+2. Hero caused disaster
+3. Lover is spy
+4. Mentor is villain
+5. Stranger is ghost
+6. Child is yours
 
-2. Betrayal  
- 1. Best friend stole  
- 2. Priest sold out  
- 3. Union rep colludes  
- 4. Lover took bribe  
- 5. Sibling framed you  
- 6. Ally is informant  
+### 2. Betrayal
+1. Best friend stole
+2. Priest sold out
+3. Union rep colludes
+4. Lover took bribe
+5. Sibling framed you
+6. Ally is informant
 
-3. Supernatural  
- 1. Loa demanded sacrifice  
- 2. Curse was blessing  
- 3. Ghost wants justice  
- 4. Doll controls mind  
- 5. River claims debt  
- 6. Altar was trap  
+### 3. Supernatural
+1. Loa demanded sacrifice
+2. Curse was blessing
+3. Ghost wants justice
+4. Doll controls mind
+5. River claims debt
+6. Altar was trap
 
-4. Institutional  
- 1. Church laundered money  
- 2. Union boss corrupt  
- 3. Police planted evidence  
- 4. Mayor ordered hit  
- 5. Oil caused illness  
- 6. School hid bodies  
+### 4. Institutional
+1. Church laundered money
+2. Union boss corrupt
+3. Police planted evidence
+4. Mayor ordered hit
+5. Oil caused illness
+6. School hid bodies
 
-5. Romantic  
- 1. Rival is true love  
- 2. Affair destroyed family  
- 3. Love caused death  
- 4. Marriage was lie  
- 5. Secret child revealed  
- 6. Lover is dying  
+### 5. Romantic
+1. Rival is true love
+2. Affair destroyed family
+3. Love caused death
+4. Marriage was lie
+5. Secret child revealed
+6. Lover is dying
 
-6. Fate  
- 1. Hero always destined  
- 2. Prophecy self-fulfilled  
- 3. Disaster was warning  
- 4. Escape was trap  
- 5. Victory brings ruin  
- 6. Choice repeats cycle  
+### 6. Fate
+1. Hero always destined
+2. Prophecy self-fulfilled
+3. Disaster was warning
+4. Escape was trap
+5. Victory brings ruin
+6. Choice repeats cycle
 
 === RIDES ===
 
-1. Public Transit  
- 1. Streetcar #92  
- 2. Ferry with ghosts  
- 3. Bus with flat  
- 4. Cab with secrets  
- 5. Trolley with charm  
- 6. School bus wreck  
+### 1. Public Transit
+1. Streetcar #92
+2. Ferry with ghosts
+3. Bus with flat
+4. Cab with secrets
+5. Trolley with charm
+6. School bus wreck
 
-2. Watercraft  
- 1. Shrimp trawler  
- 2. Pirogue with net  
- 3. Riverboat casino  
- 4. Oil barge  
- 5. Canoe through swamp  
- 6. Abandoned rowboat  
+### 2. Watercraft
+1. Shrimp trawler
+2. Pirogue with net
+3. Riverboat casino
+4. Oil barge
+5. Canoe through swamp
+6. Abandoned rowboat
 
-3. Cars  
- 1. ’57 Chevy ragged  
- 2. Police cruiser dented  
- 3. Taxi with shotgun  
- 4. Hearse with flowers  
- 5. Oil truck rumbling  
- 6. Convertible stolen  
+### 3. Cars
+1. ’57 Chevy ragged
+2. Police cruiser dented
+3. Taxi with shotgun
+4. Hearse with flowers
+5. Oil truck rumbling
+6. Convertible stolen
 
-4. Work Vehicles  
- 1. Tow truck  
- 2. Garbage hauler  
- 3. Ice truck  
- 4. Ambulance siren  
- 5. Fire engine red  
- 6. Utility van  
+### 4. Work Vehicles
+1. Tow truck
+2. Garbage hauler
+3. Ice truck
+4. Ambulance siren
+5. Fire engine red
+6. Utility van
 
-5. Rides of Chance  
- 1. Carnival bumper car  
- 2. Ferris wheel stall  
- 3. Horse-drawn hearse  
- 4. Bicycle with flat  
- 5. Skateboard runaway  
- 6. Stolen motorcycle  
+### 5. Rides of Chance
+1. Carnival bumper car
+2. Ferris wheel stall
+3. Horse-drawn hearse
+4. Bicycle with flat
+5. Skateboard runaway
+6. Stolen motorcycle
 
-6. Symbolic  
- 1. Funeral procession car  
- 2. Wedding limousine  
- 3. Prison transport van  
- 4. News van antenna  
- 5. Parade float broken  
- 6. Hearse with jazz  
+### 6. Symbolic
+1. Funeral procession car
+2. Wedding limousine
+3. Prison transport van
+4. News van antenna
+5. Parade float broken
+6. Hearse with jazz
 
 === POLITICS ===
 
-1. Local Power  
- 1. Machine politics  
- 2. Ward boss favors  
- 3. Sheriff’s iron grip  
- 4. Council backroom deals  
- 5. Mayor’s patronage  
- 6. Police union clout  
+### 1. Local Power
+1. Machine politics
+2. Ward boss favors
+3. Sheriff’s iron grip
+4. Council backroom deals
+5. Mayor’s patronage
+6. Police union clout
 
-2. Race & Rights  
- 1. Segregationist backlash  
- 2. Sit-in arrests  
- 3. Voter suppression  
- 4. Integration riots  
- 5. NAACP underground  
- 6. Freedom Riders  
+### 2. Race & Rights
+1. Segregationist backlash
+2. Sit-in arrests
+3. Voter suppression
+4. Integration riots
+5. NAACP underground
+6. Freedom Riders
 
-3. Labor  
- 1. Dock strike  
- 2. Teacher walkout  
- 3. Garbage strike  
- 4. Union corruption  
- 5. Scab worker danger  
- 6. Picket line violence  
+### 3. Labor
+1. Dock strike
+2. Teacher walkout
+3. Garbage strike
+4. Union corruption
+5. Scab worker danger
+6. Picket line violence
 
-4. Industry Influence  
- 1. Oil bribes  
- 2. Real estate evictions  
- 3. Casino lobbying  
- 4. Shipping magnates  
- 5. Energy deregulation  
- 6. Fishing rights theft  
+### 4. Industry Influence
+1. Oil bribes
+2. Real estate evictions
+3. Casino lobbying
+4. Shipping magnates
+5. Energy deregulation
+6. Fishing rights theft
 
-5. Religious Politics  
- 1. Church voter drives  
- 2. Moral panic crusade  
- 3. Spiritual church raids  
- 4. Voodoo persecution  
- 5. Seminary radicals  
- 6. Diocese cover-ups  
+### 5. Religious Politics
+1. Church voter drives
+2. Moral panic crusade
+3. Spiritual church raids
+4. Voodoo persecution
+5. Seminary radicals
+6. Diocese cover-ups
 
-6. National Shadows  
- 1. FBI COINTELPRO  
- 2. CIA drug rumors  
- 3. Draft resistance  
- 4. J. Edgar files  
- 5. Klan political ties  
- 6. Nixon’s Southern Strategy  
+### 6. National Shadows
+1. FBI COINTELPRO
+2. CIA drug rumors
+3. Draft resistance
+4. J. Edgar files
+5. Klan political ties
+6. Nixon’s Southern Strategy
 
 === VIBES ===
 
-1. Humid Melancholy  
- 1. Rain on tin  
- 2. Trumpet through fog  
- 3. Empty porch swing  
- 4. Faded carnival poster  
- 5. Wet newspaper pile  
- 6. Dripping gutter  
+### 1. Humid Melancholy
+1. Rain on tin
+2. Trumpet through fog
+3. Empty porch swing
+4. Faded carnival poster
+5. Wet newspaper pile
+6. Dripping gutter
 
-2. Raucous Joy  
- 1. Second line drums  
- 2. Barroom piano  
- 3. Crawfish boil laughter  
- 4. Mardi Gras beads  
- 5. Gospel shout  
- 6. Street dance  
+### 2. Raucous Joy
+1. Second line drums
+2. Barroom piano
+3. Crawfish boil laughter
+4. Mardi Gras beads
+5. Gospel shout
+6. Street dance
 
-3. Sinister Decay  
- 1. Peeling paint mansion  
- 2. Rats in alley  
- 3. Mold on walls  
- 4. Broken streetlight  
- 5. Blood in gutter  
- 6. Abandoned asylum  
+### 3. Sinister Decay
+1. Peeling paint mansion
+2. Rats in alley
+3. Mold on walls
+4. Broken streetlight
+5. Blood in gutter
+6. Abandoned asylum
 
-4. Sacred Mystery  
- 1. Candle in dark  
- 2. Whispered prayer  
- 3. Altar smoke curl  
- 4. River baptism  
- 5. Loa possession  
- 6. Saint’s feast  
+### 4. Sacred Mystery
+1. Candle in dark
+2. Whispered prayer
+3. Altar smoke curl
+4. River baptism
+5. Loa possession
+6. Saint’s feast
 
-5. Tense Oppression  
- 1. Cop car idling  
- 2. Cross burning  
- 3. Eviction notice  
- 4. Whispers in diner  
- 5. Locked church door  
- 6. Surveillance van  
+### 5. Tense Oppression
+1. Cop car idling
+2. Cross burning
+3. Eviction notice
+4. Whispers in diner
+5. Locked church door
+6. Surveillance van
 
-6. Resilient Hope  
- 1. Community garden  
- 2. Youth jazz band  
- 3. Church food line  
- 4. Protest sign painted  
- 5. Rebuilt porch  
- 6. Shared bottle toast  
+### 6. Resilient Hope
+1. Community garden
+2. Youth jazz band
+3. Church food line
+4. Protest sign painted
+5. Rebuilt porch
+6. Shared bottle toast
 
 === EVENTS ===
 
-1. Disasters  
- 1. Hurricane floods Quarter  
- 2. Oil spill kills bayou  
- 3. Fire burns block  
- 4. Levee breach  
- 5. Power grid fails  
- 6. Barge collision  
+### 1. Disasters
+1. Hurricane floods Quarter
+2. Oil spill kills bayou
+3. Fire burns block
+4. Levee breach
+5. Power grid fails
+6. Barge collision
 
-2. Celebrations  
- 1. Jazz Fest jam  
- 2. Mardi Gras riot  
- 3. Second line parade  
- 4. Crawfish boil  
- 5. Gospel competition  
- 6. Wedding with brass  
+### 2. Celebrations
+1. Jazz Fest jam
+2. Mardi Gras riot
+3. Second line parade
+4. Crawfish boil
+5. Gospel competition
+6. Wedding with brass
 
-3. Crimes  
- 1. Robbery at juke  
- 2. Body in canal  
- 3. Arson at church  
- 4. Kidnapping on streetcar  
- 5. Poison at dinner  
- 6. Voodoo theft  
+### 3. Crimes
+1. Robbery at juke
+2. Body in canal
+3. Arson at church
+4. Kidnapping on streetcar
+5. Poison at dinner
+6. Voodoo theft
 
-4. Protests  
- 1. Sit-in at diner  
- 2. March on City Hall  
- 3. Dock strike blockade  
- 4. Church occupation  
- 5. Student boycott  
- 6. Funeral protest  
+### 4. Protests
+1. Sit-in at diner
+2. March on City Hall
+3. Dock strike blockade
+4. Church occupation
+5. Student boycott
+6. Funeral protest
 
-5. Mysteries  
- 1. Ghost on ferry  
- 2. Cursed piano  
- 3. Disappearing musician  
- 4. Haunted house  
- 5. River oracle vision  
- 6. Missing ledger  
+### 5. Mysteries
+1. Ghost on ferry
+2. Cursed piano
+3. Disappearing musician
+4. Haunted house
+5. River oracle vision
+6. Missing ledger
 
-6. Personal Milestones  
- 1. First jazz gig  
- 2. Baptism in bayou  
- 3. Prison release  
- 4. Inheritance revealed  
- 5. Love confession  
- 6. Deathbed reconciliation  
+### 6. Personal Milestones
+1. First jazz gig
+2. Baptism in bayou
+3. Prison release
+4. Inheritance revealed
+5. Love confession
+6. Deathbed reconciliation
 
 === PLOT TEMPLATE ===
 
-1. SEEDING THE STORM  
- 1. [HERO] inherits [THING] from [FOE] at [PLACE]  
- 2. [HERO] witnesses [EVENT] involving [FOE] at [PLACE]  
- 3. [HERO] is hired by [SIDE] to find [THING] at [PLACE]  
- 4. [HERO]’s [TIE] is threatened by [FOE] at [PLACE]  
- 5. [HERO] seeks [NEED] from [ROLE] at [PLACE]  
- 6. [HERO] uncovers [THING] hidden by [FOE] at [PLACE]  
+### 1. SEEDING THE STORM
+1. [HERO] inherits [THING] from [FOE] at [PLACE]
+2. [HERO] witnesses [EVENT] involving [FOE] at [PLACE]
+3. [HERO] is hired by [SIDE] to find [THING] at [PLACE]
+4. [HERO]’s [TIE] is threatened by [FOE] at [PLACE]
+5. [HERO] seeks [NEED] from [ROLE] at [PLACE]
+6. [HERO] uncovers [THING] hidden by [FOE] at [PLACE]
 
-2. CROSSING THE THRESHOLD  
- 1. [HERO] steals [THING] from [FOE] at [PLACE]  
- 2. [HERO] joins [SIDE] after [EVENT] at [PLACE]  
- 3. [HERO] is framed by [FOE] during [EVENT] at [PLACE]  
- 4. [HERO]’s [ROLE] is exposed at [PLACE] by [FOE]  
- 5. [HERO] betrays [TIE] to protect [THING] at [PLACE]  
- 6. [HERO] receives warning from [ROLE] at [PLACE]  
+### 2. CROSSING THE THRESHOLD
+1. [HERO] steals [THING] from [FOE] at [PLACE]
+2. [HERO] joins [SIDE] after [EVENT] at [PLACE]
+3. [HERO] is framed by [FOE] during [EVENT] at [PLACE]
+4. [HERO]’s [ROLE] is exposed at [PLACE] by [FOE]
+5. [HERO] betrays [TIE] to protect [THING] at [PLACE]
+6. [HERO] receives warning from [ROLE] at [PLACE]
 
-3. DEEP IN THE BAYOU  
- 1. [HERO] loses [THING] to [FOE] during [EVENT] at [PLACE]  
- 2. [HERO]’s ally is killed by [FOE] at [PLACE]  
- 3. [HERO] discovers [TWIST] about [TIE] at [PLACE]  
- 4. [HERO] undergoes ritual with [ROLE] at [PLACE]  
- 5. [HERO] allies with rival [SIDE] at [PLACE]  
- 6. [HERO]’s past crime surfaces at [PLACE]  
+### 3. DEEP IN THE BAYOU
+1. [HERO] loses [THING] to [FOE] during [EVENT] at [PLACE]
+2. [HERO]’s ally is killed by [FOE] at [PLACE]
+3. [HERO] discovers [TWIST] about [TIE] at [PLACE]
+4. [HERO] undergoes ritual with [ROLE] at [PLACE]
+5. [HERO] allies with rival [SIDE] at [PLACE]
+6. [HERO]’s past crime surfaces at [PLACE]
 
-4. POINT OF NO RETURN  
- 1. [HERO] sacrifices [TIE] to stop [FOE] at [PLACE]  
- 2. [HERO] destroys [THING] to break curse at [PLACE]  
- 3. [HERO] publicly accuses [FOE] during [EVENT] at [PLACE]  
- 4. [HERO] is possessed by spirit at [PLACE]  
- 5. [HERO]’s [NEED] becomes obsession at [PLACE]  
- 6. [HERO] betrays [SIDE] for [THING] at [PLACE]  
+### 4. POINT OF NO RETURN
+1. [HERO] sacrifices [TIE] to stop [FOE] at [PLACE]
+2. [HERO] destroys [THING] to break curse at [PLACE]
+3. [HERO] publicly accuses [FOE] during [EVENT] at [PLACE]
+4. [HERO] is possessed by spirit at [PLACE]
+5. [HERO]’s [NEED] becomes obsession at [PLACE]
+6. [HERO] betrays [SIDE] for [THING] at [PLACE]
 
-5. RECKONING  
- 1. [HERO] confronts [FOE] with truth at [PLACE]  
- 2. [HERO] redeems self by saving [TIE] at [PLACE]  
- 3. [HERO] is hunted by [SIDE] after [EVENT] at [PLACE]  
- 4. [HERO]’s secret revealed at [PLACE] by [ROLE]  
- 5. [HERO] chooses [NEED] over love at [PLACE]  
- 6. [HERO] triggers disaster to stop [FOE] at [PLACE]  
+### 5. RECKONING
+1. [HERO] confronts [FOE] with truth at [PLACE]
+2. [HERO] redeems self by saving [TIE] at [PLACE]
+3. [HERO] is hunted by [SIDE] after [EVENT] at [PLACE]
+4. [HERO]’s secret revealed at [PLACE] by [ROLE]
+5. [HERO] chooses [NEED] over love at [PLACE]
+6. [HERO] triggers disaster to stop [FOE] at [PLACE]
 
-6. AFTERMATH IN THE RAIN  
- 1. [HERO] vanishes with [THING] into [PLACE]  
- 2. [HERO] is mourned but remembered at [PLACE]  
- 3. [HERO] rebuilds life with new [TIE] at [PLACE]  
- 4. [HERO] becomes cautionary tale at [PLACE]  
- 5. [HERO]’s choice changes [SIDE] forever at [PLACE]  
- 6. [HERO] leaves city on [RIDE] from [PLACE]  
+### 6. AFTERMATH IN THE RAIN
+1. [HERO] vanishes with [THING] into [PLACE]
+2. [HERO] is mourned but remembered at [PLACE]
+3. [HERO] rebuilds life with new [TIE] at [PLACE]
+4. [HERO] becomes cautionary tale at [PLACE]
+5. [HERO]’s choice changes [SIDE] forever at [PLACE]
+6. [HERO] leaves city on [RIDE] from [PLACE]
 
 
 

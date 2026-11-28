@@ -5,7 +5,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 
 ===== Roles =====
 
-## 1. The Divine
+### 1. The Divine
 1. Devout Cleric - A faithful servant of God with healing powers and spiritual authority
 2. Mystic Hermit - A heretical or orthodox holy person living in the wilderness with prophetic visions
 3. Inquisitor - A zealous hunter of heretics and witches, armed with both sword and scripture
@@ -13,7 +13,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Anti-Pope Follower - Devoted to a rival claimant to the papal throne during schism
 6. Crusading Monk - A warrior of God combining martial prowess with religious fervor
 
-## 2. The Secular
+### 2. The Secular
 1. Noble Knight - A mounted warrior bound by chivalric codes and feudal oaths
 2. Cunning Diplomat - A master of political intrigue, marriage alliances, and statecraft
 3. Ambitious Merchant - A trader dealing in spices, secrets, and the fates of nations
@@ -21,7 +21,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Court Minstrel - A performer who spreads news, rumors, and influences public opinion
 6. Castle Steward - An administrator managing lands, taxes, and the machinery of power
 
-## 3. The Profane
+### 3. The Profane
 1. Shadow Assassin - A killer for hire who serves political masters and dark patrons
 2. Wily Spy - A double-agent weaving through courts, monasteries, and brothels
 3. Notorious Bandit - A highway robber who may be Robin Hood or pure villain
@@ -29,7 +29,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Corsair Captain - A pirate sailing under letters of marque or for pure plunder
 6. Fence & Smuggler - A dealer in stolen goods and forbidden contraband
 
-## 4. The Learned
+### 4. The Learned
 1. Renaissance Genius - An inventor, artist, or scientist like Da Vinci pushing human knowledge
 2. Scholastic Theologian - A university scholar debating the nature of God and man
 3. Alchemist - A proto-scientist seeking to transmute metals and unlock nature's secrets
@@ -37,7 +37,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Master Engineer - A builder of fortifications, siege engines, and mechanical marvels
 6. Scribe & Chronicler - A keeper of records, laws, and the true histories of the age
 
-## 5. The Cursed
+### 5. The Cursed
 1. Accused Witch - Either truly gifted with dark powers or falsely accused by enemies
 2. Leprous Outcast - A diseased individual shunned by society but perhaps wise from suffering
 3. Beguined Heretic - A lay religious person accused of unorthodox beliefs and practices
@@ -45,7 +45,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Excommunicated Heretic - Cast out from the Church and hunted by the faithful
 6. Doomed Lover - Cursed by passion or forbidden romance that drives their actions
 
-## 6. The Wild
+### 6. The Wild
 1. Free Company Mercenary - A professional soldier serving the highest bidder
 2. Peasant Revolutionary - A commoner risen up against nobility and Church authority
 3. Fool & Jester - A court entertainer who speaks truth through jest and riddles
@@ -55,7 +55,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 
 ===== Ties =====
 
-## 1. Sacred Bonds
+### 1. Sacred Bonds
 1. Oath of Fealty – Sworn loyalty to a lord, bishop, or Pope, binding honor and soul
 2. Vow of Chastity – A sacred promise to renounce love, often broken with devastating consequence
 3. Pilgrimage Pact – Two travelers bound by a shared vow to reach a holy site, no matter the cost
@@ -63,7 +63,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Miracle Witness – One person saw a divine sign others deny; their testimony could ignite faith or heresy
 6. Relic Keeper – A guardian entrusted with a holy artifact, now hunted by Church and heretics alike
 
-## 2. Political Bonds
+### 2. Political Bonds
 1. Marriage Alliance – A union forged to seal a treaty, now a prison of duty and hidden resentment
 2. Patron & Protégé – A powerful noble sponsors a rising star… but expects absolute loyalty in return
 3. Double Agent – Serves two masters, each unaware the other exists—until one finds out
@@ -71,7 +71,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Spymaster’s Pawn – A lowly clerk who unknowingly carries a secret that could topple a kingdom
 6. Exiled Ambassador – Once a trusted envoy, now a traitor in the eyes of their own court
 
-## 3. Familial Bonds
+### 3. Familial Bonds
 1. Illegitimate Child – The secret offspring of a cardinal, duke, or pope—loved, feared, or silenced
 2. Siblings in Opposition – One joins the Church, the other leads a rebellion; their last meeting ended in blood
 3. Parental Curse – A mother’s dying curse haunts her child, manifesting as misfortune or madness
@@ -79,7 +79,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Witch’s Daughter – The child of an accused witch is shunned… but inherited her powers
 6. Orphaned Heir – The last surviving scion of a fallen house, raised in secret by monks or outlaws
 
-## 4. Romantic Bonds
+### 4. Romantic Bonds
 1. Forbidden Love – A noble and a commoner, a priest and a nun, a heretic and a devout—love defies dogma
 2. Love Letter Gambit – A romantic note was intercepted and used to frame one for treason
 3. Mistress of Power – The king’s lover holds more influence than his queen—and knows too much
@@ -87,7 +87,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Love as Weapon – Seduction used to steal secrets, weaken enemies, or trigger a scandal
 6. Last Kiss Before the Pyre – One lover was burned for heresy; the other still visits the ashes every night
 
-## 5. Professional Bonds
+### 5. Professional Bonds
 1. Master & Apprentice – The old artist teaches the young genius… but fears being surpassed
 2. Mercenary Oath-Brothers – Soldiers who survived a massacre together; their bond is thicker than blood
 3. Printer & Censor – One prints forbidden texts; the other is paid to find them—yet they share a secret library
@@ -95,7 +95,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Thief & Fence – A pickpocket and a fence trust each other—but only because they’ve both killed for each other
 6. Composer & Patron – The musician writes symphonies to please a cardinal… who demands the music contain hidden codes
 
-## 6. Cursed Bonds
+### 6. Cursed Bonds
 1. Shared Plague – Two people were infected by the same cursed relic; their pain mirrors each other’s
 2. Blood Pact – A ritual binding two souls together—when one dies, the other suffers
 3. Haunted by the Same Ghost – Two strangers both see the same specter, whispering the same secret
@@ -105,7 +105,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 
 ===== Needs =====
 
-## 1. Sacred Pursuits  
+### 1. Sacred Pursuits  
 1. Purge Heresy – Root out false doctrine with fire, steel, or scripture  
 2. Find a Lost Relic – Recover a holy artifact stolen during war or hidden by heretics  
 3. Ascend to Sainthood – Perform miracles, endure trials, and earn divine recognition  
@@ -113,7 +113,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Unite Christendom – End the schism, reconcile Pope and Anti-Pope, or heal fractured sects  
 6. Protect the Innocent – Shield peasants, pilgrims, or orphans from war, plague, or persecution  
 
-## 2. Secular Ambitions  
+### 2. Secular Ambitions  
 1. Claim a Throne – Seize or legitimize a right to rule through blood, marriage, or coup  
 2. Build a Dynasty – Secure heirs, forge alliances, and ensure your name endures for centuries  
 3. Amass a Fortune – Accumulate wealth through trade, plunder, or courtly favor  
@@ -121,7 +121,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Reclaim Stolen Lands – Take back ancestral estates seized in war or political betrayal  
 6. Balance Power – Prevent any one ruler, pope, or faction from dominating Europe  
 
-## 3. Profane Cravings  
+### 3. Profane Cravings  
 1. Avenge a Betrayal – Hunt down the lover, friend, or patron who destroyed your life  
 2. Own a Forbidden Secret – Control knowledge so dangerous it could unseat popes or kings  
 3. Escape the Past – Flee a crime, curse, or identity that threatens to consume you  
@@ -129,7 +129,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Master the Art of Deceit – Become so skilled in lies you can’t be caught—even by yourself  
 6. Rule from the Shadows – Pull strings behind thrones, churches, and rebellions without ever stepping into the light  
 
-## 4. Intellectual Quests  
+### 4. Intellectual Quests  
 1. Unlock the Book of Nature – Decode the universe through science, alchemy, or divine geometry  
 2. Preserve Forbidden Knowledge – Save heretical texts, pagan lore, or ancient wisdom from the pyre  
 3. Invent the Impossible – Build a flying machine, a perpetual motion device, or a weapon of legend  
@@ -137,7 +137,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Prove the Earth Moves – Challenge dogma with observation, risking excommunication or worse  
 6. Speak Every Language – Bridge cultures, secrets, and truths through mastery of tongues  
 
-## 5. Cursed Burdens  
+### 5. Cursed Burdens  
 1. Break a Blood Curse – End a family hex tied to a witch’s death or a pact made in desperation  
 2. Atone for an Unforgivable Sin – Seek redemption for betrayal, murder, or sacrilege—though none offer it  
 3. Silence the Voices – The saints or demons whisper in your mind; you must obey or go mad  
@@ -145,7 +145,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. Die with Dignity – Facing plague, exile, or torture, you seek to meet your end with honor  
 6. Free a Tormented Soul – A ghost, a possessed child, or a damned lover needs your help to find peace  
 
-## 6. Revolutionary Dreams  
+### 6. Revolutionary Dreams  
 1. Overthrow the Hierarchy – Dismantle the Church, the nobility, or the old order entirely  
 2. Give Voice to the Voiceless – Champion peasants, women, Jews, or heretics denied their rights  
 3. Create a Utopia – Found a city, commune, or sect based on radical faith, reason, or love  
@@ -155,7 +155,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 
 ===== Things =====
 
-## 1. Sacred Relics  
+### 1. Sacred Relics  
 1. The Blood-Stained Chalice – Said to hold the last wine of Christ; drinks it and you see the Last Supper… or hear Judas whisper  
 2. The Pope’s Lost Ring – A signet of the true pontiff, hidden during the Great Schism—wield it and commands obedience from half the Church  
 3. The Weeping Madonna – A statue that sheds real tears when near heresy; some say she’s alive  
@@ -163,7 +163,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. The Pilgrim’s Staff of St. Lazarus – Can heal plague sores… but each cure costs the user a memory  
 6. The Bone of the Child Martyr – Taken from a slain Crusader child; holds the collective grief of a thousand lost innocents  
 
-## 2. Secular Treasures  
+### 2. Secular Treasures  
 1. The Golden Compass of Da Vinci – Points not north, but toward the truth—and it grows hotter the closer you get to a lie  
 2. The Borgia Cipher Codex – Contains the names of every noble blackmailed by the family… and the poison recipes used to silence them  
 3. The Duchess’s Mirror – Shows not your reflection, but the person you were meant to become… and the one you betrayed to get here  
@@ -171,7 +171,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. The Clockwork Dove – A mechanical bird that flies to the location of any hidden letter written in blood  
 6. The Crown of the Forgotten King – A rusted iron circlet; whoever wears it is instantly recognized as ruler… by everyone except themselves  
 
-## 3. Profane Artifacts  
+### 3. Profane Artifacts  
 1. The Poisoned Rosary – Each bead contains a different toxin; the user must pray to choose which to use  
 2. The Witch’s Locket – Holds a lock of hair from the last person the wearer killed; it whispers their final words  
 3. The Confessional Knife – A blade that only cuts when used to silence a secret—leaves no wound, only silence in the soul  
@@ -179,7 +179,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. The Doppelgänger Doll – A wax figure that slowly takes on the appearance of whoever holds it for seven nights  
 6. The Black Mass Candle – Lit only in blasphemy; its smoke reveals the true nature of anyone who inhales it  
 
-## 4. Tools of the Learned  
+### 4. Tools of the Learned  
 1. The Anatomist’s Scalpel – Carved from the rib of a heretic; lets you see the soul’s shape beneath the flesh  
 2. The Alchemist’s Third Eye – A glass orb that shows the hidden composition of all things… but blurs your own vision  
 3. The Manuscript of Lost Languages – A book with blank pages; it writes back in the language you most fear to speak  
@@ -187,7 +187,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. The Fire-Proof Quill – Writes in flame; its ink cannot be erased, only read by those who have sinned  
 6. The Mirror of Perspective – Shows the world as others see it—not as it is; useful for diplomacy… or madness  
 
-## 5. Weapons of War and Will  
+### 5. Weapons of War and Will  
 1. Martin Luther’s Hammer – Not for nails—this one smashes indulgences. When swung, it turns doctrine into dust  
 2. The Pope’s Cane of Excommunication – Touch a man with it and his name is erased from Church records… and his soul from heaven’s ledger  
 3. The Inquisitor’s Tongue – A metal forked instrument that, when pressed to a liar’s throat, forces them to speak only the truth  
@@ -195,7 +195,7 @@ A Roleplaying Game about a Mixed up Renaissance, Reformation and Inquisitions, E
 5. The Knight’s Shield of the Crusade – Forged from the gates of Jerusalem; deflects arrows, but only if the bearer believes in their cause  
 6. The Assassin’s Hymnal – A book of psalms… each page is a poison-laced blade. Sing the wrong verse, and you die singing  
 
-## 6. Strange & Haunted Things  
+### 6. Strange & Haunted Things  
 1. The Child’s Red Shoes – Worn by a lost Crusader boy; they walk on their own when left alone at midnight  
 2. The Dying Artist’s Palette – Mixes colors that appear only to the viewer’s deepest regret  
 3. The Pope’s Empty Throne – A gilded chair that hums when sat upon… and whispers the name of the next Pontiff  

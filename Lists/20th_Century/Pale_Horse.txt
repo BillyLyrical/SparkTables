@@ -4,8 +4,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Roles =====
 
-1. The Militia-Men
-
+### 1. The Militia-Men
 1. Disgraced Green Beret
 2. Desert Survivalist Sniper
 3. Weekend Clandestine Operator
@@ -13,8 +12,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Sovereign Citizen Litigator
 6. Tactical Radio Ham
 
-2. The Hucksters
-
+### 2. The Hucksters
 1. Self-Published Truth Peddler
 2. Supplement Powder Salesman
 3. Charismatic Revivalist Preacher
@@ -22,8 +20,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Renegade Infomercial Producer
 6. Traveling "New Age" Guru
 
-3. The Seekers
-
+### 3. The Seekers
 1. Amateur Ufologist Investigator
 2. Charles Fort Scrapbooker
 3. Esoteric Library Thief
@@ -31,8 +28,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Syncretic Myth Analyst
 6. Forbidden Signal Hunter
 
-4. The Bureaucrats
-
+### 4. The Bureaucrats
 1. Deep State Archivist
 2. Men-In-Black Enforcer
 3. Paper-Pushing MK-Ultra Remnant
@@ -40,8 +36,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Shadow Government Auditor
 6. Sanitised Press Liaison
 
-5. The Technicals
-
+### 5. The Technicals
 1. Shortwave Antenna Rigger
 2. Analog Cryptography Tinkerer
 3. Cold War Engineer
@@ -49,8 +44,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Surveillance Device Installer
 6. Pirate Broadcast Technician
 
-6. The Drifters
-
+### 6. The Drifters
 1. Dust-Bowl Prophet
 2. Dispossessed Rail Rider
 3. Burned-Out Intelligence Asset
@@ -60,8 +54,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Ties =====
 
-1. Parapolitical Blood
-
+### 1. Parapolitical Blood
 1. Secret Society Brother
 2. Blood-Oath Militia Partner
 3. Disowned Traitorous Kin
@@ -69,8 +62,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Shadow Government Informant
 6. Shared Bunker Tenant
 
-2. The Grift
-
+### 2. The Grift
 1. Former Marks
 2. Business Partner Rival
 3. Pyramid Scheme Downline
@@ -78,8 +70,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Forged Credentials Supplier
 6. Defaulted Debt Holder
 
-3. High Strangeness
-
+### 3. High Strangeness
 1. Shared Abduction Experience
 2. Telepathic "Twin" Connection
 3. Observed Same UFO
@@ -87,8 +78,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Recurring Dream Stranger
 6. Time-Slip Survivor
 
-4. Institutional Scars
-
+### 4. Institutional Scars
 1. Same Asylum Ward
 2. Investigating Officer's Target
 3. Court-Ordered Parole Officer
@@ -96,8 +86,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Discharged Unit Comrade
 6. Paper-Trail Identity Thief
 
-5. Local Friction
-
+### 5. Local Friction
 1. Backyard Fence Enemy
 2. Local Sheriff's Nephew
 3. Former High-School Sweetheart
@@ -105,8 +94,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Rival Scavenging Lead
 6. Disgraced Town Mayor
 
-6. Esoteric Americana
-
+### 6. Esoteric Americana
 1. Traveling Carnival Troupe
 2. Gospel Choir Member
 3. Secret Radio Listener
@@ -116,8 +104,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Needs =====
 
-1. The Survivalist
-
+### 1. The Survivalist
 1. Stockpile Winter Rations
 2. Secure Hard Currency
 3. Fortify Remote Compound
@@ -125,8 +112,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Obtain Gas Masks
 6. Cache Untraceable Weapons
 
-2. The Zealot
-
+### 2. The Zealot
 1. Expose High-Level Treason
 2. Convert Local Sceptics
 3. Broadcast Forbidden Truths
@@ -134,8 +120,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Purge Enemy Infiltrators
 6. Fulfill End-Times Prophecy
 
-3. The Grifter
-
+### 3. The Grifter
 1. Launch New Scam
 2. Fleece Wealthy Seekers
 3. Secure Political Influence
@@ -143,8 +128,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Corner Supplement Market
 6. Establish Tax-Exempt Cult
 
-4. The Investigator
-
+### 4. The Investigator
 1. Solve 1947 Incident
 2. Infiltrate Secret Meeting
 3. Catalog Strange Artifacts
@@ -152,8 +136,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Map Subterranean Tunnels
 6. Decode Encrypted Signal
 
-5. The Fugitive
-
+### 5. The Fugitive
 1. Avoid Satellite Surveillance
 2. Shed Current Identity
 3. Outrun Federal Agents
@@ -161,8 +144,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Recover Stolen Files
 6. Silence Potential Snitches
 
-6. The Romantic
-
+### 6. The Romantic
 1. Find Missing Abductee
 2. Restore Small-Town Peace
 3. Protect Simple Life
@@ -172,8 +154,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Things =====
 
-1. Heavy Ordnance
-
+### 1. Heavy Ordnance
 1. Chrome-Plated Service Revolver
 2. Bolt-Action Survival Rifle
 3. Serrated Trench Knife
@@ -181,8 +162,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Illegal Silencer Prototype
 6. Sawed-Off Double Barrel
 
-2. Signal Gear
-
+### 2. Signal Gear
 1. Vacuum-Tube Shortwave Radio
 2. Encrypted Teletype Machine
 3. Parabolic Listening Dish
@@ -190,8 +170,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Portable Signal Jammer
 6. Modified Television Antenna
 
-3. Forbidden Documents
-
+### 3. Forbidden Documents
 1. Redacted Autopsy Photos
 2. Blue-Bound Ledger Book
 3. Stolen Flight Manifests
@@ -199,8 +178,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Microfilm Intelligence Cache
 6. Map To Sub-Basements
 
-4. Esoteric Artifacts
-
+### 4. Esoteric Artifacts
 1. Pulsing Meteorite Fragment
 2. Polished Monolith Shard
 3. Ancient Copper Cylinder
@@ -208,8 +186,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Glowing Glass Vials
 6. Strange Metallic Implant
 
-5. Frontier Gear
-
+### 5. Frontier Gear
 1. Heavy Canvas Rucksack
 2. Ten-Gallon Water Drum
 3. Kerosene Pressure Lantern
@@ -217,8 +194,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Rugged Leather Boots
 6. Military Issue Respirator
 
-6. Americana Relics
-
+### 6. Americana Relics
 1. Cracked Bakelite Compass
 2. Autographed Baseball Bat
 3. Antique Silver Dollar
@@ -228,8 +204,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Places =====
 
-1. Fortified Perimeters
-
+### 1. Fortified Perimeters
 1. Desert Cinderblock Compound
 2. Remodelled Missile Silo
 3. Barbed-Wire Junk Yard
@@ -237,8 +212,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Mountain Lookout Tower
 6. Rural Survivalist Farm
 
-2. Urban Shadows
-
+### 2. Urban Shadows
 1. Disused Print Shop
 2. Rented Self-Storage Unit
 3. Boarded-Up Cinema
@@ -246,8 +220,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Suburban Basement Workshop
 6. Condemned Tenement Flat
 
-3. Waystations
-
+### 3. Waystations
 1. Neon-Lit Roadside Diner
 2. Dusty Greyhound Station
 3. Dilapidated Motor Court
@@ -255,8 +228,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Abandoned Railway Siding
 6. Gravel Truck Stop
 
-4. The Institutional
-
+### 4. The Institutional
 1. Redacted Government Warehouse
 2. Low-Security County Jail
 3. Private Psychiatric Clinic
@@ -264,8 +236,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Sanitised Research Lab
 6. Decommissioned Airbase Hangar
 
-5. High Strangeness Sites
-
+### 5. High Strangeness Sites
 1. Isolated Meteor Crater
 2. Desert Salt Flat
 3. Crop Circle Meadow
@@ -273,8 +244,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Ghost Town Ruins
 6. High-Voltage Transformer Farm
 
-6. Community Hubs
-
+### 6. Community Hubs
 1. Independent Radio Station
 2. Small-Town Revival Tent
 3. VFW Meeting Hall
@@ -284,8 +254,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Foes =====
 
-1. Federal Enforcers
-
+### 1. Federal Enforcers
 1. Aviator-Clad Treasury Agent
 2. Tactical SWAT Breacher
 3. Plainclothes Bureau Tail
@@ -293,8 +262,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Riot-Shielded State Trooper
 6. Fingerprint Lab Analyst
 
-2. Shadow Operatives
-
+### 2. Shadow Operatives
 1. Silenced Corporate Assassin
 2. Black-Suit Security Guard
 3. Deniable Mercenary Contractor
@@ -302,8 +270,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. High-Altitude Drone Pilot
 6. Professional Wiretap Specialist
 
-3. Local Antagonists
-
+### 3. Local Antagonists
 1. Corruption-Slicked County Sheriff
 2. Territorial Backyard Brawler
 3. Hostile Small-Town Deputy
@@ -311,8 +278,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Angry Displaced Farmer
 6. Paid Union Thug
 
-4. Fringe Militants
-
+### 4. Fringe Militants
 1. Radicalised Doomsday Disciple
 2. Camouflaged Bush Sniper
 3. Explosives-Laden Sentry
@@ -320,8 +286,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Masked Sabotage Expert
 6. Armed Compound Guard
 
-5. Technical Threats
-
+### 5. Technical Threats
 1. Signal-Intercept Van Driver
 2. Corporate Data Scraper
 3. Remote Surveillance Hacker
@@ -329,8 +294,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Electronic Scrambler Technician
 6. Industrial Drone Operator
 
-6. The Desperate
-
+### 6. The Desperate
 1. Debt-Ridden Bounty Hunter
 2. Burned-Out Police Informant
 3. Starving Drifter Thief
@@ -340,8 +304,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Sides =====
 
-1. The Militia Blocks
-
+### 1. The Militia Blocks
 1. Constitutional Liberty Front
 2. High-Desert Survivalist Union
 3. Silent Majority Watchmen
@@ -349,8 +312,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Armed Homestead Alliance
 6. Second Amendment Guard
 
-2. The Deep State
-
+### 2. The Deep State
 1. Majestic Continuity Group
 2. Sanitised Information Bureau
 3. Federal Executive Council
@@ -358,8 +320,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Shadow Cabinet Directorate
 6. Black-Budget Research Unit
 
-3. The Truth Networks
-
+### 3. The Truth Networks
 1. Shortwave Gospel Syndicate
 2. Forbidden Archive Collective
 3. Midnight Broadcast Society
@@ -367,8 +328,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Patriot News Network
 6. Underworld Leaflet Printers
 
-4. The Corporate Cartels
-
+### 4. The Corporate Cartels
 1. Aerospace Defense Lobby
 2. Agri-Business Seed Trust
 3. Industrial Chemical Syndicate
@@ -376,8 +336,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Pharmaceutical Patent Guard
 6. Satellite Communications Monopoly
 
-5. The Esoteric Orders
-
+### 5. The Esoteric Orders
 1. Grand Lodge Traditionalists
 2. Syncretic Star Cult
 3. Hidden Hand Brotherhood
@@ -385,8 +344,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Prophetic Revelation Temple
 6. Ancient Mystery School
 
-6. The Displaced Nations
-
+### 6. The Displaced Nations
 1. Dust-Bowl Refugee Caravan
 2. Migrant Labor Camps
 3. Dispossessed Rail Families
@@ -396,8 +354,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Secrets =====
 
-1. The Infiltration
-
+### 1. The Infiltration
 1. Neighbors Are Synthetic Replacements
 2. Governor Is Mind Controlled
 3. Local Police Replaced Overnight
@@ -405,8 +362,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. School Teaching Secret Language
 6. Clergy Delivering Coded Commands
 
-2. The Grand Architecture
-
+### 2. The Grand Architecture
 1. Interstate Highways Form Sigils
 2. New Dam Floods Evidence
 3. City Layout Focuses Energy
@@ -414,8 +370,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Telephone Lines Recording Everything
 6. Streetlights Tracking Movement Patterns
 
-3. The Extraterrestrial
-
+### 3. The Extraterrestrial
 1. Cattle Mutilations Mask Harvesting
 2. UFO Crash In Orchard
 3. Meteorite Contains Bio-Weapon
@@ -423,8 +378,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Alien DNA In Vaccines
 6. Crop Circles Are Blueprints
 
-4. The Hidden History
-
+### 4. The Hidden History
 1. Foundered Civilisation Under Desert
 2. 1947 Incident Never Ended
 3. Famous Assassination Was Faked
@@ -432,8 +386,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Redacted Bible Chapters Found
 6. Forbidden Tech From 1800s
 
-5. The Bureaucratic Nightmare
-
+### 5. The Bureaucratic Nightmare
 1. Social Security Numbers Categorise
 2. Taxes Fund Secret Spacefleet
 3. Census Used For Internment
@@ -441,8 +394,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Water Supply Being Drugged
 6. Currency Contains Tracking Thread
 
-6. The Apocalypse Clock
-
+### 6. The Apocalypse Clock
 1. Incoming Planetoid Is Steerable
 2. Prophecy Predicts Specific Date
 3. Sun Is Slowly Dying
@@ -452,8 +404,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Twists =====
 
-1. Identity Reversals
-
+### 1. Identity Reversals
 1. Protagonist Is Sleeper Agent
 2. Target Is Actually Innocent
 3. Ally Works For Bureau
@@ -461,8 +412,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Leader Is Holographic Projection
 6. Victim Orchestrated Own Kidnapping
 
-2. Technological Shocks
-
+### 2. Technological Shocks
 1. Artifact Is Future Tech
 2. Signal Is Deep-Space Loop
 3. Weapon Is Actually Tracker
@@ -470,8 +420,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Archive Is All Forgeries
 6. Equipment Transmits To Enemies
 
-3. Environmental Shifts
-
+### 3. Environmental Shifts
 1. Location Is Giant Simulation
 2. Desert Hides Buried City
 3. Town Doesn't Exist Locally
@@ -479,8 +428,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Floor Is Hollow Steel
 6. Horizon Is Painted Screen
 
-4. Conspiracy Layers
-
+### 4. Conspiracy Layers
 1. Secret Society Fights Self
 2. Truth Is Elaborate Cover-up
 3. Villain Is Stopping Apocalypse
@@ -488,8 +436,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Prophecy Is Staged Hoax
 6. Globalists Are Also Afraid
 
-5. Biological Horrors
-
+### 5. Biological Horrors
 1. Illness Is Evolution Catalyst
 2. Scars Form Map Details
 3. Blood Type Is Non-Human
@@ -497,8 +444,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Food Contains Mind-Control Salts
 6. Reflection Moves Independently
 
-6. Chronological Snags
-
+### 6. Chronological Snags
 1. Event Happened Years Ago
 2. Watch Running In Reverse
 3. Date Is Decades Off
@@ -508,8 +454,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Rides =====
 
-1. Desert Runners
-
+### 1. Desert Runners
 1. Primed Flathead Ford V8
 2. Rusted Willys Jeep Skeleton
 3. High-Clearance Dune Buggy
@@ -517,8 +462,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Supercharged Muscle Car Coupe
 6. Mud-Splotched Off-Road Bike
 
-2. Institutional Transport
-
+### 2. Institutional Transport
 1. Windowless Black Utility Van
 2. Unmarked Crown Victoria Sedan
 3. Armoured Bank Courier Truck
@@ -526,8 +470,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Low-Flying Surveillance Helicopter
 6. Military Transport Flatbed Railcar
 
-3. Nomadic Housing
-
+### 3. Nomadic Housing
 1. Polished Airstream Travel Trailer
 2. Wood-Panelled Station Wagon
 3. Modified School Bus Dwelling
@@ -535,8 +478,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Beat-Up Delivery Bread Van
 6. Heavy-Duty Winnebago Cruiser
 
-4. Industrial & Work
-
+### 4. Industrial & Work
 1. Hydraulic Yellow Forklift
 2. Diesel Long-Haul Semi Truck
 3. Mud-Caked Logging Truck
@@ -544,8 +486,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Beeping Airport Tug Tractor
 6. Rusty Iron Ore Freighter
 
-5. Small-Town Americana
-
+### 5. Small-Town Americana
 1. Chrome-Clad Heavy Cruiser Motorcycle
 2. Classic Red Fire Engine
 3. Local Sheriff's Interceptor
@@ -553,8 +494,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Ice Cream Jingle Van
 6. Yellow Checker Cab Taxi
 
-6. Fringe & Esoteric
-
+### 6. Fringe & Esoteric
 1. Amateur-Built Gyrocopter Frame
 2. Lead-Lined Armoured Personnel Carrier
 3. Experimental Electric Bubble Car
@@ -564,8 +504,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Politics =====
 
-1. Political Ideologies
-
+### 1. Political Ideologies
 1. Constitutional Originalist Doctrine
 2. Sovereign Citizen Legalism
 3. Globalist Technocracy Blueprint
@@ -573,8 +512,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Collectivist Agrarian Reform
 6. Radical Libertarian Minarchism
 
-2. Philosophical Schools
-
+### 2. Philosophical Schools
 1. Millenarian Doomsday Theology
 2. Objectivist Self-Reliance Ethics
 3. Syncretic Mystery Babylon
@@ -582,8 +520,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Social Darwinist Survival
 6. Nihilist Accelerationist Theory
 
-3. Social Movements
-
+### 3. Social Movements
 1. Rural Land-Rights Protest
 2. Anti-Fluoridation Health League
 3. Tax Resistance Strike
@@ -591,8 +528,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Back-to-the-Land Communes
 6. Shortwave Truth Fellowship
 
-4. Subcultural Fashions
-
+### 4. Subcultural Fashions
 1. Camouflage Fatigues Utility
 2. Sharp-Creased Bureaucrat Suits
 3. Denim Workwear Ruggedness
@@ -600,8 +536,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Lead-Lined Headwear Protection
 6. Aviator Sunglasses Anonymity
 
-5. Domestic Plots
-
+### 5. Domestic Plots
 1. Rigging Local Elections
 2. Infiltrating School Boards
 3. Poisoning Municipal Wells
@@ -609,8 +544,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Seizing Private Farmland
 6. Installing Illegal Wiretaps
 
-6. Globalist Agendas
-
+### 6. Globalist Agendas
 1. Implementing One-World Currency
 2. Phasing Out Paper Money
 3. Mandating Identity Implants
@@ -620,8 +554,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Vibes =====
 
-1. Tactile Materials
-
+### 1. Tactile Materials
 1. Cold Galvanised Steel
 2. Rough Burlap Sacking
 3. Sticky Duct Tape
@@ -629,8 +562,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Corrugated Iron Sheeting
 6. Brittle Yellowed Cellophane
 
-2. Sensory Decay
-
+### 2. Sensory Decay
 1. Stale Tobacco Smoke
 2. Hot Vacuum Tubes
 3. Sour Filter Coffee
@@ -638,8 +570,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Rotting Damp Cardboard
 6. Sweet Diesel Exhaust
 
-3. Visual Motifs
-
+### 3. Visual Motifs
 1. Flickering Fluorescent Lighting
 2. Hand-Drawn Mapping Symbols
 3. Red-String Evidence Boards
@@ -647,8 +578,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Bold Typewriter Indentations
 6. Mimeographed Purple Ink
 
-4. Americana Grit
-
+### 4. Americana Grit
 1. Sun-Bleached Plastic Bunting
 2. Cracked Vinyl Upholstery
 3. Peeling Billboard Paper
@@ -656,8 +586,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Oil-Stained Concrete Floors
 6. Tattered Highway Maps
 
-5. High-Strangeness Details
-
+### 5. High-Strangeness Details
 1. Constant Low Hum
 2. Unexplained Static Bursts
 3. Persistent Inward Chill
@@ -665,8 +594,8 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Metallic Aftertaste Air
 6. Blue Electric Arcs
 
-6. Survivalist Textures
-1. Dense MRE Plastic
+### 6. Survivalist Textures
+1.  Dense MRE Plastic
 2. Heavy Canvas Webbing
 3. Sharpened Carbon Steel
 4. Knurled Aluminium Grips
@@ -675,8 +604,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Extras =====
 
-1. The Service Industry
-
+### 1. The Service Industry
 1. Tired Night-Shift Waitress
 2. Talkative One-Armed Mechanic
 3. Shifty Motel Night-Clerk
@@ -684,8 +612,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Nervous Short-Order Cook
 6. Cynical Greyhound Ticket-Agent
 
-2. The Rural Folk
-
+### 2. The Rural Folk
 1. Suspicious Pig Farmer
 2. Weather-Beaten Cattle Rancher
 3. Reclusive Honey Seller
@@ -693,8 +620,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Silent Dust-Caked Hitchhiker
 6. Local Water-Divining Expert
 
-3. The Urban Hustlers
-
+### 3. The Urban Hustlers
 1. Sweaty Street-Corner Preacher
 2. Fast-Talking Pawn-Shop Owner
 3. Unlicensed Private Investigator
@@ -702,8 +628,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Over-Caffeinated Copy-Shop Clerk
 6. Smooth-Talking Shoe-Shiner
 
-4. The Technical Eccentrics
-
+### 4. The Technical Eccentrics
 1. Twitchy Ham-Radio Enthusiast
 2. Obsessive UFO Scrapbooker
 3. Paranoid Clock-Repair Specialist
@@ -711,8 +636,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Self-Taught Cryptography Amateur
 6. Visionary Junk-Yard Inventor
 
-5. The Institutional Cast-Offs
-
+### 5. The Institutional Cast-Offs
 1. Shaking War-Veteran Drifter
 2. Escaped Mental-Ward Patient
 3. Discharged Radar Technician
@@ -720,8 +644,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Burned-Out Social Worker
 6. Ex-Government Filing Clerk
 
-6. The Young and Restless
-
+### 6. The Young and Restless
 1. Rebellious High-School Greaser
 2. Wide-Eyed Teenage Abductee
 3. Runaway Preacher's Daughter
@@ -731,8 +654,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Events =====
 
-1. Meteorological Anomalies
-
+### 1. Meteorological Anomalies
 1. Black Sunday Dust Storm
 2. Unseasonal Valley Deep Freeze
 3. Persistent Three-Month Drought
@@ -740,8 +662,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Localised Flash Flood Surge
 6. Perpetual Low-Hanging Fog
 
-2. Civil Unrest
-
+### 2. Civil Unrest
 1. County-Wide Tax Strike
 2. Martial Law Curfew Imposed
 3. Violent Union Picket Line
@@ -749,8 +670,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Rural Land-Seizure Riot
 6. National Guard Deployment
 
-3. Infrastructure Collapse
-
+### 3. Infrastructure Collapse
 1. Regional Power Grid Failure
 2. Interstate Bridge Structural Collapse
 3. Water Table Chemical Contamination
@@ -758,8 +678,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Trans-Continental Rail Derailment
 6. Telephone Exchange Fire
 
-4. The High-Strangeness News
-
+### 4. The High-Strangeness News
 1. Mass Sightings Over Capital
 2. Unexplained Livestock Mortality Wave
 3. Missing Persons Peak Month
@@ -767,8 +686,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Crater Found In Cornfield
 6. Worldwide Clock Synchronisation Error
 
-5. Geopolitical Shocks
-
+### 5. Geopolitical Shocks
 1. Secret Treaty Leak Scandal
 2. Border Closure Military Drill
 3. Currency Devaluation Overnight Crisis
@@ -776,8 +694,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. Embassy Hostage Standoff Ends
 6. Gold Reserve Audit Refusal
 
-6. Biological & Medical
-
+### 6. Biological & Medical
 1. Mandatory Vaccination Drive Launch
 2. Unknown Respiratory Flu Outbreak
 3. Water-Borne Parasite Warning Issued
@@ -787,8 +704,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 
 ===== Plot =====
 
-1. The Disturbance (The Call to the Truth)
-
+### 1. The Disturbance (The Call to the Truth)
 1. [PROTAGONIST] discovers [REDacted DOCUMENT] hidden inside [AMERICANA RELIC].
 2. [BIT-PART PLAYER] delivers [ENCRYPTED SIGNAL] to [PROTAGONIST] before disappearing.
 3. [PROTAGONIST] witnesses [HIGH STRANGENESS SITE] while traveling to [WAYSTATION].
@@ -796,8 +712,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. [PROTAGONIST] experiences [CHRONOLOGICAL SNAG] during a routine [MISSION].
 6. [FACTION] recruits [PROTAGONIST] to infiltrate [FORTIFIED PERIMETER].
 
-2. The Investigation (Peeling the Onion)
-
+### 2. The Investigation (Peeling the Onion)
 1. [PROTAGONIST] interviews [SEEKER] to decode [ESOTERIC ARTIFACT].
 2. [PROTAGONIST] survives [AMBUSH] by [FEDERAL ENFORCERS] at [URBAN SHADOWS].
 3. [PROTAGONIST] follows [PAPER TRAIL] leading from [COMMUNITY HUB] to [INSTITUTIONAL SITE].
@@ -805,8 +720,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. [PROTAGONIST] barters [HEAVY ORDNANCE] for information with [THE DESPERATE].
 6. [PROTAGONIST] uncovers [BIOLOGICAL HORROR] while searching [ABANDONED LOCATION].
 
-3. The Escalation (The Noose Tightens)
-
+### 3. The Escalation (The Noose Tightens)
 1. [GLOBALIST AGENDA] causes [MAJOR EVENT], trapping [PROTAGONIST] in [LOCATION].
 2. [PROTAGONIST] is forced into [UNHOLY ALLIANCE] with [COMPETITOR].
 3. [SHADOW GOVERNMENT] activates [SLEEPER AGENT] to sabotage [PROTAGONIST]’s [DRIVE].
@@ -814,8 +728,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. [ENVIRONMENTAL SHIFT] reveals the true scale of [CONSPIRACY] to [PROTAGONIST].
 6. [PROTAGONIST] must choose between [PERSONAL BOND] and [THE TRUTH].
 
-4. The Revelation (The Horrible Certainty)
-
+### 4. The Revelation (The Horrible Certainty)
 1. [TRUSTED ALLY] executes [IDENTITY REVERSAL], betraying [PROTAGONIST].
 2. [PROTAGONIST] discovers [MACGUFFIN] is actually [TECHNOLOGICAL SHOCK].
 3. [HUCKSTER] reveals that [CONSPIRACY] is merely a cover for [GRAND ARCHITECTURE].
@@ -823,8 +736,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. [PROTAGONIST] realises [MISSION] was actually orchestrated by [DEEP STATE].
 6. [PROTAGONIST] confronts [FOE] who explains the [APOCALYPSE CLOCK] is ticking.
 
-5. The Confrontation (The Stand)
-
+### 5. The Confrontation (The Stand)
 1. [PROTAGONIST] leads [FACTION] in an assault on [DEEP STATE STRONGHOLD].
 2. [PROTAGONIST] uses [HEAVY ORDNANCE] to defend [HIDEOUT] from [MILITANTS].
 3. [PROTAGONIST] attempts to broadcast [THE TRUTH] using [SIGNAL GEAR].
@@ -832,8 +744,7 @@ A Roleplaying Game set in The world of 20th century Parapoliticalist William Coo
 5. [PROTAGONIST] must destroy [ESOTERIC ARTIFACT] to stop [GLOBALIST AGENDA].
 6. [PROTAGONIST] infiltrates [INSTITUTIONAL SITE] to rescue [BONDED CHARACTER].
 
-6. The Aftermath (The Lonesome Road)
-
+### 6. The Aftermath (The Lonesome Road)
 1. [PROTAGONIST] escapes into [WILDERNESS] as [CIVIL UNREST] consumes the town.
 2. [PROTAGONIST] becomes [DRIFTER], haunted by the [REMAINS OF THE TRUTH].
 3. [PROTAGONIST] watches [MAJOR EVENT] unfold from a distance, powerless to stop it.

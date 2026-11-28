@@ -4,7 +4,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Roles =====
 
-1. The Flight Deck
+### 1. The Flight Deck
 1. Pilot with shakes
 2. Former ore hauler
 3. Defrocked orbital navigator
@@ -12,7 +12,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Discharged blockade runner
 6. Blind-jump specialist
 
-2. The Engine Room
+### 2. The Engine Room
 1. Greasy furnace tender
 2. Jury-rigging savant
 3. Scrap-heap salvager
@@ -20,7 +20,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. High-pressure steam technician
 6. Black-market parts dealer
 
-3. The Galley & Crew
+### 3. The Galley & Crew
 1. Itinerant folk singer
 2. Short-order synth cook
 3. Union card organiser
@@ -28,7 +28,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Stowaway debt dodger
 6. Weary cargo handler
 
-4. The Rough Trade
+### 4. The Rough Trade
 1. Hired strike breaker
 2. Nervous holster-hand
 3. Ex-militia sharpshooter
@@ -36,7 +36,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Low-rent debt collector
 6. Quiet bodyguard
 
-5. The Fringe Professionals
+### 5. The Fringe Professionals
 1. Unlicensed trauma medic
 2. Back-alley radio repairman
 3. Itinerant circuit preacher
@@ -44,7 +44,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Self-taught ship's lawyer
 6. Alien-dialect translator
 
-6. The Hustle
+### 6. The Hustle
 1. Card-sharp drifter
 2. Small-time fix-it man
 3. Information broker's runner
@@ -54,7 +54,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Ties =====
 
-1. Blood & Kin
+### 1. Blood & Kin
 1. Estranged runaway sibling
 2. Sickly younger ward
 3. Overbearing clan elder
@@ -62,7 +62,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Hidden illegitimate child
 6. Only surviving relative
 
-2. Hard Labour
+### 2. Hard Labour
 1. Former mining partner
 2. Strike-line bunkmate
 3. Trusted union brother
@@ -70,7 +70,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Rival salvage claimant
 6. Blacklisted co-worker
 
-3. Debts & Favours
+### 3. Debts & Favours
 1. Owes life-saving debt
 2. Holds forged papers
 3. Blackmailed by past
@@ -78,7 +78,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Gambling debt collector
 6. Secret benefactor's eyes
 
-4. Scars of Conflict
+### 4. Scars of Conflict
 1. Veteran squad survivor
 2. Former enemy combatant
 3. Traitorous ex-commander
@@ -86,7 +86,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Vengeful widow's target
 6. Shared trauma survivor
 
-5. Shadows of the Law
+### 5. Shadows of the Law
 1. Corrupt marshal's informant
 2. Parole board handler
 3. Fellow fugitive drifter
@@ -94,7 +94,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Smuggling ring contact
 6. Released prison mentor
 
-6. Hearts & Faith
+### 6. Hearts & Faith
 1. Unrequited childhood love
 2. Bitter ex-spouse
 3. Travelling preacher's flock
@@ -104,7 +104,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Needs =====
 
-1. Survival & Security
+### 1. Survival & Security
 1. Clear crippling debt
 2. Find breathable air
 3. Secure warm bunk
@@ -112,7 +112,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Obtain valid papers
 6. Fix leaking hull
 
-2. Family & Legacy
+### 2. Family & Legacy
 1. Send money home
 2. Locate missing kin
 3. Buy mother's freedom
@@ -120,7 +120,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Redeem tarnished name
 6. Protect youngest child
 
-3. Revenge & Justice
+### 3. Revenge & Justice
 1. Kill crooked foreman
 2. Expose company cover-up
 3. Reclaim stolen land
@@ -128,7 +128,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Sabotage alien authority
 6. Find betrayer's hideout
 
-4. Freedom & Flight
+### 4. Freedom & Flight
 1. Own personal ship
 2. Reach outer rim
 3. Break work contract
@@ -136,7 +136,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Earn pilot's license
 6. Leave dying world
 
-5. Material Gain
+### 5. Material Gain
 1. Find gold vein
 2. Score big haul
 3. Control local market
@@ -144,7 +144,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Hoard rare electronics
 6. Fleece wealthy tourist
 
-6. Higher Purpose
+### 6. Higher Purpose
 1. Record common struggles
 2. Preach forbidden faith
 3. Form worker's union
@@ -154,7 +154,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Things =====
 
-1. Tools of the Trade
+### 1. Tools of the Trade
 1. Battery-powered arc welder
 2. Universal socket wrench
 3. Cracked Geiger counter
@@ -162,7 +162,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Magnetic hull patch
 6. High-torque power drill
 
-2. Personal Effects
+### 2. Personal Effects
 1. Hand-cranked shortwave radio
 2. Battered steel harmonica
 3. Faded sepia photograph
@@ -170,7 +170,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Lucky carved token
 6. Dog-eared paperback novel
 
-3. Survival & Scarcity
+### 3. Survival & Scarcity
 1. Leaking oxygen canister
 2. Filtered water canteen
 3. Emergency flare kit
@@ -178,7 +178,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Synthetic protein bricks
 6. Patchwork thermal blanket
 
-4. Low-Rent Weaponry
+### 4. Low-Rent Weaponry
 1. Sawed-off break-action shotgun
 2. Weighted lead pipe
 3. Serrated ceramic shiv
@@ -186,7 +186,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Industrial nail driver
 6. Concealed sleeve pistol
 
-5. Technical Oddities
+### 5. Technical Oddities
 1. Encrypted data cylinder
 2. Scavenged alien chip
 3. Shorted navigation module
@@ -194,7 +194,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Illegal signal jammer
 6. Ancient vacuum tube
 
-6. Valuable Scraps
+### 6. Valuable Scraps
 1. Unstamped copper ingot
 2. Stolen corporate seal
 3. Rare medicinal seeds
@@ -204,7 +204,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Places =====
 
-1. Industrial Scars
+### 1. Industrial Scars
 1. Abandoned strip mine
 2. Rusting refinery tower
 3. Hollowed-out asteroid quarry
@@ -212,7 +212,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Clogged ventilation shaft
 6. Flooded machine shop
 
-2. Transit Hubs
+### 2. Transit Hubs
 1. Unmarked fuel depot
 2. Busy orbital shanty-town
 3. Overcrowded steerage deck
@@ -220,7 +220,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Illegal gravity-well bypass
 6. Ghost-ship shipyard
 
-3. The Low Life
+### 3. The Low Life
 1. Underground speakeasy basement
 2. Cramped tenement hallway
 3. Shipping-crate bunkhouse
@@ -228,7 +228,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Open-air bazaar stall
 6. Repurposed cargo container
 
-4. Frontier Outposts
+### 4. Frontier Outposts
 1. Desolate wind-swept mesa
 2. Prefabricated research shack
 3. Fortified canyon homestead
@@ -236,7 +236,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Hidden ice-mining camp
 6. Lonely border checkpoint
 
-5. Alien Shadow
+### 5. Alien Shadow
 1. Forbidden monolith plaza
 2. Opaque crystal spire
 3. Silent non-human monument
@@ -244,7 +244,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. High-gravity observation dome
 6. Incomprehensible transit terminal
 
-6. Hard Vacuum
+### 6. Hard Vacuum
 1. Leaky airlock chamber
 2. Exposed catwalk gantry
 3. Darkened sensor array
@@ -254,7 +254,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Foes =====
 
-1. Corporate Enforcers
+### 1. Corporate Enforcers
 1. Company riot squad
 2. Foreclosure bailiff team
 3. Private security drone
@@ -262,7 +262,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Hired union buster
 6. Undercover corporate narc
 
-2. Desperate Outlaws
+### 2. Desperate Outlaws
 1. Starving hijack crew
 2. Meth-addled spacer gang
 3. Cannibalistic derelict survivor
@@ -270,7 +270,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Claim-jumping scrap pirate
 6. Disgraced bounty trapper
 
-3. The Alien Presence
+### 3. The Alien Presence
 1. Silent chitinous observer
 2. Hovering surveillance eye
 3. High-gravity shock trooper
@@ -278,7 +278,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Inscrutable elder adjudicator
 6. Gene-modded human thrall
 
-4. Mechanical Failures
+### 4. Mechanical Failures
 1. Malfunctioning loader mech
 2. Berserk welding robot
 3. Haywire autopilot system
@@ -286,7 +286,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Corrupted logic core
 6. Leaking coolant crawler
 
-5. Environmental Hazards
+### 5. Environmental Hazards
 1. Vacuum-hardened hull parasite
 2. Swarming radiation moth
 3. Sub-zero fungal bloom
@@ -294,7 +294,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Toxic spore colony
 6. Dormant cryo-chamber mutant
 
-6. Corrupt Authority
+### 6. Corrupt Authority
 1. Bribed orbital marshal
 2. Press-gang recruitment squad
 3. Fanatical planetary militiaman
@@ -304,7 +304,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Sides =====
 
-1. The Hegemony
+### 1. The Hegemony
 1. Ministry of Silence
 2. Celestial Mandate Prefecture
 3. Imperial Trade Commission
@@ -312,7 +312,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Alien Bureau of Populations
 6. Solar Currency Mint
 
-2. Corporate Entities
+### 2. Corporate Entities
 1. Iron-Lung Mining Corp
 2. Weyland-Style Heavy Industries
 3. Orbital Oxygen Monopoly
@@ -320,7 +320,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Inter-Planetary Insurance Group
 6. Bio-Synthetic Food Trust
 
-3. Worker Coalitions
+### 3. Worker Coalitions
 1. Belt-Wide Miners' Union
 2. Brotherhood of Steam-Fitters
 3. United Cargo Handlers
@@ -328,7 +328,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Dock-Worker Mutual Aid
 6. Solidarity Printing Press
 
-4. The Resistance
+### 4. The Resistance
 1. Dust-Bowl Separatist Cell
 2. Free-Wave Radio Insurgents
 3. Grounded Ship-Stealer Ring
@@ -336,7 +336,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Saboteur Underground Network
 6. Exiled Republic Remnant
 
-5. Faith & Ideology
+### 5. Faith & Ideology
 1. Church of Cosmic Poverty
 2. The Void-Walker Sect
 3. Restorationist History Society
@@ -344,7 +344,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Primitive Earth Revivalists
 6. Wandering Mendicant Order
 
-6. Outlaw Societies
+### 6. Outlaw Societies
 1. Grey-Market Smuggler Guild
 2. Scavenger-King Fleets
 3. The Red-Tide Pirates
@@ -354,7 +354,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Twists =====
 
-1. Hidden Identities
+### 1. Hidden Identities
 1. Secret company spy
 2. Alien in disguise
 3. Wanted war criminal
@@ -362,7 +362,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Undercover union plant
 6. Witness protection fugitive
 
-2. Betrayals & Deals
+### 2. Betrayals & Deals
 1. Partner sold out
 2. Bribe was fake
 3. Employer never existed
@@ -370,7 +370,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Ransom already paid
 6. Contract has trap
 
-3. Technical Failures
+### 3. Technical Failures
 1. Critical part fails
 2. Nav-charts are forged
 3. Air-lock is jammed
@@ -378,7 +378,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Signal was decoy
 6. Reactor core leaking
 
-4. The Alien Hand
+### 4. The Alien Hand
 1. Aliens are watching
 2. Tech is biological
 3. Artifact is alive
@@ -386,7 +386,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Territory is forbidden
 6. Peace treaty broken
 
-5. Moral Reversals
+### 5. Moral Reversals
 1. Victim is villain
 2. Enemy saves life
 3. Goods are contraband
@@ -394,7 +394,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Target is innocent
 6. Gold is lead
 
-6. Environmental Shifts
+### 6. Environmental Shifts
 1. Solar flare incoming
 2. Hull breach imminent
 3. Gravity drive failing
@@ -404,7 +404,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Ships =====
 
-1. Heavy Haulers
+### 1. Heavy Haulers
 1. Beaten ore freighter
 2. Rust-bucket bulk carrier
 3. Tethered barge train
@@ -412,7 +412,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Corrugated iron tanker
 6. Slow-burn modular tug
 
-2. The Working Class
+### 2. The Working Class
 1. Salvage-claw utility skip
 2. Pressurised mining beetle
 3. Short-range ferry shuttle
@@ -420,7 +420,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Maintenance gantry crawler
 6. Open-cockpit sky crane
 
-3. Desperate Rides
+### 3. Desperate Rides
 1. Stripped-down blockade runner
 2. Jury-rigged escape pod
 3. Repurposed fuel-can racer
@@ -428,7 +428,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Patchwork courier drone
 6. Engine-swapped mail boat
 
-4. Surface & Ground
+### 4. Surface & Ground
 1. Steam-venting rail car
 2. Balloon-tyre sand buggy
 3. Armoured tractor unit
@@ -436,7 +436,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Magnetic-rail hover sled
 6. High-clearance crawler truck
 
-5. Alien Craft
+### 5. Alien Craft
 1. Silent obsidian needle
 2. Shifting geometric orb
 3. Living bio-luminescent shell
@@ -444,7 +444,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Pulsing glass-walled spire
 6. Shadow-wrapped rift cutter
 
-6. Military & Enforcers
+### 6. Military & Enforcers
 1. Surplus patrol cutter
 2. Brutalist troop transport
 3. Prowling interceptor drone
@@ -454,7 +454,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Folk =====
 
-1. The High Hegemony
+### 1. The High Hegemony
 1. Chitinous court adjudicator
 2. Telepathic glass-skin noble
 3. Many-limbed star-charter
@@ -462,7 +462,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Floating atmospheric weaver
 6. Golden-eyed resource auditor
 
-2. Biological Oddities
+### 2. Biological Oddities
 1. Bioluminescent fungal colony
 2. Semi-solid gelatinous laborer
 3. Photosynthetic vine-wrapped crawler
@@ -470,7 +470,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Swarming hive-mind insects
 6. Ammonia-breathing crustacean drifter
 
-3. The Machine-Born
+### 3. The Machine-Born
 1. Sentient scrap-heap logic
 2. Ancient terraforming drone
 3. Abandoned service-bot collective
@@ -478,7 +478,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Clockwork orbital technician
 6. Recursive subroutine mimic
 
-4. Human Deviations
+### 4. Human Deviations
 1. Low-gravity bone-thin spacer
 2. High-pressure heavy-worlder mutant
 3. Radiation-scarred hollow man
@@ -486,7 +486,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Gene-modded water-breather
 6. Pale subterranean cave-dweller
 
-5. Peripheral Strangers
+### 5. Peripheral Strangers
 1. nomadic void-whale scavengers
 2. Six-eyed desert tracker
 3. Feathered solar-wind glider
@@ -494,7 +494,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Fur-matted ice-world nomad
 6. Translucent deep-space parasite
 
-6. The Dispossessed
+### 6. The Dispossessed
 1. Stateless star-refugee
 2. Memory-wiped labor clone
 3. Feral ship-cat hybrid
@@ -504,7 +504,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Planets =====
 
-1. Industrial Worlds
+### 1. Industrial Worlds
 1. Smog-choked refinery moon
 2. Iron-core strip-mine planet
 3. Toxic slag-heap world
@@ -512,7 +512,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Radioactive furnace globe
 6. Automated chemical-vat planet
 
-2. Orbital Stations
+### 2. Orbital Stations
 1. Rusting hollowed-out asteroid
 2. Overcrowded steerage-class hub
 3. Spinning gravity-ring shanty
@@ -520,7 +520,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Leaky fuel-depot dock
 6. Decommissioned quarantine spire
 
-3. Frontier Outposts
+### 3. Frontier Outposts
 1. Dust-swept desert rock
 2. Sub-zero ice-shelf moon
 3. Wind-blasted mesa colony
@@ -528,7 +528,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. High-gravity bog world
 6. Cavernous subterranean settlement
 
-4. The Celestial Wilds
+### 4. The Celestial Wilds
 1. Static-charged ion cloud
 2. Corrosive green nebula
 3. Ship-eating gravity well
@@ -536,7 +536,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Dense micrometeoroid belt
 6. Silent solar-flare graveyard
 
-5. Alien Enclaves
+### 5. Alien Enclaves
 1. Opaque gas-giant city
 2. Forbidden crystal-growth moon
 3. Inscrutable monolith-ringed planet
@@ -544,7 +544,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Geothermal non-human hive
 6. Bio-luminescent organic station
 
-6. Dying Prospects
+### 6. Dying Prospects
 1. Cracking tectonic-fault world
 2. Oxygen-depleted ghost colony
 3. Flooded coastal-ruin planet
@@ -554,7 +554,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Vibes =====
 
-1. Industrial Decay
+### 1. Industrial Decay
 1. Flaking red-lead paint
 2. Corroded copper wiring
 3. Seeping hydraulic fluid
@@ -562,7 +562,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Rattling ventilation fans
 6. Stained yellow insulation
 
-2. The Human Touch
+### 2. The Human Touch
 1. Hand-knitted woollen scarf
 2. Scratched plastic rosary
 3. Taped-up family photo
@@ -570,7 +570,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Hand-rolled herbal cigarette
 6. Carved driftwood figurine
 
-3. Sound & Atmosphere
+### 3. Sound & Atmosphere
 1. Low-frequency hull groan
 2. Hissing steam valves
 3. Distant harmonica melody
@@ -578,7 +578,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Metallic echo of boots
 6. Constant recycled-air hum
 
-4. Scarcity & Grit
+### 4. Scarcity & Grit
 1. Re-threaded hex bolts
 2. Scorched heat-shield tiles
 3. Cracked glass viewports
@@ -586,7 +586,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Dented tin mess-kit
 6. Patchwork leather gloves
 
-5. Alien Imposition
+### 5. Alien Imposition
 1. Seamless obsidian surfaces
 2. Cold blue bioluminescence
 3. Incomprehensible geometric etchings
@@ -594,7 +594,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. Opaque crystalline structures
 6. Perfect synthetic silk
 
-6. Light & Shadow
+### 6. Light & Shadow
 1. Flickering fluorescent tubes
 2. Harsh orange sodium-glare
 3. Deep-space pitch black
@@ -604,7 +604,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 
 ===== Plot =====
 
-1. The Grinding Start (Introduction)
+### 1. The Grinding Start (Introduction)
 1. [CREW] accepts [DANGEROUS JOB] from [SHADY CONTACT] to pay off [DEBT].
 2. [HERO] discovers [STOWAWAY] hiding in [CARGO BAY] during [CRITICAL MANOEUVRE].
 3. [CHARACTER] pawns [VALUED POSSESSION] at [STATION BAZAAR] to buy [VITAL PART].
@@ -612,7 +612,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. [CREW] witnesses [ALIEN INJUSTICE] against [HUMAN LABOURER] at [WORK CAMP].
 6. [HERO] receives [URGENT RADIO SIGNAL] from [OLD FRIEND] regarding [PAST MISTAKE].
 
-2. The Long Haul (Rising Action)
+### 2. The Long Haul (Rising Action)
 1. [CREW] must jury-rig [SHIP COMPONENT] using [MAKESHIFT TOOL] before [SYSTEM FAILURE].
 2. [CHARACTER] is forced to hide [CONTRABAND] from [INSPECTION TEAM] during [HULL BREACH].
 3. [HERO] negotiates [FRAGILE TRUCE] with [RIVAL GANG] to survive [ENVIRONMENTAL HAZARD].
@@ -620,7 +620,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. [CHARACTER] performs [UNLICENSED SURGERY] on [INJURED ALLY] using [SCAVENGED MEDICAL GEAR].
 6. [VESSEL] drifts into [FORBIDDEN SPACE] while evading [CORPORATE ENFORCER].
 
-3. The Snag (The Complication)
+### 3. The Snag (The Complication)
 1. [TRUSTED ALLY] reveals [SECRET AGENDA], sabotaging [SHIP SYSTEM] at [WORST MOMENT].
 2. [ALIEN AUTHORITY] seizes [KEY ITEM], demanding [IMPOSSIBLE TASK] for its return.
 3. [CREW] is trapped in [COLLAPSING LOCATION] due to [MUNDANE BETRAYAL].
@@ -628,7 +628,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. [EQUIPMENT FAILURE] leads to [ACCIDENTAL KILLING] of [LOCAL FIGURE].
 6. [WEATHER PHENOMENA] cuts off [COMMUNICATIONS], leaving [HERO] isolated at [FRONTIER OUTPOST].
 
-4. The Breaking Point (The Crisis)
+### 4. The Breaking Point (The Crisis)
 1. [HERO] must choose between [CREW LOYALTY] and [CHANCE AT FREEDOM].
 2. [CREW] launches [DESPERATE RAID] on [SECURE VAULT] to reclaim [MACGUFFIN].
 3. [CHARACTER] faces [OLD ENEMY] in [LOW-OXYGEN ENVIRONMENT] to protect [VULNERABLE WARD].
@@ -636,7 +636,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. [CREW] leads [WORKER UPRISING] against [CORPORATE OVERSEER] at [MINING FACILITY].
 6. [HERO] confronts [ALIEN ADJUDICATOR] to prevent [PLANETARY DISASTER].
 
-5. The Payoff (The Climax)
+### 5. The Payoff (The Climax)
 1. [CREW] uses [UNORTHODOX TACTIC] to disable [ENFORCER SHIP] during [HIGH-STAKES PURSUIT].
 2. [CHARACTER] delivers [CRUCIAL EVIDENCE] to [UNEXPECTED RECIPIENT], exposing [FACTION CONSPIRACY].
 3. [HERO] wins [TENSE STANDOFF] against [BETRAYER] using [HIDDEN WEAPON].
@@ -644,7 +644,7 @@ Joss Whedons Firefly Scifi TV series. mixed with Bound for Glory the Woody Guthr
 5. [CHARACTER] outsmarts [ALIEN LOGIC] to secure [SAFE PASSAGE] for [REFUGEES].
 6. [HERO] destroys [CORPORATE ASSET] to ensure [COMMUNITY SURVIVAL].
 
-6. The Drifting Dust (Resolution)
+### 6. The Drifting Dust (Resolution)
 1. [CREW] counts [MEAGRE EARNINGS] in [THE GALLEY] after [JOB COMPLETION].
 2. [CHARACTER] buries [FALLEN COMRADE] on [DESOLATE ROCK] under [STERN TRADITION].
 3. [HERO] shares [BITTERSWEET MOMENT] with [BONDED PARTNER] as [VESSEL] enters [WARP].

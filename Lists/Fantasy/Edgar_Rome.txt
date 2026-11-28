@@ -6,903 +6,904 @@ A world where Roman legions march through jungles of giant ferns beneath alien m
 
 === ROLES ===
 
-1. Imperial Blades  
-1. Legionary Centurion  
-2. Praetorian Gladiator  
-3. Imperial Spy  
-4. War Tribune  
-5. Standard-Bearer  
-6. Decurion Rider  
+### 1. Imperial Blades
+1. Legionary Centurion
+2. Praetorian Gladiator
+3. Imperial Spy
+4. War Tribune
+5. Standard-Bearer
+6. Decurion Rider
 
-2. Savage Champions  
-1. Jungle King  
-2. Ice Queen  
-3. Desert Warlord  
-4. Swamp Prophet  
-5. Mountain Shaman  
-6. Ruin Raider  
+### 2. Savage Champions
+1. Jungle King
+2. Ice Queen
+3. Desert Warlord
+4. Swamp Prophet
+5. Mountain Shaman
+6. Ruin Raider
 
-3. Divine Agents  
-1. Oracle of Mars  
-2. Priestess of Luna  
-3. Minotaur Champion  
-4. Naiad Guardian  
-5. Harpy Herald  
-6. Cyclops Smith  
+### 3. Divine Agents
+1. Oracle of Mars
+2. Priestess of Luna
+3. Minotaur Champion
+4. Naiad Guardian
+5. Harpy Herald
+6. Cyclops Smith
 
-4. Outcasts & Exiles  
-1. Banished Prince  
-2. Cursed Gladiator  
-3. Wandering Poet  
-4. Mutant Slave  
-5. Shipwrecked Legionnaire  
-6. Heretic Scholar  
+### 4. Outcasts & Exiles
+1. Banished Prince
+2. Cursed Gladiator
+3. Wandering Poet
+4. Mutant Slave
+5. Shipwrecked Legionnaire
+6. Heretic Scholar
 
-5. Beast Masters  
-1. Lion Rider  
-2. Serpent Tamer  
-3. Griffin Handler  
-4. Boar Wrangler  
-5. Wolf Whisperer  
-6. Elephant Warrior  
+### 5. Beast Masters
+1. Lion Rider
+2. Serpent Tamer
+3. Griffin Handler
+4. Boar Wrangler
+5. Wolf Whisperer
+6. Elephant Warrior
 
-6. Arcane Seekers  
-1. Rune Carver  
-2. Star Diviner  
-3. Blood Seer  
-4. Dream Walker  
-5. Echo Listener  
-6. Shadow Binder  
+### 6. Arcane Seekers
+1. Rune Carver
+2. Star Diviner
+3. Blood Seer
+4. Dream Walker
+5. Echo Listener
+6. Shadow Binder
 
 === TIES ===
 
-1. Blood & Oath  
-1. Sworn Blood Brothers  
-2. Stolen Twin  
-3. Cursed Lineage  
-4. Royal Bastard  
-5. Adopted by Beast  
-6. Oath to Legion  
+### 1. Blood & Oath
+1. Sworn Blood Brothers
+2. Stolen Twin
+3. Cursed Lineage
+4. Royal Bastard
+5. Adopted by Beast
+6. Oath to Legion
 
-2. Love & War  
-1. Captive Queen  
-2. Gladiator’s Muse  
-3. Forbidden Romance  
-4. Rival Lovers  
-5. Widow’s Vow  
-6. Lover Turned Foe  
+### 2. Love & War
+1. Captive Queen
+2. Gladiator’s Muse
+3. Forbidden Romance
+4. Rival Lovers
+5. Widow’s Vow
+6. Lover Turned Foe
 
-3. Loyalty & Betrayal  
-1. Shared Arena Survival  
-2. Witnessed Sacrifice  
-3. Stole Sacred Relic  
-4. Leaked Battle Plans  
-5. False Defector  
-6. Poisoned Patron  
+### 3. Loyalty & Betrayal
+1. Shared Arena Survival
+2. Witnessed Sacrifice
+3. Stole Sacred Relic
+4. Leaked Battle Plans
+5. False Defector
+6. Poisoned Patron
 
-4. Divine Bonds  
-1. Marked by God  
-2. Dreamt Same Vision  
-3. Shared Oracle Curse  
-4. Spoke to Beast  
-5. Touched by Meteor  
-6. Cursed by Priestess  
+### 4. Divine Bonds
+1. Marked by God
+2. Dreamt Same Vision
+3. Shared Oracle Curse
+4. Spoke to Beast
+5. Touched by Meteor
+6. Cursed by Priestess
 
-5. Master & Slave  
-1. Gladiator & Lanista  
-2. Prince & Exile  
-3. Shaman & Disciple  
-4. Centurion & Recruit  
-5. Queen & Captive  
-6. Smith & Automaton  
+### 5. Master & Slave
+1. Gladiator & Lanista
+2. Prince & Exile
+3. Shaman & Disciple
+4. Centurion & Recruit
+5. Queen & Captive
+6. Smith & Automaton
 
-6. Tribe & Empire  
-1. Legion vs Barbarian  
-2. Romanized Native  
-3. Rebel Tribune  
-4. Imperial Diplomat  
-5. Tribal Traitor  
-6. Border Crosser  
+### 6. Tribe & Empire
+1. Legion vs Barbarian
+2. Romanized Native
+3. Rebel Tribune
+4. Imperial Diplomat
+5. Tribal Traitor
+6. Border Crosser
 
 === NEEDS ===
 
-1. Glory & Honor  
-1. Win Arena Crown  
-2. Reclaim Lost Throne  
-3. Avenge Family  
-4. Earn God’s Favor  
-5. Prove Innocence  
-6. Restore Legion’s Name  
+### 1. Glory & Honor
+1. Win Arena Crown
+2. Reclaim Lost Throne
+3. Avenge Family
+4. Earn God’s Favor
+5. Prove Innocence
+6. Restore Legion’s Name
 
-2. Power & Dominion  
-1. Seize Sacred Throne  
-2. Command Beast Army  
-3. Steal God’s Weapon  
-4. Rule Ruined City  
-5. Control Meteor Shard  
-6. Bind Ancient Spirit  
+### 2. Power & Dominion
+1. Seize Sacred Throne
+2. Command Beast Army
+3. Steal God’s Weapon
+4. Rule Ruined City
+5. Control Meteor Shard
+6. Bind Ancient Spirit
 
-3. Truth & Knowledge  
-1. Find Sunken Library  
-2. Decode Star Map  
-3. Uncover True Parentage  
-4. Learn Beast Tongue  
-5. Witness God’s Death  
-6. Recover Lost Legion  
+### 3. Truth & Knowledge
+1. Find Sunken Library
+2. Decode Star Map
+3. Uncover True Parentage
+4. Learn Beast Tongue
+5. Witness God’s Death
+6. Recover Lost Legion
 
-4. Survival  
-1. Escape Arena  
-2. Cross Glass Desert  
-3. Survive Swamp  
-4. Outrun Beast  
-5. Hide Heresy  
-6. Survive Shipwreck  
+### 4. Survival
+1. Escape Arena
+2. Cross Glass Desert
+3. Survive Swamp
+4. Outrun Beast
+5. Hide Heresy
+6. Survive Shipwreck
 
-5. Redemption  
-1. Break Curse  
-2. Free Enslaved Tribe  
-3. Heal Mutant Child  
-4. Return Stolen Relic  
-5. Save Captive Queen  
-6. Undo Betrayal  
+### 5. Redemption
+1. Break Curse
+2. Free Enslaved Tribe
+3. Heal Mutant Child
+4. Return Stolen Relic
+5. Save Captive Queen
+6. Undo Betrayal
 
-6. Freedom  
-1. Flee Empire  
-2. Lead Slave Revolt  
-3. Escape God’s Curse  
-4. Cross Forbidden Sea  
-5. Live Beyond Law  
-6. Die Unchained  
+### 6. Freedom
+1. Flee Empire
+2. Lead Slave Revolt
+3. Escape God’s Curse
+4. Cross Forbidden Sea
+5. Live Beyond Law
+6. Die Unchained
 
 === THINGS ===
 
-1. Weapons  
-1. Meteor-Iron Gladius  
-2. Serpent-Scale Shield  
-3. Lion-Claw Gauntlet  
-4. Star-Metal Spear  
-5. Cursed Helmet  
-6. Blood-Drinking Dagger  
+### 1. Weapons
+1. Meteor-Iron Gladius
+2. Serpent-Scale Shield
+3. Lion-Claw Gauntlet
+4. Star-Metal Spear
+5. Cursed Helmet
+6. Blood-Drinking Dagger
 
-2. Relics  
-1. God’s Eye Orb  
-2. Imperial Seal Ring  
-3. Arena Victory Laurel  
-4. Queen’s Diadem  
-5. Beast Collar  
-6. Meteor Shard  
+### 2. Relics
+1. God’s Eye Orb
+2. Imperial Seal Ring
+3. Arena Victory Laurel
+4. Queen’s Diadem
+5. Beast Collar
+6. Meteor Shard
 
-3. Arcane Tools  
-1. Dream Mirror  
-2. Rune Tablet  
-3. Blood Compass  
-4. Echo Horn  
-5. Shadow Cloak  
-6. Star Chart  
+### 3. Arcane Tools
+1. Dream Mirror
+2. Rune Tablet
+3. Blood Compass
+4. Echo Horn
+5. Shadow Cloak
+6. Star Chart
 
-4. Personal Items  
-1. Family Sigil  
-2. Gladiator Token  
-3. Tribal Tattoo Ink  
-4. Poet’s Lyre  
-5. Legion Scarf  
-6. Beast Tooth Necklace  
+### 4. Personal Items
+1. Family Sigil
+2. Gladiator Token
+3. Tribal Tattoo Ink
+4. Poet’s Lyre
+5. Legion Scarf
+6. Beast Tooth Necklace
 
-5. Keys & Tokens  
-1. Vault Key  
-2. Arena Gate Pass  
-3. Sacred Grove Token  
-4. Imperial Dispatch Seal  
-5. Shipwreck Map  
-6. God’s Temple Sigil  
+### 5. Keys & Tokens
+1. Vault Key
+2. Arena Gate Pass
+3. Sacred Grove Token
+4. Imperial Dispatch Seal
+5. Shipwreck Map
+6. God’s Temple Sigil
 
-6. Contraband  
-1. Forbidden Scroll  
-2. Stolen God-Statue  
-3. Mutant Serum  
-4. Heretic Hymn  
-5. Rebel Manifesto  
-6. Cursed Coin  
+### 6. Contraband
+1. Forbidden Scroll
+2. Stolen God-Statue
+3. Mutant Serum
+4. Heretic Hymn
+5. Rebel Manifesto
+6. Cursed Coin
 
 === PLACES ===
 
-1. Empire & Arena  
-1. Colosseum of Beasts  
-2. Imperial Vault  
-3. Praetorian Barracks  
-4. Legion Outpost  
-5. Senate Ruins  
-6. Gladiator School  
+### 1. Empire & Arena
+1. Colosseum of Beasts
+2. Imperial Vault
+3. Praetorian Barracks
+4. Legion Outpost
+5. Senate Ruins
+6. Gladiator School
 
-2. Savage Lands  
-1. Jungle of Giants  
-2. Glass Desert  
-3. Ice Citadel  
-4. Swamp of Echoes  
-5. Mountain of Skulls  
-6. Ruined Atlantis  
+### 2. Savage Lands
+1. Jungle of Giants
+2. Glass Desert
+3. Ice Citadel
+4. Swamp of Echoes
+5. Mountain of Skulls
+6. Ruined Atlantis
 
-3. Divine Realms  
-1. Temple of Mars  
-2. Lunar Grotto  
-3. Minotaur Labyrinth  
-4. Naiad Pool  
-5. Harpy Nest  
-6. Cyclops Forge  
+### 3. Divine Realms
+1. Temple of Mars
+2. Lunar Grotto
+3. Minotaur Labyrinth
+4. Naiad Pool
+5. Harpy Nest
+6. Cyclops Forge
 
-4. Forbidden Zones  
-1. Sunless Sea  
-2. Meteor Crater  
-3. God’s Graveyard  
-4. Mutant Warren  
-5. Dreaming Caves  
-6. Shadow Marsh  
+### 4. Forbidden Zones
+1. Sunless Sea
+2. Meteor Crater
+3. God’s Graveyard
+4. Mutant Warren
+5. Dreaming Caves
+6. Shadow Marsh
 
-5. Border Crossings  
-1. Bridge of Spears  
-2. Desert Oasis  
-3. Jungle Gate  
-4. Ice Pass  
-5. Swamp Ferry  
-6. Ruin Arch  
+### 5. Border Crossings
+1. Bridge of Spears
+2. Desert Oasis
+3. Jungle Gate
+4. Ice Pass
+5. Swamp Ferry
+6. Ruin Arch
 
-6. Natural Wonders  
-1. Singing Dunes  
-2. Blood Falls  
-3. Crystal Forest  
-4. Sky-Tear Lake  
-5. Whispering Arch  
-6. Fire Mountain  
+### 6. Natural Wonders
+1. Singing Dunes
+2. Blood Falls
+3. Crystal Forest
+4. Sky-Tear Lake
+5. Whispering Arch
+6. Fire Mountain
 
 === FOES ===
 
-1. Imperial Tyrants  
-1. Corrupt Praetor  
-2. Arena Lanista  
-3. Spy Master  
-4. False Emperor  
-5. Legion Butcher  
-6. Imperial Inquisitor  
+### 1. Imperial Tyrants
+1. Corrupt Praetor
+2. Arena Lanista
+3. Spy Master
+4. False Emperor
+5. Legion Butcher
+6. Imperial Inquisitor
 
-2. Savage Kings  
-1. Beast-Worshipper King  
-2. Ice Warlord  
-3. Desert Cannibal  
-4. Swamp Sorcerer  
-5. Mountain Giant  
-6. Ruin Usurper  
+### 2. Savage Kings
+1. Beast-Worshipper King
+2. Ice Warlord
+3. Desert Cannibal
+4. Swamp Sorcerer
+5. Mountain Giant
+6. Ruin Usurper
 
-3. Divine Wrath  
-1. Scorned God  
-2. Cursed Oracle  
-3. Minotaur Champion  
-4. Vengeful Naiad  
-5. Harpy Queen  
-6. Cyclops Avenger  
+### 3. Divine Wrath
+1. Scorned God
+2. Cursed Oracle
+3. Minotaur Champion
+4. Vengeful Naiad
+5. Harpy Queen
+6. Cyclops Avenger
 
-4. Mutants & Abominations  
-1. Glass-Eye Stalker  
-2. Swamp Flesh-Beast  
-3. Meteor Mutant  
-4. Dream Leech  
-5. Shadow Stalker  
-6. Blood Vine Horror  
+### 4. Mutants & Abominations
+1. Glass-Eye Stalker
+2. Swamp Flesh-Beast
+3. Meteor Mutant
+4. Dream Leech
+5. Shadow Stalker
+6. Blood Vine Horror
 
-5. Betrayers  
-1. False Ally  
-2. Double Agent  
-3. Poisoned Friend  
-4. Stolen Identity  
-5. Leaking Tribune  
-6. Saboteur Slave  
+### 5. Betrayers
+1. False Ally
+2. Double Agent
+3. Poisoned Friend
+4. Stolen Identity
+5. Leaking Tribune
+6. Saboteur Slave
 
-6. Forces of Nature  
-1. Arena Crowd  
-2. Desert Storm  
-3. Jungle Predator  
-4. Glass Quicksand  
-5. Ice Serpent  
-6. Swamp Gas  
+### 6. Forces of Nature
+1. Arena Crowd
+2. Desert Storm
+3. Jungle Predator
+4. Glass Quicksand
+5. Ice Serpent
+6. Swamp Gas
 
 === MONSTERS ===
 
-1. Mythic Beasts  
-1. Sky Serpent  
-2. Lion-Scorpion  
-3. Ice Wyrm  
-4. Swamp Hydra  
-5. Mountain Roc  
-6. Ruin Golem  
+### 1. Mythic Beasts
+1. Sky Serpent
+2. Lion-Scorpion
+3. Ice Wyrm
+4. Swamp Hydra
+5. Mountain Roc
+6. Ruin Golem
 
-2. Divine Spawn  
-1. God’s Hound  
-2. Lunar Bat  
-3. Minotaur Spawn  
-4. Naiad Drowner  
-5. Harpy Swarm  
-6. Cyclops Pup  
+### 2. Divine Spawn
+1. God’s Hound
+2. Lunar Bat
+3. Minotaur Spawn
+4. Naiad Drowner
+5. Harpy Swarm
+6. Cyclops Pup
 
-3. Mutant Horrors  
-1. Glass-Skin Stalker  
-2. Blood Vine Creeper  
-3. Echo Mimic  
-4. Shadow Lurker  
-5. Meteor Wraith  
-6. Dream Devourer  
+### 3. Mutant Horrors
+1. Glass-Skin Stalker
+2. Blood Vine Creeper
+3. Echo Mimic
+4. Shadow Lurker
+5. Meteor Wraith
+6. Dream Devourer
 
-4. Arena Nightmares  
-1. Gladiator Ghost  
-2. Beast-Hybrid  
-3. Cursed Champion  
-4. Poison Mantis  
-5. Flame Scorpion  
-6. Iron Golem  
+### 4. Arena Nightmares
+1. Gladiator Ghost
+2. Beast-Hybrid
+3. Cursed Champion
+4. Poison Mantis
+5. Flame Scorpion
+6. Iron Golem
 
-5. Natural Terrors  
-1. Giant Scorpion  
-2. Man-Eater Boar  
-3. Sky-Eagle  
-4. Swamp Leech  
-5. Ice Wolf  
-6. Jungle Ape  
+### 5. Natural Terrors
+1. Giant Scorpion
+2. Man-Eater Boar
+3. Sky-Eagle
+4. Swamp Leech
+5. Ice Wolf
+6. Jungle Ape
 
-6. Cosmic Abominations  
-1. Sunless Sea Leviathan  
-2. Meteor Horror  
-3. God-Corpse Walker  
-4. Void Serpent  
-5. Star-Eater  
-6. Time-Lost Beast  
+### 6. Cosmic Abominations
+1. Sunless Sea Leviathan
+2. Meteor Horror
+3. God-Corpse Walker
+4. Void Serpent
+5. Star-Eater
+6. Time-Lost Beast
 
 === SIDES ===
 
-1. Imperial Factions  
-1. Roman Legion  
-2. Praetorian Guard  
-3. Senate Loyalists  
-4. Imperial Cult  
-5. Arena Syndicate  
-6. Spy Network  
+### 1. Imperial Factions
+1. Roman Legion
+2. Praetorian Guard
+3. Senate Loyalists
+4. Imperial Cult
+5. Arena Syndicate
+6. Spy Network
 
-2. Barbarian Tribes  
-1. Jungle Kings  
-2. Ice Clans  
-3. Desert Nomads  
-4. Swamp Dwellers  
-5. Mountain Giants  
-6. Ruin Raiders  
+### 2. Barbarian Tribes
+1. Jungle Kings
+2. Ice Clans
+3. Desert Nomads
+4. Swamp Dwellers
+5. Mountain Giants
+6. Ruin Raiders
 
-3. Divine Orders  
-1. Cult of Mars  
-2. Lunar Sisterhood  
-3. Minotaur Brotherhood  
-4. Naiad Guardians  
-5. Harpy Choir  
-6. Cyclops Forge  
+### 3. Divine Orders
+1. Cult of Mars
+2. Lunar Sisterhood
+3. Minotaur Brotherhood
+4. Naiad Guardians
+5. Harpy Choir
+6. Cyclops Forge
 
-4. Rebel Alliances  
-1. Slave Revolt  
-2. Exile Legion  
-3. Heretic Circle  
-4. Beast Brotherhood  
-5. Mutant Refuge  
-6. Poet’s Resistance  
+### 4. Rebel Alliances
+1. Slave Revolt
+2. Exile Legion
+3. Heretic Circle
+4. Beast Brotherhood
+5. Mutant Refuge
+6. Poet’s Resistance
 
-5. Foreign Powers  
-1. Atlantean Remnant  
-2. Egyptian Sky Cult  
-3. Persian Beast Lords  
-4. Celtic Dream Walkers  
-5. Germanic Ice Kings  
-6. Nubian Sun Warriors  
+### 5. Foreign Powers
+1. Atlantean Remnant
+2. Egyptian Sky Cult
+3. Persian Beast Lords
+4. Celtic Dream Walkers
+5. Germanic Ice Kings
+6. Nubian Sun Warriors
 
-6. Ideals  
-1. Empire Brings Order  
-2. Freedom Through Blood  
-3. Gods Demand Sacrifice  
-4. Beasts Are Kin  
-5. Knowledge is Power  
-6. Glory in Death  
+### 6. Ideals
+1. Empire Brings Order
+2. Freedom Through Blood
+3. Gods Demand Sacrifice
+4. Beasts Are Kin
+5. Knowledge is Power
+6. Glory in Death
 
 === TWISTS ===
 
-1. Identity Secrets  
-1. Hero is Heir  
-2. Foe is Sibling  
-3. Gladiator is Prince  
-4. Queen is Spy  
-5. God is Mortal  
-6. Beast is Kin  
+### 1. Identity Secrets
+1. Hero is Heir
+2. Foe is Sibling
+3. Gladiator is Prince
+4. Queen is Spy
+5. God is Mortal
+6. Beast is Kin
 
-2. Imperial Lies  
-1. Empire Stole Throne  
-2. Arena is Sacrifice  
-3. Gods are Prisoners  
-4. Legion Lost to Mutants  
-5. Emperor is Puppet  
-6. Victory is Illusion  
+### 2. Imperial Lies
+1. Empire Stole Throne
+2. Arena is Sacrifice
+3. Gods are Prisoners
+4. Legion Lost to Mutants
+5. Emperor is Puppet
+6. Victory is Illusion
 
-3. Divine Truths  
-1. Gods Fear Mortals  
-2. Beasts Are Divine  
-3. Meteor is God-Egg  
-4. Sunless Sea is Womb  
-5. Arena Crowds are Cursed  
-6. Dreams are Prophecy  
+### 3. Divine Truths
+1. Gods Fear Mortals
+2. Beasts Are Divine
+3. Meteor is God-Egg
+4. Sunless Sea is Womb
+5. Arena Crowds are Cursed
+6. Dreams are Prophecy
 
-4. Betrayals  
-1. Mentor sells Hero  
-2. Ally poisons Queen  
-3. Lover leaks Plans  
-4. Patron funds Foe  
-5. Tribune sabotages Legion  
-6. Shaman curses Tribe  
+### 4. Betrayals
+1. Mentor sells Hero
+2. Ally poisons Queen
+3. Lover leaks Plans
+4. Patron funds Foe
+5. Tribune sabotages Legion
+6. Shaman curses Tribe
 
-5. Cosmic Shifts  
-1. Sun Dies  
-2. Sea Rises  
-3. Stars Fall  
-4. Gods Awaken  
-5. Beasts Speak  
-6. Time Unspools  
+### 5. Cosmic Shifts
+1. Sun Dies
+2. Sea Rises
+3. Stars Fall
+4. Gods Awaken
+5. Beasts Speak
+6. Time Unspools
 
-6. Moral Choices  
-1. Kill God or Serve  
-2. Save One or Many  
-3. Truth or Empire  
-4. Freedom or Order  
-5. Power or Purity  
-6. Die Glorious or Live Free  
+### 6. Moral Choices
+1. Kill God or Serve
+2. Save One or Many
+3. Truth or Empire
+4. Freedom or Order
+5. Power or Purity
+6. Die Glorious or Live Free
 
 === RIDES ===
 
-1. Imperial Mounts  
-1. War Chariot  
-2. Legionary Horse  
-3. Praetorian Panther  
-4. Imperial Elephant  
-5. Tribune’s Griffin  
-6. Spy’s Falcon  
+### 1. Imperial Mounts
+1. War Chariot
+2. Legionary Horse
+3. Praetorian Panther
+4. Imperial Elephant
+5. Tribune’s Griffin
+6. Spy’s Falcon
 
-2. Savage Beasts  
-1. Lion Steed  
-2. Ice Wolf  
-3. Desert Serpent  
-4. Swamp Crocodile  
-5. Mountain Ram  
-6. Ruin Lizard  
+### 2. Savage Beasts
+1. Lion Steed
+2. Ice Wolf
+3. Desert Serpent
+4. Swamp Crocodile
+5. Mountain Ram
+6. Ruin Lizard
 
-3. Divine Conveyances  
-1. God’s Chariot  
-2. Lunar Swan  
-3. Minotaur Bull  
-4. Naiad Dolphin  
-5. Harpy Back  
-6. Cyclops Cart  
+### 3. Divine Conveyances
+1. God’s Chariot
+2. Lunar Swan
+3. Minotaur Bull
+4. Naiad Dolphin
+5. Harpy Back
+6. Cyclops Cart
 
-4. Mutant Rides  
-1. Glass-Skin Steed  
-2. Blood Vine Vine  
-3. Echo Bat  
-4. Shadow Panther  
-5. Meteor Hound  
-6. Dream Moth  
+### 4. Mutant Rides
+1. Glass-Skin Steed
+2. Blood Vine Vine
+3. Echo Bat
+4. Shadow Panther
+5. Meteor Hound
+6. Dream Moth
 
-5. Exotic Vehicles  
-1. Ruin Sled  
-2. Jungle Raft  
-3. Ice Sledge  
-4. Swamp Skiff  
-5. Mountain Lift  
-6. Arena Drill-Cart  
+### 5. Exotic Vehicles
+1. Ruin Sled
+2. Jungle Raft
+3. Ice Sledge
+4. Swamp Skiff
+5. Mountain Lift
+6. Arena Drill-Cart
 
-6. Mythic Mounts  
-1. Sky Serpent  
-2. Roc of Storms  
-3. Leviathan Back  
-4. Fire Lizard  
-5. Star-Horse  
-6. Void Panther  
+### 6. Mythic Mounts
+1. Sky Serpent
+2. Roc of Storms
+3. Leviathan Back
+4. Fire Lizard
+5. Star-Horse
+6. Void Panther
 
 === POLITICS ===
 
-1. Imperial Power  
-1. Bread and Circuses  
-2. Legion Loyalty  
-3. Divine Emperor  
-4. Arena Control  
-5. Spy Surveillance  
-6. Provincial Tribute  
+### 1. Imperial Power
+1. Bread and Circuses
+2. Legion Loyalty
+3. Divine Emperor
+4. Arena Control
+5. Spy Surveillance
+6. Provincial Tribute
 
-2. Tribal Rule  
-1. Beast Oath  
-2. Blood Succession  
-3. Shaman Judgment  
-4. Arena Trial  
-5. Mutant Exile  
-6. Ruin Inheritance  
+### 2. Tribal Rule
+1. Beast Oath
+2. Blood Succession
+3. Shaman Judgment
+4. Arena Trial
+5. Mutant Exile
+6. Ruin Inheritance
 
-3. Divine Mandate  
-1. God’s Will  
-2. Oracle Decree  
-3. Sacrifice Economy  
-4. Temple Law  
-5. Sacred Beast Rule  
-6. Meteor Prophecy  
+### 3. Divine Mandate
+1. God’s Will
+2. Oracle Decree
+3. Sacrifice Economy
+4. Temple Law
+5. Sacred Beast Rule
+6. Meteor Prophecy
 
-4. Rebellion  
-1. Slave Uprising  
-2. Gladiator Revolt  
-3. Heretic Sect  
-4. Exile Return  
-5. Beast Alliance  
-6. Poet’s Truth  
+### 4. Rebellion
+1. Slave Uprising
+2. Gladiator Revolt
+3. Heretic Sect
+4. Exile Return
+5. Beast Alliance
+6. Poet’s Truth
 
-5. Foreign Intrigue  
-1. Atlantean Espionage  
-2. Egyptian Sky Claims  
-3. Persian Beast Alliances  
-4. Celtic Dream Wars  
-5. Germanic Ice Pact  
-6. Nubian Sun Treaty  
+### 5. Foreign Intrigue
+1. Atlantean Espionage
+2. Egyptian Sky Claims
+3. Persian Beast Alliances
+4. Celtic Dream Wars
+5. Germanic Ice Pact
+6. Nubian Sun Treaty
 
-6. Ideological Wars  
-1. Empire vs Freedom  
-2. Gods vs Mortals  
-3. Beasts vs Men  
-4. Order vs Chaos  
-5. Knowledge vs Faith  
-6. Glory vs Survival  
+### 6. Ideological Wars
+1. Empire vs Freedom
+2. Gods vs Mortals
+3. Beasts vs Men
+4. Order vs Chaos
+5. Knowledge vs Faith
+6. Glory vs Survival
 
 === VIBES ===
 
-1. Sound  
-1. Arena Roar  
-2. Lion’s Cry  
-3. War Horn  
-4. Oracle Chant  
-5. Glass Wind  
-6. Mutant Hiss  
+### 1. Sound
+1. Arena Roar
+2. Lion’s Cry
+3. War Horn
+4. Oracle Chant
+5. Glass Wind
+6. Mutant Hiss
 
-2. Light  
-1. Blood Moon  
-2. Meteor Glow  
-3. Arena Torch  
-4. Lunar Beam  
-5. Swamp Mist  
-6. Ruin Sunbeam  
+### 2. Light
+1. Blood Moon
+2. Meteor Glow
+3. Arena Torch
+4. Lunar Beam
+5. Swamp Mist
+6. Ruin Sunbeam
 
-3. Smell  
-1. Blood Sand  
-2. Jungle Bloom  
-3. Ice Frost  
-4. Swamp Rot  
-5. Temple Incense  
-6. Mutant Ooze  
+### 3. Smell
+1. Blood Sand
+2. Jungle Bloom
+3. Ice Frost
+4. Swamp Rot
+5. Temple Incense
+6. Mutant Ooze
 
-4. Texture  
-1. Meteor Iron  
-2. Serpent Scale  
-3. Glass Shard  
-4. Beast Hide  
-5. Roman Bronze  
-6. Ruin Stone  
+### 4. Texture
+1. Meteor Iron
+2. Serpent Scale
+3. Glass Shard
+4. Beast Hide
+5. Roman Bronze
+6. Ruin Stone
 
-5. Weather  
-1. Blood Rain  
-2. Glass Storm  
-3. Ice Fog  
-4. Jungle Hum  
-5. Ruin Dust  
-6. Sunless Drizzle  
+### 5. Weather
+1. Blood Rain
+2. Glass Storm
+3. Ice Fog
+4. Jungle Hum
+5. Ruin Dust
+6. Sunless Drizzle
 
-6. Details  
-1. Gladiator Scar  
-2. Queen’s Tear  
-3. God’s Footprint  
-4. Mutant Eye  
-5. Beast Collar  
-6. Imperial Sigil  
+### 6. Details
+1. Gladiator Scar
+2. Queen’s Tear
+3. God’s Footprint
+4. Mutant Eye
+5. Beast Collar
+6. Imperial Sigil
 
 === FOLK ===
 
-1. Imperial Citizens  
-1. Bread Rioter  
-2. Arena Gambler  
-3. Street Poet  
-4. Wine Seller  
-5. Legion Widows  
-6. Imperial Bureaucrat  
+### 1. Imperial Citizens
+1. Bread Rioter
+2. Arena Gambler
+3. Street Poet
+4. Wine Seller
+5. Legion Widows
+6. Imperial Bureaucrat
 
-2. Tribal Peoples  
-1. Beast Dancer  
-2. Ice Weaver  
-3. Desert Singer  
-4. Swamp Fisher  
-5. Mountain Miner  
-6. Ruin Scavenger  
+### 2. Tribal Peoples
+1. Beast Dancer
+2. Ice Weaver
+3. Desert Singer
+4. Swamp Fisher
+5. Mountain Miner
+6. Ruin Scavenger
 
-3. Outcasts  
-1. Mutant Child  
-2. Exiled Scholar  
-3. Heretic Preacher  
-4. Cursed Gladiator  
-5. Shipwreck Survivor  
-6. Dream Haunted  
+### 3. Outcasts
+1. Mutant Child
+2. Exiled Scholar
+3. Heretic Preacher
+4. Cursed Gladiator
+5. Shipwreck Survivor
+6. Dream Haunted
 
-4. Artisans  
-1. Armor Smith  
-2. Beast Tamer  
-3. Rune Carver  
-4. Lyre Maker  
-5. Potion Brewer  
-6. Map Drawer  
+### 4. Artisans
+1. Armor Smith
+2. Beast Tamer
+3. Rune Carver
+4. Lyre Maker
+5. Potion Brewer
+6. Map Drawer
 
-5. Mystics  
-1. Bone Reader  
-2. Star Watcher  
-3. Echo Listener  
-4. Shadow Weaver  
-5. Blood Singer  
-6. Dream Interpreter  
+### 5. Mystics
+1. Bone Reader
+2. Star Watcher
+3. Echo Listener
+4. Shadow Weaver
+5. Blood Singer
+6. Dream Interpreter
 
-6. Foreigners  
-1. Atlantean Navigator  
-2. Egyptian Priest  
-3. Persian Beast Lord  
-4. Celtic Dreamer  
-5. Germanic Ice Shaman  
-6. Nubian Sun Dancer  
+### 6. Foreigners
+1. Atlantean Navigator
+2. Egyptian Priest
+3. Persian Beast Lord
+4. Celtic Dreamer
+5. Germanic Ice Shaman
+6. Nubian Sun Dancer
 
 === MAGIC ===
 
-1. Divine Gifts  
-1. God’s Strength  
-2. Lunar Vision  
-3. Minotaur Rage  
-4. Naiad Healing  
-5. Harpy Flight  
-6. Cyclops Craft  
+### 1. Divine Gifts
+1. God’s Strength
+2. Lunar Vision
+3. Minotaur Rage
+4. Naiad Healing
+5. Harpy Flight
+6. Cyclops Craft
 
-2. Blood Rites  
-1. Arena Sacrifice  
-2. Beast Bond  
-3. Ancestor Call  
-4. War Oath  
-5. Curse Binding  
-6. Blood Prophecy  
+### 2. Blood Rites
+1. Arena Sacrifice
+2. Beast Bond
+3. Ancestor Call
+4. War Oath
+5. Curse Binding
+6. Blood Prophecy
 
-3. Nature Arts  
-1. Beast Speech  
-2. Jungle Walk  
-3. Ice Shaping  
-4. Swamp Breath  
-5. Mountain Sense  
-6. Ruin Memory  
+### 3. Nature Arts
+1. Beast Speech
+2. Jungle Walk
+3. Ice Shaping
+4. Swamp Breath
+5. Mountain Sense
+6. Ruin Memory
 
-4. Arcane Secrets  
-1. Rune Activation  
-2. Star Divination  
-3. Dream Walking  
-4. Shadow Cloaking  
-5. Echo Mimicry  
-6. Meteor Channeling  
+### 4. Arcane Secrets
+1. Rune Activation
+2. Star Divination
+3. Dream Walking
+4. Shadow Cloaking
+5. Echo Mimicry
+6. Meteor Channeling
 
-5. Forbidden Magic  
-1. God Binding  
-2. Mutant Creation  
-3. Time Unspooling  
-4. Soul Stealing  
-5. Arena Crowd Control  
-6. Sunless Sea Summoning  
+### 5. Forbidden Magic
+1. God Binding
+2. Mutant Creation
+3. Time Unspooling
+4. Soul Stealing
+5. Arena Crowd Control
+6. Sunless Sea Summoning
 
-6. Healing Arts  
-1. Gladiator Mending  
-2. Beast Salve  
-3. Ice Poultice  
-4. Swamp Herb  
-5. Ruin Moss  
-6. Oracle’s Kiss  
+### 6. Healing Arts
+1. Gladiator Mending
+2. Beast Salve
+3. Ice Poultice
+4. Swamp Herb
+5. Ruin Moss
+6. Oracle’s Kiss
 
 === EVENTS ===
 
-1. Imperial Spectacles  
-1. Grand Arena Games  
-2. Imperial Triumph  
-3. God’s Festival  
-4. Legion Parade  
-5. Senate Purge  
-6. Praetorian Coup  
+### 1. Imperial Spectacles
+1. Grand Arena Games
+2. Imperial Triumph
+3. God’s Festival
+4. Legion Parade
+5. Senate Purge
+6. Praetorian Coup
 
-2. Tribal Rites  
-1. Beast Challenge  
-2. Ice Coronation  
-3. Desert Blood Oath  
-4. Swamp Drowning Trial  
-5. Mountain Ascension  
-6. Ruin Inheritance  
+### 2. Tribal Rites
+1. Beast Challenge
+2. Ice Coronation
+3. Desert Blood Oath
+4. Swamp Drowning Trial
+5. Mountain Ascension
+6. Ruin Inheritance
 
-3. Divine Interventions  
-1. God Walks Arena  
-2. Lunar Eclipse  
-3. Minotaur Escape  
-4. Naiad Flood  
-5. Harpy Swarm  
-6. Cyclops Rebellion  
+### 3. Divine Interventions
+1. God Walks Arena
+2. Lunar Eclipse
+3. Minotaur Escape
+4. Naiad Flood
+5. Harpy Swarm
+6. Cyclops Rebellion
 
-4. Cosmic Shifts  
-1. Meteor Fall  
-2. Sun Dies  
-3. Sea Rises  
-4. Stars Align  
-5. Gods Vanish  
-6. Beasts Speak  
+### 4. Cosmic Shifts
+1. Meteor Fall
+2. Sun Dies
+3. Sea Rises
+4. Stars Align
+5. Gods Vanish
+6. Beasts Speak
 
-5. Rebellions  
-1. Slave Uprising  
-2. Gladiator Revolt  
-3. Heretic Uprising  
-4. Exile Return  
-5. Beast Alliance Forms  
-6. Poet’s Truth Spreads  
+### 5. Rebellions
+1. Slave Uprising
+2. Gladiator Revolt
+3. Heretic Uprising
+4. Exile Return
+5. Beast Alliance Forms
+6. Poet’s Truth Spreads
 
-6. Disasters  
-1. Arena Collapse  
-2. Jungle Fire  
-3. Ice Quake  
-4. Swamp Plague  
-5. Ruin Collapse  
-6. Mutant Bloom  
+### 6. Disasters
+1. Arena Collapse
+2. Jungle Fire
+3. Ice Quake
+4. Swamp Plague
+5. Ruin Collapse
+6. Mutant Bloom
 
 === MEN’S NAMES ===
 
-1. Roman Nobility  
-1. Marcus  
-2. Lucius  
-3. Gaius  
-4. Titus  
-5. Decimus  
-6. Cassius  
+### 1. Roman Nobility
+1. Marcus
+2. Lucius
+3. Gaius
+4. Titus
+5. Decimus
+6. Cassius
 
-2. Legionaries  
-1. Valerius  
-2. Caius  
-3. Flavius  
-4. Maximus  
-5. Drusus  
-6. Severus  
+### 2. Legionaries
+1. Valerius
+2. Caius
+3. Flavius
+4. Maximus
+5. Drusus
+6. Severus
 
-3. Barbarian Kings  
-1. Brennus  
-2. Arminius  
-3. Spartacus  
-4. Boudica (male variant: Boudix)  
-5. Vercingetorix  
-6. Alaric  
+### 3. Barbarian Kings
+1. Brennus
+2. Arminius
+3. Spartacus
+4. Boudica (male variant: Boudix)
+5. Vercingetorix
+6. Alaric
 
-4. Mythic Heroes  
-1. Alerion  
-2. Theron  
-3. Kaelos  
-4. Dravik  
-5. Morvus  
-6. Rhykon  
+### 4. Mythic Heroes
+1. Alerion
+2. Theron
+3. Kaelos
+4. Dravik
+5. Morvus
+6. Rhykon
 
-5. Exiles & Outcasts  
-1. Cassian  
-2. Lucan  
-3. Varro  
-4. Silas  
-5. Dorian  
-6. Rurik  
+### 5. Exiles & Outcasts
+1. Cassian
+2. Lucan
+3. Varro
+4. Silas
+5. Dorian
+6. Rurik
 
-6. Divine-Touched  
-1. Solon (Sun-Blessed)  
-2. Lunarius (Moon-Marked)  
-3. Ferrox (Beast-Blood)  
-4. Stonn (Ruin-Born)  
-5. Veyth (Shadow-Walked)  
-6. Myros (Star-Touched)  
+### 6. Divine-Touched
+1. Solon (Sun-Blessed)
+2. Lunarius (Moon-Marked)
+3. Ferrox (Beast-Blood)
+4. Stonn (Ruin-Born)
+5. Veyth (Shadow-Walked)
+6. Myros (Star-Touched)
 
 === WOMEN’S NAMES ===
 
-1. Imperial Ladies  
-1. Livia  
-2. Octavia  
-3. Cornelia  
-4. Valeria  
-5. Antonia  
-6. Julia  
+### 1. Imperial Ladies
+1. Livia
+2. Octavia
+3. Cornelia
+4. Valeria
+5. Antonia
+6. Julia
 
-2. Priestesses & Oracles  
-1. Vesta  
-2. Diana  
-3. Selene  
-4. Amara  
-5. Thalassa  
-6. Nyx  
+### 2. Priestesses & Oracles
+1. Vesta
+2. Diana
+3. Selene
+4. Amara
+5. Thalassa
+6. Nyx
 
-3. Barbarian Queens  
-1. Boudica  
-2. Cartimandua  
-3. Veleda  
-4. Tanith  
-5. Epona  
-6. Rhiannon  
+### 3. Barbarian Queens
+1. Boudica
+2. Cartimandua
+3. Veleda
+4. Tanith
+5. Epona
+6. Rhiannon
 
-4. Mythic Heroines  
-1. Lyra  
-2. Seraphine  
-3. Isolde  
-4. Morwen  
-5. Elara  
-6. Kaela  
+### 4. Mythic Heroines
+1. Lyra
+2. Seraphine
+3. Isolde
+4. Morwen
+5. Elara
+6. Kaela
 
-5. Outcasts & Rebels  
-1. Cassia  
-2. Livana  
-3. Drusilla  
-4. Sibylla  
-5. Valona  
-6. Thera  
+### 5. Outcasts & Rebels
+1. Cassia
+2. Livana
+3. Drusilla
+4. Sibylla
+5. Valona
+6. Thera
 
-6. Divine-Touched  
-1. Lunessa (Moon-Child)  
-2. Solara (Sun-Daughter)  
-3. Ferria (Beast-Sister)  
-4. Stonna (Ruin-Walker)  
-5. Veyra (Shadow-Seer)  
-6. Myrana (Star-Born)  
+### 6. Divine-Touched
+1. Lunessa (Moon-Child)
+2. Solara (Sun-Daughter)
+3. Ferria (Beast-Sister)
+4. Stonna (Ruin-Walker)
+5. Veyra (Shadow-Seer)
+6. Myrana (Star-Born)
 
 === PLOT ===
 
-1. Setup  
-1. [HERO] wins [THING] in [ARENA] at [PLACE].  
-2. [HERO]’s [THING] reveals truth about [PARENTAGE].  
-3. [HERO] witnesses [GOD] die at [PLACE].  
-4. [ALLY] gives [HERO] stolen [THING] before death.  
-5. [HERO] is exiled for [HERESY] to [PLACE].  
-6. [HERO] finds [SECRET] in [RUIN].  
+### 1. Setup
+1. [HERO] wins [THING] in [ARENA] at [PLACE].
+2. [HERO]’s [THING] reveals truth about [PARENTAGE].
+3. [HERO] witnesses [GOD] die at [PLACE].
+4. [ALLY] gives [HERO] stolen [THING] before death.
+5. [HERO] is exiled for [HERESY] to [PLACE].
+6. [HERO] finds [SECRET] in [RUIN].
 
-2. Complication  
-1. [HERO]’s [RIDE] is killed by [FOE].  
-2. [ALLY] is revealed as [SPY] for [SIDE].  
-3. [HERO] is framed for [MURDER] by [TRAITOR].  
-4. [MISSION] requires [THING] held by [MONSTER].  
-5. [HERO]’s [TIE] is captured by [FOES] at [PLACE].  
-6. [HERO]’s [BEAST] turns against them.  
+### 2. Complication
+1. [HERO]’s [RIDE] is killed by [FOE].
+2. [ALLY] is revealed as [SPY] for [SIDE].
+3. [HERO] is framed for [MURDER] by [TRAITOR].
+4. [MISSION] requires [THING] held by [MONSTER].
+5. [HERO]’s [TIE] is captured by [FOES] at [PLACE].
+6. [HERO]’s [BEAST] turns against them.
 
-3. Turning Point  
-1. [HERO] uncovers [TWIST]: [EMPEROR] is [IMPOSTOR].  
-2. [HERO] must choose: save [TIE] or stop [RITUAL].  
-3. [RIDE] is sacrificed in [DESERT].  
-4. [HERO] allies with [TRIBE] against [EMPIRE].  
-5. [HERO] learns [FOE] is [BLOOD KIN].  
-6. [HERO]’s faith in [GOD] shatters.  
+### 3. Turning Point
+1. [HERO] uncovers [TWIST]: [EMPEROR] is [IMPOSTOR].
+2. [HERO] must choose: save [TIE] or stop [RITUAL].
+3. [RIDE] is sacrificed in [DESERT].
+4. [HERO] allies with [TRIBE] against [EMPIRE].
+5. [HERO] learns [FOE] is [BLOOD KIN].
+6. [HERO]’s faith in [GOD] shatters.
 
-4. Crisis  
-1. [HERO] is captured by [INQUISITOR] at [PLACE].  
-2. [ALLY] sacrifices self to kill [MONSTER].  
-3. [TIE] is mutated by [MAGIC].  
-4. [MISSION] is trap to free [ABOMINATION].  
-5. [HERO]’s name is erased from [RECORDS].  
-6. [HERO]’s [THING] reveals they caused [DISASTER].  
+### 4. Crisis
+1. [HERO] is captured by [INQUISITOR] at [PLACE].
+2. [ALLY] sacrifices self to kill [MONSTER].
+3. [TIE] is mutated by [MAGIC].
+4. [MISSION] is trap to free [ABOMINATION].
+5. [HERO]’s name is erased from [RECORDS].
+6. [HERO]’s [THING] reveals they caused [DISASTER].
 
-5. Climax  
-1. [HERO] duels [FOE] in [ARENA] at eclipse.  
-2. [HERO] crashes [RIDE] into [GOD’S ALTAR].  
-3. [HERO] confronts [EMPEROR] in [PALACE].  
-4. [HERO] uses [MAGIC] to free [BEAST].  
-5. [HERO] sacrifices [RIDE] to save [TIE].  
-6. [HERO] shatters [GOD’S STATUE], defying [SIDE].  
+### 5. Climax
+1. [HERO] duels [FOE] in [ARENA] at eclipse.
+2. [HERO] crashes [RIDE] into [GOD’S ALTAR].
+3. [HERO] confronts [EMPEROR] in [PALACE].
+4. [HERO] uses [MAGIC] to free [BEAST].
+5. [HERO] sacrifices [RIDE] to save [TIE].
+6. [HERO] shatters [GOD’S STATUE], defying [SIDE].
 
-6. Aftermath  
-1. [HERO] walks into [SUNLESS SEA]—legend born.  
-2. [EMPIRE] pretends nothing happened.  
-3. [HERO] buries [THING] under [STAR STONE].  
-4. [HERO] becomes song in [BAZAAR].  
-5. [RIDE]’s bones mark [BATTLEFIELD].  
-6. [HERO]’s [TIE] inherits [MISSION]—cycle continues.  
+
+### 6. Aftermath
+1. [HERO] walks into [SUNLESS SEA]—legend born.
+2. [EMPIRE] pretends nothing happened.
+3. [HERO] buries [THING] under [STAR STONE].
+4. [HERO] becomes song in [BAZAAR].
+5. [RIDE]’s bones mark [BATTLEFIELD].
+6. [HERO]’s [TIE] inherits [MISSION]—cycle continues.
 
 
 

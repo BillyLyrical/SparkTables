@@ -4,669 +4,666 @@ The life and writings of Miguel de Cervantes Saavedra (aka Cervantes)
 
 ===== Roles =====
 
-1. The Disillusioned Idealist  
-1. Wounded veteran dreaming of lost chivalry  
-2. Falsely accused scholar seeking vindication  
-3. Former noble stripped of titles and fortune  
-4. Quixotic poet battling windmills of bureaucracy  
-5. Broken priest clinging to faded faith  
-6. Idealistic scribe exposing court corruption  
+### 1. The Disillusioned Idealist
+1. Wounded veteran dreaming of lost chivalry
+2. Falsely accused scholar seeking vindication
+3. Former noble stripped of titles and fortune
+4. Quixotic poet battling windmills of bureaucracy
+5. Broken priest clinging to faded faith
+6. Idealistic scribe exposing court corruption
 
-2. The Cunning Survivor  
-1. Streetwise orphan fluent in lies and lockpicks  
-2. Deserting soldier turned con artist  
-3. Gambler who wagers in secrets, not coin  
-4. Ex-galley slave with scars and hidden maps  
-5. Smuggler fluent in seven coastal dialects  
-6. Fake exorcist selling holy water (and rumors)  
+### 2. The Cunning Survivor
+1. Streetwise orphan fluent in lies and lockpicks
+2. Deserting soldier turned con artist
+3. Gambler who wagers in secrets, not coin
+4. Ex-galley slave with scars and hidden maps
+5. Smuggler fluent in seven coastal dialects
+6. Fake exorcist selling holy water (and rumors)
 
-3. The Loyal Companion  
-1. Stoic squire bearing his master’s madness  
-2. Clever peasant girl disguised as a page  
-3. Retired barber-surgeon with steady hands  
-4. Moorish servant guarding forbidden knowledge  
-5. Talking mule (or is it just the wine?)  
-6. Faithful dog who fetches keys—and trouble  
+### 3. The Loyal Companion
+1. Stoic squire bearing his master’s madness
+2. Clever peasant girl disguised as a page
+3. Retired barber-surgeon with steady hands
+4. Moorish servant guarding forbidden knowledge
+5. Talking mule (or is it just the wine?)
+6. Faithful dog who fetches keys—and trouble
 
-4. The Shadowed Adversary  
-1. Inquisitor hunting heresy (and personal grudges)  
-2. Rival author sabotaging manuscripts  
-3. Aristocrat collecting duels like trophies  
-4. Bandit queen ruling the Sierra Morena  
-5. Ottoman spy posing as a merchant  
-6. Envious magician cursing inkwells dry  
+### 4. The Shadowed Adversary
+1. Inquisitor hunting heresy (and personal grudges)
+2. Rival author sabotaging manuscripts
+3. Aristocrat collecting duels like trophies
+4. Bandit queen ruling the Sierra Morena
+5. Ottoman spy posing as a merchant
+6. Envious magician cursing inkwells dry
 
-5. The Eccentric Creator  
-1. Mad inventor building flying machines  
-2. Blind balladeer who sings true prophecies  
-3. Alchemist turning lead into debts  
-4. Playwright staging life as tragicomedy  
-5. Painter capturing souls in portraits  
-6. Printer smuggling forbidden books  
+### 5. The Eccentric Creator
+1. Mad inventor building flying machines
+2. Blind balladeer who sings true prophecies
+3. Alchemist turning lead into debts
+4. Playwright staging life as tragicomedy
+5. Painter capturing souls in portraits
+6. Printer smuggling forbidden books
 
-6. The Pilgrim Seeker  
-1. Pilgrim walking to Compostela for a dead friend  
-2. Exiled Morisco searching for lost manuscripts  
-3. Nun escaping the convent with a stolen relic  
-4. Sailor chasing a ship seen only in dreams  
-5. Astrologer decoding stars to rewrite fate  
-6. Penitent dragging chains to atone for betrayal  
+### 6. The Pilgrim Seeker
+1. Pilgrim walking to Compostela for a dead friend
+2. Exiled Morisco searching for lost manuscripts
+3. Nun escaping the convent with a stolen relic
+4. Sailor chasing a ship seen only in dreams
+5. Astrologer decoding stars to rewrite fate
+6. Penitent dragging chains to atone for betrayal
 
 ===== Ties =====
 
-1. The Oath of Folly  
-1. Sworn to protect a madman who believes he’s a knight—though he knows the truth  
-2. Vowed to deliver a letter that never existed, just to spare a dying man’s hope  
-3. Bound by a duel promise never fought—because the challenger vanished into the sea  
-4. Swore on a holy relic… that was stolen from a brothel  
-5. Made a pact with a ghost—only the ghost remembers it  
-6. Promised to write a book… but the ink is made from his own tears  
+### 1. The Oath of Folly
+1. Sworn to protect a madman who believes he’s a knight—though he knows the truth
+2. Vowed to deliver a letter that never existed, just to spare a dying man’s hope
+3. Bound by a duel promise never fought—because the challenger vanished into the sea
+4. Swore on a holy relic… that was stolen from a brothel
+5. Made a pact with a ghost—only the ghost remembers it
+6. Promised to write a book… but the ink is made from his own tears
 
-2. The Debt of Dust  
-1. Owes his life to the beggar who gave him his last crust—now the beggar demands his voice  
-2. Borrowed coin from a usurer who collects favors… and secrets  
-3. Stole bread to feed a child—now the child is a nun who recognizes his face  
-4. Took a stranger’s coat in a storm—now it’s stitched with a map to a buried treasure  
-5. Borrowed a horse… that belonged to the Inquisition  
-6. Accepted a gift of wine—now the bottle whispers names of the dead  
+### 2. The Debt of Dust
+1. Owes his life to the beggar who gave him his last crust—now the beggar demands his voice
+2. Borrowed coin from a usurer who collects favors… and secrets
+3. Stole bread to feed a child—now the child is a nun who recognizes his face
+4. Took a stranger’s coat in a storm—now it’s stitched with a map to a buried treasure
+5. Borrowed a horse… that belonged to the Inquisition
+6. Accepted a gift of wine—now the bottle whispers names of the dead
 
-3. The Bond of Misrecognition  
-1. Mistaken for a nobleman—now he must play the role, or his family is arrested  
-2. Believed to be a saint—though he’s never prayed  
-3. Thought to be the lost son of a duke—his real mother was a washerwoman  
-4. Feared as a sorcerer—because he once recited poetry that predicted a plague  
-5. Honored as a war hero—when he only hid in a barrel during battle  
-6. Revered as a prophet—because he accidentally spoke a truth no one wanted to hear  
+### 3. The Bond of Misrecognition
+1. Mistaken for a nobleman—now he must play the role, or his family is arrested
+2. Believed to be a saint—though he’s never prayed
+3. Thought to be the lost son of a duke—his real mother was a washerwoman
+4. Feared as a sorcerer—because he once recited poetry that predicted a plague
+5. Honored as a war hero—when he only hid in a barrel during battle
+6. Revered as a prophet—because he accidentally spoke a truth no one wanted to hear
 
-4. The Chain of Shared Shame  
-1. Two thieves who stole the same relic—and now both are haunted by its curse  
-2. A priest and a prostitute who confessed each other’s sins—then vanished together  
-3. Rival authors who plagiarized the same manuscript… and now write it together  
-4. A soldier and his captain who abandoned a comrade—now they hear his footsteps in every town  
-5. A mother and daughter who both lied about the father’s death—now they can’t speak his name  
-6. Two lovers who betrayed each other to save their families—now they meet in disguise every year  
+### 4. The Chain of Shared Shame
+1. Two thieves who stole the same relic—and now both are haunted by its curse
+2. A priest and a prostitute who confessed each other’s sins—then vanished together
+3. Rival authors who plagiarized the same manuscript… and now write it together
+4. A soldier and his captain who abandoned a comrade—now they hear his footsteps in every town
+5. A mother and daughter who both lied about the father’s death—now they can’t speak his name
+6. Two lovers who betrayed each other to save their families—now they meet in disguise every year
 
-5. The Echo of a Lost Name  
-1. A child raised as an orphan—knows only the name whispered in her dreams  
-2. A widow who speaks to her husband’s ghost… and he answers in someone else’s voice  
-3. A scribe who copies letters from the dead—each one signed by a different hand  
-4. A dog that follows a man who died 20 years ago—no one else sees the man  
-5. A prisoner who writes letters to his wife… who died before he was jailed  
-6. A blind minstrel sings a ballad about a man who never existed—yet everyone weeps  
+### 5. The Echo of a Lost Name
+1. A child raised as an orphan—knows only the name whispered in her dreams
+2. A widow who speaks to her husband’s ghost… and he answers in someone else’s voice
+3. A scribe who copies letters from the dead—each one signed by a different hand
+4. A dog that follows a man who died 20 years ago—no one else sees the man
+5. A prisoner who writes letters to his wife… who died before he was jailed
+6. A blind minstrel sings a ballad about a man who never existed—yet everyone weeps
 
-6. The Pact of the Unwritten  
-1. Two strangers met at a crossroads—swore never to speak again… and now can’t stop thinking of each other  
-2. A man and his shadow—bound when he stole a name from a gravestone  
-3. A playwright and his muse—she’s a figment, but she writes his endings  
-4. A thief and his mirror—whenever he lies, it shows his true face  
-5. A monk and a book—written by no hand, read only when the moon is full  
-6. A soldier and his silence—after he killed a friend, he lost the power to speak… and the dead began to listen  
+### 6. The Pact of the Unwritten
+1. Two strangers met at a crossroads—swore never to speak again… and now can’t stop thinking of each other
+2. A man and his shadow—bound when he stole a name from a gravestone
+3. A playwright and his muse—she’s a figment, but she writes his endings
+4. A thief and his mirror—whenever he lies, it shows his true face
+5. A monk and a book—written by no hand, read only when the moon is full
+6. A soldier and his silence—after he killed a friend, he lost the power to speak… and the dead began to listen
 
 ===== Needs =====
 
-1. The Unfinished Quest  
-1. Restore a tarnished name—even if it was never noble to begin with  
-2. Write a book so true it shames liars into silence  
-3. Find the brother lost to the Barbary corsairs—now rumored to be a eunuch in an Ottoman court  
-4. Rebuild a ruined chapel using only coins earned honestly (a near-impossible vow in Spain)  
-5. Deliver an unsent letter to a woman who’s been dead ten years  
-6. Prove that madness can be a form of wisdom  
+### 1. The Unfinished Quest
+1. Restore a tarnished name—even if it was never noble to begin with
+2. Write a book so true it shames liars into silence
+3. Find the brother lost to the Barbary corsairs—now rumored to be a eunuch in an Ottoman court
+4. Rebuild a ruined chapel using only coins earned honestly (a near-impossible vow in Spain)
+5. Deliver an unsent letter to a woman who’s been dead ten years
+6. Prove that madness can be a form of wisdom
 
-2. The Burden of Witness  
-1. Record every injustice seen—knowing no one will read the pages  
-2. Speak for the galley slaves, though your tongue is branded  
-3. Testify against a noble—even if it means exile or the garrote  
-4. Preserve the songs of the Moriscos before their voices are erased  
-5. Uncover who truly burned the royal library… and why  
-6. Keep alive the memory of a battle no one won  
+### 2. The Burden of Witness
+1. Record every injustice seen—knowing no one will read the pages
+2. Speak for the galley slaves, though your tongue is branded
+3. Testify against a noble—even if it means exile or the garrote
+4. Preserve the songs of the Moriscos before their voices are erased
+5. Uncover who truly burned the royal library… and why
+6. Keep alive the memory of a battle no one won
 
-3. The Hunger for Redemption  
-1. Atone for a betrayal by saving the betrayer’s child  
-2. Earn enough coin to buy back your family’s stolen land—without stealing  
-3. Confess a crime you didn’t commit… to spare the real culprit  
-4. Rebuild trust with a companion you abandoned in Algiers  
-5. Heal the wound you gave a friend in a drunken duel  
-6. Die with your hands clean—even if your soul is stained  
+### 3. The Hunger for Redemption
+1. Atone for a betrayal by saving the betrayer’s child
+2. Earn enough coin to buy back your family’s stolen land—without stealing
+3. Confess a crime you didn’t commit… to spare the real culprit
+4. Rebuild trust with a companion you abandoned in Algiers
+5. Heal the wound you gave a friend in a drunken duel
+6. Die with your hands clean—even if your soul is stained
 
-4. The Mirage of Nobility  
-1. Become a gentleman not by blood—but by deeds so absurd they’re remembered  
-2. Earn a coat of arms by rescuing someone who doesn’t want saving  
-3. Prove that virtue matters more than lineage—at a court that laughs at the idea  
-4. Win a lady’s favor by tilting at a mill—then convince her it was courage, not folly  
-5. Be knighted by a king who doesn’t exist (yet believes he does)  
-6. Leave a legacy that outlives the lie you built it on  
+### 4. The Mirage of Nobility
+1. Become a gentleman not by blood—but by deeds so absurd they’re remembered
+2. Earn a coat of arms by rescuing someone who doesn’t want saving
+3. Prove that virtue matters more than lineage—at a court that laughs at the idea
+4. Win a lady’s favor by tilting at a mill—then convince her it was courage, not folly
+5. Be knighted by a king who doesn’t exist (yet believes he does)
+6. Leave a legacy that outlives the lie you built it on
 
-5. The Whisper of Truth  
-1. Expose a saint who works miracles with mirrors and mercury  
-2. Reveal that the Duke’s “miraculous” relic is a chicken bone  
-3. Publish a satire so sharp it forces power to laugh at itself  
-4. Prove love exists beyond dowries and duels  
-5. Show that a thief can be more honest than a judge  
-6. Write a story where the fool speaks the final truth—and lives  
+### 5. The Whisper of Truth
+1. Expose a saint who works miracles with mirrors and mercury
+2. Reveal that the Duke’s “miraculous” relic is a chicken bone
+3. Publish a satire so sharp it forces power to laugh at itself
+4. Prove love exists beyond dowries and duels
+5. Show that a thief can be more honest than a judge
+6. Write a story where the fool speaks the final truth—and lives
 
-6. The Longing for Home  
-1. Return to a village that erased your name from its records  
-2. Find the inn where you last saw your father—now a prison  
-3. Reclaim the family sword, sold for bread during the famine  
-4. Sleep one night in your childhood bed—though the roof has caved in  
-5. Hear your mother’s lullaby sung by a stranger in a foreign port  
-6. Die within sight of the river where you caught your first fish—even if you must crawl the last league  
+### 6. The Longing for Home
+1. Return to a village that erased your name from its records
+2. Find the inn where you last saw your father—now a prison
+3. Reclaim the family sword, sold for bread during the famine
+4. Sleep one night in your childhood bed—though the roof has caved in
+5. Hear your mother’s lullaby sung by a stranger in a foreign port
+6. Die within sight of the river where you caught your first fish—even if you must crawl the last league
 
 ===== Things =====
 
-1. Lost Manuscripts & Forbidden Texts  
-1. The Unbound Quarto – A leather-wrapped stack of pages detailing a banned satire on nobility; ink still smudges when touched.  
-2. Don Quixote’s First Draft – Scribbled margins reveal the knight as a mad prophet who foresaw real disasters.  
-3. Captive’s Codex – Written during captivity in Algiers; ciphered poems hint at buried Ottoman gold.  
-4. The Play That Was Burned – A script censored by the Inquisition—reading it aloud causes whispers in old Castilian.  
-5. Galley Slave’s Confession – A sailor’s testament naming corrupt officials; signed in blood and seawater.  
+### 1. Lost Manuscripts & Forbidden Texts
+1. The Unbound Quarto – A leather-wrapped stack of pages detailing a banned satire on nobility; ink still smudges when touched.
+2. Don Quixote’s First Draft – Scribbled margins reveal the knight as a mad prophet who foresaw real disasters.
+3. Captive’s Codex – Written during captivity in Algiers; ciphered poems hint at buried Ottoman gold.
+4. The Play That Was Burned – A script censored by the Inquisition—reading it aloud causes whispers in old Castilian.
+5. Galley Slave’s Confession – A sailor’s testament naming corrupt officials; signed in blood and seawater.
 6. Mirror of Chivalry – A manuscript that alters its text based on the reader’s ideals—truth or delusion?
 
-2. War-Torn Relics of Service  
-1. Limpia Musket – Fired at Lepanto; misfires once per session, but never harms its wielder.  
-2. Shattered Visor – From a fallen knight; wearer hears phantom war horns at dusk.  
-3. Naval Compass – Always points toward the nearest battlefield, past or present.  
-4. Flag Fragment – Torn from a galley banner; grants courage, but curses bearer with sea-longing.  
-5. Bullet Pouch – Contains one bullet etched with a name—never runs out if vengeance is sworn.  
+### 2. War-Torn Relics of Service
+1. Limpia Musket – Fired at Lepanto; misfires once per session, but never harms its wielder.
+2. Shattered Visor – From a fallen knight; wearer hears phantom war horns at dusk.
+3. Naval Compass – Always points toward the nearest battlefield, past or present.
+4. Flag Fragment – Torn from a galley banner; grants courage, but curses bearer with sea-longing.
+5. Bullet Pouch – Contains one bullet etched with a name—never runs out if vengeance is sworn.
 6. Sword Without a Hand – Hilt only, wrapped in salt-stained cloth; summons ghostly arm to wield it.
 
-3. Illusions of Knighthood  
-1. Rusty Helmet of La Mancha – Grants grand speeches and delusions of valor; charisma soars, sanity wavers.  
-2. Windmill Gear – Pulled from a destroyed mill; turns slowly when lies are spoken nearby.  
-3. Knight’s Oath Scroll – Glows when a promise is broken; burns the liar’s fingers.  
-4. Dulcinea Figurine – Carved from almond wood; weeps sap when deception clouds love.  
-5. Horse’s Bridle – Once belonged to Rocinante; makes any nag seem noble for one hour.  
+### 3. Illusions of Knighthood
+1. Rusty Helmet of La Mancha – Grants grand speeches and delusions of valor; charisma soars, sanity wavers.
+2. Windmill Gear – Pulled from a destroyed mill; turns slowly when lies are spoken nearby.
+3. Knight’s Oath Scroll – Glows when a promise is broken; burns the liar’s fingers.
+4. Dulcinea Figurine – Carved from almond wood; weeps sap when deception clouds love.
+5. Horse’s Bridle – Once belonged to Rocinante; makes any nag seem noble for one hour.
 6. Chivalric Codex – A book that rewrites itself into whatever tale the holder believes they’re in.
 
-4. Prisoner’s Secrets & Escape Aids  
-1. Tunnel Map Tattoo – On a palm; fades after one use, revealing an escape route.  
-2. Coin with Hidden File – Hollow doubloon contains a sliver of steel—useful, deadly, silent.  
-3. Slave Ledger – Names hundreds sold; returning it ignites rebellion, erases it ensures survival.  
-4. Algerian Prayer Beads – Each bead holds a whispered confession; strung by Cervantes himself.  
-5. Iron Pen – Writes in blood if no ink is available; words appear on skin if paper fails.  
+### 4. Prisoner’s Secrets & Escape Aids
+1. Tunnel Map Tattoo – On a palm; fades after one use, revealing an escape route.
+2. Coin with Hidden File – Hollow doubloon contains a sliver of steel—useful, deadly, silent.
+3. Slave Ledger – Names hundreds sold; returning it ignites rebellion, erases it ensures survival.
+4. Algerian Prayer Beads – Each bead holds a whispered confession; strung by Cervantes himself.
+5. Iron Pen – Writes in blood if no ink is available; words appear on skin if paper fails.
 6. Key of Forgotten Cells – Fits no known lock—until the right prison remembers it.
 
-5. Literary Ciphers & Arcane Ink  
-1. Inkwell of Truth – Words written in it cannot lie—but reality bends to match them.  
-2. Quill of the Mad Scribe – Feathers from a raven that watched Cervantes write; ideas flow, sleep vanishes.  
-3. Cipher Wheel – Aligns letters to reveal hidden messages in classic texts; may unlock divine or demonic speech.  
-4. Blank Folio – Fills with a story the reader most fears or desires—always in third person.  
-5. Seal of the Royal Scribe – Authenticates any document as law; bears a lion with a broken chain.  
+### 5. Literary Ciphers & Arcane Ink
+1. Inkwell of Truth – Words written in it cannot lie—but reality bends to match them.
+2. Quill of the Mad Scribe – Feathers from a raven that watched Cervantes write; ideas flow, sleep vanishes.
+3. Cipher Wheel – Aligns letters to reveal hidden messages in classic texts; may unlock divine or demonic speech.
+4. Blank Folio – Fills with a story the reader most fears or desires—always in third person.
+5. Seal of the Royal Scribe – Authenticates any document as law; bears a lion with a broken chain.
 6. Poisoned Draft – A play script laced with toxin; reciting it aloud can sicken listeners.
 
-6. Wandering Tokens of Fate  
-1. Wayfarer’s Boots – Always lead toward adventure—even if the wearer resists.  
-2. Coin of Two Faces – One side king, one side fool; decides fate when flipped, never lands edge-up.  
-3. Wine Flask of Memory – Drink reveals a forgotten truth—or a beautiful lie.  
-4. Pilgrim’s Staff – Marks its owner as neutral in all conflicts; animals and outcasts offer aid.  
-5. Map of Nowhere – Depicts villages that exist only in stories; entering one makes it real—for a time.  
+### 6. Wandering Tokens of Fate
+1. Wayfarer’s Boots – Always lead toward adventure—even if the wearer resists.
+2. Coin of Two Faces – One side king, one side fool; decides fate when flipped, never lands edge-up.
+3. Wine Flask of Memory – Drink reveals a forgotten truth—or a beautiful lie.
+4. Pilgrim’s Staff – Marks its owner as neutral in all conflicts; animals and outcasts offer aid.
+5. Map of Nowhere – Depicts villages that exist only in stories; entering one makes it real—for a time.
 6. Last Page Fragment – From an unfinished novel; completing it predicts the reader’s death.
 
 ===== Places =====
 
-1. Crumbling Mansions of Fallen Nobility  
-1. The House of Echoing Titles – Walls whisper old noble names; each room echoes a different era’s arrogance.  
-2. Hall of the Unclaimed Heir – A throne sits empty, draped in moth-eaten velvet; whoever sits it becomes the ghost’s next victim.  
-3. Courtyard of Broken Shields – Rusty armor stands frozen mid-fall; wind makes them clatter like dying knights.  
-4. Library of Burnt Titles – Books charred at the edges; reading one summons the author’s final, frantic thought.  
-5. Staircase That Forgets – Each step up erases a memory; those who reach the top remember nothing but their name.  
+### 1. Crumbling Mansions of Fallen Nobility
+1. The House of Echoing Titles – Walls whisper old noble names; each room echoes a different era’s arrogance.
+2. Hall of the Unclaimed Heir – A throne sits empty, draped in moth-eaten velvet; whoever sits it becomes the ghost’s next victim.
+3. Courtyard of Broken Shields – Rusty armor stands frozen mid-fall; wind makes them clatter like dying knights.
+4. Library of Burnt Titles – Books charred at the edges; reading one summons the author’s final, frantic thought.
+5. Staircase That Forgets – Each step up erases a memory; those who reach the top remember nothing but their name.
 6. Mirror Chamber – Reflections move independently; one shows you as a hero, another as a fool—both are true.
 
-2. Rustic Inns & Wayfarer’s Shelters  
-1. The Donkey’s Last Rest – A tavern where travelers never leave the same way they came; staff never age.  
-2. Candlelit Counter – A single candle burns forever; its flame shows the true nature of anyone who orders wine.  
-3. Room 7, Always Empty – No one rents it—but footsteps echo there every midnight, and a quill writes on the wall.  
-4. The Muleteer’s Lullaby – A song hummed by the innkeeper; those who hear it forget their mission… and their fear.  
-5. Bottled Storm in the Cellar – A cask of wine that rains when opened; inside, a drowned soldier still grips a letter.  
+### 2. Rustic Inns & Wayfarer’s Shelters
+1. The Donkey’s Last Rest – A tavern where travelers never leave the same way they came; staff never age.
+2. Candlelit Counter – A single candle burns forever; its flame shows the true nature of anyone who orders wine.
+3. Room 7, Always Empty – No one rents it—but footsteps echo there every midnight, and a quill writes on the wall.
+4. The Muleteer’s Lullaby – A song hummed by the innkeeper; those who hear it forget their mission… and their fear.
+5. Bottled Storm in the Cellar – A cask of wine that rains when opened; inside, a drowned soldier still grips a letter.
 6. The Inn That Changes Names – Signboard alters nightly: The Quixote, The Galley, The Prison, The Dream.
 
-3. Hidden Sanctuaries of the Outcast  
-1. Cave Beneath the Windmill – Inside: frescoes of knights battling clouds; the air smells of almonds and despair.  
-2. The Monk’s Abandoned Cell – Walls covered in frantic Latin and sketches of a woman with no face.  
-3. Underground Print Shop – Press still clatters; ink-stained hands reach from the floor to grab your ankles.  
-4. Tunnel of the Captive Poet – Carved by Cervantes in Algiers; whispers in Arabic turn to Castilian when you weep.  
-5. The Rooftop Garden of Lost Souls – Flowers bloom from tears; each petal holds a memory of someone who jumped.  
+### 3. Hidden Sanctuaries of the Outcast
+1. Cave Beneath the Windmill – Inside: frescoes of knights battling clouds; the air smells of almonds and despair.
+2. The Monk’s Abandoned Cell – Walls covered in frantic Latin and sketches of a woman with no face.
+3. Underground Print Shop – Press still clatters; ink-stained hands reach from the floor to grab your ankles.
+4. Tunnel of the Captive Poet – Carved by Cervantes in Algiers; whispers in Arabic turn to Castilian when you weep.
+5. The Rooftop Garden of Lost Souls – Flowers bloom from tears; each petal holds a memory of someone who jumped.
 6. Cellar of the Censored – Books chained to the walls scream when touched; only the blind can read them aloud.
 
-4. Fortified Strongholds of Power & Paranoia  
-1. The Inquisition’s Silent Tower – No guards, no doors; those who enter are never seen again—only their ink-stained robes return.  
-2. Governor’s Palace of Mirrors – Every reflection is a spy; the real ruler has no face.  
-3. The Armory of Empty Swords – Blades hang in perfect rows—each one vanished from a duel that never happened.  
-4. Chapel of the False Saint – Altar holds a relic: a single glove, stained with noble blood and holy water.  
-5. The Treasury of Unpaid Debts – Chests overflow with IOUs, signed in blood; cash them, and your name is added to the ledger.  
+### 4. Fortified Strongholds of Power & Paranoia
+1. The Inquisition’s Silent Tower – No guards, no doors; those who enter are never seen again—only their ink-stained robes return.
+2. Governor’s Palace of Mirrors – Every reflection is a spy; the real ruler has no face.
+3. The Armory of Empty Swords – Blades hang in perfect rows—each one vanished from a duel that never happened.
+4. Chapel of the False Saint – Altar holds a relic: a single glove, stained with noble blood and holy water.
+5. The Treasury of Unpaid Debts – Chests overflow with IOUs, signed in blood; cash them, and your name is added to the ledger.
 6. Tower of the Censored King – A puppet monarch sits on a throne of parchment; his voice is the rustle of pages.
 
-5. Illusory Landscapes & Dream Places  
-1. The Village That Only Exists at Dusk – Doors open to rooms from other people’s lives; you can stay—if you forget your own.  
-2. The Road to Dulcinea – Never ends; travelers find the same dusty boot prints ahead… and behind.  
-3. The Windmill That Turns Back Time – Each revolution rewinds a moment—but only for those who believe in chivalry.  
-4. The Library of Unwritten Books – Shelves hold volumes with blank spines; open one, and your soul becomes the story.  
-5. The Desert of Lost Epigrams – Sand forms words in your footsteps; read them, and you forget your purpose.  
+### 5. Illusory Landscapes & Dream Places
+1. The Village That Only Exists at Dusk – Doors open to rooms from other people’s lives; you can stay—if you forget your own.
+2. The Road to Dulcinea – Never ends; travelers find the same dusty boot prints ahead… and behind.
+3. The Windmill That Turns Back Time – Each revolution rewinds a moment—but only for those who believe in chivalry.
+4. The Library of Unwritten Books – Shelves hold volumes with blank spines; open one, and your soul becomes the story.
+5. The Desert of Lost Epigrams – Sand forms words in your footsteps; read them, and you forget your purpose.
 6. The Sea of Ink – A lake that reflects not sky, but the reader’s most secret shame; drown in it, and you become legend.
 
-6. Haunted Sites of Cervantes’ Life  
-1. The Galley’s Ghost Deck – Chains rattle; oars move on their own. Those who row never tire—but never leave.  
-2. Prison Cell 13, Seville – Floorboards still bear the scratchings of a man who wrote his way to freedom.  
-3. The Square Where the Play Was Booed – At midnight, actors reenact the performance… for an audience of ghosts.  
-4. Cervantes’ Empty Chair – Found in a Toledo tavern; sitting in it grants the voice of a master storyteller… for one night.  
-5. The Alcázar’s Forgotten Stair – Leads nowhere—until you speak the first line of Don Quixote. Then it leads to the past.  
+### 6. Haunted Sites of Cervantes’ Life
+1. The Galley’s Ghost Deck – Chains rattle; oars move on their own. Those who row never tire—but never leave.
+2. Prison Cell 13, Seville – Floorboards still bear the scratchings of a man who wrote his way to freedom.
+3. The Square Where the Play Was Booed – At midnight, actors reenact the performance… for an audience of ghosts.
+4. Cervantes’ Empty Chair – Found in a Toledo tavern; sitting in it grants the voice of a master storyteller… for one night.
+5. The Alcázar’s Forgotten Stair – Leads nowhere—until you speak the first line of Don Quixote. Then it leads to the past.
 6. The Grave That Doesn’t Exist – No marker, no name. But if you leave a quill beside it, your own epitaph appears at dawn.
 
 ===== Foes =====
 
-1. Armored Iberian Soldiers  
+### 1. Armored Iberian Soldiers
 
-1. Lancer with cracked visor – scarred face half-visible, lance splintered but still lethal.  
-2. Musketeer with damp powder – frayed fuse, twitching trigger finger, desperate eyes.  
-3. Sergeant missing left ear – barks orders in Castilian, armored gauntlet stained with rust and blood.  
-4. Crossbowman in chainmail – methodical, reloads with practiced ease, eyes never leave target.  
-5. Halberdier guarding a gate – iron-capped pike planted in earth, unmoving as stone.  
+### 1. Lancer with cracked visor – scarred face half-visible, lance splintered but still lethal.
+2. Musketeer with damp powder – frayed fuse, twitching trigger finger, desperate eyes.
+3. Sergeant missing left ear – barks orders in Castilian, armored gauntlet stained with rust and blood.
+4. Crossbowman in chainmail – methodical, reloads with practiced ease, eyes never leave target.
+5. Halberdier guarding a gate – iron-capped pike planted in earth, unmoving as stone.
 6. Retired captain with limp – sword too polished, gait slow, but mind sharper than steel.
 
 
-2. Barbary Corsairs  
+### 2. Barbary Corsairs
 
-1. Turbaned archer on deck – fires flaming arrows, teeth filed to points, eyes gleaming.  
-2. Boarding axeman with hook-hand – grins through beard, swings curved blade like a reaper.  
-3. Slave-master with iron key – jangling belt, whip coiled, voice like dry leather.  
-4. Nimble knife-fighter barefoot – leaps between oars, dagger hidden in sash.  
-5. Cannon captain with burn scars – ignites charge with calm precision, deafened by war.  
+### 1. Turbaned archer on deck – fires flaming arrows, teeth filed to points, eyes gleaming.
+2. Boarding axeman with hook-hand – grins through beard, swings curved blade like a reaper.
+3. Slave-master with iron key – jangling belt, whip coiled, voice like dry leather.
+4. Nimble knife-fighter barefoot – leaps between oars, dagger hidden in sash.
+5. Cannon captain with burn scars – ignites charge with calm precision, deafened by war.
 6. Lookout perched high – wrapped in indigo cloth, signals with hand and sun-glint.
 
 
-3. Inquisitorial Enforcers  
+### 3. Inquisitorial Enforcers
 
-1. Hooded interrogator with ink-stained fingers – writes confessions in neat script, never blinks.  
-2. Armored bailiff with mace – badge of office on breastplate, breaks doors without warning.  
-3. Silent monk with iron tongs – tends unseen fire, collects heretics’ tongues.  
-4. Spy in pilgrim’s garb – records whispers at taverns, prays too well to be honest.  
-5. Notary with wax-sealed ledger – names the damned with a scratch of quill.  
+### 1. Hooded interrogator with ink-stained fingers – writes confessions in neat script, never blinks.
+2. Armored bailiff with mace – badge of office on breastplate, breaks doors without warning.
+3. Silent monk with iron tongs – tends unseen fire, collects heretics’ tongues.
+4. Spy in pilgrim’s garb – records whispers at taverns, prays too well to be honest.
+5. Notary with wax-sealed ledger – names the damned with a scratch of quill.
 6. Flagellant with spiked chain – self-lacerated, sees sin in every shadow.
 
-4. Rogue Gentlemen & Duelists  
-1. Exiled count with rapier – elegant, duels for coin, laughs mid-lunge.  
-2. Poisoned-letter writer – lace cuffs, vial in sleeve, speaks honeyed lies.  
-3. Gambler with weighted dice – challenges to single combat when caught cheating.  
-4. Fence master with blind eye – teaches death strokes, charges in gold ducats.  
-5. Disgraced page with stiletto – fast, silent, kills to erase his name.  
+### 4. Rogue Gentlemen & Duelists
+1. Exiled count with rapier – elegant, duels for coin, laughs mid-lunge.
+2. Poisoned-letter writer – lace cuffs, vial in sleeve, speaks honeyed lies.
+3. Gambler with weighted dice – challenges to single combat when caught cheating.
+4. Fence master with blind eye – teaches death strokes, charges in gold ducats.
+5. Disgraced page with stiletto – fast, silent, kills to erase his name.
 6. Dueling poet – recites verses before striking, wears black velvet and regret.
 
 
-5. Peasant Rebels & Outlaws  
- 
-1. Militia leader with flail – once a farmer, now leads forest ambushes.  
-2. Witch-hunted woman with sling – hurls cursed stones, hair wild, eyes fever-bright.  
-3. Deserter with stolen arquebus – mutters prayers, shoots only when cornered.  
-4. Bandit chief on mule-back – wears three hats, claims seven provinces.  
-5. Boy with sharpened hoe – fights for bread, doesn’t know how to surrender.  
+### 5. Peasant Rebels & Outlaws
+
+1. Militia leader with flail – once a farmer, now leads forest ambushes.
+2. Witch-hunted woman with sling – hurls cursed stones, hair wild, eyes fever-bright.
+3. Deserter with stolen arquebus – mutters prayers, shoots only when cornered.
+4. Bandit chief on mule-back – wears three hats, claims seven provinces.
+5. Boy with sharpened hoe – fights for bread, doesn’t know how to surrender.
 6. Charcoal burner with tar-coated fists – smears faces before brawls, leaves black fingerprints on throats.
 
 
-6. Moorish Exiles & Hidden Warriors  
+### 6. Moorish Exiles & Hidden Warriors
 
-1. Old swordsman with curved kaskara – practices alone at dawn, refuses to speak Spanish.  
-2. Herbalist with poisoned herbs – heals one hand, kills with the other.  
-3. Spy with star charts – navigates by memory, maps escape routes in margins.  
-4. Blacksmith with slave-brand – forges weapons that never break, hates iron collars.  
-5. Messenger with swift donkey – carries coded letters in hollow cane, never captured.  
+### 1. Old swordsman with curved kaskara – practices alone at dawn, refuses to speak Spanish.
+2. Herbalist with poisoned herbs – heals one hand, kills with the other.
+3. Spy with star charts – navigates by memory, maps escape routes in margins.
+4. Blacksmith with slave-brand – forges weapons that never break, hates iron collars.
+5. Messenger with swift donkey – carries coded letters in hollow cane, never captured.
 6. Dervish with whirling knife – dances into battle, chants as he cuts.
 
 ===== Sides =====
 
-1. The Broken Blades  
+### 1. The Broken Blades
 
-1. Deserters from Lepanto’s bloodied decks  
-2. One-eyed captains with Turkish sabers  
-3. Veterans selling secrets for bread  
-4. Men who duel at dawn with rusted rapiers  
-5. Ex-soldiers guarding caravans for coin  
-6. Ghosts of the Armada, haunting taverns  
+### 1. Deserters from Lepanto’s bloodied decks
+2. One-eyed captains with Turkish sabers
+3. Veterans selling secrets for bread
+4. Men who duel at dawn with rusted rapiers
+5. Ex-soldiers guarding caravans for coin
+6. Ghosts of the Armada, haunting taverns
 
-2. The Veiled Quill  
+### 2. The Veiled Quill
 
-1. Inquisitor’s scribes with hidden heresies  
-2. Poets smuggling banned sonnets in book bindings  
-3. Blind librarians who remember every banned page  
-4. Playwrights scripting rebellion in comedies  
-5. Astrologers reading fate in forbidden stars  
-6. Courtesans trading gossip for sonnets  
+### 1. Inquisitor’s scribes with hidden heresies
+2. Poets smuggling banned sonnets in book bindings
+3. Blind librarians who remember every banned page
+4. Playwrights scripting rebellion in comedies
+5. Astrologers reading fate in forbidden stars
+6. Courtesans trading gossip for sonnets
 
-3. The Saltborn Kin  
+### 3. The Saltborn Kin
 
-1. Smugglers trading silk and slaves under moonless tides  
-2. Shipwrights crafting galleons with secret holds  
-3. Fisherfolk who speak Arabic and bless storms  
-4. Corsairs posing as merchants in Seville’s docks  
-5. Widows who curse the sea that stole their sons  
-6. Children born on decks, baptized in brine  
+### 1. Smugglers trading silk and slaves under moonless tides
+2. Shipwrights crafting galleons with secret holds
+3. Fisherfolk who speak Arabic and bless storms
+4. Corsairs posing as merchants in Seville’s docks
+5. Widows who curse the sea that stole their sons
+6. Children born on decks, baptized in brine
 
-4. The Crimson Hoods  
+### 4. The Crimson Hoods
 
-1. Young friars drunk on holy fire  
-2. Torturers quoting scripture between screams  
-3. Penitents wearing nails in their flesh  
-4. Nuns sheltering “tainted” noble daughters  
-5. Inquisitors who doubt their own dogma  
-6. Converts (Moriscos/New Christians) policing their own  
+### 1. Young friars drunk on holy fire
+2. Torturers quoting scripture between screams
+3. Penitents wearing nails in their flesh
+4. Nuns sheltering “tainted” noble daughters
+5. Inquisitors who doubt their own dogma
+6. Converts (Moriscos/New Christians) policing their own
 
-5. The Gilded Masks  
+### 5. The Gilded Masks
 
-1. Dukes bankrupt from vanity wars  
-2. Countesses trading heirs for political favors  
-3. Bastards scheming for legitimacy  
-4. Court jesters whispering truths in rhyme  
-5. Exiled princes plotting on foreign coin  
-6. Dowagers poisoning tea with smiles  
+### 1. Dukes bankrupt from vanity wars
+2. Countesses trading heirs for political favors
+3. Bastards scheming for legitimacy
+4. Court jesters whispering truths in rhyme
+5. Exiled princes plotting on foreign coin
+6. Dowagers poisoning tea with smiles
 
-6. The Dustwalkers  
+### 6. The Dustwalkers
 
-1. Cervantes-like rogues writing epics in debtors’ cells  
-2. Gypsy healers cursing with rosemary and bone  
-3. Street urchins stealing loaves and secrets  
-4. Escaped galley slaves seeking revenge  
-5. False prophets preaching in ruined plazas  
-6. Don Quixote types tilting at windmills real or imagined  
+### 1. Cervantes-like rogues writing epics in debtors’ cells
+2. Gypsy healers cursing with rosemary and bone
+3. Street urchins stealing loaves and secrets
+4. Escaped galley slaves seeking revenge
+5. False prophets preaching in ruined plazas
+6. Don Quixote types tilting at windmills real or imagined
 
 ===== Twists =====
 
-1. Identity Reversals  
-1. The mad knight is actually a sane spy in disguise.  
-2. The humble squire is the true heir to a fallen kingdom.  
-3. The damsel in distress is orchestrating her own rescue.  
-4. The villain is the hero’s long-lost sibling, unaware of kinship.  
-5. The fool speaks prophecy, not nonsense.  
+### 1. Identity Reversals
+1. The mad knight is actually a sane spy in disguise.
+2. The humble squire is the true heir to a fallen kingdom.
+3. The damsel in distress is orchestrating her own rescue.
+4. The villain is the hero’s long-lost sibling, unaware of kinship.
+5. The fool speaks prophecy, not nonsense.
 6. The narrator is the secret antagonist.
 
-2. Reality Distortions  
-1. The epic quest occurred only in a dream—or a madman’s fever.  
-2. Magic is real, but only for those who believe (and belief is contagious).  
-3. Time loops every time a character dies—only one remembers.  
-4. The map leads not to treasure, but to the prison of a god.  
-5. Mirrors show the truth; the “real world” is the illusion.  
+### 2. Reality Distortions
+1. The epic quest occurred only in a dream—or a madman’s fever.
+2. Magic is real, but only for those who believe (and belief is contagious).
+3. Time loops every time a character dies—only one remembers.
+4. The map leads not to treasure, but to the prison of a god.
+5. Mirrors show the truth; the “real world” is the illusion.
 6. The setting is a play—characters break the fourth wall to rebel.
 
-3. Betrayals & Loyalties  
-1. The loyal companion is paid to sabotage the mission.  
-2. The enemy general defects—but only to manipulate both sides.  
-3. The mentor’s advice is a coded curse.  
-4. The oath sworn in blood binds not to a person, but a forgotten ideal.  
-5. The traitor acts out of love, not greed.  
+### 3. Betrayals & Loyalties
+1. The loyal companion is paid to sabotage the mission.
+2. The enemy general defects—but only to manipulate both sides.
+3. The mentor’s advice is a coded curse.
+4. The oath sworn in blood binds not to a person, but a forgotten ideal.
+5. The traitor acts out of love, not greed.
 6. The group’s unity is a lie—they’re all working for rival factions.
 
-4. Hidden Histories  
-1. The hero’s deeds were plagiarized from a forgotten legend.  
-2. The war ended decades ago; the combatants forgot.  
-3. The sacred text is a forgery written by the current villain.  
-4. The village celebrates a saint who was actually a tyrant.  
-5. The ancient curse was self-inflicted to justify exile.  
+### 4. Hidden Histories
+1. The hero’s deeds were plagiarized from a forgotten legend.
+2. The war ended decades ago; the combatants forgot.
+3. The sacred text is a forgery written by the current villain.
+4. The village celebrates a saint who was actually a tyrant.
+5. The ancient curse was self-inflicted to justify exile.
 6. The lost city never fell—it chose to vanish.
 
-5. Moral Inversions  
-1. Saving the village dooms the world.  
-2. The “evil artifact” is the only thing holding back true chaos.  
-3. Mercy shown to a foe becomes the catalyst for greater slaughter.  
-4. The righteous law causes more suffering than the crime it forbids.  
-5. The monster is protecting something innocent.  
+### 5. Moral Inversions
+1. Saving the village dooms the world.
+2. The “evil artifact” is the only thing holding back true chaos.
+3. Mercy shown to a foe becomes the catalyst for greater slaughter.
+4. The righteous law causes more suffering than the crime it forbids.
+5. The monster is protecting something innocent.
 6. The chosen one’s destiny is to fail gloriously.
 
-6. Structural Surprises  
-1. The story’s climax is actually its prologue.  
-2. Every major character is a version of the same soul across timelines.  
-3. The “side quest” holds the key to the main plot.  
-4. The setting is sentient—and it’s testing the characters.  
-5. The story’s genre shifts mid-campaign (e.g., romance to horror).  
+### 6. Structural Surprises
+1. The story’s climax is actually its prologue.
+2. Every major character is a version of the same soul across timelines.
+3. The “side quest” holds the key to the main plot.
+4. The setting is sentient—and it’s testing the characters.
+5. The story’s genre shifts mid-campaign (e.g., romance to horror).
 6. The final battle is a trial; the real enemy is the heroes’ own pride.
 
 ===== Rides =====
 
-1. Land-Bound Burden Beasts  
-1. Mule with cracked hooves – Silent, stubborn, carries crates of salted cod.  
-2. Ox-cart lurching south – Wheels caked in dried river mud, driver asleep on hay.  
-3. Donkey laden with wine skins – Leaking one drop per bump; smells of vinegar dreams.  
-4. Packhorse coughing dust – Ribs like ship timbers, eyes glazed from summer heat.  
-5. Camel at the Andalusian edge – Rare, disdainful, spits at beggars near the docks.  
-6. Goat-pulled handcart – Used by tinkers; bells made from old spoons.  
+### 1. Land-Bound Burden Beasts
+1. Mule with cracked hooves – Silent, stubborn, carries crates of salted cod.
+2. Ox-cart lurching south – Wheels caked in dried river mud, driver asleep on hay.
+3. Donkey laden with wine skins – Leaking one drop per bump; smells of vinegar dreams.
+4. Packhorse coughing dust – Ribs like ship timbers, eyes glazed from summer heat.
+5. Camel at the Andalusian edge – Rare, disdainful, spits at beggars near the docks.
+6. Goat-pulled handcart – Used by tinkers; bells made from old spoons.
 
-2. Rider’s Steeds (Common & Worn)  
-1. Bay nag missing a shoe – Trots unevenly, favors left foreleg after Seville riots.  
-2. Piebald mare with rope reins – Former cavalry mount, still flinches at trumpet calls.  
-3. Gelding with scarred muzzle – Survived Moorish raid; trusts no one with a beard.  
-4. Old warhorse turned plow beast – Whinnies at thunder, dreams of battle lines.  
-5. Lean Andalusian stallion – Stolen once, branded twice, now owned by a notary.  
-6. Pony from the northern hills – Short legs, thick coat, climbs cliffs where men stumble.  
+### 2. Rider’s Steeds (Common & Worn)
+1. Bay nag missing a shoe – Trots unevenly, favors left foreleg after Seville riots.
+2. Piebald mare with rope reins – Former cavalry mount, still flinches at trumpet calls.
+3. Gelding with scarred muzzle – Survived Moorish raid; trusts no one with a beard.
+4. Old warhorse turned plow beast – Whinnies at thunder, dreams of battle lines.
+5. Lean Andalusian stallion – Stolen once, branded twice, now owned by a notary.
+6. Pony from the northern hills – Short legs, thick coat, climbs cliffs where men stumble.
 
-3. River & Coastal Craft  
-1. Fishing dory with patched sail – Smells of sardines and last night’s regret.  
-2. Flat-bottomed ferryboat – Crosses muddy estuaries; oarsman charges in prayers.  
-3. Barge pulled by two mules – Drifts down Guadalquivir, stacked with olive jars.  
-4. Reed skiff used by smugglers – Vanishes into marsh fog before dawn.  
-5. Decayed rowboat half-buried in sand – Rib cage of a vessel; gulls nest in its stern.  
-6. Clinker-built launch with Latin cross paint – Used by monks to visit island hermits.  
+### 3. River & Coastal Craft
+1. Fishing dory with patched sail – Smells of sardines and last night’s regret.
+2. Flat-bottomed ferryboat – Crosses muddy estuaries; oarsman charges in prayers.
+3. Barge pulled by two mules – Drifts down Guadalquivir, stacked with olive jars.
+4. Reed skiff used by smugglers – Vanishes into marsh fog before dawn.
+5. Decayed rowboat half-buried in sand – Rib cage of a vessel; gulls nest in its stern.
+6. Clinker-built launch with Latin cross paint – Used by monks to visit island hermits.
 
-4. Overland Travel Conveyances  
-1. Rattling stagecoach with broken spring – Interior stained with wine and vomit.  
-2. Hooded cart for pilgrims – Canvas flaps snap in wind; sings with snoring at night.  
-3. Merchant’s covered wagon – Iron-bound wheels, guarded by a mastiff on chains.  
-4. Litter carried by four peasants – Nobility inside; bearers forbidden to speak.  
-5. Two-wheeled calesa – Driven by a boy with whip scars on his knuckles.  
-6. Monk’s donkey-sled – Used in snowbound passes; padded with stolen tapestries.  
+### 4. Overland Travel Conveyances
+1. Rattling stagecoach with broken spring – Interior stained with wine and vomit.
+2. Hooded cart for pilgrims – Canvas flaps snap in wind; sings with snoring at night.
+3. Merchant’s covered wagon – Iron-bound wheels, guarded by a mastiff on chains.
+4. Litter carried by four peasants – Nobility inside; bearers forbidden to speak.
+5. Two-wheeled calesa – Driven by a boy with whip scars on his knuckles.
+6. Monk’s donkey-sled – Used in snowbound passes; padded with stolen tapestries.
 
-5. Military & Escort Transport  
-1. Cavalry remount line at dusk – Horses steaming, hooves clinking on cobblestones.  
-2. Supply mule train through sierra – Led by a one-eyed sergeant, cursed by bandits.  
-3. Armed escort carriage with shutters – Windows barred; whispers say it holds a traitor.  
-4. Artillery ox-team hauling cannon – Slow as sin, leaving deep ruts in soft earth.  
-5. Scout’s lean mountain pony – Trained to freeze at a raised hand, ears twitching.  
-6. Convoy of prisoners on foot – Chained to a cart wheel; guards ride ahead, laughing.  
+### 5. Military & Escort Transport
+1. Cavalry remount line at dusk – Horses steaming, hooves clinking on cobblestones.
+2. Supply mule train through sierra – Led by a one-eyed sergeant, cursed by bandits.
+3. Armed escort carriage with shutters – Windows barred; whispers say it holds a traitor.
+4. Artillery ox-team hauling cannon – Slow as sin, leaving deep ruts in soft earth.
+5. Scout’s lean mountain pony – Trained to freeze at a raised hand, ears twitching.
+6. Convoy of prisoners on foot – Chained to a cart wheel; guards ride ahead, laughing.
 
-6. Sea-Going Hulls (Coastal & Trade)  
-1. Carrack listing in harbor – Tar-stained hull, parrot screaming from the crow’s nest.  
-2. Galley with chained rowers – Oars rise and fall like ribs of a dying beast.  
-3. Caravel with torn foresail – Just returned from Canaries; crew gaunt, cargo lost.  
-4. Smuggler’s lugger with false hold – Slips between rocks at low tide; sails black as ink.  
-5. Fisherman’s lateen-rigged lancha – Painted blue and red; named “Hope of Córdoba.”  
-6. Derelict hulk on tidal flats – Barnacle-crusted, home to rats and ghost stories.  
+### 6. Sea-Going Hulls (Coastal & Trade)
+1. Carrack listing in harbor – Tar-stained hull, parrot screaming from the crow’s nest.
+2. Galley with chained rowers – Oars rise and fall like ribs of a dying beast.
+3. Caravel with torn foresail – Just returned from Canaries; crew gaunt, cargo lost.
+4. Smuggler’s lugger with false hold – Slips between rocks at low tide; sails black as ink.
+5. Fisherman’s lateen-rigged lancha – Painted blue and red; named “Hope of Córdoba.”
+6. Derelict hulk on tidal flats – Barnacle-crusted, home to rats and ghost stories.
 
 ===== Politics =====
 
-1. Fractured Faiths & Secret Beliefs  
-1. Crypto-Muslims whispering prayers at dawn – Outwardly Christian, hearts beat for Córdoba’s lost call.  
-2. Penitent flagellants on pilgrimage – Chant through villages, blood soaking their hoods.  
-3. Alumbrados mystics who reject priests – Claim God speaks directly—heresy or holiness?  
-4. Jewish conversos counting stars – Study Kabbalah by candlelight behind bolted shutters.  
-5. Skeptical humanists quoting Erasmus – Laugh at relics, yet kneel when soldiers enter.  
-6. Dreamers awaiting the Fifth Monarchy – Believe Quixote is a sign; the end is near.  
+### 1. Fractured Faiths & Secret Beliefs
+1. Crypto-Muslims whispering prayers at dawn – Outwardly Christian, hearts beat for Córdoba’s lost call.
+2. Penitent flagellants on pilgrimage – Chant through villages, blood soaking their hoods.
+3. Alumbrados mystics who reject priests – Claim God speaks directly—heresy or holiness?
+4. Jewish conversos counting stars – Study Kabbalah by candlelight behind bolted shutters.
+5. Skeptical humanists quoting Erasmus – Laugh at relics, yet kneel when soldiers enter.
+6. Dreamers awaiting the Fifth Monarchy – Believe Quixote is a sign; the end is near.
 
-2. Power Plays & Courtly Rot  
-1. A duke’s favor auctioned to bidders – Granted to whoever brings the rarest bird.  
-2. Royal pardon sold to murderers – Sealed with wax, signed by a scribe who can’t read.  
-3. Ambassador poisoned over olive oil rights – Dies coughing green; no one avenges him.  
-4. Governor exiling rivals as “madmen” – Asylum gates open only one way.  
-5. Inquisitor building a dossier on poets – Rhymes deemed subversive; metaphors are treason.  
-6. Bishop extorting penance fees – Forgiveness priced by sin: adultery costs more than theft.  
+### 2. Power Plays & Courtly Rot
+1. A duke’s favor auctioned to bidders – Granted to whoever brings the rarest bird.
+2. Royal pardon sold to murderers – Sealed with wax, signed by a scribe who can’t read.
+3. Ambassador poisoned over olive oil rights – Dies coughing green; no one avenges him.
+4. Governor exiling rivals as “madmen” – Asylum gates open only one way.
+5. Inquisitor building a dossier on poets – Rhymes deemed subversive; metaphors are treason.
+6. Bishop extorting penance fees – Forgiveness priced by sin: adultery costs more than theft.
 
-3. Revolts of the Forgotten  
-1. Peasants arming with pruning hooks – March under a banner of torn saint’s robes.  
-2. Galley slaves plotting mutiny – Signal each other with spoon taps on iron chains.  
-3. Shepherds claiming royal pastures – “The king’s sheep starve while his dogs feast.”  
-4. Women burning tax ledgers in plazas – Led by a midwife with a scarred tongue.  
-5. Exiled Moriscos raiding coasts – Return like ghosts, stealing horses, vanishing into hills.  
-6. Students rioting over bread prices – Throw inkpots and rotten fruit at rectors.  
+### 3. Revolts of the Forgotten
+1. Peasants arming with pruning hooks – March under a banner of torn saint’s robes.
+2. Galley slaves plotting mutiny – Signal each other with spoon taps on iron chains.
+3. Shepherds claiming royal pastures – “The king’s sheep starve while his dogs feast.”
+4. Women burning tax ledgers in plazas – Led by a midwife with a scarred tongue.
+5. Exiled Moriscos raiding coasts – Return like ghosts, stealing horses, vanishing into hills.
+6. Students rioting over bread prices – Throw inkpots and rotten fruit at rectors.
 
-4. Fashions of Deceit & Desire  
-1. Ruffled collars starched with lies – Worn by courtiers who deny knowing the condemned.  
-2. Widows in black veils that never lift – Some haven’t been seen eating in years.  
-3. Gloves lined with smuggled silk – Worn to hide scars from the rack.  
-4. Men wearing false mustaches – To impersonate cavalry officers and seduce heiresses.  
-5. Ladies carrying poison vials as pendants – “For honor,” they whisper.  
-6. Poets dressing as beggars – To hear truths no noble would ever speak.  
+### 4. Fashions of Deceit & Desire
+1. Ruffled collars starched with lies – Worn by courtiers who deny knowing the condemned.
+2. Widows in black veils that never lift – Some haven’t been seen eating in years.
+3. Gloves lined with smuggled silk – Worn to hide scars from the rack.
+4. Men wearing false mustaches – To impersonate cavalry officers and seduce heiresses.
+5. Ladies carrying poison vials as pendants – “For honor,” they whisper.
+6. Poets dressing as beggars – To hear truths no noble would ever speak.
 
-5. Twisted Ideals & Noble Follies  
-1. Chivalry revival cult dueling over insults – Fight to first blood… then sue for damages.  
-2. Knight-errant mapping “enchanted” castles – Actually just abandoned goat farms.  
-3. Scholar proving windmills are giants – Publishes diagrams; gets laughed out of Salamanca.  
-4. Hermit declaring himself pope – Crowned with reeds; followers eat only dew.  
-5. Noblewoman jousting disguised as a man – Loses helmet; hair spills, crowd gasps.  
-6. Man living as Don Quixote to escape debt – Claims he fights only for Dulcinea, not ducats.  
+### 5. Twisted Ideals & Noble Follies
+1. Chivalry revival cult dueling over insults – Fight to first blood… then sue for damages.
+2. Knight-errant mapping “enchanted” castles – Actually just abandoned goat farms.
+3. Scholar proving windmills are giants – Publishes diagrams; gets laughed out of Salamanca.
+4. Hermit declaring himself pope – Crowned with reeds; followers eat only dew.
+5. Noblewoman jousting disguised as a man – Loses helmet; hair spills, crowd gasps.
+6. Man living as Don Quixote to escape debt – Claims he fights only for Dulcinea, not ducats.
 
-6. Plots That Ride the Wind  
-1. A play within a play exposes treason – Actors don’t know the lines were altered.  
-2. A will written in invisible ink – Revealed by fire; disinherits three sons.  
-3. A statue weeping blood in Seville – Pilgrims flock—until the priest is caught refilling it.  
-4. A monk swaps places with a criminal – Now the guilty walks free, preaching sermons.  
-5. A map to a non-existent island – Leads five ships to vanish in fog.  
-6. A duel fought over a fictional lady – Both men invent her; neither has ever loved a woman.  
+### 6. Plots That Ride the Wind
+1. A play within a play exposes treason – Actors don’t know the lines were altered.
+2. A will written in invisible ink – Revealed by fire; disinherits three sons.
+3. A statue weeping blood in Seville – Pilgrims flock—until the priest is caught refilling it.
+4. A monk swaps places with a criminal – Now the guilty walks free, preaching sermons.
+5. A map to a non-existent island – Leads five ships to vanish in fog.
+6. A duel fought over a fictional lady – Both men invent her; neither has ever loved a woman.
 
 ===== Vibes =====
 
-1. Dust & Decay of the Everyday  
-1. Sun-bleached parchment stuck to a tavern table – Ink smudged by wine, half a sonnet about a lost mule.  
-2. Cracked clay jug with a single dried fig inside – Left by a pilgrim who never returned.  
-3. Moth-eaten velvet curtain – Once hung in a duke’s chamber; now draped over a donkey’s stall.  
-4. Rusted iron hinge groaning on a chapel door – No one’s entered in seven years; the lock is broken.  
-5. Dust motes dancing in a shaft of light – Illuminating a child’s chalk drawing of a knight on a wall.  
-6. A single glove, left in the gutter – Embroidered with a crest, now stained with donkey spit.  
+### 1. Dust & Decay of the Everyday
+1. Sun-bleached parchment stuck to a tavern table – Ink smudged by wine, half a sonnet about a lost mule.
+2. Cracked clay jug with a single dried fig inside – Left by a pilgrim who never returned.
+3. Moth-eaten velvet curtain – Once hung in a duke’s chamber; now draped over a donkey’s stall.
+4. Rusted iron hinge groaning on a chapel door – No one’s entered in seven years; the lock is broken.
+5. Dust motes dancing in a shaft of light – Illuminating a child’s chalk drawing of a knight on a wall.
+6. A single glove, left in the gutter – Embroidered with a crest, now stained with donkey spit.
 
-2. Sensory Echoes of the Street  
-1. Smell of roasting chestnuts mixed with horse dung – The perfume of a village fair at dusk.  
-2. Sound of a broken bell in a tower – Rings once every hour, but always five minutes late.  
-3. Taste of stale bread dipped in vinegar – A soldier’s supper, eaten while watching the sunset.  
-4. Touch of sun-warmed stone – Where a beggar sleeps, his body shaped like a saint’s niche.  
-5. Sight of a fly circling a dead man’s eye – Still open. Still watching.  
-6. Echo of a lute played badly in an empty courtyard – No one left to hear it.  
+### 2. Sensory Echoes of the Street
+1. Smell of roasting chestnuts mixed with horse dung – The perfume of a village fair at dusk.
+2. Sound of a broken bell in a tower – Rings once every hour, but always five minutes late.
+3. Taste of stale bread dipped in vinegar – A soldier’s supper, eaten while watching the sunset.
+4. Touch of sun-warmed stone – Where a beggar sleeps, his body shaped like a saint’s niche.
+5. Sight of a fly circling a dead man’s eye – Still open. Still watching.
+6. Echo of a lute played badly in an empty courtyard – No one left to hear it.
 
-3. Materials of Survival & Pretense  
-1. Cloak stitched from sackcloth and stolen lace – Worn by a nobleman pretending to be a monk.  
-2. Quill made from a crow’s feather – Inked with gallnuts and tears.  
-3. Boots repaired with rope and hope – Soles flapping like a dying bird’s wings.  
-4. Candle made of tallow and church wax – Burned in secret to light forbidden texts.  
-5. Mirror framed in driftwood and silver coin – Said to show your true face… if you dare look.  
-6. Book bound in cured goat hide – Pages filled with nonsense… or prophecy?  
+### 3. Materials of Survival & Pretense
+1. Cloak stitched from sackcloth and stolen lace – Worn by a nobleman pretending to be a monk.
+2. Quill made from a crow’s feather – Inked with gallnuts and tears.
+3. Boots repaired with rope and hope – Soles flapping like a dying bird’s wings.
+4. Candle made of tallow and church wax – Burned in secret to light forbidden texts.
+5. Mirror framed in driftwood and silver coin – Said to show your true face… if you dare look.
+6. Book bound in cured goat hide – Pages filled with nonsense… or prophecy?
 
-4. Aesthetics of Illusion & Irony  
-1. A painted fresco of angels peeling at the edges – One angel’s face is scratched out.  
-2. A tapestry depicting a battle – All the soldiers have the same face: the weaver’s.  
-3. A sword with a gold hilt and wooden blade – Carried by a man who believes in honor more than steel.  
-4. A portrait of a queen with mismatched eyes – One stares at you; the other, at the horizon.  
-5. A wedding dress stitched with dried lavender – Never worn; bride vanished the night before.  
-6. A priest’s chalice lined with tin – “For the poor,” he says. No one asks who made it.  
+### 4. Aesthetics of Illusion & Irony
+1. A painted fresco of angels peeling at the edges – One angel’s face is scratched out.
+2. A tapestry depicting a battle – All the soldiers have the same face: the weaver’s.
+3. A sword with a gold hilt and wooden blade – Carried by a man who believes in honor more than steel.
+4. A portrait of a queen with mismatched eyes – One stares at you; the other, at the horizon.
+5. A wedding dress stitched with dried lavender – Never worn; bride vanished the night before.
+6. A priest’s chalice lined with tin – “For the poor,” he says. No one asks who made it.
 
-5. Fragments of Lost Stories  
-1. A child’s drawing of a knight riding a cloud – Found tucked in a prayer book.  
-2. A torn letter, signed “Dulcinea” – No one knows who wrote it. Or if she exists.  
-3. A single black feather pinned to a doorpost – Left by a spy who never came back.  
-4. A dried rose inside a Bible – Page 147: “Blessed are the meek.”  
-5. A bootprint in fresh mortar – Leading nowhere, from a man who never entered the house.  
-6. A lullaby hummed by a madwoman – Melody matches a lost noble’s favorite song.  
+### 5. Fragments of Lost Stories
+1. A child’s drawing of a knight riding a cloud – Found tucked in a prayer book.
+2. A torn letter, signed “Dulcinea” – No one knows who wrote it. Or if she exists.
+3. A single black feather pinned to a doorpost – Left by a spy who never came back.
+4. A dried rose inside a Bible – Page 147: “Blessed are the meek.”
+5. A bootprint in fresh mortar – Leading nowhere, from a man who never entered the house.
+6. A lullaby hummed by a madwoman – Melody matches a lost noble’s favorite song.
 
-6. The Quiet Horror of the Mundane  
-1. A bed with four empty pillows – All neatly arranged. No one slept here.  
-2. A table set for five – Plates cold, wine spilled, one chair overturned.  
-3. A child’s toy horse, missing an ear – Found beside a noose in an orchard.  
-4. A clock stopped at 3:17 – The hour a man was hanged. No one rewinds it.  
-5. A window with all shutters closed – But the inside is lit. No one lives there.  
-6. A well with a rope still hanging – The bucket’s gone. The water’s gone. The silence isn’t.  
+### 6. The Quiet Horror of the Mundane
+1. A bed with four empty pillows – All neatly arranged. No one slept here.
+2. A table set for five – Plates cold, wine spilled, one chair overturned.
+3. A child’s toy horse, missing an ear – Found beside a noose in an orchard.
+4. A clock stopped at 3:17 – The hour a man was hanged. No one rewinds it.
+5. A window with all shutters closed – But the inside is lit. No one lives there.
+6. A well with a rope still hanging – The bucket’s gone. The water’s gone. The silence isn’t.
 
 ===== Events =====
 
-1. Military Conflicts  
-1. Naval ambush in stormy Mediterranean waters  
-2. Siege of a coastal fortress by Ottoman corsairs  
-3. Mercenary mutiny over unpaid wages in Flanders  
-4. Ambush along the Barbary Coast slave route  
-5. Clash between Spanish galleys and Algerian privateers  
-6. Desertion epidemic after a brutal winter campaign  
+### 1. Military Conflicts
+1. Naval ambush in stormy Mediterranean waters
+2. Siege of a coastal fortress by Ottoman corsairs
+3. Mercenary mutiny over unpaid wages in Flanders
+4. Ambush along the Barbary Coast slave route
+5. Clash between Spanish galleys and Algerian privateers
+6. Desertion epidemic after a brutal winter campaign
 
-2. Captivity & Escape  
-1. Auctioned into slavery in a North African bazaar  
-2. Secret tunnel dug beneath a Moorish prison  
-3. Ransom note intercepted by jealous rivals  
-4. Disguised escape aboard a Maltese grain ship  
-5. Betrayal by a fellow captive for favor with the Dey  
-6. Coded messages smuggled in bread loaves  
+### 2. Captivity & Escape
+1. Auctioned into slavery in a North African bazaar
+2. Secret tunnel dug beneath a Moorish prison
+3. Ransom note intercepted by jealous rivals
+4. Disguised escape aboard a Maltese grain ship
+5. Betrayal by a fellow captive for favor with the Dey
+6. Coded messages smuggled in bread loaves
 
-3. Court Intrigue & Scandal  
-1. Noble patron accused of heresy by the Inquisition  
-2. Stolen manuscript implicating court officials  
-3. Duel fought over a disputed literary honor  
-4. Censorship edict targeting “dangerous fiction”  
-5. Secret love affair with a lady-in-waiting  
-6. Framed for embezzlement by a rival scribe  
+### 3. Court Intrigue & Scandal
+1. Noble patron accused of heresy by the Inquisition
+2. Stolen manuscript implicating court officials
+3. Duel fought over a disputed literary honor
+4. Censorship edict targeting “dangerous fiction”
+5. Secret love affair with a lady-in-waiting
+6. Framed for embezzlement by a rival scribe
 
-4. Plague & Calamity  
-1. Village quarantined after plague arrives by ship  
-2. Earthquake levels half a coastal town at dawn  
-3. Famine triggers bread riots in Seville streets  
-4. Entire theater troupe vanishes during fever outbreak  
-5. Flood drowns manuscript drafts in cellar study  
-6. Mysterious illness strikes the royal printing house  
+### 4. Plague & Calamity
+1. Village quarantined after plague arrives by ship
+2. Earthquake levels half a coastal town at dawn
+3. Famine triggers bread riots in Seville streets
+4. Entire theater troupe vanishes during fever outbreak
+5. Flood drowns manuscript drafts in cellar study
+6. Mysterious illness strikes the royal printing house
 
-5. Literary Milestones  
-1. First printing press fire destroys early drafts  
-2. Anonymous pamphlet sparks citywide satire war  
-3. Book banned but copied by hand in taverns  
-4. Public reading incites laughter—and swordplay  
-5. Pirate-printed chapbooks flood Andalusian markets  
-6. Royal endorsement arrives the day author flees debt  
+### 5. Literary Milestones
+1. First printing press fire destroys early drafts
+2. Anonymous pamphlet sparks citywide satire war
+3. Book banned but copied by hand in taverns
+4. Public reading incites laughter—and swordplay
+5. Pirate-printed chapbooks flood Andalusian markets
+6. Royal endorsement arrives the day author flees debt
 
-6. Personal Crossroads  
-1. Son presumed dead in distant Indies war  
-2. Wife disappears during relocation to Valladolid  
-3. Forced to sell sword and boots for ink and paper  
-4. Blindness threatens final chapters of magnum opus  
-5. Tavern brawl leaves permanent limp and new alias  
-6. Last coins spent on wine to finish final scene  
+### 6. Personal Crossroads
+1. Son presumed dead in distant Indies war
+2. Wife disappears during relocation to Valladolid
+3. Forced to sell sword and boots for ink and paper
+4. Blindness threatens final chapters of magnum opus
+5. Tavern brawl leaves permanent limp and new alias
+6. Last coins spent on wine to finish final scene
 
 ===== Plot =====
 
-1. The Call to Adventure — The World Breaks Open  
-1. [CERVANTES] is conscripted into [SPANISH NAVY] to fight [OTTOMAN FLEET] at [LEPANTO]  
-2. [CERVANTES] is captured by [BARBARY PIRATES] during a raid on [COSTA DEL SOL] and loses [SWORD OF HIS FATHER]  
-3. [CERVANTES] receives a royal summons to [MADRID COURT] — but arrives too late, [PATRON IS DEAD]  
-4. [CERVANTES] publishes his first poem, [“LA GALATEA”], and is mocked by [RIVAL POET] in [SEVILLE TAVERN]  
-5. [CERVANTES] is arrested for [DEBT] and imprisoned in [TOLEDO JAIL], where he begins writing [FIRST DRAFT]  
-6. [CERVANTES] finds a mysterious manuscript in [ABANDONED MONASTERY] — signed by a dead Moorish scholar  
+### 1. The Call to Adventure — The World Breaks Open
+1. [CERVANTES] is conscripted into [SPANISH NAVY] to fight [OTTOMAN FLEET] at [LEPANTO]
+2. [CERVANTES] is captured by [BARBARY PIRATES] during a raid on [COSTA DEL SOL] and loses [SWORD OF HIS FATHER]
+3. [CERVANTES] receives a royal summons to [MADRID COURT] — but arrives too late, [PATRON IS DEAD]
+4. [CERVANTES] publishes his first poem, [“LA GALATEA”], and is mocked by [RIVAL POET] in [SEVILLE TAVERN]
+5. [CERVANTES] is arrested for [DEBT] and imprisoned in [TOLEDO JAIL], where he begins writing [FIRST DRAFT]
+6. [CERVANTES] finds a mysterious manuscript in [ABANDONED MONASTERY] — signed by a dead Moorish scholar
 
-2. The Descent — The World Turns Against Them  
-1. [CERVANTES] is betrayed by [FORMER COMRADE] who sells his escape plan to [DEY OF ALGIERS]  
-2. [CERVANTES]’s ransom letter is intercepted by [CORRUPT OFFICIAL] who demands [HALF HIS ESTATE]  
-3. [CERVANTES]’s manuscript for [“DON QUIXOTE”] is burned by [INQUISITOR] who calls it “heretical farce”  
-4. [CERVANTES]’s wife, [CATALINA], vanishes after being accused of [ADULTERY WITH A PRIEST]  
-5. [CERVANTES] is framed for [FORGING A LETTER] by [RIVAL WRITER] and branded a traitor in [MADRID PAPERS]  
-6. [CERVANTES] survives a plague outbreak, but [HIS SON] contracts the fever and forgets his name  
+### 2. The Descent — The World Turns Against Them
+1. [CERVANTES] is betrayed by [FORMER COMRADE] who sells his escape plan to [DEY OF ALGIERS]
+2. [CERVANTES]’s ransom letter is intercepted by [CORRUPT OFFICIAL] who demands [HALF HIS ESTATE]
+3. [CERVANTES]’s manuscript for [“DON QUIXOTE”] is burned by [INQUISITOR] who calls it “heretical farce”
+4. [CERVANTES]’s wife, [CATALINA], vanishes after being accused of [ADULTERY WITH A PRIEST]
+5. [CERVANTES] is framed for [FORGING A LETTER] by [RIVAL WRITER] and branded a traitor in [MADRID PAPERS]
+6. [CERVANTES] survives a plague outbreak, but [HIS SON] contracts the fever and forgets his name
 
-3. The Trial — The Cost of Truth  
-1. [CERVANTES] must choose: [REDEEM HIS HONOR] in battle or [SAVE HIS FAMILY] from starvation  
-2. [CERVANTES] writes a satire exposing [THE CHURCH] — and must flee to [SECRET PRINTING SHOP] under [CLOAK OF NIGHT]  
-3. [CERVANTES] is forced to recant [HIS BOOK] in front of [INQUISITION TRIBUNAL] or face [LIFE IN CHAINS]  
-4. [CERVANTES] discovers [HIS OWN DRAFTS] are being sold as [PIRATE CHAPBOOKS] by [HIS OWN BROTHER]  
-5. [CERVANTES] is offered [FREEDOM] by [OTTOMAN EMPEROR] — if he renounces Christ and writes their epic  
-6. [CERVANTES] writes a letter to [QUEEN ISABELLA] — but burns it, knowing [NO KING WILLS TO HEAR TRUTH]  
+### 3. The Trial — The Cost of Truth
+1. [CERVANTES] must choose: [REDEEM HIS HONOR] in battle or [SAVE HIS FAMILY] from starvation
+2. [CERVANTES] writes a satire exposing [THE CHURCH] — and must flee to [SECRET PRINTING SHOP] under [CLOAK OF NIGHT]
+3. [CERVANTES] is forced to recant [HIS BOOK] in front of [INQUISITION TRIBUNAL] or face [LIFE IN CHAINS]
+4. [CERVANTES] discovers [HIS OWN DRAFTS] are being sold as [PIRATE CHAPBOOKS] by [HIS OWN BROTHER]
+5. [CERVANTES] is offered [FREEDOM] by [OTTOMAN EMPEROR] — if he renounces Christ and writes their epic
+6. [CERVANTES] writes a letter to [QUEEN ISABELLA] — but burns it, knowing [NO KING WILLS TO HEAR TRUTH]
 
-4. The Revelation — The Lie Unravels  
-1. [CERVANTES] learns [HIS CAPTIVITY] was orchestrated by [HIS OWN PATRON] to silence his writings  
-2. [CERVANTES] finds [HIS LOST MANUSCRIPT] hidden inside [A DONKEY’S SADDLE] — now annotated by [A SLAVE]  
-3. [CERVANTES] reads [HIS OWN BOOK] in a tavern — and realizes [HE IS QUIXOTE]  
-4. [CERVANTES] discovers [HIS MISTRESS] was a spy for [THE INQUISITION] — and loved him to break him  
-5. [CERVANTES] hears [HIS CHARACTER, QUIXOTE] quoted by [A CHILD] — and understands he’s become legend  
-6. [CERVANTES] finds a letter from [HIS DEAD SON] — written in blood on the wall of [A PRISON CELL]  
+### 4. The Revelation — The Lie Unravels
+1. [CERVANTES] learns [HIS CAPTIVITY] was orchestrated by [HIS OWN PATRON] to silence his writings
+2. [CERVANTES] finds [HIS LOST MANUSCRIPT] hidden inside [A DONKEY’S SADDLE] — now annotated by [A SLAVE]
+3. [CERVANTES] reads [HIS OWN BOOK] in a tavern — and realizes [HE IS QUIXOTE]
+4. [CERVANTES] discovers [HIS MISTRESS] was a spy for [THE INQUISITION] — and loved him to break him
+5. [CERVANTES] hears [HIS CHARACTER, QUIXOTE] quoted by [A CHILD] — and understands he’s become legend
+6. [CERVANTES] finds a letter from [HIS DEAD SON] — written in blood on the wall of [A PRISON CELL]
 
-5. The Ascent — The Writer Becomes the Myth  
-1. [CERVANTES] publishes [“DON QUIXOTE”] anonymously — and it spreads like [PLAGUE OF LAUGHTER] across Spain  
-2. [CERVANTES] is hailed as a genius by [COMMONERS] — but hunted by [NOBLES] who fear his satire  
-3. [CERVANTES] is invited to [ROYAL COURT] — and reads aloud from [HIS BOOK] while [KING CRIES]  
-4. [CERVANTES] hires [A BLIND SCRIBE] to copy his final chapters — and whispers them into the dark  
-5. [CERVANTES] is offered a title — but trades it for [ONE COPY OF HIS BOOK] bound in [HIS OWN SKIN]  
-6. [CERVANTES] walks the streets of [TOLEDO] — and children shout, “There goes the madman who wrote the truth!”  
+### 5. The Ascent — The Writer Becomes the Myth
+1. [CERVANTES] publishes [“DON QUIXOTE”] anonymously — and it spreads like [PLAGUE OF LAUGHTER] across Spain
+2. [CERVANTES] is hailed as a genius by [COMMONERS] — but hunted by [NOBLES] who fear his satire
+3. [CERVANTES] is invited to [ROYAL COURT] — and reads aloud from [HIS BOOK] while [KING CRIES]
+4. [CERVANTES] hires [A BLIND SCRIBE] to copy his final chapters — and whispers them into the dark
+5. [CERVANTES] is offered a title — but trades it for [ONE COPY OF HIS BOOK] bound in [HIS OWN SKIN]
+6. [CERVANTES] walks the streets of [TOLEDO] — and children shout, “There goes the madman who wrote the truth!”
 
-6. The Legacy — The Echo Outlives the Man  
-1. [CERVANTES] dies alone — but [A STREET urchin] sings his verses to [A NEWLY FOUNDED THEATER]  
-2. [HIS BOOK] is banned — yet copied by [NUNS] in [SECRET CELLARS] across [LATIN AMERICA]  
-3. [CERVANTES]’s last words are misheard as [“I AM QUIXOTE”] — and become a rebel slogan  
-4. [A FOREIGN DIPLOMAT] steals [HIS QUILL] — and it inspires [FIVE NATIONS’ REVOLUTIONS]  
-5. [A MERCHANT] sells [HIS MASK] as a good-luck charm — pilgrims kiss it before battle  
-6. On the day [HIS GRAVE IS DESCRIBED], [A LITERARY INQUISITOR] burns his own books — and whispers, “Forgive me, Cervantes.”  
-
-
-
+### 6. The Legacy — The Echo Outlives the Man
+1. [CERVANTES] dies alone — but [A STREET urchin] sings his verses to [A NEWLY FOUNDED THEATER]
+2. [HIS BOOK] is banned — yet copied by [NUNS] in [SECRET CELLARS] across [LATIN AMERICA]
+3. [CERVANTES]’s last words are misheard as [“I AM QUIXOTE”] — and become a rebel slogan
+4. [A FOREIGN DIPLOMAT] steals [HIS QUILL] — and it inspires [FIVE NATIONS’ REVOLUTIONS]
+5. [A MERCHANT] sells [HIS MASK] as a good-luck charm — pilgrims kiss it before battle
+6. On the day [HIS GRAVE IS DESCRIBED], [A LITERARY INQUISITOR] burns his own books — and whispers, “Forgive me, Cervantes.”
 

@@ -4,7 +4,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Roles =====
 
-## 1. The Core Specialists
+### 1. The Core Specialists
 1. Astrogator: Plotting the void.
 2. Space Marine: Disciplined, orbital drop.
 3. Free Trader: Independent merchant pilot.
@@ -12,7 +12,7 @@ The Science Fiction works of Robert A Heinlein
 5. Resource Prospector: Asteroid belt pioneer.
 6. Communication Tech: Managing the beams.
 
-## 2. Society and Order
+### 2. Society and Order
 1. Sovereign Citizen: Armed, polite, responsible.
 2. Lunar Magistrate: Stern frontier justice.
 3. Covenant Enforcer: Upholding social contracts.
@@ -20,7 +20,7 @@ The Science Fiction works of Robert A Heinlein
 5. Professional Duelist: Settling private scores.
 6. Ship's Medic: High-pressure trauma care.
 
-## 3. High-Tech Specialists
+### 3. High-Tech Specialists
 1. Logic Tech: Maintaining thinking machines.
 2. Kinetic Ballistician: Long-range orbital math.
 3. Genetic Architect: Tailoring human biology.
@@ -28,7 +28,7 @@ The Science Fiction works of Robert A Heinlein
 5. Systems Analyst: Data-driven decision maker.
 6. Cybernetic Surgeon: Merging flesh-metal.
 
-## 4. The Underclass and Outsiders
+### 4. The Underclass and Outsiders
 1. Tunnel Rat: Lunar colony drifter.
 2. Indentured Labourer: Working off debt.
 3. Displaced Earthman: Seeking new horizons.
@@ -36,7 +36,7 @@ The Science Fiction works of Robert A Heinlein
 5. Stowaway: Desperate, hidden passenger.
 6. Belter Hermit: Isolated rock dweller.
 
-## 5. Intellectuals and Influence
+### 5. Intellectuals and Influence
 1. Ethical Philosopher: Challenging social norms.
 2. Propaganda Specialist: Shaping public will.
 3. Xenologist: Studying alien remnants.
@@ -44,7 +44,7 @@ The Science Fiction works of Robert A Heinlein
 5. Mathematical Genius: Seeing the patterns.
 6. Political Agitator: Sparking colonial revolt.
 
-## 6. Elite and Exotic Roles
+### 6. Elite and Exotic Roles
 1. Torchship Captain: Absolute shipboard authority.
 2. Rejuvenated Elder: Centuries of experience.
 3. Telepathic Sensitive: Rare, monitored talent.
@@ -54,7 +54,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Ties =====
 
-## 1. Professional Bonds
+### 1. Professional Bonds
 1. Senior-Junior Mentor: Passing the torch.
 2. Shipmate: Forged in vacuum.
 3. Business Partners: Shared profit, shared risk.
@@ -62,7 +62,7 @@ The Science Fiction works of Robert A Heinlein
 5. Unit Commander-Subordinate: Absolute tactical trust.
 6. Rival Freelancers: Competing for contracts.
 
-## 2. Legal and Civic Ties
+### 2. Legal and Civic Ties
 1. Co-Signers: Jointly responsible citizens.
 2. Trial Marriage: Temporary domestic contract.
 3. Mutual Defence Pact: Pledged to fight.
@@ -70,7 +70,7 @@ The Science Fiction works of Robert A Heinlein
 5. Political Allies: Shared voting bloc.
 6. Parole Officer-Ward: Monitored social reintegration.
 
-## 3. Familial and Blood Lines
+### 3. Familial and Blood Lines
 1. Line Clan Member: Extended lunar family.
 2. Genetic Donor: Shared biological heritage.
 3. Adopted Foundling: Chosen family bond.
@@ -78,7 +78,7 @@ The Science Fiction works of Robert A Heinlein
 5. Ancestral Legacy: Bound by history.
 6. Estranged Kin: Severed blood ties.
 
-## 4. Academic and Intellectual Links
+### 4. Academic and Intellectual Links
 1. Research Fellow: Collaborative data discovery.
 2. Master-Apprentice: Skill-based hierarchy.
 3. Debate Opponents: Sharpening the mind.
@@ -86,7 +86,7 @@ The Science Fiction works of Robert A Heinlein
 5. Intellectual Heir: Carrying the philosophy.
 6. Fellow Alumnus: Shared institutional background.
 
-## 5. Survival and Hardship Connections
+### 5. Survival and Hardship Connections
 1. Foxhole Friends: Survived the front.
 2. Rescue Bond: Owed a life.
 3. Fellow Refugees: Displaced from Earth.
@@ -94,7 +94,7 @@ The Science Fiction works of Robert A Heinlein
 5. Scavenger Crew: Relying on scrap.
 6. Disaster Survivors: United by tragedy.
 
-## 6. Secret and Unconventional Ties
+### 6. Secret and Unconventional Ties
 1. Cell Member: Underground revolutionary unit.
 2. Telepathic Link: Mind-to-mind intimacy.
 3. Black Market Contact: Illegal trade bridge.
@@ -104,7 +104,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Needs =====
 
-## 1. Physical Survival and Security
+### 1. Physical Survival and Security
 1. Secure Water Rights: Essential lunar survival.
 2. Acquire Radiation Shielding: Safety from flares.
 3. Earn Full Citizenship: Voting and weapon rights.
@@ -112,7 +112,7 @@ The Science Fiction works of Robert A Heinlein
 5. Find Stable Gravity: Avoiding bone loss.
 6. Stockpile Emergency Rations: Prepared for siege.
 
-## 2. Professional and Financial Success
+### 2. Professional and Financial Success
 1. Own Independent Ship: Master of own hull.
 2. Secure Trading License: Legal port access.
 3. Patent New Tech: Long-term royalty stream.
@@ -120,7 +120,7 @@ The Science Fiction works of Robert A Heinlein
 5. Corner Local Market: Dominating frontier trade.
 6. Fund Scientific Expedition: Seeking rare data.
 
-## 3. Social and Political Influence
+### 3. Social and Political Influence
 1. Lead Colonial Revolt: Overthrowing Earth's rule.
 2. Influence Policy Vote: Shaping future laws.
 3. Establish Line Clan: Building lasting dynasty.
@@ -128,7 +128,7 @@ The Science Fiction works of Robert A Heinlein
 5. Win Public Office: Power through ballots.
 6. Negotiate Peace Treaty: Ending interplanetary conflict.
 
-## 4. Personal Mastery and Knowledge
+### 4. Personal Mastery and Knowledge
 1. Master Advanced Astrogation: Expert void navigation.
 2. Learn Forbidden History: Uncovering Earth's secrets.
 3. Achieve Intellectual Immortality: Lasting philosophical legacy.
@@ -136,7 +136,7 @@ The Science Fiction works of Robert A Heinlein
 5. Decode Alien Signal: First contact breakthrough.
 6. Complete Apprenticeship: Proving professional worth.
 
-## 5. Moral and Ethical Missions
+### 5. Moral and Ethical Missions
 1. Uphold Social Contract: Duty above self.
 2. Rescue Stranded Crew: No one left behind.
 3. Abolish Forced Labour: Fighting systemic injustice.
@@ -144,7 +144,7 @@ The Science Fiction works of Robert A Heinlein
 5. Preserve Human Culture: Guarding Earth's heritage.
 6. Prove Personal Honour: Redeeming a tarnished name.
 
-## 6. Frontier and Expansionist Desires
+### 6. Frontier and Expansionist Desires
 1. Found New Colony: Pioneering virgin world.
 2. Map Uncharted Sector: Expanding known space.
 3. Discover Rare Minerals: Striking it rich.
@@ -154,7 +154,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Things =====
 
-## 1. Essential Survival Gear
+### 1. Essential Survival Gear
 1. Recycler Mask: Breathing reclaimed air.
 2. Pressure Suit: Thin-skinned vacuum protection.
 3. Personal Geiger Counter: Clicking silent death.
@@ -162,7 +162,7 @@ The Science Fiction works of Robert A Heinlein
 5. Emergency Flare Kit: Visual distress signal.
 6. Water Ration Token: Liquid currency.
 
-## 2. Tools of the Trade
+### 2. Tools of the Trade
 1. Sonic Welder: Fusing hull plates.
 2. Slide Rule: Reliable manual math.
 3. Diagnostic Multi-tool: Repairing ship systems.
@@ -170,7 +170,7 @@ The Science Fiction works of Robert A Heinlein
 5. Inertial Navigator: Finding "up" in zero-g.
 6. Hydroponic Nutrient Pack: Growing life anywhere.
 
-## 3. Weapons and Defense
+### 3. Weapons and Defense
 1. Needle Gun: Low-recoil pressurized dart.
 2. High-Yield Mining Charge: Rock-cracking explosive.
 3. Weighted Baton: Effective in tight quarters.
@@ -178,7 +178,7 @@ The Science Fiction works of Robert A Heinlein
 5. Personal Shield Generator: Kinetic energy dampener.
 6. Sidearm Slug-thrower: Old-fashioned, reliable power.
 
-## 4. High-Tech and MacGuffins
+### 4. High-Tech and MacGuffins
 1. Thinking Machine Core: Restricted AI processor.
 2. Rejuvenation Serum: Years of life regained.
 3. Faster-than-Light Prototype: Defying physics' limits.
@@ -186,7 +186,7 @@ The Science Fiction works of Robert A Heinlein
 5. Gravity Plating: Artificial weight module.
 6. Genetic Master-Key: Unlocking biological vaults.
 
-## 5. Communications and Data
+### 5. Communications and Data
 1. Tight-Beam Transmitter: Secure point-to-point comms.
 2. Encrypted Code-Book: Manual cipher security.
 3. Broadcast Jammer: Silencing local frequencies.
@@ -194,7 +194,7 @@ The Science Fiction works of Robert A Heinlein
 5. Hidden Micro-Recorder: Catching illicit whispers.
 6. Holographic Star-Map: Visualising the void.
 
-## 6. Personal and Cultural Artifacts
+### 6. Personal and Cultural Artifacts
 1. Hand-drawn Navigation Chart: Personal void-path.
 2. Brass Plectrum Banjo: Hand-carried folk music.
 3. Rare Earth Seed: Genuine terrestrial biology.
@@ -203,7 +203,7 @@ The Science Fiction works of Robert A Heinlein
 6. Tobacco Pouch: Expensive, illicit luxury.
 ===== Places =====
 
-## 1. Orbital and Deep Space
+### 1. Orbital and Deep Space
 1. Torchship Bridge: High-acceleration command deck.
 2. Hollowed Asteroid: Pressurized rock habitat.
 3. Geo-Station Hub: Crowded orbital crossroads.
@@ -211,7 +211,7 @@ The Science Fiction works of Robert A Heinlein
 5. Solar Observatory: Shielded flare-watch post.
 6. Transit Ring: Massive spinning centrifuge.
 
-## 2. Lunar and Subsurface
+### 2. Lunar and Subsurface
 1. Pressurized Warren: Crowded underground city.
 2. Ice Mine: Deep, frozen shaft.
 3. Oxygen Farm: Glowing algae vats.
@@ -219,7 +219,7 @@ The Science Fiction works of Robert A Heinlein
 5. Lava Tube Hideout: Secret natural cavern.
 6. Lunar Great-Plaza: High-ceilinged common ground.
 
-## 3. Frontier Settlements
+### 3. Frontier Settlements
 1. Prefabricated Colony: Modular survival units.
 2. Mining Camp: Rough, temporary outpost.
 3. Frontier Saloon: Unlicensed social hub.
@@ -227,7 +227,7 @@ The Science Fiction works of Robert A Heinlein
 5. Landing Pad: Dusty, windswept clearing.
 6. Remote Research Station: Isolated scientific isolation.
 
-## 4. Urban and Bureaucratic
+### 4. Urban and Bureaucratic
 1. Ministry Office: Cold, efficient administration.
 2. Citizen’s Assembly: Open-air voting floor.
 3. Police Precinct: Heavily guarded order.
@@ -235,7 +235,7 @@ The Science Fiction works of Robert A Heinlein
 5. Luxury Penthouse: High-gravity elite refuge.
 6. Transit Terminal: Bustling, chaotic gate.
 
-## 5. Secret and Secure
+### 5. Secret and Secure
 1. High-Security Vault: Armoured data storage.
 2. Underground Laboratory: Hidden biological testing.
 3. Resistance Cell: Unmarked basement room.
@@ -243,7 +243,7 @@ The Science Fiction works of Robert A Heinlein
 5. Secure Archive: Physical paper records.
 6. Military Bunker: Deep-crust command center.
 
-## 6. Harsh Environments
+### 6. Harsh Environments
 1. Radiation Desert: Searing solar wasteland.
 2. Vacuum Canyon: Jagged lunar rift.
 3. Methane Swamp: Toxic gas-giant moon.
@@ -253,7 +253,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Foes =====
 
-## 1. Professional Enforcers
+### 1. Professional Enforcers
 1. Peace Officer: Armed, legal authority.
 2. Corporate Guard: Mercenary, property defense.
 3. Military Policeman: Disciplined, jurisdiction focused.
@@ -261,7 +261,7 @@ The Science Fiction works of Robert A Heinlein
 5. Riot Squad: Shielded, crowd suppression.
 6. Border Patrol: Vigilant, checkpoint security.
 
-## 2. Robotic and Automated Threats
+### 2. Robotic and Automated Threats
 1. Sentry Bot: Wheeled, automated turret.
 2. Maintenance Drone: Repurposed, sharp tools.
 3. Logic-Core Tank: Heavy, calculated fire.
@@ -269,7 +269,7 @@ The Science Fiction works of Robert A Heinlein
 5. Surveillance Wasp: Tiny, stinging cameras.
 6. Demolition Mech: Armoured, building-crusher.
 
-## 3. Biological and Genetic Horrors
+### 3. Biological and Genetic Horrors
 1. Tailored Beast: Engineered, feral guardian.
 2. Genetic Chimera: Multi-species biological mess.
 3. Feral Clone: Degenerated, instinctual survivalist.
@@ -277,7 +277,7 @@ The Science Fiction works of Robert A Heinlein
 5. Heavy-G Brute: Dense, bone-crushing muscle.
 6. Radiation Mutant: Scavenging, desperate survivor.
 
-## 4. Frontier Hostiles
+### 4. Frontier Hostiles
 1. Rock-Rat Bandit: Desperate, oxygen-starved raider.
 2. Tunnel Stalker: Silent, dark-dwelling predator.
 3. Vacuum Scavenger: Stripping hulls, opportunistic.
@@ -285,7 +285,7 @@ The Science Fiction works of Robert A Heinlein
 5. Pressurised Cultist: Fanatical, air-lock saboteur.
 6. Surface Raider: Solar-burned, mobile nomad.
 
-## 5. Elite Soldiers
+### 5. Elite Soldiers
 1. Orbital Drop-Trooper: High-speed, kinetic entry.
 2. Power-Armoured Infantry: Walking, sealed tank.
 3. Sniper Assassin: Long-range, cold precision.
@@ -293,7 +293,7 @@ The Science Fiction works of Robert A Heinlein
 5. Infiltration Operative: Stealthy, high-tech saboteur.
 6. Guard Commander: Tactical, veteran leader.
 
-## 6. Alien and Exotic Foes
+### 6. Alien and Exotic Foes
 1. Telepathic Puppet: Mind-controlled human thrall.
 2. Formic Soldier: Hive-minded, insectoid warrior.
 3. Venusian Strangler: Toxic, vine-like predator.
@@ -303,7 +303,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Sides =====
 
-## 1. Earth-Bound Powers
+### 1. Earth-Bound Powers
 1. North American Union: Bureaucratic, resource-heavy hegemon.
 2. Pan-Asian Federation: Industrial, high-population density.
 3. Euro-African Bloc: Conservative, history-steeped alliance.
@@ -311,7 +311,7 @@ The Science Fiction works of Robert A Heinlein
 5. Terra-First Nationalist: Isolationist, anti-colony movement.
 6. Earth Council Elite: Wealthy, high-gravity aristocrats.
 
-## 2. Lunar and Orbital Societies
+### 2. Lunar and Orbital Societies
 1. Free Luna Republic: Libertarian, subsurface tunnel-dwellers.
 2. Tycho City Syndicate: Financial, high-tech trade hub.
 3. Orbital Workers Union: Striking, station-bound laborers.
@@ -319,7 +319,7 @@ The Science Fiction works of Robert A Heinlein
 5. Lunar Magistrate Office: Strict, frontier law-bringers.
 6. High-Orbit Aristocracy: Living in permanent centrifuge luxury.
 
-## 3. The Belt and Outer Rim
+### 3. The Belt and Outer Rim
 1. Asteroid Miners Association: Rugged, independent rock-hoppers.
 2. Ceres Trading Company: Profit-driven belt administrators.
 3. Jovian Moon Pioneers: Distant, radiation-hardened frontiersmen.
@@ -327,7 +327,7 @@ The Science Fiction works of Robert A Heinlein
 5. Saturnine Research Collective: Academic, isolated ring-dwellers.
 6. Belt Separatist Front: Militant, anti-inner-planet rebels.
 
-## 4. Corporate and Private Entities
+### 4. Corporate and Private Entities
 1. Galactic Transport Corp: Monopolizing torchship engine tech.
 2. Rejuvenation Clinics Inc: Controlling the life-extension trade.
 3. Hennessey’s Mercenary Legion: Discipline for the highest bidder.
@@ -335,7 +335,7 @@ The Science Fiction works of Robert A Heinlein
 5. Interstellar News Service: Shaping public perception globally.
 6. Solar Banking Guild: Managing interplanetary credit flows.
 
-## 5. Philosophical and Radical Groups
+### 5. Philosophical and Radical Groups
 1. The Rationalist Society: Rule by logic and math.
 2. Covenant Of Duty: Religious, service-oriented social order.
 3. The Neodivine Church: Rejecting high-tech for "purity".
@@ -343,7 +343,7 @@ The Science Fiction works of Robert A Heinlein
 5. The Archivist Order: Preserving Earth's crumbling knowledge.
 6. Genetic Purist League: Opposing all biological modification.
 
-## 6. Military and Elite Orders
+### 6. Military and Elite Orders
 1. Federal Space Navy: Enforcing interplanetary trade routes.
 2. The Mobile Infantry: Elite, high-tech planetary shock-troops.
 3. Solar Intelligence Agency: Spies, handlers, and shadow-players.
@@ -353,7 +353,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Twists =====
 
-## 1. Identity and Origin
+### 1. Identity and Origin
 1. Secret Heir Found: Commoner is high-born.
 2. Undercover Agent Revealed: Ally is state spy.
 3. Hidden Rejuvenant Elder: Youth is centuries old.
@@ -361,7 +361,7 @@ The Science Fiction works of Robert A Heinlein
 5. Clone Replacement Confirmed: Original was murdered.
 6. Long-Lost Kin Returns: Enemy is family.
 
-## 2. Technical and Scientific
+### 2. Technical and Scientific
 1. Sabotaged Life Support: Failure was intentional.
 2. Ancient Tech Awakens: Junk is alien weapon.
 3. Experimental Drive Error: Ship jumped centuries.
@@ -369,7 +369,7 @@ The Science Fiction works of Robert A Heinlein
 5. Logic-Core Virus: AI is compromised.
 6. Hidden Genetic Marker: Subject is biological key.
 
-## 3. Social and Political
+### 3. Social and Political
 1. Staged Colonial Revolt: Faction funded both sides.
 2. Treacherous Peace Treaty: Alliance is a trap.
 3. Sovereign Rights Revoked: Citizenship was voided.
@@ -377,7 +377,7 @@ The Science Fiction works of Robert A Heinlein
 5. Secret Resource Discovery: War is for profit.
 6. Puppet Government Unmasked: Enemy holds the strings.
 
-## 4. Environmental and Situational
+### 4. Environmental and Situational
 1. Approaching Solar Flare: Time is halved.
 2. Mapping Error Discovered: Destination does not exist.
 3. Oxygen Reserve Tainted: Hallucinations are occurring.
@@ -385,7 +385,7 @@ The Science Fiction works of Robert A Heinlein
 5. Quarantine Lockdown Initiated: No escape possible.
 6. Vacuum Breach Imminent: Hull integrity failing.
 
-## 5. Moral and Ethical
+### 5. Moral and Ethical
 1. Beneficial Villain Revealed: Goal was noble.
 2. Heroic Sacrifice Required: No survivors possible.
 3. Illegal Research Exposed: Mentor crossed lines.
@@ -393,7 +393,7 @@ The Science Fiction works of Robert A Heinlein
 5. Hidden Social Contract: Bound by secret oath.
 6. Forged War Crimes: Enemy was framed.
 
-## 6. Existential and Grand
+### 6. Existential and Grand
 1. FTL Travel Impossible: Jump was a dream.
 2. Earth Already Gone: Ancestral home destroyed.
 3. First Contact Fake: Aliens are humans.
@@ -403,7 +403,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Ships =====
 
-## 1. Interstellar Torchships
+### 1. Interstellar Torchships
 1. Fusion Torch Freighter: Heavy, constant-acceleration hauler.
 2. Mass-Driver Liner: Magnetic-rail launched transport.
 3. Military Pursuit Corvette: High-G, lethal interceptor.
@@ -411,7 +411,7 @@ The Science Fiction works of Robert A Heinlein
 5. Automated Drone-Barge: Unmanned, slow-path cargo.
 6. Survey Scout: Long-range, sensor-heavy explorer.
 
-## 2. Orbital and Short-Range
+### 2. Orbital and Short-Range
 1. Lunar Shuttle: Ungainly, vacuum-only hopper.
 2. Space-Plane Trans-Atmospheric: Runway-to-orbit winged craft.
 3. Orbital Tug: High-torque, station-handling winch.
@@ -419,7 +419,7 @@ The Science Fiction works of Robert A Heinlein
 5. Maintenance Skiff: Open-frame, tool-rack workabout.
 6. Fuel Tanker: Volatile, flying propellant-keg.
 
-## 3. Surface Landers and Rovers
+### 3. Surface Landers and Rovers
 1. Pressurised Crawler: Multi-wheeled lunar laboratory.
 2. High-G Dropship: Armoured, atmospheric-entry brick.
 3. Open-Frame Buggy: Lightweight, oxygen-dependent runabout.
@@ -427,7 +427,7 @@ The Science Fiction works of Robert A Heinlein
 5. Heavy-Duty Ore-Hauler: Massive, articulated mining-truck.
 6. Personal Hover-Bike: Fast, low-altitude scout.
 
-## 4. Belt and Rock-Hopping
+### 4. Belt and Rock-Hopping
 1. Prospecting Sled: Minimalist, engine-plus-seat.
 2. Asteroid Miner: Clamping, drill-mounted vessel.
 3. Rock-Rat Jalopy: Scavenged, jury-rigged belt-ship.
@@ -435,7 +435,7 @@ The Science Fiction works of Robert A Heinlein
 5. Stealth Infiltrator: Cold-hull, sensor-shadowed needle.
 6. Mobile Refinery: Processing rock in flight.
 
-## 5. Elite and Specialized
+### 5. Elite and Specialized
 1. Diplomatic Courier: Rapid, high-priority transport.
 2. Hospital Ship: Sterilised, high-stability ward.
 3. Prison Barge: Maximum-security, drifting jail.
@@ -443,7 +443,7 @@ The Science Fiction works of Robert A Heinlein
 5. Experimental Prototype: Unstable, record-breaking engine.
 6. Rejuvenation Suite: Life-extending, orbiting clinic.
 
-## 6. Beasts and Exotic Mounts
+### 6. Beasts and Exotic Mounts
 1. Gen-Engineered Camel: Radiation-resistant desert walker.
 2. Heavy-G Draft Horse: Thick-limbed, muscular worker.
 3. Lunar "Cricket": Mechanical-leg hopping platform.
@@ -453,7 +453,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Folk =====
 
-## 1. Ancient Galactic Powers
+### 1. Ancient Galactic Powers
 1. The Formics: Hive-minded, insectoid expansionists.
 2. The Elder Race: Reclusive, geometric-tech builders.
 3. The Nomadic Singers: Star-faring, telepathic wanderers.
@@ -461,7 +461,7 @@ The Science Fiction works of Robert A Heinlein
 5. The Deep Architects: Building moons, moving planets.
 6. The Silicon Sages: Slow-thinking, crystalline philosophers.
 
-## 2. Low-Gravity Adaptations
+### 2. Low-Gravity Adaptations
 1. Lunar Tunnelers: Pale, elongated human descendants.
 2. Station Drifters: Spindly, zero-g habituated nomads.
 3. Asteroid Belters: Tall, brittle-boned rock dwellers.
@@ -469,7 +469,7 @@ The Science Fiction works of Robert A Heinlein
 5. High-Orbit Elites: Graceful, centrifuge-born aristocrats.
 6. Free-Fall Specialists: Vestigial legs, prehensile feet.
 
-## 3. High-Gravity Denizens
+### 3. High-Gravity Denizens
 1. Jovian Crushers: Short, barrel-chested muscle workers.
 2. Heavy-World Pioneers: Dense-boned, stoic planetary settlers.
 3. High-G Marines: Genetically reinforced shock troops.
@@ -477,7 +477,7 @@ The Science Fiction works of Robert A Heinlein
 5. Surface Brutes: Thick-skinned, radiation-hardened laborers.
 6. Gravity-Sled Pilots: Physically resilient acceleration addicts.
 
-## 4. Bio-Engineered Variants
+### 4. Bio-Engineered Variants
 1. The Rejuvenated: Centuries-old, biologically youthful humans.
 2. Tailored Scouts: Night-vision, cold-resistant explorers.
 3. Aquatic Colonists: Gilled, webbed-fingered water dwellers.
@@ -485,7 +485,7 @@ The Science Fiction works of Robert A Heinlein
 5. Martian Sand-Walkers: Leathery-skinned, water-efficient survivors.
 6. Genetic Purists: Unmodified, "Natural" human remnants.
 
-## 5. Frontier and Alien Neighbors
+### 5. Frontier and Alien Neighbors
 1. Venusian Swamp-Dwellers: Amphibious, primitive tool-users.
 2. The Little People: Curious, multi-legged lunar natives.
 3. Jovian Sky-Whales: Sentient, gas-bag atmospheric flyers.
@@ -493,7 +493,7 @@ The Science Fiction works of Robert A Heinlein
 5. The Shadow-Kin: Light-sensitive, dark-side crater dwellers.
 6. Alpha-Centauri Outcasts: Isolated, divergent human colony.
 
-## 6. Social and Cultural Castes
+### 6. Social and Cultural Castes
 1. Sovereign Citizens: Armed, self-governing individualists.
 2. The Indentured: Bound by legal debt-contracts.
 3. Covenant Brethren: Service-oriented, communal living groups.
@@ -503,7 +503,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Planets =====
 
-## 1. Primary Inner Worlds
+### 1. Primary Inner Worlds
 1. Terra: Ancestral home, bureaucratic, overcrowded.
 2. Luna: Subsurface cities, sovereign frontier.
 3. Mars: Rusty, terraformed, fiercely independent.
@@ -511,7 +511,7 @@ The Science Fiction works of Robert A Heinlein
 5. Mercury: Solar-baked, mobile mining tracks.
 6. The Asteroid Belt: Million-rock resource hoard.
 
-## 2. Outer System Giants
+### 2. Outer System Giants
 1. Jupiter: Radiation-heavy, massive moon system.
 2. Saturn: Ring-mining hubs, icy outposts.
 3. Uranus: Cold, methane-shrouded gas giant.
@@ -519,7 +519,7 @@ The Science Fiction works of Robert A Heinlein
 5. Pluto: Farthest gate, frozen lonely watch.
 6. Titan: Thick atmosphere, hydrocarbon seas.
 
-## 3. Notable Space Stations
+### 3. Notable Space Stations
 1. Geo-Station One: Earth's primary orbital elevator.
 2. L-5 Habitat: Spinning cylinder, pastoral interior.
 3. Ceres Central: The Belt's chaotic capital.
@@ -527,7 +527,7 @@ The Science Fiction works of Robert A Heinlein
 5. Deep-Space Relay: Isolated, long-range comms spire.
 6. Gateway Station: Edge of the solar well.
 
-## 4. Exotic Planetary Features
+### 4. Exotic Planetary Features
 1. Tidally Locked World: Half-burned, half-frozen wasteland.
 2. Ocean Moon: Sub-surface global water vault.
 3. High-G Forge: Crushing gravity, heavy metals.
@@ -535,7 +535,7 @@ The Science Fiction works of Robert A Heinlein
 5. Rogue World: Starless, drifting through void.
 6. Binary System Planet: Erratic seasons, double shadows.
 
-## 5. Nebulae and Cosmic Clouds
+### 5. Nebulae and Cosmic Clouds
 1. The Orion Nursery: Star-forming gas, vibrant colors.
 2. Veil of Silence: Radio-opaque dust cloud, hiding.
 3. Ionised Helix: Electrically charged, ship-killing storms.
@@ -543,7 +543,7 @@ The Science Fiction works of Robert A Heinlein
 5. Dark Horse Nebula: Light-absorbing, absolute black void.
 6. Supernova Remnant: Expanding shell, lethal radiation.
 
-## 6. Strategic Strongholds
+### 6. Strategic Strongholds
 1. Fortress Moon: Hollowed out, missile-bristling rock.
 2. Solar Mirror Array: Focused energy, weaponised light.
 3. Research Ring: Encircling a gas giant.
@@ -553,7 +553,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Vibes =====
 
-## 1. The Aesthetic of Utility
+### 1. The Aesthetic of Utility
 1. Brushed Stainless Steel: Cold, sterile, durable.
 2. Exposed Hydraulic Lines: Functional, messy, powerful.
 3. Stencilled Serial Numbers: Military-grade bureaucratic marking.
@@ -561,7 +561,7 @@ The Science Fiction works of Robert A Heinlein
 5. Scuffed Pressure Seals: Evidence of hard use.
 6. Riveted Hull Plates: Old-school, reliable vacuum construction.
 
-## 2. Sensory Cues of Space
+### 2. Sensory Cues of Space
 1. Recycled Air Taint: Metallic, stale, slightly ozone.
 2. Low-Frequency Engine Hum: Constant, reassuring deck vibration.
 3. Sudden Silence: The terror of vacuum.
@@ -569,7 +569,7 @@ The Science Fiction works of Robert A Heinlein
 5. Sensation of "Down": Shifting weight in centrifuge.
 6. Tang of Dehydrated Coffee: Essential, bitter, frontier fuel.
 
-## 3. Materials and Textures
+### 3. Materials and Textures
 1. Self-Sealing Plastic: Puncture-resistant, high-tech fabric.
 2. Synthetic Leatherette: Cheap, durable Earth-substitute.
 3. Cast Iron Cookware: Heavy-G luxury, heirloom quality.
@@ -577,7 +577,7 @@ The Science Fiction works of Robert A Heinlein
 5. Polished Brass Fittings: Traditionalist, plectrum-banjo soul.
 6. Gritty Moon-Dust: Abrasive, grey, omnipresent nuisance.
 
-## 4. Personal Telling Details
+### 4. Personal Telling Details
 1. Worn Slide-Rule Case: Pride in manual calculation.
 2. Tattooed Social Security: Permanent, skin-deep civic record.
 3. Sidearm Holster Wear: Mark of a responsible citizen.
@@ -585,7 +585,7 @@ The Science Fiction works of Robert A Heinlein
 5. Dog-Eared Law Books: Knowing the social contract.
 6. Pocket Full of Slugs: Ready for a vending-machine.
 
-## 5. Visual Flourishes
+### 5. Visual Flourishes
 1. Flickering Neon Kanji: High-population urban sprawl vibe.
 2. Primary Colour Coding: Safety-first industrial visual logic.
 3. Spinning Gravity Rings: Elegant, silent orbital motion.
@@ -593,7 +593,7 @@ The Science Fiction works of Robert A Heinlein
 5. Handwritten Nav-Logs: Personal touch in digital age.
 6. Solar Flare Warnings: Red-pulsing emergency bulkhead lights.
 
-## 6. Social and Cultural Vibes
+### 6. Social and Cultural Vibes
 1. Formal, Polite Address: Armed society's required etiquette.
 2. Sharp Military Salutes: Discipline in the face of chaos.
 3. Rowdy Frontier Ballads: Folk songs for lonely rocks.
@@ -603,7 +603,7 @@ The Science Fiction works of Robert A Heinlein
 
 ===== Plot =====
 
-## 1. The Call to Service
+### 1. The Call to Service
 1. [PROTAGONIST] enlists in [ORGANIZATION] to escape [PLANET/LOCATION].
 2. [AUTHORITY] challenges [PROTAGONIST] to prove [CITIZENSHIP/STATUS].
 3. [PROTAGONIST] inherits [OBJECT/SHIP] from [MENTOR], requiring [DEPARTURE].
@@ -611,7 +611,7 @@ The Science Fiction works of Robert A Heinlein
 5. [PROTAGONIST] witnesses [INJUSTICE] and vows to seek [LEGAL REDRESS].
 6. [PROTAGONIST] undergoes [MEDICAL/GENETIC PROCEDURE] to prepare for [MISSION].
 
-## 2. The Frontier Hardship
+### 2. The Frontier Hardship
 1. [PROTAGONIST] survives [VACUUM BREACH/ACCIDENT] through [TECHNICAL SKILL].
 2. [RIVAL] sabotages [PROTAGONIST]'s efforts to establish [STAKE/HOME].
 3. [PROTAGONIST] must negotiate [RESOURCE RIGHTS] with [SKEPTICAL FRONTIERSMAN].
@@ -619,7 +619,7 @@ The Science Fiction works of Robert A Heinlein
 5. [PROTAGONIST] exhausts [ESSENTIAL SUPPLY], forcing a gamble with [FOE].
 6. [PROTAGONIST] performs [DANGEROUS REPAIR] during [HIGH-G MANOEUVRE].
 
-## 3. The Rising Conflict
+### 3. The Rising Conflict
 1. [PROTAGONIST] discovers [FACTION] is planning [COUP/REVOLT] against [AUTHORITY].
 2. [TRUSTED ALLY] reveals they are bound by [SECRET CONTRACT] to [FOE].
 3. [PROTAGONIST] uses [SLIDE RULE/LOGIC] to uncover [MATHEMATICAL CONSPIRACY].
@@ -627,7 +627,7 @@ The Science Fiction works of Robert A Heinlein
 5. [PROTAGONIST] saves [FOE] from [ENVIRONMENTAL HAZARD], creating [DEBT].
 6. [PROTAGONIST] assumes command of [UNIT/SHIP] after [LEADER] is incapacitated.
 
-## 4. The Moral Crucible
+### 4. The Moral Crucible
 1. [PROTAGONIST] must choose between [LEGAL DUTY] and [PERSONAL HONOUR].
 2. [PROTAGONIST] discovers [KEY ITEM] is actually [GENETIC/POLITICAL MACGUFFIN].
 3. [MENTOR] demands [PROTAGONIST] commit [UNETHICAL ACT] for [GREATER GOOD].
@@ -635,7 +635,7 @@ The Science Fiction works of Robert A Heinlein
 5. [PROTAGONIST] realises [ENEMIES] are actually [MISUNDERSTOOD ALIENS/REBELS].
 6. [PROTAGONIST] defends [UNPOPULAR OPINION] before [CITIZEN ASSEMBLY].
 
-## 5. The Calculated Strike
+### 5. The Calculated Strike
 1. [PROTAGONIST] leads [SMALL TEAM] to infiltrate [HIGH-SECURITY STRONGHOLD].
 2. [PROTAGONIST] outmanoeuvres [FOE] using [ORBITAL PHYSICS/KINETICS].
 3. [PROTAGONIST] leaks [FORGED DATA] to trigger [FACTION INFIGHTING].
@@ -643,7 +643,7 @@ The Science Fiction works of Robert A Heinlein
 5. [PROTAGONIST] deploys [EXPERIMENTAL TECH] to disable [ENEMY FLEET/STATION].
 6. [PROTAGONIST] makes [SACRIFICIAL PLAY] to ensure [SHIP/COLONY] survives.
 
-## 6. The New Order
+### 6. The New Order
 1. [PROTAGONIST] is awarded [CITIZENSHIP/RANK] for [DEMONSTRATED COMPETENCE].
 2. [PROTAGONIST] establishes [NEW COLONY/LAW] to prevent [PAST TRAGEDY].
 3. [PROTAGONIST] reconciles with [ESTRANGED KIN] over [SHARED LOSS].

@@ -4,7 +4,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Roles =====
 
-## 1. The Faithful
+### 1. The Faithful
 1. Village Priest - tends to spiritual needs and keeps records
 2. Abbey Scribe - preserves knowledge in illuminated manuscripts  
 3. Pilgrim - travels between holy sites seeking blessings
@@ -12,7 +12,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Church Bellringer - marks the hours and calls to prayer
 6. Relic Keeper - guards sacred objects and tells their stories
 
-## 2. The Noble
+### 2. The Noble
 1. Young Squire - serves a knight while learning the code
 2. Castle Steward - manages the household and accounts
 3. Court Minstrel - entertains with songs and news
@@ -20,7 +20,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Lady-in-Waiting - serves the noble ladies with counsel
 6. Retired Knight - keeps the peace in local lands
 
-## 3. The Crafty
+### 3. The Crafty
 1. Blacksmith - forges tools, horseshoes, and simple weapons
 2. Merchant - trades goods between distant towns
 3. Miller - grinds grain and controls the local bread supply
@@ -28,7 +28,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Carpenter - builds homes, furniture, and carts
 6. Apothecary - mixes herbs and remedies for ailments
 
-## 4. The Wild
+### 4. The Wild
 1. Woodcutter - harvests timber deep in the forest
 2. Hunter - tracks game and knows the woodland paths
 3. Shepherd - tends flocks and guards against wolves
@@ -36,7 +36,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Ferryman - guides boats across rivers and streams
 6. Beekeeper - harvests honey from wild hives
 
-## 5. The Guard
+### 5. The Guard
 1. Town Watch - patrols streets during the night hours
 2. Gate Guard - controls entry and exit from the town
 3. Tax Collector - gathers coin for the lord's treasury
@@ -44,7 +44,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Bowyer - crafts longbows and maintains the arsenal
 6. Stable Master - cares for horses and manages mounts
 
-## 6. The Clever
+### 6. The Clever
 1. Village Fool - speaks truth through jest and riddles
 2. Storyteller - remembers legends and local history
 3. Cook - prepares meals and tends the great hearth
@@ -54,7 +54,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Ties =====
 
-## 1. Blood & Hearth  
+### 1. Blood & Hearth  
 1. Sibling who stole your childhood toy — still holds it in secret  
 2. Elder parent who hides a wound they refuse to let healed  
 3. Young cousin who believes you’re a hero — you’re not sure you are  
@@ -62,7 +62,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Twin who was given away at birth — now lives in the next village  
 6. Adopted sibling who never speaks of their real family  
 
-## 2. Oath & Duty  
+### 2. Oath & Duty  
 1. Sworn to protect a noble’s child — they’re a brat, but you’d die for them  
 2. Vowed to a monk after surviving plague — now you serve in silence  
 3. Bound by a blood oath to a knight who vanished in the woods  
@@ -70,7 +70,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Took an oath to never raise a weapon — yet you carry one anyway  
 6. Sworn to guard a relic you don’t believe in — but the villagers do  
 
-## 3. Debt & Gratitude  
+### 3. Debt & Gratitude  
 1. Saved a thief from hanging — now they steal only for you  
 2. Borrowed bread from a widow during famine — you now clean her hearth  
 3. A stranger gave you their last coin — you’ve followed their trail for years  
@@ -78,7 +78,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The priest buried your father without payment — you now sweep his chapel  
 6. A beggar gave you shelter — now you bring them food, even when you’re hungry  
 
-## 4. Rivalry & Resentment  
+### 4. Rivalry & Resentment  
 1. The town’s favorite child — you were never chosen to lead the festival  
 2. A former friend who betrayed you to the tax collector  
 3. The baker’s son who mocks your accent — you know where he hides his coins  
@@ -86,7 +86,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The midwife who refused to help your mother — now she begs you for herbs  
 6. The jester who knows your secret — and tells it in rhyme  
 
-## 5. Secret & Silence  
+### 5. Secret & Silence  
 1. You saw a noble commit murder — and swore to never speak  
 2. You bear a birthmark that marks you as cursed — you hide it under your tunic  
 3. You know where the village’s hidden grain is stored — no one else does  
@@ -94,7 +94,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. You’re not who you say you are — your name was taken from a dead child  
 6. You carry a letter you can’t read — but you know it will change everything  
 
-## 6. Bond of Place  
+### 6. Bond of Place  
 1. You were born beneath the same oak as the lord’s heir — the tree is sacred now  
 2. Your family has tended the same well for five generations — it’s drying up  
 3. You sleep in the ruins of the old chapel — it speaks to you at night  
@@ -104,7 +104,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Needs =====
 
-## 1. Redemption & Atonement  
+### 1. Redemption & Atonement  
 1. Make amends for a fire you accidentally started that burned the chapel roof  
 2. Repay a debt to a family you failed to protect during the raid  
 3. Earn back a sacred relic you once sold in desperation  
@@ -112,7 +112,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Mend the rift between your village and the neighboring abbey  
 6. Atone for a lie that cost someone their life—by saving three others  
 
-## 2. Protection & Preservation  
+### 2. Protection & Preservation  
 1. Guard the last seed of a blighted crop strain—hope for next spring  
 2. Keep your younger sibling hidden from the lord’s conscription  
 3. Preserve the old tongue by teaching it in secret to children  
@@ -120,7 +120,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Defend the sacred grove from loggers and royal surveyors  
 6. Hide a persecuted healer accused of witchcraft  
 
-## 3. Discovery & Truth  
+### 3. Discovery & Truth  
 1. Uncover what truly happened to the vanished pilgrimage caravan  
 2. Decipher the symbols carved into your ancestor’s tombstone  
 3. Find out why the river fish began glowing under moonlight  
@@ -128,7 +128,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Discover the source of the whispered voices from the old well  
 6. Prove the “haunted” forest is just hiding runaway serfs  
 
-## 4. Belonging & Recognition  
+### 4. Belonging & Recognition  
 1. Be chosen as the May Queen/King after years of being overlooked  
 2. Earn a place at the lord’s table, even if only once  
 3. Be accepted by the guild that rejected your parent  
@@ -136,7 +136,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Be invited to sing at the harvest feast—the highest honor  
 6. Reunite with your birth family before the next solstice  
 
-## 5. Justice & Reckoning  
+### 5. Justice & Reckoning  
 1. Bring the corrupt tax collector to public shame or trial  
 2. Ensure your brother’s killer faces judgment—not just death  
 3. Restore stolen land to the widow next door  
@@ -144,7 +144,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Make the bishop acknowledge the miracle he denied  
 6. Settle the blood feud between your house and the miller’s  
 
-## 6. Legacy & Continuity  
+### 6. Legacy & Continuity  
 1. Found a school for village children using your own savings  
 2. Write your family’s story before the last elder passes  
 3. Plant an orchard that will feed generations after you  
@@ -154,7 +154,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Things =====
 
-## 1. Sacred Objects  
+### 1. Sacred Objects  
 1. The Bell of Saint Elara — cracked, but still rings when the innocent speak truth  
 2. A silver thimble said to hold the last tear of a martyr — never empties  
 3. The Pilgrim’s Lantern — burns with blue flame, never consumes oil  
@@ -162,7 +162,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Crown of the Forgotten King — too heavy to wear, but glows when danger nears  
 6. A child’s wooden horse, painted with saints’ names — brings luck to lost travelers  
 
-## 2. Tools of Trade  
+### 2. Tools of Trade  
 1. A hammer that never dulls — but only works on wood that once held a soul  
 2. A quill that writes in ink only the writer can read — until spoken aloud  
 3. A loom that weaves not thread, but memories — each thread a forgotten moment  
@@ -170,7 +170,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. A water jug that never runs dry — but fills with whatever the holder most needs  
 6. A pair of shears that snips not cloth, but curses — and leaves silence in their wake  
 
-## 3. Relics of the Lost  
+### 3. Relics of the Lost  
 1. A rusted key that opens no door — but makes every lock sigh when held  
 2. A single glove, stained with blood and rose petals — belonged to a vanished queen  
 3. A child’s shoe, too small, found in the woods — it’s always warm to the touch  
@@ -178,7 +178,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. A wedding ring with no name engraved — but whispers the name of its true owner  
 6. A broken mirror showing not your face — but the face of someone you’ll become  
 
-## 4. Weapons of Necessity  
+### 4. Weapons of Necessity  
 1. A farmer’s pitchfork — bent in a duel, now said to pierce shadow-stuff  
 2. A priest’s crook, tipped with iron — repels wolves and lies alike  
 3. A dagger forged from a lightning-struck oak — kills only those who steal  
@@ -186,7 +186,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. A rusted sword wrapped in linen — no one remembers who wielded it… but it remembers them  
 6. A club carved from a gallows beam — brings calm to the violent who hold it  
 
-## 5. Treasures of the Common Folk  
+### 5. Treasures of the Common Folk  
 1. A jar of honey from bees that never sting — said to cure sorrow  
 2. Seven coins from a dead king’s last harvest tax — each bears a different saint’s face  
 3. A child’s drawing of a dragon — now it moves when no one is watching  
@@ -194,7 +194,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. A loaf of bread baked on the winter solstice — stays fresh for a year  
 6. A patchwork quilt stitched by seven women — each square holds a whispered wish  
 
-## 6. Strange & Uncanny Things  
+### 6. Strange & Uncanny Things  
 1. A bell that tolls only when someone is lying — even to themselves  
 2. A feather that floats upward — even in a sealed room  
 3. A stone that grows heavier the more you lie about it  
@@ -204,7 +204,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Places =====
 
-## 1. Royal & Noble Residences
+### 1. Royal & Noble Residences
 1. The Ivory Tower - A princess's isolated tower with a single locked door and a window too high to reach
 2. Duke's Manor - A sprawling estate with secret passages behind tapestries and a hidden wine cellar
 3. The Crown Prince's Lodge - A hunting retreat in the deep forest with enchanted barriers
@@ -212,7 +212,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Dowager's Villa - A walled garden compound where an elderly queen dowager lives in quiet exile
 6. Prince's Barracks - A fortified wing where young nobles train and live under strict supervision
 
-## 2. Merchant & Commoner Dwellings
+### 2. Merchant & Commoner Dwellings
 1. The Baker's Loft - A warm home above the bakery with flour-dusted beams and a hidden cache of gold
 2. Cobbler's Workshop - A cramped space with tools scattered about and a secret basement entrance
 3. Merchant's Warehouse - A guarded storage area filled with exotic goods and a concealed sleeping chamber
@@ -220,7 +220,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Blacksmith's Forge - A sooty workshop with a living quarter above and a well-hidden weapons cache
 6. The Peddler's Wagon - A mobile home with hidden compartments and a loyal guard dog
 
-## 3. Religious & Sacred Spaces
+### 3. Religious & Sacred Spaces
 1. The Abbey's Guest House - A peaceful retreat with a library and a secret room for protecting refugees
 2. Chaplain's Hermitage - A small stone chapel in the woods with healing herbs and spiritual guidance
 3. The Cathedral Crypts - Underground passages beneath the main church, used for secret meetings
@@ -228,7 +228,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Pilgrim's Rest - A waystation with a small shrine and rooms for travelers seeking sanctuary
 6. Hermit's Cell - A simple stone dwelling by a holy well, offering blessings and wise counsel
 
-## 4. Forest & Wilderness Refuges
+### 4. Forest & Wilderness Refuges
 1. The Fairy Ring Clearing - A magical grove with protective enchantments and helpful woodland creatures
 2. Huntsman's Cabin - A rustic wooden shelter deep in the woods with traps and tracking supplies
 3. The Outlaws' Cave - A hidden cavern system with multiple entrances and a secret tunnel
@@ -236,7 +236,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Woodcutter's Hut - A cozy cabin surrounded by a maze of felled trees and paths
 6. Hermit's Tree House - A platform dwelling high in an ancient oak, accessible only by rope ladder
 
-## 5. Fortress & Defensive Locations
+### 5. Fortress & Defensive Locations
 1. The Border Watchtower - A stone tower at the kingdom's edge with a beacon and defensive mechanisms
 2. Captain's Barracks - A fortified compound with training grounds and a secure armory
 3. The Siege-Proof Keep - A heavily defended tower with a well and supplies for months
@@ -244,7 +244,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Knight's Stronghold - A private fortified manor with a moat and loyal retainers
 6. The Royal Treasury Vault - A heavily guarded chamber with multiple locks and magical protections
 
-## 6. Secret & Hidden Sanctuaries
+### 6. Secret & Hidden Sanctuaries
 1. The Tinker's Carriage - A colorful mobile home with hidden mechanical devices and escape routes
 2. Sage's Observatory - A tall tower with star maps and magical instruments, surrounded by protective wards
 3. The Minstrel's Tavern Loft - A hidden room above a popular inn, accessed through a loose floorboard
@@ -254,7 +254,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Foes =====
 
-## 1. Royal & Noble Adversaries  
+### 1. Royal & Noble Adversaries  
 1. Royal Guardsman – Clad in polished breastplate, loyal to the crown, armed with halberd and short sword.  
 2. Knight Errant – A disgraced or rogue knight seeking redemption (or revenge), bearing a dented helm and ancestral blade.  
 3. Duke’s Enforcer – A stern, well-dressed agent of a noble house, skilled with a riding crop and hidden dagger.  
@@ -262,7 +262,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Herald-at-Arms – Not a fighter by trade, but protected by armor and trained in combat for dangerous diplomatic missions.  
 6. Tournament Champion – A famed jouster or melee fighter hired as personal muscle; boastful but deadly.
 
-## 2. Mercenary & Bandit Types  
+### 2. Mercenary & Bandit Types  
 1. Highwayman – Leather-clad, masked, and armed with flintlock pistol or crossbow; ambushes coaches.  
 2. Deserter Soldier – Wears tattered uniform, uses stolen gear, knows military tactics but fights dirty.  
 3. Bounty Hunter – Tracks fugitives with hounds, nets, and manacles; pragmatic, not cruel unless paid to be.  
@@ -270,7 +270,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Free Company Archer – Hired bowman with a recurve bow and cruel reputation; strikes from afar.  
 6. Camp Raider – Scavenges battlefields or camps by night; quick, quiet, and armed with knife and sack.
 
-## 3. Town & Guild Troublemakers  
+### 3. Town & Guild Troublemakers  
 1. Guild Thug – Enforcer for a trade guild (bakers, cobblers, etc.), wielding a heavy rolling pin or hammer.  
 2. Rival Apprentice – Jealous craftsman-in-training; sabotages rivals with traps or false accusations.  
 3. Town Crier’s Informant – Spies for coin; not a fighter, but surrounded by hired muscle when cornered.  
@@ -278,7 +278,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Tavern Brawler – Big, drunk, and angry; uses stools, mugs, and fists to dominate local spaces.  
 6. Market Fence – Sells stolen goods; protected by a network of cutpurses and alley blockers.
 
-## 4. Rural & Frontier Hazards  
+### 4. Rural & Frontier Hazards  
 1. Poacher – Knows the woods better than any ranger; uses snares, bows, and hunting dogs.  
 2. Sheep Rustler – Steals livestock under cover of night; rides fast and fights with shepherd’s crook + knife.  
 3. Backwoods Hunter – Suspicious of outsiders; armed with spear, furs, and trained wolf companion.  
@@ -286,7 +286,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Ferrier’s Rival – A blacksmith’s competitor who sabotages wagons and threatens travelers.  
 6. Swamp Trapper – Lives in isolation; uses poisoned darts, pit traps, and trained boars for defense.
 
-## 5. Animal & Beastly Threats  
+### 5. Animal & Beastly Threats  
 1. Feral War Dog – Once trained for battle, now rogue; armored collar, scars, and relentless aggression.  
 2. Rabid Boar – Tusks stained with blood, charges without warning through underbrush.  
 3. Noble’s Hunting Falcon – Trained to blind or distract; returns to its master’s gauntlet between strikes.  
@@ -294,7 +294,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Giant Stag – Enraged during rutting season; gores with antlers and kicks with lethal hooves.  
 6. Tame Bear (Gone Wild) – Once part of a traveling show; now huge, confused, and dangerously strong.
 
-## 6. Foreign & Exotic Intruders  
+### 6. Foreign & Exotic Intruders  
 1. Caravan Guard (Outlander) – Wears foreign armor, speaks broken local tongue, fights with curved scimitar.  
 2. Salt-Crusted Corsair – Smuggler from distant shores; uses boarding axe and knows sea-to-land tactics.  
 3. Desert Scout – Wrapped in sun-bleached cloth, rides a lean horse, shoots short composite bow.  
@@ -304,7 +304,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Sides =====
 
-## 1. Noble Houses & Royal Lines  
+### 1. Noble Houses & Royal Lines  
 1. House of the Silver Rose – A once-great dynasty now reduced to scheming survivors clinging to ancestral lands.  
 2. The Crimson Princes – Rival siblings vying for the throne; each commands loyal knights and court spies.  
 3. The Dowager’s Circle – Widowed queens and retired nobles who manipulate politics from behind tapestries.  
@@ -312,7 +312,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Crown Wardens – Loyalists sworn to protect the young monarch; include tutors, guards, and chaplains.  
 6. The Exiled Court – Royalty deposed by war; now plotting return from a distant forest refuge.
 
-## 2. Merchant Guilds & Trade Leagues  
+### 2. Merchant Guilds & Trade Leagues  
 1. The Silk & Saffron Syndicate – Controls spice trade; uses coded messages and discreet assassinations.  
 2. The Baker’s Covenant – A cooperative of bakers, brewers, and millers who regulate town food supply.  
 3. The Caravan Brotherhood – Traveling merchants who share routes, signals, and protection contracts.  
@@ -320,7 +320,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Cobbler’s Knot – Secret network of shoemakers who pass messages through hidden symbols in soles.  
 6. The River Toll Alliance – Barge owners and dockmasters who split profits and block rival shipments.
 
-## 3. Religious Orders & Sacred Societies  
+### 3. Religious Orders & Sacred Societies  
 1. The Order of the White Candle – Monks who preserve ancient knowledge and heal the sick in silence.  
 2. The Sisters of the Walled Garden – Nuns who grow medicinal herbs and shelter fugitive children.  
 3. The Brothers of the Iron Bell – Zealous monks who patrol roads and punish sinners with whips.  
@@ -328,7 +328,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Penitents in Gray – Hooded penitents who wander towns, whispering warnings of divine wrath.  
 6. The Chapel of the Forgotten Saint – A small cult devoted to a saint erased from official records.
 
-## 4. Outlaw Bands & Secret Gangs  
+### 4. Outlaw Bands & Secret Gangs  
 1. The Moss-Cloak Outlaws – Forest rebels who wear green-dyed rags and ambush tax wagons.  
 2. The Rat King’s Crew – Sewer dwellers who steal food, spread rumors, and vanish into tunnels.  
 3. The Lantern Thieves – Pick pockets at night using distraction lanterns that blind with flash-powder.  
@@ -336,7 +336,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Hollow Men – Masked bandits who mimic ghostly voices to scare travelers off roads.  
 6. The Pigeon Post Gang – Use trained birds to coordinate thefts across towns and rooftops.
 
-## 5. Royal & Military Factions  
+### 5. Royal & Military Factions  
 1. The King’s Own Guard – Elite soldiers in polished armor; fiercely loyal, never question orders.  
 2. The Border Watch – Hardened scouts who patrol the frontier and distrust all outsiders.  
 3. The Disbanded Legion – Veterans cast out after peace treaty; now bitter and hiring as mercenaries.  
@@ -344,7 +344,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Silent Sentinels – Palace guards who never speak, communicate only in hand signs.  
 6. The Red Cloaks – Secret police disguised as servants; report treason to the spymaster.
 
-## 6. Foreign Nations & Distant Kingdoms  
+### 6. Foreign Nations & Distant Kingdoms  
 1. The Frostfolk of the Northmarch – Hardy people from icy highlands; ride elk and trade furs for salt.  
 2. The Sunspire Principality – A desert realm of tall towers and veiled diplomats; masters of diplomacy and poisons.  
 3. The Isles of the Gull King – Seafaring traders with painted ships and bird-shaped banners.  
@@ -354,7 +354,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Twists =====
 
-## 1. Identity & Lineage  
+### 1. Identity & Lineage  
 1. The humble kitchen maid is the king’s long-lost daughter—born in secret during a stormy exile.  
 2. The kindly old tutor was once a disgraced knight banished for treason he didn’t commit.  
 3. The orphan boy bears the birthmark of a cursed royal bloodline thought to be extinct.  
@@ -362,7 +362,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The jester knows everyone’s secrets because he is the spymaster’s silent apprentice.  
 6. The blacksmith’s wife was raised in the castle nursery—as the true heir’s sworn protector.
 
-## 2. Loyalty & Betrayal  
+### 2. Loyalty & Betrayal  
 1. The loyal guard who saved the prince was only protecting him until the ransom was paid.  
 2. The best friend’s kindness was a cover for years of slow sabotage and stolen credit.  
 3. The servant who brought meals to the prisoner was smuggling out messages all along.  
@@ -370,7 +370,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The steward who kept the estate running was embezzling grain to feed his starving village.  
 6. The wet nurse still whispers orders from the dead queen—to a puppet heir no one suspects.
 
-## 3. Secrets & Hidden Truths  
+### 3. Secrets & Hidden Truths  
 1. The castle’s foundation rests on an older, buried temple—and it’s beginning to wake.  
 2. The annual festival celebrates a victory that never happened; the real history was erased.  
 3. The “accidental” fire that killed the duke was set by his own son to claim the title.  
@@ -378,7 +378,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The town’s prosperity comes from smuggling—not the honest trade everyone praises.  
 6. The blind bard sees everything; her sight was faked to hear truths meant for darkness.
 
-## 4. Love & Relationships  
+### 4. Love & Relationships  
 1. The arranged marriage was never about alliance—it’s to silence a scandalous affair.  
 2. The sweetheart who vanished returned… but as a servant in the household they once ruled.  
 3. The devoted couple are actually siblings separated at birth, unaware of their blood tie.  
@@ -386,7 +386,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The widow mourning her husband never loved him—she’s waiting for his killer to return.  
 6. The child believed to be illegitimate is the result of a magical bargain with the forest spirit.
 
-## 5. Power & Inheritance  
+### 5. Power & Inheritance  
 1. The will left to the youngest son was forged by the family chaplain—who stands to inherit.  
 2. The throne isn’t won by blood but by whoever holds the missing crown hidden in plain sight.  
 3. The steward has been signing royal decrees in the king’s name while he sleeps through illness.  
@@ -394,7 +394,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The “blessing” from the high priest is actually a binding curse ensuring obedience.  
 6. The kingdom’s law is enforced by a secret council of commoners who appoint the monarch.
 
-## 6. Misfortune & Revelation  
+### 6. Misfortune & Revelation  
 1. The plague sweeping the village began with tainted grain—donated by the charity wagon.  
 2. The hero’s greatest triumph was built on a lie—the enemy surrendered peacefully, but was slain anyway.  
 3. The prophecy everyone fears was invented yesterday by a bored scribe.  
@@ -404,7 +404,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Rides =====
 
-## 1. Land Mounts & Riding Animals  
+### 1. Land Mounts & Riding Animals  
 1. The Heavy War Horse – A broad-chested destrier in padded leather barding, used by knights for tournaments and patrols.  
 2. The Pack Mule – Stubborn, sure-footed, and loaded with sacks of grain, tools, or hidden contraband beneath its saddle.  
 3. The Messenger Pony – Small, fast, and well-trained; carries royal dispatches between villages with a leather tube strapped to its saddle.  
@@ -412,7 +412,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Herd Dog Team – Four large, disciplined hounds trained to guide sheep or pull a small wooden cart of firewood.  
 6. The Ox-Drawn Cart – Slow, creaking, and sturdy; used by farmers and traveling merchants, often patched with rope and tar.
 
-## 2. Wheeled & Mechanical Transport  
+### 2. Wheeled & Mechanical Transport  
 1. The Royal Chariot – A gilded, two-wheeled carriage pulled by two matched horses, used only for coronations and processions.  
 2. The Millwright’s Wagon – A heavy, iron-rimmed cart carrying stone, timber, or grain; its axle groans with every turn.  
 3. The Baker’s Delivery Cart – A low, covered cart with a wooden tray for loaves, pulled by a docile donkey and marked with a flour-dusted emblem.  
@@ -420,7 +420,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Water Cart – A barrel-lined cart drawn by oxen, bringing fresh water from the well to homes without wells.  
 6. The Traveler’s Covered Wagon – A canvas-topped box on two wheels, packed with bedding, pots, and children—home for the itinerant.
 
-## 3. River & Canal Craft  
+### 3. River & Canal Craft  
 1. The Grain Barge – A flat-bottomed wooden boat with a canvas awning, carrying sacks of wheat down the slow river.  
 2. The Fisherman’s Skiff – A narrow, pointed rowboat with nets and wooden floats; often smells of brine and wet rope.  
 3. The Toll Barge – A wide, slow-moving vessel with a raised platform where a toll collector stands, demanding coin from passing boats.  
@@ -428,7 +428,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Pilgrim’s Ferry – A simple wooden raft pulled by rope across the river, operated by a silent monk who never speaks.  
 6. The Icebreaker Sled-Boat – A reinforced hull with iron runners, used in winter to drag goods across frozen rivers when ice is thick enough.
 
-## 4. Coastal & Seafaring Vessels  
+### 4. Coastal & Seafaring Vessels  
 1. The Coastal Trader – A sturdy, single-masted ship with cargo holds for salt, wool, and wine; flies a faded family banner.  
 2. The Fishing Longboat – A narrow, oar-powered vessel with nets and drying racks; crewed by sun-browned men who never leave the shore.  
 3. The Royal Courser – A sleek, fast galley used to carry royal envoys or urgent messages between coastal castles.  
@@ -436,7 +436,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Harbor Tug – A small, sturdy boat with a winch and thick rope, used to pull anchored ships into dock.  
 6. The Pilgrim’s Galley – A large, slow ship carrying hundreds of pilgrims to a holy shrine; decorated with painted saints and prayer flags.
 
-## 5. Specialized & Utility Transports  
+### 5. Specialized & Utility Transports  
 1. The Funeral Cart – A black-draped wagon with a wooden coffin on a bier; pulled by two black horses with feathered plumes.  
 2. The Prisoner Wagon – A barred wooden cage on wheels, guarded by two soldiers and a chained dog; smells of fear and sweat.  
 3. The Surgeon’s Cart – A rolling cabinet of tools, bandages, and leech jars; pulled by a quiet man who never looks up.  
@@ -444,7 +444,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. The Book Bearer’s Cart – A covered cart filled with scrolls and bound codices; guarded by a monk who recites prayers as he walks.  
 6. The Snow Sled – A flat wooden plank with runners, pulled by two strong men or a single draft dog; used only in deep winter.
 
-## 6. Unusual but Plausible Transports  
+### 6. Unusual but Plausible Transports  
 1. The Bird-Cage Cart – A wheeled frame carrying dozens of caged carrier pigeons; used to relay messages between castles.  
 2. The Bell-Ringer’s Cart – A tall, narrow cart with a suspended bell and a rope ladder; the ringer climbs to ring it from rooftops.  
 3. The Dying Man’s Litter – A woven stretcher carried by four men in silence; draped in wool, moving slowly toward a holy site.  
