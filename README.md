@@ -9,9 +9,9 @@ Epic Spark tables is a huge list of LLM produced tables, that use the D66, in wh
 
 ie, you roll 2 dice and get a 3, and a 2.  The Outcome is 32 ! et voila.
 
-This gives 36 outcomes per table.  Which is plentry.
+This gives 36 outcomes per table.  Which is plenty.
 
-If you are the sort that prefers a D100 table, then I suggest splitting your tables in two, create two D66 tables that interact giving you 1296 outcomes.
+If you are the sort that prefers a D100 table, then I suggest splitting your tables in two, create two D66 tables that interact giving you over 1200 outcomes.
 
 
 # The Multitude
