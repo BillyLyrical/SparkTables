@@ -854,8 +854,6 @@ Welcome to a world of flared trousers, platform boots, safety pins, glitter, che
 
 ===== PLOT (6×6T) =====
 
-Build an adventure by choosing one beat from each stage.
-
 ### 1. Foundation
 1. [RUNAWAY] seeks [SAFE PLACE] before [DEADLINE].
 2. [SMALL-TIME CROOK] steals [VALUABLE OBJECT] from [LOCAL POWER].
