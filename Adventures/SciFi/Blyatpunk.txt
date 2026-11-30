@@ -1,0 +1,341 @@
+===== Adventure 1 : The Smog =====
+
+### 1. Foundation
+
+1. Smuggled In With the Shift - [HERO] enters [PLACE] hidden inside a grime-caked freight cage while strike pickets and riot patrols clash outside.
+2. Bread Laced With Ash - A dying striker hands [HERO] a dented ration tin that smells faintly of bitter almonds and stale grease.
+3. The Clerk's Missing Ledger - [PATRON] pays in bruised credits to recover a stolen shift-log showing who altered the ration-vat valves.
+4. A Whisper in the Boiler - [ALLY] points out that the picket line's slogans match the exact phrasing of a corporate broadcast heard three hours earlier.
+5. Gatehouse Shakedown - [FOE] stops [HERO] at a soot-choked checkpoint and demands a bribe, a name, or a look inside [THING].
+6. The Empty Mess Hall - Morning gruel sits untouched on long tables while a strange, sweet fog seeps up from the lower floor drains.
+
+### 2. Obstacle
+
+1. Barricade of Scrap and Scythes - Strikers have welded iron plates and sharpened farm-blades across the alley leading to the ration vats.
+2. The Compliance Sweep - Heavy-booted enforcers flood the block with stun-batons and flash-lamps, shooting first at anything that runs.
+3. The Sealed Vat Room - Heavy blast doors lock down the mixing floor, requiring a bypass chip, a hostage, or a very loud breach.
+4. Poisoned Air Pocket - A ruptured steam-line and toxic smog trap [HERO] and [ALLY] on a narrow catwalk above boiling slurry.
+5. The Toll-Taker's Bridge - A ragged sentry refuses passage across the slag-trench unless paid in teeth, rations, or a secret.
+6. The Saboteur's Decoy - Someone plants a smoking drum of cheap fuel near the union hall to trick the strikers into blaming [SIDE].
+
+### 3. Complication
+
+1. Union Bread, Corpse Flour - [HERO] learns the ration vats were spiked with ground bone and slow-acting rot by an outcast sect rather than the bosses.
+2. [ALLY] Knows the Poisoner - A trusted comrade admits they helped move the barrels to fund a desperate escape for their family.
+3. The Company's Dirty Bargain - An overseer offers [HERO] safe passage and a clean slate in exchange for pinning the poisoning on union leaders.
+4. Hunger Turns the Crowd - Starving workers break ranks and demand immediate distribution of the tainted rations rather than go hungry tonight.
+5. The Third Hand - A masked agitator in [PLACE] slips [HERO] a ciphered note proving [SIDE] wants the gates shut to trap everyone inside.
+6. The Failing Rebreather - [HERO]'s filter clogs with thick soot and spores just as the alarms start wailing across the district.
+
+### 4. Reversal
+
+1. The Gates Slam Shut - Perimeter blast-gates drop early under [EVENT], turning the whole factory town into a locked cage.
+2. [PATRON] Flips Sides - [HERO]'s employer turns out to be funding the sabotage to drive down settlement prices before a takeover.
+3. The Cure Is Worse - The antidote or purge-valve [HERO] activates vents scalding steam or mutating sludge into the work-halls.
+4. [FOE] Cuts Off [RIDE] - Corporate or rebel raiders seize or wreck [HERO]'s exit transport just as the street fight peaks.
+5. The Imposter in the Ranks - A fellow striker or [ALLY] begins repeating orders in a flat, hollow voice that does not sound human.
+6. The Vat Overflows - Pressure spikes in the central tanks, sending dark, foaming slop rushing down the main street toward [PLACE].
+
+### 5. Climax
+
+1. Showdown on the Vat Catwalk - [HERO] corners the real poisoner above the boiling vats while gunfire echoes through the smog below.
+2. Hold the Breach Until Dawn - [HERO] and [ALLY] barricade a gatehouse against [FOE] while racing to purge the poisoned lines.
+3. Sabotage the Saboteurs - [HERO] turns the third faction's own chemical drums or rigging against them in a desperate street brawl.
+4. The Public Confession - [HERO] hijacks the town speaker-horn to broadcast [SECRET] to both striking workers and jittery guards.
+5. Trade [THING] for a Way Out - [HERO] bargains or fights to get [RIDE] past a final chokepoint before the lockdown hardens.
+6. A Choice in the Smoke - [HERO] must pick between saving a trapped [ALLY], keeping [THING], or opening a relief valve for the town.
+
+### 6. Resolution
+
+1. Through the Smog-Gate - [HERO] slips out of [PLACE] with [PRICE] paid, coughing ash with the town's fate still hanging in the balance.
+2. Ashes and New Bosses - The strike breaks or the syndicate falls, leaving [SIDE] to rule a hollow, suspicious ruin.
+3. A Debt That Follows - Whoever survived remembers [HERO]'s face and choice, setting up [FOE] or [PATRON] for the next run.
+4. The Bottle in the Coat - [HERO] carries away a sample of the strange toxin or [SECRET] that hints at a wider rot off-world.
+5. Left Behind in the Soot - A fallen or betrayed [ALLY] stays behind at [PLACE], haunting [HERO]'s next quiet moment.
+6. Back on the Run - With the gates sealed behind them, [HERO] takes a grim new contract just to keep air in their lungs.
+
+
+===== Adventure 2 : The Pit =====
+
+### 1. Foundation
+
+1. Red Beet and Copper Wire - [PARTY] sits in a steaming dockside tavern over the fighting pit as a debt collector corners the reigning champion over unpaid cyber-limb markers.
+2. A Fugitive in the Stew - A ragged fugitive slides into [PARTY]'s booth begging for a way past the asteroid dock guards before dawn.
+3. The Rigged Card - [PATRON] slips [PARTY] a marked slate showing the night's bout is fixed to end in blood and a limb repossession.
+4. Bad Blood in the Bilge - [ALLY] warns [PARTY] that the pit owner is hiding [THING] in the flooded bilge tunnels beneath the floorboards.
+5. Collector's Toll - [FOE] steps onto the bar-rail and demands [PRICE] from anyone in the room who backed the champion or owes [SIDE].
+6. Soup Goes Cold - The tavern's boiler coughs and dies just as heavy boots thud down the dock ramp outside [PLACE].
+
+### 2. Obstacle
+
+1. The Iron-Jawed Bouncer - A scarred, half-metal bouncer bars the back hall to the bilge tunnels and demands a toll or a test of strength.
+2. The Pit Gate Lock - Heavy bars drop around the sunken ring, trapping [PARTY] or [ALLY] inside with a howling, blood-drunk crowd.
+3. Collector's Hounds - Two twitchy enforcers with shock-batons block the stairs up to the dockside airlock and check every face.
+4. The Boozy Mob - Drunken regulars surge toward the pit rail, ready to trample anyone who gets between them and the next knockout.
+5. The Leaking Steam Valve - Scalding vapour and foul bilge stink erupt from a cracked pipe along the narrow catwalk above the ring.
+6. The Bookmaker's Cage - The pit's odds-keeper locks the payout booth and refuses to settle bets until [EVENT] plays out.
+
+### 3. Complication
+
+1. The Champion's Last Stand - The brawler refuses a dive or a rescue, swearing to fight until their rusted servos snap or [FOE] is dead.
+2. [ALLY] Owes the Collector - A crewmate's old marker turns up on the collector's ledger, putting [ALLY]'s own skin on the block.
+3. The Fugitive's True Face - The wanted runner turns out to carry [SECRET] that makes [SIDE] willing to burn the whole dock down to grab them.
+4. Divided Cuts in the Crew - Half of [PARTY] wants to take [PATRON]'s payout and run, while the rest want to free the champion or rob the pit vault.
+5. The Sabotaged Limb - A hidden glitch or kill-switch in the brawler's cyber-arm threatens to lock up or overload mid-bout.
+6. Dock Lockdown Rumour - Word spreads that a patrol cutter is clamping onto the asteroid's outer ring, cutting off [RIDE].
+
+### 4. Reversal
+
+1. The Collector Flips the Bet - [FOE] ditches the limb repossession and orders the pit crowd to tear [PARTY] apart for a bigger bounty.
+2. The Fugitive Betrays - The cornered fugitive bolts with [THING] and sells out [PARTY]'s hiding spot to buy a dock pass.
+3. Floor Gives Way - Rotten timbers and rusted grating collapse into the bilge pit, dumping fighters and gear into freezing sludge.
+4. [PATRON] Shows Their Hand - [PARTY]'s backer turns out to work for [SIDE] and only used the brawl to flush out [MARK].
+5. Power Cuts in the Dark - Emergency strobes and roaring firelight take over as the tavern's main power dies mid-fight.
+6. [RIDE] Is Seized or Fouled - Dock hands or [FOE] slap a clamp or tow-line onto [PARTY]'s escape craft out on the berth.
+
+### 5. Climax
+
+1. Brawl Above the Boiling Vats - [PARTY] fights [FOE] and their thugs across tables, railings, and the pit floor while the crowd roars.
+2. Riot in the Tavern - [PARTY] stirs the barflies and pit fighters into a full-scale brawl against [SIDE]'s enforcers to cover a getaway.
+3. Slip Through the Bilge - [PARTY] guides [ALLY] and the fugitive through flooded pipes and dark bulkheads toward [RIDE] under fire.
+4. Rig the Final Round - [PARTY] uses trickery, sabotage, or a wild gamble to flip the bout and bankrupt [FOE] on the spot.
+5. Hold the Dock Ramp - [PARTY] and [ALLY] fend off a boarding rush long enough to unclamp [RIDE] and clear the asteroid.
+6. Settlement in Blood and Coin - [PARTY] corners [FOE] or [MARK] in the back room to force a final bargain over [THING] and [PRICE].
+
+### 6. Resolution
+
+1. Out Through the Slag-Gate - [PARTY] limps aboard [RIDE] with bruised knuckles, a greasy payout, and a fresh price on their heads.
+2. The Tavern Burns or Rebuilds - The dockside dive is left wrecked or under new management, shifting power on the rock for good.
+3. A Debt Paid in Flesh or Metal - The champion's fate or [PRICE] leaves a lasting mark on [PARTY] and [ALLY].
+4. The Fugitive's Secret - What the runner carried points [PARTY] toward a bigger score or a much deadlier hunter.
+5. Old Enemies on the Berth - [FOE] or [SIDE] vows payback, turning a rowdy bar brawl into a lingering grudge.
+6. Back to the Black - With credits low and tempers raw, [PARTY] takes on a grim new job before the asteroid's air runs stale.
+
+
+===== Adventure 3 : The Paycheck =====
+
+### 1. Foundation
+
+1. Warm Hull in the Maw - [PARTY] spots a silent hauler drifting out of the Eventide Maw with warm air recycling, fresh soot on the grates, and today's date on the bridge log.
+2. Two Crews on the Rim - Two rival piratical salvage outfits orbit just outside torch range, each waiting for [PARTY] to break the seal first before moving in.
+3. The Screaming Box - A salvage beacon on [PLACE] picks up a jagged, voice-like wail coming from a locked payroll vault inside the drifting hull.
+4. Blood on the Time-Clock - [ALLY] finds a punched shift-card smeared with cold grease, stamped with a crewman who died three years ago on another run.
+5. Rival's Whisper - A scrappy deckhand from one of the hovering salvage crews hails [PARTY] offering a cut of [THING] in exchange for sabotaging the other crew's thrusters.
+6. Stale Bread and Fresh Tracks - [PARTY] boards through a cracked airlock to find half-eaten rations still warm on the mess table and boot-prints leading toward the reactor.
+
+### 2. Obstacle
+
+1. Hull-Cutters at the Door - The first rival salvage crew clamps onto the outer hull and begins burning through the bulkhead with loud plasma torches.
+2. The Singing Bulkhead - A sealed crew deck hums with static and distress voices that scramble comms and make [PARTY]'s teeth ache when they touch the metal.
+3. Booby-Trapped Slag - Someone has rigged the cargo winches and fuel lines with crude charges to blow the hold if the wrong seal is popped.
+4. The Cold Weld - Frozen condensation and warped plates jam the hatch to the payroll vault, forcing [PARTY] to risk heat, noise, or [PRICE].
+5. Squabbling Sharks - The two rival crews start trading warning shots and hull-bumps right outside [PARTY]'s entry point, shaking loose debris.
+6. The Empty Suit - A sealed pressure-suit stands upright in a narrow corridor, blocking the way and twitching whenever [PARTY] moves.
+
+### 3. Complication
+
+1. Today's Log, Yesterday's Corpses - [PARTY] discovers the crew's final shift entries are being typed out in real time by something wearing their voice and rank.
+2. Sabotage in the Bilge - [ALLY] realises one of the rival crews planted a slow leak or virus in [RIDE] to strand [PARTY] aboard the ghost ship.
+3. Split Greed in the Crew - Half of [PARTY] wants to grab the payroll and bolt, while the rest want to shut down whatever is rewriting the ship's logs.
+4. The Ghost's Claim - A tattered union charter or [SECRET] proves the payroll belongs to dead strikers who are still 'on shift' in the dark.
+5. Pirate Leverage - The second salvage crew grabs [ALLY] or holds a bead on [RIDE], demanding [THING] before they let [PARTY] clear the hull.
+6. The Screamer Wakes - Opening the vault casing makes the wail sharper, drawing hungry things from the lower decks toward the sound.
+
+### 4. Reversal
+
+1. Boarders From Both Sides - Both rival salvage crews breach the hull at once, turning the dark corridors into a three-way scramble over the bones.
+2. Life Support Turns - The hauler's humming life-support vents foul gas, scalding steam, or freezing air as [EVENT] hits the deck.
+3. [RIDE] Drifts or Fouls - A grapple snaps or a thruster fouls, leaving [PARTY] stranded aboard a moving ghost hull with rivals circling.
+4. The Crewman's Face - A shambling figure or [FOE] wearing a dead crewmate's face corners [PARTY] and speaks as if [PARTY] were the late relief shift.
+5. The Payroll Is a Trap - Cracking the vault reveals the credits are dead, cursed, or bait set by [SIDE] to lure scavengers into the Maw.
+6. [ALLY] Flips or Breaks - Under pressure and horror, [ALLY] cuts a secret deal with a rival crew or tries to keep [THING] alone.
+
+### 5. Climax
+
+1. Brawl in the Vault - [PARTY] fights off rival boarders and a lurking horror inside the cramped payroll room while the hull groans.
+2. Cut the Line and Burn - [PARTY] sabotages the rival crews' rigs or tethers mid-skirmish to buy enough seconds to reach [RIDE].
+3. Silence the Box - [PARTY] must decide whether to smash, jettison, or play back the screaming black box to stop what it is broadcasting.
+4. Hold the Airlock - [PARTY] and [ALLY] brace against a desperate boarding rush while cycling the hatch to escape with [THING].
+5. Bargain Over the Wreck - Caught between two armed salvage crews, [PARTY] bluffs, trades [SECRET], or plays one rival against the other to walk away.
+6. Out of the Maw's Grip - [PARTY] scrambles for [RIDE] as the hauler's drive shudders and threatens to drag everyone back into the dark.
+
+### 6. Resolution
+
+1. Greasy Credits and Bad Dreams - [PARTY] makes it back to [RIDE] with the payroll or salvage, though the scream still echoes in someone's head.
+2. Wreck Left to the Vultures - The rival crews tear into the drifting hull in [PARTY]'s wake, leaving behind new blood feuds and open scores.
+3. The Log Keeps Ticking - Back aboard [RIDE], [PARTY] finds a fresh shift entry logged on their own console with today's date.
+4. A Debt With Teeth - Paying [PRICE] or keeping [THING] marks [PARTY] as a target for [SIDE] or a bitter rival captain.
+5. What Was Left Behind - [ALLY] or a crewmate stays changed, scarred, or lost in the dark of [PLACE].
+6. Another Bad Run - With fuel low and nerves frayed, [PARTY] takes the next sketchy job before the debts come due.
+
+
+===== Adventure 4 : The Bride =====
+
+### 1. Foundation
+
+1. Red Veil on the Hull - [PARTY] spots a half-organic, rust-stained vessel drifting near the breaking yard with a faint bridal signal pulsing from its bridge.
+2. The Heiress's Demand - A corporate lord hires [PARTY] to fetch his runaway heir before a rival bloodline claims succession, unaware she has sworn herself to something inside the ship.
+3. Flesh and Brass - Boarding through a wet, half-sealed hatch, [PARTY] finds velvet drapes, marriage vows, and pulsing tubes woven into the old hull's ribs.
+4. The Rival Bloodline - [ALLY] warns that a competing corporate heir's gun-crew is already circling the yard to take the runaway alive or dead.
+5. Dowry in the Bilge - [PARTY] discovers [THING] stashed near the engine core, stamped with the crest of [SIDE] and linked to the ship's heartbeat.
+6. The Groom's Voice - A calm, courtly voice speaks through the ship's intercoms, welcoming [PARTY] as guests to a wedding that has not finished yet.
+
+### 2. Obstacle
+
+1. Veins Across the Bulkhead - Thick, warm tendrils seal the corridor to the bridge, reacting to heat, blades, or fear as [PARTY] tries to cut through.
+2. The Yard Watch - Nervous breakers and corporate guards patrol the outer gantries, shooting first at anything coming off the strange hull.
+3. The Hall of Mirrors - Warped glass and wet metal plates reflect twisted versions of [PARTY] and whisper doubts about who is truly loyal.
+4. The Locked Bridal Suite - Heavy bars and biological valves block the heir's quarters unless [PARTY] solves a grim riddle or pays [PRICE].
+5. Shifting Gradients - Gravity and air pressure roll unevenly through the ship's midsection like slow breathing, pinning down careless movers.
+6. The Heir's Guard - A pair of devoted, half-changed 'kin' bar the way, polite and mournful until someone reaches for a weapon.
+
+### 3. Complication
+
+1. Monstrous Kin - The heir's new 'kin' are grotesque, weeping, or stitched things that treat her with fierce tenderness and refuse to be left behind.
+2. Succession Trap - [PARTY] learns the runaway heir is the only living link to a massive corporate charter, making her survival or death a succession coup for [SIDE].
+3. Divided Crew - Half of [PARTY] wants to take the aristocrat's clean payday and hand her over, while the rest balk at delivering her or her kin to slaughter.
+4. The Feuding Houses - Two rival corporate families both claim marriage or blood rights over the heir, turning the breaking yard into a tinderbox.
+5. [ALLY] Gets Attached - A crewmate begins to sympathise with the heir's plight or picks up a strange mark from the ship's interior.
+6. The Dowry Is Poison - The item or payout promised by [PATRON] turns out to carry [SECRET] that implicates [PARTY] in an old succession murder.
+
+### 4. Reversal
+
+1. The Ship Wakes - Annoyed by intruders or threats to its bride, the vessel locks hatches, reroutes power, and begins digesting or reshaping its own decks.
+2. The Heir Refuses Rescue - Cornered or offered a way out, the heir turns on [PARTY] rather than leave her new kin behind in the dark.
+3. [PATRON] Changes Terms - The corporate lord drops the rescue order and tells [PARTY] to silence the heir to keep the title clean.
+4. Rival Boarders Hit - The opposing house's mercs breach the hull at the worst moment, trapping [PARTY] between gunfire and organic hazards.
+5. [RIDE] Is Fouled - A tether snaps, a clamp locks, or bio-growth fouls [PARTY]'s craft outside the breaking yard.
+6. A Kin Turns Out to Be [MARK] - One of the monstrous kin is actually a missing rival heir or corporate spy wearing a new skin.
+
+### 5. Climax
+
+1. Vows in the Core - [PARTY] confronts the heir, her kin, and [FOE] in the pulsing heart of the ship as the hull groans and bleeds heat.
+2. Bargain With the Bride - [PARTY] negotiates a grim compromise over [THING], [PRICE], and who leaves the ship alive before [EVENT] hits.
+3. Break Out of the Yard - [PARTY] fights or bluffs past rival guns and yard breakers to get the heir, kin, or cargo aboard [RIDE].
+4. Shatter the Succession - [PARTY] exposes [SECRET] or turns one feuding house against the other right on the dockside comms.
+5. Hold the Airlock - [PARTY] and [ALLY] hold a narrow hatch against aggressive kin and rushing mercs while cycling the seal.
+6. Bloody Payday - [PARTY] settles accounts with [PATRON] or [FOE] on the cold steel of the yard after making the hardest choice of the run.
+
+### 6. Resolution
+
+1. Bitter Wedding Gift - [PARTY] leaves with the payout or the heir, carrying a grim price that changes how the crew looks at one another.
+2. Blood on the Charter - The corporate succession blows up in scandal, gunfire, or a new tyrant's grip on [SIDE].
+3. Left to the Hull - The ship drifts off or goes dark with someone or something still aboard, leaving an unanswered question.
+4. Hunted by Blood and Coin - Surviving kin, a jilted house, or a stiffed patron puts a mark on [PARTY] for future runs.
+5. A Piece of the Ship - [THING] or a lingering bodily/mental mark from the hull stays with [PARTY] into the next job.
+6. Back to the Scrap - With old debts settled or soured, [PARTY] takes another risky haul before the yard turns cold again.
+
+
+===== Adventure 5 : The Salt =====
+
+### 1. Foundation
+
+1. White Dust on the Scale - [PARTY] watches armed guards load crates of blessed salt and bright stim-pills onto a heavy hauler while starving dockers scavenge scrap on Zarya Prime.
+2. Strike Picket at the Gate - Striking dockworkers block a siding with rusted pipes and old banners, offering safe passage or a cut of [THING] if [PARTY] runs contraband past the line.
+3. The Syndicate's Pardon - A cold corporate clerk approaches [PARTY] with a clean slate and a hefty credit transfer in exchange for turning in the dockside ring-leaders.
+4. Rails Across the Salt - [ALLY] points out the massive crawler-train schedule, showing where the iron beast slows down on a narrow crossing over [PLACE].
+5. Tainted Ration Ledger - [PARTY] uncovers [SECRET] in a discarded manifest proving the syndicate has been taxing basic air and water while hoarding the good salt for off-world buyers.
+6. Alarm on the Berth - Sirens wail across the dockyard as [FOE] sweeps the cargo bays ahead of an off-world launch window.
+
+### 2. Obstacle
+
+1. Iron-Plated Checkpoint - Heavy guards with shock-batons and floodlights inspect every crate, badge, and hull moving toward the launch pad.
+2. The Crawler's Guard - Armoured outriders and turret rigs patrol alongside the lumbering crawler-train as it grinds across the salt flats.
+3. The Slag Trench - A wide, foul drainage ditch and buckled track bed block [RIDE] from reaching the loading spur without risking a blowout.
+4. The Strike Breakers - A rowdy gang of hired thugs and scabs holds [PLACE], spoiling for a fight with anyone hauling unmarked cargo.
+5. Stims in the Fog - Thick chemical haze and jittery, stim-wired guards make stealth or bluffing along the rail line tense and unpredictable.
+6. The Locked Manifest Vault - The rail-yard switch codes and cargo seals are locked behind a heavy hatch that demands a bypass chip, a bribe, or [PRICE].
+
+### 3. Complication
+
+1. Starving Mouths vs. Clean Pardon - [PARTY] faces a sharp split: hand the contraband to desperate dockers and risk corporate wrath, or trade the rebels for a clean pardon.
+2. The Stims Are Bad - [ALLY] discovers the bootleg stims packed alongside the salt are laced with something harsh that triggers violent tremors or hallucinations.
+3. [MARK] Is Inside the Train - The high-value target or informant [PARTY] needs is locked aboard the crawler-train under heavy guard.
+4. The Union Split - Half the striking workers want a quiet deal with [SIDE], while the rest want to derail the shipment and burn the syndicate's ledgers.
+5. Debt Comes Due - A creditor or [PATRON] leans on [PARTY] mid-job, demanding [PRICE] or forcing a risky detour before the train clears the flats.
+6. Smuggler's Catch - The hidden compartments in [RIDE] begin rattling, leaking, or drawing suspicious eyes from [FOE].
+
+### 4. Reversal
+
+1. Train Changes Route - The crawler-train switches tracks unexpectedly toward [PLACE] under [EVENT], blowing up [PARTY]'s ambush or drop plan.
+2. [PATRON] Sells [PARTY] Out - Whoever hired [PARTY] tips off [FOE] to use [PARTY] as a distraction for a bigger score elsewhere.
+3. Bridge Gives Way - Salt-crusted pilings or rusted trestles groan and buckle right as the crawler-train or [RIDE] crosses over.
+4. Rebels Turn Hostile - Desperate strikers or masked agitators jump [PARTY] in the dark to grab [THING] for themselves.
+5. Lockdown Hits the Docks - Blast gates slam shut across the yard as [SIDE] moves in to crush both smugglers and strikers at once.
+6. [ALLY] Is Caught or Turned - A crewmate gets pinched by [FOE] or tempts fate with a tempting syndicate offer.
+
+### 5. Climax
+
+1. Boarding the Crawler - [PARTY] leaps, climbs, or rams [RIDE] alongside the moving crawler-train to seize [THING] from the guard cars.
+2. Run the Blockade to the Docks - [PARTY] pushes [RIDE] hard through gunfire, roadblocks, and smog to deliver the goods to the striking workers.
+3. Hold the Crossing - [PARTY] and [ALLY] fight off [FOE] on a narrow rail-bridge or platform while uncoupling cars or rigging the switches.
+4. Bargain at Gunpoint - Cornered between corporate enforcers and angry strikers, [PARTY] strikes a desperate deal over [THING], [SECRET], and survival.
+5. Derail the Shipment - [PARTY] targets the crawler's drive, coupling, or fuel lines to stop the off-world haul before it reaches the pad.
+6. Clean Slate or Bloody Score - [PARTY] confronts [MARK] or the syndicate boss to cash in the pardon, take the loot, or settle old accounts.
+
+### 6. Resolution
+
+1. Salt on the Wind - [PARTY] slips away into the wastes or orbit with full pockets or a clean pardon, leaving Zarya Prime's tension simmering.
+2. Strikers Armed or Crushed - The dockworkers either gain teeth for their fight or get ground down harder by [SIDE] after [EVENT].
+3. A Price in Blood and Trust - What [PARTY] did with the contraband, [ALLY], or the rebels leaves a lasting mark on the crew's standing.
+4. The Syndicate's Long Memory - Surviving enforcers or [FOE] mark [PARTY] as a known problem across future runs.
+5. Something Left Behind - A lost crate of stims, a stolen manifest, or [SECRET] sets up trouble on the next world.
+6. Back on the Track - Low on fuel and watching their backs, [PARTY] takes another risky contract before the debts pile up again.
+
+
+===== Adventure 6 : The Wellhead =====
+
+### 1. Foundation
+
+1. Frost on the Rig - [PARTY] arrives at a remote drilling outpost on a dying rock as clean water runs thin, fuel wheezes, and a dark rot creeps up from the deep bore-shafts.
+2. Manager's Locked Bay - The corporate manager guards an off-limits sub-level with heavy locks and bribes, hiding [THING] grown far off the books.
+3. The Undercover Badge - [ALLY] or a quiet worker reveals they are an undercover special agent hunting a rogue operation and mobster cyborgs inside the rig.
+4. Cyborgs at the Gate - Heavy, scarred mobster cyborgs show up at [PLACE] claiming salvage rights or debts, turning the tense outpost into a powder keg.
+5. Rot in the Filters - Water scrubbers and fuel lines clog with grey slime and spores, forcing [PARTY] to ration dwindling supplies right away.
+6. Last Shuttle on the Pad - A battered shuttle sits fuelled on the pad with far fewer seats than there are people begging to leave before [EVENT].
+
+### 2. Obstacle
+
+1. Perimeter Breach - Cracked floodlights and thin walls force [PARTY] to patch fences and hold dark approaches against encroaching threats from the wastes.
+2. The Bore-Shaft Lift - The rusted hoist down to the deep bore-shaft groans and sticks, trapping anyone below in rising rot and foul gas.
+3. Cyborg Muscle - Chrome-plated mobster bruisers block the fuel depot and mess hall, demanding [PRICE] or blood for every litre of clean water.
+4. Failing Life Support - Heater coils fail in the bitter cold while air recyclers whine, testing [PARTY]'s stamina and nerves in the dark.
+5. The Manager's Guard - Automated turrets, locked bulkheads, and hired muscle seal off the off-the-books cultivation bay from prying eyes.
+6. Ration Riot - Starving, thirsty workers crowd the water point, ready to tear open locked stores if [PARTY] tries to enforce strict limits.
+
+### 3. Complication
+
+1. Off-the-Books Xeno Crop - [PARTY] discovers the manager was cultivating alien spores or specimens in the dark to sell or weaponise, and the containment has failed.
+2. Agent vs. Mobster - The undercover special agent and the mobster cyborgs drag [PARTY] into a dirty turf war over [THING] and [SECRET] while the rig rots around them.
+3. Who Gets a Seat - With the last shuttle ready to lift, [PARTY] faces a bitter choice over who boards - a wounded [ALLY], the manager with the codes, or desperate workers.
+4. Paranoia Sets In - Sleep deprivation, bad air, and creeping rot make crewmates suspect one another of infection, betrayal, or secret loyalties.
+5. Fuel or Water - There is barely enough fuel to keep the perimeter heaters and scrubbers running until dawn, or enough to lift [RIDE] - not both.
+6. The Manager's Secret - [PARTY] learns [SECRET] proving [SIDE] wrote off the outpost and its crew long before the rot broke out.
+
+### 4. Reversal
+
+1. Containment Fails - Xeno growths or pressure from below burst through seals, spreading fast through vents and lower corridors under [EVENT].
+2. Mobster Cyborgs Strike - Heavy cyborg enforcers hit the perimeter and power plant at once, cutting [PARTY] off from fuel, comms, or [RIDE].
+3. The Undercover Agent Turns - The special agent reveals a harsher order: burn the bay and leave witnesses behind to bury [SIDE]'s scandal.
+4. The Manager Flees or Locks In - The cornered manager either bolts for the shuttle alone or seals [PARTY] inside with the growing xeno threat.
+5. Heaters and Scrubbers Die - Freezing cold and foul air slam into the hab modules just as [FOE] pushes against the outer line.
+6. Shuttle Sabotaged or Claimed - Someone rigs, seizes, or threatens the final shuttle, turning a desperate evacuation into a fight for survival.
+
+### 5. Climax
+
+1. Hold the Perimeter Until Dawn - [PARTY] and [ALLY] fight off mobster cyborgs and creeping horrors across frozen catwalks until light breaks.
+2. Showdown in the Xeno Bay - [PARTY] confronts the manager, [FOE], and out-of-control specimens inside the ruined cultivation chamber over [THING].
+3. Race to the Shuttle - [PARTY] fights or bargains through collapsing decks and gunfire to reach the final shuttle before lift-off.
+4. Burn the Evidence - [PARTY] decides whether to torch the off-the-books xeno crop and [SECRET] or haul a sample out for leverage.
+5. Broker a Bloody Truce - Caught between the special agent, mobster cyborgs, and panicking crew, [PARTY] cuts a razor-thin deal over [PRICE] and seats.
+6. Last Stand at the Wellhead - [PARTY] rigs the bore-shaft, reactor, or fuel lines to hold back [FOE] while buying time for survivors.
+
+### 6. Resolution
+
+1. Dawn Over a Ruined Rock - [PARTY] survives the night with frozen lungs, scarred gear, and a grim tally of who made it and who did not.
+2. Shuttle Away With a Cost - [PARTY] lifts out aboard [RIDE] carrying [THING] or [SECRET], haunted by who was left behind on the pad.
+3. Syndicate and Agent Aftermath - Surviving mobster cyborgs or [SIDE] track [PARTY]'s next moves over what happened in the dark.
+4. Spores on the Suit - A lingering trace of the xeno rot, cyber-damage, or [PRICE] follows [PARTY] into the next run.
+5. Outpost Gone Dark - The rig falls silent or burns out behind [PARTY], leaving a grim warning in the sector logs.
+6. Back in the Cold - With supplies low and old scores still open, [PARTY] takes another hard job before the next winter closes in.
+

@@ -1,0 +1,836 @@
+====== Blyatpunk ======
+
+Blyatpunk is a working-class space-horror and outlaw-salvage setting mashing up the chaotic, mutation-fuelled piracy of XPiratez, the blue-collar industrial dread of Mothership, and the bleak, superstitious folklore of GrimSlav. Across frost-rimed orbital scrapyards, acid salt-flats, and leaking reactor decks, debt-bound haulers, vat-grown mutants, defecting Academy zealots, and desperate smugglers haul cursed saint-bones, screaming black boxes, and bootleg stims in duct-taped rustbuckets while dodging ruthless corporate repo-squads, union-busting mercs, and void-horrors whispering through the static. Superstition and heavy industry fuse into a single grim reality where welders nail protective folk-charms beside failing airlocks, priests bless corroded hulls with rendered fat and salt, and every payout comes laced with black-market betrayal, dark gallows humour, and cosmic rot.
+
+===== Male Names =====
+
+Marek • Piotr • Lev • Stas • Viktor • Zoran
+Borys • Taras • Yakov • Emil • Luka • Ruslan
+Anton • Davor • Kolya • Soren • Misha • Janek
+Gavril • Radu • Pavel • Oskar • Kirill • Branko
+Toma • Ilya • Vanya • Stefan • Dima • Alik
+Yuri • Slav • Milan • Gregor • Radek • Niko
+
+===== Female Names =====
+
+Katya • Nadia • Anya • Zoya • Irina • Marta
+Tanya • Daria • Milena • Vera • Polina • Klara
+Sasha • Olena • Raya • Hana • Lena • Galina
+Vika • Magda • Ilona • Sonya • Kira • Lada
+Yana • Inga • Petra • Zlata • Masha • Bela
+Rina • Alena • Tamara • Jana • Veda • Ksenia
+
+===== Surnames =====
+
+Kovacs • Novak • Volkov • Horvat • Sokolov • Zielinski
+Petrov • Horak • Moroz • Kolar • Zeman • Popovic
+Dvorak • Nowak • Baranov • Krstic • Varga • Smirnov
+Kralj • Lindner • Orel • Szabo • Toth • Bogdan
+Richter • Mazur • Babić • Chernenko • Dragovic • Kos
+Fiala • Orlov • Jankovic • Halvorsen • Kaczmarek • Vanecek
+
+===== Spaceship Names =====
+
+Iron Slag • Red Boiler • Cold Soot • Rust Tsar • Bleak Hull • Grey Marrow
+Dead Shift • Salt Skiff • Bile barge • Void Cossack • Ash Kettle • Grim Haul
+Starve Rig • Rot Freighter • Bone Tram • Frost Drifter • Scab Runner • Dark Rib
+Choke Star • Mire Hulk • Tin Coffin • Woe Vessel • Tarnish • Scrap Czar
+Doomed Lad • Pale Hopper • Stink Pot • Gloom Cruiser • Bog Scow • Dreadnought
+Hard Knocks • No Mercy • Cold Comfort • Last Ruble • Acid Lung • Black Barge
+
+===== Planet Names =====
+
+Zarya Prime • Moroz IV • Slag Heap • Cherny Rock • Bog World • Ash Reach
+Kholod • Vostok Belt • Rust Spire • Iron Steppe • Bile Moon • Frost Pit
+Tundra IX • Dreary • Grimy • Cold Harbor • Soot Ball • Salt Flats
+Dreadful • Bleakness • Mire • Cinder Rock • Gloom Star • Red Wasteland
+Dead Sector • Void Fen • Tarnished • Grim Reach • Choke World • Iron Lung
+Bitter Ice • Scrap Moon • Pale Orbit • Ruin Core • Scab Rock • Dark Steppe
+
+===== Corporate Names =====
+
+Kovacs Heavy • Red Star Corp • Slag & Wrench • Iron Lung Co • Blyat Works • Moroz Drives
+Volkov Arms • Soot Shipping • Cold Comfort Inc • Dead Shift Ltd • Rot Syndicate • Rust & Co
+Bone Haulers • Bile Motors • Grim Freight • Trench Tools • Void Smelters • Ash Leisure
+Kholod Arms • Scab Logistics • Iron Pact • Mire Mining • Stark Systems • Bleak Media
+Grey Guild • Frost Engines • Ruin Foundry • Vostok Heavy • Tatar Guns • Cinder Corp
+Hard Bargain • Dark Star Co • Grime & Oil • Pale Tech • Bog Works • Tsar Syndicate
+
+===== Roles =====
+
+### 1. Void Workers & Grunts
+
+1. Hull Welder - Patches vacuum leaks in freezing orbital shadows while hallucinating outside the visor.
+2. Waste Recycler - Processes slime, slag, and unlabelled corpses in the lower decks.
+3. Cargo Loader - Hauls heavy crates with a power-rig, some of which scratch from inside.
+4. Scavenger Scout - Picks over dead ships and salt-crusted wrecks before the scavengers' guilds arrive.
+5. Reactor Stoker - Feeds unstable fuel rods into a wheezing furnace held together with wire.
+6. Janitor of Ash - Cleans soot, oil, and evidence from corridors where nobody admits dying.
+
+### 2. Outlaws & Scoundrels
+
+1. Castaway Pilot - Flies a battered ship held together by prayers and stolen spare parts.
+2. Relic Smuggler - Moves cursed idols, black boxes, and forbidden relics across checkpoints.
+3. Bounty Chaser - Hunts fugitives through rust-belt stations for pennies and bad debts.
+4. Stowaway - Hiding in the vents with a stolen keycard and a secret that could sink the ship.
+5. Black-Market Surgeon - Patches up holes with cheap synth-flesh and keeps the best organs.
+6. Bar-Room Duelist - Fights dirty in neon dives and dockside taverns for coin and pride.
+
+### 3. Tech & Weirdos
+
+1. Engine Gremlin - Coaxes dying thrusters back to life with a wrench, a chant, and grease.
+2. Warp-Touched Mystic - Reads static, dreams in dead tongues, and bleeds dark oil under stress.
+3. Data-Thief Hacker - Cracks airlocks and corporate ledgers while voices whisper through the terminal.
+4. Xenobiologist - Studies spore-beasts and alien rot until the line between specimen and host blurs.
+5. Relic Peddler - Sells 'miracle' tech and saint-bones that hum near danger.
+6. Ghost-Touched Medium - Sees lingering crew echoes in cold bulkheads and hears their final warnings.
+
+### 4. Broken & Unlucky
+
+1. Shell-Shocked Vet - Survives brutal raids on reflex, haunted by orders that never made sense.
+2. Addict - Chases cheap chems or synth-spirits to dull withdrawal and dread.
+3. Amnesiac - Wakes up with scarred wrists, a weapon, and someone else's memories.
+4. Cursed Passenger - Bad luck clings to them like frost; airlocks jam and hulls buckle nearby.
+5. Clone Reject - Grown for cheap labour or spare parts, now running from the vat-owners.
+6. Last Survivor - Everyone else on the last run died; nobody knows why they walked away.
+
+### 5. High-Born & Zealots
+
+1. Academy Defector - Flees clean white corridors and strict indoctrination for chaotic freedom.
+2. Void-Cult Zealot - Preaches salvation through static, silence, or the coming dark.
+3. Debt-Bound Noble - Clings to ruined titles and fading honour while creditors circle.
+4. Propagandist - Broadcasts slogans, hymns, and lies over ship-wide speakers to keep order.
+5. Inquisition Enforcer - Hunts heretics, deserters, and unapproved mutations with heavy iron.
+6. Folk-Prophet - Speaks in riddles and omen-songs that unsettle even hardened mercenaries.
+
+### 6. Muscle & Breachers
+
+1. Chain-Axe Berserker - Charges smoke-choked corridors swinging a roaring, blood-spattered blade.
+2. Shield Breaker - Smashes bulkheads and riot lines with heavy plates and blunt force.
+3. Mutant Brawler - Towering, scarred, and tough as boiler iron, feared in pits and airlocks.
+4. Breacher - Blows locks, doors, and cover apart with charges and short-barrelled scatterguns.
+5. Cyber-Enforcer - Heavy limbs and reinforced joints, wheezing under old servo-rot.
+6. Pit Champion - Wins brutal dockside bouts with grit, headbutts, and rusted knuckles.
+
+===== Ties =====
+
+### 1. Shared Trauma
+
+1. Derelict Survivors - Only the two of you crawled out of that dead hull alive.
+2. Massacre Witnesses - Saw the same slaughter in the dark and still cannot sleep.
+3. Vat-Mates - Bred or experimented on in the same cold facility.
+4. Brig Pals - Shared rations, bruises, and escape plans in a grim lockup.
+5. Plague Survivors - Walked away from a sick bay or colony while others turned.
+6. Echo-Linked - Both hear the same phantom voice or static message when stressed.
+
+### 2. Debt & Leverage
+
+1. Life Debt - They pulled you from vacuum or rubble; you owe your skin for it.
+2. Blackmail Hold - They know what you did on the last job and keep the proof close.
+3. Indenture Contract - Bound to the same harsh paymaster or cruel guild ledger.
+4. Gambling Marker - Lost everything in a rigged game and still paying off the table.
+5. Blood Oath - Swore a grim vow over a grave or a bleeding palm.
+6. Last Favour - One final risky run clears the slate, if anyone survives.
+
+### 3. Kin & Found Family
+
+1. Siblings - Raised in the same grime, sharing old scars and bitter jokes.
+2. Parent & Child - One raised the other in hard times, blurring duty and guilt.
+3. Lovers - Stuck together through bad air and worse odds, trust worn thin.
+4. Crew Kin - No blood ties, just survivors sharing bunks, warmth, and bad coffee.
+5. Twin Echoes - Identical faces or linked minds, watching each other for signs of slipping.
+6. Foster Ward - Taken in after a ruin or raid, owing survival to a hard guardian.
+
+### 4. Crime & Guilds
+
+1. Smuggling Pair - Hauled contraband past patrols until a deal went sideways.
+2. Crew Rivals - Compete for the best cut, the fastest berth, and the boss's ear.
+3. Mentor & Apprentice - Taught them the trade in blood and grease; now they push back.
+4. Union Comrades - Stood together against cruel bosses, marked by the same strikes.
+5. Heist Crew - Pulled one score that went horribly wrong and left enemies everywhere.
+6. Deserter Buddies - Bolted from the same outfit when the orders turned suicidal.
+
+### 5. Dark Secrets
+
+1. Co-Conspirators - Hid a body, faked a log, or buried a truth together.
+2. Cult Initiates - Swore to the same strange creed and carry its mark.
+3. Cover-Up Pair - Lied to protect a monster, a machine, or a terrible mistake.
+4. Fugitive & Keeper - One hid the other when the hounds came sniffing.
+5. Traitors - Sold out old friends together; neither trusts the other's back.
+6. Witness & Culprit - One saw the crime, the other spared them for a dark reason.
+
+### 6. Unwilling Bonds
+
+1. Captor & Captive - Roles twisted by survival until neither knows who leads.
+2. Parasite Pair - Linked by bio-horror, strange spores, or a shared infection.
+3. Haunted Together - The same ghost, curse, or stalker tracks both of you.
+4. Rival Hunters - Chasing the same mark or prize with loaded weapons.
+5. Corpse-Bound - Tied to a dead crewmate's last words, ship, or burial rite.
+6. Doppelganger Link - One looks too much like someone lost, dead, or replaced.
+
+
+===== Needs =====
+
+### 1. Survival & Flight
+
+1. Escape the Hull - Get off a dying ship or station before air and power fail.
+2. Find Clean Air & Water - Reach unpoisoned vents, filters, or wells before lungs rot.
+3. Hijack a Ride - Seize a shuttle, crawler, or ship and burn out into the dark.
+4. Outlast the Threat - Stay alive until rescue comes, or until the thing inside starves.
+5. Cure the Rot - Find a remedy or patch before the infection or toxin claims you.
+6. Vanish Off-Grid - Wipe your name, ditch the transponder, and disappear.
+
+### 2. Greed & Gear
+
+1. Buy a Better Ride - Scrap together enough credits or loot for a real ship or rig.
+2. Loot the Vault - Crack a sealed hold, relic cache, or forgotten archive.
+3. Steal the Payroll - Grab the company credits, bullion, or fuel shares before they vanish.
+4. Corner a Scarce Trade - Control rare fuel, medicine, spice, or clean salt.
+5. Claim a Bounty - Bring in a high-value target alive, or at least prove they are dead.
+6. Find a Legendary Engine - Track down drive tech that actually works without blowing up.
+
+### 3. Truth & Memory
+
+1. Decode the Signal - Make sense of a loop or broadcast driving people mad.
+2. Uncover the Cover-Up - Expose what the bosses or elders really did out here.
+3. Recover Lost Memory - Piece together missing hours, wiped logs, or a forgotten name.
+4. Identify the Imposter - Figure out who is human, who is infected, and who is lying.
+5. Find the Missing Crew - Learn what happened to the last shift before their fate repeats.
+6. Prove It Is Real - Make someone believe the horror before it swallows you too.
+
+### 4. Revenge & Reckoning
+
+1. Kill the Boss - Make the captain, overseer, or lord pay for leaving you behind.
+2. Burn the Syndicate - Tear down the outfit or lab that ruined your life.
+3. Hunt the Betrayer - Track down the friend or partner who sold you out.
+4. Break the Enforcer - Humiliate or ruin the hound that keeps pushing you down.
+5. Free Captive Kin - Pull family or crewmates out of cages, vats, or chains.
+6. Bury the Dead Right - Give fallen kin or comrades a proper end instead of leaving them to rot.
+
+### 5. Power & Status
+
+1. Take Over the Crew - Oust the current boss and run the ship or gang yourself.
+2. Rule a Settlement - Carve out a safe hole on a rock, station, or ruin and hold it.
+3. Build a Feared Name - Make rivals back down at the sound of your callsign or alias.
+4. Claim a Title or Charter - Win official standing, land, or a royal/corporate writ.
+5. Gather Loyal Guns - Assemble a crew that fights for you rather than running.
+6. Dictate the Terms - Never beg for scraps, rations, or permission again.
+
+### 6. Compulsion & Chaos
+
+1. Feed the Habit - Get the next dose, drink, or fix no matter the cost.
+2. Keep the Ritual Going - Perform the daily act, chime, or prayer so the dread stays back.
+3. Spark a Riot - Burn the rules down and watch the powerful choke on their own order.
+4. Obey the Whisper - Follow the voice in the static, walls, or dreams to see where it leads.
+5. Taste the Forbidden - Experience the rare, cursed, or taboo thing once before dying.
+6. Never Stop Moving - Keep running because stopping means facing what you did.
+
+
+
+===== Things =====
+
+### 1. Brutal Tools & Weapons
+
+1. Plasma Torch - Cuts thick bulkheads and limbs alike with white-hot spit.
+2. Sawed-Off Scrapgun - Short, loud, kicks like a mule, and spits jagged shot.
+3. Chain-Axe - Heavy teeth that chew metal, bone, and heavy armour with a roar.
+4. Hull-Cutter Saw - Industrial blade built for plates that tears through meat just as fast.
+5. Nail Gun - Fires iron spikes at close range; jams when fouled with grime or blood.
+6. Shock Baton - Delivers a sharp jolt that locks muscles and leaves burns.
+
+### 2. High-Tech & Salvage
+
+1. Bypass Chip - Tricks locks and airlocks once before frying its own circuits.
+2. Radiation Dosimeter - Ticks faster in the dark and rarely brings good news.
+3. Bio-Scanner - Flickers with static and green readings over things that should be dead.
+4. Data-Crystal - Holds encrypted logs, maps, or a mind-fragment worth killing for.
+5. Rebreather Mask - Filters foul gas and spore-dust through a wheezing, patched seal.
+6. Leaking Power-Cell - Packs serious juice if you do not mind acid drips and sparks.
+
+### 3. Relics & MacGuffins
+
+1. Screaming Black Box - Emits voices and alarm tones from a dead vessel when powered up.
+2. Pulsing Alien Core - Hums warm in the hand and warps nearby light or metal.
+3. Saint-Bone Relic - Worn idol or bone encased in metal that seems to react to fear.
+4. Gene-Lock Vial - Promises a cure or mutation, sealed behind a nasty lock.
+5. Void Contract - Blood-stained pact or charter whose fine print shifts in dim light.
+6. Encrypted Nav-Key - Points to a hidden station, vault, or grave-world.
+
+### 4. Vices & Contraband
+
+1. Bootleg Stim-Pills - Bright tabs that buy speed and nerve in exchange for shakes.
+2. Distilled Moonshine - Harsh, foul spirit brewed in bilge pipes or cellar stills.
+3. Stolen Ration Crate - Sealed tins of meat and grain worth more than currency in a famine.
+4. Marked Deck - Worn cards or bones with tiny nicks known only to the cheat.
+5. Spice Jar - Dark dust or resin that numbs pain and triggers vivid visions.
+6. Smuggled Pass - Forged transit papers or crew tags that only pass a quick glance.
+
+### 5. Personal & Grim Keepsakes
+
+1. Faded Holo-Locket - Shows a smiling face that flickers or looks older than it should.
+2. Blood-Stained Log - Shift notes ending mid-sentence in shaky, panicked script.
+3. Lucky Bolt or Coin - Bent metal kept because it stopped shrapnel or turned a bad bet.
+4. Unsent Letter - Folded paper or slate message never delivered to someone left behind.
+5. Severed Limb or Tooth - Grim proof of a bargain, a brawl, or a botched escape.
+6. Customised Grip - Weapon or tool handle worn smooth to a dead owner's hand.
+
+### 6. Bizarre Trinkets
+
+1. Tin Song-Bird - Mechanical toy that chirps a flat tune when air pressure drops.
+2. Cracked Doll - Porcelain or synth-head with one glass eye staring sideways.
+3. Viral Tape or Disc - Plays a catchy song or chant that loops in your head for days.
+4. Brass Compass - Spins wildly near magnetic fields, ghosts, or buried metal.
+5. Dried Totem - Feathers, wire, or bone charms tied on to ward off bad luck.
+6. Fog-Stained Mirror - Shows reflections a fraction of a second late in dim light.
+
+
+
+===== Places =====
+
+### 1. Ship & Station Guts
+
+1. Reactor Pit - Humming, hot, and shadowed, where one bad valve means ruin.
+2. Sealed Cargo Hold - Stacked crates and chains behind a door nobody wants to unseal.
+3. Waste & Bilge Deck - Wet pipes, foul sludge, and vents that rattle when empty.
+4. Crew Bunks - Narrow racks, stale air, and personal gear left behind in a hurry.
+5. Medbay Overflow - Stained gurneys, broken monitors, and half-empty drug racks.
+6. Dead Airlock - Heavy hatch with frost, scorch marks, or handprints on the seal.
+
+### 2. Rust-Belt & Outposts
+
+1. Orbital Dock 7 - Half-scrapped berth full of squatters, welders, and smugglers.
+2. Smuggler's Chapel - Shrines and icons mixed with contraband crates and candles.
+3. Union Barricade - Sandbags, welded doors, and peeling posters in a tense hall.
+4. Company Mess - Long tables, dead screens, and cold synth-food dispensers.
+5. Blackout Wing - Pitch-dark corridor where power died months ago and footsteps echo.
+6. Scrapyard Hulk - Stripped vessel half-buried in slag and rusted girders.
+
+### 3. Derelicts & Ghost Sites
+
+1. Drifting Freighter - Life support still wheezing in the dark while the crew is gone.
+2. Abandoned Mine Rig - Drill heads turning slowly in silence over deep shafts.
+3. Breached Cryo Bay - Rows of frost-rimed pods, several popped open from inside.
+4. Rogue Beacon Relay - Broadcast tower repeating the same dying call on loop.
+5. Warped Fuel Depot - Buckled walls and scorched tanks from an old explosion.
+6. Sunken Research Dome - Cracked glass and dark tanks under pressure and silt.
+
+### 4. Grim Settlements & Dens
+
+1. Shanty Rooftops - Tin huts, clotheslines, and catwalks strung over smoggy streets.
+2. Fighting Pit - Blood-slick floor, wire cage, and cheering crowd in the gloom.
+3. Neon Dive - Flickering lights, sticky tables, and deals made in the back booth.
+4. Flooded Subway - Dark tunnels, dripping arches, and makeshift camps on platforms.
+5. Rat's Crawlspace - Tight maintenance shafts where outcasts hoard stolen gear.
+6. Traitor's Berth - Cramped quarters with hidden panels and two ways out.
+
+### 5. Hostile Wilds & Ruins
+
+1. Acid Salt Flats - Corrosive crust and white haze that eat boots and seals.
+2. Spore Jungle - Thick damp growth that releases mind-warping clouds at dusk.
+3. Ash-Choked Trench - Mud, shattered stone, and old wire under a grey sky.
+4. Geothermal Cave - Hissing steam, hot rock, and narrow ledges over boiling pools.
+5. Crash Site - Torn hull plates and open pods scattered across rough ground.
+6. Ruined Shrine - Broken statues and cold stones where old rites still linger.
+
+### 6. Nightmare Zones
+
+1. Shifting-Grav Deck - Weight flips or drops without warning, sending gear flying.
+2. Hall of Echoes - Voices and screams replay faintly off metal walls with no source.
+3. Flesh-Lined Chamber - Organic growth or wet membranes coating old machinery.
+4. Frost-Locked Vault - Bitter cold that coats breath in ice and numbs fingers fast.
+5. Maze of Bulkheads - Rearranged walls, jammed doors, and dead ends that do not match maps.
+6. Threshold of Vacuum - Thin glass or failing seals separating warmth from black nothing.
+
+
+
+===== Planets =====
+
+### 1. Dying & Broken Worlds
+
+1. Scorched Slag Ball - Cracked crust, ash storms, and cooling lava under a dim sun.
+2. Toxic Smog Rock - Choking yellow air where filters clog in hours.
+3. Freezing Methane Moon - Bitter ice plains and slow, heavy clouds.
+4. Sinking Ocean World - Endless grey waves and dying rigs slowly losing sea to space.
+5. Salt-Blasted Wastes - White crust, dried beds, and howling grit winds.
+6. Tectonic Remnant - Fractured rock chunks drifting in tight, grinding orbits.
+
+### 2. Industrial & Corporate Worlds
+
+1. Foundry Planet - Endless smogs, slag heaps, and roaring mills turning out iron.
+2. Deep-Core Mining Rock - Shafts driven miles down for ore, fuel, and cursed stone.
+3. Debt-Taxed Colony - Crowded habs where every breath, bunk, and air-cycle costs coin.
+4. Ship-Breaking Yard - Orbiting graveyard of hulls being cut apart for scrap.
+5. Chemical Vat Moon - Bubbling pools, pipes, and slick decks under heavy clouds.
+6. Penal Rock - Grim lockups and work camps set on barren, unforgiving stone.
+
+### 3. Ghost Stations & Hubs
+
+1. Hollowed Asteroid Port - Carved rock docks full of smugglers, gangs, and dead corners.
+2. Rotating Scrap Ring - Lopsided habitat wheel creaking as its gyroscopes strain.
+3. Quarantine Hub - Lockdowns, checkpoints, and armed guards around an old outbreak.
+4. Dead Trade Spire - Tall tower gone dark after the market collapsed.
+5. Automated Depot - Fuel and repair station still running scripts with no staff left.
+6. Drifting Prison Barge - Rusting hulk where old inmates and wardens still lurk.
+
+### 4. Cosmic Horrors & Anomalies
+
+1. Whispering Nebula - Gas cloud carrying faint voices and false sensor ghosts.
+2. Dead Hollow Star - Cold, dark cinder with strange gravity pulls and deep rumbles.
+3. Geometry Rift - Space where angles bend wrong and instruments lose their minds.
+4. Organic Comet - Ice and living tissue trailing dust and weird spores.
+5. Gravity Well - Heavy, warped space that stretches time and crushes careless hulls.
+6. Graveyard Belt - Tangled ring of old wrecks, pods, and shattered moons.
+
+### 5. Revolt & Frontier Worlds
+
+1. Ash-Scarred Bastion - Bombed-out stronghold where rebels and remnants still hold out.
+2. Strike Moon - Work camp turned battleground after a bloody walkout.
+3. Smuggler's Hideout Rock - Hidden caves and radar shadows used by runners and raiders.
+4. Frontier Homestead World - Sparse settlements clinging to harsh soil and thin supplies.
+5. Ruined Shrine Moon - Old temple complex half-swallowed by moss, ash, or stone.
+6. Lawless Port Moon - Open anchorage where every faction has an eye and a blade.
+
+### 6. Unexplained Worlds
+
+1. Silent World - Thin air or strange acoustics that swallow shouts and gunshots.
+2. Mirror-Spire Rock - Glassy towers and flats that throw warped reflections.
+3. Wandering Moon - Rogue body that appeared off the charts and refuses to settle.
+4. Memory Cloud - Drift of ice and gas that triggers vivid false recollections.
+5. Pulse Core Planet - Quaking crust that beats like a slow, heavy heart.
+6. Fog-Shrouded Outpost - Thick mist hiding ruins, towers, and things that move in it.
+
+
+
+===== Foes =====
+
+### 1. Corrupted & Mutated
+
+1. The Hollow - Sealed suit or shell with something wet and hungry inside.
+2. The Twitcher - Jerking limbs driven by rogue tech, spores, or bad stims.
+3. The Graft - Twisted merge of flesh and metal or two bodies bound together.
+4. The Echo - Mimics voices of the dead or missing to lure stragglers.
+5. Bloated Flesh-Giant - Hulking, thick-skinned brute that takes heavy fire to drop.
+6. Spore-Swarm Host - Walking nest shedding choking clouds and small crawlers.
+
+### 2. Enforcers & Mercs
+
+1. Riot Trooper - Heavy plates, shield, and stun gear built for crowd control.
+2. Debt Collector - Cold enforcer who takes gear, limbs, or lives for unpaid balances.
+3. Laser Sniper - Patient shooter picking off targets from high catwalks or dark corners.
+4. Strike-Breaker - Armed thug in scarred gear who hates unions, rebels, and witnesses.
+5. Corporate Assassin - Quiet, fast killer sent to clean up loose ends.
+6. Commissar - Harsh officer keeping ranks in line with a pistol and zero mercy.
+
+### 3. Raiders & Zealots
+
+1. Axe Fanatic - Screaming brawler high on stims or rage with a heavy chopper.
+2. Biker or Skiff Raider - Fast, loud, and reckless, hitting convoys and stragglers.
+3. Warp-Cult Zealot - Robed fanatic chanting dark hymns while throwing fire or blades.
+4. Cannibal Scavenger - Starving hunter who treats travellers as rations and trophies.
+5. Flagellant Guard - Self-scarred sentinel who fears neither pain nor death.
+6. Gate Watchman - Brutal sentry demanding tolls in blood, coin, or names.
+
+### 4. Voidborn & Horrors
+
+1. Barbed Fisher - Lurks in dark shafts and shoots hooks or tendrils to drag prey in.
+2. Maw-Beast - Gaping, crushing jaws built for tearing through hulls and armour.
+3. Static Fiend - Flickering horror that scrambles comms and lights nearby.
+4. Cold Stalker - Heatless predator leaving frost on walls and numb flesh on touch.
+5. Brain-Leech - Fast, skittering horror aiming for heads, helmets, and necks.
+6. Breach Spawn - Writhing creature that should not survive in open space or thin air.
+
+### 5. Rogue Machines
+
+1. Chainsaw Bot - Rusty service droid gone wild with spinning blades and sparks.
+2. Welder Drone - Seals doors shut with people inside or hurls blinding arcs.
+3. Turret Rig - Clanking gun mount tracking movement with red sweeps.
+4. Loader Mech - Huge industrial frame that crushes crates and people alike.
+5. Spider-Mine - Small skittering bomb that rushes boots and bulkheads.
+6. Survey Walker - Tall machine scanning targets before calling heavy fire.
+
+### 6. Grounded & Folkish Threats
+
+1. Feral Outcast - Wild survivor living in vents or ruins, fast and vicious in the dark.
+2. Plague-Carrier - Desperate, coughing, and dangerous to touch or corner.
+3. Bog Ambushers - Mud-caked hunters striking from cover with knives and hooks.
+4. Poison-Monger - Trades bad drink, tainted food, or toxic gas to weaken marks.
+5. Pack Hound - Starved beast or cyber-mutt driven by scent and blood.
+6. Desperate Deserter - Armed, cornered soldier willing to shoot anyone for a way out.
+
+
+
+===== Sides =====
+
+### 1. Corporations & Syndicates
+
+1. Nexus Syndicate - Claims ownership of debts, contracts, and bodies across the sector.
+2. Black Ice Outfit - Quiet operators handling dirty cover-ups and silent hits.
+3. Vein & Ore Co. - Strips mines and rocks dry while silencing accidents.
+4. Iron Pact Mercs - Well-armed private guns selling violence to the highest bidder.
+5. Haven Bioworks - Runs risky clinics, vat-lines, and experimental treatments.
+6. Smuggler Cartel - Moves contraband, forged papers, and stolen gear through back lanes.
+
+### 2. Workers & Rebels
+
+1. Red Star Union - Organised crew and dockworkers fighting bad pay and worse bosses.
+2. Ghost Shift - Saboteurs and runners who stay off manifests and strike in the dark.
+3. Free Orbit Crew - Drifters, pirates, and runaway indentures holding loose alliances.
+4. Broken Contract Band - Ex-employees turned armed outlaws with scores to settle.
+5. Scythe & Wrench League - Rowdy labourers turning work tools into weapons against lords.
+6. Dockside Vigilantes - Rough locals policing their own blocks when authorities fail.
+
+### 3. Cults & Faith Sects
+
+1. Final Broadcast Church - Waits for a sacred signal from the deep dark and fears silence.
+2. Flesh-Equation Sect - Views meat, scars, and mutation as a grim path to truth.
+3. Deep-Engine Choir - Chants over humming reactors and ancient machines as living gods.
+4. Unburied Creed - Refuses proper graves, keeping warnings and relics in plain sight.
+5. Eclipse Penitents - Fast, scar, and march through dark times to appease unseen powers.
+6. Idol Wardens - Guards old shrines and relics with fierce, suspicious devotion.
+
+### 4. Clans & Outlaws
+
+1. Rust Sovereigns - Salvage lords ruling dead ships and scrap fields.
+2. Pirate League - Rowdy captains raiding lanes, depots, and slow haulers.
+3. Mutant Kin - Outcast clans shaped by radiation, spores, or harsh worlds.
+4. Bone-Cart Crew - Grimy haulers and grave-robbers trading in bodies and salvage.
+5. Rat-King Court - Lower-deck rulers controlling tunnels, rumours, and black markets.
+6. Blood-Bound Clan - Tight family outfit bound by old feuds, oaths, and shared scars.
+
+### 5. Colonial & Old Powers
+
+1. Last Bastion - Struggling colony clinging to strict rules as supplies thin.
+2. The Academy - Cold, orderly trainers and rulers obsessed with control and purity.
+3. Old Guard Remnant - Fading military or noble holdouts guarding dusty archives and pride.
+4. Bunker Traditionalists - Deep-shelter elders suspicious of outsiders and new ideas.
+5. Port Council - Squabbling dock bosses trading favours to keep stations running.
+6. Foreign Envoys - Shrewd outsiders playing local factions against one another.
+
+### 6. The Unknown
+
+1. Quiet Council - Speaks through dead mouths, logs, or uncanny coincidences.
+2. Event-Horizon Cult - Drawn toward gravity wells and dark anomalies like moths.
+3. Echo Fleet - Phantom hulls and voices repeating old runs long after they ended.
+4. Fractal Gestalt - Shifting mind linking scattered hosts across distance and static.
+5. Silence Builders - Mysterious makers leaving sealed tombs and traps for the living.
+6. Third Party - Unclear actors watching from the margins until the moment strikes.
+
+
+
+===== Twists =====
+
+### 1. Betrayals & Lies
+
+1. The Cure Is Worse - The medicine or serum speeds up the rot or awakens something new.
+2. Ally Is a Plant - A trusted partner has been reporting every move to a rival side.
+3. The Payout Is Fake - There are no credits, no ship, or no pardon waiting at the end.
+4. The Strike Was a Trap - The uprising or walkout was baited to flush out targets.
+5. Someone Framed You - The blame, debt, or crime was pinned on you deliberately.
+6. The Captain Turned - Command locked down the bridge or cut a secret deal behind your back.
+
+### 2. Sudden Disasters
+
+1. Reactor Critical - Core pressure spikes with a short timer before a blast or meltdown.
+2. Hull Breach - Air hisses out into black space, forcing bulkheads to slam shut.
+3. Cryo Failure - Pods thaw early or jam, dumping half-awake strangers into the dark.
+4. Tainted Supplies - Rations, water, or air are poisoned or carrying a fast-acting bug.
+5. Grav-Drive Glitch - Gravity shifts wildly, crushing or floating gear and bodies.
+6. Open Comms - Every whisper, channel, and distress call broadcasts to everyone nearby.
+
+### 3. Cosmic & Weird Shifts
+
+1. You Are Not Alone - Something else has been riding in the vents or hull all along.
+2. Bad Navigation - The charts or beacons are wrong, leading straight into danger.
+3. Time Loops or Slips - Moments repeat, skip, or echo out of order for certain people.
+4. False Memories - Key recollections were planted, edited, or stolen from someone else.
+5. The Place Is Alive - The ship, station, or ruin reacts, breathes, or shifts on its own.
+6. Already Dead - One or more people involved died earlier and do not realize it yet.
+
+### 4. Hidden Agendas
+
+1. You Are Test Subjects - The whole run was staged to measure fear, stamina, or mutation.
+2. Rescue Is a Kidnap - The person you came to save does not want to go, or is the bait.
+3. Bounty Is Protection - Someone hired killers to keep a target moving or cornered.
+4. Cover-Up Job - You were sent in to erase evidence and take the fall if caught.
+5. Staged War - Rivals are faking a fight to distract from a quiet score elsewhere.
+6. Secret Heir or Asset - A seemingly ordinary tagalong is the key to a fortune or throne.
+
+### 5. Personal Downfalls
+
+1. Withdrawal Hits - Cravings, shakes, or pain strike right when steady hands are vital.
+2. Secret Exposed - Your real name, past, or crime comes out in front of the wrong crowd.
+3. Loved One in Danger - Someone close is trapped right in the path of the threat.
+4. You Are the Carrier - The infection, signal, or curse started with you.
+5. Gear Fails You - Old cybernetics, weapons, or seals jam or burn out at the worst second.
+6. Bloodline Curse - Family history catches up in the form of a debt, face, or omen.
+
+### 6. Endgame Reversals
+
+1. Rescue Is Worse - The ship or faction coming to save you is even crueller than what you face.
+2. It Was a Simulation - You never left the pod, tank, or cell, and the clock is ticking.
+3. You Became the Villain - Seen from the other side, your actions look monstrous.
+4. Nowhere Safe Outside - Leaving the bad ship or town drops you straight into worse.
+5. Last Human Left - Everyone else is gone, changed, or something else wearing their face.
+6. The Cycle Repeats - Escape or victory just sets the exact same trap for the next crew.
+
+
+
+===== Ships =====
+
+### 1. Rustbucket Haulers
+
+1. The Iron Debt - Plates held by welds and wire, roaring on bad fuel and stubbornness.
+2. The Black Lung - Scrubber-choked freighter where crew breathe through scarred masks.
+3. The Saint of Rust - Old hauler turned shrine with icons bolted to bulkheads and cables.
+4. The Hardship's Respite - Smuggler rig packed with false panels and unopened crates.
+5. The Coalheart - Burns dirty slag and scrap to keep moving through thin lanes.
+6. The Last Paycheck - Grim carrier hauling heavy cargo and dead weight nobody claims.
+
+### 2. Corporate & Enforcer Hulls
+
+1. The Compliance Whip - Patrol craft fitted with shock locks, cells, and loud sirens.
+2. The Profit Margin - Cold automated hauler that cuts power to non-essential decks.
+3. The Pension Reaper - Repo and recovery ship hunting overdue contracts and assets.
+4. The White Noise - Surveillance vessel scrambling signals and editing records.
+5. The Iron Fist - Heavy boarding ship built to crack hulls and drop shock troops.
+6. The Silent Judge - Sleek, merciless interceptor that leaves little trace behind.
+
+### 3. Runner & Rebel Rides
+
+1. The Red Star Runner - Fast smuggling boat with hidden guns and union markings.
+2. The Ghost Shift - Dark transponder and quiet thrusters made for slipping past patrols.
+3. The Wildcat - Light, nimble skiff packed with contraband and risky mods.
+4. The Broken Contract - Pirate-tweaked vessel running hot with illegal cores and upgrades.
+5. The Strike's End - Reinforced transport armoured against boarding and dock raids.
+6. The Scab - Scarred turncoat hull marked with scorch burns and rival tags.
+
+### 4. Derelicts & Ghost Ships
+
+1. The Hollow Crown - Empty colony vessel drifting with lights half-on and pods open.
+2. The Echo Chamber - Repeats old crew voices and alarms through dead speakers.
+3. The Skinner Box - Shifting interior and locks that test anyone trapped inside.
+4. The Eventide - Slips out of sight when looked at straight on in dim light.
+5. The Ashen Bride - Cold engines and charred ribs still gliding along old vectors.
+6. The Final Notice - Automated ship still trying to deliver a long-dead order.
+
+### 5. Ground & Atmospheric Rides
+
+1. Junk Technical - Battered truck or buggy bolted with plates, horns, and heavy guns.
+2. Crawler-Driller - Huge tracked rig chewing through rock, mud, and wasteland grit.
+3. Hover-Skiff - Low-riding deck skimming salt flats, swamps, or open water.
+4. Bone-Wagon Rig - Grim haul-train or sled decked in trophies, ribs, and scrap.
+5. Mono-Wheel Scout - Fast, noisy single-track runner built for rough tracks and escapes.
+6. Mobile HQ - Tracked command van full of radios, bunks, and leaking hydraulics.
+
+### 6. Bizarre & Unnatural Craft
+
+1. The Flesh Barge - Grown or warped hull with pulsing veins and wet seals.
+2. The Breathstealer - Drains air and heat from nearby hulls when drifting close.
+3. The Gravity Leech - Warps local pull, dragging debris or trapping pursuers.
+4. The Clockwork Spider - Multi-legged walker ticking loudly as joints strain.
+5. The Casket Skiff - Sleek, coffin-like pod gliding silently through cold dark.
+6. The Junk-Asteroid - Hollowed rock with thrusters strapped to its scarred flank.
+
+
+
+===== Folk =====
+
+### 1. Labourers & Underclass
+
+1. The Chainbound - Wired or cuffed to heavy tools and rigs, hard to free or rest.
+2. The Shiftless - Zero-G born folks with long limbs and tough habits in low weight.
+3. Black-Lung Tribes - Miners and stokers used to foul air who struggle in clean rooms.
+4. Debt-Walkers - Patched together with cheap parts and second-hand gear to pay off debts.
+5. The Unregistered - Off-grid folks with no papers, hunted by clerks and press-gangs.
+6. Ash-Cursed - Soot-stained survivors carrying the dust of burned homes and ruined worlds.
+
+### 2. Bio-Engineered & Mutants
+
+1. The Amalgam - Stitched or spliced from multiple strains, strong yet hurting.
+2. The Twitchborn - Wired on stims or bad genes, jittery until the fight starts.
+3. The Silent Ones - Mute by choice, ritual, or surgery, speaking in signs and marks.
+4. Fuel-Blooded - Tolerant of toxins and radiation, craving harsh fuels and heat.
+5. Uber-Gal Amazon - Tall, fierce, and formidable in close quarters and rough terrain.
+6. Pig-Faced & Horned Kin - Rough frontier folk shaped by harsh mutations and stubborn pride.
+
+### 3. Void-Touched & Weird
+
+1. The Bleeders - Wounds or scars that leak strange light or dark fluid in the dark.
+2. The Duskborn - Sharp-eyed in gloom, wincing and weakening under harsh glare.
+3. The Fractured - Flickering or haunted by alternate selves, timelines, and echoes.
+4. The Hollow Saints - Carve sacred marks into skin or bone while chasing a distant faith.
+5. The Eventide Folk - Shadows that lag, stretch, or move slightly out of step.
+6. The Ghost-Touched - Marked by lingering dead and cold spots wherever they stand.
+
+### 4. Machine-Fused & Synthetics
+
+1. Cyborg Rejects - Half-metal bodies held together with patches, grease, and grit.
+2. Data-Ghosts - Minds riding in shells, terminals, or worn chassis with missing bits.
+3. Brass & Clockwork Folk - Ticking, gear-driven constructs kept wound by strange craft.
+4. Hive-Swarm Hosts - Linked to small drones or mites that scavenge and watch.
+5. Hologram Shells - Hard-light or projection figures tied to fragile emitters.
+6. Rogue AI Kin - Machines that walked away from scripts and built their own habits.
+
+### 5. Star-Travelers & Outsiders
+
+1. Sectoids & Grays - Tall, thin, sharp-eyed outsiders with strange minds and quiet ways.
+2. Reptilian Bruisers - Heavy-scaled fighters built for heat, dust, and brutal clashes.
+3. Chitinous Workers - Tough, shelled haulers and builders driven by duty or hive ties.
+4. Nomad Scavengers - Drifting clans living out of ships, convoys, and scrap-rings.
+5. Marsh & Bog Kin - Mud-wise folk who read tides, reeds, and sinking ground.
+6. Mountain Giants - Broad, heavy-set kin used to thin air, cold rock, and long hauls.
+
+### 6. High-Born & Survivors
+
+1. Orbital Aristocrats - Pale, well-fed elites used to clean air and polished floors.
+2. Academy Scions - Sharply drilled graduates carrying strict codes and cold pride.
+3. The Patchwork - Pieced together from spare parts and old memories that do not quite match.
+4. The Enduring - Hard to kill and slow to heal, carrying old rot and long grudges.
+5. The Last Fleet - Nomads living aboard a dying generation ship and stripping its walls.
+6. The Final Shift - The last few of a fading line still working until the end comes.
+
+
+
+===== Vibes =====
+
+### 1. Decaying Infrastructure
+
+1. Flickering Strip Lights - Buzzing at a pitch that sets teeth on edge and gives headaches.
+2. Peeling Warning Decals - Flaking paint hiding older, grimmer notices underneath.
+3. Rusted Grating - Brown stains and sharp edges catching boots and dragging gear.
+4. Sticky Controls - Old grease, synth-coffee, and sweat fused onto worn switches.
+5. Hissing Pipes - Steam and pressure leaking in uneven breaths along the ceiling.
+6. Deep Hull Scratches - Long gouges where something heavy was dragged the wrong way.
+
+### 2. Corporate & Authority Grind
+
+1. Bland Ration Tins - Dented cans with faded logos and chalky, grey contents.
+2. Cheerful Slogans - Bright posters promising safety right above a bloodstained floor.
+3. Debt Counters - Small screens ticking up owed credits with every door or breath.
+4. Patched Uniforms - Fresh badges sewn awkwardly over torn or older insignia.
+5. Locked Medkits - Clean cabinets demanding valid tags or unpaid dues before opening.
+6. Stale Recycled Air - Thin, flat atmosphere smelling faintly of dust and old sweat.
+
+### 3. Cold, Rust & Smell
+
+1. Frost on Glass - Lace ice inside viewports that refuses to melt near a weak flame.
+2. Biting Metal Cold - Bare skin sticks or aches on unheated rails and latches.
+3. Burnt Grease & Soot - Heavy smell of overheated oil, scorched wire, and old smoke.
+4. Ferment & Rot - Sharp tang of sour mash, wet wool, and stagnant bilge water.
+5. Rust-Stained Hands - Reddish dust rubbing off onto skin, clothes, and rations.
+6. Metallic Tang - Faint taste of iron and ozone in still, closed rooms.
+
+### 4. Cosmic & Void Unease
+
+1. Delayed Reflections - Mirrors and screens lagging a hair behind actual movement.
+2. Warm Dead Metal - Hull plates that feel body-warm in a room with no power.
+3. Soundless Pockets - Spots where voices flatten and footsteps make no sound.
+4. Phantom Blips - Brief dots on scopes that vanish the instant you look closer.
+5. Faceplate Smears - Faint smudges on glass like something pressed up from outside.
+6. Unnatural Stillness - No hum, no drip, no rattle for a long, heavy stretch.
+
+### 5. Whispers & Forgotten Lives
+
+1. Shaky Log Entries - Shift notes trailing off into uneven handwriting or static.
+2. Scratch Marks Inside - Gouges on hatches, lockers, or pods from the wrong side.
+3. Unsent Notes - Folded slips or messages tucked behind panels and forgotten.
+4. Three-Knock Rhythm - A faint tap or creak repeating in the same small pattern.
+5. Worn Tool Handles - Grips shaped by hands long gone or much smaller than yours.
+6. Faded Keepsakes - Old photos, tokens, or toys left behind when the crew bolted.
+
+### 6. Industrial Grotesque
+
+1. Gear Slurry - Thick grey paste of grease, metal filings, and grime in housings.
+2. Fused Gear - Melted metal and cloth stuck together from an old flash or fire.
+3. Screaming Hydraulics - Pumps and rams whining like wounded beasts under load.
+4. Bone-White Dust - Fine pale powder clogging filters and coating ledges.
+5. Slime Trails - Wet, slick tracks leading from vents into dark corners.
+6. Looming Shadows - Tall silhouettes cast by low, angled lights in narrow bays.
+
+
+
+===== Plot =====
+
+### 1. Opening Hook
+
+1. [HERO] wakes in [PLACE] with [SECRET] while [EVENT] begins.
+2. [PATRON] hires [HERO] and [ALLY] to pull [THING] out of [PLACE].
+3. [RIDE] breaks down near [PLACE], forcing [HERO] to face [FOE].
+4. [ALLY] brings [HERO] a warning about [SIDE] before [EVENT] hits.
+5. [HERO] takes a job for [MARK], only to uncover [SECRET] at [PLACE].
+6. [FOE] raids [PLACE] as [HERO] grabs [THING] and bolts for [RIDE].
+
+### 2. Early Trials
+
+1. [HERO] and [ALLY] barter [THING] with [SIDE] to keep [RIDE] running.
+2. [EVENT] traps [HERO] inside [PLACE] with [FOE] prowling nearby.
+3. [PATRON] pushes [HERO] harder, demanding [PRICE] before the job is done.
+4. [HERO] follows a clue from [MARK] into [PLACE] and finds [SECRET].
+5. [FOE] ambushes [HERO] and [ALLY] while crossing [PLACE] in [RIDE].
+6. [HERO] makes a risky deal with [SIDE] to get past [EVENT].
+
+### 3. Rising Escalation
+
+1. [ALLY] is hurt or cornered by [FOE], forcing [HERO] to pay [PRICE].
+2. [HERO] sneaks into [PLACE] to steal [THING] right under [SIDE]'s nose.
+3. [SECRET] comes to light, turning [PATRON] or [MARK] into a direct threat.
+4. [EVENT] worsens across [PLACE], cutting off [HERO]'s easiest way out.
+5. [HERO] uses [THING] and [RIDE] to break out of a trap set by [FOE].
+6. [SIDE] moves in on [PLACE], squeezing [HERO] and [ALLY] from both sides.
+
+### 4. Turning Point
+
+1. [ALLY] reveals [SECRET] or turns on [HERO] over [PRICE].
+2. [THING] proves to be far more dangerous than [HERO] or [PATRON] expected.
+3. [RIDE] is crippled or lost during [EVENT], stranding [HERO] in [PLACE].
+4. [MARK] turns out to be tied to [SIDE], flipping the whole job upside down.
+5. [FOE] corners [HERO], forcing a desperate choice involving [ALLY] and [PRICE].
+6. [EVENT] shatters [PLACE], exposing what [SIDE] was hiding all along.
+
+### 5. Climax
+
+1. [HERO] battles [FOE] aboard or beside [RIDE] as [EVENT] peaks.
+2. [HERO] and [ALLY] hold [PLACE] against [SIDE] until [RIDE] is ready.
+3. [HERO] sacrifices [THING] or [PRICE] to stop [FOE] and save [ALLY].
+4. [HERO] turns [SECRET] against [PATRON] and [SIDE] at the worst moment for them.
+5. [ALLY] buys time against [FOE] so [HERO] can escape [PLACE] with [THING].
+6. [HERO] risks everything in [PLACE] during [EVENT] to settle accounts with [MARK].
+
+### 6. Aftermath
+
+1. [HERO] and [ALLY] limpingly escape in [RIDE], carrying [PRICE] and [SECRET].
+2. [SIDE] collapses or locks down [PLACE] in the wake of [EVENT].
+3. [HERO] buries or leaves [ALLY] behind at [PLACE] and pushes on alone.
+4. [THING] slips away or draws fresh attention from [FOE] for the next run.
+5. [HERO] claims a hard-won foothold or score, haunted by [SECRET] and [EVENT].
+6. The cycle starts again as [PATRON] or [MARK] offers a grim new job.
+
+
+
+===== Space names =====
+
+The Iron Debt • The Black Lung • The Saint of Rust • The Hardship • The Coalheart • The Last Paycheck
+The Compliance Whip • The Profit Margin • The Pension Reaper • The White Noise • The Iron Fist • The Silent Judge
+The Red Star Runner • The Ghost Shift • The Wildcat • The Broken Contract • The Strike's End • The Scab
+The Hollow Crown • The Echo Chamber • The Skinner Box • The Eventide • The Ashen Bride • The Final Notice
+The Flesh Barge • The Breathstealer • The Gravity Leech • The Clockwork Spider • The Casket Skiff • The Junk-Asteroid
+Haven-9 • Terminus-7 • Red Shift • Hollow Pillar • Eventide Maw • Godscar
+
+===== Place adjectives =====
+
+Rusted • Flickering • Flooded • Frozen • Scorched • Choking
+Sealed • Sunken • Shifting • Cracked • Dark • Ash-Stained
+Greasy • Barren • Crowded • Silent • Warped • Hollow
+Bitter • Toxic • Scrap-Built • Haunted • Crumbling • Dim
+Slick • Foggy • Cold • Noisy • Broken • Drifting
+Cursed • Desperate • Heavy • Stark • Smelly • Bleak
+
+===== Villain nouns =====
+
+Enforcer • Collector • Zealot • Scavenger • Traitor • Butcher
+Overseer • Smuggler • Mutant • Stalker • Saboteur • Warden
+Brawler • Sniper • Cultist • Outcast • Deserter • Assassin
+Hauler • Fiend • Prophet • Hacker • Raider • Hound
+Inquisitor • Drifter • Clerk • Medic • Captain • Beast
+Screamer • Leech • Tinker • Reaver • Ghost • Tyrant
+

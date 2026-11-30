@@ -30,14 +30,19 @@ Generate 6 numbered stages in mission order, each with 6 standalone premises (1-
 5. Climax - Confrontation, showdown, or decisive action.
 6. Resolution - Aftermath, revelation, cost, or new hook.
 
-Rules:
-- Ground every premise in $WORLD and ADVENTURE_CONCEPT.
-- Focus on playable situations, choices, and friction rather than just enemy lists.
-- Use [SLOTS] from [HERO, ALLY, PATRON, MARK, FOE, SIDE, PLACE, THING, RIDE, SECRET, PRICE, EVENT] sparingly (0-2 per line) only where they add real hook value.
-- Keep each premise tight and evocative (roughly 1-2 short lines).
-- Use plain text only, no 2D Markdown tables, and use '-' for dashes.
+Allowed slots (use only these exact names; reuse them naturally across beats):
+- Cast & factions: [PARTY], [ALLY], [PATRON], [MARK], [FOE], [SIDE]
+- World & props: [PLACE], [THING], [RIDE]
+- Stakes & friction: [SECRET], [PRICE], [EVENT]
 
-The generator must create adventures that are interesting to play, not merely lists of enemies to defeat.
+Rules:
+- Order sections chronologically as a 6-act story arc from opening hook to climax and aftermath.
+- Centre beats on [PARTY] choices, shared pressures, and internal friction rather than lone-heroics.
+- Keep each template sharp, vivid, and grounded in $WORLD - no fluff, no waffle, no essay-length beats.
+- When earlier tables (such as Sides, Places, Foes, Things, Rides, Twists, or Events) are provided, favour concrete entries from those tables when instantiating or grounding slots.
+- Do not use 2D Markdown tables. Use plain text only.
+
+The generator must create situations, choices, and friction that are interesting to play, not merely lists of enemies to defeat.
 
 Include a broad range of possibilities:
 - Investigation and discovery.

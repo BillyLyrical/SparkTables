@@ -8,6 +8,7 @@ It has 6 themed sections (numbered 1-6), each with 6 items (numbered 1-6), for 3
 Rules:
 - Keep items lean, vivid, generic and grounded in $WORLD. No fluff, no purple prose, no backstory essays.
 - Format each item as: [Short Label] - [concise, evocative detail or hook].
+- Keep the items between 6-8 words.
 - Do not present as a 2D Markdown table. Use a flat list with section headings.
 - Use plain text only.
 
