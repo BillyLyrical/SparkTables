@@ -665,7 +665,7 @@ Tanner • Thing speaker • Toll keeper • Wool carder • Wound healer • Wo
 5. The well hums at noon
 6. A door dislikes priests
 
-===== PLOT — SIX STORY STAGES =====
+===== PLOT =====
 
 ### 1. The Omen
 1. [SKALD] sings of [COMING TROUBLE] before [GATHERING]

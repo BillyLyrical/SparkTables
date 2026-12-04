@@ -852,7 +852,7 @@ Welcome to a world of flared trousers, platform boots, safety pins, glitter, che
 5. A crowd sees different things overhead
 6. The final reel contains one extra frame
 
-===== PLOT (6×6T) =====
+===== PLOT =====
 
 ### 1. Foundation
 1. [RUNAWAY] seeks [SAFE PLACE] before [DEADLINE].

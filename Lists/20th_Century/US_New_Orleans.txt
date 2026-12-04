@@ -652,7 +652,7 @@ tabletop RPG, novels and amazing movies...mid-late 20th Century New Orleans and 
 5. Love confession
 6. Deathbed reconciliation
 
-=== PLOT TEMPLATE ===
+=== PLOT ===
 
 ### 1. SEEDING THE STORM
 1. [HERO] inherits [THING] from [FOE] at [PLACE]

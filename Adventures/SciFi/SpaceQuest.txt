@@ -1,0 +1,686 @@
+
+===== Adventure 1 : The Captive =====
+
+### 1. Foundation
+
+1. The Royal Kidnapping - [PATRON] hires [PARTY] to recover [MARK] before the Galactic Empire discovers the abduction.
+2. A Message From Prison - [PARTY] receives a desperate transmission from [MARK], supposedly imprisoned inside an abandoned space fortress.
+3. The Unwanted Wedding - [ALLY] reveals that [MARK] is being forced into marriage with [FOE] to secure a dangerous political alliance.
+4. The Monster's Bargain - [FOE] has taken [MARK] to its lair and demands an extraordinary [THING] in exchange for their release.
+5. The False Rescue - [PARTY] discovers that [MARK] may have arranged their own kidnapping to escape an even worse fate.
+6. The Missing Hero - [PATRON] promises a fabulous reward if [PARTY] can find [MARK], the legendary hero who vanished while investigating [PLACE].
+
+### 2. Obstacle
+
+1. The Impregnable Fortress - [MARK] is held inside [PLACE], protected by automated defences, laser turrets and an impenetrable force field.
+2. The Dragon's Prisoner - [FOE] guards [MARK] inside a treasure-filled cavern, but the monster may be willing to negotiate.
+3. The Wizard's Wards - [FOE] has hidden [MARK] behind layers of magical illusions, curses and enchanted guardians.
+4. The Corporate Security Detail - [SIDE] controls every entrance to [PLACE], and [PARTY] must find a way past its heavily armed security forces.
+5. The Impossible Journey - Reaching [MARK] requires [PARTY] to cross a lethal wasteland, navigate a monster-haunted nebula or survive an unstable teleportation route.
+6. The Loyal Captors - [MARK] is surrounded by guards who genuinely believe they are protecting them from a terrible danger.
+
+### 3. Complication
+
+1. The Willing Prisoner - [MARK] refuses to leave [PLACE], claiming that their escape would unleash something far worse.
+2. The Rival Rescuers - [SIDE] arrives with its own rescue plan, and [PARTY] must decide whether to cooperate, compete or sabotage them.
+3. The Wrong Royal - [PARTY] discovers that [MARK] is an impostor, a clone or a shapeshifter, but the real captive is still missing.
+4. The Price of Freedom - [FOE] offers to release [MARK] if [PARTY] delivers [THING], betrays [ALLY] or abandons another prisoner.
+5. The Secret Romance - [MARK] and [FOE] are lovers, and the kidnapping may be an elaborate attempt to escape an arranged marriage.
+6. The Prisoner Knows Too Much - [MARK] possesses [SECRET] that could destroy [SIDE], making their rescue a threat to powerful interests.
+
+### 4. Reversal
+
+1. The Captive Escapes - [MARK] breaks free without [PARTY], but now both rescuers and captors are hunting them through [PLACE].
+2. The Trap Springs - [FOE] has deliberately allowed [PARTY] to enter [PLACE], intending to capture the entire party.
+3. The Prison Changes Hands - [SIDE] attacks [PLACE], seizes control and threatens to execute every prisoner before [PARTY] can act.
+4. The Monster Awakens - A sleeping horror beneath [PLACE] awakens, and the captors, prisoners and rescuers must face a common enemy.
+5. The Royal Betrayal - [ALLY] reveals that [PATRON] never intended to free [MARK], but needs them delivered for a secret political purpose.
+6. The Wedding Begins - [EVENT] is already underway, and [MARK] will be bound to [FOE] unless [PARTY] acts before the ceremony is complete.
+
+### 5. Climax
+
+1. Assault the Impossible - [PARTY] launches a desperate attack on [PLACE], choosing between a direct assault, sabotage or a cunning diversion.
+2. The Monster's Challenge - [FOE] demands that [PARTY] face it in single combat, a contest of riddles or a suitably ridiculous test of courage.
+3. Crash the Wedding - [PARTY] interrupts [EVENT] before [MARK] is bound to [FOE], with guests, guards and rival factions caught in the chaos.
+4. The Great Escape - [PARTY] must get [MARK] aboard [RIDE] while [PLACE] collapses, explodes or falls under enemy attack.
+5. The Impossible Choice - [PARTY] can save [MARK] or prevent [EVENT], but apparently cannot do both.
+6. The Final Bargain - [FOE] offers [MARK] their freedom in exchange for [THING], leaving [PARTY] to decide whether to accept, cheat or fight.
+
+### 6. Resolution
+
+1. The Happy Ending - [MARK] is reunited with [ALLY], but the rescue has created an unexpected political scandal.
+2. The Unwanted Marriage - [MARK] is free, but [PATRON] insists the arranged marriage must still go ahead for the sake of peace.
+3. The Monster's Revenge - [FOE] survives the encounter and swears vengeance, escaping with [THING] or a member of [SIDE].
+4. The Wrong Person Saved - [PARTY] discovers that rescuing [MARK] has freed something ancient, dangerous and decidedly ungrateful.
+5. The Price of Freedom - [MARK] is safe, but [PARTY] must live with the consequences of the bargain, betrayal or sacrifice that made it possible.
+6. A New Adventure - [MARK] reveals [SECRET], pointing [PARTY] towards another captive, a lost kingdom or an even more extraordinary danger.
+
+
+===== Adventure 2 : The Prize =====
+
+### 1. Foundation
+
+1. The Lost Treasure - [PATRON] hires [PARTY] to find a legendary fortune hidden somewhere in [PLACE], using an ancient map marked with impossible coordinates.
+2. The Alien Artefact - [ALLY] discovers that [THING] is actually a map, key or navigation device pointing towards a lost alien civilisation.
+3. The Race Begins - [PARTY] learns that [SIDE] has discovered the location of a fabulous treasure and is already mounting an expedition.
+4. The Dying Explorer - A badly wounded stranger gives [PARTY] the location of [PLACE] and warns them that [FOE] must never find what lies there.
+5. The Impossible Auction - [PATRON] offers a fortune for [THING], but rival bidders include pirates, corporate agents and a mysterious masked stranger.
+6. The Treasure Hunter's Secret - [ALLY] reveals that they have been searching for [PLACE] for years, but conceals why they are so desperate to get there.
+
+### 2. Obstacle
+
+1. The Uncharted World - [PARTY] must reach [PLACE], a forgotten planet hidden behind a lethal asteroid field, unstable wormhole or permanent cosmic storm.
+2. The Ancient Defences - [THING] lies inside a ruined alien complex protected by automated guardians, shifting corridors and lethal security systems.
+3. The Pirate Blockade - [FOE] controls the only safe approach to [PLACE], demanding tribute or a share of the treasure.
+4. The Living Jungle - The route to [PLACE] crosses an alien wilderness filled with enormous predators, carnivorous plants and things that imitate human voices.
+5. The Forgotten Language - The entrance to [PLACE] is sealed by an ancient puzzle, and [PARTY] must decipher its strange symbols before [SIDE] arrives.
+6. The Rival Expedition - [PARTY] encounters another team of explorers, who offer friendship and cooperation while quietly preparing to steal the prize.
+
+### 3. Complication
+
+1. The Map Is Wrong - [PARTY] discovers that the map to [PLACE] is deliberately misleading, and the real route requires [SECRET].
+2. The Treasure Is Alive - [THING] is a sentient alien intelligence that can communicate, manipulate minds or choose its own owner.
+3. The Betrayal - [ALLY] has secretly promised [FOE] a share of the treasure, and now wants [PARTY] to honour the arrangement.
+4. The Other Treasure - [PARTY] discovers something far more valuable than [THING], but taking it would destroy [PLACE] or awaken its ancient guardians.
+5. The Unwelcome Heirs - [SIDE] claims that the treasure belongs to them by ancestral right, and threatens war if [PARTY] takes it.
+6. The Terrible Price - The treasure can only be claimed by sacrificing [THING], surrendering a memory or accepting a dangerous alien bargain.
+
+### 4. Reversal
+
+1. The Treasure Is a Weapon - [PARTY] discovers that [THING] is an ancient superweapon, and [FOE] intends to use it against an entire civilisation.
+2. The Rival Gets There First - [SIDE] reaches [PLACE] ahead of [PARTY], but their attempt to claim the treasure has triggered the ancient defences.
+3. The Planet Is Dying - [EVENT] begins as the world around [PARTY] destabilises, giving the expedition only a short time to escape.
+4. The False Treasure - [THING] is a decoy, a trap or a test, and the real prize lies somewhere even more dangerous.
+5. The Treasure's Guardian - [FOE] is not protecting the treasure for personal gain, but preventing something imprisoned there from escaping.
+6. The Expedition Splits - A dispute over [THING] divides [PARTY], while [SIDE] closes in and the route back to [RIDE] becomes increasingly dangerous.
+
+### 5. Climax
+
+1. The Last Vault - [PARTY] must overcome the final defences of [PLACE] while [FOE] attempts to seize [THING] for themselves.
+2. The Great Treasure Race - [PARTY] and [SIDE] race through collapsing ruins, hostile terrain or a failing megastructure to reach the prize first.
+3. The Guardian's Challenge - [FOE] offers [PARTY] a choice: prove themselves worthy of [THING], or leave [PLACE] forever.
+4. The Heist Within the Heist - [PARTY] must steal [THING] from the rival expedition's heavily guarded camp before their ship can escape.
+5. The Terrible Revelation - [PARTY] discovers that claiming [THING] will trigger [EVENT], forcing them to choose between fortune and the fate of an entire world.
+6. The Final Betrayal - [ALLY] attempts to take [THING] for themselves, leaving [PARTY] to decide whether to bargain, fight or let them go.
+
+### 6. Resolution
+
+1. Rich Beyond Dreams - [PARTY] escapes with [THING], but must decide how to divide the fortune and who can be trusted with it.
+2. The Treasure Is Returned - [PARTY] gives [THING] back to [SIDE], earning an unlikely alliance and perhaps a powerful new enemy.
+3. The Wrong Hands - [FOE] escapes with [THING], leaving [PARTY] with the knowledge that the real adventure has only just begun.
+4. The Price Was Too High - [PARTY] secures the treasure, but [PLACE] is destroyed, [ALLY] is lost or an ancient civilisation pays the price.
+5. The Treasure Chooses - [THING] bonds with one member of [PARTY], transforming them and revealing a purpose nobody expected.
+6. Beyond the Known Stars - [THING] reveals the location of another lost treasure, a forgotten empire or a mysterious signal from beyond the edge of known space.
+
+
+
+===== Adventure 3 : The Hunt =====
+
+### 1. Foundation
+
+1. The Bounty - [PATRON] offers [PARTY] a fabulous reward for bringing back the head of [FOE], a monster terrorising [PLACE].
+2. The Vanishing Colony - [ALLY] begs [PARTY] to investigate a remote settlement where people are disappearing and something enormous stalks the night.
+3. The Monster's Trail - [PARTY] discovers strange spoor, wrecked vehicles and mutilated machinery leading towards the creature's hidden lair.
+4. The Last Transmission - A desperate distress call reports that [FOE] has attacked [PLACE], and the survivors have barricaded themselves inside the spaceport.
+5. The Rival Hunters - [SIDE] has already claimed the bounty, but their expedition has vanished. [PATRON] wants [PARTY] to find out what happened.
+6. The Impossible Specimen - [PATRON] wants [FOE] captured alive, offering an enormous reward for a creature that has already destroyed several hunting parties.
+
+### 2. Obstacle
+
+1. The Killing Ground - [PARTY] must cross the creature's hunting territory, where abandoned vehicles, enormous footprints and half-eaten predators mark its passage.
+2. The Invisible Predator - [FOE] is camouflaged, burrows underground or moves through another dimension, making conventional tracking almost useless.
+3. The Monster's Lair - [PARTY] discovers [PLACE], a nest filled with bones, stolen equipment and strange organic structures.
+4. The Dangerous Bait - [PARTY] must use [THING] to lure [FOE] into the open, risking the lives of everyone nearby.
+5. The Alien Wilderness - The hunt leads through a hostile environment of poisonous vegetation, unstable terrain and other creatures attracted by the scent of blood.
+6. The Other Hunters - [SIDE] has established a heavily armed hunting camp and refuses to let [PARTY] interfere with its operation.
+
+### 3. Complication
+
+1. The Wrong Monster - [PARTY] discovers that the creature they have been tracking is not responsible for the attacks; something much larger is hunting it.
+2. The Monster's Young - [FOE] is protecting its nest, and destroying it would mean killing a whole brood of vulnerable creatures.
+3. The Talking Beast - [FOE] demonstrates intelligence, communicates with [PARTY] or reveals that it has been deliberately driven mad.
+4. The Monster's Victims - [PARTY] discovers that [SIDE] has been feeding prisoners, workers or colonists to [FOE] for some sinister purpose.
+5. The Valuable Monster - [PATRON] wants [FOE] captured for experimentation, while [ALLY] insists the creature must be killed before more people die.
+6. The Hunter Becomes Prey - [FOE] recognises [PARTY] as a threat and begins stalking them, turning the expedition into a desperate fight for survival.
+
+### 4. Reversal
+
+1. The Monster Attacks - [FOE] launches a surprise assault on [PLACE], forcing [PARTY] to defend civilians instead of pursuing the hunt.
+2. The Bigger Beast - [PARTY] discovers that [FOE] is merely the juvenile, servant or hunting animal of something vastly more dangerous.
+3. The False Bounty - [PATRON] knew the truth about [FOE] all along and sent [PARTY] to eliminate witnesses, conceal an experiment or retrieve [THING].
+4. The Poisoned Planet - [EVENT] reveals that the creature's behaviour is linked to a spreading infection, environmental disaster or alien signal.
+5. The Hunter's Betrayal - [ALLY] joins forces with [SIDE], intending to claim the bounty and leave [PARTY] as bait.
+6. The Monster's Revenge - [FOE] destroys [RIDE] or traps [PARTY] inside [PLACE], leaving them stranded in its territory.
+
+### 5. Climax
+
+1. The Baited Trap - [PARTY] uses [THING] to lure [FOE] into a prepared ambush, but the creature is cleverer and stronger than expected.
+2. The Running Battle - [PARTY] pursues [FOE] across a collapsing spaceport, a speeding train or the hull of a damaged starship.
+3. The Last Stand - [FOE] attacks [PLACE], and [PARTY] must hold the line until civilians can escape.
+4. The Duel in the Lair - [PARTY] confronts [FOE] in its nest, where the creature has every advantage and the surroundings are lethal.
+5. The Bigger Monster - [PARTY] must decide whether to kill [FOE], protect it from the true predator or turn the two creatures against each other.
+6. The Head of the Beast - [PARTY] finally brings down [FOE], but must retrieve the trophy before [EVENT] destroys the battlefield or attracts another predator.
+
+### 6. Resolution
+
+1. The Bounty Paid - [PARTY] delivers the monster's head to [PATRON], collects the reward and becomes celebrated heroes of [PLACE].
+2. The Monster Lives - [PARTY] allows [FOE] to escape or relocates it to safety, earning the gratitude of [ALLY] and the fury of [PATRON].
+3. The Wrong Trophy - [PARTY] returns with the head of [FOE], only to discover that the creature is still alive and hunting them.
+4. The Monster's Legacy - [FOE] is dead, but its offspring, spores or eggs remain, threatening a new outbreak across [PLACE].
+5. The Real Monster - [PARTY] exposes [SIDE] as the true cause of the disaster, turning the bounty hunters into enemies of a powerful organisation.
+6. The Greatest Hunt - [PARTY] discovers that [FOE] was fleeing from something far worse, and the next hunt will take them beyond the edge of known space.
+
+
+===== Adventure 4 : The Overlord =====
+
+### 1. Foundation
+
+1. The Rebel's Plea - [PATRON] recruits [PARTY] to overthrow [FOE], the tyrant ruling [PLACE] with an iron fist.
+2. The Death Ray - [ALLY] discovers that [FOE] is constructing [THING], a superweapon capable of destroying entire planets.
+3. The Missing Heir - [PARTY] is hired to find [MARK], the rightful ruler of an occupied world and the symbol of a growing rebellion.
+4. The Secret Prisoner - [PATRON] reveals that [FOE] is holding [MARK] inside an impregnable fortress, and their testimony could bring down the regime.
+5. The Imperial Defector - A former officer of [SIDE] offers [PARTY] secret plans of [PLACE] in exchange for protection from the tyrant's assassins.
+6. The People's Revolt - [EVENT] erupts across [PLACE], and [PARTY] must help the rebellion survive long enough to challenge [FOE].
+
+### 2. Obstacle
+
+1. The Fortress of Doom - [FOE] rules from [PLACE], a vast stronghold protected by force fields, automated weapons and legions of loyal soldiers.
+2. The Imperial Patrols - [SIDE] controls every landing pad, spaceport and transport route, forcing [PARTY] to find a way into occupied territory.
+3. The Loyal Lieutenant - [FOE]'s most trusted commander guards the entrance to [PLACE] and knows every trick used by the resistance.
+4. The Secret Police - [PARTY] must evade informants, surveillance machines and undercover agents while trying to contact [ALLY].
+5. The Rebel Hideout - [SIDE] offers shelter and assistance, but its base is compromised and the tyrant's forces are closing in.
+6. The Death Ray Shield - [THING] is protected by an energy barrier powered by several distant installations, each guarded by a different imperial force.
+
+### 3. Complication
+
+1. The Divided Rebellion - [SIDE] is split between revolutionaries who want freedom and extremists who intend to replace [FOE] with another tyrant.
+2. The Emperor's Offer - [FOE] offers [PARTY] wealth, power and a place in the new order if they betray [ALLY].
+3. The Reluctant Heir - [MARK] refuses to claim the throne, believing that restoring the old monarchy would simply create another tyranny.
+4. The Secret Police Informant - [ALLY] is exposed as a double agent, but their information may be the only way to reach [PLACE].
+5. The Imperial Secret - [PARTY] discovers [SECRET], a truth about [FOE] that could destroy the regime without firing a shot.
+6. The Innocent Hostages - [FOE] threatens to execute prisoners and destroy [PLACE] unless [PARTY] surrenders or abandons the rebellion.
+
+### 4. Reversal
+
+1. The Coup - [SIDE] launches its own coup, capturing key installations and threatening to plunge [PLACE] into civil war before [PARTY] can act.
+2. The Death Ray Fires - [FOE] demonstrates [THING] by destroying an entire settlement, leaving [PARTY] with little time to stop the next attack.
+3. The Fortress Sealed - [FOE] discovers the infiltration and locks down [PLACE], trapping [PARTY] inside with imperial troops closing in.
+4. The Rebel Betrayal - [ALLY] seizes control of the resistance and makes a secret deal with [FOE], leaving [PARTY] hunted by both sides.
+5. The Emperor's Secret - [PARTY] discovers that [FOE] is only the public face of a hidden power controlling the empire from behind the throne.
+6. The People Rise - [EVENT] spreads beyond anyone's control, and the rebellion becomes a revolution that threatens to destroy the very world [PARTY] came to liberate.
+
+### 5. Climax
+
+1. Assault on the Fortress - [PARTY] leads a desperate attack on [PLACE], coordinating rebel fighters, stolen vehicles and a daring strike against the command centre.
+2. Sabotage the Death Ray - [PARTY] must reach [THING] and destroy its power source before [FOE] can fire again.
+3. The Throne Room - [PARTY] confronts [FOE] in the heart of the imperial palace, where the tyrant offers one final bargain.
+4. The Final Broadcast - [PARTY] seizes the imperial communications network and reveals [SECRET] to the entire empire, risking immediate execution.
+5. The Battle for the Capital - [PARTY] must choose which critical installation to defend as [SIDE] attacks and [FOE] unleashes the full force of the imperial military.
+6. The Tyrant's Last Stand - [FOE] activates [THING], threatens to destroy [PLACE] and forces [PARTY] to choose between capturing the tyrant and saving millions of lives.
+
+### 6. Resolution
+
+1. Freedom at Last - [FOE] is defeated, [SIDE] celebrates victory and the people of [PLACE] begin the difficult work of governing themselves.
+2. The New Emperor - [MARK] takes the throne, but [PARTY] must decide whether the restored ruler can be trusted with absolute power.
+3. The Revolution Betrayed - [SIDE] takes control after the tyrant's fall, revealing that the new rulers may be just as ruthless as the old ones.
+4. The Empire Fragments - [FOE] is dead or missing, but rival warlords seize imperial territories and the galaxy descends into chaos.
+5. The Weapon Survives - [THING] is disabled but not destroyed, and [PARTY] discovers that someone has secretly removed its most dangerous component.
+6. The Hidden Master - [FOE] was merely a servant of a greater power, and the fall of the empire has awakened something that was waiting in the darkness.
+
+
+
+===== Adventure 5 : The Unknown =====
+
+### 1. Foundation
+
+1. The Uncharted Planet - [PATRON] sends [PARTY] to investigate [PLACE], a newly discovered world missing from every known star chart.
+2. The Lost Civilisation - [ALLY] discovers an ancient transmission originating from [PLACE], apparently sent by a civilisation that vanished thousands of years ago.
+3. The Missing Expedition - [PARTY] is hired to locate [MARK], an exploration team that disappeared after reporting extraordinary discoveries on an unknown planet.
+4. The Impossible Signal - A mysterious beacon broadcasts [SECRET] from beneath the surface of an apparently lifeless world.
+5. The Unusual Inhabitants - [PARTY] encounters [SIDE], a strange civilisation whose customs, technology and understanding of the universe defy expectations.
+6. The Treasure of the Ancients - [PATRON] wants [THING] recovered from a ruined alien city, before a rival expedition can claim it.
+
+### 2. Obstacle
+
+1. The Living Landscape - [PARTY] must cross a wilderness where plants move, rivers change direction and the terrain appears to be alive.
+2. The Hostile Atmosphere - The planet's atmosphere, gravity or weather makes exploration dangerous, requiring [PARTY] to improvise ways to survive.
+3. The Ancient Guardians - [PLACE] is protected by mechanical sentinels that still obey the commands of a civilisation long extinct.
+4. The Territorial Natives - [SIDE] considers [PLACE] sacred territory and regards the arrival of [PARTY] as an invasion.
+5. The Impossible Terrain - [PARTY] must reach [PLACE] across floating mountains, bottomless ravines, poisonous oceans or unstable crystal deserts.
+6. The Predators Beyond the Horizon - Enormous alien creatures stalk the expedition, forcing [PARTY] to abandon [RIDE] and seek shelter.
+
+### 3. Complication
+
+1. The Living Ancients - [PARTY] discovers that the supposedly extinct civilisation is still alive, but its inhabitants have become something profoundly strange.
+2. The Friendly Aliens - [SIDE] welcomes [PARTY] with extraordinary hospitality, but their idea of friendship involves an unsettling ritual or obligation.
+3. The Forbidden Discovery - [THING] reveals that the planet is not a natural world at all, but an artificial construction of unimaginable scale.
+4. The Unwelcome Colonists - [PARTY] discovers that [SIDE] has already claimed [PLACE], and their presence threatens a fragile peace with the native inhabitants.
+5. The Planet's Secret - [ALLY] uncovers [SECRET], suggesting that the world is hiding something beneath its surface that should never be disturbed.
+6. The Strange Transformation - Exposure to [PLACE] begins changing members of [PARTY], granting extraordinary abilities but threatening their identities.
+
+### 4. Reversal
+
+1. The World Awakens - [EVENT] begins as the planet's ancient systems activate, transforming the landscape and threatening everyone on its surface.
+2. The Expedition Betrayed - [ALLY] reveals that [PATRON] never intended to conduct scientific exploration, but sent [PARTY] to retrieve [THING] for sinister purposes.
+3. The Lost City Moves - [PLACE] proves to be a gigantic mobile structure, disappearing beneath the ground or rising into the atmosphere.
+4. The Natives Were Right - [SIDE] warns [PARTY] that [FOE] is awakening, and the strange inhabitants have been guarding the planet against it for generations.
+5. The Ship Is Gone - [PARTY] returns to the landing site to discover that [RIDE] has vanished, leaving them stranded on the alien world.
+6. The Other Expedition - [SIDE] arrives with overwhelming force, claiming the planet and demanding that [PARTY] surrender their discoveries.
+
+### 5. Climax
+
+1. Into the Ancient Machine - [PARTY] enters [PLACE] to shut down, repair or understand a vast alien mechanism before [EVENT] becomes irreversible.
+2. The Last Guardians - [PARTY] must confront [FOE] inside the ruins, while the ancient defences collapse around them.
+3. The Great Escape - [PARTY] races across the alien landscape towards [RIDE] as the planet erupts, floods or begins to disintegrate.
+4. The First Contact - [PARTY] must negotiate with [SIDE] and prevent a misunderstanding from becoming an interplanetary war.
+5. The Terrible Choice - [PARTY] discovers that saving [PLACE] requires destroying [THING], sacrificing [ALLY] or abandoning the expedition's original mission.
+6. Beyond the Horizon - [PARTY] confronts [FOE] at the source of [SECRET], discovering that the entire planet is merely the outer shell of something extraordinary.
+
+### 6. Resolution
+
+1. The Greatest Discovery - [PARTY] returns with [THING], bringing news of an extraordinary civilisation and changing everything known about the galaxy.
+2. The New Neighbours - [PARTY] establishes peaceful contact with [SIDE], opening the way for future exploration, trade or friendship.
+3. The Lost World Protected - [PARTY] conceals the location of [PLACE], ensuring that its inhabitants and secrets remain safe from exploitation.
+4. Stranded in Paradise - [PARTY] loses [RIDE] but discovers an extraordinary world worth exploring, settling or perhaps escaping.
+5. The Ancient Warning - [PARTY] escapes with [SECRET], a warning that another world, civilisation or cosmic power is approaching.
+6. The Planet Was Watching - [PARTY] leaves [PLACE], unaware that something has followed them aboard [RIDE], or that the planet itself has begun to awaken.
+
+
+===== Adventure 6 : The Haunted =====
+
+### 1. Foundation
+
+1. The Ghost Ship - [PARTY] intercepts a distress signal from [RIDE], a missing starship whose crew vanished decades ago. Its lights are on, and someone is answering the radio.
+2. The Dead Station - [PATRON] hires [PARTY] to investigate [PLACE], an abandoned orbital station that has suddenly begun transmitting encrypted messages.
+3. The Cursed Planet - [ALLY] reports that an entire colony on [PLACE] has fallen silent, but strange lights can still be seen moving through its settlements.
+4. The Impossible Passenger - [PARTY] discovers [MARK] aboard [RIDE], claiming to be the sole survivor of a disaster that has not happened yet.
+5. The Forbidden Signal - A mysterious transmission repeats [SECRET] in the voices of people who died centuries ago, drawing [PARTY] towards an uncharted world.
+6. The Last Recording - [PARTY] recovers [THING], a recording from a vanished expedition describing something terrible that happened at [PLACE].
+
+### 2. Obstacle
+
+1. The Sealed Airlock - [PLACE] is locked down from the inside, and every attempt to open it triggers an automated warning that nobody should enter.
+2. The Empty Corridors - [PARTY] explores a deserted station where machinery operates normally, meals are still warm and footsteps follow just out of sight.
+3. The Dead Crew - The bodies of the former inhabitants of [PLACE] have disappeared, but their voices continue to speak over the intercom.
+4. The Impossible Geometry - Corridors change direction, doors open into impossible spaces and familiar rooms lead somewhere entirely different.
+5. The Unwelcome Welcome - An automated intelligence invites [PARTY] aboard [RIDE], behaving as though its missing crew are still alive.
+6. The Haunted Landscape - [PARTY] must cross a desolate wilderness where strange apparitions appear at night and travellers vanish without leaving tracks.
+
+### 3. Complication
+
+1. The Familiar Ghost - [MARK] appears to [PARTY] as an apparition, warning them about [FOE] and begging them not to leave.
+2. The Repeating Disaster - [EVENT] occurs at regular intervals, forcing [PARTY] to witness the same catastrophe from the perspective of its victims.
+3. The Living Dead - The former inhabitants of [PLACE] are not ghosts, but something that has changed them beyond recognition.
+4. The Wrong Timeline - [PARTY] discovers that [PLACE] exists at several different moments in time, and the dead may still be alive somewhere within it.
+5. The Hidden Experiment - [ALLY] discovers [SECRET], revealing that the disaster was deliberately engineered by [SIDE].
+6. The Unfinished Business - The haunting is connected to [THING], and the spirits will not rest until [PARTY] resolves an ancient betrayal, broken promise or terrible injustice.
+
+### 4. Reversal
+
+1. The Haunting Spreads - [EVENT] begins aboard [RIDE], and [PARTY] realises they may have brought the supernatural presence home with them.
+2. The Station Is Alive - [PLACE] is revealed to be a living organism, an enormous alien intelligence or a machine that has developed a mind of its own.
+3. The Survivor Is the Monster - [MARK] is responsible for the deaths at [PLACE], and has been manipulating [PARTY] into completing its terrible work.
+4. The Dead Return - The vanished crew suddenly reappear, insisting that [PARTY] are the intruders and demanding that they leave.
+5. The Signal Was a Warning - [PARTY] discovers that [SECRET] was transmitted to keep something imprisoned, and investigating it has begun to release [FOE].
+6. The First Disaster - [PARTY] discovers that the catastrophe which destroyed [PLACE] is about to happen again, with them caught at the centre of it.
+
+### 5. Climax
+
+1. The Final Transmission - [PARTY] must reach the communications centre and broadcast [SECRET] before [EVENT] consumes everyone aboard [PLACE].
+2. The Exorcism - [PARTY] confronts [FOE] and must use [THING] to banish, destroy or imprison the supernatural presence.
+3. The Escape from the Dead - [PARTY] races towards [RIDE] while the dead crew pursue them through collapsing corridors and failing life-support systems.
+4. The Last Survivors - [PARTY] must decide whether to rescue [MARK] and the remaining inhabitants or destroy [PLACE] to prevent the haunting from spreading.
+5. The Terrible Revelation - [PARTY] discovers that [FOE] is not the source of the haunting, but the only thing preventing something much worse from escaping.
+6. The Loop Must End - [PARTY] must recreate, interrupt or deliberately alter [EVENT], breaking the cycle that has trapped the inhabitants of [PLACE].
+
+### 6. Resolution
+
+1. The Silence Returns - [FOE] is defeated, the haunting ends and [PLACE] becomes silent once more, but [THING] continues to emit a faint signal.
+2. The Dead Are Released - [PARTY] resolves the tragedy, allowing the spirits of the former inhabitants to finally move on.
+3. The Thing Comes Home - [PARTY] escapes with [THING], only to discover that the presence aboard [RIDE] has followed them.
+4. The Unfinished Mystery - [PARTY] survives and escapes, but [SECRET] reveals that the haunting was only one part of a much larger mystery.
+5. The Wrong Thing Destroyed - [PLACE] is destroyed, but the haunting continues elsewhere, suggesting that the real source was never there.
+6. The Invitation - [PARTY] receives another transmission from [PLACE], apparently sent by [ALLY] long after everyone believed them dead.
+
+
+===== Adventure 7 : The Great Heist =====
+
+### 1. Foundation
+
+1. The Impossible Job - [PATRON] offers [PARTY] a fortune to steal [THING] from [PLACE], supposedly the most secure vault in the galaxy.
+2. The Emperor's Crown Jewels - [ALLY] reveals that [THING] will be displayed during [EVENT], providing a once-in-a-lifetime opportunity to rob the imperial treasury.
+3. The Casino Job - [PARTY] is recruited to steal [THING] from a glamorous galactic casino, where fortunes change hands and nobody is quite what they seem.
+4. The Corporate Secret - [PATRON] wants [SECRET] stolen from a corporate megastructure before [SIDE] can bury the evidence.
+5. The Stolen Starship - [PARTY] must steal [RIDE], a fabulous experimental vessel currently guarded inside an orbital military installation.
+6. The Personal Score - [ALLY] asks [PARTY] to steal [THING] from [FOE], an old enemy who once cheated, betrayed or humiliated them.
+
+### 2. Obstacle
+
+1. The Perfect Security System - [PLACE] is protected by biometric locks, surveillance drones, armed robots and an artificial intelligence that monitors every movement.
+2. The Impossible Vault - [THING] is hidden behind layers of force fields, magical wards and elaborate mechanical traps.
+3. The Masked Ball - [PARTY] must infiltrate [EVENT] disguised as wealthy aristocrats, corporate executives or visiting space royalty.
+4. The Security Chief - [FOE] is a brilliant investigator who knows every trick in the criminal handbook and suspects a robbery is being planned.
+5. The Hostile Architecture - [PLACE] is a vast megastructure with shifting corridors, automated defences and security doors that can seal entire sections instantly.
+6. The Rival Crew - [SIDE] is planning to steal the same [THING], and its members have already infiltrated the security team.
+
+### 3. Complication
+
+1. The Inside Job - [ALLY] is secretly working for [SIDE], and has deliberately supplied [PARTY] with misleading information about [PLACE].
+2. The Unexpected Guest - [MARK] arrives during the operation, forcing [PARTY] to improvise before their carefully prepared disguises are exposed.
+3. The Wrong Package - [PARTY] discovers that [THING] has already been moved, replaced by a decoy or hidden somewhere entirely unexpected.
+4. The Sentient Treasure - [THING] is an intelligent artefact that refuses to be stolen, communicates with [PARTY] or attempts to escape.
+5. The Unwanted Witness - [PARTY] encounters [MARK], who knows their identities and demands to be included in the operation.
+6. The Double-Cross - [PATRON] intends to betray [PARTY] after the theft, while [FOE] has been secretly offered a reward for their capture.
+
+### 4. Reversal
+
+1. The Alarm Goes Off - [EVENT] begins as the security system detects the intrusion, sealing [PLACE] and activating its full defences.
+2. The Real Prize - [PARTY] discovers that [THING] is merely a distraction, while the true objective is [SECRET], hidden somewhere inside [PLACE].
+3. The Vault Is a Trap - [FOE] has deliberately allowed [PARTY] to enter, intending to capture the entire crew and make an example of them.
+4. The Rival Crew Strikes - [SIDE] steals [THING] first, leaving [PARTY] to decide whether to pursue them or complete the original mission.
+5. The Heist Becomes a Hostage Crisis - [MARK] is trapped inside [PLACE], and [FOE] threatens to execute them unless [PARTY] surrenders.
+6. The Treasure Is Dangerous - [THING] activates unexpectedly, causing [EVENT] and threatening to destroy the vault, the building or everyone nearby.
+
+### 5. Climax
+
+1. The Great Escape - [PARTY] races towards [RIDE] with [THING] while security forces, rival thieves and automated defences close in.
+2. The Casino Showdown - [PARTY] must escape across a glittering casino floor during [EVENT], pursued by armed guards and furious gamblers.
+3. The Vault Breaker - [PARTY] must defeat the final defences of [PLACE] while [FOE] personally intervenes to protect [THING].
+4. The Rooftop Getaway - [PARTY] escapes across the exterior of a towering megastructure, leaping between flying vehicles while carrying the stolen prize.
+5. The Perfect Disguise - [PARTY] must bluff their way through a final inspection by [FOE], pretending to be legitimate owners of [THING].
+6. The Double-Crossing Finale - [ALLY] attempts to take [THING] for themselves, forcing [PARTY] into a final confrontation while [PLACE] falls into chaos.
+
+### 6. Resolution
+
+1. The Perfect Crime - [PARTY] escapes with [THING], collects the reward and becomes legendary thieves throughout the galaxy.
+2. The Wrong Client - [PARTY] discovers that [PATRON] intends to use [THING] for something terrible, and must decide whether to return it, destroy it or disappear.
+3. The Infamous Outlaws - [PARTY] escapes with the prize, but [FOE] places an enormous bounty on their heads.
+4. The Treasure's Secret - [THING] reveals [SECRET], making the stolen prize far more valuable and dangerous than anyone imagined.
+5. The Honour Among Thieves - [PARTY] divides the spoils, settles old debts and discovers that [ALLY] has quietly kept the most valuable part.
+6. One Last Job - [PARTY] receives an invitation from [PATRON] for another impossible heist, targeting something even more heavily guarded than [THING].
+
+
+===== Adventure 8 : The Race =====
+
+### 1. Foundation
+
+1. The Galactic Grand Prix - [PATRON] enters [PARTY] in [EVENT], a spectacular interstellar race with a fabulous prize and some very dangerous competitors.
+2. The Race for the Relic - [PARTY] must reach [PLACE] and recover [THING] before [SIDE], whose expedition has a substantial head start.
+3. The Royal Challenge - [MARK] announces a competition to win their hand, inherit a kingdom or claim the title of champion of [PLACE].
+4. The Impossible Delivery - [PATRON] hires [PARTY] to transport [THING] across hostile space, promising a fortune if they arrive before [FOE].
+5. The Missing Champion - [ALLY], a legendary racer, has disappeared shortly before [EVENT], and [PARTY] must discover what happened and take their place.
+6. The Last Hope - [PLACE] can only be saved if [PARTY] wins [EVENT], a dangerous competition against the finest pilots, racers and daredevils in the galaxy.
+
+### 2. Obstacle
+
+1. The Asteroid Slalom - [PARTY] must navigate [RIDE] through a dense asteroid field while rival racers attempt dangerous overtaking manoeuvres.
+2. The Death Planet Rally - The route crosses a hostile world of volcanoes, poisonous jungles, bottomless ravines and enormous hungry creatures.
+3. The Warp Gate Gauntlet - [PARTY] must pass through a series of unstable teleporters and wormholes, where a wrong turn could send them into another galaxy.
+4. The Corporate Racing Team - [SIDE] fields an expensive fleet of experimental vehicles, professional pilots and suspiciously well-informed mechanics.
+5. The Sabotaged Engine - [RIDE] suffers a mysterious mechanical failure, forcing [PARTY] to find replacement parts while the competition races ahead.
+6. The Impossible Checkpoint - [PARTY] must reach [PLACE], where a bizarre local custom, dangerous guardian or ridiculous bureaucratic regulation threatens to disqualify them.
+
+### 3. Complication
+
+1. The Cheating Champion - [FOE] is secretly using illegal enhancements, forbidden magic or a hidden navigation system to guarantee victory.
+2. The Wrong Passenger - [MARK] stows away aboard [RIDE], bringing a personal crisis and attracting the attention of several rival factions.
+3. The Secret Route - [ALLY] knows a shortcut through [PLACE], but refuses to reveal what happened to the last people who attempted it.
+4. The Rival's Plea - A competitor from [SIDE] asks [PARTY] for help after discovering that [FOE] intends to sabotage the entire race.
+5. The Unusual Prize - [THING] is not merely a trophy but a dangerous artefact, a living creature or a key to something extraordinary.
+6. The Personal Vendetta - [FOE] is less interested in winning [EVENT] than humiliating [PARTY], and will risk everything to make them lose.
+
+### 4. Reversal
+
+1. The Great Crash - [EVENT] turns into chaos when several vehicles collide, blocking the route and leaving [PARTY] stranded amid burning wreckage.
+2. The Wrong Destination - [PARTY] discovers that the coordinates supplied by [PATRON] are false, and the real [PLACE] lies somewhere entirely different.
+3. The Race Is Rigged - [PARTY] uncovers [SECRET], proving that [SIDE] has arranged the competition's outcome before the starting signal.
+4. The Monster on the Track - [FOE] attacks the competitors, turning the race into a desperate fight for survival.
+5. The Stolen Lead - [SIDE] steals [THING] or overtakes [PARTY] using an experimental vehicle that appears to defy the laws of physics.
+6. The Final Lap Begins Early - [EVENT] is suddenly brought forward, and [PARTY] must complete the final leg without repairs, supplies or a reliable route.
+
+### 5. Climax
+
+1. The Final Sprint - [PARTY] races [FOE] towards [PLACE], with victory depending on one last impossible manoeuvre.
+2. The Last Great Jump - [PARTY] must launch [RIDE] across an enormous gap, unstable wormhole or collapsing bridge while the other competitors watch.
+3. The Sabotage Showdown - [PARTY] confronts [FOE] inside the rival team's vehicle or workshop, attempting to stop a final act of sabotage.
+4. The Race Against Disaster - [PARTY] must reach [PLACE] before [EVENT] destroys the destination, regardless of what happens to the competition.
+5. The Champion's Choice - [PARTY] can win [EVENT] or stop [FOE] from causing a catastrophe, but there is only time to do one.
+6. The Spectacular Finish - [PARTY] and [SIDE] approach the finish together, and a spectacular crash, daring rescue or outrageous stunt decides the winner.
+
+### 6. Resolution
+
+1. Galactic Champions - [PARTY] wins [EVENT], claims [THING] and becomes celebrated throughout the galaxy.
+2. Victory by Default - [FOE] is disqualified or exposed as a cheat, leaving [PARTY] with an unexpected victory and a powerful enemy.
+3. The People's Champions - [PARTY] sacrifices victory to save [PLACE], earning the admiration of its inhabitants and the respect of their rivals.
+4. The Prize Has a Price - [PARTY] claims [THING], only to discover that winning has made them responsible for something extraordinary and dangerous.
+5. The Unfinished Race - [EVENT] ends in disaster, and [PARTY] must pursue [FOE] beyond the finish line to settle the score.
+6. A New Challenge - [PARTY] receives an invitation to compete in an even more outrageous event, where the prize is a fortune, a kingdom or perhaps the entire galaxy.
+
+
+===== Adventure 9 : The Conspiracy =====
+
+### 1. Foundation
+
+1. The Corporate Secret - [ALLY] discovers [SECRET], evidence that [SIDE] is secretly manipulating governments, markets and entire planetary populations.
+2. The Missing Witness - [PATRON] hires [PARTY] to find [MARK], a scientist, politician or corporate executive who vanished after discovering something terrible.
+3. The Strange Transmission - [PARTY] intercepts an encrypted message from [PLACE], warning that an apparently harmless [EVENT] is the beginning of a galactic catastrophe.
+4. The Secret Society - [ALLY] reveals that a mysterious organisation has infiltrated the ruling institutions of [PLACE], and that someone close to [PARTY] may be a member.
+5. The Rogue Intelligence - A rogue artificial intelligence contacts [PARTY], claiming to possess proof that [SIDE] is preparing to seize control of the galaxy.
+6. The Impossible Prediction - [THING] contains a detailed prediction of [EVENT], including the names of people who have not yet been born and places that do not yet exist.
+
+### 2. Obstacle
+
+1. The Corporate Fortress - [PARTY] must infiltrate [PLACE], a vast corporate megastructure where every employee, visitor and machine is monitored.
+2. The Secret Police - [SIDE] controls the authorities, communications networks and security services, making it dangerous to ask even the simplest questions.
+3. The Wizard's Laboratory - [FOE] conducts forbidden experiments inside a hidden facility protected by magical wards, mechanical guardians and unwilling subjects.
+4. The Unreliable Witness - [MARK] knows something important but refuses to cooperate, fearing that the conspiracy can reach them anywhere.
+5. The Quantum Enigma - [PARTY] encounters an Ethereal intelligence whose explanations involve alternate timelines, impossible probabilities and truths that contradict one another.
+6. The Erased Records - Every document concerning [SECRET] has been altered, destroyed or replaced, and even the people who remember the truth are being systematically eliminated.
+
+### 3. Complication
+
+1. The Friendly Informant - [ALLY] is secretly working for [SIDE], feeding [PARTY] carefully selected information to guide their investigation.
+2. The False Conspiracy - [PARTY] discovers that [SECRET] is a fabrication designed to distract attention from a much more dangerous operation.
+3. The Infiltrators - [SIDE] has replaced important officials with alien duplicates, artificial constructs or magically disguised agents.
+4. The Rogue AI's Agenda - The intelligence helping [PARTY] is manipulating events for its own purposes, and may be more dangerous than the conspirators.
+5. The Unholy Alliance - [FOE] has joined forces with an apparently unrelated organisation, combining corporate wealth, forbidden magic and alien technology.
+6. The Family Connection - [MARK] reveals that someone close to [PARTY] has been involved in the conspiracy for years, perhaps without knowing the full truth.
+
+### 4. Reversal
+
+1. The Wrong Villain - [PARTY] exposes [FOE], only to discover that they are merely a disposable agent serving a far more powerful master.
+2. The Government Falls - [EVENT] begins as [SIDE] launches a coup, dissolves the government or reveals that it has secretly controlled [PLACE] for generations.
+3. The Ethereal Revelation - [PARTY] discovers that the conspiracy is being directed by immortal quantum beings, whose plans involve manipulating reality itself.
+4. The False Flag - [SECRET] reveals that [SIDE] deliberately created the crisis it claims to be preventing, in order to seize extraordinary powers.
+5. The Great Betrayal - [ALLY] steals [THING] and disappears, revealing that the investigation was only a means of obtaining it.
+6. The Conspiracy Is Everywhere - [PARTY] discovers that rival factions, supposed enemies and trusted allies are all connected to the same hidden organisation.
+
+### 5. Climax
+
+1. The Secret Headquarters - [PARTY] infiltrates [PLACE], the hidden centre of the conspiracy, and confronts the people directing its operations.
+2. The Public Revelation - [PARTY] seizes control of the galactic broadcast network and exposes [SECRET] during [EVENT], while [SIDE] attempts to silence them.
+3. The Rogue Intelligence Unleashed - [PARTY] must decide whether to release [THING], an artificial intelligence capable of destroying the conspiracy or taking control of the entire galaxy.
+4. The Wizard's Ritual - [PARTY] interrupts [FOE] as they attempt to complete a forbidden ritual that will alter the fabric of reality.
+5. The Impossible Alliance - [PARTY] must persuade rival factions to cooperate against [SIDE], despite mutual hatred, conflicting interests and centuries of mistrust.
+6. The Mastermind Revealed - [PARTY] confronts the true architect of the conspiracy, discovering that the entire investigation has been anticipated and manipulated from the beginning.
+
+### 6. Resolution
+
+1. The Truth Comes Out - [PARTY] exposes [SECRET], the conspirators are arrested or scattered, and the galaxy begins to reckon with the revelations.
+2. The Wrong People Win - [SIDE] is defeated, but another faction takes advantage of the chaos and quietly assumes control.
+3. The Mastermind Escapes - [FOE] disappears before the final confrontation, leaving behind a message promising that the next phase is already underway.
+4. The Uncomfortable Truth - [PARTY] discovers that revealing [SECRET] would cause a catastrophe, and must decide whether some lies are necessary to preserve peace.
+5. The Conspiracy Was Protection - [PARTY] learns that [SIDE] was secretly preventing something far worse from entering the galaxy, and their victory may have removed the only barrier.
+6. The Next Layer - [THING] reveals evidence of an even greater conspiracy involving ancient alien intelligences, forgotten civilisations and the true origins of the Ethereals.
+
+
+===== Adventure 10 : The Lost =====
+
+### 1. Foundation
+
+1. The Missing Starship - [PATRON] hires [PARTY] to locate [RIDE], a starship that vanished during a routine voyage and has suddenly reappeared on the edge of known space.
+2. The Silent Colony - [ALLY] receives a distress signal from [PLACE], a remote colony that stopped communicating generations ago.
+3. The Lost Expedition - [PARTY] is sent to find [MARK], the leader of an exploration team that disappeared while investigating ancient alien ruins.
+4. The Last Survivor - A mysterious stranger arrives at [PLACE], claiming to be the sole survivor of an expedition lost decades earlier, and begs [PARTY] to return.
+5. The Forgotten Civilisation - [PATRON] discovers evidence of an entire civilisation that vanished from [PLACE], leaving behind extraordinary ruins and a warning nobody can decipher.
+6. The Impossible Coordinates - [THING] contains navigation data leading to a lost world, a vanished fleet or a place that official star charts insist does not exist.
+
+### 2. Obstacle
+
+1. The Dead Starship - [PARTY] discovers [RIDE] drifting without power, its hull breached and its interior scattered with abandoned equipment and strange signs of violence.
+2. The Hostile World - [PLACE] is a dangerous planet of toxic weather, unstable terrain and enormous predators, where survival requires constant improvisation.
+3. The Silent Ruins - [PARTY] must explore an ancient city protected by automated guardians, sealed chambers and mechanisms that still function after thousands of years.
+4. The Uncharted Nebula - The route to [PLACE] passes through a region of distorted space where navigation systems fail and familiar constellations disappear.
+5. The Unfriendly Survivors - [MARK] and the remaining members of the expedition refuse rescue, believing that leaving [PLACE] would bring disaster.
+6. The Unwanted Search Party - [SIDE] arrives to claim the missing expedition's discoveries, and insists that [PARTY] hand over all recovered evidence.
+
+### 3. Complication
+
+1. The Survivors Changed - [MARK] and the missing explorers are alive, but exposure to [PLACE] has transformed them into something strange and unfamiliar.
+2. The Wrong Rescue - [PARTY] discovers that the apparent survivors are impostors, duplicates or alien creatures wearing the faces of the missing expedition.
+3. The Secret Mission - [ALLY] reveals that the original expedition was secretly searching for [THING], and its disappearance may have been deliberate.
+4. The Lost in Time - [PARTY] discovers that the missing expedition has experienced only days, while centuries have passed elsewhere in the galaxy.
+5. The Colony's Bargain - [SIDE] offers to help [PARTY] find the missing explorers, but demands that they leave [THING] untouched.
+6. The Expedition's Discovery - [MARK] has uncovered [SECRET], a revelation so dangerous that the missing explorers deliberately destroyed their own communications equipment.
+
+### 4. Reversal
+
+1. The Ship Returns - [RIDE] suddenly powers up and begins transmitting a distress call from inside [PLACE], although its crew are standing right beside [PARTY].
+2. The Ancient Occupants - [PARTY] discovers that [PLACE] was never abandoned; its original inhabitants have been hiding underground, beneath the oceans or outside normal space.
+3. The Last Expedition - [PARTY] finds evidence that several previous expeditions vanished in exactly the same way, and that [PATRON] knew about every one.
+4. The Survivors Are the Threat - [MARK] reveals that the missing explorers brought [FOE] back from their original expedition, and it has been spreading ever since.
+5. The World Is a Prison - [PARTY] discovers that [PLACE] is an enormous containment facility, and the lost civilisation deliberately sealed something inside it.
+6. The Signal Was a Summons - [EVENT] begins as [PARTY] realises that the distress signal was designed to attract new visitors, not request rescue.
+
+### 5. Climax
+
+1. Rescue Under Fire - [PARTY] must reach [MARK] and get the survivors aboard [RIDE] while [FOE] attacks and [PLACE] begins to collapse.
+2. The Last Transmission - [PARTY] must recover [THING] from the communications centre and broadcast [SECRET] before the station or planet is destroyed.
+3. The Great Awakening - [PARTY] confronts [FOE] as the ancient inhabitants of [PLACE] awaken, forcing a desperate choice between escape and preventing catastrophe.
+4. The Final Expedition - [PARTY] joins forces with [MARK] to enter the heart of [PLACE], where the original expedition made its terrible discovery.
+5. The Sacrifice - [PARTY] must choose who escapes aboard [RIDE], as [EVENT] makes it impossible to rescue everyone.
+6. The Way Home - [PARTY] activates an ancient navigation system, opens a forbidden passage or repairs the lost starship, while something follows them towards the exit.
+
+### 6. Resolution
+
+1. The Survivors Return - [PARTY] brings [MARK] and the missing expedition home, earning fame and gratitude for a rescue nobody believed possible.
+2. The Lost Colony Found - [PARTY] establishes contact with [SIDE], revealing a thriving civilisation that has survived in isolation for generations.
+3. The Terrible Discovery - [PARTY] returns with [SECRET], proving that the missing expedition encountered something that threatens the entire galaxy.
+4. The Lost Remain Lost - [PARTY] discovers what happened but cannot rescue the survivors, leaving behind a memorial and a promise to return.
+5. Something Came Back - [PARTY] escapes aboard [RIDE], believing the mission complete, but [FOE] has secretly come with them.
+6. The Next Disappearance - [PARTY] receives a new distress signal from [PLACE], bearing the voice of [MARK] and dated several centuries in the future.
+
+
+===== Adventure 11 : The Delivery =====
+
+### 1. Foundation
+
+1. The Precious Cargo - [PATRON] hires [PARTY] to transport [THING] to [PLACE], promising an enormous reward for safe and timely delivery.
+2. The Mysterious Passenger - [MARK] pays [PARTY] to provide passage aboard [RIDE], refusing to explain their identity or destination.
+3. The Dangerous Prisoner - [PARTY] is contracted to transport [FOE], a notorious criminal, rogue wizard or alien warlord to a maximum-security prison.
+4. The Sealed Container - [ALLY] entrusts [PARTY] with a sealed package containing [SECRET], insisting that it must not be opened under any circumstances.
+5. The Last Hope - [PATRON] needs [THING] delivered to [PLACE] before [EVENT], or an entire colony, planet or star system will perish.
+6. The Unusual Delivery - [PARTY] must transport [MARK], a mysterious creature, artificial intelligence or enchanted being, to someone who claims to know what it really is.
+
+### 2. Obstacle
+
+1. The Pirate Ambush - [FOE] attacks [RIDE], demanding that [PARTY] surrender [THING] or face destruction.
+2. The Customs Inspection - [SIDE] stops [PARTY] at a heavily fortified spaceport and demands to inspect the cargo, passenger manifests and shipping documents.
+3. The Hostile Route - The journey to [PLACE] passes through a dangerous nebula, pirate territory or an unstable warp corridor.
+4. The Imperial Blockade - [SIDE] has sealed off the destination, and [PARTY] must find a way through without attracting the attention of its warships.
+5. The Broken Ship - [RIDE] suffers a catastrophic malfunction, forcing [PARTY] to make emergency repairs while the cargo becomes increasingly unstable.
+6. The Persistent Pursuer - [FOE] follows [PARTY] from system to system, employing bounty hunters, spies and increasingly dangerous weapons to seize [THING].
+
+### 3. Complication
+
+1. The Cargo Escapes - [THING] is alive, sentient or magically animated, and has escaped its container somewhere aboard [RIDE].
+2. The Passenger's Secret - [MARK] reveals [SECRET], explaining why so many powerful people want them captured before they reach [PLACE].
+3. The Wrong Destination - [PARTY] discovers that [PATRON] has supplied false coordinates, and the actual destination is somewhere far more dangerous.
+4. The Cargo Is a Bomb - [THING] is an unstable weapon, magical device or alien organism that could destroy [RIDE] if mishandled.
+5. The Unwanted Stowaway - [ALLY] discovers [SIDE] hiding aboard [RIDE], and the intruder may have been there since the journey began.
+6. The Delivery Is a Trap - [PARTY] learns that [PATRON] intends to use [THING] to betray [MARK], provoke a war or unleash a terrible catastrophe.
+
+### 4. Reversal
+
+1. The Passenger Takes Over - [MARK] seizes control of [RIDE], forcing [PARTY] to negotiate with someone they were supposed to protect.
+2. The Cargo Calls for Help - [THING] communicates with [PARTY], revealing that it is being transported against its will and begging to be taken somewhere else.
+3. The Destination Is Destroyed - [EVENT] devastates [PLACE] before [PARTY] arrives, leaving them with valuable cargo and nowhere to deliver it.
+4. The Hunters Become the Hunted - [SIDE] accuses [PARTY] of transporting contraband, stolen technology or a dangerous fugitive, and places a bounty on their heads.
+5. The Wrong Cargo - [PARTY] discovers that [THING] has been replaced by a decoy, while the real cargo is hidden somewhere aboard [RIDE].
+6. The Cargo Awakens - [THING] activates unexpectedly, transforming [RIDE] or attracting [FOE], a monstrous entity that has been waiting for it.
+
+### 5. Climax
+
+1. The Running Battle - [PARTY] must pilot [RIDE] through an enormous space battle while protecting [THING] from enemy boarding parties.
+2. The Emergency Landing - [RIDE] crashes or makes an emergency landing on [PLACE], and [PARTY] must protect the cargo while finding a way to escape.
+3. The Final Inspection - [PARTY] must bluff, bribe or fight their way past [FOE], who is determined to search the ship and seize [THING].
+4. The Impossible Delivery - [PARTY] must get [THING] to [MARK] before [EVENT], even though the destination is surrounded by hostile forces.
+5. The Passenger's Choice - [MARK] offers [PARTY] an extraordinary reward to abandon the original delivery and take them somewhere else.
+6. The Cargo's Last Stand - [THING] reveals its true nature, forcing [PARTY] to decide whether to deliver it, destroy it or help it fulfil its own mysterious purpose.
+
+### 6. Resolution
+
+1. Signed and Delivered - [PARTY] delivers [THING] safely to [PLACE], collects the reward and earns a reputation as the most reliable couriers in the galaxy.
+2. The Cargo Is Free - [PARTY] helps [THING] escape its captors, making powerful enemies but gaining an extraordinary new ally.
+3. The Wrong Recipient - [PARTY] discovers that [MARK] is not the rightful owner of [THING], and must decide who deserves to receive it.
+4. The Delivery Was a Disaster - [THING] reaches its destination, but [EVENT] unleashes consequences that make [PARTY] wish they had never accepted the job.
+5. The New Owners - [SIDE] seizes [THING], leaving [PARTY] with a damaged ship, unpaid wages and a very angry [PATRON].
+6. Return to Sender - [THING] reappears aboard [RIDE] after delivery, accompanied by a mysterious message revealing that the real journey has only just begun.
+
+
+===== Adventure 12 : The End of Everything =====
+
+### 1. Foundation
+
+1. The Dying Sun - [PLACE]’s star begins collapsing without warning.
+2. The Awakening - An ancient god stirs beneath [PLACE].
+3. The Final Transmission - [ALLY] broadcasts a warning from the future.
+4. The Doomsday Device - [THING] is revealed as a world-ending weapon.
+5. The Impossible Prophecy - [PATRON] announces the universe has seven days left.
+6. The Vanishing Planet - [PLACE] disappears from every known star chart.
+
+### 2. Obstacle
+
+1. The Unreachable Machine - The only solution lies beyond a deadly [PLACE].
+2. The Forbidden Knowledge - [SECRET] is hidden inside an ancient alien archive.
+3. The Cosmic Storm - A vast energy storm surrounds the threatened world.
+4. The Last Guardian - An immortal machine refuses to surrender [THING].
+5. The Rival Solution - [SIDE] plans to save itself by sacrificing everyone else.
+6. The Broken Alliance - [ALLY] and [PATRON] disagree over who must pay [PRICE].
+
+### 3. Complication
+
+1. The False Apocalypse - The catastrophe is merely the first stage of something worse.
+2. The God’s Messenger - [FOE] claims the awakening must not be stopped.
+3. The Living Rift - The dimensional tear begins swallowing entire star systems.
+4. The Unstable Solution - [THING] works, but threatens to destroy [PLACE].
+5. The Missing Component - The final piece is carried aboard a lost [RIDE].
+6. The Terrible Truth - [SECRET] reveals the catastrophe was deliberately engineered.
+
+### 4. Reversal
+
+1. The Enemy’s Sacrifice - [FOE] offers to prevent disaster at an unbearable [PRICE].
+2. The Wrong God - The awakening is actually a prison opening from the inside.
+3. The Cosmic Betrayal - [PATRON] intends to control the catastrophe, not stop it.
+4. The Last Survivors - The supposedly extinct inhabitants of [PLACE] return.
+5. The Reversed Prophecy - Destroying [THING] will bring about the very disaster it prevents.
+6. The Universe Remembers - [ALLY] discovers the catastrophe has happened before — and remembers how it ended.
+
+### 5. Climax
+
+1. The Final Assault - [HERO] leads a desperate attack on the heart of [PLACE].
+2. The God Awakes - [FOE] unleashes a power that tears apart reality.
+3. The Impossible Choice - Save [ALLY] or activate [THING] before time runs out.
+4. The Last Jump - [RIDE] must cross the collapsing dimensional rift.
+5. The Great Sacrifice - Someone must pay [PRICE] to seal the cosmic wound.
+6. The Ultimate Gambit - [HERO] turns the catastrophe against its creator.
+
+### 6. Resolution
+
+1. The New Dawn - The threatened world survives, though nothing will ever be quite the same.
+2. The Empty Throne - The ancient god is gone, leaving [THING] behind.
+3. The Cosmic Aftershock - The universe is saved, but [PLACE] has vanished forever.
+4. The Unwanted Miracle - The catastrophe is reversed, with one impossible consequence.
+5. The New Guardians - [ALLY] and [SIDE] swear to protect the fragile new peace.
+6. The Last Starship - [HERO] departs aboard [RIDE] as something stirs beyond the stars.
+

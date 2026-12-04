@@ -602,7 +602,7 @@
 5. Community radio feature
 6. Salient cover story
 
-=== PLOT TEMPLATE ===
+=== PLOT ===
 
 ### 1. CUBA STREET CALLS
 1. [HERO] inherits [THING] from [FOE] at [PLACE]
