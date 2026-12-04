@@ -1,0 +1,351 @@
+===== Londonopolis =====
+
+Londonopolis is a vast, ancient city sprawling across the Vancian wastelands of the far future, where civilisation has survived long enough to become something strange, extravagant and faintly ridiculous. Its streets combine the visual splendour of Golden Age pulp science fiction with the decadent antiquity of a world that has forgotten its own history: gaslit alleys beneath towering brass-and-glass skyscrapers, grand boulevards crowded with impossible machinery, alchemical laboratories belching luminous fumes, and aristocratic estates floating high above the rooftops in private flying cars. Wonders are commonplace, but so are their consequences. Alchemy promises miracles, immortality and limitless power, while its waste poisons rivers, mutates wildlife and seeps into the city's ancient drains. Beneath the polished avenues lies another Londonopolis: a vast underworld of sewers, forgotten tunnels, buried districts and subterranean kingdoms, inhabited by monstrous vermin, intelligent rats, wild sewer hogs and stranger things. The city is built upon layer after layer of vanished civilisations, discarded inventions and failed utopias; its inhabitants live among the ruins of futures that are themselves long forgotten. It is a place of perpetual smog, extravagant invention, beautiful decay and absurd contrasts, where a mechanical wonder might be purchased at a market stall, an immortal duke might be centuries old and terminally bored, and a talking homunculus might be considered perfectly respectable company.
+Londonopolis is also a city divided by class, and every level of society inhabits a different kind of adventure. Working-class children endure a world of hunger, dangerous jobs and petty exploitation: they scavenge rubbish heaps, collect bones and cigar ends, work as match sellers and chimney sweeps, and descend into the sewers to hunt alchemically mutated pests for a few coins. Inspired by the strange trades and desperate street life of Victorian London, these children form gangs, defend their territory, run small scams, settle grudges and conduct miniature wars through alleys, markets and rooftops. Their world is one of survival, friendship, betrayal and finding tomorrow's breakfast. Adults pursue larger ambitions: fortunes, discoveries, revenge, criminal empires, forbidden science, lost civilisations and the occasional scheme to save or destroy the world. Above them all, the wealthy and immortal aristocracy indulge in extravagant parties, elaborate wagers, eccentric collections, impossible romances and increasingly deranged entertainments, simply because they have exhausted every ordinary pleasure. Their boredom can be more dangerous than anyone else's hatred; a wager between ancient nobles might unleash a monster, destabilise a kingdom or threaten the entire planet, all for the amusement of an afternoon. Londonopolis draws upon Victorian social history, early science fiction, subterranean horror, absurdist comedy and decadent far-future fantasy: a world of toshers and bone-grubbers, street gangs and sewer queens, flying machines and alchemical miracles, ancient mysteries and ridiculous aristocratic excess. Beneath its humour lies genuine hardship; beneath its grime, astonishing wonders; and beneath its apparent civilisation, the suspicion that the whole city is balanced precariously over something vast, ancient and hungry.
+
+===== Adventure 1 : The Dangerous Job =====
+
+### 1. Foundation
+
+1. The Missing Shipment - [PATRON] hires [PARTY] to locate a valuable consignment that vanished between [PLACE] and its destination
+2. A Person to Find - [ALLY] asks [PARTY] to find [MARK], last seen entering the forbidden districts beneath Londonopolis
+3. An Unpleasant Delivery - [PARTY] must transport [THING] to [PLACE], without opening it or attracting attention from [FOE]
+4. The Sewer Contract - [PATRON] offers generous payment for clearing a nest of alchemical vermin, but conceals what created them
+5. An Unofficial Investigation - [SIDE] secretly employs [PARTY] to discover who has been sabotaging its operations at [PLACE]
+6. The Impossible Deadline - [PATRON] gives [PARTY] one night to recover [THING] before [EVENT] makes the job considerably more dangerous
+
+### 2. Obstacle
+
+1. The Wrong Territory - [PARTY] discovers that [PLACE] is controlled by [SIDE], which demands [PRICE] before allowing anyone through
+2. The Uncooperative Witness - [MARK] knows where [THING] is hidden but refuses to talk while [FOE] watches
+3. The Dangerous Cargo - [THING] begins behaving strangely during transport, attracting unwanted attention and threatening everyone nearby
+4. The Official Obstruction - The authorities close [PLACE] during [EVENT], forcing [PARTY] to find an illegal way inside
+5. The Unexpected Guardian - [PARTY] discovers that the supposed monster guarding [THING] is intelligent, frightened and protecting something
+6. The Rival Contractors - [FOE] has hired another crew to complete the same job, and neither party intends to share the reward
+
+### 3. Complication
+
+1. The Hidden Customer - [PARTY] discovers that [PATRON] intends to use [THING] for a purpose far worse than originally described
+2. The Personal Connection - [ALLY] recognises [MARK] as someone from their past, making the job suddenly personal
+3. The Unpaid Workers - The people [PARTY] were hired to remove or displace are desperate residents with nowhere else to go
+4. The Valuable Secret - [THING] contains [SECRET], making it worth considerably more than the promised payment
+5. The Other Side of the Story - [SIDE] claims [PATRON] stole [THING] from them, and produces convincing evidence
+6. The Job Gets Bigger - [PARTY] discovers that the original task is only one part of a much larger operation involving [FOE]
+
+### 4. Reversal
+
+1. The Double-Cross - [PATRON] disowns [PARTY] and reports them to the authorities as the perpetrators of [EVENT]
+2. The Wrong Target - [PARTY] discovers that the person or creature they were hired to capture is actually protecting the district from [FOE]
+3. The Missing Payment - [THING] is recovered, but [PATRON] disappears and [SIDE] claims ownership of the reward
+4. The Contaminated District - An alchemical accident seals [PLACE], trapping [PARTY] alongside the very danger they were hired to eliminate
+5. The Unwanted Witness - [MARK] has discovered [SECRET] and now demands that [PARTY] help them escape [FOE]
+6. The Impossible Choice - [PARTY] can finish the job and collect [PRICE], or abandon it to prevent [EVENT] from harming innocent people
+
+### 5. Climax
+
+1. The Final Exchange - [PARTY] must trade [THING] for [MARK] while [FOE] and [SIDE] converge on [PLACE]
+2. The Last Escape - [PARTY] must get everyone out of [PLACE] aboard [RIDE] before the situation becomes irreversible
+3. The Public Exposure - [PARTY] confronts [PATRON] before a gathering of influential witnesses, revealing [SECRET] and risking everything
+4. The Unlikely Alliance - [PARTY] must persuade [SIDE] to help defeat [FOE], despite everything that has happened between them
+5. The Dangerous Solution - [PARTY] can stop [EVENT] only by activating [THING], knowing its consequences may be worse than the original problem
+6. The Job Is Not Over - [FOE] takes control of [PLACE], forcing [PARTY] to abandon the original plan and improvise a desperate final assault or deception
+
+### 6. Resolution
+
+1. Paid in Full - [PARTY] delivers [THING] to [PATRON] and receives [PRICE], but notices that something about the transaction is wrong
+2. A Better Employer - [ALLY] offers [PARTY] a new job after discovering what really happened at [PLACE]
+3. The Wrong Kind of Hero - [PARTY] saves the district from [EVENT], only to be blamed publicly for the destruction
+4. An Unexpected Reward - [MARK] gives [PARTY] something far more valuable than money: the location of [THING] and the truth about [SECRET]
+5. Unfinished Business - [FOE] escapes, [PATRON] refuses payment, and [PARTY] discovers that the job has made a powerful enemy
+6. The Next Commission - [PARTY] is approached by [SIDE] with an offer to repeat the job on a much larger scale, somewhere even more dangerous
+
+
+===== Adventure 2 : The Great Heist =====
+
+### 1. Foundation
+
+1. The Impossible Prize - [PATRON] hires [PARTY] to steal [THING] from an apparently impregnable collection at [PLACE]
+2. The Inside Informant - [ALLY] reveals that [MARK] possesses [THING], and offers [PARTY] a way inside
+3. The Grand Occasion - [EVENT] brings wealthy and influential guests to [PLACE], creating an opportunity to steal something extraordinary
+4. The Stolen Identity - [PARTY] must impersonate members of [SIDE] to gain access to [THING] before [FOE] discovers the deception
+5. The Unclaimed Fortune - [SECRET] reveals that [THING] is hidden somewhere beneath [PLACE], waiting for anyone clever enough to find it
+6. The Rival Thieves - [PARTY] learns that [FOE] is planning the same theft, and the race to reach [THING] begins
+
+### 2. Obstacle
+
+1. The Elaborate Defences - [PARTY] must bypass mechanical guardians, alchemical traps and security arrangements protecting [THING]
+2. The Impossible Invitation - Access to [PLACE] requires an invitation from [MARK], who is notoriously difficult to impress
+3. The Watchful Servants - [PARTY] discovers that the servants at [PLACE] report every suspicious movement directly to [FOE]
+4. The Unusual Security System - [THING] is protected by an intelligent automaton that cannot be bribed, deceived or distracted in ordinary ways
+5. The Hidden Entrance - [ALLY] knows a secret route into [PLACE], but reaching it requires crossing territory controlled by [SIDE]
+6. The Unexpected Inspection - [EVENT] brings inspectors, constables or aristocratic guests into [PLACE], threatening to expose the entire operation
+
+### 3. Complication
+
+1. The Wrong Object - [PARTY] discovers that the apparent [THING] is a decoy, while the real prize is hidden somewhere much harder to reach
+2. The Living Treasure - [THING] turns out to be alive, intelligent and unwilling to be stolen
+3. The Double Commission - [PATRON] has secretly hired [FOE] to recover [THING] as well, and neither crew knows the other's true employer
+4. The Unwanted Discovery - [PARTY] finds [SECRET] inside [PLACE], revealing that the intended theft is connected to something far more dangerous
+5. The Inside Betrayal - [ALLY] has been secretly communicating with [MARK], and the planned escape route is now compromised
+6. The Moral Complication - [PARTY] discovers that stealing [THING] will leave innocent people exposed to [EVENT], and must decide whether to continue
+
+### 4. Reversal
+
+1. The Trap Closes - [FOE] has anticipated the theft and deliberately allowed [PARTY] to enter [PLACE]
+2. The Wrong Escape - [PARTY] escapes with [THING], only to discover that [RIDE] has been stolen, sabotaged or impounded
+3. The Unexpected Alarm - [EVENT] triggers the security system, sealing [PLACE] and trapping [PARTY] inside
+4. The Bigger Thief - [SIDE] arrives and claims that [THING] belongs to them, producing evidence that makes the claim difficult to dismiss
+5. The Missing Accomplice - [ALLY] disappears with the only means of opening the exit, leaving [PARTY] to improvise
+6. The Real Target - [PARTY] discovers that [PATRON] never wanted [THING]; the theft was intended to conceal the removal of [SECRET]
+
+### 5. Climax
+
+1. The Rooftop Escape - [PARTY] must escape across the rooftops aboard [RIDE], pursued by [FOE] and the authorities
+2. The Auction Switch - [PARTY] must replace [THING] during a public auction without allowing [MARK] to notice the substitution
+3. The Final Deception - [PARTY] stages an elaborate distraction at [PLACE] while one member attempts to recover [THING]
+4. The Unlikely Negotiation - [PARTY] bargains with [MARK], offering [PRICE] to secure a safe escape and avoid a violent confrontation
+5. The Great Reversal - [PARTY] turns the defences of [PLACE] against [FOE], using the very traps designed to catch them
+6. The Choice of Treasures - [PARTY] can escape with [THING] or rescue [ALLY], but there is no time to accomplish both
+
+### 6. Resolution
+
+1. The Perfect Crime - [PARTY] delivers [THING] to [PATRON], receives [PRICE] and discovers that nobody has noticed the theft
+2. The Famous Thieves - [EVENT] makes [PARTY] notorious throughout Londonopolis, attracting admirers, imitators and dangerous rivals
+3. The Stolen Treasure - [THING] proves to be worthless, but reveals the location of something far more extraordinary
+4. The Unfinished Business - [MARK] discovers the theft and offers [PARTY] a bargain: return [THING] in exchange for [SECRET]
+5. The Wrong Employer - [PARTY] discovers that [PATRON] intends to use [THING] against [SIDE], forcing them to decide who should possess it
+6. The Next Great Score - [ALLY] reveals the existence of another impossible target at [PLACE], protected by an even more extraordinary collection of defences
+
+
+===== Adventure 3 : The Forbidden Expedition =====
+
+### 1. Foundation
+
+1. The Lost Entrance - [ALLY] discovers an entrance beneath [PLACE] leading to a forgotten region of Londonopolis, and asks [PARTY] to explore it
+2. The Impossible Map - [PATRON] offers [PRICE] for an expedition to locate [THING], marked on an ancient map of the Vancian wastelands
+3. The Missing Expedition - [PARTY] is hired to discover what happened to an earlier expedition that vanished after entering [PLACE]
+4. The Forbidden Shortcut - [SECRET] reveals a hidden route through [PLACE] that could save days of dangerous travel
+5. The Strange Signal - [EVENT] produces an inexplicable signal from beneath [PLACE], attracting explorers, scavengers and [FOE]
+6. The Extraordinary Specimen - [MARK] promises a fortune for the recovery of something living in the forbidden depths beneath [PLACE]
+
+### 2. Obstacle
+
+1. The Blocked Passage - [PARTY] discovers that the only known entrance to [PLACE] has collapsed, and another route must be found
+2. The Territorial Guardians - [SIDE] controls the approach to [PLACE] and demands [PRICE] before allowing the expedition to proceed
+3. The Poisoned Landscape - Alchemical runoff has transformed the route into a hazardous wilderness of toxic pools, strange vegetation and mutated creatures
+4. The Unreliable Guide - [ALLY] knows the way into [PLACE], but refuses to explain why they have never returned
+5. The Ancient Machinery - [PARTY] must reactivate or bypass an enormous machine that blocks access to the deeper ruins
+6. The Rival Expedition - [FOE] arrives with a competing expedition, determined to reach [THING] first and claim everything discovered
+
+### 3. Complication
+
+1. The Living Ruins - [PARTY] discovers that [PLACE] is not abandoned but inhabited by something intelligent and deeply suspicious of visitors
+2. The Unwelcome Discovery - [THING] reveals [SECRET], suggesting that the expedition has uncovered something better left undisturbed
+3. The Divided Expedition - [ALLY] wants to continue towards [THING], while another member of the expedition insists that everyone should turn back
+4. The Unexpected Inhabitants - [PARTY] encounters [SIDE], whose inhabitants claim that the expedition has entered their ancestral home
+5. The Extraordinary Resource - [PLACE] contains something enormously valuable, but extracting it will trigger [EVENT] or destroy something irreplaceable
+6. The False Destination - [PARTY] discovers that the map, guide or original instructions were deliberately misleading, and the real destination lies elsewhere
+
+### 4. Reversal
+
+1. The Way Back Is Gone - [EVENT] destroys the entrance to [PLACE], leaving [PARTY] stranded far beneath the city
+2. The Expedition's Betrayal - [ALLY] steals [THING] and disappears into the ruins, revealing that their real objective was never exploration
+3. The Ancient Awakening - [PARTY] disturbs something beneath [PLACE], awakening [FOE] from an apparently eternal sleep
+4. The Poisoned Discovery - [THING] is recovered, but its presence causes a spreading transformation that threatens the entire expedition
+5. The Unexpected Destination - [PARTY] discovers that [PLACE] is connected to somewhere impossible, perhaps another age, another world or another version of Londonopolis
+6. The Rescue Mission - [MARK] becomes trapped beyond a collapsing passage, forcing [PARTY] to abandon the expedition's original objective or leave someone behind
+
+### 5. Climax
+
+1. The Heart of the Ruins - [PARTY] reaches the deepest chamber of [PLACE] and must decide whether to claim [THING] or leave it untouched
+2. The Last Passage - [PARTY] must navigate a collapsing labyrinth while [FOE] pursues them and [EVENT] destroys the route behind
+3. The Negotiation Below - [PARTY] must bargain with [SIDE] for safe passage, offering [PRICE] in exchange for the expedition's survival
+4. The Great Extraction - [PARTY] attempts to remove [THING] from its ancient resting place while preventing [EVENT] from destroying everything nearby
+5. The Unlikely Alliance - [PARTY] joins forces with [FOE] against a greater danger threatening both expeditions
+6. The Impossible Choice - [PARTY] must choose between escaping with [THING], rescuing [ALLY] or preventing [EVENT] from spreading beyond [PLACE]
+
+### 6. Resolution
+
+1. The Grand Return - [PARTY] returns from [PLACE] with [THING], but discovers that [PATRON] has already made plans to exploit its discovery
+2. The Unwelcome Truth - [SECRET] reveals that the expedition has brought something dangerous back into Londonopolis
+3. The Lost Settlement - [PARTY] establishes contact with [SIDE], opening the way for future expeditions, trade or conflict
+4. The Forgotten Treasure - [THING] proves less valuable than expected, but the expedition uncovers evidence of an even greater mystery
+5. The Survivors' Account - [ALLY] reveals what really happened during the expedition, exposing [FOE] and changing the reputation of everyone involved
+6. The Next Horizon - [PARTY] discovers a new map, signal or ancient record pointing towards [PLACE], somewhere even more forbidden than the last
+
+
+===== Adventure 4 : The Peculiar Investigation =====
+
+### 1. Foundation
+
+1. The Impossible Occurrence - [PARTY] witnesses [EVENT] at [PLACE], an occurrence that should be physically impossible and which nobody seems willing to explain
+2. The Vanishing Witness - [PATRON] hires [PARTY] to find [MARK], who disappeared after making an extraordinary discovery about [THING]
+3. The Curious Pattern - [ALLY] notices that several apparently unrelated incidents share a connection to [SIDE], and asks [PARTY] to investigate
+4. The Anonymous Warning - [PARTY] receives a message containing [SECRET], together with a deadline before something terrible happens at [PLACE]
+5. The Unusual Crime - [FOE] is accused of an impossible crime, but [PARTY] discovers evidence suggesting the real culprit is something quite different
+6. The Approaching Disaster - [PATRON] believes [EVENT] will occur within days, and offers [PRICE] to [PARTY] if they can discover how to prevent it
+
+### 2. Obstacle
+
+1. The Contradictory Witnesses - Everyone at [PLACE] remembers [EVENT] differently, and [PARTY] must establish which account is genuine
+2. The Missing Evidence - [THING], the only object capable of proving [SECRET], has disappeared into the possession of [SIDE]
+3. The Uncooperative Suspect - [MARK] knows more than they admit, but refuses to speak while [FOE] remains nearby
+4. The Impossible Clue - [PARTY] discovers evidence that points towards [PLACE], although the location supposedly ceased to exist centuries ago
+5. The Rival Investigation - [FOE] is pursuing the same mystery, and appears willing to destroy evidence rather than let [PARTY] solve it first
+6. The Closing Window - [EVENT] will erase the trail, destroy the evidence or silence the witnesses unless [PARTY] acts before the deadline
+
+### 3. Complication
+
+1. The Innocent Suspect - [PARTY] discovers that [MARK] is being framed by [SIDE], but proving their innocence may expose someone more dangerous
+2. The Living Evidence - [THING] begins behaving strangely, suggesting that the evidence is alive, conscious or actively resisting investigation
+3. The Unexpected Connection - [ALLY] discovers that [SECRET] concerns someone personally connected to [PARTY], making impartial investigation difficult
+4. The Second Mystery - [PARTY] uncovers a second, apparently unrelated mystery at [PLACE], which may explain the first
+5. The False Solution - [FOE] presents convincing evidence that appears to solve the mystery, but accepting it would allow [EVENT] to proceed
+6. The Race for the Truth - [SIDE] is also searching for [THING], and whoever finds it first will control what happens when [EVENT] arrives
+
+### 4. Reversal
+
+1. The Investigator Becomes the Suspect - [PARTY] is accused of causing [EVENT], and must continue investigating while evading the authorities
+2. The Vanishing Trail - [MARK] disappears again, taking the only remaining evidence of [SECRET] with them
+3. The Terrible Confirmation - [PARTY] discovers that [SECRET] is true, and that the consequences will begin much sooner than anyone expected
+4. The Wrong Culprit - [ALLY] admits that the evidence against [FOE] was deliberately planted, and the real culprit is still at large
+5. The Unexpected Beneficiary - [PARTY] discovers that [PATRON] has been concealing the truth because they stand to profit from [EVENT]
+6. The Final Countdown - [THING] reveals that [EVENT] is already underway, leaving [PARTY] very little time to prevent its full consequences
+
+### 5. Climax
+
+1. The Final Revelation - [PARTY] confronts [FOE] at [PLACE], presenting the evidence that exposes [SECRET] before the truth can be destroyed
+2. The Race to Intervene - [PARTY] must reach [PLACE] aboard [RIDE] before [EVENT] occurs, carrying the one thing capable of stopping it
+3. The Unlikely Confession - [MARK] finally reveals the truth, but demands [PRICE] before helping [PARTY] prevent disaster
+4. The Evidence on Display - [PARTY] exposes [SECRET] before [SIDE], forcing powerful people to choose between admitting the truth and allowing catastrophe
+5. The Impossible Explanation - [PARTY] must understand how [THING] works before it triggers [EVENT], using incomplete evidence and dangerous experimentation
+6. The Last Choice - [PARTY] can expose [FOE] and reveal the whole truth, or quietly prevent [EVENT] and allow [SECRET] to remain buried
+
+### 6. Resolution
+
+1. The Truth Comes Out - [PARTY] exposes [SECRET], but the revelation causes [SIDE] to turn against everyone involved
+2. The Disaster Averted - [PARTY] prevents [EVENT] at the last possible moment, although nobody believes their account of what really happened
+3. The Wrong Explanation - [PARTY] solves the immediate mystery, only to discover that their explanation was based on a much larger deception
+4. The Unwanted Reward - [PATRON] pays [PRICE], but [MARK] reveals that the investigation has made [PARTY] the target of something extraordinary
+5. The Unfinished Mystery - [FOE] escapes and the evidence disappears, but [PARTY] now understands enough of [SECRET] to pursue the truth elsewhere
+6. The Next Impossible Case - [ALLY] brings [PARTY] a new mystery involving [THING], warning that [EVENT] will happen again unless they act quickly
+
+
+===== Adventure : The Feud =====
+
+### 1. Foundation
+
+1. An Unwelcome Invitation - [PATRON] invites [PARTY] to mediate a bitter dispute between two influential factions at [PLACE]
+2. The Street Dispute - [SIDE] asks [PARTY] to help defend its territory against a rival faction encroaching on [PLACE]
+3. A Scandalous Secret - [ALLY] reveals [SECRET] about [MARK], offering [PARTY] a chance to gain influence with [SIDE]
+4. The Unusual Alliance - [PATRON] offers [PARTY] generous payment to arrange an alliance between an aristocratic house and a street gang
+5. The Stolen Inheritance - [MARK] claims that [THING] rightfully belongs to them, but [FOE] insists it was stolen by [SIDE]
+6. A Very Public Insult - [EVENT] humiliates [PATRON] before influential witnesses, and [PARTY] is asked to discover who arranged it
+
+### 2. Obstacle
+
+1. The Rival's Territory - [PARTY] must negotiate passage through [PLACE], controlled by [SIDE], whose leaders refuse to meet outsiders
+2. The Uncooperative Household - [MARK] knows [SECRET] but will only reveal it if [PARTY] can secure their position against [FOE]
+3. The Price of Loyalty - [SIDE] demands [PRICE] before agreeing to support [PARTY]'s proposed settlement
+4. The Divided Family - [PARTY] discovers that [ALLY] and [PATRON] belong to opposing factions and expect absolute loyalty
+5. The Secret Correspondence - [PARTY] must recover [THING] from [PLACE] before [FOE] discovers the identities of everyone involved
+6. The Gathering of Enemies - [EVENT] brings rival factions together at [PLACE], where one careless word could provoke open violence
+
+### 3. Complication
+
+1. The Hidden Benefactor - [PARTY] discovers that [PATRON] secretly finances [SIDE], using the gang's activities to weaken a political rival
+2. The Forbidden Romance - [ALLY] is secretly involved with [MARK], whose family or faction is bitterly opposed to theirs
+3. The Manufactured Feud - [SECRET] reveals that [FOE] deliberately provoked the conflict to conceal an altogether different scheme
+4. The Uncomfortable Evidence - [THING] proves that [SIDE] has been secretly working for [PATRON], despite publicly declaring them enemies
+5. The Unwanted Inheritance - [MARK] inherits [PLACE], discovering that its ownership carries obligations to both aristocratic families and the people living beneath it
+6. The Wrong Kind of Victory - [PARTY] helps [SIDE] defeat its rival, only to discover that the resulting power vacuum will expose innocent people to [FOE]
+
+### 4. Reversal
+
+1. The Sudden Betrayal - [ALLY] reveals that they have been reporting [PARTY]'s activities to [FOE] in exchange for [PRICE]
+2. The Public Accusation - [EVENT] exposes [SECRET], and [PARTY] is blamed for engineering the entire dispute
+3. The Alliance Collapses - [SIDE] abandons its agreement with [PARTY] after discovering that [PATRON] has been negotiating with its enemies
+4. The Underground Connection - [PARTY] discovers that the conflict above ground is being directed by [SIDE] from beneath [PLACE]
+5. The Blackmailer's Mistake - [MARK] threatens to expose [SECRET], but [PARTY] discovers that the evidence implicates someone far more powerful
+6. The Common Enemy - [PARTY] learns that [FOE] has been manipulating both sides, and that their feud is about to erupt into [EVENT]
+
+### 5. Climax
+
+1. The Grand Confrontation - [PARTY] brings rival factions together at [PLACE], where they must expose [SECRET] before negotiations collapse
+2. The Stolen Leverage - [PARTY] attempts to recover [THING] from [FOE], knowing that its contents could end the feud or make it worse
+3. The Unlikely Coalition - [PARTY] persuades [SIDE] and [ALLY] to unite against [FOE], despite their mutual distrust
+4. The Public Humiliation - [PARTY] exposes [PATRON]'s scheme during [EVENT], risking retaliation from every faction involved
+5. The Turf War - [FOE] launches an attack on [PLACE], forcing [PARTY] to choose which faction they will defend
+6. The Price of Peace - [PARTY] must offer [PRICE] to secure a settlement, deciding who must surrender territory, influence or reputation
+
+### 6. Resolution
+
+1. The Uneasy Peace - [SIDE] and its rival agree to a settlement, but [PARTY] knows that [SECRET] could reignite the feud
+2. The New Power - [PARTY] helps [ALLY] take control of [PLACE], creating a new faction with unexpected ambitions
+3. The Scandal Spreads - [EVENT] exposes the corruption of [PATRON], leaving several powerful figures disgraced and their rivals triumphant
+4. The Wrong Side Wins - [FOE] secures control of [THING] and gains influence over both the respectable districts and the streets below
+5. The Unexpected Beneficiary - [MARK] inherits [PLACE] and rewards [PARTY] with [PRICE], unaware that its greatest secret remains undiscovered
+6. The Next Feud - [PARTY] discovers that [SIDE] has been drawn into a much larger conflict involving another powerful faction and an extraordinary [SECRET]
+
+
+===== Adventure 6 : The Upheaval =====
+
+### 1. Foundation
+
+1. The Impossible Omen - [EVENT] strikes Londonopolis, and [PARTY] discovers that [SECRET] connects the catastrophe to an ancient power beneath [PLACE]
+2. The People's Revolt - [SIDE] declares a general uprising against the ruling order, asking [PARTY] to help seize control of [PLACE]
+3. The Returning Empire - [PATRON] offers [PARTY] extraordinary rewards to recover [THING], which may hold the key to stopping an ancient empire's return
+4. The Last Warning - [ALLY] arrives with evidence that [EVENT] will destroy Londonopolis unless [PARTY] can persuade rival factions to act together
+5. The Unlikely Revolutionary - [MARK], an apparently respectable aristocrat, secretly finances [SIDE] and claims that [FOE] is preparing something far worse than a revolution
+6. The End of Everything - [PARTY] witnesses an impossible phenomenon above [PLACE], while rival factions immediately begin fighting over what it means and who should control it
+
+### 2. Obstacle
+
+1. The Divided Revolution - [SIDE] splits into rival movements, each demanding that [PARTY] support its own vision of what must replace the old order
+2. The Ancient Defences - [PARTY] must penetrate [PLACE], where forgotten machinery protects [THING] from anyone attempting to interfere
+3. The Aristocratic Escape - [PATRON] offers [PARTY] passage aboard [RIDE], but only if they abandon the people trapped below
+4. The Unwilling Allies - [FOE] controls resources essential to stopping [EVENT], and refuses to cooperate unless [PARTY] pays an outrageous [PRICE]
+5. The Impossible Propaganda - [SECRET] reveals that [SIDE] has been spreading deliberately false accounts of [EVENT], turning the population against the only people who understand the danger
+6. The Failing City - [PARTY] must cross [PLACE] during [EVENT], where collapsing infrastructure, desperate crowds and strange transformations make every route dangerous
+
+### 3. Complication
+
+1. The Revolutionary Machine - [THING] can overthrow the ruling order, but activating it will also awaken the ancient power responsible for [EVENT]
+2. The Liberation Bargain - [SIDE] offers to end the oppression of an entire population, provided [PARTY] helps it make a dangerous agreement with [FOE]
+3. The False Messiah - [MARK] claims to speak for the returning power, promising salvation while secretly preparing to betray [SIDE]
+4. The Workers' Secret - [PARTY] discovers that generations of exploited workers have unknowingly maintained the machinery keeping [EVENT] at bay
+5. The Cosmic Opportunity - [SECRET] reveals that the catastrophe could be reversed, but only by surrendering something that [ALLY] considers more important than survival
+6. The Revolution's Price - [PARTY] discovers that [SIDE] intends to sacrifice an entire district of Londonopolis to secure victory over [FOE]
+
+### 4. Reversal
+
+1. The Ancient Awakening - [EVENT] awakens [FOE] beneath [PLACE], and the revolutionary struggle suddenly becomes a fight for survival
+2. The Betrayal of the People - [PATRON] secretly negotiates with [FOE], offering to preserve the privileges of the ruling class in exchange for abandoning [SIDE]
+3. The Revolution Splinters - [SIDE] seizes [PLACE], but its leaders immediately turn against one another over who should govern the new order
+4. The False Salvation - [PARTY] discovers that [THING] will not prevent [EVENT]; it will merely transfer the catastrophe somewhere else
+5. The Enemy of Yesterday - [ALLY] proposes an alliance with [FOE], arguing that the ancient enemy may be the only power capable of stopping something worse
+6. The World Comes Apart - [EVENT] transforms the landscape around [PLACE], separating [PARTY] from their allies and revealing that Londonopolis is only one part of a much larger disaster
+
+### 5. Climax
+
+1. The People's Last Stand - [PARTY] unites [SIDE] and its former enemies to defend [PLACE] while [EVENT] threatens to overwhelm the city
+2. The Impossible Choice - [PARTY] must decide whether to activate [THING] and save Londonopolis at the cost of destroying everything [SIDE] has fought to achieve
+3. The Great Betrayal - [PARTY] confronts [FOE] before the assembled factions, exposing [SECRET] and forcing everyone to choose a side
+4. The Final Bargain - [PARTY] negotiates with the ancient power at [PLACE], offering [PRICE] in exchange for the survival of the city
+5. The Last Flight - [PARTY] races aboard [RIDE] to deliver [THING] before [EVENT] reaches its final stage, pursued by enemies and desperate refugees
+6. The New World Begins - [PARTY] must choose who controls [THING] as [EVENT] reaches its climax, knowing that their decision will determine what kind of world survives
+
+### 6. Resolution
+
+1. The Revolution Triumphant - [SIDE] overthrows the old order, but [PARTY] discovers that the new rulers are already repeating its worst mistakes
+2. The Terrible Victory - [EVENT] is stopped, but [PLACE] is destroyed and [ALLY] reveals the terrible [PRICE] required to save the city
+3. The New Aristocracy - [PATRON] survives the catastrophe with extraordinary power, offering [PARTY] positions in a new order built upon the ruins
+4. The Unfinished Liberation - [SIDE] wins independence, but [FOE] escapes with [THING] and begins organising a counter-revolution
+5. The Strange New Age - [EVENT] permanently transforms Londonopolis, revealing that [SECRET] was only the first sign of an even greater change
+6. The End, Again - [PARTY] celebrates the survival of the world, until an impossible message arrives from [PLACE], announcing that the real catastrophe has only just begun
+
+
+
+
+
+

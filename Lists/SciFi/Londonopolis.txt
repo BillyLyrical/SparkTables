@@ -1,0 +1,1203 @@
+===== Londonopolis =====
+
+Londonopolis is a vast, ancient city sprawling across the Vancian wastelands of the far future, where civilisation has survived long enough to become something strange, extravagant and faintly ridiculous. Its streets combine the visual splendour of Golden Age pulp science fiction with the decadent antiquity of a world that has forgotten its own history: gaslit alleys beneath towering brass-and-glass skyscrapers, grand boulevards crowded with impossible machinery, alchemical laboratories belching luminous fumes, and aristocratic estates floating high above the rooftops in private flying cars. Wonders are commonplace, but so are their consequences. Alchemy promises miracles, immortality and limitless power, while its waste poisons rivers, mutates wildlife and seeps into the city's ancient drains. Beneath the polished avenues lies another Londonopolis: a vast underworld of sewers, forgotten tunnels, buried districts and subterranean kingdoms, inhabited by monstrous vermin, intelligent rats, wild sewer hogs and stranger things. The city is built upon layer after layer of vanished civilisations, discarded inventions and failed utopias; its inhabitants live among the ruins of futures that are themselves long forgotten. It is a place of perpetual smog, extravagant invention, beautiful decay and absurd contrasts, where a mechanical wonder might be purchased at a market stall, an immortal duke might be centuries old and terminally bored, and a talking homunculus might be considered perfectly respectable company.
+Londonopolis is also a city divided by class, and every level of society inhabits a different kind of adventure. Working-class children endure a world of hunger, dangerous jobs and petty exploitation: they scavenge rubbish heaps, collect bones and cigar ends, work as match sellers and chimney sweeps, and descend into the sewers to hunt alchemically mutated pests for a few coins. Inspired by the strange trades and desperate street life of Victorian London, these children form gangs, defend their territory, run small scams, settle grudges and conduct miniature wars through alleys, markets and rooftops. Their world is one of survival, friendship, betrayal and finding tomorrow's breakfast. Adults pursue larger ambitions: fortunes, discoveries, revenge, criminal empires, forbidden science, lost civilisations and the occasional scheme to save or destroy the world. Above them all, the wealthy and immortal aristocracy indulge in extravagant parties, elaborate wagers, eccentric collections, impossible romances and increasingly deranged entertainments, simply because they have exhausted every ordinary pleasure. Their boredom can be more dangerous than anyone else's hatred; a wager between ancient nobles might unleash a monster, destabilise a kingdom or threaten the entire planet, all for the amusement of an afternoon. Londonopolis draws upon Victorian social history, early science fiction, subterranean horror, absurdist comedy and decadent far-future fantasy: a world of toshers and bone-grubbers, street gangs and sewer queens, flying machines and alchemical miracles, ancient mysteries and ridiculous aristocratic excess. Beneath its humour lies genuine hardship; beneath its grime, astonishing wonders; and beneath its apparent civilisation, the suspicion that the whole city is balanced precariously over something vast, ancient and hungry.
+
+
+===== Roles =====
+
+### 1. Aristocratic Wonders
+
+1. Ether Duke - Owns three obsolete flying palaces
+2. Alchemist Prince - Turns sewage into expensive perfumes
+3. Clockwork Baroness - Collects mechanical servants and secrets
+4. Immortal Gentleman - Has forgotten several previous centuries
+5. Aether Inventor - Builds magnificent machines nobody understands
+6. Society Medium - Consults spirits for wealthy clients
+
+### 2. Respectable Professions
+
+1. Patent Wizard - Sells dubious inventions to aristocrats
+2. Sewer Inspector - Maps dangerous underground drainage systems
+3. Licensed Necromancer - Raises corpses for municipal employment
+4. Antiquarian Professor - Studies objects from forgotten futures
+5. Alchemical Surgeon - Repairs mutations for enormous fees
+6. Flying Coachman - Navigates wealthy passengers through smog
+
+### 3. Street Occupations
+
+1. Tosher - Hunts valuable rubbish beneath Londonopolis
+2. Bone Grubber - Collects bones for industrial rendering
+3. Cigar Collector - Resells aristocratic smoking leftovers
+4. Crossing Sweeper - Clears filthy pavements for tips
+5. Match Girl - Sells matches outside gentlemen's clubs
+6. Rat Catcher - Hunts sewer vermin for bounties
+
+### 4. Criminal Characters
+
+1. Gang Lieutenant - Controls several dangerous street corners
+2. Protection Collector - Extracts weekly payments from shopkeepers
+3. Confidence Trickster - Sells impossible cures to desperate citizens
+4. Gutter Fence - Trades stolen goods beneath bridges
+5. Alchemical Smuggler - Moves forbidden substances through hidden tunnels
+6. Gentleman Thief - Robs aristocrats without ruining their reputations
+
+### 5. Sewer Folk
+
+1. Sewer Child - Knows every drain beneath the district
+2. Queen Rat Herald - Claims mysterious authority over vermin
+3. Mudlark Mother - Leads families scavenging the riverbanks
+4. Hog Whisperer - Trains monstrous pigs for underground work
+5. Grub Farmer - Breeds edible insects beneath tenements
+6. Drain Preacher - Promises salvation through municipal sanitation
+
+### 6. Extraordinary Adventurers
+
+1. Wandering Swordsman - Seeks forgotten cities beyond the wastelands
+2. Time Traveller - Arrives from an inconveniently different century
+3. Monster Hunter - Tracks ancient horrors through abandoned boroughs
+4. Lost Explorer - Carries maps of impossible destinations
+5. Ruined Noble - Searches for a vanished inheritance
+6. Cosmic Detective - Investigates crimes involving impossible phenomena
+
+
+===== Ties =====
+
+### 1. Family Obligations
+
+1. Missing Parent - Disappeared while working beneath the sewers
+2. Inherited Debt - Your family owes an immortal aristocrat
+3. Disgraced Brother - Joined a particularly vicious street gang
+4. Runaway Daughter - Has discovered forbidden alchemical experiments
+5. Unwanted Heir - Stands to inherit a crumbling mansion
+6. Forgotten Ancestor - Appears in portraits throughout the district
+
+### 2. Criminal Loyalties
+
+1. Gang Brothers - Shared childhood and several terrible crimes
+2. Stolen Territory - Another gang occupies your favourite corner
+3. Protection Arrangement - A shopkeeper pays you for security
+4. Secret Fence - Buys everything you bring underground
+5. Blood Debt - Someone expects repayment for an old rescue
+6. Gang Rival - Once your closest childhood companion
+
+### 3. Aristocratic Entanglements
+
+1. Secret Patron - Funds your adventures for mysterious reasons
+2. Disappointed Duchess - Expects you to recover stolen jewellery
+3. Illegitimate Child - Has aristocratic blood and street manners
+4. Blackmail Correspondent - Knows your employer's most terrible secret
+5. Scientific Benefactor - Provides equipment and questionable instructions
+6. Society Scandal - Your reputation threatens several important families
+
+### 4. Sewer Connections
+
+1. Tosher Partner - Shares your underground discoveries and dangers
+2. Rat Queen Debt - You once spared her offspring
+3. Grub Merchant - Supplies food for your entire neighbourhood
+4. Sewer Orphan - Believes you rescued them years ago
+5. Drain Guide - Knows passages nobody else remembers
+6. Hog Hunter - Blames you for losing his livelihood
+
+### 5. Romantic Complications
+
+1. Impossible Sweetheart - Lives in an inaccessible flying palace
+2. Rival Suitor - Has considerably more money than you
+3. Former Lover - Now commands an opposing street gang
+4. Secret Admirer - Sends mysterious gifts through sewer drains
+5. Immortal Beloved - Remembers your previous twenty incarnations
+6. Marriage Contract - Signed by your ancestors centuries ago
+
+### 6. Extraordinary Relationships
+
+1. Talking Skull - Offers advice and unsolicited philosophical commentary
+2. Ancient Enemy - Has pursued your family across centuries
+3. Strange Companion - Claims to be your future descendant
+4. Mechanical Familiar - Remembers things you have forgotten
+5. Forgotten King - Believes you are his rightful successor
+6. Unlikely Alliance - You and your sworn enemy cooperate
+
+
+===== Needs =====
+
+### 1. Survival
+
+1. Find Food - Feed six hungry children before tomorrow
+2. Avoid Eviction - Pay the landlord's outrageous arrears
+3. Find Work - Secure employment before winter arrives
+4. Escape Hunger - Discover edible food beneath the streets
+5. Replace Boots - Your only shoes have dissolved
+6. Rescue Family - Someone has been taken underground
+
+### 2. Ambition
+
+1. Become Respectable - Escape the miserable working-class neighbourhood
+2. Buy Flying Car - Join the city's fashionable aristocracy
+3. Build Fortune - Become London's wealthiest alchemical entrepreneur
+4. Discover Immortality - Escape the indignity of ordinary death
+5. Own Territory - Control every street within the district
+6. Enter Society - Receive an invitation to aristocratic gatherings
+
+### 3. Criminal Enterprise
+
+1. Settle Scores - Humiliate the gang that betrayed you
+2. Steal Formula - Obtain a valuable alchemical patent
+3. Control Sewers - Eliminate rival scavenging operations
+4. Collect Protection - Recover unpaid debts from frightened shopkeepers
+5. Escape Authorities - Avoid the municipal constabulary's attention
+6. Recover Contraband - Find something buried beneath the district
+
+### 4. Scientific Curiosity
+
+1. Find Specimen - Capture an unusually intelligent sewer creature
+2. Test Formula - Discover what happens when ingredients combine
+3. Recover Machine - Locate an ancient experimental apparatus
+4. Understand Mutation - Discover why children develop strange abilities
+5. Contact Ancestors - Communicate with humanity's forgotten predecessors
+6. Open Portal - Reach somewhere beyond ordinary existence
+
+### 5. Personal Obsessions
+
+1. Find Meaning - Discover why civilisation continues existing
+2. Recover Memory - Remember who you were before immortality
+3. Prove Theory - Demonstrate that time moves backwards
+4. Impress Sweetheart - Acquire something spectacularly expensive and unnecessary
+5. Find Treasure - Locate the legendary Queen Rat hoard
+6. Escape Boredom - Invent a suitably extravagant adventure
+
+### 6. World-Shaking Ambitions
+
+1. Save Humanity - Prevent an ancient catastrophe from awakening
+2. Destroy Empire - Overthrow the immortal aristocratic establishment
+3. Stop Invasion - Prevent something enormous entering reality
+4. Restore Sun - Discover why daylight has diminished
+5. Rewrite History - Change an event from forgotten antiquity
+6. Find Earth - Discover what happened to humanity's birthplace
+
+
+===== Things =====
+
+### 1. Alchemical Marvels
+
+1. Philosopher's Egg - Contains a miniature artificial sun
+2. Bottled Youth - Restores youth but removes old memories
+3. Living Mercury - Flows towards nearby human thoughts
+4. Everlasting Candle - Burns with stolen years of life
+5. Transmutation Syringe - Turns ordinary flesh into precious metal
+6. Portable Homunculus - Contains a very argumentative artificial person
+
+### 2. Street Equipment
+
+1. Tosher's Hook - Retrieves valuables from filthy drains
+2. Grub Lantern - Illuminates tunnels with phosphorescent insects
+3. Bone Saw - Cuts through surprisingly resistant sewer creatures
+4. Rooftop Grapnel - Reaches windows above inaccessible streets
+5. Gang Knuckleduster - Bears the marks of three territories
+6. Pocket Shiv - Fashioned from an industrial packing blade
+
+### 3. Forgotten Technology
+
+1. Brass Memory Box - Replays somebody else's childhood memories
+2. Mechanical Eye - Sees invisible things and unpleasant truths
+3. Chronometer - Measures time in several incompatible directions
+4. Aether Compass - Points towards whatever you most desire
+5. Ancient Calculator - Predicts catastrophes with irritating accuracy
+6. Talking Automaton - Knows the location of forgotten treasure
+
+### 4. Documents and Papers
+
+1. Sewer Map - Shows tunnels abandoned before recorded history
+2. Alchemical Patent - Authorises a dangerously profitable invention
+3. Aristocratic Invitation - Grants entrance to forbidden society gatherings
+4. Gang Truce - Signed in blood and questionable ink
+5. Immortality Certificate - Proves somebody has died repeatedly
+6. Municipal Notice - Orders demolition of your entire neighbourhood
+
+### 5. Contraband
+
+1. Forbidden Powder - Causes temporary visions of ancient worlds
+2. Stolen Soul - Stored inside a decorative glass bottle
+3. Royal Sewer Key - Opens every municipal underground gate
+4. Unlicensed Familiar - A small creature with dangerous intelligence
+5. Counterfeit Elixir - Works perfectly, but only on Tuesdays
+6. Ancient Coin - Bears the portrait of tomorrow's emperor
+
+### 6. Extraordinary Relics
+
+1. Dying Star - Still burns inside a porcelain teapot
+2. Time Machine - Has already travelled somewhere without you
+3. Alien Crown - Whispers instructions in forgotten languages
+4. God Engine - Requires human dreams as operating fuel
+5. Queen Rat's Tooth - Commands lesser vermin when awakened
+6. Last Photograph - Shows Londonopolis before the world ended
+
+
+===== Places =====
+
+### 1. Aristocratic Londonopolis
+
+1. Aether Heights - Flying palaces drift above permanent cloud
+2. Crystal Crescent - Fashionable avenue of extravagant alchemical boutiques
+3. Immortal Club - Ancient gentlemen gamble with entire centuries
+4. The Grand Arcade - Sells fashionable inventions and imported curiosities
+5. Duchess's Gardens - Artificial countryside above the industrial smog
+6. Palace of Yesterday - Where aristocrats preserve obsolete civilisations
+
+### 2. Working-Class Districts
+
+1. Broken Chimneys - Endless rows of overcrowded industrial tenements
+2. Matchstick Alley - Children manufacture matches beside chemical furnaces
+3. Ragpicker's Market - Everything imaginable has already been discarded
+4. Seven Bells - Public house beneath a collapsing factory
+5. The Penny Quarter - Entire families inhabit single rented rooms
+6. Candlewick Row - Night workers sleep beneath perpetual darkness
+
+### 3. Criminal Territories
+
+1. Knife Corner - Three gangs dispute one miserable intersection
+2. Deadman's Passage - Stolen goods change hands after midnight
+3. The Red Steps - Gang headquarters beneath an abandoned theatre
+4. Blackmarket Crescent - Forbidden alchemical products trade openly here
+5. Broken Crown - Ruined palace occupied by street criminals
+6. Penny Dreadful Court - Criminals sell sensational stories and information
+
+### 4. The Underground
+
+1. Tosher's Mile - Scavengers sift ancient municipal waste
+2. Queen Rat's Palace - An enormous nest beneath parliament
+3. The Hog Tunnels - Wild pigs dominate flooded drainage chambers
+4. Blackwater Junction - Several forgotten sewers converge beneath Londonopolis
+5. Bonepicker's Stairs - Thousands of discarded bones accumulate here
+6. The Grub Warrens - Children harvest enormous edible insects underground
+
+### 5. Industrial Wonders
+
+1. Alchemical Works - Endless vats discharge luminous chemical waste
+2. Steam Cathedral - Enormous engines power the surrounding district
+3. The Brass Foundry - Manufactures mechanical servants for wealthy households
+4. Old Patent House - Failed inventions fill every corridor
+5. The Vivarium - Mutated creatures escape their glass enclosures
+6. The Chemical Gardens - Beautiful poisonous plants grow through factory ruins
+
+### 6. Forgotten Places
+
+1. Buried London - Ancient streets survive beneath modern foundations
+2. The Time Observatory - Scientists watch centuries passing outwards
+3. Underground Parliament - Forgotten politicians still debate obsolete legislation
+4. The Sunken Museum - Houses artefacts from extinct civilisations
+5. The Unfinished Tower - Its upper floors occupy another dimension
+6. The Last Station - Trains depart for impossible destinations
+
+
+===== Planets =====
+
+### 1. The Vancian Wastelands
+
+1. Earth - The distant birthplace of humanity, perhaps
+2. Gormenghast - A world entirely occupied by ancient architecture
+3. Dying Sol - Its failing sun illuminates forgotten kingdoms
+4. The Glass Desert - Crystalline dunes conceal buried cities
+5. Necropolis - Its inhabitants consider death an administrative inconvenience
+6. The Endless Plain - Ancient roads lead nowhere in particular
+
+### 2. Strange Worlds
+
+1. Planet of Mirrors - Every reflection lives independently elsewhere
+2. The Clockwork Moon - Its inhabitants measure time differently
+3. The Mushroom World - Enormous fungi support underground civilisations
+4. The Bone Planet - Entire continents consist of fossilised remains
+5. The Velvet Planet - Soft vegetation conceals enormous predators
+6. The Forgotten World - Nobody remembers how it was discovered
+
+### 3. Cosmic Ruins
+
+1. Dead Venus - Ancient pleasure domes survive beneath poisonous clouds
+2. The Rusting Moon - Abandoned machines still perform forgotten duties
+3. Saturn's Graveyard - Broken spacecraft orbit an enormous tomb
+4. The Hollow Planet - Its interior contains another civilisation
+5. The Ashen Sun - Emits strange colours and prophetic dreams
+6. The Wandering City - Entire metropolis travels between distant stars
+
+### 4. Aristocratic Destinations
+
+1. Pleasure Planet - Immortals enjoy elaborate and increasingly bizarre entertainments
+2. The Hunting Moon - Aristocrats pursue genetically engineered mythical beasts
+3. Crystal Resort - Wealthy visitors purchase artificial childhood memories
+4. The Eternal Ballroom - Guests dance through several centuries
+5. The Garden World - Its gardeners are artificial human replicas
+6. The Golden Asteroid - An extravagant private estate in space
+
+### 5. Dangerous Frontiers
+
+1. The Hungry Planet - Its vegetation consumes visiting explorers
+2. The Swine Moon - Intelligent pigs operate underground empires
+3. The Plague World - Mutated insects dominate abandoned settlements
+4. The Drowned Planet - Its cities remain inhabited underwater
+5. The Screaming Asteroid - Something inside broadcasts human voices
+6. The Red Frontier - Ancient machines attack approaching visitors
+
+### 6. Impossible Destinations
+
+1. The End of Time - A universe waiting for its conclusion
+2. The First World - Allegedly predates the creation of humanity
+3. The Backwards Planet - Events occur before their causes
+4. The Sleeping Universe - Its inhabitants are somebody's dreams
+5. The Last Dimension - Nothing exists beyond its boundaries
+6. Tomorrow's Earth - Humanity's future resembles its forgotten past
+
+
+===== Foes =====
+
+### 1. Sewer Monsters
+
+1. Queen Rat - Enormous intelligent matriarch commands subterranean vermin
+2. Wild Sewer Hogs - Feral pigs hunt scavengers through darkness
+3. Drain Leeches - Enormous parasites inhabit stagnant chemical water
+4. Grub Swarms - Mutated insects strip flesh from bones
+5. Sewer Crocodile - Ancient reptile inhabits abandoned drainage chambers
+6. The Blind Things - Pale predators navigate entirely through smell
+
+### 2. Street Threats
+
+1. Rival Gang - Territorial teenagers demand immediate payment
+2. Knife Boys - Young criminals attack isolated pedestrians
+3. Market Bruisers - Thugs enforce protection payments for merchants
+4. Rooftop Snipers - Slingstone gangs attack from chimney tops
+5. The Ragged Mob - Angry workers gather around burning factories
+6. Street Ambushers - Opportunists wait beneath poorly illuminated bridges
+
+### 3. Industrial Horrors
+
+1. Runaway Homunculus - Artificial servant develops murderous independence
+2. Chemical Sludge - Living waste consumes whatever it touches
+3. Brass Executioner - Obsolete automaton continues enforcing forgotten laws
+4. Alchemical Vermin - Mutated rats reproduce faster than sanitation workers
+5. Furnace Wraith - Burned workers haunt abandoned industrial machinery
+6. Living Machinery - Factory equipment develops predatory intelligence
+
+### 4. Aristocratic Enemies
+
+1. Immortal Duke - Treats ordinary people as temporary entertainment
+2. Alchemist Baron - Experiments upon unwilling working-class subjects
+3. Mechanical Aristocrat - Has replaced almost everything with machinery
+4. The Patent Witch - Protects inventions through supernatural contracts
+5. Gentleman Collector - Acquires rare people as household curiosities
+6. The Hollow Queen - Rules through beautifully disguised mechanical servants
+
+### 5. Extraordinary Predators
+
+1. Time Eater - Consumes years from living human beings
+2. Thought Collector - Steals memories and sells them elsewhere
+3. Walking Cathedral - Ancient building pursues intruders across wastelands
+4. The Pale Astronomer - Watches humanity through enormous invisible telescopes
+5. Moon Beast - Descends during unusually bright nights
+6. Forgotten God - Awakens beneath the oldest foundations
+
+### 6. Cosmic Dangers
+
+1. Star Devourer - Slowly consumes inhabited planets and their histories
+2. Dimension Parasite - Feeds upon cracks between alternate realities
+3. Ancient Machine - Attempts to restore an extinct civilisation
+4. The Last Emperor - Claims authority over all possible futures
+5. Living Comet - Carries infectious organisms between distant worlds
+6. The Unmaking - Erases places from memory and existence
+
+
+===== Sides =====
+
+### 1. Aristocratic Establishment
+
+1. House Ether - Controls flying transport and atmospheric property
+2. The Immortal Club - Wealthy ancients govern fashionable society
+3. Alchemical College - Regulates respectable scientific experimentation and patents
+4. The Patent Lords - Own nearly every profitable invention
+5. The Crystal Families - Control luxury goods and artificial memories
+6. The Yesterday Society - Seeks restoration of ancient aristocratic privileges
+
+### 2. Working-Class Organisations
+
+1. Tosher Brotherhood - Protects sewer scavengers and underground territories
+2. Match Girls Union - Organises children against factory exploitation
+3. Bonepicker Association - Controls trade in recovered bones
+4. The Grub Cooperative - Supplies affordable food to tenements
+5. Chimney Sweepers Guild - Knows every rooftop in Londonopolis
+6. The Ragged Parliament - Represents the city's dispossessed workers
+
+### 3. Street Gangs
+
+1. Red Knives - Controls territory around the Seven Bells
+2. The Brass Rats - Steals machinery and alchemical equipment
+3. Penny Dreadfuls - Runs protection rackets and information networks
+4. Chimney Devils - Dominates rooftops and elevated walkways
+5. The Black Buttons - Specialises in pickpocketing wealthy visitors
+6. Little Emperors - Claims sovereignty over several working-class streets
+
+### 4. Underground Powers
+
+1. Queen Rat's Court - Commands intelligent vermin beneath the city
+2. The Hog Kingdom - Feral pigs control the deeper tunnels
+3. Sewer Saints - Preach salvation through underground scavenging
+4. The Blind Brotherhood - Navigates passages without light or maps
+5. Blackwater Families - Inherit profitable sewer hunting territories
+6. The Grub Mothers - Control subterranean insect farms and nurseries
+
+### 5. Unusual Organisations
+
+1. Society of Impossible Inventors - Exchanges inventions nobody can operate
+2. The Timekeepers - Attempt to regulate temporal disturbances
+3. League of Extraordinary Gentlemen - Pursues spectacular adventures and terrible mysteries
+4. The Necromantic Union - Organises employment for resurrected municipal workers
+5. The Order of Yesterday - Preserves obsolete customs and technologies
+6. The Cosmic Correspondence Club - Exchanges letters with distant civilisations
+
+### 6. Dangerous Movements
+
+1. The Sun Restorationists - Believe the sun can be repaired
+2. The Last Humanists - Oppose artificial and alchemical humanity
+3. The Immortality Front - Demands eternal life for everybody
+4. The Sewer Revolutionaries - Plan an uprising from underground
+5. The New Morlocks - Seek to reclaim the surface
+6. The Children First - Demand an end to child labour
+
+
+===== Twists =====
+
+### 1. Betrayals
+
+1. Secret Employer - Your benefactor finances the opposing gang
+2. False Friend - Your companion has already sold everything
+3. Hidden Heir - The missing aristocratic heir is your enemy
+4. Stolen Discovery - Somebody else has patented your invention
+5. Paid Witness - Your closest ally testifies against you
+6. Inherited Treachery - Your family founded the enemy organisation
+
+### 2. Unwelcome Discoveries
+
+1. Living Sewer - The entire drainage system is alive
+2. False Memories - Your childhood belongs to somebody else
+3. Artificial Sun - The daylight comes from machinery
+4. Missing Children - Sewer workers have vanished underground
+5. Talking Corpses - The dead remember an entirely different history
+6. Friendly Monster - The terrifying creature is protecting someone
+
+### 3. Alchemical Complications
+
+1. Unexpected Mutation - Your experiment produces something surprisingly intelligent
+2. Contaminated Water - Entire neighbourhoods develop unusual physical characteristics
+3. Immortality Failure - Your benefactor cannot remember their identity
+4. Runaway Homunculus - The artificial servant demands legal recognition
+5. Explosive Formula - The mixture reacts to nearby emotions
+6. Borrowed Youth - Somebody else begins ageing rapidly
+
+### 4. Criminal Complications
+
+1. Gang Truce - Your enemies propose an inconvenient alliance
+2. Territorial Dispute - The crime scene occupies three gang territories
+3. Missing Contraband - Your stolen goods have disappeared again
+4. Police Informant - Someone has already betrayed the entire operation
+5. Unexpected Witness - A child saw absolutely everything
+6. Wrong Target - You have kidnapped an immortal duke
+
+### 5. Cosmic Reversals
+
+1. Time Reversal - Yesterday happens again, with minor differences
+2. Forgotten Future - Your destination remembers you arriving tomorrow
+3. Alien Inheritance - An extinct civilisation has adopted you
+4. Duplicate London - Another Londonopolis exists beneath this one
+5. The False Universe - The stars are painted machinery
+6. Ancient Prophecy - The foretold saviour is your landlord
+
+### 6. Absurd Misfortunes
+
+1. Royal Summons - You have inherited the sewer monarchy
+2. Accidental Celebrity - Your photograph appears on every billboard
+3. Unexpected Wedding - You are married to an automaton
+4. Municipal Promotion - You become chief inspector of vermin
+5. Philosophical Pigs - The sewer hogs demand representation
+6. Expensive Rescue - Your rescuers expect aristocratic levels of payment
+
+
+===== Rides =====
+
+### 1. Aristocratic Transport
+
+1. Aether Automobile - Floats above traffic using bottled lightning
+2. Brass Flying Carriage - Drawn by mechanical winged horses
+3. Personal Skychair - Carries one passenger above the rooftops
+4. Imperial Hovercoach - Transports aristocratic families between private estates
+5. Ornithopter Sedan - Flaps enormous mechanical wings through smog
+6. Floating Palanquin - Carried by invisible alchemical servants
+
+### 2. Working-Class Transport
+
+1. Handcart - Carries scavenged rubbish through crowded streets
+2. Sewer Sledge - Slides across underground drainage channels
+3. Pushbike - Ancient pedal transport with unreliable brakes
+4. Barrel Raft - Floats through flooded municipal tunnels
+5. Goods Trolley - Carries industrial scrap between workshops
+6. Chimney Harness - Allows dangerous travel across rooftops
+
+### 3. Street Gang Transport
+
+1. Roller Board - Carries teenagers downhill through narrow alleys
+2. Rooftop Pulley - Swings gang members between adjoining buildings
+3. Modified Wheelbarrow - Races through crowded market streets
+4. Sewer Punt - Navigates underground rivers and drainage channels
+5. Spring Boots - Propel daring criminals over low rooftops
+6. Human Rickshaw - Pulled by unusually strong hired labourers
+
+### 4. Extraordinary Mounts
+
+1. Mechanical Horse - Requires daily winding and occasional blacksmithing
+2. Giant Sewer Hog - Surprisingly fast and extremely temperamental
+3. Mutated Hound - Tracks invisible creatures through chemical waste
+4. Flying Lizard - Prefers eating its owner's luggage
+5. Clockwork Ostrich - Runs faster than ordinary municipal transport
+6. Intelligent Mule - Understands human speech but dislikes everyone
+
+### 5. Industrial Transport
+
+1. Steam Tractor - Hauls enormous loads through polluted streets
+2. Underground Locomotive - Carries workers through forgotten sewer networks
+3. Aether Elevator - Travels vertically between industrial districts
+4. Mechanical Wheelbarrow - Operated by a temperamental miniature engine
+5. Factory Monorail - Connects distant workshops and chemical plants
+6. Pneumatic Tube - Transports small passengers through narrow pipes
+
+### 6. Wasteland Travel
+
+1. Sand Skimmer - Crosses dunes on ancient repulsion engines
+2. Walking Caravan - Enormous mechanical beast carries travelling merchants
+3. Desert Buggy - Rattles across ancient highways and wastelands
+4. Clockwork Camel - Requires winding after every ten miles
+5. Aether Balloon - Drifts above ruins and poisonous clouds
+6. Walking House - Travels slowly between distant settlements
+
+
+===== Ships =====
+
+### 1. Aether Vessels
+
+1. Imperial Skyship - Carries aristocrats between distant floating estates
+2. Brass Air Frigate - Armed with experimental alchemical artillery
+3. Pleasure Zeppelin - Hosts extravagant parties above the clouds
+4. Flying Merchantman - Trades exotic goods between distant cities
+5. Ornithopter Cruiser - Travels through storms on mechanical wings
+6. Royal Aerostat - Official vessel of the immortal monarchy
+
+### 2. Spacecraft
+
+1. Ancient Starship - Operates using forgotten technological principles
+2. Aether Rocket - Reaches distant planets through unstable dimensions
+3. Brass Orbiter - Circles a dying and forgotten world
+4. Crystal Spaceship - Grows new components from living minerals
+5. Time Vessel - Travels through centuries rather than distances
+6. Pleasure Capsule - Luxury accommodation for interplanetary aristocrats
+
+### 3. Wasteland Vessels
+
+1. Sand Galleon - Sails across enormous dunes on metal runners
+2. Walking Battleship - Crosses deserts on mechanical legs
+3. Rusted Ark - Carries survivors from extinct civilisations
+4. Nomad Barge - Travels between settlements carrying travelling merchants
+5. Fossil Cruiser - Built around the skeleton of something enormous
+6. Desert Zeppelin - Drifts above poisonous winds and ancient ruins
+
+### 4. Underground Vessels
+
+1. Sewer Submarine - Navigates flooded tunnels beneath Londonopolis
+2. Drainage Barge - Carries scavengers through underground waterways
+3. Mole Machine - Burrows through foundations and ancient stone
+4. Grub Transporter - Moves enormous insect harvests between farms
+5. Brass Bathysphere - Explores submerged underground chambers and reservoirs
+6. Rat Boat - Built and operated by intelligent rodents
+
+### 5. Forgotten Fleets
+
+1. Ghost Frigate - Appears in different centuries without warning
+2. Royal Star Barge - Carries an extinct civilisation's treasures
+3. Dead Moon Lander - Still broadcasts its original landing instructions
+4. Imperial Dreadnought - Its crew have been dead millennia
+5. Clockwork Ark - Contains thousands of sleeping artificial people
+6. The Last Voyager - Has never discovered where it travels
+
+### 6. Extraordinary Vessels
+
+1. Living Spaceship - Grows new organs to repair damage
+2. Dimensional Ferry - Crosses between incompatible versions of reality
+3. Cosmic Pleasure Yacht - Owned by a bored immortal deity
+4. Star Whale - Carries entire settlements within its body
+5. The Impossible Ship - Its interior exceeds its exterior dimensions
+6. Time Ghost - Appears only after its destruction
+
+
+===== Folk =====
+
+### 1. Londonopolis Society
+
+1. Immortal Aristocrats - Wealthy ancient families inhabit perpetual luxury
+2. Respectable Citizens - Maintain appearances amid universal social decay
+3. Industrial Workers - Labour beneath the city's enormous factories
+4. Street Children - Survive through scavenging, gangs and ingenuity
+5. Sewer Families - Generations have lived beneath Londonopolis
+6. Wandering Gentlemen - Adventurers with peculiar histories and ambitions
+
+### 2. Working-Class Communities
+
+1. Tosher Clans - Families specialise in recovering underground valuables
+2. Match Girls - Children labour in dangerous chemical factories
+3. Ragpickers - Collect discarded possessions for resale and recycling
+4. Mudlarks - Search riverbanks for forgotten treasures
+5. Bone Grubbers - Recover skeletal remains for industrial purposes
+6. Chimney Sweeps - Navigate rooftops and industrial ventilation shafts
+
+### 3. Unusual Humans
+
+1. Alchemical Mutants - Human beings altered by industrial contamination
+2. Mechanical Men - Artificial people seeking recognition and employment
+3. Immortal Labourers - Ancient workers unable to afford retirement
+4. Artificial Aristocrats - Manufactured people raised in wealthy households
+5. Time Displaced - Individuals stranded from incompatible historical periods
+6. Dreaming Children - Youngsters who remember things not yet happened
+
+### 4. Underground Peoples
+
+1. Intelligent Rats - Organised rodents with elaborate royal customs
+2. Sewer Hogs - Descendants of escaped industrial breeding stock
+3. Blind Tosher Folk - Navigate underground through sound and scent
+4. Grub Farmers - Communities living inside enormous insect colonies
+5. Drain Dwellers - Pale underground people avoiding daylight entirely
+6. The Forgotten - People abandoned beneath the city generations ago
+
+### 5. Extraordinary Visitors
+
+1. Wandering Immortals - Seek novelty in an exhausted universe
+2. Alien Antiquarians - Collect human objects from extinct civilisations
+3. Lost Time Travellers - Arrive without understanding the current century
+4. Cosmic Aristocrats - Treat entire planets as private playgrounds
+5. Mechanical Pilgrims - Travel seeking their mysterious original creators
+6. Wasteland Nomads - Carry stories from distant ruined kingdoms
+
+### 6. Mythical Peoples
+
+1. Morlocks - Underground descendants of forgotten industrial humanity
+2. Eloi - Beautiful surface dwellers with peculiar vulnerabilities
+3. Homunculi - Artificial people created through alchemical experimentation
+4. Clockwork Faeries - Tiny mechanical creatures inhabiting old machinery
+5. Star Children - Humans born beneath unusual celestial phenomena
+6. Ancient Gods - Former inhabitants of an earlier universe
+
+
+===== Magic =====
+
+### 1. Everyday Alchemy
+
+1. Instant Soup - Powdered ingredients produce questionable nutritional miracles
+2. Memory Perfume - Smelling it recalls somebody else's childhood
+3. Talking Ink - Written words occasionally answer their readers
+4. Self-Cleaning Gloves - Remove dirt but leave strange stains
+5. Pocket Homunculus - Performs minor tasks and demands regular feeding
+6. Eternal Matches - Ignite anything except their owner's cigarettes
+
+### 2. Forbidden Experiments
+
+1. Flesh Transmutation - Changes human bodies into unexpected substances
+2. Soul Extraction - Separates consciousness from its physical container
+3. Time Distillation - Produces liquid minutes for later consumption
+4. Artificial Resurrection - Restores bodies with unpredictable personalities
+5. Living Architecture - Buildings grow and adapt to inhabitants
+6. Universal Solvent - Dissolves almost anything, including certain memories
+
+### 3. Sewer Sorcery
+
+1. Queen Rat's Blessing - Grants command over ordinary sewer vermin
+2. Grub Divination - Reads future events through insect movements
+3. Blackwater Curse - Causes victims to smell perpetually underground
+4. Bone Communion - Allows conversation with discarded human remains
+5. Hog Pact - Exchanges human memories for monstrous strength
+6. Drain Whispers - Reveals secrets carried through underground waterways
+
+### 4. Ancient Wonders
+
+1. Philosopher's Stone - Changes base metals into precious substances
+2. Eternal Flame - Burns without consuming ordinary material fuel
+3. The Unaging Mirror - Shows its owner at their best
+4. Invisible Crown - Grants authority over forgotten kingdoms
+5. Star Compass - Finds destinations beyond ordinary space
+6. The Speaking Door - Opens only for someone genuinely lost
+
+### 5. Temporal Magic
+
+1. Borrowed Yesterday - Repeats one event from your past
+2. Stolen Tomorrow - Removes one possible future from existence
+3. Chronological Curse - Makes every wound happen before its cause
+4. Time Pocket - Stores objects outside ordinary chronological existence
+5. Ancestral Echo - Summons memories from your distant descendants
+6. The Eternal Afternoon - Traps victims inside endless twilight
+
+### 6. Cosmic Sorcery
+
+1. Star Invocation - Summons something watching from distant space
+2. Dimensional Key - Unlocks passages between impossible worlds
+3. Cosmic Bargain - Trades something precious for universal knowledge
+4. Dream Geography - Allows travel through other people's dreams
+5. The Unmaking Word - Removes one thing from reality
+6. God's Last Spell - Rewrites the laws of existence temporarily
+
+
+===== Politics =====
+
+### 1. Class Conflict
+
+1. Child Labour Laws - Aristocrats debate whether children require weekends
+2. Sewer Rights - Scavengers demand ownership of recovered property
+3. Flying Privileges - Wealthy citizens reserve the skies for themselves
+4. Alchemical Pollution - Factories deny responsibility for mutated neighbourhoods
+5. Bread Riots - Hungry workers protest increasingly expensive food
+6. Immortality Taxes - Government considers taxing eternal aristocratic fortunes
+
+### 2. Municipal Government
+
+1. Lord Mayor - Has not appeared publicly for centuries
+2. Sewer Ministry - Employs children to investigate underground disturbances
+3. Department of Alchemy - Licenses inventions and ignores industrial accidents
+4. Sanitation Authority - Claims the underground belongs to nobody
+5. Constabulary Office - Maintains order through highly selective enforcement
+6. Ministry of Time - Regulates unauthorised historical interference
+
+### 3. Aristocratic Politics
+
+1. Immortal Succession - Ancient families dispute ownership of eternity
+2. Patent Monopoly - Inventors demand exclusive rights to discoveries
+3. Flying Estates - Wealthy families claim ownership of airspace
+4. The Royal Pretender - Several immortals claim the throne
+5. Society Reformers - Aristocrats propose improving the poor's entertainment
+6. The Yesterday Party - Advocates restoration of ancient social hierarchies
+
+### 4. Street Politics
+
+1. Gang Sovereignty - Teenagers claim independent control of neighbourhoods
+2. Market Rights - Merchants resist criminal protection payments
+3. Street Elections - Rival gangs organise suspiciously competitive voting
+4. Public Executions - Authorities attempt to discourage petty criminality
+5. The Corner Question - Every gang disputes territorial boundaries
+6. Children's Parliament - Young workers demand representation and better conditions
+
+### 5. Revolutionary Movements
+
+1. The Morlock Question - Underground peoples demand surface political representation
+2. Anti-Alchemical League - Campaigns against industrial experimentation and contamination
+3. Immortality for All - Demands eternal life regardless of wealth
+4. The Great Sewer Strike - Underground workers refuse dangerous scavenging duties
+5. The People's Sun - Proposes publicly owned artificial daylight
+6. Abolish the Aristocracy - Revolutionary movement targets immortal privilege
+
+### 6. Cosmic Politics
+
+1. Planetary Independence - Distant colonies reject London's ancient authority
+2. Interstellar Patent War - Competing empires dispute ownership of inventions
+3. Temporal Sovereignty - Civilisations argue over ownership of history
+4. The Human Question - Debates whether artificial people deserve rights
+5. Galactic Aristocracy - Immortal families claim universal hereditary privileges
+6. The Last Constitution - Nobody remembers which universe it governs
+
+
+===== Vibes =====
+
+### 1. Street Atmosphere
+
+1. Perpetual Smog - Sunlight struggles through industrial chemical haze
+2. Gaslit Alleys - Yellow illumination reveals suspicious nocturnal activities
+3. Rainy Cobblestones - Chemical rain leaves rainbow-coloured puddles everywhere
+4. Crowded Pavements - Street hawkers compete with shouting children
+5. Flying Traffic - Brass automobiles drift between chimney stacks
+6. Endless Construction - Workers rebuild buildings nobody remembers destroying
+
+### 2. Working-Class Life
+
+1. Breakfast Smoke - Tenement chimneys release thousands of cooking fires
+2. Ragged Children - Small hands carry enormous industrial burdens
+3. Public Washhouses - Families queue beside steaming communal baths
+4. Market Shouting - Traders advertise questionable food and medicines
+5. Cheap Lodgings - Hundreds sleep in cramped communal rooms
+6. Factory Whistles - Entire neighbourhoods organise life around machinery
+
+### 3. Alchemical Decay
+
+1. Luminous Waste - Glowing industrial runoff trickles through gutters
+2. Singing Drains - Chemical water produces strange musical vibrations
+3. Purple Fog - Mutated insects emerge from contaminated factories
+4. Metallic Rain - Tiny droplets leave silver stains everywhere
+5. Breathing Walls - Old brickwork expands and contracts mysteriously
+6. Sweet Poison - Beautiful fragrances conceal dangerously toxic vapours
+
+### 4. Aristocratic Excess
+
+1. Floating Gardens - Exotic plants grow above polluted rooftops
+2. Crystal Champagne - Artificially aged wine contains genuine memories
+3. Mechanical Servants - Brass attendants perform endless domestic duties
+4. Extravagant Masquerades - Guests wear costumes from extinct civilisations
+5. Immortal Fashion - Aristocrats constantly reinvent their physical appearances
+6. Aether Fireworks - Elaborate explosions illuminate the artificial night
+
+### 5. Underground Atmosphere
+
+1. Blackwater Dripping - Endless droplets echo through enormous tunnels
+2. Phosphorescent Mould - Walls glow with poisonous green patterns
+3. Rat Choirs - Thousands of rodents communicate beneath the streets
+4. Ancient Brickwork - Forgotten inscriptions cover damp underground walls
+5. Floating Debris - Household rubbish forms miniature underground islands
+6. Sewer Starlight - Strange luminous creatures illuminate flooded passages
+
+### 6. Cosmic Melancholy
+
+1. Dying Sunsets - The horizon glows with exhausted colours
+2. Ancient Silence - Forgotten machines sleep beneath enormous cities
+3. Distant Moons - Strange celestial bodies drift above Londonopolis
+4. Endless Antiquity - Everything seems older than human civilisation
+5. Forgotten Futures - Ruined technology suggests impossible former achievements
+6. Beautiful Decay - The universe continues despite its obvious exhaustion
+
+
+===== Events =====
+
+### 1. Street Happenings
+
+1. Gang Coronation - Teenagers crown their newest neighbourhood king
+2. Market Riot - Mutated produce causes a public disturbance
+3. Missing Children - Sewer workers fail to return home
+4. Street Festival - Aristocrats celebrate above starving neighbourhoods
+5. Public Duel - Two gentlemen dispute an ancient insult
+6. Rooftop Chase - Criminals flee across the chimney tops
+
+### 2. Industrial Disasters
+
+1. Alchemical Explosion - Factory runoff mutates the surrounding district
+2. Escaped Homunculi - Artificial workers disappear into residential streets
+3. Sewer Collapse - Entire neighbourhoods discover underground connections
+4. Furnace Failure - Industrial machinery begins producing living creatures
+5. Toxic Flood - Chemical water overwhelms the lower districts
+6. Mechanical Uprising - Factory equipment refuses further human instructions
+
+### 3. Aristocratic Affairs
+
+1. Immortal Wedding - Two ancient dynasties renew their alliance
+2. Patent Auction - Extraordinary inventions attract dangerous bidders
+3. Flying Parade - Aristocrats display their newest aerial automobiles
+4. Society Scandal - A duke's artificial ancestry becomes public
+5. The Grand Hunt - Wealthy gentlemen pursue escaped sewer monsters
+6. Royal Invitation - An ordinary citizen receives unexpected aristocratic patronage
+
+### 4. Municipal Disturbances
+
+1. Sanitation Strike - Sewer scavengers refuse dangerous underground work
+2. Emergency Decree - Authorities close several working-class neighbourhoods
+3. Rat Epidemic - Vermin invade the wealthiest residential districts
+4. Water Rationing - Municipal authorities restrict drinking water supplies
+5. Children's Protest - Young workers march against factory conditions
+6. Midnight Curfew - Constables enforce unpopular new regulations
+
+### 5. Extraordinary Occurrences
+
+1. Time Disturbance - Yesterday's events begin happening again
+2. Falling Starship - An ancient vessel crashes outside Londonopolis
+3. Talking Moon - The night sky addresses ordinary citizens
+4. Resurrection Parade - Historical figures return demanding unpaid pensions
+5. Dimensional Breach - Something enormous enters through a factory wall
+6. The Missing Sun - Daylight disappears for several consecutive days
+
+### 6. World-Shaking Events
+
+1. The Great Awakening - An ancient civilisation emerges beneath the wastelands
+2. Cosmic Invasion - Strange visitors arrive claiming ancestral ownership
+3. Immortality Plague - Ordinary citizens suddenly stop ageing
+4. The Last Revolution - Every social class rises simultaneously
+5. Planetary Collapse - The foundations of the world begin shifting
+6. End of Time - Every clock in existence stops
+
+
+===== Extras =====
+
+### 1. Street Characters
+
+1. Penny Whistler - Sells musical performances outside public houses
+2. Old Mrs Griggs - Knows everybody's business and several secrets
+3. Three-Fingered Alf - Collects abandoned boots for resale
+4. Little Sparrow - Delivers messages across dangerous gang territories
+5. Professor Noodle - Sells homemade remedies from a wheelbarrow
+6. Blind Bert - Predicts weather through his unusually sensitive teeth
+
+### 2. Working-Class Oddities
+
+1. Cigar-End Charlie - Collects discarded aristocratic smoking materials
+2. Soap Annie - Makes questionable soap from industrial waste
+3. Mudlark Minnie - Finds valuable jewellery beneath the riverbanks
+4. Bucket Jack - Carries everything in enormous metal buckets
+5. Candlewick Ned - Sells second-hand candles by weight
+6. Ratbag Ronnie - Keeps several suspiciously intelligent pet rats
+
+### 3. Aristocratic Eccentrics
+
+1. Lord Pompous - Collects extinct species in glass cabinets
+2. Duchess Delirium - Hosts parties lasting several consecutive decades
+3. Sir Reginald Brass - Has replaced his entire digestive system
+4. Lady Yesterday - Dresses exclusively in historical fashions
+5. Countess Clockwork - Arrives precisely yesterday for every appointment
+6. Baron Von Bother - Considers ordinary inconvenience a national emergency
+
+### 4. Municipal Personalities
+
+1. Inspector Plod - Investigates crimes with extraordinary determination and incompetence
+2. Sewer Clerk - Maintains records of unregistered underground inhabitants
+3. Mr Grout - Repairs walls with questionable enthusiasm
+4. Official Tiddle - Issues permits for entirely imaginary activities
+5. Constable Knob - Arrests people for suspicious appearances
+6. Sanitation Nurse - Treats chemical mutations with herbal remedies
+
+### 5. Underground Personalities
+
+1. Queen Rat's Ambassador - Demands tribute in cheese and silver
+2. Old Tosher Tom - Knows where everything valuable disappears
+3. Grub Girl Greta - Breeds enormous insects for local restaurants
+4. Hog King Harold - Claims hereditary ownership of drainage tunnels
+5. Blind Molly - Navigates by listening to dripping water
+6. Bonepicker Bill - Collects skulls and tells their stories
+
+### 6. Extraordinary Strangers
+
+1. The Wandering Swordsman - Challenges strangers to historically significant duels
+2. Mr Nobody - Claims to have invented humanity
+3. The Time Traveller - Insists the apocalypse happened next Tuesday
+4. Professor Impossible - Demonstrates things that should not exist
+5. The Last Explorer - Has returned from somewhere nobody remembers
+6. The Man From Tomorrow - Knows precisely how everything goes wrong
+
+
+===== Mysteries =====
+
+### 1. Beneath Londonopolis
+
+1. The Queen Rat - Is she animal, immortal or human?
+2. The Lost Borough - Why was an entire district buried?
+3. The Sewer Kingdom - Who built its enormous underground palace?
+4. The Missing Tosher - Where do scavengers disappear underground?
+5. The Ancient Drains - What flows beneath the oldest tunnels?
+6. The Underground Children - Why do some never return?
+
+### 2. Alchemical Secrets
+
+1. The Eternal Formula - Who discovered the secret of immortality?
+2. The Living Waste - Why does factory runoff reproduce?
+3. The Philosopher's Egg - What is actually growing inside?
+4. The Missing Inventor - Who stole the original human-making formula?
+5. The Artificial Sun - What happens when it stops?
+6. The Alchemical Plague - Who deliberately contaminated the water?
+
+### 3. Aristocratic Conspiracies
+
+1. The Immortal Families - What happened to their original ancestors?
+2. The Flying Estates - Why are they gradually ascending?
+3. The Patent Conspiracy - Who owns every major invention?
+4. The Yesterday Society - What are they restoring secretly?
+5. The Missing Duke - Why does nobody remember him?
+6. The Mechanical Aristocrats - Which nobles are secretly artificial?
+
+### 4. Forgotten History
+
+1. The First London - What civilisation existed before this one?
+2. The Buried Machines - Who constructed the enormous underground engines?
+3. The Lost Century - Why is an entire century missing?
+4. The Last Photograph - Who took it and when?
+5. The Ancient Highway - Where does the forgotten road lead?
+6. The Previous Apocalypse - How many times has civilisation ended?
+
+### 5. Cosmic Mysteries
+
+1. The Dying Sun - Is something deliberately extinguishing it?
+2. The Wandering Moon - Why does it change position?
+3. The Star Signals - Who is broadcasting through distant constellations?
+4. The Time Observatory - What is approaching from tomorrow?
+5. The Hollow Earth - What civilisation inhabits the interior?
+6. The Cosmic Correspondence - Who has been answering our letters?
+
+### 6. Impossible Questions
+
+1. The Last Human - Is anybody still entirely human?
+2. The Eternal City - Why does Londonopolis never finally collapse?
+3. The Sleeping God - What dreams beneath the foundations?
+4. The End of Time - What happens when everything finishes?
+5. The Vancian Wastelands - What lies beyond their furthest horizon?
+6. The Great Secret - Who remembers what the world was for?
+
+
+===== Plot - Child =====
+
+
+### 1. Act 1 - Opening Hook
+
+1. [HERO] discovers [THING] beneath [PLACE], and suddenly everyone wants it.
+2. [ALLY] disappears while working in [PLACE], leaving behind [SECRET].
+3. [FOE] accuses [HERO] of stealing [THING] from [SIDE].
+4. [MARK] offers [HERO] a small fortune to recover [THING].
+5. [EVENT] drives [HERO] and [ALLY] into the forbidden tunnels beneath [PLACE].
+6. [PATRON] hires [HERO] to investigate why children are vanishing from [PLACE].
+
+### 2. Act 2 - Early Trials
+
+1. [HERO] recruits [ALLY] from a rival gang controlling [PLACE].
+2. [FOE] sends street toughs to steal [THING] from [HERO].
+3. [HERO] discovers [SECRET] while searching the rubbish heaps of [PLACE].
+4. [SIDE] demands [PRICE] before allowing passage through their territory.
+5. [ALLY] discovers that [MARK] has been lying about [THING].
+6. [EVENT] floods [PLACE], trapping [HERO] and [ALLY] underground.
+
+### 3. Act 3 - Complications and Revelations
+
+1. [HERO] discovers [FOE] has secretly allied with [SIDE].
+2. [THING] reveals [SECRET], making [HERO] the target of everyone.
+3. [ALLY] betrays [HERO] after being promised [PRICE] by [FOE].
+4. [MARK] reveals that [PLACE] conceals something far more valuable.
+5. [HERO] must choose between rescuing [ALLY] and protecting [THING].
+6. [EVENT] awakens [FOE], an enormous creature beneath [PLACE].
+
+### 4. Act 4 - Crisis and Reversal
+
+1. [FOE] captures [ALLY] and demands [THING] as ransom.
+2. [SIDE] declares [HERO] an enemy and closes every escape route.
+3. [PATRON] admits that [SECRET] was the real reason for hiring [HERO].
+4. [HERO] loses [THING] while escaping through [PLACE] aboard [RIDE].
+5. [ALLY] discovers [MARK] has been working for [FOE] all along.
+6. [EVENT] destroys [PLACE], leaving [HERO] blamed for everything.
+
+### 5. Act 5 - Climax and Confrontation
+
+1. [HERO] gathers [ALLY] and challenges [FOE] inside [PLACE].
+2. [HERO] uses [THING] to turn [FOE]'s own scheme against them.
+3. [ALLY] risks everything to expose [SECRET] before [SIDE].
+4. [HERO] bargains with [MARK], offering [PRICE] to save [ALLY].
+5. [SIDE] turns against [FOE] when [HERO] reveals the truth.
+6. [EVENT] forces [HERO] to choose who escapes [PLACE].
+
+### 6. Act 6 - Resolution and Aftermath
+
+1. [HERO] returns [THING] to [MARK], but discovers it was worthless.
+2. [ALLY] inherits control of [PLACE] after [FOE] disappears.
+3. [HERO] receives [PRICE] from [PATRON], who immediately regrets it.
+4. [SIDE] celebrates [HERO] as a hero, despite the damage.
+5. [SECRET] emerges, revealing that [FOE] was protecting something worse.
+6. [EVENT] begins another adventure, drawing [HERO] towards [PLACE].
+
+
+===== Plot - Adult =====
+
+### 1. Act 1 - The Ambitious Opportunity
+
+1. [HERO] discovers [THING] in [PLACE], revealing a path to extraordinary power.
+2. [PATRON] offers [HERO] wealth and influence to recover [THING].
+3. [ALLY] reveals [SECRET] concerning [SIDE], promising fame and fortune.
+4. [MARK] possesses [THING], which could transform [HERO]'s fortunes.
+5. [EVENT] threatens [PLACE], creating an opportunity for [HERO] to intervene.
+6. [FOE] challenges [HERO] to compete for control of [PLACE].
+
+### 2. Act 2 - The Pursuit of Fortune
+
+1. [HERO] recruits [ALLY] to infiltrate [PLACE] and recover [THING].
+2. [PATRON] provides [RIDE] and resources, demanding [PRICE] in return.
+3. [HERO] negotiates with [SIDE] for access to [PLACE].
+4. [FOE] hires agents to prevent [HERO] discovering [SECRET].
+5. [MARK] offers [HERO] an alliance against their mutual enemy [FOE].
+6. [HERO] secures [THING], only to discover [SECRET] hidden within it.
+
+### 3. Act 3 - Schemes and Discoveries
+
+1. [HERO] discovers that [SIDE] secretly controls [PLACE] through [SECRET].
+2. [ALLY] reveals that [PATRON] intends to claim [THING] for themselves.
+3. [FOE] offers [HERO] an alliance against [SIDE], demanding [PRICE].
+4. [MARK] betrays [HERO], exposing their ambitions to [FOE].
+5. [HERO] discovers [PLACE] conceals an extraordinary source of power.
+6. [EVENT] reveals that [THING] could reshape the balance of power.
+
+### 4. Act 4 - The Great Reversal
+
+1. [FOE] seizes [THING], destroying [HERO]'s carefully constructed plans.
+2. [PATRON] withdraws support, revealing [SECRET] that compromises [HERO].
+3. [SIDE] declares [HERO] an enemy and mobilises against them.
+4. [ALLY] disappears with [THING], leaving [HERO] dangerously exposed.
+5. [EVENT] destroys [PLACE], threatening everyone invested in its future.
+6. [MARK] reveals that [FOE] has already claimed [HERO]'s promised reward.
+
+### 5. Act 5 - The Ambitious Confrontation
+
+1. [HERO] assembles [ALLY] and confronts [FOE] at [PLACE].
+2. [HERO] exposes [SECRET] before [SIDE], destroying [FOE]'s political influence.
+3. [HERO] offers [MARK] [PRICE] to secure control of [THING].
+4. [ALLY] risks everything to seize [THING] from [FOE].
+5. [EVENT] forces [HERO] to choose between ultimate power and saving [ALLY].
+6. [HERO] unleashes [THING] against [SIDE], changing the future of Londonopolis.
+
+### 6. Act 6 - Triumph, Ruin and Legacy
+
+1. [HERO] claims [PLACE], becoming a powerful figure within [SIDE].
+2. [PATRON] rewards [HERO], but demands an even greater undertaking.
+3. [FOE] escapes with [THING], promising revenge and eventual restoration.
+4. [ALLY] inherits [HERO]'s former ambitions and begins a dangerous new scheme.
+5. [SECRET] reveals that [HERO]'s triumph has awakened something ancient.
+6. [EVENT] transforms Londonopolis, opening opportunities for another extraordinary adventure.
+
+===== Plot - Aristocrat =====
+
+### 1. Act 1 - An Invitation to Intrigue
+
+1. [HERO] receives an extraordinary invitation from [PATRON] to attend [EVENT] at [PLACE].
+2. [ALLY] discovers [SECRET] threatening the reputation of [HERO]'s aristocratic family.
+3. [MARK] offers [HERO] an extravagant reward for acquiring [THING].
+4. [FOE] publicly humiliates [HERO] during an important gathering at [PLACE].
+5. [HERO] inherits [THING], discovering that several powerful families claim ownership.
+6. [PATRON] proposes an outrageous wager involving [THING], [PLACE] and [PRICE].
+
+### 2. Act 2 - Schemes of the Privileged
+
+1. [HERO] recruits [ALLY] to infiltrate [SIDE] and uncover [SECRET].
+2. [HERO] commissions [THING] from an eccentric inventor, promising [PRICE].
+3. [FOE] invites [HERO] to an elaborate competition at [PLACE].
+4. [HERO] persuades [MARK] to introduce them into an exclusive aristocratic circle.
+5. [ALLY] discovers that [PATRON] has secretly financed [FOE]'s extravagant undertaking.
+6. [HERO] acquires [RIDE] to pursue [THING] before [SIDE] can claim it.
+
+### 3. Act 3 - Scandal and Excess
+
+1. [EVENT] exposes [SECRET], threatening the standing of [HERO] within [SIDE].
+2. [FOE] steals [THING] and presents it publicly as their own discovery.
+3. [HERO] discovers that [MARK] has been conducting an affair with [ALLY].
+4. [PATRON] reveals that [PLACE] contains an ancient secret worth a fortune.
+5. [HERO] discovers [THING] possesses extraordinary powers nobody can control.
+6. [SIDE] invites [HERO] to join an outrageous scheme involving [PRICE].
+
+### 4. Act 4 - The Embarrassing Catastrophe
+
+1. [EVENT] ruins an extravagant gathering at [PLACE], exposing [HERO]'s involvement.
+2. [FOE] reveals [SECRET], threatening to destroy several aristocratic reputations.
+3. [THING] escapes containment, creating an extraordinary disaster across [PLACE].
+4. [ALLY] disappears aboard [RIDE], taking something desperately important to [HERO].
+5. [PATRON] reveals that [HERO] has unknowingly inherited an enormous obligation.
+6. [SIDE] turns against [HERO] after [MARK] exposes their secret dealings.
+
+### 5. Act 5 - The Grand Spectacle
+
+1. [HERO] challenges [FOE] to settle their differences at [PLACE].
+2. [HERO] stages an extravagant deception to recover [THING] from [SIDE].
+3. [ALLY] exposes [SECRET] before the assembled aristocracy, humiliating [FOE].
+4. [HERO] bargains with [MARK], offering [PRICE] to prevent catastrophe.
+5. [EVENT] threatens the entire city, forcing [HERO] to unleash [THING].
+6. [HERO] confronts [FOE] aboard [RIDE] in a spectacular public confrontation.
+
+### 6. Act 6 - Triumph, Scandal and Ennui
+
+1. [HERO] acquires [PLACE], becoming the envy of every aristocratic household.
+2. [PATRON] rewards [HERO] with [THING], revealing its extraordinary hidden purpose.
+3. [FOE] suffers public disgrace but quietly begins planning another elaborate revenge.
+4. [ALLY] inherits [SECRET], creating an entirely new aristocratic scandal.
+5. [SIDE] celebrates [HERO], while secretly arranging their eventual downfall.
+6. [EVENT] leaves [HERO] profoundly bored, inspiring an even more extravagant undertaking.
+
+
