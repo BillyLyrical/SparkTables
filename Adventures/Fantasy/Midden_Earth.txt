@@ -1,0 +1,347 @@
+===== Midden Earth =====
+
+Post-Apocalyptic, Post-Modern Ironic Dark Ages, Low-Fantasy OSR/Greyhawk Dungeon Crawl | TONE: Chaucerian grit, dryly satirical, darkly allegorical (A Canticle for Leibowitz + Christopher Moore's Fool + early Greyhawk + Apocalypse World psychic bleed). COSMOLOGY & GEOGRAPHY: 1,000+ years post-cataclysm; former USA is a literal Hellmouth crater ruled by Demon Lord US Presidents (Woodrow Wilson, Ronald Reagan, Richard Nixon, Andrew Jackson) and American-cliché lesser fiends (HOA demons, telemarketer imps, payday devils, drive-in ghouls); Britain and Europe form a muddy feudal patchwork of English, Scots, Irish, Welsh, French, Germans, Moors, Saracens, Jews, and Rastafarians. FACTIONS & TECH LEVEL: Strict medieval/early-modern muscle-and-steel tech cap (swords, pikes, billhooks, longbows; NO firearms except rare, irreplaceable pre-fall 'bang-sticks' hoarded by wizzards); Colonial British Orcs operate as an allegorical imperial power using redcoats, pith helmets, tariffs, treaties, tea plantations, and demonic warlock-vicars rather than gunpowder; feudal barons sell souls to Hellmouth patrons for power. MAGIC, RELIGION & DUNGEONS: Magic derives from binding infernal pacts, superstitious cargo-culting of salvaged 20th/21st-century electronics/relics, or Psychic Maelstrom static/telepathy; religion is fragmented, franchised, and actively mutating around the table (blending evangelical revivalism, rival popes, saint-toasters, Wild Hunt paganism, Jedi, Mormon, Rastafari, Pastafarian, and Scientology fragments); dungeons are decayed 21st-century ruins (flooded malls, collapsed motorways, server bunkers, subways) populated by AI ghosts, service-bots, radiation mutants, and chimerae; PCs begin at dung-hill peasant/scavenger scale.
+
+===== Adventure 1 : The Delve =====
+
+### 1. Foundation
+
+1. [PARTY] breaches the outer gate of [PLACE] - Wading past slick escalators and blind cave-fish while hunting for [THING].
+2. [PATRON] hires [PARTY] for a salvage run - Promises silver and a share of [THING] if [PARTY] braves [PLACE] before [EVENT].
+3. [PARTY] maps a dry upper concourse in [PLACE] - Chalk marks, old signs, and [SECRET] hint at where the real vault lies.
+4. [ALLY] warns of rising foul water - [PARTY] must move fast before [EVENT] cuts off the exit route.
+5. [PARTY] finds a stalled service-bot near the entrance - Its broken routine guards [THING] or points toward a deeper shaft.
+6. [FOE] beats [PARTY] to the first chamber - Rival scavengers hold a flooded choke point and demand a toll.
+
+### 2. Obstacle
+
+1. Submerged aisles hide sunken hazards - [PARTY] must wade or pole across on [RIDE] without snagging gear or waking predators.
+2. A rusted security shutter blocks the gallery - Forcing it makes noise that draws [FOE] from the dark below.
+3. Mutant beasts claim the half-drowned food court - [PARTY] must slip past or fight off territorial scavengers in tight quarters.
+4. Maelstrom static thickens near broken glass - Stray whispers test [PARTY]'s nerve and tempt members to split up.
+5. A flooded stairwell hides a sharp drop - Probing the depth with poles or rope costs time while [EVENT] presses closer.
+6. [FOE] sets a tripwire and ambush in the gloom - [PARTY] must spot the trap or pay a heavy [PRICE] in wounds.
+
+### 3. Complication
+
+1. [ALLY] spots valuable [THING] in a half-submerged alcove - Grabbing the loot risks tipping a boat or triggering a trap.
+2. [SIDE] enters [PLACE] behind [PARTY] - A rival crew or orcish tax-party squeezes [PARTY] between deep water and steel.
+3. The air turns foul with rot or radiation - [PARTY] must ration clean air, light, or time before sickness sets in.
+4. [PARTY] uncovers [SECRET] inside an old office or locker - Knowing it changes who can be trusted in the group.
+5. Heavy [THING] slows the march through waist-deep mire - [PARTY] must decide whether to ditch weight or drag it onward.
+6. A stray bot or ghost-signal locks a side passage - [PARTY] needs cleverness or scrap-tech to bypass the lock.
+
+### 4. Reversal
+
+1. [EVENT] surges through the lower levels of [PLACE] - Swelling water floods a safe ledge and forces a frantic climb.
+2. [FOE] springs a pincer trap in the half-dark - [PARTY] loses ground, gear, or [RIDE] in the confusion.
+3. [ALLY] takes a bad wound or panics in the dark - Helping them slows [PARTY] while danger closes in from the hall.
+4. A vital light source or tool fails mid-delve - [PARTY] must fight or navigate by dim sparks and guesswork.
+5. [SECRET] proves to be a double-edged trap - What looked like a shortcut leads straight toward [FOE]'s lair.
+6. The way back floods or collapses behind [PARTY] - [PARTY] must push deeper or pay a steep [PRICE] to force a way out.
+
+### 5. Climax
+
+1. [PARTY] raids the dry inner vault holding [THING] - Must grab the treasure and break out before [FOE] seals the hall.
+2. A showdown erupts on a slick mezzanine above dark water - Blades, hooks, and shove-tactics decide who holds the high ground.
+3. [PARTY] confronts [FOE] over the final cache - Both sides fight over [THING] as [EVENT] shakes the ruined ceiling.
+4. A waking machine or beast corners [PARTY] in the vault - [PARTY] uses the flooded room, scrap, or clever bait to survive.
+5. [PARTY] races the rising tide out of the deep gallery - Every second counts as water climbs toward the rafters.
+6. [ALLY] demands a cut or makes a desperate play - [PARTY] must settle loyalties on the spot while danger presses in.
+
+### 6. Resolution
+
+1. [PARTY] hauls [THING] back into open air - Exhausted, wet, and richer, with [FOE] nursing grudges behind them.
+2. [EVENT] claims the lower ruin for good - The dungeon shifts or sinks deeper, leaving fresh rumours for later delves.
+3. [PATRON] pays off or stiffs [PARTY] on the deal - Coin, a new [RIDE], or [SECRET] sets up the next job.
+4. Looted [THING] carries a hidden [PRICE] - Useful or valuable on paper, yet tied to debt, heat, or weirdness.
+5. [ALLY] bonds tight or parts ways after the mud - Shared peril leaves a clear mark on the crew's standing.
+6. [PARTY] dries off at a muddy tavern or camp - Counting battered gear, nursing bruises, and eyeing the next ruin.
+
+
+===== Adventure 2 : The Auction =====
+
+### 1. Foundation
+
+1. [PARTY] enters [PLACE] for a desperate estate sale - A bankrupt baron auctions a cursed manor, old bills, and [THING] while [EVENT] stirs the crowd.
+2. [PATRON] sends [PARTY] with a small purse - Tells [PARTY] to win [THING] or secure [SECRET] without letting [FOE] outbid them.
+3. [PARTY] mingles among desperate debtors in the hall - Whispered rumours reveal which lots are cursed, forged, or already pledged to [SIDE].
+4. [ALLY] spots the payday-loan devil in the rafters - A sharp-suited fiend watches the bidding, waiting to collect [PRICE] from desperate winners.
+5. [PARTY] inspects the auction lots before the gavel falls - A blood-stamped contract, a bundle of old currency, and [THING] draw greedy eyes.
+6. [FOE] arrives late with heavy coin and toughs - Signals a hard fight or costly bidding war over the baron's ruin.
+
+### 2. Obstacle
+
+1. Bidding climbs past [PARTY]'s ready silver - [PARTY] must bluff, trade favours, or find quick coin before the lot goes to [FOE].
+2. The baron's guards bar the back stairs and vaults - [PARTY] needs a ruse, bribe, or stealthy slip to check [THING] up close.
+3. The payday-loan devil offers an instant "easy loan" - Taking the fiend's coin solves the bid now at a brutal [PRICE].
+4. [SIDE] tries to rig the auction room - Rival buyers plant false bids, spill ale, or stir confusion to drive rivals off.
+5. A cursed item on display sparks static or dread - Handling [THING] tests [PARTY]'s nerve before the sale even begins.
+6. [ALLY] gets cornered by an angry creditor - [PARTY] must bail them out without blowing the group's cover.
+
+### 3. Complication
+
+1. The blood-stamped contract names someone [PARTY] knows - Buying or reading it exposes [SECRET] tied to [ALLY] or [PATRON].
+2. [FOE] teams up with the rafters-devil - A rival bidder trades future soul-dues for instant backing against [PARTY].
+3. [EVENT] hits outside the hall during bidding - Tax-bailiffs, orcish patrols, or rioters threaten to crash the sale.
+4. The bundle of old currency proves trickier than expected - Some bills carry strange charms, glitches, or rival claims from [SIDE].
+5. [ALLY] wants to bid on a different lot altogether - Internal friction splits [PARTY]'s scarce coin and attention at a key moment.
+6. The baron faints or tries to flee mid-sale - Chaos erupts as buyers scramble to grab whatever isn't nailed down.
+
+### 4. Reversal
+
+1. [FOE] wins the key lot right under [PARTY]'s nose - [PARTY] must pivot fast from bidding to theft, leverage, or counter-offer.
+2. The payday-loan devil calls in an old debt on [PARTY] - A forgotten marker or signature surfaces right when [PARTY] needs cash most.
+3. [EVENT] locks down [PLACE] with everyone trapped inside - Doors bar or flood/storm rises outside as tempers flare in close quarters.
+4. [PATRON]'s coin turns out to be short, fake, or cursed - [PARTY] is left holding the bag while [FOE] smirks from across the room.
+5. The cursed estate starts acting up during the sale - Floors creak, ghosts mutter, or old traps wake around the bidders.
+6. [ALLY] makes a reckless bid to save face - [PARTY] suddenly owes a steep [PRICE] to keep the deal from collapsing.
+
+### 5. Climax
+
+1. A final bidding war explodes over [THING] - Coin, threats, and [SECRET] fly as [PARTY] and [FOE] push for the last word.
+2. The payday-loan devil drops from the rafters to claim a soul - [PARTY] must break the fiend's hold, out-argue the terms, or pay [PRICE].
+3. A brawl erupts across the auction tables - Flying benches, blades, and grabbed lots turn the hall into a chaotic melee.
+4. [PARTY] exposes [SECRET] about the baron's estate - The revelation wrecks [FOE]'s plan and flips the room's loyalties in seconds.
+5. [PARTY] strikes a risky side-bargain with [SIDE] - Trading away a favour or item secures the prize just before the gavel drops.
+6. [EVENT] reaches boiling point inside [PLACE] - [PARTY] must snatch [THING], rescue [ALLY], and break out cleanly.
+
+### 6. Resolution
+
+1. [PARTY] walks out with [THING] and a new headache - Winning the lot brings real value plus [FOE] or a fiend on [PARTY]'s trail.
+2. The payday-loan devil keeps its eye on [PARTY] - An unpaid debt, witness mark, or [PRICE] lingers into future sessions.
+3. The cursed estate changes hands in a messy aftermath - A new owner takes over [PLACE], reshaping local power and debts.
+4. [PATRON] reacts to what [PARTY] bought or uncovered - Reward, cold thanks, or fresh trouble follows once the dust settles.
+5. [ALLY] settles up or falls out over the cost - Shared risk leaves a lasting bond or bitter split in the crew.
+6. [PARTY] counts bruised knuckles and wet silver on [RIDE] - Heading down the muddy road with [SECRET] in hand.
+
+
+===== Adventure 3 : The Convoy =====
+
+### 1. Foundation
+
+1. [PARTY] spots a muddy redcoat column advancing on [PLACE] - Outriders survey roads, levies, and local lords while [EVENT] stirs unease.
+2. [PATRON] warns of a looming subsidiary treaty - Local rulers face "protection" terms that hand real power over [PLACE] to [SIDE].
+3. [PARTY] investigates divided neighbouring factions - [FOE] plays rival locals against one another to weaken resistance before marching.
+4. [ALLY] reports seized stores and heavy tax-demands - A supply convoy moves toward [PLACE] backed by disciplined pikes and billhooks.
+5. [PARTY] scouts a forward camp or river crossing - Intelligence on [FOE]'s route, officers, and [THING] shapes the defence.
+6. [EVENT] sparks early friction on the frontier - Skirmishes, requisitioned carts, or [SECRET] forces [PARTY] to act now.
+
+### 2. Obstacle
+
+1. A fortified wagon-train and pike-line blocks [PLACE] - [PARTY] must breach, bypass, or outmanoeuvre a heavy column in mud.
+2. [FOE] bribes or coerces a local chieftain - Turning a former neighbour into a puppet ruler complicates [PARTY]'s next move.
+3. Requisitioned supplies and [RIDE] teams are tightly guarded - Raiding the convoy risks sharp steel and steep [PRICE] in retaliation.
+4. [SIDE] imposes punitive tariffs and transit tolls - Moving goods or allies through [PLACE] grows costly and dangerous.
+5. A ruthless officer tests [PARTY]'s resolve - Parley, deception, or ambush carries immediate risk if [PARTY] slips.
+6. Difficult terrain and bad weather bog down movement - [PARTY] must use local knowledge of [PLACE] to gain the edge.
+
+### 3. Complication
+
+1. Rival villages refuse to unite against [FOE] - Old feuds let [SIDE] pick off settlements one by one unless [PARTY] brokers a deal.
+2. [ALLY] is pressured to serve [FOE] as a figurehead - Ambition, fear, or [SECRET] tempts a key ally to bend the knee.
+3. [EVENT] disrupts [PARTY]'s supply line or safe haven - Shortages force hard choices between holding [PLACE] and striking back.
+4. [FOE] seizes [THING] or hostages to enforce compliance - Bargaining for freedom or salvage threatens [PARTY]'s wider plan.
+5. A demonic pact or dark relic backs [FOE]'s campaign - Supernatural pressure twists ordinary military tactics at a steep [PRICE].
+6. [PARTY] uncovers [SECRET] behind [SIDE]'s advance - Knowing who truly directs the convoy alters who can be trusted.
+
+### 4. Reversal
+
+1. A puppet lord opens the gates of [PLACE] to [FOE] - Yesterday's ally turns collaborator, trapping [PARTY] on the back foot.
+2. [EVENT] brings fresh redcoat reinforcements into [PLACE] - The balance of force shifts hard against [PARTY] and local defenders.
+3. [FOE] stages a punitive raid on [PARTY]'s home ground - Burning crops or seizing [RIDE] and gear raises the stakes personally.
+4. [PARTY]'s planned ambush goes awry in the mire - Lost footing, split forces, or [PRICE] forces a messy retreat.
+5. [SIDE] turns a rival faction into shock-troops - Neighbours fight neighbours while [FOE]'s officers pull the strings.
+6. [ALLY] falls into [FOE]'s hands during a raid - Rescuing them means paying [PRICE] or exposing [SECRET].
+
+### 5. Climax
+
+1. [PARTY] strikes the convoy's command centre at [PLACE] - Breaking leadership or seizing [THING] halts the colonisation drive.
+2. A pitched clash erupts across broken ground near [PLACE] - Pike-walls, skirmishers, and [RIDE] charges test [PARTY]'s grit.
+3. [PARTY] confronts [FOE] and a bought-off local ruler - Exposure, steel, and [SECRET] decide who actually holds authority.
+4. [PARTY] raids the baggage train and supply wagons - Cutting off [SIDE]'s logistics cripples their hold on the district.
+5. [EVENT] throws the march into sudden disorder - Flood, fire, or panic gives [PARTY] a narrow window to strike.
+6. [PARTY] forces a hard settlement on [FOE] - Leverage, captured [THING], or [SECRET] compels a costly withdrawal.
+
+### 6. Resolution
+
+1. The convoy falls back or stalls short of [PLACE] - Hard-won breathing room buys time, though [FOE] remains dangerous.
+2. A puppet regime takes root despite [PARTY]'s efforts - [PARTY] operates under occupation, smuggling, or lingering [PRICE].
+3. Local factions unite or fracture further after the crisis - New alliances and bitter grudges reshape politics around [PLACE].
+4. [PATRON] rewards [PARTY] with coin, land, or [THING] - Spoils of war bring wealth alongside fresh enemies and [SECRET].
+5. [ALLY] bears scars from the campaign - Loyalty is hardened or tested by what [PARTY] chose to spend.
+6. Smoke settles over muddy tracks near [PLACE] - [PARTY] regroups with battered gear and the next threat brewing.
+
+===== Adventure 4 : The Popes =====
+
+### 1. Foundation
+
+1. [PARTY] arrives at [PLACE] amid competing outdoor sermons - Two rival pontiffs shout mutual excommunications across a muddy river while [EVENT] draws crowds.
+2. [PATRON] hires [PARTY] to secure [THING] before rioting starts - A disputed codex page sits at the heart of a fast-growing parish schism.
+3. [PARTY] breaks up a tavern brawl over mangled scripture - Drunken locals invent a brand-new heresy mid-fight and look for champions to back it.
+4. [ALLY] is named chief witness or relic-bearer by one faction - Accepting brings instant protection from [SIDE] and deadly hostility from [FOE].
+5. [PARTY] investigates the disputed page at [PLACE] - Close inspection reveals [SECRET] about what the pre-fall text actually says.
+6. [SIDE] blockades the river crossing at [PLACE] - Armed zealots demand a confession of faith or [PRICE] from every traveller.
+
+### 2. Obstacle
+
+1. Rival mobs guard both approaches to [PLACE] - Crossing requires bluffing doctrine, paying [PRICE], or slipping past by [RIDE].
+2. Zealots hold [THING] under heavy watch in a makeshift shrine - Stealing, copying, or exposing it risks sparking immediate bloodshed.
+3. [FOE] incites a heresy trial against [ALLY] or [PARTY] - Accusers twist everyday habits into damning proof of demonic corruption.
+4. [PATRON] demands [PARTY] sabotage one pontiff without bloodshed - Subtlety is hard when rival preachers broadcast every rumour to crowds.
+5. Maelstrom static or strange omens strike mid-sermon - Bystanders read [EVENT] as divine proof, hardening positions overnight.
+6. A local lord or bailiff threatens to hang all preachers - [PARTY] must stall secular law long enough to settle or hijack the dispute.
+
+### 3. Complication
+
+1. The drunken tavern heresy spreads faster than either pope - New converts demand [PARTY] lead a crusade against both established churches.
+2. [FOE] uses the religious riot as cover to seize [PLACE] - While zealots brawl, opportunists loot granaries, tolls, or [THING].
+3. [ALLY] genuinely converts to the absurd new doctrine - Personal conviction clashes with [PARTY]'s practical plan to cool tensions.
+4. [SECRET] proves both pontiffs are frauds or pact-bound - Revealing the truth may end the war or trigger worse chaos.
+5. [SIDE] demands [PRICE] in relics, coin, or blood to stand down - Negotiating peace tests what [PARTY] is willing to sacrifice.
+6. A third self-proclaimed prophet arrives with armed followers - Adding another rival faction turns a two-way standoff into a three-way powderkeg.
+
+### 4. Reversal
+
+1. One pontiff is assassinated or kidnapped during parley - Each bank blames the other as armed levies muster for battle.
+2. [EVENT] destroys the bridge or boats at [PLACE] - Trapped factions turn desperate, turning skirmishes into all-out slaughter.
+3. [FOE] captures [THING] and weaponises its misread text - False miracles rally mobs to march on [PLACE] at dawn.
+4. [PATRON] switches sides once the new heresy gains numbers - [PARTY]'s original backer now wants the war prolonged for profit.
+5. [PARTY] is publicly declared heretics by both banks at once - Former allies turn hostile unless [PARTY] flips the narrative fast.
+6. An external threat marches toward [PLACE] while militias fight - Redcoats, raiders, or fiends exploit the divided parish immediately.
+
+### 5. Climax
+
+1. [PARTY] crashes the grand council or river-battle at [PLACE] - Publicly exposing [SECRET] and [THING] breaks the zealots' nerve.
+2. [PARTY] hijacks the new heresy from the pulpit - Redirecting the mob's fury toward [FOE] or out of [PLACE] averts civil slaughter.
+3. A pitched melee erupts across the ford and mudflats - [PARTY] fights through zealots to rescue [ALLY] and secure [THING].
+4. [PARTY] brokers a cynical power-sharing fraud between rivals - Merging both churches into one lucrative franchise ends the fighting at [PRICE].
+5. [PARTY] destroys or swaps [THING] before the decisive charge - Removing the sacred bone of contention leaves armies with nothing to fight over.
+6. [EVENT] strikes the battlefield at the height of the clash - [PARTY] uses flood, fire, or panic to scatter both hosts cleanly.
+
+### 6. Resolution
+
+1. Peace returns to [PLACE] under a patched-together doctrine - Locals celebrate a bizarre new saint born directly from [PARTY]'s deeds.
+2. Full religious war erupts across the district despite [PARTY] - Refugees, burning shrines, and [FOE]'s rise reshape the region.
+3. [PARTY] walks away running or taxing the winning franchise - Steady tithes and [THING] come bound to [PRICE] and future heresies.
+4. [PATRON] pays [PARTY] off and quietly buries [SECRET] - Coin and [RIDE] clear the ledger, though survivors remember faces.
+5. [ALLY] stays behind as prophet, martyr, or bitter exile - The schism leaves a permanent mark on the party's loyalties.
+6. Muddy banners rot above [PLACE] as travellers argue theology - One stray word in a taproom threatens to start the whole mess again.
+
+
+Salvaged from a flooded corporate bunker or ruined broadcast station, the cassette deck and cracked glass screen are prized because their magnetic tape and glowing ghost-voice hold pre-fall vault codes, hidden property deeds, or ancestors' final words before the ruin swallowed them - and when the seance goes loud, a genuine demon answers the call.
+
+===== Adventure 5 : The Seance =====
+
+### 1. Foundation
+
+1. [PARTY] gathers at [PLACE] for a hushed seance - Desperate kin and hedge-wizzards crowd around a sputtering tape deck and cracked screen as [EVENT] looms.
+2. [PATRON] hires [PARTY] to secure [THING] from the circle - The relic holds [SECRET] about buried wealth, lineage, or a sealed vault.
+3. [PARTY] inspects the cassette and glass screen beforehand - Frayed ribbon, static hiss, and an overly chatty voice hint at tampering or a trap.
+4. [ALLY] warns that rivals want the relic's testimony - [FOE] and [SIDE] have tracked the seance to [PLACE] for their own ends.
+5. [PARTY] questions the relic's original scavenger - Where it was dug up and who died keeping it points to [SECRET] and steep [PRICE].
+6. Maelstrom static thickens inside [PLACE] - Stray voices bleed across the room before the tape even spins.
+
+### 2. Obstacle
+
+1. Hedge-wizzards guard the circle with salt and wire - [PARTY] must bluff credentials, pay [PRICE], or slip inside without breaking the circuit.
+2. The tape deck jams or demands a rare power source - Rigging juice or coaxing a clear answer risks drawing [FOE] or waking ruin hazards.
+3. The chatty AI ghost plays riddles and half-truths - Extracting [SECRET] requires sharp questioning while resisting smooth electronic flattery.
+4. [SIDE] presses outside the door of [PLACE] - Faction agents demand a share of whatever the dead or machine reveals.
+5. [ALLY] tries to speak with a dead relative through the static - Grief and bad bargains threaten to derail [PARTY]'s clean objective.
+6. The cracked glass screen flares with scorching static - Reading the image costs focus, sanity, or [PRICE] in burned skin.
+
+### 3. Complication
+
+1. A real demon answers the seance instead of the dead - A smooth-talking fiend steps through the static, claiming the soul or [THING] on the tape.
+2. The AI ghost turns out to be a corporate or hellish broker - Its "helpful" advice steers [PARTY] toward a ruinous pact or [FOE]'s ambush.
+3. [SECRET] on the tape implicates [PATRON] or [ALLY] - What the voice reveals fractures trust inside [PARTY] mid-session.
+4. [FOE] crashes the seance at [PLACE] - Steel and shouting erupt just as the relic begins to speak clearly.
+5. The demon offers [PARTY] a tempting shortcut for [PRICE] - Quick answers or safe passage come tied to a nasty soul-clause.
+6. [EVENT] hits outside while the circle is locked down - Patrols, storms, or riots trap everyone inside with a rising fiend.
+
+### 4. Reversal
+
+1. The demon hijacks the tape deck and cracked screen - Infernal static warps the room, turning helpful kin and allies hostile.
+2. [THING] is snatched or smashed during the commotion - [PARTY] must recover the scraps or salvage [SECRET] before the signal dies.
+3. [PATRON] tries to hand over [ALLY] to appease the fiend - Betrayal at the table forces [PARTY] to choose loyalty over coin.
+4. Maelstrom bleed merges the dead voice with the demon's - Nobody in [PLACE] can tell who is speaking truth or hellish bait.
+5. The fiend calls in an old debt tied to [PLACE] - Past bargains made by local lords or kin suddenly come due.
+6. [FOE] locks down the exits and sets [PLACE] ablaze - Smoke, heat, and fiendish pressure turn the seance into a trap.
+
+### 5. Climax
+
+1. [PARTY] confronts the demon inside the breached circle - Cold iron, sharp wit, and broken glass decide who leaves standing.
+2. [PARTY] forces the AI ghost or ancestor to spit [SECRET] - Holding the signal together under fiendish assault yields the truth at [PRICE].
+3. [PARTY] cuts power or severs the psychic link - Shutting down the relic stops the demon's hold but risks losing [THING] forever.
+4. A chaotic three-way clash erupts at [PLACE] - [PARTY], [FOE], and the summoned fiend fight over [THING] and survivors.
+5. [PARTY] out-bargains the fiend using [SECRET] or [THING] - Turning the demon's own terms against it buys survival at a steep [PRICE].
+6. [EVENT] shatters the walls or wards of [PLACE] - [PARTY] fights through the collapse to save [ALLY] and escape.
+
+### 6. Resolution
+
+1. [PARTY] escapes [PLACE] with [THING] or [SECRET] - Hard-won knowledge in hand, with the demon's eyes still watching them.
+2. The fiend claims a lasting [PRICE] or foothold - A branded mark, haunted [RIDE], or fresh pact carries into future sessions.
+3. The AI ghost survives on a scrap of tape - A creepy new ally or recurring nuisance travels with [PARTY].
+4. [PATRON] settles up or scrambles to cover tracks - Coin, grudges, or new leads point toward the vault named on the tape.
+5. [ALLY] is changed by what spoke through the static - Shared fear reshapes bonds across the muddy road ahead.
+6. Rain washes ash off [PLACE] at dawn - [PARTY] regroups in the muck, knowing the seance only opened a wider door.
+
+
+===== Adventure 6 : The Catacomb =====
+
+### 1. Foundation
+
+1. [PARTY] enters [PLACE] via a collapsed tunnel - Ghost-trains echo old arguments in the dark while a Geiger-counter ticks faster.
+2. [PATRON] hires [PARTY] to crack a humming vault - Promises coin and [THING] if [PARTY] retrieves [SECRET] before [EVENT].
+3. [PARTY] scouts the outer rail bed and reactor shaft - Tunnel-rats and faint static hints reveal where radiation pockets pool.
+4. [ALLY] warns of a glitch-shaman watching the vault - [PARTY] must plan how to slip past or bargain without waking machines.
+5. [PARTY] finds signs of an earlier delve - Scorched gear, chalk arrows, and [SECRET] warn of what lurks near [THING].
+6. [FOE] claims a side-tunnel near the reactor core - Rival scavengers or roughnecks hold a key choke point and watch [PARTY].
+
+### 2. Obstacle
+
+1. Invisible radiation pockets block the main rail line - [PARTY] must probe ahead, pick a safer route, or pay a steep [PRICE].
+2. A glitch-shaman guards the humming vault approach - [PARTY] must sneak past, trick the shaman, or risk drawing attention.
+3. Slag-hulks lumber through a narrow service hall - Fighting them in tight quarters risks noise, heavy blows, or [PRICE].
+4. Phantom trains roar through on old iron rails - [PARTY] must press flat against tunnel walls while static rattles their teeth.
+5. A jammed blast door blocks the reactor hollow - Forcing it open takes precious time while radiation or [FOE] closes in.
+6. [ALLY] gets spooked by voices from a ghost-train - Keeping the group calm and together matters before entering the dark.
+
+### 3. Complication
+
+1. The glitch-shaman wakes dormant sentry-bots nearby - Clanking metal and blinking lights turn a quiet heist into a live hazard.
+2. [FOE] ambushes [PARTY] right beside a hot zone - Pushing [PARTY] toward radiation or deeper tunnels forces hard tactical choices.
+3. [THING] lies inside the humming vault behind a puzzle - Cracking the lock or cutting power risks triggering alarms or [EVENT].
+4. [ALLY] starts showing signs of radiation sickness - Moving slower or spending scarce remedies forces a tough call on pressing on.
+5. [SIDE] enters the catacombs from another shaft - Another faction or patrol squeezes [PARTY] between rivals and ruin hazards.
+6. [SECRET] inside the vault alters [PARTY]'s plans - What the humming core holds changes who [PARTY] can trust on the way out.
+
+### 4. Reversal
+
+1. [EVENT] locks down the vault or floods a tunnel - [PARTY] faces a rising clock before walls seal or hot water cuts off escape.
+2. Dormant bots power up across the lower levels - The way back turns into a gauntlet of patrols, sparks, and tight corners.
+3. [FOE] snatches [THING] during a bot-awakening - [PARTY] must pursue fast or cut a desperate deal in the dark.
+4. The Geiger-counter clicks wildly as a hotspot shifts - A safe ledge turns deadly, forcing [PARTY] through rougher ground.
+5. The glitch-shaman turns [ALLY] or hijacks a tool - Betrayal or scrambled gear throws [PARTY]'s exit plan off balance.
+6. A tunnel collapse blocks the easiest route out - [PARTY] must climb, crawl, or push deeper toward an uncertain exit.
+
+### 5. Climax
+
+1. [PARTY] breaches the humming vault and grabs [THING] - Must haul the prize clear before waking bots or [EVENT] trap the crew.
+2. A showdown erupts in the glowing reactor hollow - [PARTY] fights [FOE] and the glitch-shaman amid heat, sparks, and echoing rails.
+3. [PARTY] uses scrap, timing, or [SECRET] to quiet the vault - Shutting down a hazard or bot saves the run at a nasty [PRICE].
+4. [PARTY] races a bot-awakening and rising radiation - Every move counts as alarms blare and tunnel exits narrow.
+5. [FOE] corners [PARTY] on the narrow rail bridge - Steel, shoves, and quick thinking decide who crosses cleanly with [THING].
+6. [PARTY] rescues a pinned [ALLY] from the hot zone - Pulling them clear means leaving loot behind or paying [PRICE].
+
+### 6. Resolution
+
+1. [PARTY] hauls [THING] up into open air - Exhausted, clicking faintly, and richer, with [FOE] nursing grudges below.
+2. Radiation sickness or Maelstrom static leaves a mark - A lingering [PRICE] or weird quirk carries into the next session.
+3. [PATRON] pays off or stiffs [PARTY] on the heist - Coin, a [RIDE], or [SECRET] points toward the next job on the surface.
+4. The awakened vault changes the catacombs below - New patrols or hazards reshape future delves into [PLACE].
+5. [ALLY] bonds tight or falls out over the risk - Shared peril shapes trust as [PARTY] climbs out of the dark.
+6. [PARTY] limps back toward muddy ground at dusk - Bruised, smoky, and already eyeing the next ruin worth cracking.
+
+

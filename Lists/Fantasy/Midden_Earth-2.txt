@@ -1,0 +1,1087 @@
+===== MIDDEN EARTH =====
+
+Post-Apocalyptic, Post-Modern Ironic Dark Ages, Low-Fantasy OSR/Greyhawk Dungeon Crawl | TONE: Chaucerian grit, dryly satirical, darkly allegorical (A Canticle for Leibowitz + Christopher Moore's Fool + early Greyhawk + Apocalypse World psychic bleed). COSMOLOGY & GEOGRAPHY: 1,000+ years post-cataclysm; former USA is a literal Hellmouth crater ruled by Demon Lord US Presidents (Woodrow Wilson, Ronald Reagan, Richard Nixon, Andrew Jackson) and American-cliché lesser fiends (HOA demons, telemarketer imps, payday devils, drive-in ghouls); Britain and Europe form a muddy feudal patchwork of English, Scots, Irish, Welsh, French, Germans, Moors, Saracens, Jews, and Rastafarians. FACTIONS & TECH LEVEL: Strict medieval/early-modern muscle-and-steel tech cap (swords, pikes, billhooks, longbows; NO firearms except rare, irreplaceable pre-fall 'bang-sticks' hoarded by wizzards); Colonial British Orcs operate as an allegorical imperial power using redcoats, pith helmets, tariffs, treaties, tea plantations, and demonic warlock-vicars rather than gunpowder; feudal barons sell souls to Hellmouth patrons for power. MAGIC, RELIGION & DUNGEONS: Magic derives from binding infernal pacts, superstitious cargo-culting of salvaged 20th/21st-century electronics/relics, or Psychic Maelstrom static/telepathy; religion is fragmented, franchised, and actively mutating around the table (blending evangelical revivalism, rival popes, saint-toasters, Wild Hunt paganism, Jedi, Mormon, Rastafari, Pastafarian, and Scientology fragments); dungeons are decayed 21st-century ruins (flooded malls, collapsed motorways, server bunkers, subways) populated by AI ghosts, service-bots, radiation mutants, and chimerae; PCs begin at dung-hill peasant/scavenger scale.
+
+
+===== ROLES =====
+
+### 1. Sword-and-Scrap Professions
+
+1. Billhook Bailiff – Collects tithes with rusted polearm, hates everyone equally.
+2. Dung-Scavenger – Sifts middens for pre-fall plastic, sells to wizards.
+3. Hedge-Knight Errant – Armor made of road signs, quests for a lord.
+4. Ratcatcher Guildman – Licensed vermin-killer, carries six cages and grudges.
+5. Longbow Forester – Poaches baron's deer, fletches arrows from coffin wood.
+6. Bonesetter's Apprentice – Sets fractures with salvage splints, prays to Saint Osteo.
+
+### 2. Holy and Unholy Callings
+
+1. Franchise Priest – Sells indulgences for three competing denominations simultaneously.
+2. Demon-Vicar Warlock – Redcoat collar, Hellmouth pact, sermons on tariff theology.
+3. Cargo-Cult Shaman – Worships a dead laptop, interprets error beeps as prophecy.
+4. Saint-Toaster Pilgrim – Seeks miracles from a relic bread-slot, collects burnt offerings.
+5. Wild Hunt Druid – Antlered heretic, leads ghost-riders on moonless nights.
+6. Jedi Mormon Elder – Lightsaber-hilt reliquary, bicycles through villages on mission.
+
+### 3. Underworld and Outcast Roles
+
+1. Payday Devil's Collector – Imps in cheap suits, repossess souls on Fridays.
+2. Telemarketer Imp Handler – Trains imps to cold-call peasants about salvation plans.
+3. Soul-Broker – Middleman between barons and Hellmouth patrons, takes cut.
+4. Bang-Stick Smuggler – Hoards irreplaceable firearms, sells to desperate wizards.
+5. Mall-Raider – Dungeon-delver in flooded shopping centers, avoids service-bots.
+6. Psychic Bleed Victim – Hears Maelstrom static, sometimes useful, mostly cursed.
+
+### 4. Service and Trade Roles
+
+1. Tea Plantation Overseer – Orc-run colonial operation, whips sharecroppers.
+2. Gong Farmer – Night-soil collector, knows every castle's secrets.
+3. Cunning Woman – Folk healer, curses, love potions, cheap abortions.
+4. Server-Bunker Archivist – Tends dead AI ghosts, sells data-fragments.
+5. Pit-Fighter Promoter – Runs bare-knuckle bouts in drained swimming pools.
+6. Chimera Wrangler – Mutant beast handler for baronial menageries.
+
+### 5. Martial and Coercive Roles
+
+1. Redcoat Orc Sergeant – Pith helmet, bayonet, collects tariffs at checkpoints.
+2. Baronial Enforcer – Breaks knees for overdue soul-payments.
+3. Drive-In Ghoul – Undead usher, haunts ruined cinemas, eats trespassers.
+4. HOA Demon Inspector – Enforces covenant violations with infernal citations.
+5. Highwayman – Masked, mounted, robs pilgrims on collapsed motorways.
+6. Mercenary Pikeman – Swiss-style drill, fights for whoever pays in salt.
+
+### 6. Odd and Liminal Roles
+
+1. Doomsday Preacher – Warns of Second Cataclysm, sells survival kits.
+2. Relic Appraiser – Identifies pre-fall junk, overvalues everything.
+3. Subway Ferryman – Paddles through flooded tunnels, charges coin and secrets.
+4. Saint-Toaster Repairman – Fixes holy appliances, risks heresy charges.
+5. Rastafari Skald – Chants dub-poetry of Babylon's fall, smokes salvage-herb.
+6. Demon Lord's Aide – Schedules Hellmouth audiences, takes bribes in souls.
+
+
+===== TIES =====
+
+### 1. Debts and Obligations
+
+1. Soul-Mortgage – Owe Hellmouth bank, payments due quarterly in blood.
+2. Barony Tithe-Debt – Behind on grain taxes, bailiffs circling.
+3. Wizard's Favor – Healed you once, now demands dungeon escort.
+4. Guild Apprenticeship – Bound to ratcatcher guild for seven years.
+5. Blood-Pact with Imp – Telemarketer holds your true name.
+6. Orc Tariff Lien – Redcoats seized your farm, you work it as tenant.
+
+### 2. Loyalties and Bonds
+
+1. Sworn to Fallen Baron – Dead lord's heir needs protection.
+2. Childhood Friend Turned Ghoul – Drive-in usher remembers you.
+3. Franchise Priest Confessor – Knows your sins, holds leverage.
+4. Mentor's Ghost – Dead wizard's AI ghost advises, demands favors.
+5. Sibling in Hellmouth Custody – Sister's soul held as collateral.
+6. Rastafari Brethren – Shared chalice, shared exile, shared fate.
+
+### 3. Rivalries and Enmities
+
+1. Feud with Neighboring Village – Over water rights and a stolen pig.
+2. Rival Ratcatcher – Sabotages your traps, undercuts your rates.
+3. HOA Demon Grudge – Cited your hovel for covenant violation.
+4. Orc Officer's Displeasure – Refused to bow at checkpoint.
+5. Ex-Lover's Curse – Cunning woman hexed your livestock.
+6. Pit-Fighter's Vendetta – Lost a bout, lost face, wants rematch.
+
+### 4. Secrets and Complicities
+
+1. Witnessed Baronial Sacrifice – Saw lord sign soul-pact with demon.
+2. Bang-Stick Hidden – Unlicensed firearm buried under hearth.
+3. Illicit Cargo-Cult Membership – Attend forbidden toaster rites.
+4. Bastard of Noble Line – Baronial blood, no claim, dangerous knowledge.
+5. Smuggled Relic – Transporting pre-fall artifact for wizard.
+6. Telemarketer Informant – Sold neighbors' names to imps for coin.
+
+### 5. Family and Kin
+
+1. Widowed Parent – Needs your wages, fears your adventuring.
+2. Feral Sibling – Raised by mutants in flooded mall, barely human.
+3. Chimera Bloodline – Grandmother was mutated, you bear subtle marks.
+4. Adopted by Orc Regiment – Raised by redcoats, caught between worlds.
+5. Cursed Ancestor – Great-grandfather's soul-pact haunts your line.
+6. Half-Sibling in Clergy – Franchise priest sibling, rival loyalties.
+
+### 6. Patrons and Networks
+
+1. Wizard Patron – Funds dungeons, takes artifacts, pays poorly.
+2. Cunning Woman Network – Midwife spies, folk-healer informants.
+3. Guild Master's Ear – Ratcatcher guildmaster owes you favor.
+4. Rastafari Underground – Safe houses, herbal medicine, Babylon gossip.
+5. Pit-Fighter Circuit – Fight promoters, gamblers, disabled veterans.
+6. Demon Lord's Bureaucrat – Low-level fiend in your debt, useful.
+
+
+===== NEEDS =====
+
+### 1. Survival Urgencies
+
+1. Find Clean Water – Village well cursed, children sickening.
+2. Pay Soul-Debt – Hellmouth collector arrives in three days.
+3. Escape Orc Conscription – Redcoat press-gang sweeps the valley.
+4. Treat Radiation Sickness – Mutant bite festering, need cunning woman.
+5. Replace Broken Plow – Harvest depends on salvage repair.
+6. Hide from HOA Demon – Covenant violation noticed, inspector en route.
+
+### 2. Ambitions and Drives
+
+1. Become Hedge-Knight – Earn spurs, leave dung-hill behind.
+2. Open Cunning Practice – Licensed healer, respectable curse-work.
+3. Recover Pre-Fall Relic – Legendary bang-stick rumored in mall dungeon.
+4. Expose Baronial Pact – Prove lord sold village souls.
+5. Found New Franchise – Start church blending Pastafarian and Jedi.
+6. Map the Hellmouth Crater – Cartograph demon geography, sell to wizards.
+
+### 3. Duties and Obligations
+
+1. Protect Younger Sibling – Keep them from conscription.
+2. Deliver Wizard's Parcel – Sealed box, do not open, do not ask.
+3. Tend Saint-Toaster Shrine – Weekly burnt offerings required.
+4. Repay Cunning Woman – Owe her for healing, she collects favors.
+5. Guard Village During Hunt – Wild Hunt rides next full moon.
+6. Escort Pilgrim to Rome – Franchise pope summons, roads dangerous.
+
+### 4. Personal Agendas
+
+1. Kill the Imp Collector – Telemarketer took your mother's soul.
+2. Clear Family Name – Grandfather branded coward, prove otherwise.
+3. Learn True Name Magic – Bind a demon, control your fate.
+4. Find Lost Lover – Taken by drive-in ghouls, maybe still alive.
+5. Steal Wizard's Grimoire – Knowledge is power, theft is faster.
+6. Convert the Orcs – Bring redcoats to Pastafarian enlightenment.
+
+### 5. Spiritual and Psychic Needs
+
+1. Silence the Maelstrom – Psychic static driving you mad.
+2. Find Confessor – Unshriven sins weigh heavy, death is near.
+3. Interpret Cargo-Cult Prophecy – Laptop beeps say something important.
+4. Break Ancestral Curse – Great-grandfather's pact binds your luck.
+5. Pilgrimage to Saint-Toaster – Seek miracle, toast-shaped blessing.
+6. Escape Babylon – Rastafari urge: leave Europe, find Zion.
+
+### 6. Social and Political Needs
+
+1. Unite Villages Against Orcs – Tariffs crushing, need alliance.
+2. Win Guild Election – Ratcatcher leadership, better pay, less dung.
+3. Secure Marriage Alliance – Baronial daughter, land, legitimacy.
+4. Gain Audience with Demon Lord – Petition Wilson directly, risky.
+5. Sway Franchise Council – Vote on new saint, influence doctrine.
+6. Free Hellmouth Prisoners – Rescue souls before processing.
+
+
+===== THINGS =====
+
+### 1. Weapons and Armor
+
+1. Billhook of Office – Bailiff's polearm, notch for every tithe.
+2. Coffin-Wood Bow – Longbow from reclaimed grave planks, pulls true.
+3. Road-Sign Cuirass – Stop-sign plate armor, dented but effective.
+4. Bang-Stick (Rusted) – Pre-fall firearm, three rounds, irreplaceable.
+5. Chain-Flail of Penance – Monk's weapon, self-flagellating grip.
+6. Bayonet-Pike – Orc issue, redcoat steel, tariff-enforced.
+
+### 2. Tools and Implements
+
+1. Ratcage Stack – Six-tier vermin trap, guild-licensed.
+2. Toaster Reliquary – Saint-toaster housing, glows faintly.
+3. Salvage Laptop – Dead AI ghost, beeps prophecies, needs power.
+4. Soul-Ledger – Baronial account book, lists names and debts.
+5. Cunning Woman's Kit – Herbs, dolls, needles, curse-materials.
+6. Subway Map (Partial) – Flooded tunnel routes, handwritten notes.
+
+### 3. Relics and Artifacts
+
+1. Saint-Toaster's Crumb – Holy toast fragment, cures minor ailments.
+2. Jedi Lightsaber Hilt – Dead battery, still swings, symbol of faith.
+3. Payday Devil's Contract – Blank soul-lien, signed in advance.
+4. Orc Treaty Scroll – Broken treaty, tariff clauses, legal leverage.
+5. Demon Lord's Button – Campaign button from Hellmouth, minor ward.
+6. Pre-Fall Photograph – Picture of green world, heresy to possess.
+
+### 4. Contraband and Illicit Goods
+
+1. Unlicensed Bang-Stick – Smuggled firearm, execution if caught.
+2. Forbidden Data-Fragment – Server-bunker intel, wizards pay well.
+3. Telemarketer Imp Cage – Trained imp, illegal to own, useful.
+4. Heretical Toaster Manual – Instructions for toaster rites, banned.
+5. Soul-Token – Stolen soul-coin, Hellmouth wants it back.
+6. Chimera Venom – Mutant poison, pit-fighters pay premium.
+
+### 5. Documents and Records
+
+1. Baronial Lineage Scroll – Proof of noble blood, dangerous to hold.
+2. Franchise Indulgence – Sins forgiven, three denominations, expired.
+3. Ratcatcher Guild Charter – Rights and privileges, guild wants it.
+4. Wild Hunt Roster – Names of riders, including dead relatives.
+5. Mall Dungeon Map – Hand-drawn, incomplete, annotated in blood.
+6. Hellmouth Visa – Legal entry to crater, expires soon.
+
+### 6. Curios and MacGuffins
+
+1. Psychic Maelstrom Shard – Static-crystal, whispers secrets.
+2. Demon Lord's Tooth – Wilson's molar, grants audience, dangerous.
+3. Saint-Toaster's Plug – Power cord relic, completes the machine.
+4. Orc Vicar's Sermon Notes – Warlock pact details, blackmail material.
+5. Cargo-Cult Error Code – Laptop beep sequence, prophetic meaning.
+6. Rastafari Chalice – Shared cup, communion, unity symbol.
+
+
+===== PLACES =====
+
+### 1. Villages and Settlements
+
+1. Dung-Hill Hamlet – Ten hovels, one well, endless feuds.
+2. Tariff-Town – Orc checkpoint, market, extortion center.
+3. Saint-Toaster Shrine – Pilgrim destination, burnt-offering stalls.
+4. Mudford Crossing – River ford, toll bridge, washed-out motorway.
+5. Ratcatcher Guildhall – Training yard, vermin pits, contract board.
+6. Rastafari Enclave – Exile community, herb gardens, dub-chant evenings.
+
+### 2. Dungeons and Ruins
+
+1. Flooded Mall – Three levels, service-bots, scavenger camps.
+2. Server Bunker – Dead AI ghosts, data-fragments, radiation leaks.
+3. Collapsed Motorway – Rusted cars, ghoul nest, highwayman ambush.
+4. Subway Terminus – Flooded tunnels, ferryman routes, mutant fish.
+5. Cinema Drive-In – Ghoul ushers, ruined screen, cursed concessions.
+6. Suburban HOA Ruin – Covenant demons, lawn-mower traps, petty tyranny.
+
+### 3. Strongholds and Castles
+
+1. Baron's Motte – Wooden keep, soul-pact chapel, dungeon below.
+2. Orc Garrison – Redcoat barracks, tea store, tariff office.
+3. Wizard's Tower – Scrap-metal spire, bang-stick armory, apprentice cells.
+4. Franchise Cathedral – Three altars, rival popes, donation boxes.
+5. Hellmouth Outpost – Demon Lord embassy, soul-processing center.
+6. Wild Hunt Moot – Moonlit clearing, antler-throne, ghost-riders.
+
+### 4. Landmarks and Work Sites
+
+1. The Hellmouth Crater – Literal hell-pit, demon lords, forbidden zone.
+2. Tea Plantation – Orc-run, sharecropper huts, overseer's whip-post.
+3. Pit-Fight Arena – Drained pool, betting stands, blood-stained tiles.
+4. Salvage Dump – Pre-fall junk, scavenger gangs, wizard buyers.
+5. Pilgrim Road – Worn path, highwaymen, wayside shrines.
+6. Psychic Bleed Zone – Maelstrom static, madness, telepathic whispers.
+
+### 5. Liminal and Sacred Spaces
+
+1. Saint-Toaster Chapel – Holy appliance, burnt offerings, miracle claims.
+2. Cargo-Cult Shrine – Laptop altar, error-code prayers, beeping choir.
+3. Wild Hunt Clearing – Moonlit, antler-totems, ghost-hoof prints.
+4. Rastafari Ground – Chalice circle, dub-poetry, Babylon-free zone.
+5. Franchise Revival Tent – Itinerant preacher, healing scams, salvation sales.
+6. Demon-Vicar's Chapel – Warlock sermons, infernal pacts, tea served.
+
+### 6. Wild and Dangerous Places
+
+1. Mutant Marsh – Radiation pools, chimera nests, will-o-wisps.
+2. Ghoul Cinema Parking – Undead ushers, rusted cars, cursed screen.
+3. Highwayman's Copse – Ambush point, hanged bodies, stolen goods.
+4. Imp Telemarketer Call-Center – Ruined office, imps on phones, soul-sales.
+5. Psychic Storm Front – Maelstrom weather, telepathic screaming, madness.
+6. Orc Tea Inspection Post – Tariff check, confiscation, bribery hub.
+
+
+# ===== FOES =====
+
+### 1. Demons and Fiends
+
+1. HOA Demon Inspector – Clipboard, citations, petty tyranny incarnate.
+2. Telemarketer Imp – Cold-calls souls, relentless, annoying, dangerous.
+3. Payday Devil – Repossesses souls, cheap suit, infernal contract.
+4. Drive-In Ghoul Usher – Undead, flashlight, eats trespassers.
+5. Demon-Vicar Warlock – Orc priest, infernal pact, tea and damnation.
+6. Demon Lord's Enforcer – Wilson's muscle, soul-collection, unstoppable.
+
+### 2. Mutants and Chimerae
+
+1. Radiation Mutant – Three arms, glowing veins, territorial.
+2. Chimera Pack – Mixed beasts, mall-dwelling, coordinated hunters.
+3. Mutant Fish – Flooded subway predator, teeth, amphibious.
+4. Two-Headed Hound – Baronial guard beast, mutated, vicious.
+5. Glowing Stag – Rad-mutated, antlers sharp, Wild Hunt echo.
+6. Sewer Chimera – Rat-boy hybrid, cunning, guild pest.
+
+### 3. Humans and Humanoids
+
+1. Highwayman Band – Masked, mounted, robs pilgrims.
+2. Orc Redcoat Patrol – Tariff enforcers, bayonets, bureaucratic.
+3. Baronial Enforcer – Knee-breaker, soul-collector, loyal.
+4. Rival Ratcatcher – Saboteur, undercutter, guild-rival.
+5. Pit-Fighter Champion – Scarred, brutal, crowd-favorite.
+6. Franchise Inquisitor – Heresy-hunter, three denominations, zealous.
+
+### 4. Undead and Spirits
+
+1. Drive-In Ghoul – Cinema-haunting, usher-uniform, hungry.
+2. AI Ghost – Server-bunker remnant, data-hungry, maddening.
+3. Wild Hunt Rider – Ghostly, antlered, rides moonless nights.
+4. Soul-Starved Wraith – Hellmouth escapee, desperate, draining.
+5. Toaster-Possessed Appliance – Cargo-cult curse, animated, holy.
+6. Ancestral Curse-Spirit – Family pact-bound, vengeful, persistent.
+
+### 5. Beasts and Hazards
+
+1. Mutant Boar – Tusked, rad-glowing, crop-destroying.
+2. Mall Rat Swarm – Coordinated, plague-bearing, endless.
+3. Psychic Storm – Maelstrom weather, madness-inducing, unpredictable.
+4. Radiation Pool – Glowing water, sickness, mutation.
+5. Collapsed Motorway – Unstable rubble, ghoul nest, ambush.
+6. Chimera Venom – Poison, pit-fighter weapon, lethal.
+
+### 6. Groups and Organizations
+
+1. HOA Demon Council – Covenant enforcers, petty, bureaucratic.
+2. Telemarketer Imp Union – Organized cold-callers, relentless.
+3. Orc Colonial Authority – Imperial power, tariffs, redcoats.
+4. Baronial Soul-Collectors – Debt-enforcers, infernal-backed.
+5. Franchise Inquisition – Heresy-hunters, three-way rivalry.
+6. Highwayman Brotherhood – Road-bandits, code-bound, dangerous.
+
+
+===== SIDES =====
+
+### 1. Demonic Powers
+
+1. Hellmouth Administration – Demon Lord US Presidents, soul-bureaucracy.
+2. HOA Demon Council – Covenant enforcement, petty tyranny, infernal.
+3. Telemarketer Imp Union – Cold-call salvation, soul-sales, organized.
+4. Payday Devil Syndicate – Repossession, contracts, cheap suits.
+5. Drive-In Ghoul Collective – Cinema-haunters, undead ushers, hungry.
+6. Demon-Vicar Diocese – Orc warlock-priests, infernal pacts, tea.
+
+### 2. Colonial and Feudal Powers
+
+1. Orc Colonial Authority – Redcoats, pith helmets, tariffs, tea.
+2. Baronial League – Feudal lords, soul-pacts, mutual defense.
+3. Franchise Church Council – Competing popes, doctrine, donations.
+4. Ratcatcher Guild – Licensed vermin-killers, contracts, grudges.
+5. Wizard Conclave – Bang-stick hoarders, dungeon-sponsors, secretive.
+6. Pit-Fighter Circuit – Promoters, gamblers, champions, blood-sport.
+
+### 3. Resistance and Outcast Groups
+
+1. Rastafari Underground – Exile network, Babylon-resistance, herb.
+2. Cargo-Cult Congregation – Laptop-worshippers, prophecy-seekers, heretical.
+3. Wild Hunt Cult – Antlered pagans, ghost-riders, moon-rites.
+4. Jedi Mormon Mission – Lightsaber-reliquary, bicycles, missionaries.
+5. Pastafarian Brethren – Flying Spaghetti Monster faithful, satirical.
+6. Scientology Fragment – Audit-thetans, pre-fall junk, secretive.
+
+### 4. Criminal and Smuggling Rings
+
+1. Bang-Stick Smugglers – Firearm-hoarders, black market, dangerous.
+2. Soul-Broker Network – Middlemen, Hellmouth contracts, cut-takers.
+3. Highwayman Brotherhood – Road-bandits, code-bound, toll-collectors.
+4. Mall-Raider Gangs – Dungeon-scavengers, service-bot fighters, territorial.
+5. Data-Fragment Fences – Server-bunker loot, wizard-buyers, secretive.
+6. Chimera Wranglers – Mutant-beast traders, pit-fight suppliers, risky.
+
+### 5. Religious and Ideological Movements
+
+1. Saint-Toaster Cult – Appliance-worship, burnt offerings, miracles.
+2. Franchise Revivalism – Itinerant preachers, healing scams, salvation.
+3. Wild Hunt Paganism – Antlered heresy, ghost-rides, moon-nights.
+4. Rastafari Babylon-Resistance – Exile, Zion-hope, dub-poetry.
+5. Cargo-Cult Prophecy – Laptop-beeps, error-code scriptures, faith.
+6. Jedi Mormon Syncretism – Lightsaber-hilts, mission-bicycles, elders.
+
+### 6. Economic and Trade Blocs
+
+1. Tea Plantation Consortium – Orc-run, sharecroppers, export-crop.
+2. Salvage Dump Cartel – Pre-fall junk-trade, scavenger-gangs, wizard-buyers.
+3. Ratcatcher Contract Board – Vermin-killing, guild-rates, grudges.
+4. Pit-Fight Betting Ring – Gamblers, promoters, fixed-fights.
+5. Soul-Coin Bank – Hellmouth currency, demon-backed, debt-enforcement.
+6. Bang-Stick Armory – Wizard-hoarded firearms, rare, irreplaceable.
+
+
+===== TWISTS =====
+
+### 1. Betrayals and Reversals
+
+1. Patron Was a Demon – Wizard's employer reveals infernal nature.
+2. Bang-Stick Backfires – Pre-fall firearm explodes, irreplaceable lost.
+3. Ally Is Imp Informant – Telemarketer sold your plans to Hellmouth.
+4. Baronial Pardon Revoked – Lord's protection withdrawn, bailiffs en route.
+5. Soul-Debt Called Early – Hellmouth collector arrives ahead of schedule.
+6. Franchise Priest Exposes You – Confessor sells sins to rival pope.
+
+### 2. Hidden Costs and Complications
+
+1. Relic Is Cursed – Saint-Toaster crumb brings appliance-haunting.
+2. Dungeon Collapse – Flooded mall caves in, exit blocked.
+3. Psychic Bleed Worsens – Maelstrom static intensifies, madness near.
+4. Orc Tariff Retroactive – Redcoats demand back-payment, immediate.
+5. Chimera Venom Spreads – Bite wound mutates, time running out.
+6. HOA Citation Escalates – Covenant violation becomes demonic court case.
+
+### 3. Sudden Opportunities
+
+1. Demon Lord's Audience Granted – Wilson summons you, dangerous honor.
+2. Bang-Stick Cache Found – Pre-fall firearms, wizard-buyers eager.
+3. Wild Hunt Invitation – Ghost-riders want you to join, moonlit ride.
+4. Rastafari Safe Passage – Underground offers escape route, Babylon-free.
+5. Baronial Heir Needs Help – Noble patron, land reward, risky.
+6. Cargo-Cult Prophecy Fulfilled – Laptop beeps confirm your destiny.
+
+### 4. Environmental and External Crises
+
+1. Psychic Storm Arrives – Maelstrom weather, madness, shelter needed.
+2. Radiation Leak Spreads – Server-bunker meltdown, mutant surge.
+3. Orc Conscription Sweep – Redcoat press-gang, hide or flee.
+4. Ghoul Migration – Drive-in ushers swarm, village threatened.
+5. Highwayman Blockade – Pilgrim road closed, toll demanded.
+6. Chimera Pack Hunts – Mutant beasts track you, night falling.
+
+### 5. Revelations and Secrets
+
+1. Baron's Pact Exposed – Proof of soul-sale, village revolt brewing.
+2. Wizard's Bang-Stick Hoard Found – Secret armory, dangerous knowledge.
+3. Franchise Pope Is Imp – Telemarketer in disguise, church scandal.
+4. Saint-Toaster Is Alive – Appliance sentient, miracle or curse.
+5. Ancestral Curse Source Found – Great-grandfather's pact-site, breakable.
+6. Demon Lord's True Name – Wilson's weakness, power, danger.
+
+### 6. Social and Political Shifts
+
+1. Guild Election Called – Ratcatcher leadership contested, campaign begins.
+2. Franchise Schism – Three popes excommunicate each other, chaos.
+3. Orc Treaty Broken – Redcoats declare tariff-war, village targeted.
+4. Wild Hunt Rides Early – Ghost-riders ahead of schedule, panic.
+5. Rastafari Zion Vision – Underground claims promised land found.
+6. Hellmouth Amnesty Declared – Demon Lords pardon debts, suspicious.
+
+
+===== RIDES =====
+
+### 1. Beasts of Burden
+
+1. Mule (Stubborn) – Scavenger's pack-beast, carries loot, bites.
+2. Mutant Ox – Two-headed, rad-glowing, plow and war-beast.
+3. Chimera Steed – Mall-bred hybrid, fast, unpredictable, hungry.
+4. Giant Rat (Trained) – Ratcatcher mount, tunnels, smells everything.
+5. War-Boar – Tusked, armored, baronial cavalry beast.
+6. Mud-Horse – Village nag, knee-deep in muck, loyal.
+
+### 2. Vehicles and Carts
+
+1. Salvage Cart – Pre-fall wheelbarrow, rusted, essential.
+2. Baronial Coach – Wooden, ornate, soul-pact crest, slow.
+3. Orc Supply Wagon – Redcoat issue, tariff-goods, tea crates.
+4. Pit-Fighter Cage-Cart – Beast transport, reinforced, noisy.
+5. Pilgrim Wagon – Franchise church, donation boxes, holy relics.
+6. Scrap-Sled – Mall-raider transport, service-bot parts, creaky.
+
+### 3. Watercraft
+
+1. Subway Ferry – Flooded tunnel boat, paddle, ferryman included.
+2. River Barge – Mudford crossing, toll-bridge alternative, slow.
+3. Salvage Raft – Flooded coast, mutant-fish aware, precarious.
+4. Orc Tea Clipper – Colonial vessel, redcoat flag, tariff-enforced.
+5. Rastafari Dub-Boat – Exile craft, herb cargo, Babylon-free.
+6. Ghoul Cinema Boat – Drive-in parking-lot flood, undead ferryman.
+
+### 4. Exotic and Magical Mounts
+
+1. Wild Hunt Ghost-Steed – Spectral, moonlit, antlered, terrifying.
+2. Demon-Vicar's Hell-Hound – Infernal mount, pact-bound, loyal.
+3. Cargo-Cult Robot-Horse – Service-bot steed, beeping, battery-limited.
+4. Psychic Maelstrom Skiff – Static-powered, telepathic navigation, maddening.
+5. Saint-Toaster's Palanquin – Holy appliance carried, pilgrimage, slow.
+6. Chimera Wing-Beast – Mutant flyer, mall-roost, unreliable.
+
+### 5. Transport Networks
+
+1. Pilgrim Road Caravan – Franchise faithful, waystations, highwaymen.
+2. Orc Tariff Checkpoint – Redcoat inspection, bribery, delay.
+3. Subway Ferryman Route – Flooded tunnels, secret paths, toll.
+4. Salvage Dump Circuit – Scavenger-gang route, wizard-buyers, junk.
+5. Rastafari Underground Railroad – Exile safe-houses, Babylon-escape.
+6. Wild Hunt Moon-Path – Ghost-route, moonlit, dangerous, fast.
+
+### 6. Improvised and Odd Rides
+
+1. Service-Bot Litter – Mall robot carried, beeping, slow.
+2. Barrel-Boat – Flooded subway, precarious, cheap.
+3. Road-Sign Sled – Salvage craft, downhill, steering questionable.
+4. Imp-Call Sedan Chair – Telemarketer imps carry, annoying, fast.
+5. Toaster-Palanquin – Cargo-cult shrine, holy, slow, miracle-claims.
+6. Ghoul-Driven Hearse – Drive-in usher, undead chauffeur, cursed.
+
+
+# ===== FOLK =====
+
+### 1. Peasant and Common Folk
+
+1. Midden-Dwellers – Dung-hill peasants, suspicious, hard-working, superstitious.
+2. Scrap-Scavengers – Salvage-dump folk, quick-fingered, wizard-tethered.
+3. Mud-Farmers – Flood-plain tillers, six-month muck, short lives.
+4. Ratcatcher Kin – Guild families, cage-bred, grudging, necessary.
+5. Pilgrim Bands – Franchise faithful, road-worn, relic-hungry.
+6. Cunning Folk – Folk-healers, curse-sellers, both feared and needed.
+
+### 2. Orc and Colonial Communities
+
+1. Redcoat Orcs – Pith helmets, bayonets, tariff-theology, tea.
+2. Plantation Sharecroppers – Orc-run tea fields, debt-bound, bitter.
+3. Colonial Half-Bloods – Orc-human offspring, caught between, useful.
+4. Warlock-Vicars – Orc priests, infernal pacts, civilized damnation.
+5. Tea-Wallahs – Orc servants, kettle-keepers, gossip-network.
+6. Treaty-Brokers – Orc diplomats, parchment-bound, treacherous.
+
+### 3. Hellmouth and Demon-Touched
+
+1. Soul-Debtors – Owe Hellmouth, marked, desperate, dangerous.
+2. Payday Imp Clerks – Telemarketer imps, relentless, bureaucratic.
+3. Demon-Touched Mutants – Pact-blooded, marked, partially damned.
+4. HOA Covenant Survivors – Escaped suburb-ruins, petty-traumatized.
+5. Ghoul Ushers – Drive-in undead, uniformed, hungry, polite.
+6. Hellmouth Escapees – Crater refugees, soul-scarred, hunted.
+
+### 4. Religious and Syncretic Communities
+
+1. Saint-Toaster Cultists – Appliance-worshippers, burnt-offering bakers.
+2. Rastafari Exiles – Babylon-refusers, herb-growers, dub-poets.
+3. Jedi Mormon Elders – Lightsaber-reliquarians, bicycle-missionaries.
+4. Pastafarian Brethren – Flying Spaghetti Monster faithful, satirical.
+5. Wild Hunt Pagans – Antlered heretics, ghost-riders, moon-mad.
+6. Cargo-Cult Congregants – Laptop-worshippers, error-code prophets.
+
+### 5. Wanderers and Outcasts
+
+1. Hedge-Knights – Road-sign armor, quest-bound, landless.
+2. Highwaymen – Masked bandits, code-bound, toll-collectors.
+3. Bang-Stick Smugglers – Firearm-hoarders, black-market, jumpy.
+4. Psychic Bleed Victims – Maelstrom-touched, mad, sometimes prophetic.
+5. Pit-Fight Veterans – Scarred, disabled, grudging, dangerous.
+6. Feral Mall-Children – Raised by service-bots, half-wild, cunning.
+
+### 6. Moorish, Saracen, and Other Diasporas
+
+1. Moorish Traders – Caravan-keepers, spice-and-scrap, multilingual.
+2. Saracen Scholars – Pre-fall text-readers, wizard-adjacent, suspect.
+3. Jewish Quarter-Folk – Community-bound, law-keepers, scapegoated.
+4. Welsh Border-Raiders – Hill-folk, cattle-thieves, longbow-kin.
+5. Scots Highland Clans – Mist-bound, feud-ridden, hard.
+6. Irish Monk-Scholars – Manuscript-keepers, penitent, drink-hardy.
+
+
+===== MAGIC =====
+
+### 1. Infernal Pacts and Warlockry
+
+1. Soul-Lien Signing – Blood-ink contract, Hellmouth-backed, binding.
+2. Demon-Vicar's Blessing – Warlock-priest rite, power for soul.
+3. Imp-Familiar Binding – Telemarketer imp servant, annoying, useful.
+4. Hellmouth Debt-Curse – Owed souls rot luck, slow, inevitable.
+5. Payday Devil's Mark – Repossession brand, visible, shameful.
+6. Demon Lord's Audience – Petition Wilson directly, costly favor.
+
+### 2. Cargo-Cult and Relic Magic
+
+1. Toaster Blessing – Burnt-bread offering, minor healing, holy.
+2. Laptop Error-Code Divination – Beeps interpreted, prophecy, vague.
+3. Bang-Stick Consecration – Wizard rite, firearm blessing, rare.
+4. Server-Bunker Data-Rite – AI ghost negotiation, intel, dangerous.
+5. Saint-Toaster's Crumb – Holy toast fragment, ailment-cure, one-use.
+6. Pre-Fall Relic Awakening – Junk becomes magic, unpredictable, costly.
+
+### 3. Folk Charms and Curses
+
+1. Cunning Woman's Hex – Doll-and-needle, livestock-withering, cheap.
+2. Milk-Spoil Charm – Neighbor-feud magic, petty, effective.
+3. Love-Knot – Binding charm, obsessive, backfires often.
+4. Grave-Wood Talisman – Coffin-splinter ward, undead-Repel, fragile.
+5. Ratcatcher's Whistle – Vermin-call, guild-secret, trained.
+6. Mud-Blessing – Field-fertility rite, dung-and-prayer, slow.
+
+### 4. Psychic Maelstrom and Telepathy
+
+1. Bleed-Static Trance – Maelstrom meditation, madness-risk, insight.
+2. Telepathic Whisper – Mind-to-mind, short-range, headache-cost.
+3. Psychic Storm Shelter – Mind-blank rite, madness-ward, exhausting.
+4. Maelstrom Shard Reading – Static-crystal visions, cryptic, true.
+5. Dream-Bleed – Shared nightmare, prophetic, sleep-depriving.
+6. Mind-Shriek – Telepathic attack, stunning, self-damaging.
+
+### 5. Blessings and Holy Rites
+
+1. Franchise Indulgence – Sin-forgiveness, three denominations, expired.
+2. Saint-Toaster Pilgrimage – Miracle-seek, toast-shaped blessing.
+3. Jedi Mormon Elders' Blessing – Lightsaber-hilt touch, courage.
+4. Rastafari Chalice Communion – Shared cup, unity, Babylon-resist.
+5. Pastafarian Noodle-Blessing – Satirical rite, luck, carbohydrate.
+6. Wild Hunt Moon-Blessing – Antlered rite, speed, ghost-attention.
+
+### 6. Curses and Supernatural Costs
+
+1. Ancestral Pact-Burden – Great-grandfather's debt, luck-drain, inheritable.
+2. Toaster-Haunting – Appliance-possession, holy-terror, noisy.
+3. Ghoul-Mark – Drive-in bite, undead-notice, slow-rot.
+4. Chimera-Blood Curse – Mutant-transfusion, slow-change, feared.
+5. HOA Covenant-Curse – Suburb-demon citation, petty-misfortune.
+6. Demon Lord's Attention – Wilson notices you, bad, very bad.
+
+
+===== POLITICS =====
+
+### 1. Hellmouth and Demonic Politics
+
+1. Demon Lord Succession – Wilson vs Reagan vs Nixon vs Jackson, eternal.
+2. HOA Covenant Law – Suburb-demons legislate petty tyranny.
+3. Soul-Tax Policy – Hellmouth revenue, quarterly, bloody.
+4. Imp Union Negotiations – Telemarketer strikes, soul-call delays.
+5. Payday Repossession Reform – Devil-lobby, debtor-rights, farcical.
+6. Drive-In Ghoul Suffrage – Undead voting-rights, cursed ballots.
+
+### 2. Orc Colonial Administration
+
+1. Tariff Act – Redcoat trade-tax, village-crushing, resisted.
+2. Tea Monopoly – Orc-controlled, sharecropper-debt, bitter.
+3. Treaty-Breaking Policy – Parchment-voided, land-seized, legal.
+4. Pith-Helmet Reform – Orc military-modernization, bayonet-drill.
+5. Warlock-Vicar Appointment – Infernal-priest posting, corruption.
+6. Colonial Census – Soul-counting, debt-registration, feared.
+
+### 3. Feudal and Baronial Law
+
+1. Soul-Pact Charter – Baronial right to sell souls, hereditary.
+2. Tithe Enforcement – Grain-and-blood tax, bailiff-backed.
+3. Motte-and-Bailey Code – Castle-law, peasant-obligation, brutal.
+4. Hedge-Knight Licensing – Quest-permits, road-sign-armor, fee.
+5. Baronial Marriage Alliance – Land-and-blood, heir-politics, deadly.
+6. Dungeon-Delving Rights – Ruin-claims, wizard-disputes, violence.
+
+### 4. Religious and Franchise Politics
+
+1. Three-Pope Schism – Franchise churches, excommunications, chaos.
+2. Saint-Toaster Canonization – Appliance-sainthood, cult-pressure.
+3. Jedi Mormon Missionary Rights – Bicycle-passes, lightsaber-hilts, permits.
+4. Rastafari Zion Declaration – Promised-land claim, Babylon-resist.
+5. Pastafarian Council – Noodle-doctrine, satirical, surprisingly fierce.
+6. Cargo-Cult Prophecy Council – Error-code interpretation, heresy-trials.
+
+### 5. Guild and Economic Politics
+
+1. Ratcatcher Guild Election – Leadership-contest, cage-rates, grudges.
+2. Salvage Dump Cartel – Junk-price-fixing, scavenger-exploitation.
+3. Bang-Stick Armory Treaty – Wizard-firearm-accord, rare, secretive.
+4. Pit-Fight Regulation – Blood-sport-laws, promoter-bribes, deaths.
+5. Soul-Coin Currency Debate – Hellmouth-backed, inflation, horror.
+6. Tea-Wallah Strike – Orc-servant walkout, kettle-emptiness, crisis.
+
+### 6. Resistance and Reform Movements
+
+1. Rastafari Underground – Babylon-resistance, exile-network, herb.
+2. Wild Hunt Pagan Revival – Antlered-heresy, ghost-rides, moon-rites.
+3. Peasant Tithe Revolt – Grain-strike, bailiff-violence, hope.
+4. Psychic Bleed Rights – Maelstrom-touched advocacy, madness-pride.
+5. Feral Mall-Children Liberation – Service-bot-orphan rights, wild.
+6. Anti-Tariff League – Orc-resistance, smuggling, road-bandits.
+
+
+===== VIBES =====
+
+### 1. Sensory Details
+
+1. Dung-Smoke Haze – Peasant fires, eye-stinging, ever-present.
+2. Rust-and-Rot Smell – Salvage junk, pre-fall decay, metallic.
+3. Burnt Toast Aroma – Saint-Toaster shrine, holy, slightly acrid.
+4. Tea and Blood Scent – Orc checkpoint, tariff-theology, iron.
+5. Maelstrom Static Taste – Psychic weather, copper-tongue, headache.
+6. Ghoul Cinema Stink – Undead ushers, popcorn-rot, sweet-sick.
+
+### 2. Materials and Textures
+
+1. Road-Sign Armor – Stop-sign plate, dented, reflective, cheap.
+2. Coffin-Wood Bows – Grave-plank longbows, splintery, true.
+3. Scrap-Metal Spires – Wizard towers, rusted, leaning, dangerous.
+4. Mud-Brick Hovels – Peasant homes, dung-flecked, warm.
+5. Pith-Helmet Canvas – Orc issue, sweat-stained, colonial.
+6. Server-Bunker Concrete – Pre-fall ruin, cold, data-ghosted.
+
+### 3. Weather and Sky
+
+1. Maelstrom Overcast – Psychic storm-clouds, static-rain, madness.
+2. Hellmouth Glow – Red aurora, demon-activity, bad omen.
+3. Mud-Season Drizzle – Six-month rain, knee-deep muck, despair.
+4. Blood Moon – Wild Hunt rides, stay indoors, ghost-hooves.
+5. Salvage Dump Dust – Junk-yard wind, metallic-taste, grit.
+6. Saint-Toaster Halo – Ring-phenomenon, pilgrimage-weather, hope.
+
+### 4. Atmosphere and Mood
+
+1. Chaucerian Grime – Everyone dirty, everyone scheming, everyone human.
+2. Ironic Dark Ages – Feudal horror, modern jokes, bleak laughter.
+3. Franchise Confusion – Three popes, no certainty, donation-boxes.
+4. Hellmouth Dread – Soul-debt pressure, demon-notice, inevitable.
+5. Cargo-Cult Hope – Laptop-beeps, prophecy, desperate faith.
+6. Rastafari Babylon-Resist – Exile-solidarity, herb-calm, dub-rhythm.
+
+### 5. Sounds and Noises
+
+1. Imp Telemarketer Calls – Cold-call salvation, endless, maddening.
+2. Ghoul Usher Whispers – Drive-in undead, polite, hungry.
+3. Ratcatcher Whistles – Vermin-calls, guild-signals, shrill.
+4. Orc Bayonet-Drill – Redcoat marching, tariff-theology, stomp.
+5. Maelstrom Static Hum – Psychic weather, teeth-itch, whisper.
+6. Toaster Error-Beeps – Cargo-cult prophecy, holy, confusing.
+
+### 6. Textures of Daily Life
+
+1. Mud-Everything – Boots, clothes, food, beds, inevitable.
+2. Salvage-Patchwork – Pre-fall junk repaired, reused, holy.
+3. Soul-Debt Anxiety – Quarterly collector, blood-payment, fear.
+4. Tariff-Parchment – Orc paperwork, seals, bribery-fold.
+5. Pilgrim-Road Dust – Franchise faithful, waystations, worn.
+6. Pit-Fight Blood – Drained-pool arena, betting, scar-tissue.
+
+
+===== EVENTS =====
+
+### 1. Crises and Disasters
+
+1. Psychic Storm Front – Maelstrom weather, madness, shelter-crisis.
+2. Server-Bunker Meltdown – Radiation leak, mutant-surge, evacuation.
+3. Flooded Mall Collapse – Dungeon-cave-in, scavenger-trapped, rescue.
+4. Chimera Pack Migration – Mutant-hunt, village-threat, night-terror.
+5. Ghoul Cinema Swarm – Drive-in ushers, undead-horde, siege.
+6. Hellmouth Debt-Call – Collector-arrival, soul-payment, panic.
+
+### 2. Decrees and Proclamations
+
+1. Orc Tariff Increase – Redcoat decree, village-crushing, revolt-fuel.
+2. Baronial Soul-Levy – Lord demands souls, pact-payment, horror.
+3. Franchise Excommunication – Pope-rivalry, heresy-charge, chaos.
+4. HOA Covenant Citation – Demon-inspector, petty-tyranny, fines.
+5. Demon Lord's Amnesty – Wilson-pardon, suspicious, debt-erasure.
+6. Wild Hunt Summons – Ghost-riders call, moonlit, compulsory.
+
+### 3. Rumours and Gossip
+
+1. Bang-Stick Cache Found – Wizard-armory rumor, treasure-hunt, danger.
+2. Baron's Pact Exposed – Soul-sale proof, village-revolt, hope.
+3. Saint-Toaster Speaks – Appliance-prophecy, pilgrimage-surge, heresy.
+4. Rastafari Zion Located – Promised-land rumor, exile-exodus, hope.
+5. Franchise Pope Is Imp – Telemarketer-disguise, church-scandal.
+6. Psychic Bleed Cure – Maelstrom-remedy, pilgrimage, false-hope.
+
+### 4. Public Happenings
+
+1. Ratcatcher Guild Election – Leadership-vote, cage-rates, campaign.
+2. Pit-Fight Championship – Blood-sport, betting-frenzy, champion.
+3. Saint-Toaster Pilgrimage – Holy-appliance, miracle-seek, stalls.
+4. Orc Tea Inspection – Tariff-check, confiscation, bribery.
+5. Wild Hunt Moon-Ride – Ghost-riders, antlered, stay-indoors.
+6. Cargo-Cult Error-Code Festival – Laptop-beeps, prophecy, heresy.
+
+### 5. Crises of Faith and Politics
+
+1. Three-Pope Schism – Franchise excommunications, chaos, donations.
+2. Rastafari Babylon-Declaration – Exile-resistance, underground, hope.
+3. Peasant Tithe Revolt – Grain-strike, bailiff-violence, baronial-response.
+4. Orc Treaty Broken – Redcoat-land-seizure, legal-farce, resistance.
+5. Psychic Bleed Rights March – Maelstrom-touched, madness-pride, protest.
+6. Feral Mall-Children Uprising – Service-bot-orphans, wild, dangerous.
+
+### 6. Strange and Supernatural Events
+
+1. Toaster-Possession Outbreak – Appliances animate, holy-terror, noisy.
+2. AI Ghost Manifestation – Server-bunker remnant, data-demand, maddening.
+3. Demon Lord's Progress – Wilson-tour, Hellmouth-glow, dread.
+4. Wild Hunt Early Ride – Ghost-riders ahead, moonlit, panic.
+5. Maelstrom Eye Opens – Psychic-storm calm, telepath-haven, weird.
+6. Ancestral Curse Awakens – Family-pact-spirit, vengeful, persistent.
+
+
+# ===== EXTRAS =====
+
+### 1. Village Characters
+
+1. Mud-Caked Elder – Village memory-keeper, toothless, knows every feud.
+2. Gossip Widow – Knows who slept with whom, sells secrets cheap.
+3. Half-Wit Scarecrow – Village fool, prophetic accidentally, survives everything.
+4. Bitter Blacksmith – Repairs salvage, hates everyone, essential.
+5. Pregnant Milkmaid – Unwed, terrified, witch-hunt target.
+6. One-Legged Veteran – Pit-fight survivor, bitter, trains youths.
+
+### 2. Road and Market Folk
+
+1. Braying Peddler – Sells junk as relics, loud, semi-honest.
+2. Scarred Caravan Guard – Seen things, drinks, cheap hire.
+3. Pilgrim Cook – Franchise road-food, burnt offerings, holy.
+4. Toothless Beggar – Actually an imp informant, feigns piety.
+5. Mud-Stained Prostitute – Knows every secret, trade for coin.
+6. One-Eyed Ferryman – Subway tunnels, charges double, never sleeps.
+
+### 3. Orc and Colonial Extras
+
+1. Tea-Wallah Boy – Orc servant, kettle-carrier, gossip-sponge.
+2. Redcoat Drummer – Young orc conscript, scared, beats time.
+3. Pith-Helmet Clerk – Tariff office, stamp-wielder, bribe-friendly.
+4. Colonial Cook – Orc field kitchen, tea and slop, weary.
+5. Half-Blood Interpreter – Between orc and human, trusted by neither.
+6. Retired Orc Sergeant – Pensioned, drunk, nostalgia for bayonets.
+
+### 4. Religious Extras
+
+1. Franchise Donation Collector – Three popes, one box, skims.
+2. Saint-Toaster Custodian – Sweeps burnt crumbs, holy-duty.
+3. Cargo-Cult Acolyte – Laptop-polisher, error-code listener.
+4. Rastafari Herb-Grower – Exile gardener, calm, Babylon-wise.
+5. Jedi Mormon Cyclist – Mission-bicycle, lightsaber-hilt, cheerful.
+6. Wild Hunt Initiate – Antlered-newcomer, moon-mad, eager.
+
+### 5. Underworld Extras
+
+1. Fence's Apprentice – Salvage-appraiser, quick-fingered, nervous.
+2. Pit-Fight Bookie – Odds-caller, coin-counter, always-armed.
+3. Highwayman Lookout – Tree-bound, whistle-signal, bored.
+4. Mall-Raider Rookie – First dungeon, terrified, useful.
+5. Soul-Broker's Clerk – Contract-copier, ink-stained, corrupt.
+6. Bang-Stick Test-Firer – Wizard's assistant, deaf, expendable.
+
+### 6. Odd and Liminal Extras
+
+1. Psychic Bleed Mumbler – Maelstrom-static whisperer, mad, prophetic.
+2. Feral Mall-Child – Service-bot-raised, wild, cunning.
+3. Ghoul Cinema Ticket-Taker – Undead, polite, hungry.
+4. Demon-Touched Beggar – Pact-marked, shunned, knows Hellmouth.
+5. Cargo-Cult Laptop-Repairman – Fixes dead gods, risks heresy.
+6. Toaster-Possessed Chicken – Animated poultry, holy, noisy.
+
+
+===== MYSTERIES =====
+
+### 1. Conspiracies and Cover-Ups
+
+1. Baron's Soul-Sale Proof – Pact-document hidden, village-revolt needed.
+2. Franchise Pope Swap – Imp-disguise, church-scandal, evidence.
+3. Orc Treaty Concealed Clause – Land-seizure, legal-trap, resistance.
+4. Wizard Bang-Stick Hoard – Secret armory, location, danger.
+5. HOA Covenant Origin – Suburb-demon-pact, founding-document, horror.
+6. Demon Lord Succession Plot – Nixon vs Wilson, assassination-scheme.
+
+### 2. Hidden Places and Secrets
+
+1. Flooded Mall Lower Levels – Unmapped, service-bot-king, treasure.
+2. Server Bunker Backdoor – AI-ghost-access, data-vault, maddening.
+3. Subway Terminus Lost Exit – Tunnel-escape, ghoul-nest, freedom.
+4. Wizard Tower Cellar – Bang-stick armory, apprentice-cells, secrets.
+5. Saint-Toaster Shrine Crypt – Appliance-catacomb, holy-terror, miracle.
+6. Hellmouth Outpost Wiretap – Demon-eavesdrop, blackmail, danger.
+
+### 3. Rumours and Legends
+
+1. The Unbroken Mall – Intact shopping-center, myth, impossible.
+2. Zion's Location – Rastafari promised-land, prophecy, exodus.
+3. The Green Earth – Pre-fall paradise, myth, probably destroyed.
+4. Bang-Stick Cache – Pre-fall firearms, wizard-guarded, legendary.
+5. Saint-Toaster's Miracle – Appliance-speaks, pilgrimage, heresy.
+6. The Psychic Bleed Cure – Maelstrom-remedy, pilgrimage, false-hope.
+
+### 4. Personal Mysteries
+
+1. Ancestral Curse Source – Family-pact-site, breakable, dangerous.
+2. Lost Lover's Fate – Drive-in ghouls, still alive, rescue.
+3. Sibling's Hellmouth Custody – Soul-collateral, redemption, plot.
+4. Wizard's True Identity – Demon in disguise, pact-secret, horror.
+5. Bastard's Noble Blood – Baronial line, claim, danger.
+6. Psychic Bleed Origin – Maelstrom-touch, childhood, meaning.
+
+### 5. Dungeon and Ruin Mysteries
+
+1. Mall Service-Bot King – Robot-ruler, pre-fall-code, negotiation.
+2. Collapsed Motorway Ghoul-Master – Undead-boss, ambush, horror.
+3. Server Bunker AI Ghost – Dead mind, data-demand, madness.
+4. Cinema Drive-In Screen Curse – Undead-ushers, cursed-film, mystery.
+5. Subway Mutant Fish Origin – Rad-leak, breeding, horror.
+6. Mall Dungeon Architect – Pre-fall builder, plans, treasure.
+
+### 6. Cosmic and Demonic Mysteries
+
+1. Hellmouth Depths – Deeper levels, demon-lords, unknown.
+2. Demon Lord Wilson's Weakness – True-name, pact-loop, power.
+3. Payday Devil Repossession Cycle – Soul-economy, breakable, horror.
+4. Telemarketer Imp Origin – Demon-breeding, call-center, mystery.
+5. Wild Hunt's True Purpose – Ghost-riders, moon-rites, cosmic.
+6. Psychic Maelstrom's Source – Cataclysm-cause, bleed-static, meaning.
+
+
+===== RELIGIONS =====
+
+### 1. Franchise Christianity
+
+1. Three-Pope Schism – Rival pontiffs, excommunications, donation-wars.
+2. Indulgence Sales – Sin-forgiveness, coin-prices, three-denominations.
+3. Revival Tent Circuit – Itinerant preachers, healing-scams, salvation.
+4. Saint-Toaster Canonization – Appliance-sainthood, cult-pressure, heresy.
+5. Demon-Vicar Warlockry – Orc-priests, infernal-pacts, tea-sermons.
+6. Inquisition Fragments – Heresy-hunters, three-way rivalry, fear.
+
+### 2. Cargo-Cult Faith
+
+1. Laptop Worship – Dead AI ghost, error-code prophecy, beeping choir.
+2. Server-Bunker Shrine – Data-vault, AI-negotiation, radiation.
+3. Toaster Rites – Burnt-offering, appliance-blessing, holy-terror.
+4. Bang-Stick Veneration – Firearm-relic, wizard-priests, rare.
+5. Pre-Fall Relic Awakening – Junk-magic, unpredictable, costly.
+6. Error-Code Scriptures – Beep-interpretation, prophecy, heresy.
+
+### 3. Rastafari and Exile Faiths
+
+1. Babylon-Resistance – Exile-solidarity, herb-calm, dub-poetry.
+2. Zion Hope – Promised-land, prophecy, exodus.
+3. Chalice Communion – Shared cup, unity, Babylon-reject.
+4. Herb-Garden Sacrament – Salvage-herb, calm, illegal.
+5. Dub-Poet Skalds – Rhythm-chant, Babylon-fall, truth.
+6. Exile Safe-Houses – Underground-railroad, refuge, hope.
+
+### 4. Syncretic and Satirical Cults
+
+1. Jedi Mormon Elders – Lightsaber-hilts, bicycle-missions, elders.
+2. Pastafarian Brethren – Flying Spaghetti Monster, satirical, carb-holy.
+3. Scientology Fragment – Audit-thetans, pre-fall-junk, secretive.
+4. Wild Hunt Paganism – Antlered-heresy, ghost-rides, moon-rites.
+5. Saint-Toaster Cult – Appliance-worship, burnt-crumbs, miracles.
+6. Mall-Children Animism – Service-bot-spirits, feral-prayer, wild.
+
+### 5. Infernal Religion and Devilry
+
+1. Hellmouth Patronage – Demon Lord worship, soul-pacts, power.
+2. Payday Devil Theology – Repossession-rite, contract-liturgy, fear.
+3. Telemarketer Imp Ministry – Cold-call salvation, soul-sales, annoying.
+4. HOA Covenant Church – Suburb-demon-law, petty-tyranny, fines.
+5. Drive-In Ghoul Congregation – Undead-ushers, cinema-rites, hunger.
+6. Demon-Vicar Diocese – Orc-warlocks, tea-sermons, imperial-damnation.
+
+### 6. Folk and Hedge Religion
+
+1. Cunning Folk Practice – Folk-healers, curse-sellers, grudge-magic.
+2. Grave-Wood Animism – Coffin-splinter-wards, undead-repel, fragile.
+3. Mud-Blessing Rites – Field-fertility, dung-prayer, slow.
+4. Ratcatcher Spirits – Vermin-gods, cage-offerings, guild-rites.
+5. Psychic Bleed Trance – Maelstrom-meditation, madness-insight, dangerous.
+6. Ancestral Curse Liturgy – Family-pact-ritual, vengeful, persistent.
+
+
+===== DEVILRY =====
+
+### 1. Demon Lord US Presidents
+
+1. Woodrow Wilson – Hellmouth bureaucrat, soul-registration, sanctimonious.
+2. Ronald Reagan – Demon Lord of nostalgia, contract-tricks, affable.
+3. Richard Nixon – Hellmouth wiretap-master, blackmail, paranoid.
+4. Andrew Jackson – Crater-duelist, soul-debt-enforcer, violent.
+5. Demon Lord's Cabinet – Lesser presidents, hell-bureaucracy, petty.
+6. Hellmouth Secret Service – Demon-guards, soul-protection, ruthless.
+
+### 2. Lesser Fiends and Imps
+
+1. HOA Demon Inspector – Covenant-citations, petty-tyranny, clipboard.
+2. Telemarketer Imp – Cold-call salvation, relentless, annoying.
+3. Payday Devil – Repossession-agent, cheap-suit, contract.
+4. Drive-In Ghoul Usher – Undead-cinema, flashlight, hungry.
+5. Imp Familiar – Telemarketer-servant, useful, treacherous.
+6. Soul-Broker Devil – Middleman, contract-cut, infernal.
+
+### 3. Demonic Bargains and Costs
+
+1. Soul-Lien Contract – Blood-ink, Hellmouth-backed, binding.
+2. Payday Repossession – Debt-collection, soul-seizure, quarterly.
+3. Demon Lord's Favor – Audience-granted, costly, dangerous.
+4. Imp Familiar Binding – Servant-summon, annoying, useful.
+5. Hellmouth Debt-Curse – Owed-souls, luck-rot, inevitable.
+6. Demon-Vicar Pact – Warlock-priest rite, power-for-soul.
+
+### 4. Devilry and Curses
+
+1. Payday Devil's Mark – Repossession-brand, visible, shameful.
+2. Hellmouth Attention – Wilson-notices, bad, very bad.
+3. Demon-Touched Mutation – Pact-blood, marked, partially-damned.
+4. Infernal Debt-Pressure – Collector-visits, blood-payment, fear.
+5. Imp Informant Network – Telemarketer-spies, gossip, betrayal.
+6. Demon-Dream Infestation – Nightmare-torment, sleep-deprivation, madness.
+
+### 5. Hellmouth Geography and Institution
+
+1. The Hellmouth Crater – Literal-hell, demon-lords, forbidden-zone.
+2. Hellmouth Outpost – Embassy, soul-processing, demon-guards.
+3. Soul-Coin Bank – Hellmouth-currency, demon-backed, debt.
+4. Payday Repossession Office – Devil-clerks, contracts, seized-souls.
+5. Telemarketer Call-Center – Ruined-office, imps-on-phones, soul-sales.
+6. Demon Lord's Throne – Wilson-seat, deeper-crater, power.
+
+### 6. Resistance and Protection
+
+1. Rastafari Babylon-Resist – Exile-solidarity, herb-ward, dub-chant.
+2. Saint-Toaster Ward – Burnt-crumb-talisman, minor-hell-Repel.
+3. Cunning Folk Hex – Devil-Repel-charm, cheap, backfires.
+4. Franchise Indulgence – Sin-forgiveness, demon-loophole, expired.
+5. Wild Hunt Moon-Ward – Antlered-rite, ghost-protection, moonlight.
+6. Psychic Maelstrom Shelter – Mind-blank-rite, demon-Repel, exhausting.
+
+===== Plot =====
+
+### 1. Act 1 - Opening Hook
+
+1. [HERO] scavenges [THING] from [PLACE] and finds a [SECRET] that a [FOE] would kill to keep buried.
+2. [PATRON] summons [HERO] to [PLACE] and offers [THING] as payment for retrieving a [MARK] who vanished near the Hellmouth.
+3. A dying [ALLY] presses a [THING] into [HERO]'s hands and whispers a [SECRET] about [SIDE] before the [FOE] catches up.
+4. [HERO] witnesses [SIDE] performing a rite at [PLACE] and is marked as a [MARK] before escaping on a stolen [RIDE].
+5. An [EVENT] sweeps through [PLACE] and [HERO] must choose between protecting a [ALLY] or seizing [THING] from the chaos.
+6. [HERO] owes [PRICE] to [SIDE]; the collector is a [FOE] who arrives on [RIDE] with a [THING] that can call in the debt.
+
+### 2. Act 2 - Early Trials
+
+1. [HERO] and [ALLY] infiltrate [PLACE] to steal [THING] from [SIDE] but discover [FOE] has already claimed it and left a [MARK] as bait.
+2. [PATRON] sends [HERO] to negotiate with [SIDE] at [PLACE]; the price is [PRICE] and the alternative is [FOE]'s attention.
+3. [HERO] must escort [MARK] through [PLACE] while [FOE] hunts them; the only route runs past a [SIDE] checkpoint and costs [PRICE].
+4. [ALLY] is captured by [SIDE] and [HERO] must trade [THING] to a [FOE] at [PLACE] for their release, knowing the [SECRET] will die with the deal.
+5. [HERO] discovers the [THING] from [PLACE] is cursed; removing it requires a [SIDE] rite that demands [PRICE] and the [EVENT] arrives before completion.
+6. [FOE] ambushes [HERO] on the road to [PLACE]; escape requires trusting a [MARK] and abandoning the [RIDE] to a [SIDE] patrol.
+
+### 3. Act 3 - Complications
+
+1. [PATRON]'s true purpose is revealed: the [THING] was never meant for [HERO] but for [SIDE], and [ALLY] knew all along.
+2. [HERO] learns the [SECRET] ties [PATRON] to [FOE] through an old pact; breaking it requires [THING] from [PLACE] and costs [PRICE].
+3. [SIDE] offers [HERO] a place among them in exchange for betraying [ALLY]; the [EVENT] makes the choice urgent and a [FOE] enforces the deadline.
+4. [MARK] steals the [THING] and flees to [PLACE]; [HERO] must pursue through [SIDE] territory on a borrowed [RIDE] before [FOE] catches them both.
+5. A [SECRET] about [HERO]'s lineage surfaces at [PLACE], and both [SIDE] and [FOE] now want [HERO] as a [MARK] rather than a pawn.
+6. The [EVENT] traps [HERO] and [ALLY] in [PLACE] with a [FOE]; escape requires using [THING] in a way that triggers [PRICE] and alerts [SIDE].
+
+### 4. Act 4 - Deepening Crisis
+
+1. [FOE] seizes [PLACE] and demands [HERO] deliver [THING] or [ALLY] dies at dawn; [PATRON] refuses to help unless [HERO] reveals the [SECRET].
+2. [HERO] must enter the Hellmouth itself to retrieve [THING]; [SIDE] provides a guide for [PRICE] and [PATRON] warns the [SECRET] will not survive the trip.
+3. [ALLY] is revealed as a [SIDE] agent; the [SECRET] they carried is false and the real [THING] is still at [PLACE] with a [FOE] guardian.
+4. [HERO] brokers a truce between [SIDE] and [PATRON] at [PLACE], but the [PRICE] is a [MARK] delivered to [FOE] and the [EVENT] breaks the accord.
+5. A [FOE] offers [HERO] the truth about the [SECRET] in exchange for [THING]; accepting means betraying [PATRON] and losing [ALLY], refusing means the [EVENT] kills innocents.
+6. [HERO] and [MARK] flee [FOE] through [PLACE] on a stolen [RIDE], discovering the [THING] is the only key to stopping the [EVENT] from consuming [SIDE] and [PATRON] alike.
+
+### 5. Act 5 - Climax
+
+1. [HERO] confronts [PATRON] at [PLACE] with the [SECRET] exposed; [FOE] arrives to claim the [THING] and [SIDE] demands [PRICE] for their aid.
+2. The [EVENT] reaches its peak at [PLACE]; [HERO] must use [THING] to stop it, but the ritual requires the death of a [MARK] and [ALLY] volunteers.
+3. [FOE] and [SIDE] clash at [PLACE] over [THING]; [HERO] must choose which side receives it, knowing the [SECRET] dooms the other and [PATRON]'s [PRICE] comes due.
+4. [HERO] discovers [PATRON] is the true [FOE] and the [THING] was always meant to trigger the [EVENT]; [ALLY] and [MARK] must help destroy it before [SIDE] arrives.
+5. [HERO] rides a [RIDE] into the Hellmouth to confront the [FOE] directly, carrying [THING] as leverage; [PATRON]'s [SECRET] is the only thing keeping [SIDE] from intervening.
+6. [MARK] betrays [HERO] at [PLACE], seizing [THING] for [FOE]; the [SECRET] is exposed to all and [HERO] must pay [PRICE] to turn [SIDE] against them in time.
+
+### 6. Act 6 - Aftermath
+
+1. [HERO] survives but [PLACE] is ruined; [SIDE] controls [THING] and [PATRON] demands the [PRICE] while [ALLY] tends the wounded [MARK].
+2. [FOE] is defeated but the [SECRET] spreads; [SIDE] fractures, [PATRON] rises, and [HERO] must choose between exposing the truth or burying it with [THING].
+3. [HERO] pays [PRICE] to seal the [THING] beneath [PLACE]; [ALLY] leaves for [SIDE] territory and [PATRON]'s new [EVENT] threatens the region.
+4. The [EVENT] ends but [HERO] is marked as a [MARK]; [SIDE] offers refuge at [PLACE] in exchange for [THING], and [FOE]'s agents watch from the shadows.
+5. [HERO] takes [PATRON]'s place at [PLACE]; [ALLY] becomes the new [MARK] and the [SECRET] passes to [SIDE], who now demand [PRICE] from all.
+6. [HERO] and [ALLY] bury [THING] at [PLACE] and flee on a [RIDE]; [SIDE] and [FOE] both hunt them, and the [SECRET] is the only thing keeping the [EVENT] from restarting.
+
+

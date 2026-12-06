@@ -1,0 +1,1129 @@
+===== Midden Earth =====
+
+Post-Apocalyptic, Post-Modern Ironic Dark Ages, Low-Fantasy OSR/Greyhawk Dungeon Crawl | TONE: Chaucerian grit, dryly satirical, darkly allegorical (A Canticle for Leibowitz + Christopher Moore's Fool + early Greyhawk + Apocalypse World psychic bleed). COSMOLOGY & GEOGRAPHY: 1,000+ years post-cataclysm; former USA is a literal Hellmouth crater ruled by Demon Lord US Presidents (Woodrow Wilson, Ronald Reagan, Richard Nixon, Andrew Jackson) and American-cliché lesser fiends (HOA demons, telemarketer imps, payday devils, drive-in ghouls); Britain and Europe form a muddy feudal patchwork of English, Scots, Irish, Welsh, French, Germans, Moors, Saracens, Jews, and Rastafarians. FACTIONS & TECH LEVEL: Strict medieval/early-modern muscle-and-steel tech cap (swords, pikes, billhooks, longbows; NO firearms except rare, irreplaceable pre-fall 'bang-sticks' hoarded by wizzards); Colonial British Orcs operate as an allegorical imperial power using redcoats, pith helmets, tariffs, treaties, tea plantations, and demonic warlock-vicars rather than gunpowder; feudal barons sell souls to Hellmouth patrons for power. MAGIC, RELIGION & DUNGEONS: Magic derives from binding infernal pacts, superstitious cargo-culting of salvaged 20th/21st-century electronics/relics, or Psychic Maelstrom static/telepathy; religion is fragmented, franchised, and actively mutating around the table (blending evangelical revivalism, rival popes, saint-toasters, Wild Hunt paganism, Jedi, Mormon, Rastafari, Pastafarian, and Scientology fragments); dungeons are decayed 21st-century ruins (flooded malls, collapsed motorways, server bunkers, subways) populated by AI ghosts, service-bots, radiation mutants, and chimerae; PCs begin at dung-hill peasant/scavenger scale.
+
+
+===== Mens names =====
+
+Giles • Barnaby • Jory • Bram • Hal • Oswald
+Caleb • Silas • Tobias • Hugh • Edmund • Milo
+Roderick • Jasper • Simeon • Dunstan • Seth • Guy
+Aldous • Fletcher • Torin • Marrok • Rowland • Varley
+Kaelen • Malthus • Edwin • Tristan • Cael • Burl
+Gideon • Corin • Wilfrid • Garrick • Bran • Luther
+
+===== Womens names =====
+
+Maude • Bess • Margery • Isolde • Sybil • Nell
+Agnes • Clara • Edith • Mavis • Joan • Hester
+Rosamund • Tamsin • Bridget • Elsie • Gwendolen • Phoebe
+Cressida • Winifred • Morwenna • Millicent • Patience • Prudence
+Alys • Tabitha • Beatrix • Guinevere • Cecily • Dorcas
+Emmeline • Honor • Keziah • Linnet • Marian • Nesta
+
+===== Family names =====
+
+Mucklow • Ashworth • Craggs • Thistle • Kettle • Fenwick
+Bramble • Pye • Snodgrass • Quirk • Gable • Tallow
+Slagg • Clout • Mallow • Hickson • Grimshaw • Crowther
+Hodge • Butterfield • Plumb • Doughty • Cinder • Grubb
+Sedge • Farthing • Scraggs • Pease • Bellows • Wattle
+Mire • Cobb • Gorse • Tinker • Soot • Bark
+
+===== Kingly Names =====
+
+Elvis • Lennon • Bowie • Jagger • Mercury • Cobain
+Hendrix • Presley • Prince • Dylan • Cash • Marley
+Sinatra • Crosby • Armstrong • Fitzgerald • Ellington • Goodman
+Chaplin • Bogart • Brando • Dean • Wayne • Monroe
+Churchill • Roosevelt • Kennedy • Stalin • Mao • Gandhi
+Arthur • Pendragon • Tudor • Windsor • Cromwell • Thatcher
+
+===== Placenames =====
+
+Muckford • Slagheap • Bogwater • Ashwick • Mireton • Cinderford
+Sooty Fen • Toadstool • Bramblewick • Gorsehill • Rotton • Swineford
+Puddleduck • Dunghill • Cragmoor • Fenwick Ford • Gallowstree • Clout
+Peatbog • Muddy Weald • Rusthollow • Thatcham • Sedgewick • Bleakmoor
+Smogdale • Stinkwater • Nettleton • Brackenford • Grimeby • Tallow
+Ditchling • Mossbank • Flotsam • Slopton • Ashpit • Wallow
+
+===== Religion Names =====
+
+Church of Mary • Yahweh Strict • Dual Papacy • Wilsonian Order • Reagan Gospel • Nixonite Sect
+Jackson Wrath • Codex Monks • Saint Toaster • Wild Hunt • Mother Gaia • Hedge Druidry
+Moon Witches • Jedi Remnant • Mormon Trek • Rastafari Lions • Pastafarian Jest • Scientology Audit
+Star Faithers • Hearth Spirits • Ancestor Shrine • Iron Oath • Feast Fools • Cursing Cronies
+Grave Tenders • Schism Day • Misread Gloss • Miracle Guild • Relic Brokers • Penitent Rebels
+Prophet Pretenders • Static Choir • Slag Saints • Tea-Leaf Creed • Maelstrom Folk • Ash Baptists
+
+===== Roles =====
+
+### 1. Dung-Hill Hustlers
+
+1. Midden-Raker - Sifts gleaming silver from foul heaps.
+2. Rat-Catcher - Hunts plump cellar vermin for coin.
+3. Mud-Lark - Scavenges drowned relics along slimy banks.
+4. Toll-Taker - Extorts pennies at broken motorway bridges.
+5. Bone-Picker - Collects old teeth for alchemical charms.
+6. Night-Soilman - Hauls foul buckets through dark alleys.
+
+### 2. Crooked Wizzards
+
+1. Bang-Stick Magus - Hoards rare cartridges for thunderous blasts.
+2. Cable-Diviner - Traces buried copper beneath ruined orchards.
+3. Static-Seer - Reads omens in crackling Maelstrom hiss.
+4. Rust-Alchemist - Distils battery acid into biting elixirs.
+5. Tape-Scribe - Chants liturgy from tattered magnetic ribbons.
+6. Glitch-Shaman - Bargains with spirits inside cracked screens.
+
+### 3. Muddy Men-at-Arms
+
+1. Hedge-Sellsword - Fights for turnips and stolen ale.
+2. Bill-Guard - Polices muddy lanes for petty lords.
+3. Pike-Conscript - Marches unwillingly beneath rotting parish banners.
+4. Bow-Poacher - Hunts lordly stags in cursed woods.
+5. Shield-Brawler - Trades bruises in back-alley tavern rings.
+6. Camp-Cook - Fries mystery meat over smoky brush.
+
+### 4. Franchised Clergy
+
+1. Tithe-Preacher - Sells instant absolution for copper groats.
+2. Codex-Monk - Copies faded manuals in damp cloisters.
+3. Reliquary-Broker - Trades rusted toasters as holy bones.
+4. Pope-Pretender - Claims true keys from a flooded crypt.
+5. Herb-Druid - Blesses turnip rows against blight spirits.
+6. Penitence-Crier - Whips sinners loudly outside crumbling churches.
+
+### 5. Imperial & Hellish Agents
+
+1. Tax-Bailiff - Measures hovels for imperial hearth duties.
+2. Pact-Scrivener - Drafts blood leases for presidential fiends.
+3. Survey-Clerk - Maps conquered fields for distant crowns.
+4. Hell-Courier - Carries scorched seals from smoking craters.
+5. Whip-Overseer - Drives chained thralls through ash quarries.
+6. Spy-Informant - Whispers treason to the highest bidder.
+
+### 6. Weird Specialists
+
+1. Maelstrom-Pilot - Steers skiffs across psychic storm seas.
+2. Ruin-Delver - Probes collapsed malls for usable junk.
+3. Song-Bard - Mockingly rhymes lordly follies in taverns.
+4. Leech-Barber - Bleeds fevers and trims tangled beards.
+5. Cart-Wainwright - Mends wobbling wheels on rutted tracks.
+6. Grave-Robber - Plunders barrows before priests bless dirt.
+
+===== Ties =====
+
+### 1. Blood & Kinship
+
+1. Bastard-Kin - Share messy bloodline and bitter inheritance feud.
+2. Twin-Outcasts - Bonded by shared birthmark and village scorn.
+3. Foster-Debt - Raised together in harsh monastic cloister walls.
+4. Widow-Vow - Sworn to avenge slain spouse in mud.
+5. Estranged-Siblings - Divided across rival parishes and feuding clans.
+6. Heir-Claimant - Disputed right to crumbling muddy barony.
+
+### 2. Demonic & Pact Bonds
+
+1. Soul-Mortgage - Lord owns debtor's afterlife for coin.
+2. Pact-Witness - Co-signed infernal contract binding two lives.
+3. Tithe-Hostage - Loved one held against unpaid hell-dues.
+4. Blood-Exchange - Swapped drop of vital essence with fiend.
+5. Cursed-Godparent - Demon stands sponsor over hapless child.
+6. Shared-Stigma - Matching brand marks two bound souls.
+
+### 3. Guild, Craft & Creed
+
+1. Codex-Apprentice - Learning faded pre-fall lore under strict master.
+2. Schism-Rivals - Preach clashing doctrines from neighbouring pulpits.
+3. Guild-Oath - Sworn craft secrets and mutual tariff aid.
+4. Tavern-Crew - Drinking buddies sharing muddy gigs and scrapes.
+5. Monastic-Brothers - Bound by silent vows and damp scriptoriums.
+6. Heresy-Co-Conspirators - Hide forbidden scrolls inside hollowed turnip sacks.
+
+### 4. Imperial & Feudal Friction
+
+1. Tax-Grudge - Bailiff ruined family farm over back-taxes.
+2. Colony-Debt - Owing colonial Orcs heavy tea tribute.
+3. Fealty-Trap - Forced service to corrupt local baron.
+4. Smuggler-Partners - Run contraband past customs gates at night.
+5. Deserter-Comrades - Fled orcish muster camp together in rain.
+6. Sheriff-Enmity - Hunted by petty lawman over stolen pig.
+
+### 5. Psychic & Maelstrom Links
+
+1. Mind-Bleed - Stray memories tangled across psychic static.
+2. Dream-Sharers - Haunted by identical nightmares in cold sleep.
+3. Echo-Twin - Psychic double whispering bad advice constantly.
+4. Static-Bonded - Linked through shared exposure to Maelstrom squall.
+5. Ghost-Attachment - Lingering dead spirit clinging to living host.
+6. Telepathic-Debt - Owe mental rescue inside howling storm.
+
+### 6. Old Scores & Secrets
+
+1. Betrayed-Ambush - Left for dead in ruined subway tunnel.
+2. Stolen-Relic - Coveted junk object passed between crooked hands.
+3. Blackmail-Ledger - Damning confession held by shifty clerk.
+4. Mercy-Sparing - Spared foe's life during bloody skirmish.
+5. Hidden-Parentage - True lineage buried in parish register.
+6. Shared-Crime - Both know who burned down parish barn.
+
+===== Needs =====
+
+### 1. Survival & Midden Scraps
+
+1. Clean-Water - Potable well untouched by ash or rot.
+2. Dry-Shelter - Leaky roof kept off damp straw bed.
+3. Edible-Mash - Filling porridge without mould or lead dust.
+4. Warm-Cloak - Heavy wool keeping freezing mist at bay.
+5. Salted-Meat - Preserved rations lasting through lean winter months.
+6. Healing-Salve - Clean poultice stopping festering dungeon wounds.
+
+### 2. Coin, Debt & Redemption
+
+1. Tax-Silver - Coins needed before bailiff seizes livestock.
+2. Soul-Buyback - Means to annul ruinous infernal contract.
+3. Debt-Pardon - Forgiveness from predatory payday-loan devil.
+4. Bribe-Purse - Hush money silencing nosy inquisitor clerk.
+5. Dowry-Coin - Scrap silver required for advantageous match.
+6. Ransom-Gold - Coins demanded for captured kinsfolk or friend.
+
+### 3. Knowledge & Relics
+
+1. Working-Battery - Charged cell powering vital ruin tool.
+2. Intact-Codex - Readable pre-fall book holding practical secrets.
+3. Cartridge-Round - Rare brass shell for wizard bang-stick.
+4. Safe-Map - Reliable route through toxic crater ruins.
+5. Clean-Seed - Unmutated crop seed for struggling village.
+6. Cipher-Key - Password or code unlocking sealed bunker.
+
+### 4. Status, Power & Vengeance
+
+1. Parish-Standing - Respect among squabbling local clergy factions.
+2. Baronial-Charter - Written grant protecting land from rival lords.
+3. Blood-Vengeance - Settling score against cruel orcish officer.
+4. Heresy-Cover - Plausible excuse keeping inquisitors off back.
+5. Guild-License - Official right to scavenge lucrative ruins.
+6. Reputation-Cleanse - Clearing name after public tavern slander.
+
+### 5. Psychic & Spiritual Relief
+
+1. Quiet-Mind - Relief from maddening Maelstrom static whispers.
+2. Exorcism-Rite - Banishing clingy ghost or code-poltergeist.
+3. Absolution-Word - Forgiveness from whichever pope currently counts.
+4. Rad-Purge - Clearing lingering sickness from glowing exposure.
+5. Sanity-Anchor - Grounding ritual steadying frayed wits.
+6. Pact-Escape - Way out before infernal deadline strikes.
+
+### 6. Urgent Immediate Hooks
+
+1. Flood-Warning - Rising waters threatening low-lying midden huts.
+2. Orc-Muster - Colonial patrol marching toward quiet crossroads.
+3. Fire-Spread - Smouldering slag heap threatening timber houses.
+4. Plague-Quarantine - Fever outbreak locking down muddy ward.
+5. Relic-Auction - Desperate brokers bidding on strange ruin find.
+6. Midnight-Summons - Urgent message arriving under black seal.
+
+===== Things =====
+
+### 1. Weapons & Scrap Arms
+
+1. Rebar-Spear - Sharpened concrete rod strapped to ash pole.
+2. Notched-Sabre - Heavy cavalry blade dull from orcish hacking.
+3. Billhook-Pole - Hooked agricultural blade used by muddy levies.
+4. Lead-Pipe - Solid metal truncheon balanced for close brawls.
+5. Hunting-Longbow - Yew stave pulling stiff against damp wind.
+6. Trench-Shovel - Sharpened spade doubling as digging tool.
+
+### 2. Pre-Fall Tech & Junk
+
+1. Cassette-Tape - Tangled magnetic ribbon holding eerie recorded speech.
+2. Circuit-Board - Green etched plate covered in tiny metal bugs.
+3. Glass-Tube - Vacuum bulb glowing faintly when warmed.
+4. Plastic-Crate - Sturdy ribbed tub prized for hauling loot.
+5. Copper-Coil - Wound wire salvaged from ruined transformer box.
+6. Hand-Crank-Lamp - Dynamo torch sputtering bright with steady turning.
+
+### 3. Paper, Ledgers & Scrolls
+
+1. Tax-Roll - Parchment listing every pig and hovel owed.
+2. Torn-Manual - Greasy repair guide treated as sacred lore.
+3. Pact-Contract - Scorched vellum stipulating steep soul penalties.
+4. Parish-Register - Damp book recording births, debts, and heresies.
+5. Smuggler-Chart - Inked map marking safe bog crossings.
+6. Pamphlet-Broadsheet - Crudely printed tract preaching fresh schism.
+
+### 4. Mundane Provisions & Trade Goods
+
+1. Bitter-Tea-Brick - Compressed leaf block traded by colonial merchants.
+2. Tallow-Candles - Dripping fat tapers smelling faintly of mutton.
+3. Coarse-Salt - Gritty mineral vital for preserving meat.
+4. Turnip-Sack - Heavy burlap bag bulging with earthy roots.
+5. Tin-Mug - Dented metal cup clanking on pack strap.
+6. Wool-Blanket - Scratchy grey cloth damp with peat smoke.
+
+### 5. Containers & Dungeon Gear
+
+1. Iron-Lockbox - Rusted strongbox with bent hasp and lock.
+2. Leather-Satchel - Scuffed shoulder bag smelling of old ink.
+3. Glass-Jar - Thick screw-top bottle holding odd specimens.
+4. Rope-Coil - Hemp line frayed from hauling heavy loads.
+5. Chalk-Sticks - White sticks used for marking dungeon walls.
+6. Oil-Flask - Stoppered bottle of smelly lamp fuel.
+
+### 6. Oddities & MacGuffins
+
+1. Blank-Medal - Tarnished badge bearing no legible inscription.
+2. Velvet-Ribbon - Faded red bow worn like noble regalia.
+3. Porcelain-Mask - Cracked theatrical face staring with empty eyes.
+4. Brass-Keycard - Slotted plastic strip with strange magnetic stripe.
+5. Ash-Urn - Heavy clay jar holding grey cinder dust.
+6. Singing-Wire - Taut metal string humming in psychic breeze.
+
+
+===== Places =====
+
+### 1. Midden & Mud Settlements
+
+1. Dung-Hill Hamlet - Thatch hovels perched atop steaming refuse.
+2. Moat-Bog Village - Reed huts built over stagnant drainage.
+3. Shanty-Ford - Muddy river crossing ruled by toll-men.
+4. Ash-Tip Borough - Soot-stained cottages beside smoking slag heaps.
+5. Swine-Sty Ward - Filthy lanes reeking of slop mash.
+6. Gallows-Cross - Crossroads tavern beneath creaking gibbet beams.
+
+### 2. Sunken 21st-Century Ruins
+
+1. Flooded Mall - Submerged escalators harbouring blind cave-fish.
+2. Collapsed Freeway - Tilted concrete pillars draped in ivy.
+3. Dark Data-Vault - Cold server racks humming with ghosts.
+4. Ruined Stadium - Mossy bleachers turned into sheep folds.
+5. Shattered Suburb - Broken driveways overrun by feral hounds.
+6. Craters-Edge - Scorched wasteland bordering the American Hellmouth.
+
+### 3. Franchised Sanctuaries
+
+1. Toaster-Chapel - Candlelit shrine guarding a warm appliance.
+2. Scriptorium-Abbey - Rain-leaking cloister preserving pre-fall paper books.
+3. Tent-Tabernacle - Muddy canvas pavilion hosting shouting revivals.
+4. Grove-Sanctuary - Gnarled oaks hung with plastic ribbons.
+5. Crypt-Cathedral - Damp basement church beneath cracked vaults.
+6. Bell-Tower - Swaying spire ringing salvaged brass chimes.
+
+### 4. Orcish Strongholds
+
+1. Treaty-Fortress - Mud ramparts flying ragged colonial ensigns.
+2. Tea-Stockade - Palisade guarding bitter leaf plantations nearby.
+3. Ledger-Keep - Stone tower stuffed with debt rolls.
+4. Muster-Camp - Tented barracks reeking of tallow grease.
+5. Customs-Gate - Iron grille taxing every passing wagon.
+6. Whip-Bastion - Grim garrison where pacts are enforced.
+
+### 5. Psychic & Ruin Dungeons
+
+1. Subway-Catacomb - Pitch-black tunnels echoing with phantom trains.
+2. Bunker-Maze - Flooded corridors lined with rusted lockers.
+3. Reactor-Hollow - Warm glass-slag chamber pulsing with radiation.
+4. Archive-Pit - Sunken library choked with mouldy paper.
+5. Maelstrom-Fen - Foggy marsh where thoughts bleed aloud.
+6. Foundry-Caverns - Vast furnaces cold except for embers.
+
+### 6. Wilds & Byways
+
+1. Bramble-Weald - Thorny thickets hiding runaway serfs' camps.
+2. Salt-Marshes - Mist-choked flats dotted with wreck ribs.
+3. Chalk-Downs - Wind-scoured hills marked by ancient barrows.
+4. Peat-Moors - Dark bogs swallowing careless wayfarers whole.
+5. Ruined Aqueduct - Broken stone arches spanning dry valleys.
+6. Plague-Hollow - Quiet valley avoided by superstitious herdsmen.
+
+===== Foes =====
+
+### 1. Colonial British Orcs
+
+1. Redcoat-Brute - Tusked bruiser wearing moth-eaten wool tunic.
+2. Pith-Captain - Arrogant officer brandishing a notched sabre.
+3. Tariff-Sergeant - Bully demanding coin with iron-shod club.
+4. Plantation-Ward - Cruel overseer leading snarling hound-packs.
+5. Sorcerer-Vicar - Warlock trading souls for imperial rank.
+6. Pike-Bulwark - Grim shield-wall advancing to fife tunes.
+
+### 2. Pact-Bound Feudalists
+
+1. Soul-Baron - Pale nobleman burning with inner brimstone.
+2. Tithe-Knight - Rusty plate warrior collecting cursed dues.
+3. Witch-Lady - Cruel chatelaine bargaining with crater fiends.
+4. Sheriff-Cur - Corrupt bailiff enforcing unjust lordly edicts.
+5. Mercenary-Company - Hardened sellswords paid in damned silver.
+6. Inquisitor-Judge - Fanatical zealot hunting unapproved new heresies.
+
+### 3. Wasteland Scavengers
+
+1. Midden-Raider - Filthy brigand armed with sharpened rebar.
+2. Tunnel-Stalker - Pale scavenger ambushing folk in dark.
+3. Relic-Poacher - Desperate thief stealing from fragile shrines.
+4. Bog-Ambushers - Mud-smeared cutthroats hiding in tall reeds.
+5. Wagon-Rustlers - Thieves stampeding oxen across muddy tracks.
+6. Corpse-Carver - Ghoul stripping boots off fresh dead.
+
+### 4. Mutant & Chimera Beasts
+
+1. Two-Headed Boar - Bristly terror charging through bracken thickets.
+2. Glass-Skinned Hound - Jittery mutant pack-hunter with jagged hide.
+3. Swollen Stag - Radiation-warped buck with bone-spurred antlers.
+4. Bile-Leech - Giant swamp leech spitting stinging ichor.
+5. Flock-Crows - Carrion birds cawing in eerie unison.
+6. Crag-Bear - Massive scarred brute guarding cave mouths.
+
+### 5. Rogue Machines & Ghosts
+
+1. Rust-Sentry - Clanking old-world bot patrolling broken halls.
+2. Code-Poltergeist - Flickering ghost haunting cracked glass screens.
+3. Wire-Strangler - Loose steel cables whipping through dark rooms.
+4. Drone-Wasp - Whirring scrap-machine darting with sharp stinger.
+5. Memory-Shade - Restless phantom replaying ancient mundane arguments.
+6. Spark-Wraith - Crackling Maelstrom spirit drawn to metal.
+
+### 6. Hazards & Nuisances
+
+1. Rad-Pocket - Invisible hotspot blistering skin and hair.
+2. Mire-Sinkhole - Deceptive quagmire pulling heavy carts down.
+3. Maelstrom-Squall - Mind-warping static wind bringing sudden panic.
+4. Fever-Miasma - Stagnant marsh fog breeding choking coughs.
+5. Collapse-Trap - Rotten floorboards dropping climbers into spikes.
+6. Thorn-Briar - Razor-sharp brambles shredding cloaks and flesh.
+
+===== Religions =====
+
+### 1. Hellmouth & Presidential Cults
+
+1. Wilsonian-Order - Bureaucratic zealots enforcing rules by damning.
+2. Reaganite-Gospel - Prosperity preachers promising gold to burnt thralls.
+3. Nixonite-Sect - Secretive conspirators recording confessions on wire.
+4. Jacksonian-Fury - Rowdy frontier cult worshipping wrathful vengeance.
+5. Hellfire-Penitents - Self-flagellants begging mercy from crater smoke.
+6. Pact-Breakers - Desperate heretics trying to void contracts.
+
+### 2. Syncretic Church Splinters
+
+1. Gospel-Of-Mary - Tender folk devotion mixed with revival shouting.
+2. Yahweh-Strictists - Stern law-keepers condemning graven idol scraps.
+3. Dual-Papacy - Two rival popes excommunicating each other's flocks.
+4. Crusade-Brotherhood - Ragged knights marching toward distant shrines.
+5. Saint-Venerators - Villagers praying to obscure local martyrs.
+6. Codex-Keepers - Monks preserving pre-fall books as scripture.
+
+### 3. Wild & Pagan Currents
+
+1. Wild-Hunt-Kin - Horned spirits chasing mortals through winter.
+2. Mother-Gaia-Folk - Earth-worshippers tending sacred mud and roots.
+3. Hedge-Druidry - Herbalists reading spirits in crooked trees.
+4. Moon-Witches - Night-gatherers casting hexes by tallow light.
+5. Well-Guardians - Keepers guarding clean springs from foulness.
+6. Harvest-Mummers - Masked dancers appeasing fickle field gods.
+
+### 4. Mythic & Sci-Fi Heresies
+
+1. Jedi-Remnant - Wandering ascetics preaching peace and blades.
+2. Mormon-Pioneer-Kin - Hardy wagon-folk following ancient trek tales.
+3. Rastafari-Lions - Dreadlocked prophets singing redemption from Babylon's ash.
+4. Pastafarian-Jest - Satirical noodle-worshippers mocking solemn pious pomp.
+5. Scientology-Audit - Secretive seekers clearing ghostly mental clutter.
+6. Star-Faithers - Dreamers gazing upward for lost sky-ships.
+
+### 5. Folk & Ancestor Traditions
+
+1. Hearth-Spirits - Tiny household powers appeased with crumbs.
+2. Ancestor-Shrines - Family altars honouring stubborn dead kin.
+3. Oath-Swearers - Folk binding promises on cold iron.
+4. Feast-Of-Fools - Rowdy festival inverting lords and beggars.
+5. Cursing-Women - Sharp-tongued crones whose insults stick fast.
+6. Grave-Tenders - Quiet watchers keeping restless dead down.
+
+### 6. Mutating Table Doctrines
+
+1. Schism-Of-The-Day - Fresh heresy born over tavern ale.
+2. Misread-Gloss - Wrongly translated scripture sparking fierce debate.
+3. Miracle-Claimants - Dubious wonders staged for eager crowds.
+4. Relic-Rivalries - Disputes over which scrap is genuine.
+5. Penitent-Rebels - Converts turning old dogma upside down.
+6. Prophet-Pretenders - Charismatic liars gathering gullible new flocks.
+
+===== Monsters =====
+
+### 1. American Cliché Demons
+
+1. HOA-Fiend - Clip-boarded demon measuring hedge height strictly.
+2. Drive-In-Ghoul - Roller-skating fiend serving scalding cursed grease.
+3. Telemarketer-Imp - Relentless pest pestering souls for signatures.
+4. Payday-Devil - Smooth-talking shark offering ruinous short loans.
+5. Suburban-Succubus - Smiling neighbour luring folk into traps.
+6. Diner-Banshee - Shrieking waitress wailing over cold coffee.
+
+### 2. Higher Hell-Spawns
+
+1. Crater-Archfiend - Towering horned lord reeking of sulphur.
+2. Pact-Hound - Glowing-eyed hellhound tracking broken oaths.
+3. Ash-Imp - Mischievous gremlin spitting hot cinders everywhere.
+4. Chain-Tormentor - Iron-clad brute dragging clanking soul-fetters.
+5. Smoke-Spectre - Shifting shadow-fiend born from burning ruins.
+6. Brimstone-Ogre - Hulking brute smashing walls with fists.
+
+### 3. Genetically Engineered Chimerae
+
+1. Owl-Wolf - Feathered predator hunting silently at dusk.
+2. Bear-Snake - Coiling scaly beast with crushing jaws.
+3. Hawk-Mantis - Razor-limbed flier snatching prey from air.
+4. Stag-Wasp - Horned insectoid buzzing with venomous fury.
+5. Hound-Bat - Leathery winged stalker roosting in rafters.
+6. Boar-Crab - Armored scuttler snapping ankles in mud.
+
+### 4. Old-World Robots & AI
+
+1. Patrol-Automaton - Heavy metal walker with blinking red eye.
+2. Service-Bot - Frayed helper-machine stuck repeating broken chores.
+3. Ghost-In-Glass - Whispering AI trapped inside cracked monitor.
+4. Hunter-Drone - Silent whirring machine seeking warm targets.
+5. Welding-Golem - Spark-throwing arm-bot lashing out blindly.
+6. Archivists-Core - Cold voice speaking forgotten corporate riddles.
+
+### 5. Mutants & Radiation Folk
+
+1. Rad-Ghoul - Blistered wanderer glowing faintly in gloom.
+2. Multi-Limbed-Kin - Extra-jointed outcast shunned by pure towns.
+3. Slag-Hulk - Fused mass of stone and flesh.
+4. Eye-Cluster-Fiend - Blinking horror peering from dark corners.
+5. Bone-Spined- Brute - Jagged ridges protruding along its back.
+6. Ash-Leper - Crumbling wretch shedding poisonous grey dust.
+
+### 6. Maelstrom & Psychic Horrors
+
+1. Thought-Leech - Parasite feeding on stray mental static.
+2. Echo-Mimic - Creature copying familiar voices to lure.
+3. Dream-Hound - Shadow beast stalking restless sleepers' minds.
+4. Static-Horror - Shifting tangle of wires and voices.
+5. Memory-Vampire - Drains cherished recollections leaving hollow shells.
+6. Rift-Spawn - Twisted thing squeezed through psychic cracks.
+
+===== Relics =====
+
+### 1. Wizzard & Tech Curios
+
+1. Magic-Bang-Stick - Rare firearm firing loud lead thunder.
+2. Glowing-Lantern - Battery lamp shining bright without wick.
+3. Talking-Box - Static-spitting radio speaking voices from nowhere.
+4. Glass-Mirror - Reflective screen showing frozen past scenes.
+5. Copper-Wand - Rod sparking blue arcs when swung.
+6. Clockwork-Key - Precision winding tool unlocking rusted vaults.
+
+### 2. Holy & Franchised Relics
+
+1. Saint-Toaster - Warm metal box venerated as sacred.
+2. Torn-Codex - Water-stained book holding forgotten pre-fall lore.
+3. Golden-Chalices - Tarnished trophy used in wild rites.
+4. Pilgrim-Staff - Carven stick notched with distant shrines.
+5. Relic-Bone - Questionable finger bone encased in silver.
+6. Crown-Of-Thorns - Rusty barbed wire worn by zealots.
+
+### 3. Hell-Touched Artefacts
+
+1. Pact-Ledger - Parchment bound in scorched dark hide.
+2. Cinder-Coin - Hot metal penny burning greedy palms.
+3. Brimstone-Talisman - Sulphurous stone warding off minor imps.
+4. Blood-Seal-Ring - Signet stamping binding demonic agreements.
+5. Whispering-Tape - Magnetic spool playing haunting demonic voices.
+6. Ash-Censer - Smoking bowl swinging foul hellish incense.
+
+### 4. Ruin & Dungeon Loot
+
+1. Brass-Compass - Needle spinning wildly near psychic rifts.
+2. Sealed-Canister - Heavy metal cylinder of unknown stuff.
+3. Pocket-Map - Faded chart of long-vanished cities.
+4. Wire-Cutters - Sturdy steel shears prized by delvers.
+5. Geiger-Ticker - Clicking box warning of invisible poison.
+6. Old-Currency - Crisp paper bills treated as charms.
+
+### 5. Mundane & Ironic Treasures
+
+1. Clean-Soap - Rare bar smelling strongly of lavender.
+2. Sharp-Razor - Gleaming steel blade holding wicked edge.
+3. Salt-Shaker - Heavy glass jar filled with salt.
+4. Good-Boots - Stout leather footwear worth killing for.
+5. Fine-Tea-Tin - Sealed canister holding fragrant dried leaves.
+6. Spare-Spectacles - Wire-rimmed lenses clearing blurry sight.
+
+### 6. Cursed & Dangerous Junk
+
+1. Leaky-Cell - Swollen battery oozing burning corrosive fluid.
+2. Live-Wire - Snapping cord spitting dangerous household sparks.
+3. Haunted-Doll - Cracked porcelain toy moving when unwatched.
+4. Slag-Shard - Razor-sharp glass born of atomic heat.
+5. Curse-Bottle - Sealed vial holding trapped angry smoke.
+6. Faulty-Relay - Clicking switch triggering sudden random shocks.
+
+===== Twists =====
+
+### 1. Betrayals & Double-Crosses
+
+1. Patron-Sells-Out - Employer trades party to orcish tax-bailiffs.
+2. Ally-Pact-Bound - Trusted companion secretly owes soul to fiend.
+3. Informant-In-Camp - Quiet villager feeding rumours to rival lord.
+4. Guide-Leads-Wrong - Local scout steers delvers toward ambush pit.
+5. Fake-Priest - Charlatan cleric pockets tithe and bolts town.
+6. Double-Agent-Clerk - Bureaucratic scribe playing both factions against each.
+
+### 2. Escalations & Complications
+
+1. Reinforcements-Arrive - Redcoat patrol marches up muddy lane early.
+2. Weather-Turns-Foul - Freezing sleet or choking ash cloud hits.
+3. Price-Doubles - Broker demands double coin right before handoff.
+4. Floor-Gives-Way - Rotten ruin decking drops group deeper down.
+5. Alarm-Triggers - Old siren or bell wakes dormant horrors.
+6. Law-Changes-Midway - New edict bans carry or trade overnight.
+
+### 3. Moral & Theological Ironies
+
+1. Monster-Has-Rights - Mutant or fiend holds valid legal claim.
+2. Relic-Is-Trash - Venerated holy object proves useless junk scrap.
+3. Saint-Was-Crook - Revered martyr was notorious pre-fall conman.
+4. Mercy-Backfires - Spared villain returns stronger with new pacts.
+5. Doctrine-Flips - Parish council votes opposite belief by morning.
+6. Hell-Terms-Fair - Demon actually honours letter of nasty bargain.
+
+### 4. Ruin & Maelstrom Surprises
+
+1. Room-Is-Live - Abandoned bunker still runs automated defence protocols.
+2. Memory-Bleeds-In - Bystanders relive violent old-world scene vividly.
+3. Gravity-Shifts-Odd - Local Maelstrom pocket tugs loose gear sideways.
+4. Ghost-Knows-Truth - Haunting spirit reveals hidden passage or cache.
+5. Rad-Hotspot-Moves - Drifting fallout dust creates fresh hazard zone.
+6. Door-Opens-Inward - Sealed vault proves unlocked from inside out.
+
+### 5. Political & Feudal Shifts
+
+1. Lord-Dies-Sudden - Baron chokes mid-feast leaving messy succession.
+2. Truce-Collapses - Fragile peace between rival houses shatters loudly.
+3. Tax-Audit-Starts - Strict inspectors arrive to check every ledger.
+4. Mob-Rises-Up - Hungry peasants storm granary with pitchforks.
+5. Crown-Reassigns - Distant authority swaps governors without warning.
+6. Witch-Hunt-Turns - Accusers suddenly stand charged with heresy.
+
+### 6. Personal & Legacy Hooks
+
+1. Kin-Is-Captive - Missing relative turns up among prisoners.
+2. Debt-Transfers - Someone else's unpaid bond lands on PC.
+3. Name-Known-Here - Stranger recognises PC from shameful past deed.
+4. Vision-Comes-True - Ridiculous prophecy or joke starts happening literally.
+5. Gear-Breaks-Crucial - Key tool snaps at worst possible moment.
+6. Safe-Haven-Falls - Trusted sanctuary gets raided or burned out.
+
+===== Rides =====
+
+### 1. Beasts & Draft Animals
+
+1. Mud-Ox - Broad-shouldered beast hauling heavy carts through mire.
+2. Nag-Pony - Stubborn shaggy mount tough on rocky paths.
+3. War-Mule - Sure-footed hybrid kicking hard at predators.
+4. Hound-Pack - Leashed or harnessed mutts pulling light sledges.
+5. Marsh-Hog - Bristly tusked brute ridden by bog raiders.
+6. Blind-Cave-Beast - Pale mutant pack-hauler bred in dark tunnels.
+
+### 2. Carts, Wagons & Land Craft
+
+1. Midden-Cart - Two-wheeled tip-cart creaking under heavy loads.
+2. Covered-Wain - Canvas-hooded wagon serving as mobile home.
+3. Hand-Pushcart - Two-handled barrow rattled along broken pavement lanes.
+4. Timber-Dray - Low heavy sled dragging logs or scrap.
+5. Peddler-Trap - Light two-seater gig pulled by tired cob.
+6. War-Cart - Spiked timber wagon shielding advancing pikemen.
+
+### 3. Boats, Barges & River Craft
+
+1. Punt-Skiff - Flat-bottomed pole boat gliding through shallow reeds.
+2. Peat-Barge - Broad-beamed tub ferrying turf across sluggish rivers.
+3. Coracle-Shell - Round wicker-and-hide boat spun on swift currents.
+4. Raft-Ferry - Lashed timber float pulled across flooded crossings.
+5. Canal-Longboat - Narrow hull slipping beneath crumbling brick bridges.
+6. Bog-Canoe - Dugout log craft woven through sunken suburbs.
+
+### 4. Weird & Mutated Mounts
+
+1. Chimera-Steed - Two-headed or horned beast with bad temper.
+2. Giant-Strider - Long-legged mutant bird loping across flats.
+3. Slag-Beetle - Armoured crawler towing heavy ruin salvage.
+4. Ghost-Mount - Spectral horse appearing only during night mists.
+5. Cyber-Sled - Stripped-down old-world frame dragged by beasts.
+6. Maelstrom-Skiff - Strange hull riding weird psychic current eddies.
+
+### 5. Foot & Improvised Travel
+
+1. Stilts-Walkers - Tall wooden poles stepping over deep filth.
+2. Snowshoes-Frames - Wide woven rackets keeping feet atop bog.
+3. Rail-Trolley - Hand-pumped cart riding surviving train tracks.
+4. Litter-Bearers - Pole-carried seat hauling injured or pompous folk.
+5. Zip-Line-Rig - Pulley harness sliding across ruined canyon gap.
+6. Crawl-Tunnels - Knee-pad rig dragging gear through tight pipes.
+
+### 6. Mount & Vehicle Quirks
+
+1. Squealing-Axle - Un-greased wheel announcing arrival a mile off.
+2. Biting-Mount - Beast nipping careless riders and stableboys.
+3. Leaky-Hull - Boat needing constant bailing with dented bucket.
+4. Spooky-Cargo - Load shifts or groans when nobody touches it.
+5. Cursed-Harness - Tack that chafes unless prayer is spoken.
+6. Overloaded-Frame - Springs groaning dangerously under greedy ruin loot.
+
+===== Folk =====
+
+### 1. British & Isles Remnants
+
+1. Fen-English - Mud-caked villagers clinging to drained marsh parishes.
+2. Highland-Scots - Clan folk descending glens with broadswords and pride.
+3. Bog-Irish - Witty storytellers and stubborn farmers in rain-soaked lands.
+4. Hill-Welsh - Singing mountain folk guarding slate crags and songs.
+5. Coastal-Cornish - Wreckers and tin-miners watching stormy cliff edges.
+6. Border-Reivers - Raiding kin families feuding across ruined marches.
+
+### 2. European & Mediterranean Kin
+
+1. River-French - Wine-making or barge-poling folk in fortified towns.
+2. Forest-Germans - Deep-woods woodcutters and superstitious clockwork tinkerers.
+3. Sea-Moors - Sharp-eyed traders navigating coastal ruins and trade winds.
+4. Desert-Saracens - Scholarly travellers preserving old star and medicine lore.
+5. Wandering-Jews - Resilient communities keeping ancient law and memory alive.
+6. River-Greeks - Shrewd merchants bargaining among broken marble columns.
+
+### 3. Diasporic & Creedal Communities
+
+1. Rastafari-Exiles - Dreadlocked prophets singing liberation from industrial Babylon.
+2. Pioneer-Wagon-Folk - Tight-knit travellers following old trek customs and oaths.
+3. Monastic-Cloister-Kin - Ink-stained scribes and gardeners preserving fragile books.
+4. Circus-Travellers - Acrobats, fortune-tellers, and tinkerers moving between fairs.
+5. Canal-Boat-Families - Water-borne clans living entire lives on barges.
+6. Quarry-Clans - Soot-bitten stonecutters and miners bound by blood.
+
+### 4. Outcasts & Midden Dwellers
+
+1. Midden-Scrappers - Filthy scavengers thriving atop old rubbish heaps.
+2. Tunnel-Rats - Pale folk dwelling inside subways and sewers.
+3. Bog-Squatters - Fugitives hiding in reed huts far from taxmen.
+4. Road-Beggars - Lame, blind, or clever mendicants working crossroads.
+5. Slag-Town-Folk - Tough labourers living beside smoking foundry ruins.
+6. Feral-Orphans - Pack-raised kids trading secrets for dry crusts.
+
+### 5. Mutant, Chimera & Hybrid Kin
+
+1. Marked-Folk - Mutants bearing visible birth-quirks and strange eyes.
+2. Rad-Touched - Pale wanderers immune to certain ruin poisons.
+3. Beast-Kin - Folk with subtle animal traits or instincts.
+4. Stitch-Folk - Weirdos modified with salvaged metal or grafts.
+5. Maelstrom-Born - Children shaped by psychic storm exposure.
+6. Shamed-Exiles - Cast-out members from strict pure-blood villages.
+
+### 6. Colonial Orcs & Thralls
+
+1. Redcoat-Clans - Imperial-minded orcs drilling in ragged scarlet coats.
+2. Plantation-Orcs - Overseer tribes guarding cash-crop fields with whips.
+3. Ledger-Orcs - Clerk-warriors obsessed with treaties, debts, and stamps.
+4. Indentured-Thralls - Humans and goblins bound to orcish estates.
+5. Treaty-Halfbreeds - Mixed border folk caught between two loyalties.
+6. Renegade-Orcs - Deserters rejecting empire for muddy independence.
+
+===== Magic =====
+
+### 1. Foul Infernal Pacts
+
+1. Soul-Lease - Sign away afterlife for sudden brutal power.
+2. Brimstone-Hex - Hurl choking sulphurous curse at marked foe.
+3. Red-Tape-Curse - Trap target in maddening bureaucratic nightmare loop.
+4. Prosperity-Glamour - Illusion of gold turning to ash at dawn.
+5. Pact-Vengeance - Summon relentless fiend to hound oath-breaker.
+6. Hellfire-Brand - Scorch flesh with searing infernal mark of command.
+
+### 2. Misunderstood Tech & Relics
+
+1. Spark-Bolt - Discharge stored capacitor through copper rod at foe.
+2. Voice-Throw - Broadcast eerie recorded speech through makeshift horn.
+3. Rad-Blast - Unleash blistering invisible energy from hot ruin core.
+4. Lens-Flash - Blind attackers using focused mirror or beam.
+5. Tape-Hypnosis - Loop rhythmic sound to daze listening minds.
+6. Shock-Touch - Deliver sharp electric jolt from rigged battery.
+
+### 3. Psychic Maelstrom Craft
+
+1. Static-Whisper - Send unsettling mental voice across nearby minds.
+2. Memory-Rip - Pull vivid recollection from target's head abruptly.
+3. Dread-Wave - Broadcast sudden groundless panic through crowded room.
+4. Mind-Mirror - Reflect attacker's own hostile thoughts back hard.
+5. Storm-Sight - Perceive hidden truths amid swirling psychic static.
+6. Thought-Jam - Scramble enemy speech and concentration for moments.
+
+### 4. Hedge-Wizzardry & Folk Charms
+
+1. Salt-Circle - Ring of coarse salt keeping minor spirits out.
+2. Iron-Oath-Ward - Cold iron nail pinning spirit or curse fast.
+3. Herb-Poultice - Bitter decoction clearing fever or calming nerves.
+4. Candle-Scrying - Read flickering tallow flame for hidden omens.
+5. Knot-Spell - Tie and untie cords to bind or release.
+6. Well-Blessing - Purify foul water with spoken folk rhyme.
+
+### 5. Rituals, Sacrifices & Costs
+
+1. Blood-Tithe - Caster bleeds real vitality to fuel spell.
+2. Memory-Tax - Casting erases small personal memory from caster.
+3. Rot-Toll - Nearby plants wither or spoil during rite.
+4. Noise-Draw - Loud static burst attracts nearby ruin predators.
+5. Mutation-Risk - Repeated casting nudges flesh toward weirdness.
+6. Debt-Accrual - Every shortcut adds interest to unseen ledger.
+
+### 6. Emergent Miracles & Heresies
+
+1. Toaster-Warmth - Blessing that keeps food and hands pleasantly warm.
+2. Codex-Cantrip - Read aloud archaic words with unexpected effect.
+3. Schism-Spark - Sudden zealot fervour bolstering nearby believers.
+4. Saint-Intercession - Prayer invoking absurd local saint for luck.
+5. Glitch-Blessing - Strange lucky fluke attributed to higher power.
+6. Heresy-Backlash - Doubt or mockery weakens spell mid-cast.
+
+===== Politics =====
+
+### 1. Feudal & Baronial Squabbles
+
+1. Border-Fence-Feud - Bloody dispute over muddy ditch between two lords.
+2. Succession-Plot - Rival heirs scheming over crumbling manor house.
+3. Toll-Road-Monopoly - Baron charging heavy fees on essential trade route.
+4. Granary-Hoarding - Noble locking grain away while villagers starve.
+5. Fealty-Refusal - Vassal balking at sending men to war.
+6. Charter-Forgery - Fake royal grant used to seize prime land.
+
+### 2. Colonial Orc Imperialism
+
+1. Civilising-Edict - Orc warlord declares locals backward and needing rule.
+2. Tea-Monopoly - Crown agents fixing prices on imported leaf bricks.
+3. Tariff-Revolt - Smugglers and merchants resisting steep border duties.
+4. Treaty-Imposition - Lopsided pact forced on desperate local chieftain.
+5. Muster-Quota - Demand for fresh recruits or labour gangs.
+6. Viceroy-Arrival - Pompous colonial governor inspecting muddy frontier post.
+
+### 3. Hellmouth & Pact Influence
+
+1. Soul-Tax-Mandate - Baron ordered to deliver tithe of damned souls.
+2. Hell-Envoy-Court - Infernal diplomat whispering poison in noble ear.
+3. Pact-Law-Override - Demonic contract superseding ordinary local justice.
+4. Crater-Border-War - Skirmishes along scorched edge of American Hellmouth.
+5. Anti-Pact-League - Desperate coalition trying to ban infernal bargains.
+6. Demon-Patron-Rivalry - Two lords backing rival presidential fiends.
+
+### 4. Religious Schisms & Franchises
+
+1. Rival-Pope-Bull - Competing decrees excommunicating rival churchmen.
+2. Heresy-Trial - Public accusation dragging neighbour before zealous court.
+3. Tithe-Strike - Parish refusing coin until clergy stops preaching nonsense.
+4. Relic-Claim-Row - Bitter fight over custody of shiny ruin junk.
+5. Crusade-Call - Fanatical preacher whipping up march against neighbours.
+6. Doctrine-Reform - Hot debate rewriting scripture over tavern tables.
+
+### 5. Peasant, Guild & Midden Unrest
+
+1. Midden-Uprising - Filthy scavengers organising against brutal town watch.
+2. Guild-Price-Fix - Craft masters squeezing apprentices and buyers alike.
+3. Squat-Eviction - Bailiff clearing ragged settlers from ruined mall.
+4. Rumour-Panic - Wild story sparking riots across crowded market.
+5. Bread-Queue-Brawl - Shoving match turning into full street riot.
+6. Secret-Society - Clandestine cell plotting quiet sabotage in dark.
+
+### 6. Rumours, Laws & Decrees
+
+1. Curfew-Bell - Nightfall bell barring travel outside parish walls.
+2. Scrap-Ban - Law forbidding scavenging in claimed ruin zones.
+3. Witch-Reward - Bounty offered for catching rogue hedge-wizzards.
+4. Forged-Pardon - Fake amnesty drawing out wanted fugitives.
+5. Grain-Conscription - Seizing surplus crops for garrison supplies.
+6. Whispered-Alliance - Rumour of secret deal between old enemies.
+
+===== Vibes =====
+
+### 1. Midden, Mud & Decay
+
+1. Damp-Thatch - Rotting straw roofs dripping grey rain into huts.
+2. Slop-Mire - Ankle-deep brown mud smelling of pig mash.
+3. Soot-Fog - Low grey pall drifting from smouldering slag tips.
+4. Rust-Rot - Flaking orange iron staining damp stone walls.
+5. Mould-Spores - Fuzzy white and green bloom on old paper.
+6. Fly-Buzz - Heavy summer drone over unburied offal heaps.
+
+### 2. Ruined 21st-Century Echoes
+
+1. Cracked-Asphalt - Weeds splitting old highway lanes under pale sky.
+2. Flickering-Fluorescent - Buzzing dead tube hanging in dark basement.
+3. Shattered-Glass - Sparkling shards crunching underfoot in ruined arcade.
+4. Faded-Billboards - Peeling giant faces smiling down over muddy fields.
+5. Escalator-Skeleton - Still steel steps frozen in flooded atrium.
+6. Cable-Tangle - Hanging wires swaying gently in drafty tunnel.
+
+### 3. Psychic Maelstrom Atmosphere
+
+1. Static-Hair - Fine hairs rising suddenly before mental squall.
+2. Phantom-Voices - Faint muttered arguments heard inside empty rooms.
+3. Heavy-Air - Oppressive pressure making thoughts feel thick and slow.
+4. Déjà-Vu-Chill - Sudden eerie sense of reliving dead moment.
+5. Buzzing-Ears - Low electric hum ringing inside quiet skulls.
+6. Mirage-Shimmer - Heat-like waver warping distant ruined walls.
+
+### 4. Hellmouth & Brimstone Bleed
+
+1. Sulphur-Stench - Rotten-egg reek drifting on hot southerly wind.
+2. Ash-Snow - Fine grey flakes settling softly over muddy clothes.
+3. Red-Horizon - Angry orange glow staining night clouds far west.
+4. Scorched-Earth - Charred black ground where nothing green dares root.
+5. Dry-Throat - Parched burning heat sucking moisture from lungs.
+6. Distant-Roar - Low rumbling boom echoing from deep crater rift.
+
+### 5. Medieval & Chaucerian Grit
+
+1. Tallow-Gloom - Dim yellow candlelight flickering in drafty hall.
+2. Ale-Breath - Sour beer fumes hanging thick in crowded taproom.
+3. Wool-Itch - Coarse homespun chafing skin after long march.
+4. Bell-Toll - Iron parish bell clanging mournfully through mist.
+5. Market-Clamour - Shouting hawkers, bleating sheep, and clattering carts.
+6. Gibbet-Creak - Dry timber swinging softly on windy crossroads.
+
+### 6. Weather & Seasonal Moods
+
+1. Driving-Sleet - Slanting icy rain stinging exposed faces raw.
+2. Pale-Winter-Sun - Weak cold light casting long sharp shadows.
+3. Bog-Mist - Thick white fog swallowing landmarks ten paces out.
+4. Muggy-Squall - Sudden warm downpour turning dusty tracks to grease.
+5. Frost-Rim - Crisp white rime coating dead weeds at dawn.
+6. Gusty-Gale - Whipping wind bending scraggy hedgerows sideways.
+
+===== Events =====
+
+### 1. Local Crises & Disasters
+
+1. Well-Fouling - Drinking water turns oily, foul, or glowing.
+2. Barn-Fire - Blaze sweeping dry timber sheds in minutes.
+3. Landslide-Slump - Muddy hillside sliding into village lane.
+4. Livestock-Murrain - Sudden sickness dropping cattle and pigs fast.
+5. Bridge-Collapse - Rotten crossing giving way beneath loaded wagon.
+6. Flash-Flood - Swollen stream surging over low midden cottages.
+
+### 2. Incursions, Raids & Patrols
+
+1. Orc-Tax-Raid - Armed redcoat squad arriving to collect arrears.
+2. Raider-Ambush - Brigands springing trap along sunken hollow road.
+3. Beast-Pack-Attack - Hungry mutant hounds or boars circling camp.
+4. Lordly-Muster - Baron's men rounding up able-bodied locals now.
+5. Ghost-Procession - Eerie spectral march crossing fields at midnight.
+6. Scavenger-Incursion - Rivals swarming freshly breached ruin vault.
+
+### 3. Religious & Social Happenings
+
+1. Rival-Preacher-Clash - Two loud evangelists shouting down same square.
+2. Feast-Of-Fools - Rowdy celebration turning social hierarchy upside down.
+3. Public-Penance - Sinner marched through mud under shame bell.
+4. Relic-Display - Crowds pressing close to glimpse prized scrap.
+5. Tavern-Brawl - Ale-fuelled scrap erupting over song or insult.
+6. Funeral-Wake - Loud mourning feast mixing grief with gallows wit.
+
+### 4. Ruin & Maelstrom Phenomena
+
+1. Maelstrom-Surge - Psychic storm rolls across region, twisting minds.
+2. Vault-Breach - Collapse or dig opens unlooted ruin chamber.
+3. Bot-Awakening - Dormant old-world machine powers up and patrols.
+4. Rad-Wind-Shift - Breeze carries dangerous dust toward settled valley.
+5. Signal-Burst - Weird broadcast crackles across nearby scavengers' gear.
+6. Memory-Flash - Whole crowd experiences vivid shared past vision.
+
+### 5. Political & Economic Shifts
+
+1. Tariff-Announcement - New duty posted on town gate overnight.
+2. Market-Crash - Crucial trade good suddenly floods or vanishes.
+3. Lord-Proclamation - Town crier reads harsh new local decree.
+4. Truce-Signing - Tense ceremony between bitter rival factions.
+5. Prisoner-Transfer - Shackled captives marched through town under guard.
+6. Smuggler-Bust - Contraband cache seized by sharp-eyed watch.
+
+### 6. Strange Arrivals & Omens
+
+1. Mysterious-Stranger - Mud-splattered traveller arrives bearing sealed letter.
+2. Demon-Envoy - Smooth-talking fiend appears seeking local signature.
+3. Wandering-Bard - Sharp-tongued minstrel arrives with risky new ballads.
+4. Weird-Weather-Omen - Strange lights or rains read as divine sign.
+5. Lost-Wagon-Returns - Missing cart stumbles back with crew changed.
+6. Midnight-Knock - Urgent tapping at shutter in pouring rain.
+
+===== Extras =====
+
+### 1. Muddy Locals & Hustlers
+
+1. Old-Gaffer-Tom - Toothless elder claiming to remember better mud.
+2. Peg-Leg-Sal - Sharp-eyed ferrywoman knowing every sunken snag.
+3. Turnip-Meg - Loud marketwife selling bruised roots and gossip.
+4. Squint-Jack - Rat-catcher whose terrier fears nothing underground.
+5. Cinder-Nell - Soot-faced ash-sifter trading strange metal bits.
+6. Hob-The-Bellringer - Half-deaf sexton ringing wrong hours deliberately.
+
+### 2. Clergy, Scholars & Wizzards
+
+1. Brother-Bede-Scraps - Near-blind monk gluing torn pages with paste.
+2. Preacher-Vance - Booming revivalist sweating through threadbare black coat.
+3. Magus-Pip - Twitchy tinkerer hoarding one brass shell carefully.
+4. Mother-Thistle - Sharp-nosed herb-woman muttering over boiling pots.
+5. Pope-Urban-The-Third - Pompous claimant demanding respect from twelve followers.
+6. Scribe-Mallow - Ink-stained clerk drafting questionable deeds for pennies.
+
+### 3. Soldiers, Bailiffs & Orcs
+
+1. Sergeant-Grimshaw - Tusked orc sergeant polishing scuffed brass buttons.
+2. Bailiff-Crag - Grim tax-collector carrying heavy iron-bound ledger.
+3. Private-Dobbs - Tired conscript leaning heavily on long pike shaft.
+4. Captain-Thorn - Arrogant officer quoting imperial regulations at pigs.
+5. Lynch-The-Cur - Mean-eyed watchman shaking down late drinkers.
+6. Scout-Briar - Quiet tracker reading boot prints in wet clay.
+
+### 4. Weirdos, Mutants & Fiends
+
+1. Mr-Clipboard - Pale HOA demon measuring fence height with ruler.
+2. Sparky-The-Shade - Flickering glitch-spirit haunting cracked tavern mirror.
+3. Two-Head-Gert - Cheerful mutant woman whose second head argues.
+4. Carhop-Dolly - Roller-skating fiend serving scalding coffee in mud.
+5. Slick-Mort - Smooth-talking devil offering quick ruinous loans.
+6. Wire-Man-Pete - Scavenger wrapped in copper coils and static.
+
+### 5. Travellers & Merchants
+
+1. Tea-Peddler-Ling - Shrewd merchant guarding sealed tins of bitter leaf.
+2. Wagon-Master-Hicks - Weather-beaten driver nursing sore knee and pipe.
+3. Bard-Fletcher - Cynical singer turning local scandals into catchy rounds.
+4. Tinker-Clara - Fast-talking mender patching pots, pans, and coats.
+5. Pilgrim-Wren - Footsore wanderer walking between distant rival shrines.
+6. Courier-Swift - Mud-spattered runner carrying messages through bad weather.
+
+### 6. Background Colour & Bystanders
+
+1. Weeping-Widow - Mourner wailing loudly over empty coffin box.
+2. Drunken-Scribe - Slumped clerk muttering Latinish nonsense into ale.
+3. Feral-Kid - Dirt-streaked urchin eyeing everyone's belt pouches closely.
+4. Scared-Herdsman - Trembling shepherd reporting strange tracks on down.
+5. Gossip-Barber - Chatty trimmer spreading every rumour in parish.
+6. Quiet-Watchman - Tired guard leaning against post wishing for dawn.
+
+===== Mysteries =====
+
+### 1. Hellmouth & Presidential Schemes
+
+1. Missing-Soul-Ledger - Stolen register names lords owing secret hell-debts.
+2. President-Summoning - Cult gathers relics to anchor presidential fiend.
+3. Hellmouth-Widening - Scorched crater edge creeps closer to fertile farmland.
+4. Forged-Pact-Seal - Fake infernal stamp frames innocent baron for treason.
+5. Demon-In-Disguise - High fiend walks among mortals wearing human skin.
+6. Soul-Vault-Heist - Plot to rob infernal tax-collector's iron chest.
+
+### 2. Pre-Fall Ruin Secrets
+
+1. Sealed-Bunker-Door - Heavy hatch humming softly beneath ruined mall.
+2. Rogue-AI-Core - Hidden machine still running century-old protocol.
+3. Lost-Weapon-Cache - Rumoured vault holding rare cartridges and gear.
+4. Toxic-Leak-Source - Mysterious poison seeping into local river system.
+5. Old-Broadcast-Loop - Strange message repeating on buried radio gear.
+6. Vanished-Expedition - Previous ruin delvers left eerie clues behind.
+
+### 3. Religious & Theological Riddles
+
+1. True-Relic-Swap - Genuine artefact secretly replaced with clever fake.
+2. Missing-Pope - Rival pontiff vanishes right before major council.
+3. Heresy-Manuscript - Newly found scroll contradicts established local dogma.
+4. Miracle-Hoax - Famous healing wonder hides clever mechanical trick.
+5. Saint's-Burial-Site - Disputed grave holds unexpected pre-fall remains.
+6. Mutating-Prophecy - Old verse suddenly matches bizarre current events.
+
+### 4. Psychic Maelstrom Puzzles
+
+1. Shared-Dream-Clue - Strangers dream identical ruin room with specific detail.
+2. Erased-Hour - Whole town lacks memory of one quiet afternoon.
+3. Ghost-Message - Haunting spirit repeats warning meant for living person.
+4. Maelstrom-Anchor - Odd object pulls psychic storms toward quiet village.
+5. Identity-Swap - Two people wake up with swapped habits and memories.
+6. Static-Source - Weird mental hum strongest near seemingly empty field.
+
+### 5. Local Plots & Conspiracies
+
+1. Poisoned-Tithe - Tribute wine or grain laced with slow toxin.
+2. Fake-Orc-Raid - Disguised raiders stage attack to blame rivals.
+3. Stolen-Charter - Missing deed leaves whole village legally vulnerable.
+4. Smuggler-Tunnel - Secret passage runs beneath local magistrate's cellar.
+5. Bribed-Magistrate - Corrupt judge rigging trials for hidden backers.
+6. Disappearing-Locals - Quiet villagers vanish one by one after dusk.
+
+### 6. Colonial Orc & Feudal Agendas
+
+1. Secret-Treaty-Clause - Hidden line grants orcs rights to rich valley.
+2. Tea-Bluff-Scheme - Artificial shortage engineered to drive prices sky-high.
+3. Loyalist-Mole - Imperial spy embedded inside local resistance cell.
+4. Cursed-Survey-Stone - Boundary marker radiating foul magic or dread.
+5. Phantom-Muster - Fake troop movement masks real strike elsewhere.
+6. Lord's-Hidden-Debt - Proud noble secretly bankrupt to cruel creditors.
+
+
+===== Plot =====
+
+### 1. Act 1 - Blasted Heath & Usurpation
+
+1. [HERO] scrubs mud at [PLACE] while [EVENT] unseats a vain lord and triggers a brawling succession squabble.
+2. [FOE] seizes [PLACE] by forged charter, leaving [HERO] with only [THING] and a sharp tongue.
+3. [PATRON] recruits [HERO] at [PLACE] to spy on [MARK] before [EVENT] sours the ale.
+4. [HERO] and [ALLY] flee [PLACE] aboard [RIDE] after witnessing [SECRET] whispered near a crumbling gibbet.
+5. [MARK] boasts loudly in a tavern at [PLACE], unaware [FOE] already bought [PRICE] from [SIDE].
+6. [EVENT] shatters a fragile truce at [PLACE], forcing [HERO] to choose between [ALLY] and [THING].
+
+### 2. Act 2 - Disguise, Fooling & Maelstrom Static
+
+1. [HERO] dons rags and fool's motley at [PLACE] to mock [MARK] while hiding [SECRET].
+2. [ALLY] leads [HERO] through [PLACE] on [RIDE] as Maelstrom static twists [THING] into a warning.
+3. [FOE] sends a smooth-talking agent to [PLACE], tempting [HERO] with [THING] for a steep [PRICE].
+4. Mistaken identity at [PLACE] puts [ALLY] in [MARK]'s stocks while [HERO] slips away with [SECRET].
+5. [SIDE] locks down [PLACE] under fresh tariffs, forcing [HERO] to smuggle [THING] past [FOE].
+6. Haunted by a memory-ghost at [PLACE], [HERO] learns [SECRET] linking [PATRON] to [FOE].
+
+### 3. Act 3 - Poisoned Cups, Betrayal & Fractured Faith
+
+1. [MARK] raises a toasted cup at [PLACE], unaware [ALLY] swapped the draught for bitter ruin.
+2. A rival preacher sparks [EVENT] at [PLACE], turning [SIDE] against [PATRON] over [THING].
+3. [FOE] betrays [HERO] at [PLACE], trading [SECRET] to [SIDE] for redcoat backing and coin.
+4. Trapped inside [PLACE] during [EVENT], [HERO] bargains with [PATRON] and pays [PRICE] in memory.
+5. [ALLY] confesses a hidden pact at [PLACE], revealing [MARK] owes [PRICE] to a crater fiend.
+6. A midnight messenger brings [SECRET] to [PLACE], shattering [HERO]'s trust in [PATRON].
+
+### 4. Act 4 - Ruin Descent & Storm on the Heath
+
+1. [HERO] and [ALLY] descend into [PLACE] seeking [THING] while [FOE] sets a trap above.
+2. Caught in [EVENT] across [PLACE], [HERO] pushes [RIDE] hard to outrun [FOE]'s hounds.
+3. Inside [PLACE], [HERO] confronts [MARK] over [SECRET] as old machinery wakes in the dark.
+4. [SIDE] besieges [PLACE] over [THING], forcing [HERO] to strike a risky bargain with [FOE].
+5. Maelstrom madness sweeps [PLACE], turning [ALLY] against [HERO] until [THING] breaks the spell.
+6. [PATRON] demands [PRICE] just as [EVENT] breaches the walls of [PLACE].
+
+### 5. Act 5 - Bloody Reckoning & Farce Clash
+
+1. [HERO] crashes [MARK]'s feast at [PLACE], exposing [SECRET] before blades and flying turnips clash.
+2. [FOE] corners [HERO] and [ALLY] at [PLACE], demanding [THING] or blood on the cobbles.
+3. [EVENT] erupts mid-duel at [PLACE], letting [HERO] turn [SIDE]'s own greed against [FOE].
+4. [PATRON] arrives at [PLACE] to collect [PRICE], only for [THING] to scramble the infernal ledger.
+5. Disguised mummers and cutthroats infiltrate [PLACE], leaving [MARK] nursing a poisoned crown and [SECRET].
+6. [ALLY] takes a blade meant for [HERO] at [PLACE] as [FOE]'s grand scheme unravels.
+
+### 6. Act 6 - Ash, Aftermath & Mutating Legend
+
+1. Smoke clears over [PLACE] with [MARK] fallen, [HERO] holding [THING], and [PRICE] still unpaid.
+2. [SIDE] rewrites history at [PLACE], spinning [HERO]'s bloody stand into a brand-new parish heresy.
+3. [HERO] rides out of [PLACE] on [RIDE], carrying [SECRET] that can topple or crown [PATRON].
+4. Surviving fools and clerks at [PLACE] divide [THING], while [FOE] plots revenge from the shadows.
+5. [EVENT] reshapes [PLACE] into a stranger ruin, leaving [ALLY] to tend the scorched remnants.
+6. Back on the dung-hill near [PLACE], [HERO] nurses old scars and hears a bard sing lies.
+
+
+
+
+

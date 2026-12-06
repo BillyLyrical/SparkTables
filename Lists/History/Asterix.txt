@@ -1,0 +1,956 @@
+===== Asterix =====
+
+The Ancient Europe world of Asterix the Gaul, not focussed on the Gauls, just generally Europe and the Mediterranean. 
+
+===== Roles =====
+
+### 1. Roman Empire
+
+1. Praetorian Guard - Disciplined palace soldier watching for plots.
+2. Tax Collector - Greedy publican squeezing coins from locals.
+3. Legion Centurion - Loud veteran shouting drill orders constantly.
+4. Corrupt Governor - Pampered official hosting endless lavish banquets.
+5. Gladiatorial Trainer - Scarred lanista scouting muscular new fighters.
+6. Senate Envoy - Pompous diplomat brandishing official wax seals.
+
+### 2. Greek & Eastern
+
+1. Philosopher - Bearded thinker debating logic in marketplaces.
+2. Olympic Athlete - Oiled champion obsessed with laurel wreaths.
+3. Phoenician Merchant - Shrewd trader peddling purple dyes everywhere.
+4. Egyptian Architect - Precise builder planning monumental stone geometry.
+5. Oracle Priestess - Cryptic prophet inhaling sacred volcanic vapours.
+6. Babylonian Astrologer - Stargazer reading omens in clay tablets.
+
+### 3. Northern & Alpine
+
+1. Goth Chieftain - Feathered warlord speaking in jagged runes.
+2. Helvetian Banker - Secretive clerk guarding numbered stone vaults.
+3. Pictish Scout - Blue-painted tracker ambushing from thick heather.
+4. Viking Raider - Horned seafarer seeking warm southern shores.
+5. Iberian Dancer - Passionate performer clicking castanets in taverns.
+6. Belgian Brewer - Boisterous giant bragging about local beer.
+
+### 4. Maritime & Trade
+
+1. Pirate Captain - Unlucky buccaneer constantly rebuilding sunken ships.
+2. Galley Master - Whip-cracking overseer demanding faster rowing speeds.
+3. Harbour Pilot - Weather-beaten sailor knowing hidden reef channels.
+4. Spice Smuggler - Nervous captain hiding contraband under salted fish.
+5. Lighthouse Keeper - Lonely watchman tending smoky coastal beacons.
+6. Amphora Potter - Clay-stained artisan stamping amphorae for export.
+
+### 5. Urban & Civic
+
+1. Bathhouse Attendant - Steamy masseur gossiping about wealthy patrons.
+2. Chariot Racer - Reckless driver risking everything for crowds.
+3. Innkeeper - Cynical host serving watered wine to travellers.
+4. Aqueduct Engineer - Stressed builder fixing leaking stone arches.
+5. Street Sculptor - Dusty mason carving marble busts quickly.
+6. Town Crier - Booming announcer reading Caesar's latest decrees.
+
+### 6. Fringe & Outcasts
+
+1. Hermit Druid - Forest recluse brewing strange herbal remedies.
+2. Highway Bandit - Masked robber hiding along cobbled roads.
+3. Deserter Legionary - Exhausted soldier hiding from military patrols.
+4. Escaped Gladiator - Broad-shouldered fugitive filing off iron shackles.
+5. Travelling Bard - Tone-deaf singer cleared out of taverns.
+6. Tomb Robber - Cautious thief prying open ancient sarcophagi.
+
+===== Ties =====
+
+### 1. Debts & Obligations
+
+1. Gambling Debt - Owes sestertii to a ruthless promoter.
+2. Blood Oath - Swore loyalty after a battlefield rescue.
+3. Unpaid Ransom - Freed by pirates on strict credit.
+4. Indentured Service - Working off a ruined family estate.
+5. Favoured Patron - Sponsored by a vain Roman senator.
+6. Tax Arrears - Hunted by imperial auditors across provinces.
+
+### 2. Family & Kin
+
+1. Estranged Sibling - Serves in an opposing border garrison.
+2. Overbearing Matriarch - Demands constant letters and glorious deeds.
+3. Arranged Betrothal - Promised to a wealthy merchant's heir.
+4. Disgraced Cousin - Ruined the family name in Rome.
+5. Adopted Ward - Raised inside a bustling legionary camp.
+6. Rival Clansmen - Feuding over ancestral grazing mountain pastures.
+
+### 3. Professional Bonds
+
+1. Shield Brothers - Survived a disastrous border campaign together.
+2. Trade Partners - Co-owning a leaky Mediterranean merchant galley.
+3. Master and Apprentice - Sharing secret bronze-casting guild techniques.
+4. Informant Network - Trading tavern gossip for silver coins.
+5. Co-Conspirators - Plotting to skim funds from aqueducts.
+6. Sworn Bodyguard - Hired to keep a diplomat alive.
+
+### 4. Rivalries & Grudges
+
+1. Chariot Rivals - Sabotaging each other before big races.
+2. Culinary Feud - Competing for the best regional banquet.
+3. Academic Spite - Mocking a rival philosopher's flawed treatise.
+4. Border Skirmishers - Trading cattle raids every single spring.
+5. Stolen Glory - Took credit for another officer's victory.
+6. Sunken Cargo - Blames a captain for lost amphorae.
+
+### 5. Secret Alliances
+
+1. Underground Cult - Worshipping forbidden deities in damp catacombs.
+2. Smuggling Ring - Moving untaxed wine past harbour guards.
+3. Senate Spy - Feeding imperial secrets to foreign kings.
+4. Pirate Truce - Paying protection gold to avoid boarding.
+5. Rebel Sympathiser - Secretly funding local resistance fighters.
+6. Blackmail Victim - Controlled by a discreet palace scribe.
+
+### 6. Romantic & Personal
+
+1. Forbidden Romance - Loving the local Roman governor's daughter.
+2. Tavern Sweetheart - Waiting in a bustling port city.
+3. Old Flame - Now commands a rival mercenary band.
+4. Hero Worship - Idolising a famous Colosseum champion.
+5. Drinking Buddy - Met during a legendary festival brawl.
+6. Travelling Companion - Bound together by shared road mishaps.
+
+===== Needs =====
+
+### 1. Wealth & Greed
+
+1. Sunken Treasure - Recovering gold from a wrecked trireme.
+2. Monopoly - Cornering the Mediterranean garum sauce market.
+3. Retirement Villa - Buying peaceful olive groves near Naples.
+4. Bribe Money - Paying off an incoming imperial inspector.
+5. Dowry Fund - Gathering silver for a sister's wedding.
+6. Lost Caravan - Finding bandits who stole silk shipments.
+
+### 2. Status & Glory
+
+1. Triumph Parade - Earning a golden chariot through Rome.
+2. Olympic Crown - Winning the brutal pankration wrestling match.
+3. Senate Seat - Purchasing enough influence to join patricians.
+4. Culinary Fame - Hosting a feast talked about everywhere.
+5. Bardic Renown - Composing an epic poem people like.
+6. Architectural Legacy - Building a monument lasting a thousand years.
+
+### 3. Duty & Loyalty
+
+1. Imperial Dispatch - Delivering urgent orders before winter storms.
+2. Garrison Relief - Bringing food to a besieged fort.
+3. Sacred Vow - Carrying offerings to a distant temple.
+4. Escort Duty - Guarding a pompous magistrate through forests.
+5. Tax Quota - Collecting every last copper coin owed.
+6. Clan Honour - Avenging an insult against tribal elders.
+
+### 4. Survival & Escape
+
+1. Outrun Legion - Crossing the border before patrols catch up.
+2. Cure Poison - Finding an antidote from rare herbs.
+3. Clear Name - Proving innocence in a senate theft.
+4. Safe Passage - Securing a ship out of Alexandria.
+5. Rebuild Ship - Salvaging timber after another pirate disaster.
+6. Avoid Conscription - Hiding from aggressive Roman recruiting officers.
+
+### 5. Knowledge & Secrets
+
+1. Secret Recipe - Stealing the formula for superhuman strength.
+2. Ancient Map - Decoding directions to a mythical island.
+3. Lost Scroll - Rescuing texts from a burning library.
+4. Spy Identity - Unmasking a traitor inside the palace.
+5. Oracle Answer - Reaching Delphi to ask one question.
+6. Engineering Trick - Learning how Egyptians lift massive stones.
+
+### 6. Mischief & Revenge
+
+1. Ruin Banquet - Spoiling a rival's extravagant dinner party.
+2. Humiliate Officer - Making a pompous centurion look foolish.
+3. Free Prisoners - Breaking comrades out of fortified dungeons.
+4. Steal Mascot - Kidnapping a legion's prized golden eagle.
+5. Rig Races - Ensuring an underdog chariot wins big.
+6. Expose Fraud - Revealing a quack doctor's fake potions.
+
+===== Things =====
+
+### 1. Documents & Maps
+
+1. Imperial Decree - Wax-sealed parchment ordering immediate border taxes.
+2. Papyrus Scroll - Fragile Egyptian map showing hidden oases.
+3. Coded Ledger - Merchant accounts hiding illegal weapon sales.
+4. Safe-Conduct Pass - Signed tablet granting immunity from arrest.
+5. Recipe Tablet - Clay slab listing exotic banquet ingredients.
+6. Stolen Blueprints - Plans for a massive wooden siege tower.
+
+### 2. Weapons & Armour
+
+1. Gladius Sword - Well-balanced Roman blade notched from battle.
+2. Gilded Helmet - Ornate officer headgear with red plumes.
+3. Heavy Pilum - Iron-tipped javelin built to bend shields.
+4. Spiked Cestus - Leather boxing gloves reinforced with bronze.
+5. Pictish Claymore - Enormous iron greatsword wrapped in tartan.
+6. Scorpion Ballista - Portable torsion crossbow firing iron bolts.
+
+### 3. Trade & Contraband
+
+1. Amphora of Garum - Pungent fermented fish sauce worth fortunes.
+2. Tyrian Purple - Small vial of priceless royal dye.
+3. Falernian Wine - Vintage Roman cask coveted by senators.
+4. Silphium Spice - Rare North African herb prized everywhere.
+5. Amber Ingots - Translucent Baltic resin traded for silver.
+6. Counterfeit Sestertii - Lead coins plated with thin silver.
+
+### 4. Relics & Curiosities
+
+1. Golden Sickle - Ceremonial blade used for mistletoe harvesting.
+2. Laurel Wreath - Dried crown won at the Olympics.
+3. Scarab Amulet - Carved lapis lazuli charm from Memphis.
+4. Legion Eagle - Gleaming gilded standard lost in ambush.
+5. Marble Bust - Flattering statue of a vain governor.
+6. Cursed Dice - Loaded ivory cubes bringing terrible luck.
+
+### 5. Tools & Gear
+
+1. Brass Astrolabe - Greek navigational instrument for night sailing.
+2. Lockpick Kit - Bronze wires hidden inside hollow reeds.
+3. Rope Ladder - Knotted hemp for scaling city walls.
+4. Surgeon's Saw - Sharp bronze tools in leather rolls.
+5. Wax Writing Tablet - Wooden frames scraped clean for notes.
+6. Folding Camp Stool - Iron seat carried for legion officers.
+
+### 6. Consumables & Potions
+
+1. Gourd of Potion - Bubbling brew granting temporary superhuman strength.
+2. Sleeping Draught - Strong poppy wine for quiet guards.
+3. Helvetian Cheese - Melting wheel of pungent Alpine dairy.
+4. Dried Boar Meat - Salted provisions packed for long marches.
+5. Greek Fire Jar - Sealed clay pot of volatile oil.
+6. Soothing Unguent - Herbal salve for fresh shield bruises.
+
+===== Places =====
+
+### 1. Roman Strongholds
+
+1. Fortified Camp - Wooden palisade camp guarding quiet forests.
+2. Border Watchtower - Stone beacon overlooking misty northern rivers.
+3. Governor's Palace - Marble villa overflowing with stolen art.
+4. Legion Barracks - Noisy courtyard smelling of leather oil.
+5. Dungeon Cellar - Damp stone prison beneath city magistrates.
+6. Recruiting Office - Crowded tent signing up desperate youths.
+
+### 2. Bustling Cities
+
+1. Roman Forum - Crowded square echoing with loud politicians.
+2. Alexandria Harbour - Massive port beneath a towering lighthouse.
+3. Athens Agora - Sun-drenched market filled with arguing scholars.
+4. Londinium Docks - Foggy timber wharves smelling of fish.
+5. Massilia Market - Busy coastal hub trading wine worldwide.
+6. Pompeii Baths - Steamy marble pools buzzing with gossip.
+
+### 3. Inns & Taverns
+
+1. Roadside Inn - Creaky tavern serving watered wine nightly.
+2. Sailor's Dive - Rowdy dockside bar where brawls erupt.
+3. Alpine Chalet - Wooden lodge serving hot melted cheese.
+4. Desert Caravanserai - Walled oasis courtyard for weary merchants.
+5. Wine Cellar - Cool underground vault lined with amphorae.
+6. Banquet Hall - Cushioned dining room strewn with peels.
+
+### 4. Landmarks & Ruins
+
+1. Circus Maximus - Roaring oval track kicking up dust.
+2. Stonehenge Ring - Ancient megaliths standing on windswept plains.
+3. Giza Pyramids - Towering stone tombs baked by sun.
+4. Delphi Temple - Mountain sanctuary shrouded in mystic smoke.
+5. Pont du Gard - Towering stone aqueduct spanning deep gorges.
+6. Sunken Galley - Barnacle-covered wreck resting on shallow reefs.
+
+### 5. Wilds & Frontiers
+
+1. Black Forest - Dark woods thick with wild boars.
+2. Alpine Pass - Snowy narrow trail prone to avalanches.
+3. Caledonian Moors - Rain-soaked hills hiding painted ambushers.
+4. Sahara Dunes - Endless shifting sands hiding bandit camps.
+5. Corsican Maquis - Fragrant scrubland hiding fiercely independent locals.
+6. Danube Marshes - Mosquito-infested wetlands slowing heavy infantry down.
+
+### 6. Work Sites
+
+1. Marble Quarry - Dusty hillside echoed by iron chisels.
+2. Pirate Cove - Hidden bay where wrecked ships mend.
+3. Salt Pans - Sun-baked coastal flats yielding white crystals.
+4. Shipyard Drydock - Timber scaffolds framing new war galleys.
+5. Vineyard Terrace - Sunny hillside tended by singing farmers.
+6. Tin Mine - Deep Cornish tunnels lit by oil.
+
+===== Foes =====
+
+### 1. Imperial Forces
+
+1. Testudo Squad - Shield-locked legionaries advancing like armoured turtles.
+2. Praetorian Escort - Elite bodyguards armed with gleaming spears.
+3. Cavalry Patrol - Mounted scouts sweeping dusty border roads.
+4. Siege Engineers - Soldiers operating massive rock-throwing catapults.
+5. Harbour Customs - Stubborn inspectors searching every incoming crate.
+6. Secret Police - Cloaked agents listening in crowded taverns.
+
+### 2. Outlaws & Raiders
+
+1. Hapless Pirates - Desperate buccaneers who always lose fights.
+2. Highwaymen - Masked bandits blocking narrow forest passes.
+3. Viking Longship - Fierce northern raiders leaping onto beaches.
+4. Desert Nomads - Swift horsemen striking isolated trade caravans.
+5. Corsican Vendetta - Stubborn clan warriors defending mountain villages.
+6. River Smugglers - Knife-wielding boatmen protecting hidden caches.
+
+### 3. Beasts & Hazards
+
+1. Charging Wild Boar - Tusked forest beast defending its territory.
+2. Circus Lion - Hungry arena predator escaped from cages.
+3. Alpine Avalanche - Thundering wall of snow burying trails.
+4. Mediterranean Squall - Sudden violent storm snapping wooden masts.
+5. Quicksand Bog - Treacherous marsh swallowing heavy armoured boots.
+6. Swarm of Wasps - Angry nest dropped onto marching troops.
+
+### 4. Arena & Pit Fighters
+
+1. Retiarius Gladiator - Agile fighter wielding net and trident.
+2. Murmillo Champion - Heavy-armoured bruiser carrying a massive shield.
+3. Pankration Wrestler - Oiled Greek grappler breaking bones easily.
+4. Chariot Team - Spiked wheels shredding rival wooden axles.
+5. Pit Boss - Whip-cracking trainer enforcing brutal arena rules.
+6. Mercenary Brute - Giant hired muscle swinging oak clubs.
+
+### 5. Rivals & Schemers
+
+1. Corrupt Magistrate - Dishonest judge twisting laws for gold.
+2. Rival Merchant - Cutthroat trader undercutting every local price.
+3. Poisoner - Subtle assassin slipping herbs into goblets.
+4. Rabble Rouser - Loud orator inciting angry street mobs.
+5. Forger - Clever scribe faking official imperial seals.
+6. Quack Doctor - Charlatan selling dangerous chalk-water cure-alls.
+
+### 6. Tribal Warbands
+
+1. Goth Warriors - Horned raiders swinging heavy iron axes.
+2. Pictish Ambushers - Blue-painted fighters emerging from thick fog.
+3. Iberian Slingers - Accurate skirmishers hurling smooth river stones.
+4. Helvetian Phalanx - Disciplined spearmen holding tight mountain formations.
+5. Numidian Riders - Fast horsemen throwing javelins without saddles.
+6. Thracian Peltasts - Agile fighters wielding curved sica blades.
+
+===== Sides =====
+
+### 1. Roman Apparatus
+
+1. The Senate - Wealthy patricians debating endlessly in togas.
+2. Imperial Legion - Disciplined war machine conquering distant borders.
+3. Publican Guild - Rapacious tax farmers bleeding provinces dry.
+4. Praetorian Clique - Palace guards secretly making or breaking emperors.
+5. Vigiles Watch - Bucket-carrying firemen patrolling crowded wooden tenements.
+6. Cursus Publicus - Rapid imperial couriers changing horses at stations.
+
+### 2. Mercantile & Trade
+
+1. Phoenician Consortium - Ancient sea traders controlling eastern ports.
+2. Garum Syndicate - Powerful merchants monopolising fermented fish sauce.
+3. Amphora Makers - Artisans controlling vital shipping container supplies.
+4. Helvetian Bankers - Neutral vault-keepers holding everyone's secret gold.
+5. Silk Road Factors - Caravaneers bringing eastern luxuries to Antioch.
+6. Wine Growers - Influential vineyard owners lobbying against imports.
+
+### 3. Underground & Criminal
+
+1. Redbeard's Crew - Unlucky pirate brotherhood forever rebuilding ships.
+2. Subura Gang - Roman slum thieves picking senators' pockets.
+3. Amphitheatre Fixers - Gamblers bribing gladiators to throw matches.
+4. Counterfeiters - Secret minters diluting silver with cheap lead.
+5. Artifact Smugglers - Tomb robbers selling Egyptian relics privately.
+6. Escaped Slaves - Hidden network smuggling fugitives northward.
+
+### 4. Cultural & Religious
+
+1. Druid Circle - Forest priests meeting yearly in Carnutes.
+2. Delphi Priesthood - Influential oracles shaping kings' foreign policies.
+3. Olympic Committee - Strict judges enforcing ancient athletic rules.
+4. Stoic Academy - Calm philosophers lecturing on duty and virtue.
+5. Cult of Isis - Mystical eastern religion spreading across ports.
+6. Bardic Guild - Travelling poets trading news and songs.
+
+### 5. Regional Powers
+
+1. Ptolemaic Court - Opulent Egyptian dynasty funding grand monuments.
+2. Goth Confederation - Restless northern tribes eyeing Roman lands.
+3. Caledonian Clans - Fierce highland families united against invaders.
+4. Iberian League - Proud coastal towns resisting imperial taxes.
+5. Corsican Families - Tight-knit clans bound by ancient honour.
+6. Greek City-States - Proud old cities clinging to autonomy.
+
+### 6. Civic Factions
+
+1. Circus Blues - Fanatical chariot racing supporters starting riots.
+2. Circus Greens - Bitter rivals of the Blue racing faction.
+3. Aqueduct Workers - Striking masons demanding better wine rations.
+4. Bread Dole Mob - Hungry citizens demanding free grain shipments.
+5. Theatre Troupe - Dramatic actors satirising local politicians dangerously.
+6. Bathhouse Regulars - Wealthy gossips deciding local reputations daily.
+
+===== Twists =====
+
+### 1. Betrayals & Double-Crosses
+
+1. Paid Informant - Your trusted guide works for Rome.
+2. Fake Relic - The priceless statue is painted plaster.
+3. Rigged Match - The champion was paid to lose.
+4. Switched Amphorae - The fine wine is actually vinegar.
+5. Secret Ally - Your fierce enemy saves your life.
+6. Stolen Credit - A rival claims your hard-won victory.
+
+### 2. Sudden Arrivals
+
+1. Surprise Inspection - Caesar's auditor arrives three days early.
+2. Pirate Ambush - Longships appear out of coastal fog.
+3. Legion March - A whole cohort blocks the road.
+4. Tax Day - Publicans arrive demanding immediate silver payment.
+5. Festival Parade - Massive crowds trap everyone in streets.
+6. Boar Stampede - Panicked beasts charge straight through camp.
+
+### 3. Hidden Costs
+
+1. Cursed Gold - The treasure bears an imperial mint mark.
+2. Poisoned Feast - The host's banquet drugs all guests.
+3. Leaking Hull - The cheap boat sinks miles offshore.
+4. Fragile Truce - Peace ends the moment wine runs out.
+5. Unwanted Fame - Portraits of you appear on wanted posters.
+6. Language Barrier - The translator misunderstood a vital insult.
+
+### 4. Environmental Shifts
+
+1. Bridge Collapse - Heavy rains wash out the crossing.
+2. Sudden Mist - Thick fog blinds all coastal lookouts.
+3. Chariot Crash - Splintered wheels block the entire track.
+4. Kitchen Fire - Smoke clears out the crowded tavern.
+5. Lost Map - A hungry goat eats the parchment.
+6. Broken Axle - The wagon collapses miles from town.
+
+### 5. Identity Reveals
+
+1. Undercover Senator - The ragged beggar is actually wealthy.
+2. Deserter Revealed - The loud veteran ran from battle.
+3. Imposter Official - The magistrate stole his signet ring.
+4. Disguised Gladiator - The gentle baker is an arena champion.
+5. Royal Heir - The cabin boy owns a kingdom.
+6. Twin Brother - You bribed the wrong twin guard.
+
+### 6. Comic Reversals
+
+1. Potion Backfire - The brew causes uncontrollable hiccups instead.
+2. Mutual Surrender - Both sides try surrendering simultaneously.
+3. Wrong Camp - You infiltrated an allied garrison accidentally.
+4. Broke Pirates - The raiders beg you for coins.
+5. Friendly Mob - The angry crowd wants your autograph.
+6. Sleeping Guards - The entire fort is fast asleep.
+
+===== Rides =====
+
+### 1. Land Mounts
+
+1. Stubborn Mule - Sure-footed pack animal refusing to hurry.
+2. Roman Charger - Disciplined warhorse trained for loud battles.
+3. Numidian Steed - Swift desert horse ridden without bridles.
+4. White Palfrey - Gentle, expensive horse for wealthy diplomats.
+5. Alpine Donkey - Woolly beast carrying heavy cheese wheels.
+6. Camel - Grumpy desert mount spitting at careless riders.
+
+### 2. Wheeled Vehicles
+
+1. War Chariot - Light two-wheeled cart built for speed.
+2. Covered Wagon - Creaky merchant transport pulled by oxen.
+3. Senatorial Litter - Curtained couch carried by sweating bearers.
+4. Hay Cart - Slow farm wagon hiding fugitives underneath.
+5. Racing Quadriga - Fragile chariot pulled by four horses.
+6. Baggage Train - Endless line of creaking supply carts.
+
+### 3. Sea Vessels
+
+1. Roman Trireme - Three-banked warship with bronze battering ram.
+2. Merchant Roundship - Wide-bellied cargo boat carrying wine amphorae.
+3. Pirate Galley - Patched-up ship constantly taking on water.
+4. Viking Drakkar - Dragon-prowed longship built for shallow beaches.
+5. Fishing Skiff - Leaky wooden rowboat smelling of sardines.
+6. Egyptian Barge - Flat-bottomed luxury boat with silk awnings.
+
+### 4. River & Coastal
+
+1. Reed Boat - Light marsh craft poled through swamps.
+2. Timber Raft - Lashed logs floating down fast rivers.
+3. Harbour Ferry - Flat barge carrying wagons across estuaries.
+4. Smuggler's Cutter - Fast, dark-sailed boat running night blockades.
+5. Pearl Diver's Boat - Outrigger canoe anchored over shallow reefs.
+6. Dredging Scow - Muddy workboat clearing silted port channels.
+
+### 5. Exotic & Unusual
+
+1. War Elephant - Towering beast frightening horses and infantry.
+2. Menhir Cart - Reinforced wagon hauling massive standing stones.
+3. Sled - Wooden runners sliding over snowy Alpine passes.
+4. Circus Cage - Iron-barred wagon transporting angry wild beasts.
+5. Mobile Siege Tower - Rolling wooden fortress pushed toward walls.
+6. Bathing Chair - Wheeled seat rolled straight into springs.
+
+### 6. Compromised Rides
+
+1. Lame Horse - Limping nag needing frequent rest stops.
+2. Cracked Wheel - Wagon rim held together by rope.
+3. Splintered Oars - Galley missing half its rowing blades.
+4. Torn Sail - Patchwork canvas slowing ships to crawls.
+5. Runaway Team - Panicked horses bolting down cobbled streets.
+6. Overloaded Donkey - Sagging beast barely moving under luggage.
+
+===== Folk =====
+
+### 1. Mediterranean Core
+
+1. Roman Citizens - Proud city dwellers obsessed with civic order.
+2. Greek Islanders - Sea-faring traders debating philosophy and olives.
+3. Egyptian Fellahin - Nile farmers working beneath monumental temples.
+4. Corsican Clans - Proud mountain folk valuing naps and honour.
+5. Sicilian Villagers - Sun-baked farmers wary of mainland officials.
+6. Phoenician Sailors - Master navigators founding ports everywhere.
+
+### 2. Northern Peoples
+
+1. Belgian Tribes - Hearty, cheerful folk famed for bravery.
+2. Caledonian Clans - Kilt-wearing highlanders fiercely defending misty glens.
+3. Goth Warbands - Tall, blond northerners migrating toward warmth.
+4. Viking Seafarers - Bold explorers sailing stormy northern seas.
+5. Batavian Riverfolk - Expert swimmers crossing wide Rhine channels.
+6. Frisian Herders - Marsh dwellers living on artificial mounds.
+
+### 3. Central & Alpine
+
+1. Helvetian Mountaineers - Tidy, punctual folk obsessed with cleanliness.
+2. Dacian Miners - Mountain dwellers extracting silver and gold.
+3. Illyrian Mariners - Tough Adriatic sailors known for piracy.
+4. Pannonian Riders - Hardy horsemen guarding wide grassy plains.
+5. Raetian Guides - Sure-footed locals leading caravans over snow.
+6. Norican Smiths - Master ironworkers forging superior steel blades.
+
+### 4. Iberian & Western
+
+1. Iberian Villagers - Passionate dancers celebrating feasts with guitars.
+2. Lusitanian Guerrillas - Swift mountain fighters ambushing slow columns.
+3. Celtiberian Smiths - Artisans tempering blades in cold rivers.
+4. Balearic Slingers - Island shepherds accurate with leather slings.
+5. Aquitanian Traders - Coastal merchants linking Atlantic and Mediterranean.
+6. Tartessian Elders - Ancient coastal folk guarding silver mines.
+
+### 5. Eastern & Desert
+
+1. Numidian Nomads - Desert riders knowing every hidden well.
+2. Syrian Merchants - Silk traders speaking a dozen languages.
+3. Nabataean Caravaneers - Rock-carving builders controlling spice routes.
+4. Parthian Horsemen - Steppe archers famous for backward shots.
+5. Cappadocian Breeders - Mountain ranchers raising prized cavalry horses.
+6. Cretan Archers - Island bowmen hired as elite mercenaries.
+
+### 6. Social Subcultures
+
+1. Freedmen Artisans - Former slaves running thriving urban workshops.
+2. Veteran Colonists - Retired legionaries farming newly conquered lands.
+3. Travelling Players - Actors performing comedies on wooden carts.
+4. Harbour Stevedores - Muscular dockworkers loading heavy wine jars.
+5. Oasis Hermits - Solitary mystics living beside desert springs.
+6. Arena Fans - Rowdy spectators wearing team colours daily.
+
+===== Magic =====
+
+### 1. Herbal & Alchemical
+
+1. Strength Potion - Bubbling cauldron brew granting temporary invincibility.
+2. Hair-Growth Tonic - Unintended side effect turning beards wild.
+3. Sleeping Draught - Poppies steeped in sweet southern wine.
+4. Truth Serum - Bitter root forcing captives to confess.
+5. Fever Poultice - Crushed marsh herbs cooling burning brows.
+6. Antidote Powder - Ground unicorn horn or common chalk.
+
+### 2. Charms & Talismans
+
+1. Evil Eye Bead - Blue glass charm warding off envy.
+2. Mistletoe Sprig - Sacred bough cut with golden sickles.
+3. Lead Curse Tablet - Inscribed sheet buried near rivals' doors.
+4. Soldier's Phallus - Bronze amulet worn for battlefield luck.
+5. Scarab Seal - Egyptian stone protecting travellers from snakes.
+6. Lucky Knucklebone - Polished sheep bone rolled before wagers.
+
+### 3. Divination & Omens
+
+1. Chicken Entrails - Roman augurs reading liver spots nervously.
+2. Flight of Birds - Counting eagles passing left or right.
+3. Delphi Vapours - Volcanic fumes inspiring cryptic rhyming prophecies.
+4. Tea-Leaf Reading - Eastern mystics peering into warm cups.
+5. Astrological Chart - Babylonian clay wheel predicting bad luck.
+6. Dream Interpretation - Temple priests decoding midnight nightmares.
+
+### 4. Folk Rites & Blessings
+
+1. Threshold Libation - Pouring wine before crossing foreign borders.
+2. Hearth Offering - Tossing salt into flames for safety.
+3. Harvest Bonfire - Leaping over flames for fertile fields.
+4. Ship Launching - Smashing amphorae across new wooden prows.
+5. Rain Dance - Rhythmic chanting during dry Mediterranean summers.
+6. Crossroads Shrine - Leaving coins for protective travel spirits.
+
+### 5. Supernatural Costs
+
+1. Potion Exhaustion - Crashing into deep sleep after magic fades.
+2. Bad Omen Panic - Troops refusing to march after sneezing.
+3. Backfired Curse - Hex hitting the caster's own mule.
+4. Sacred Taboo - Losing power after eating forbidden beans.
+5. Overdose Bloat - Drinking too much brew causes swelling.
+6. Temple Debt - Owing an expensive bull sacrifice immediately.
+
+### 6. Legendary & Mythic
+
+1. Golden Fleece - Gleaming ram pelt hidden across seas.
+2. Labyrinth Thread - Spool guiding heroes through dark mazes.
+3. Siren Song - Enchanting music luring ships onto rocks.
+4. Gorgon Shield - Polished bronze reflecting terrifying stone gazes.
+5. Ambrosia Drop - Nectar of gods healing mortal wounds.
+6. Hermes Sandals - Winged boots granting impossible running speed.
+
+===== Politics =====
+
+### 1. Imperial Administration
+
+1. Pax Romana - Enforced peace maintained by heavy shields.
+2. Census Decree - Counting every citizen for new taxes.
+3. Bread and Circuses - Free grain keeping urban mobs quiet.
+4. Citizenship Sale - Buying Roman legal rights for gold.
+5. Governor Rotation - Corrupt officials looting provinces before leaving.
+6. Triumph Politics - Generals competing for Senate parade approval.
+
+### 2. Taxation & Trade
+
+1. Salt Monopoly - Imperial control over vital food preservatives.
+2. Harbour Tariffs - Customs officers taxing every foreign amphora.
+3. Sumptuary Laws - Banning excessive banquet luxury among patricians.
+4. Grain Fleet - Vital Egyptian ships feeding Rome's millions.
+5. Coin Debasement - Secretly reducing silver content in denarii.
+6. Road Tolls - Local garrisons charging merchants per axle.
+
+### 3. Local Autonomy
+
+1. Free City Status - Greek towns keeping their own courts.
+2. Tribal Client Kings - Local rulers paid to keep peace.
+3. Helvetian Neutrality - Mountain cantons refusing all foreign wars.
+4. Corsican Vendettas - Clan justice replacing Roman magistrate courts.
+5. Druid Autonomy - Secret forest councils judging tribal disputes.
+6. Senate Filibuster - Senators talking all day to block laws.
+
+### 4. Dissent & Resistance
+
+1. Tax Revolt - Villagers chasing publicans out with pitchforks.
+2. Gladiator Uprising - Arena fighters breaking chains and seizing arms.
+3. Dockworkers Strike - Stevedores refusing to unload imperial ships.
+4. Satirical Graffiti - Caricatures of Caesar painted on walls.
+5. Border Defection - Underpaid auxiliaries joining northern warbands.
+6. Smuggling Ring - Locals hiding untaxed goods from patrols.
+
+### 5. Diplomatic Intrigue
+
+1. Hostage Exchange - Noble children raised in Roman palaces.
+2. Marriage Alliance - Uniting rival dynasties through lavish weddings.
+3. Border Treaty - Fragile peace signed over river wine.
+4. Spy Ring - Diplomats trading secrets at bathhouses.
+5. Trade Embargo - Blocking wine exports to punish rebels.
+6. Tribute Demand - Demanding gold ingots to prevent invasion.
+
+### 6. Civic Disputes
+
+1. Water Rights - Farmers fighting over aqueduct irrigation channels.
+2. Zoning Dispute - Bakers complaining about noisy blacksmith neighbours.
+3. Arena Seating - Patricians arguing over front-row shade awnings.
+4. Temple Funding - Priests demanding marble repairs from magistrates.
+5. Stray Boars - Villagers suing nobles over ruined crops.
+6. Festival Calendar - Priests adding extra days to stay in office.
+
+===== Vibes =====
+
+### 1. Sights & Colours
+
+1. Gleaming Marble - Sunlit columns dazzling dusty travellers' eyes.
+2. Crimson Cloaks - Roman officers marching in bright wool.
+3. Terracotta Roofs - Red tiled cities baking under blue skies.
+4. Blue Woad - Swirling war paint on northern warriors.
+5. Tyrian Purple - Deep violet hems signalling immense wealth.
+6. Olive Groves - Silver-green leaves shimmering in coastal breezes.
+
+### 2. Sounds & Noise
+
+1. Marching Hobnails - Rhythmic crunch of legion boots on cobbles.
+2. Agora Clamour - Merchants shouting prices in ten languages.
+3. Roaring Crowd - Thousands cheering inside stone amphitheatres.
+4. Clinking Amphorae - Clay jars knocking together in holds.
+5. Trumpet Fanfare - Brass buccina horns echoing across camps.
+6. Snoring Villagers - Afternoon siesta silence across hot plazas.
+
+### 3. Smells & Tastes
+
+1. Pungent Garum - Sharp fermented fish sauce scenting ports.
+2. Roasting Boar - Rich savoury smoke drifting from feasts.
+3. Pine Resin - Fragrant Greek wine sealed in clay.
+4. Wet Wool - Damp legion cloaks drying beside campfires.
+5. Olive Oil - Warm, grassy scent from bathhouse rubdowns.
+6. Melting Cheese - Bubbling Alpine pots perfuming wooden chalets.
+
+### 4. Weather & Climate
+
+1. Sirocco Wind - Hot, dusty gale blowing from deserts.
+2. Channel Fog - Thick grey mist hiding rocky cliffs.
+3. Mediterranean Noon - Blinding sun forcing everyone into shade.
+4. Alpine Blizzard - Sudden whiteout trapping travellers in passes.
+5. Autumn Squall - Choppy grey waves tossing wooden galleys.
+6. Crisp Frost - Clear winter morning hardening muddy roads.
+
+### 5. Materials & Textures
+
+1. Polished Bronze - Warm golden sheen on oiled breastplates.
+2. Rough Homespun - Scratchy wool tunics worn by peasants.
+3. Papyrus Sheets - Crisp, fibrous scrolls rattling when unrolled.
+4. Cobblestone Roads - Smooth, cambered stones built for centuries.
+5. Wax Seals - Cracked red stamps securing secret letters.
+6. Carved Menhirs - Rough granite boulders covered in moss.
+
+### 6. Atmosphere & Mood
+
+1. Bureaucratic Sloth - Endless queues at sleepy border posts.
+2. Banquet Excess - Guests reclining amid piles of fruit.
+3. Camp Boredom - Soldiers dicing on overturned wooden shields.
+4. Port Bustle - Sailors hauling ropes and shouting oaths.
+5. Temple Mystery - Incense smoke curling around stone idols.
+6. Post-Brawl Calm - Broken stools scattered across quiet taverns.
+
+===== Events =====
+
+### 1. Civic & Imperial
+
+1. Caesar's Visit - Panicked governors scrubbing every street clean.
+2. Census Day - Long lines of grumpy citizens registering.
+3. Triumph Procession - Captives and treasures paraded through Rome.
+4. Aqueduct Opening - Magistrates drinking the first clear water.
+5. Tax Collection - Armed escorts guarding heavy coin wagons.
+6. Election Riot - Rival supporters throwing rotten figs everywhere.
+
+### 2. Games & Festivals
+
+1. Olympic Truce - All wars pausing for athletic glory.
+2. Chariot Finals - Massive wagers riding on four-horse teams.
+3. Saturnalia Feast - Masters serving slaves in joyful chaos.
+4. Theatre Premiere - New comedy mocking local officials publicly.
+5. Banquet Contest - Chefs competing to impress visiting senators.
+6. Harvest Festival - Whole villages dancing around autumn bonfires.
+
+### 3. Crises & Disasters
+
+1. Grain Shortage - Angry crowds gathering outside empty bakeries.
+2. Harbour Fire - Flames jumping between moored wooden merchantmen.
+3. Aqueduct Leak - City fountains drying up in midsummer.
+4. Escaped Menagerie - Lions and ostriches roaming city streets.
+5. Bridge Washout - Stranded merchants crowding riverside inns.
+6. Wine Spoilage - Entire vintage turning sour before export.
+
+### 4. Military & Border
+
+1. Legion Rotation - Fresh recruits replacing weary border veterans.
+2. Pirate Sighting - Coastal beacons lit along the shore.
+3. Boar Shortage - Hunters returning empty-handed to hungry camps.
+4. Mutiny Rumour - Soldiers complaining about watered wine rations.
+5. Spy Arrest - Foreign courier caught at city gates.
+6. Fort Inspection - Strict general checking boot polish everywhere.
+
+### 5. Rumours & Gossip
+
+1. Secret Weapon - Tales of an unbeatable coastal village.
+2. Sunken Gold - Whispers of a wrecked treasure galley.
+3. Poisoned Governor - Gossip blaming the chef's mushroom sauce.
+4. Oracle Prophecy - Cryptic warning spreading through port taverns.
+5. Fake Coinage - Merchants biting every silver denarius nervously.
+6. Eloped Heir - Senator's child running off with actors.
+
+### 6. Maritime & Trade
+
+1. Grain Fleet Arrival - Hundreds of ships docking at Ostia.
+2. Storm Wreckage - Cargo crates washing onto sandy beaches.
+3. Blockade Runner - Fast ship slipping past customs patrols.
+4. Spice Auction - Wealthy buyers bidding frantically at docks.
+5. Lighthouse Outage - Darkened beacon endangering night-sailing ships.
+6. Quarantine Flag - Yellow banner trapping crew aboard ship.
+
+===== Extras =====
+
+### 1. Tavern & Street
+
+1. Sleepy Doorman - Guard leaning heavily on his spear.
+2. Fig Seller - Street vendor shouting prices from baskets.
+3. Stray Dog - Scruffy hound begging near roasting spits.
+4. Drunken Veteran - Old soldier refighting battles with breadsticks.
+5. Gossiping Washerwomen - Locals scrubbing tunics at public fountains.
+6. Street Urchin - Quick-fingered kid eyeing heavy coin pouches.
+
+### 2. Port & Road
+
+1. Sweating Stevedore - Dockworker carrying two amphorae at once.
+2. Bored Toll Keeper - Clerk stamping papers without looking up.
+3. Mule Driver - Dusty teamster swearing at stubborn animals.
+4. Seasick Passenger - Pale traveller leaning over ship rails.
+5. Lookout Sailor - Crewman squinting from the crow's nest.
+6. Milestone Painter - Worker refreshing faded distance numbers.
+
+### 3. Military Camp
+
+1. Camp Cook - Stressed chef stirring giant soup cauldrons.
+2. Trumpet Boy - Young recruit practising loud, off-key calls.
+3. Shield Polisher - Soldier buffing bronze until it gleams.
+4. Sentry on Duty - Guard fighting sleep on night watch.
+5. Quartermaster Clerk - Pedantic soldier counting every spare sandal.
+6. Legion Barber - Razor-wielding soldier giving identical short haircuts.
+
+### 4. Market & Workshop
+
+1. Marble Mason - Dusty sculptor chiselling noses onto statues.
+2. Wine Taster - Sommelier spitting vintage wine into buckets.
+3. Amphora Packer - Worker stuffing straw around fragile jars.
+4. Money Changer - Banker testing coins on black touchstones.
+5. Scroll Copier - Ink-stained scribe duplicating popular plays.
+6. Sandal Cobbler - Artisan hammering hobnails into leather soles.
+
+### 5. Arena & Bathhouse
+
+1. Sand Raker - Attendant smoothing arena dirt between bouts.
+2. Strigil Scraper - Bath slave oiling and scraping patrons.
+3. Ticket Tout - Shady seller hawking bad stadium seats.
+4. Chariot Mechanic - Greasy worker checking wooden wheel hubs.
+5. Laurel Weaver - Florist braiding crowns for athletic winners.
+6. Towel Folder - Attendant stacking warm linens in baths.
+
+### 6. Countryside & Travel
+
+1. Shepherd Boy - Lonely youth watching goats on hills.
+2. Olive Picker - Farmer shaking branches over spread cloths.
+3. Beekeeper - Hooded tender smoking clay honey hives.
+4. Ferryman - Silent boatman waiting for river passengers.
+5. Shrine Caretaker - Old priest sweeping leaves from altars.
+6. Charcoal Burner - Soot-covered woodsman tending smoking earth mounds.
+
+===== Mysteries =====
+
+### 1. Imperial Conspiracies
+
+1. Missing Tax Gold - Silver wagons vanish between fortified camps.
+2. Forged Decrees - Fake orders reassigning legions to nowhere.
+3. Poisoned Taster - The governor's food taster drops dead.
+4. Phantom Legion - Soldiers drawing pay for non-existent troops.
+5. Stolen Census - Tax records burned before audit day.
+6. Secret Tunnel - Passage linking senate house to brothel.
+
+### 2. Maritime & Trade
+
+1. Ghost Trireme - Empty warship drifting into Alexandria harbour.
+2. Hollow Amphorae - Wine jars smuggling rare eastern spices.
+3. Sabotaged Lighthouse - Beacon oil replaced with sea water.
+4. Vanished Crew - Merchant ship found with warm soup.
+5. Counterfeit Purple - Cheap berry dye sold as Tyrian.
+6. Sunken Manifest - Captain hiding true cargo list underwater.
+
+### 3. Ancient & Arcane
+
+1. Cursed Tomb - Excavators falling asleep and never waking.
+2. Missing Ingredient - The secret potion lacks one herb.
+3. Whispering Oracle - Someone hiding behind the Delphi statue.
+4. Stolen Menhir - Massive standing stone disappears overnight completely.
+5. Coded Papyrus - Egyptian scroll resisting every scholar's translation.
+6. Weeping Statue - Temple marble crying salty olive oil.
+
+### 4. Local Scandals
+
+1. Rigged Chariots - Horses fed sleeping herbs before finals.
+2. Disappearing Boars - Every forest pig vanishes before feast.
+3. Secret Gladiator - Masked champion fighting under false names.
+4. Double Life - Strict magistrate running an underground tavern.
+5. Stolen Recipe - Famous chef's secret sauce formula vanishes.
+6. Haunted Villa - Strange noises scaring away new buyers.
+
+### 5. Border & Espionage
+
+1. Mole in Camp - Patrol routes always known by raiders.
+2. Switched Scrolls - Diplomatic treaty replaced with insult poem.
+3. Secret Signal - Lantern flashes seen from coastal cliffs.
+4. Amnesiac Stranger - Washed-up sailor speaking fluent palace Latin.
+5. Hidden Garrison - Legionaries disguised as peaceful olive farmers.
+6. Bribed Barbarians - Raiders paid to attack rival provinces.
+
+### 6. Misunderstandings & Oddities
+
+1. Empty Vault - Helvetian safe opened to reveal cheese.
+2. Bilingual Pun - Treaty hingeing on a mistranslated word.
+3. Sleepwalking Sentry - Guard unknowingly sabotaging his own camp.
+4. Lost Mascot - Legion eagle found nesting in tavern.
+5. Mistaken Identity - Bandits kidnap the governor's identical cousin.
+6. Chronic Hiccups - Entire cohort afflicted after drinking springwater.
+
+===== Plot =====
+
+### 1. Act 1 - Opening Hook
+
+1. [PATRON] hires [HERO] and [ALLY] at [PLACE] to recover [THING] before [EVENT] begins.
+2. [HERO] stumbles onto [SECRET] inside [PLACE] while dodging [FOE] and [SIDE].
+3. [EVENT] disrupts [PLACE], forcing [HERO] to board [RIDE] with [ALLY] and [THING].
+4. [FOE] seizes [RIDE] carrying [THING], leaving [HERO] stranded in [PLACE] with [SECRET].
+5. [MARK] offers [HERO] a tempting deal involving [THING], hiding [SECRET] backed by [SIDE].
+6. [ALLY] drags [HERO] into [PLACE] during [EVENT] to expose [MARK] and [SIDE].
+
+### 2. Act 2 - Early Trials
+
+1. [HERO] and [ALLY] cross [PLACE] by [RIDE], pursued relentlessly by [FOE] for [THING].
+2. [FOE] ambushes [HERO] along [PLACE], demanding [PRICE] or the surrender of [THING].
+3. [HERO] infiltrates [SIDE] at [PLACE] to steal [THING] without exposing [SECRET].
+4. [ALLY] makes a costly mistake during [EVENT], forcing [HERO] to pay [PRICE] at [PLACE].
+5. [MARK] tricks [HERO] into trading [THING] for [RIDE] that breaks down in [PLACE].
+6. [SIDE] locks down [PLACE] after [EVENT], trapping [HERO] and [ALLY] with [SECRET].
+
+### 3. Act 3 - Midpoint Shift
+
+1. [SECRET] comes to light at [PLACE], turning [PATRON] into [FOE] against [HERO].
+2. [EVENT] strikes [PLACE] mid-journey, costing [HERO] both [RIDE] and [ALLY].
+3. [HERO] bargains with [SIDE] at [PLACE], paying [PRICE] to reclaim [THING] from [FOE].
+4. [MARK] betrays [HERO] and [ALLY] at [PLACE], handing [THING] over to [SIDE].
+5. [HERO] hijacks [RIDE] from [FOE] during [EVENT], racing toward [PLACE] with [SECRET].
+6. [ALLY] reveals [SECRET] about [PATRON], forcing [HERO] to choose between [THING] and [PRICE].
+
+### 4. Act 4 - Rising Escalation
+
+1. [FOE] and [SIDE] corner [HERO] and [ALLY] inside [PLACE] as [EVENT] peaks.
+2. [HERO] risks [PRICE] to smuggle [THING] past [FOE] aboard a failing [RIDE].
+3. [PATRON] sends [FOE] to silence [HERO] at [PLACE] before [SECRET] reaches [SIDE].
+4. [MARK] turns [SIDE] against [HERO] during [EVENT], demanding [PRICE] for safe passage.
+5. [HERO] and [ALLY] raid [PLACE] to rescue [RIDE] and recover [THING] from [FOE].
+6. [EVENT] traps [HERO] inside [PLACE] with [MARK], forcing a desperate trade involving [SECRET].
+
+### 5. Act 5 - Climax
+
+1. [HERO] confronts [FOE] and [SIDE] at [PLACE], using [THING] to turn [EVENT] around.
+2. [HERO] races [RIDE] into [PLACE] during [EVENT] to stop [MARK] from claiming [THING].
+3. [ALLY] helps [HERO] expose [SECRET] before [SIDE], stripping [FOE] of power at [PLACE].
+4. [HERO] pays a steep [PRICE] at [PLACE] to save [ALLY] and keep [THING] away from [FOE].
+5. [MARK] and [FOE] clash at [PLACE] over [THING], giving [HERO] one shot with [SECRET].
+6. [HERO] outmanoeuvres [SIDE] and [FOE] aboard [RIDE] at [PLACE] as [EVENT] reaches its peak.
+
+### 6. Act 6 - Aftermath
+
+1. [HERO] and [ALLY] leave [PLACE] on [RIDE], carrying [THING] at a lasting [PRICE].
+2. [PATRON] rewards [HERO] at [PLACE], though [SECRET] lingers between them and [SIDE].
+3. [EVENT] reshapes [PLACE], leaving [HERO] to rebuild with [ALLY] and [RIDE].
+4. [MARK] escapes [FOE] with [THING], while [HERO] deals with [PRICE] back in [PLACE].
+5. [SIDE] claims victory at [PLACE], yet [HERO] holds [SECRET] for the next round.
+6. [HERO] settles scores with [FOE] at [PLACE], paying [PRICE] to keep [ALLY] free.
+
